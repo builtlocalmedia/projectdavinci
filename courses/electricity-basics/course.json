@@ -3,7 +3,7 @@
   "title": "Electricity basics",
   "description": "Voltage measures energy per charge. Current measures charge per second.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 246,
+  "estimatedMinutes": 20,
+  "wordCount": 3998,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Electricity basics",
       "markdown": "courses/electricity-basics/lessons/001.md",
       "sourceIds": [
-        "source-electricity-basics-001"
+        "source-electricity-basics-001",
+        "source-electricity-basics-001-reading-1",
+        "source-electricity-basics-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electricity-basics",
@@ -45,7 +47,8 @@
       "title": "Electromagnetism",
       "markdown": "courses/electricity-basics/lessons/002.md",
       "sourceIds": [
-        "source-electricity-basics-002"
+        "source-electricity-basics-002",
+        "source-electricity-basics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electromagnetism",
@@ -59,7 +62,8 @@
       "title": "Generators",
       "markdown": "courses/electricity-basics/lessons/003.md",
       "sourceIds": [
-        "source-electricity-basics-003"
+        "source-electricity-basics-003",
+        "source-electricity-basics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -73,7 +77,8 @@
       "title": "High voltage transmission",
       "markdown": "courses/electricity-basics/lessons/004.md",
       "sourceIds": [
-        "source-electricity-basics-004"
+        "source-electricity-basics-004",
+        "source-electricity-basics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -88,7 +93,9 @@
     "course-ac-and-dc",
     "course-three-phase-power"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-70.png"
+  ],
   "sources": "courses/electricity-basics/sources.json",
   "quizzes": "courses/electricity-basics/quizzes.json",
   "guideId": "discipline-power-grids"

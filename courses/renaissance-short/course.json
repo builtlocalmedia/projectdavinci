@@ -3,7 +3,7 @@
   "title": "Renaissance",
   "description": "Humanists studied ancient texts through language and comparison. Patrons funded art for devotion, reputation and authority.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 21,
+  "wordCount": 4049,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Renaissance",
       "markdown": "courses/renaissance-short/lessons/001.md",
       "sourceIds": [
-        "source-renaissance-short-001"
+        "source-renaissance-short-001",
+        "source-renaissance-short-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-renaissance-short",
@@ -45,7 +46,8 @@
       "title": "Islamic Golden Age",
       "markdown": "courses/renaissance-short/lessons/002.md",
       "sourceIds": [
-        "source-renaissance-short-002"
+        "source-renaissance-short-002",
+        "source-renaissance-short-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-islamic-golden-age",
@@ -59,7 +61,8 @@
       "title": "Protestant Reformation",
       "markdown": "courses/renaissance-short/lessons/003.md",
       "sourceIds": [
-        "source-renaissance-short-003"
+        "source-renaissance-short-003",
+        "source-renaissance-short-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-protestant-reformation",
@@ -73,7 +76,8 @@
       "title": "Creative destruction",
       "markdown": "courses/renaissance-short/lessons/004.md",
       "sourceIds": [
-        "source-renaissance-short-004"
+        "source-renaissance-short-004",
+        "source-renaissance-short-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",

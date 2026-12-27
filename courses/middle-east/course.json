@@ -3,7 +3,7 @@
   "title": "Middle East",
   "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 253,
+  "estimatedMinutes": 21,
+  "wordCount": 4130,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Middle East",
       "markdown": "courses/middle-east/lessons/001.md",
       "sourceIds": [
-        "source-middle-east-001"
+        "source-middle-east-001",
+        "source-middle-east-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-middle-east",
@@ -45,7 +46,8 @@
       "title": "Strait of Hormuz",
       "markdown": "courses/middle-east/lessons/002.md",
       "sourceIds": [
-        "source-middle-east-002"
+        "source-middle-east-002",
+        "source-middle-east-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-hormuz",
@@ -59,7 +61,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/middle-east/lessons/003.md",
       "sourceIds": [
-        "source-middle-east-003"
+        "source-middle-east-003",
+        "source-middle-east-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -73,7 +76,8 @@
       "title": "Quantitative easing and tightening",
       "markdown": "courses/middle-east/lessons/004.md",
       "sourceIds": [
-        "source-middle-east-004"
+        "source-middle-east-004",
+        "source-middle-east-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantitative-easing-and-tightening",
@@ -88,7 +92,11 @@
     "course-africa",
     "course-arctic"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-9.png",
+    "shared-assets/pdv-20.png",
+    "shared-assets/pdv-2000.png"
+  ],
   "sources": "courses/middle-east/sources.json",
   "quizzes": "courses/middle-east/quizzes.json",
   "guideId": "discipline-geopolitics"

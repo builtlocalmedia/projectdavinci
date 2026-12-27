@@ -3,7 +3,7 @@
   "title": "Old Testament historical context",
   "description": "Biblical writings reflect varied settings including Assyrian expansion, Babylonian exile and Persian rule.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 246,
+  "estimatedMinutes": 21,
+  "wordCount": 4002,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Old Testament historical context",
       "markdown": "courses/old-testament-historical-context/lessons/001.md",
       "sourceIds": [
-        "source-old-testament-historical-context-001"
+        "source-old-testament-historical-context-001",
+        "source-old-testament-historical-context-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-old-testament-historical-context",
@@ -45,7 +46,8 @@
       "title": "Assyrian Empire",
       "markdown": "courses/old-testament-historical-context/lessons/002.md",
       "sourceIds": [
-        "source-old-testament-historical-context-002"
+        "source-old-testament-historical-context-002",
+        "source-old-testament-historical-context-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-assyrian-empire",
@@ -59,7 +61,8 @@
       "title": "Babylonian Empire",
       "markdown": "courses/old-testament-historical-context/lessons/003.md",
       "sourceIds": [
-        "source-old-testament-historical-context-003"
+        "source-old-testament-historical-context-003",
+        "source-old-testament-historical-context-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-babylonian-empire",
@@ -73,7 +76,8 @@
       "title": "Judaism history",
       "markdown": "courses/old-testament-historical-context/lessons/004.md",
       "sourceIds": [
-        "source-old-testament-historical-context-004"
+        "source-old-testament-historical-context-004",
+        "source-old-testament-historical-context-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-judaism-history",

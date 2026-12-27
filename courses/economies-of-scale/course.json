@@ -3,7 +3,7 @@
   "title": "Economies of scale",
   "description": "Average cost can decline as output spreads fixed costs or supports specialization.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 268,
+  "estimatedMinutes": 22,
+  "wordCount": 4305,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Economies of scale",
       "markdown": "courses/economies-of-scale/lessons/001.md",
       "sourceIds": [
-        "source-economies-of-scale-001"
+        "source-economies-of-scale-001",
+        "source-economies-of-scale-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",
@@ -45,7 +46,8 @@
       "title": "Container ship economics",
       "markdown": "courses/economies-of-scale/lessons/002.md",
       "sourceIds": [
-        "source-economies-of-scale-002"
+        "source-economies-of-scale-002",
+        "source-economies-of-scale-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-container-ship-economics",
@@ -59,7 +61,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/economies-of-scale/lessons/003.md",
       "sourceIds": [
-        "source-economies-of-scale-003"
+        "source-economies-of-scale-003",
+        "source-economies-of-scale-003-reading-1",
+        "source-economies-of-scale-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -73,7 +77,8 @@
       "title": "Launch economics",
       "markdown": "courses/economies-of-scale/lessons/004.md",
       "sourceIds": [
-        "source-economies-of-scale-004"
+        "source-economies-of-scale-004",
+        "source-economies-of-scale-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-launch-economics",
@@ -88,7 +93,9 @@
     "course-game-theory",
     "course-complex-systems"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-138.png"
+  ],
   "sources": "courses/economies-of-scale/sources.json",
   "quizzes": "courses/economies-of-scale/quizzes.json",
   "guideId": "discipline-mental-models"

@@ -3,7 +3,7 @@
   "title": "Strategic petroleum reserves",
   "description": "Public crude stocks bridge temporary disruptions through releases to refiners.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 251,
+  "estimatedMinutes": 21,
+  "wordCount": 4097,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Strategic petroleum reserves",
       "markdown": "courses/strategic-petroleum-reserves/lessons/001.md",
       "sourceIds": [
-        "source-strategic-petroleum-reserves-001"
+        "source-strategic-petroleum-reserves-001",
+        "source-strategic-petroleum-reserves-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strategic-petroleum-reserves",
@@ -45,7 +46,8 @@
       "title": "Oil markets",
       "markdown": "courses/strategic-petroleum-reserves/lessons/002.md",
       "sourceIds": [
-        "source-strategic-petroleum-reserves-002"
+        "source-strategic-petroleum-reserves-002",
+        "source-strategic-petroleum-reserves-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -59,7 +61,8 @@
       "title": "Strait of Hormuz",
       "markdown": "courses/strategic-petroleum-reserves/lessons/003.md",
       "sourceIds": [
-        "source-strategic-petroleum-reserves-003"
+        "source-strategic-petroleum-reserves-003",
+        "source-strategic-petroleum-reserves-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-hormuz",
@@ -73,7 +76,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/strategic-petroleum-reserves/lessons/004.md",
       "sourceIds": [
-        "source-strategic-petroleum-reserves-004"
+        "source-strategic-petroleum-reserves-004",
+        "source-strategic-petroleum-reserves-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -88,7 +92,11 @@
     "course-liquefied-natural-gas",
     "course-marine-insurance-and-freight"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-38.png",
+    "shared-assets/pdv-20.png",
+    "shared-assets/pdv-2000.png"
+  ],
   "sources": "courses/strategic-petroleum-reserves/sources.json",
   "quizzes": "courses/strategic-petroleum-reserves/quizzes.json",
   "guideId": "discipline-energy"

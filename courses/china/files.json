@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/china/course.json",
-    "bytes": 2778,
-    "sha256": "a19e4d7ca49de371673ac13ba2d76b7b50f9597fecc0390824d1751b1f36a236"
+    "bytes": 3031,
+    "sha256": "776c45a3633a32bda7399ad7038bbb093667a35e5e773eb4f61bcf823a78e20c"
   },
   {
     "path": "courses/china/lessons/001.md",
-    "bytes": 425,
-    "sha256": "298e59eaf01ef772e7fec2450c52aa2d80630819ad6574a67ee4a4111cc843a1"
+    "bytes": 6580,
+    "sha256": "2dec4d29a5d4cabe39f50a74f5c7da9ef40086e7e17a032e3b330704672c6575"
   },
   {
     "path": "courses/china/lessons/002.md",
-    "bytes": 398,
-    "sha256": "1269367e373415d3550534e5a2306f6b4ae0be8f19a23fe0f48099d524d10ac1"
+    "bytes": 7244,
+    "sha256": "7082fa9742a3defae161cdd6c674e26ede0b248718729ebd5271912257b8a2ac"
   },
   {
     "path": "courses/china/lessons/003.md",
-    "bytes": 436,
-    "sha256": "0bb8e0940d70801093fed2cda93866594d4a6db8369efea32d463792d01f39e9"
+    "bytes": 6977,
+    "sha256": "6e0cfc0a599cc8cc868da586e80fc98c755e982fb07cf4ebadd7fc4348ac092e"
   },
   {
     "path": "courses/china/lessons/004.md",
-    "bytes": 422,
-    "sha256": "05afc7072566e22d6fbfc81157164e6cfa5ca8ecff735195b38579d7308fa88a"
+    "bytes": 7442,
+    "sha256": "d760b48bc19895988b59e8df1e14e2c3bba563f979166b60d8054f97b149227a"
   },
   {
     "path": "courses/china/quizzes.json",
@@ -31,7 +31,22 @@
   },
   {
     "path": "courses/china/sources.json",
-    "bytes": 916,
-    "sha256": "1bb949d540876703b9dd7319def6f1b220177afa847ca72a09c52e2f77ea0a8a"
+    "bytes": 1841,
+    "sha256": "483cb0df038eece1bf1a028c5b1650c97887bf162727272d7320487ffc7012ab"
+  },
+  {
+    "path": "shared-assets/pdv-2.png",
+    "bytes": 51102,
+    "sha256": "bf1fe27873f3cff7362787a2c063686e8dd25688d5a20360965cff95ce8e0295"
+  },
+  {
+    "path": "shared-assets/pdv-21.png",
+    "bytes": 28836,
+    "sha256": "2356d002b58a91455f5f639944577d1c8a322f131d2dc2f2767cc91bd395ebe6"
+  },
+  {
+    "path": "shared-assets/pdv-2100.png",
+    "bytes": 69944,
+    "sha256": "ad2a966fc5981a56a091ab64a3af01b806d49e680f37ee5a9f7670d5425d9970"
   }
 ]

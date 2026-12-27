@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/north-korea/course.json",
-    "bytes": 2878,
-    "sha256": "6a250bef4510d15fdc52cd44e316ba4f7988475244de72e3f3d9d834d4b94170"
+    "bytes": 3120,
+    "sha256": "2dfaabf59c740d5e2d764814e895718ca21a1ebfa59c268a785190d06090fb51"
   },
   {
     "path": "courses/north-korea/lessons/001.md",
-    "bytes": 474,
-    "sha256": "792ed701ec120a4050c34c58f78d1f3c1a618dd78b4375eb5ef316da9bfc1b7e"
+    "bytes": 6860,
+    "sha256": "823f11004a5ac561c20fe46c90c567961b0106cb1dcda15b2bc212bead8a2fe0"
   },
   {
     "path": "courses/north-korea/lessons/002.md",
-    "bytes": 414,
-    "sha256": "c66adb3e3b34611d47483a7cfd27f1452151e89ca18c46b1d6cedc10c95138f1"
+    "bytes": 7089,
+    "sha256": "43bb4c85ae65d6cdd8d60892a0078ea8728bc9997dc7989c9fc6440a564017cb"
   },
   {
     "path": "courses/north-korea/lessons/003.md",
-    "bytes": 406,
-    "sha256": "265cfaf022e52d6329912274bd886e2e136640854c3910e1980833d2416c98c4"
+    "bytes": 6580,
+    "sha256": "2dec4d29a5d4cabe39f50a74f5c7da9ef40086e7e17a032e3b330704672c6575"
   },
   {
     "path": "courses/north-korea/lessons/004.md",
-    "bytes": 446,
-    "sha256": "17ad21c8629855d31b72ffc9cade0f777cd133bac7bd7bd6f513597baed0645c"
+    "bytes": 6308,
+    "sha256": "c36354d8eac272f48be008d893eba74f6ade0540090188d2f585a7768346dda9"
   },
   {
     "path": "courses/north-korea/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/north-korea/sources.json",
-    "bytes": 885,
-    "sha256": "86f4a5bef565c62a76ef4b6a021d9d54096dd91ca3e2434c32b9e0b7f288b5ff"
+    "bytes": 1864,
+    "sha256": "3b8f1123cb703fde95c1a57c95c292fdbf992873783803250541e473eae9be37"
+  },
+  {
+    "path": "shared-assets/pdv-2.png",
+    "bytes": 51102,
+    "sha256": "bf1fe27873f3cff7362787a2c063686e8dd25688d5a20360965cff95ce8e0295"
+  },
+  {
+    "path": "shared-assets/pdv-5.png",
+    "bytes": 45152,
+    "sha256": "e09bb2e6e4de3feb634baa111bbb2557d6650b268fb40ec96868c904901a7b1a"
   }
 ]

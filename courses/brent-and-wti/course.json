@@ -3,7 +3,7 @@
   "title": "Brent and WTI",
   "description": "Brent reflects seaborne pricing. WTI futures connect to delivery at Cushing, Oklahoma.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 253,
+  "estimatedMinutes": 21,
+  "wordCount": 4172,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Brent and WTI",
       "markdown": "courses/brent-and-wti/lessons/001.md",
       "sourceIds": [
-        "source-brent-and-wti-001"
+        "source-brent-and-wti-001",
+        "source-brent-and-wti-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-brent-and-wti",
@@ -45,7 +46,8 @@
       "title": "Oil markets",
       "markdown": "courses/brent-and-wti/lessons/002.md",
       "sourceIds": [
-        "source-brent-and-wti-002"
+        "source-brent-and-wti-002",
+        "source-brent-and-wti-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -59,7 +61,8 @@
       "title": "Gas pipelines",
       "markdown": "courses/brent-and-wti/lessons/003.md",
       "sourceIds": [
-        "source-brent-and-wti-003"
+        "source-brent-and-wti-003",
+        "source-brent-and-wti-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -73,7 +76,8 @@
       "title": "Foreign exchange",
       "markdown": "courses/brent-and-wti/lessons/004.md",
       "sourceIds": [
-        "source-brent-and-wti-004"
+        "source-brent-and-wti-004",
+        "source-brent-and-wti-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-foreign-exchange",

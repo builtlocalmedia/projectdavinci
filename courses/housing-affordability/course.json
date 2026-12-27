@@ -3,7 +3,7 @@
   "title": "Housing affordability",
   "description": "Purchase affordability depends on income, prices, financing and recurring expenses.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 235,
+  "estimatedMinutes": 21,
+  "wordCount": 4128,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Housing affordability",
       "markdown": "courses/housing-affordability/lessons/001.md",
       "sourceIds": [
-        "source-housing-affordability-001"
+        "source-housing-affordability-001",
+        "source-housing-affordability-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-housing-affordability",
@@ -45,7 +46,8 @@
       "title": "Urbanization",
       "markdown": "courses/housing-affordability/lessons/002.md",
       "sourceIds": [
-        "source-housing-affordability-002"
+        "source-housing-affordability-002",
+        "source-housing-affordability-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-urbanization",
@@ -59,7 +61,8 @@
       "title": "Monetary policy",
       "markdown": "courses/housing-affordability/lessons/003.md",
       "sourceIds": [
-        "source-housing-affordability-003"
+        "source-housing-affordability-003",
+        "source-housing-affordability-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -73,7 +76,8 @@
       "title": "Social mobility",
       "markdown": "courses/housing-affordability/lessons/004.md",
       "sourceIds": [
-        "source-housing-affordability-004"
+        "source-housing-affordability-004",
+        "source-housing-affordability-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-social-mobility",

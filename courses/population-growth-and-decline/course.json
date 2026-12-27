@@ -3,7 +3,7 @@
   "title": "Population growth and decline",
   "description": "Population changes through births minus deaths plus net migration.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 21,
+  "wordCount": 4076,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Population growth and decline",
       "markdown": "courses/population-growth-and-decline/lessons/001.md",
       "sourceIds": [
-        "source-population-growth-and-decline-001"
+        "source-population-growth-and-decline-001",
+        "source-population-growth-and-decline-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-growth-and-decline",
@@ -45,7 +46,8 @@
       "title": "Fertility rates",
       "markdown": "courses/population-growth-and-decline/lessons/002.md",
       "sourceIds": [
-        "source-population-growth-and-decline-002"
+        "source-population-growth-and-decline-002",
+        "source-population-growth-and-decline-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fertility-rates",
@@ -59,7 +61,8 @@
       "title": "Migration",
       "markdown": "courses/population-growth-and-decline/lessons/003.md",
       "sourceIds": [
-        "source-population-growth-and-decline-003"
+        "source-population-growth-and-decline-003",
+        "source-population-growth-and-decline-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-migration",
@@ -73,7 +76,8 @@
       "title": "Population aging",
       "markdown": "courses/population-growth-and-decline/lessons/004.md",
       "sourceIds": [
-        "source-population-growth-and-decline-004"
+        "source-population-growth-and-decline-004",
+        "source-population-growth-and-decline-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-aging",

@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/thucydides-trap/course.json",
-    "bytes": 2908,
-    "sha256": "02d2711c91ec355940e1cfc5dd68c6a030479874e0e046e843385ce38d940fa9"
+    "bytes": 3262,
+    "sha256": "77b56f59c4ae30626482677f7be9c5f7631944e98104e8e7ddfcffdab53d3d4c"
   },
   {
     "path": "courses/thucydides-trap/lessons/001.md",
-    "bytes": 471,
-    "sha256": "5fa675bcf8c9f8f53d2add1fa9f55672473c1f9f4adca55281cd2c8dc10a1272"
+    "bytes": 6891,
+    "sha256": "84b06cbef8e14e558df47290cb16a59a979266e250a817bfe29f9d76b6cc17e2"
   },
   {
     "path": "courses/thucydides-trap/lessons/002.md",
-    "bytes": 478,
-    "sha256": "40521801547dde5ddceddd520a3961786db940bab1c8d02088b4db131029492c"
+    "bytes": 6267,
+    "sha256": "d30c6fb32de701a7e2065db064caf1d1b2186655703d0b084e932b9d1553e20c"
   },
   {
     "path": "courses/thucydides-trap/lessons/003.md",
-    "bytes": 406,
-    "sha256": "265cfaf022e52d6329912274bd886e2e136640854c3910e1980833d2416c98c4"
+    "bytes": 6580,
+    "sha256": "2dec4d29a5d4cabe39f50a74f5c7da9ef40086e7e17a032e3b330704672c6575"
   },
   {
     "path": "courses/thucydides-trap/lessons/004.md",
-    "bytes": 446,
-    "sha256": "c631e1a984b5c7af17ea44649c9d1e865cb1f83b883688b27e01e613e49af8fd"
+    "bytes": 6993,
+    "sha256": "d317d50f93fba232b57100fd3a7e4ab23642bf07ea31274aab6e020fcc5f4a1a"
   },
   {
     "path": "courses/thucydides-trap/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/thucydides-trap/sources.json",
-    "bytes": 954,
-    "sha256": "743858111a0edc66d57d2d3f58baeff321f0c8dccdafde3719c852bdffb12b81"
+    "bytes": 2451,
+    "sha256": "58aa6e1f79f3258150b6d3f90c3b1ddf2496978a9615fdf876867bfbd48dd730"
+  },
+  {
+    "path": "shared-assets/pdv-1.png",
+    "bytes": 60759,
+    "sha256": "04778cb7573f190741b63712d034fcb1f410a5def6264eb8cd816bf4775f402f"
+  },
+  {
+    "path": "shared-assets/pdv-2.png",
+    "bytes": 51102,
+    "sha256": "bf1fe27873f3cff7362787a2c063686e8dd25688d5a20360965cff95ce8e0295"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Roman Republic and Empire",
   "description": "Republican institutions distributed offices among elites. Military commands and civil wars concentrated personal power.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 242,
+  "estimatedMinutes": 21,
+  "wordCount": 4138,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Roman Republic and Empire",
       "markdown": "courses/roman-republic-and-empire/lessons/001.md",
       "sourceIds": [
-        "source-roman-republic-and-empire-001"
+        "source-roman-republic-and-empire-001",
+        "source-roman-republic-and-empire-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-roman-republic-and-empire",
@@ -45,7 +46,8 @@
       "title": "Ancient Greece",
       "markdown": "courses/roman-republic-and-empire/lessons/002.md",
       "sourceIds": [
-        "source-roman-republic-and-empire-002"
+        "source-roman-republic-and-empire-002",
+        "source-roman-republic-and-empire-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ancient-greece",
@@ -59,7 +61,8 @@
       "title": "Byzantine Empire",
       "markdown": "courses/roman-republic-and-empire/lessons/003.md",
       "sourceIds": [
-        "source-roman-republic-and-empire-003"
+        "source-roman-republic-and-empire-003",
+        "source-roman-republic-and-empire-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-byzantine-empire",
@@ -73,7 +76,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/roman-republic-and-empire/lessons/004.md",
       "sourceIds": [
-        "source-roman-republic-and-empire-004"
+        "source-roman-republic-and-empire-004",
+        "source-roman-republic-and-empire-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",

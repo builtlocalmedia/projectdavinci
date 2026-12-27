@@ -3,7 +3,7 @@
   "title": "Jet engines",
   "description": "A compressor raises air pressure, combustion adds energy and a turbine powers the compressor.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 254,
+  "estimatedMinutes": 21,
+  "wordCount": 4075,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Jet engines",
       "markdown": "courses/jet-engines/lessons/001.md",
       "sourceIds": [
-        "source-jet-engines-001"
+        "source-jet-engines-001",
+        "source-jet-engines-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jet-engines",
@@ -45,7 +46,8 @@
       "title": "Thermodynamics",
       "markdown": "courses/jet-engines/lessons/002.md",
       "sourceIds": [
-        "source-jet-engines-002"
+        "source-jet-engines-002",
+        "source-jet-engines-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -59,7 +61,8 @@
       "title": "Aerodynamics",
       "markdown": "courses/jet-engines/lessons/003.md",
       "sourceIds": [
-        "source-jet-engines-003"
+        "source-jet-engines-003",
+        "source-jet-engines-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-aerodynamics",
@@ -73,7 +76,8 @@
       "title": "Air cargo",
       "markdown": "courses/jet-engines/lessons/004.md",
       "sourceIds": [
-        "source-jet-engines-004"
+        "source-jet-engines-004",
+        "source-jet-engines-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-air-cargo",

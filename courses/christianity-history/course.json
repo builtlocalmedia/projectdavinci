@@ -3,7 +3,7 @@
   "title": "Christianity history",
   "description": "Christianity emerged in first-century Jewish settings and spread through Roman networks.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 245,
+  "estimatedMinutes": 21,
+  "wordCount": 4121,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Christianity history",
       "markdown": "courses/christianity-history/lessons/001.md",
       "sourceIds": [
-        "source-christianity-history-001"
+        "source-christianity-history-001",
+        "source-christianity-history-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-christianity-history",
@@ -45,7 +46,8 @@
       "title": "Judaism history",
       "markdown": "courses/christianity-history/lessons/002.md",
       "sourceIds": [
-        "source-christianity-history-002"
+        "source-christianity-history-002",
+        "source-christianity-history-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-judaism-history",
@@ -59,7 +61,8 @@
       "title": "Roman Republic and Empire",
       "markdown": "courses/christianity-history/lessons/003.md",
       "sourceIds": [
-        "source-christianity-history-003"
+        "source-christianity-history-003",
+        "source-christianity-history-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-roman-republic-and-empire",
@@ -73,7 +76,8 @@
       "title": "Protestant Reformation",
       "markdown": "courses/christianity-history/lessons/004.md",
       "sourceIds": [
-        "source-christianity-history-004"
+        "source-christianity-history-004",
+        "source-christianity-history-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-protestant-reformation",

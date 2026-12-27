@@ -3,7 +3,7 @@
   "title": "Asteroid mining",
   "description": "Resource estimates based on terrestrial prices omit extraction, transport and demand effects.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 248,
+  "estimatedMinutes": 21,
+  "wordCount": 4007,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Asteroid mining",
       "markdown": "courses/asteroid-mining/lessons/001.md",
       "sourceIds": [
-        "source-asteroid-mining-001"
+        "source-asteroid-mining-001",
+        "source-asteroid-mining-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-asteroid-mining",
@@ -45,7 +46,8 @@
       "title": "Lunar economics",
       "markdown": "courses/asteroid-mining/lessons/002.md",
       "sourceIds": [
-        "source-asteroid-mining-002"
+        "source-asteroid-mining-002",
+        "source-asteroid-mining-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lunar-economics",
@@ -59,7 +61,8 @@
       "title": "Launch economics",
       "markdown": "courses/asteroid-mining/lessons/003.md",
       "sourceIds": [
-        "source-asteroid-mining-003"
+        "source-asteroid-mining-003",
+        "source-asteroid-mining-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-launch-economics",
@@ -73,7 +76,8 @@
       "title": "Oil markets",
       "markdown": "courses/asteroid-mining/lessons/004.md",
       "sourceIds": [
-        "source-asteroid-mining-004"
+        "source-asteroid-mining-004",
+        "source-asteroid-mining-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",

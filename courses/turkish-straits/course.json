@@ -3,7 +3,7 @@
   "title": "Turkish Straits",
   "description": "The Bosporus and Dardanelles connect Black Sea ports to the Mediterranean through the Sea of Marmara.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 252,
+  "estimatedMinutes": 22,
+  "wordCount": 4319,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Turkish Straits",
       "markdown": "courses/turkish-straits/lessons/001.md",
       "sourceIds": [
-        "source-turkish-straits-001"
+        "source-turkish-straits-001",
+        "source-turkish-straits-001-reading-1",
+        "source-turkish-straits-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-turkish-straits",
@@ -45,7 +47,8 @@
       "title": "Ukrainian agriculture",
       "markdown": "courses/turkish-straits/lessons/002.md",
       "sourceIds": [
-        "source-turkish-straits-002"
+        "source-turkish-straits-002",
+        "source-turkish-straits-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ukrainian-agriculture",
@@ -59,7 +62,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/turkish-straits/lessons/003.md",
       "sourceIds": [
-        "source-turkish-straits-003"
+        "source-turkish-straits-003",
+        "source-turkish-straits-003-reading-1",
+        "source-turkish-straits-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -73,7 +78,8 @@
       "title": "Russia",
       "markdown": "courses/turkish-straits/lessons/004.md",
       "sourceIds": [
-        "source-turkish-straits-004"
+        "source-turkish-straits-004",
+        "source-turkish-straits-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-russia",
@@ -88,7 +94,10 @@
     "course-ports",
     "course-us-freight-rail"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-24.png",
+    "shared-assets/pdv-3.png"
+  ],
   "sources": "courses/turkish-straits/sources.json",
   "quizzes": "courses/turkish-straits/quizzes.json",
   "guideId": "discipline-trade-logistics"

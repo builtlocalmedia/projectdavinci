@@ -3,7 +3,7 @@
   "title": "Comparative advantage",
   "description": "Opportunity cost measures what is forgone. Trade can help even if one producer is faster at everything.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 275,
+  "estimatedMinutes": 21,
+  "wordCount": 4080,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Comparative advantage",
       "markdown": "courses/comparative-advantage/lessons/001.md",
       "sourceIds": [
-        "source-comparative-advantage-001"
+        "source-comparative-advantage-001",
+        "source-comparative-advantage-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-comparative-advantage",
@@ -45,7 +46,8 @@
       "title": "Trade deficits",
       "markdown": "courses/comparative-advantage/lessons/002.md",
       "sourceIds": [
-        "source-comparative-advantage-002"
+        "source-comparative-advantage-002",
+        "source-comparative-advantage-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-trade-deficits",
@@ -59,7 +61,8 @@
       "title": "Tariffs",
       "markdown": "courses/comparative-advantage/lessons/003.md",
       "sourceIds": [
-        "source-comparative-advantage-003"
+        "source-comparative-advantage-003",
+        "source-comparative-advantage-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tariffs",
@@ -73,7 +76,8 @@
       "title": "Nearshoring and reshoring",
       "markdown": "courses/comparative-advantage/lessons/004.md",
       "sourceIds": [
-        "source-comparative-advantage-004"
+        "source-comparative-advantage-004",
+        "source-comparative-advantage-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nearshoring-and-reshoring",

@@ -3,7 +3,7 @@
   "title": "Demographics and military power",
   "description": "Recruitable cohorts constrain personnel supply, alongside eligibility, wages and willingness to serve.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 20,
+  "wordCount": 3979,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Demographics and military power",
       "markdown": "courses/demographics-and-military-power/lessons/001.md",
       "sourceIds": [
-        "source-demographics-and-military-power-001"
+        "source-demographics-and-military-power-001",
+        "source-demographics-and-military-power-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-demographics-and-military-power",
@@ -45,7 +46,8 @@
       "title": "Population growth and decline",
       "markdown": "courses/demographics-and-military-power/lessons/002.md",
       "sourceIds": [
-        "source-demographics-and-military-power-002"
+        "source-demographics-and-military-power-002",
+        "source-demographics-and-military-power-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-growth-and-decline",
@@ -59,7 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/demographics-and-military-power/lessons/003.md",
       "sourceIds": [
-        "source-demographics-and-military-power-003"
+        "source-demographics-and-military-power-003",
+        "source-demographics-and-military-power-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -73,7 +76,8 @@
       "title": "Defense industrial base",
       "markdown": "courses/demographics-and-military-power/lessons/004.md",
       "sourceIds": [
-        "source-demographics-and-military-power-004"
+        "source-demographics-and-military-power-004",
+        "source-demographics-and-military-power-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-industrial-base",

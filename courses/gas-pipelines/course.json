@@ -3,7 +3,7 @@
   "title": "Gas pipelines",
   "description": "Compression sustains flow along pipelines. Connections and direction constrain destinations.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 255,
+  "estimatedMinutes": 22,
+  "wordCount": 4299,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Gas pipelines",
       "markdown": "courses/gas-pipelines/lessons/001.md",
       "sourceIds": [
-        "source-gas-pipelines-001"
+        "source-gas-pipelines-001",
+        "source-gas-pipelines-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -45,7 +46,8 @@
       "title": "Russia",
       "markdown": "courses/gas-pipelines/lessons/002.md",
       "sourceIds": [
-        "source-gas-pipelines-002"
+        "source-gas-pipelines-002",
+        "source-gas-pipelines-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-russia",
@@ -59,7 +61,8 @@
       "title": "European energy security",
       "markdown": "courses/gas-pipelines/lessons/003.md",
       "sourceIds": [
-        "source-gas-pipelines-003"
+        "source-gas-pipelines-003",
+        "source-gas-pipelines-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-european-energy-security",
@@ -73,7 +76,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/gas-pipelines/lessons/004.md",
       "sourceIds": [
-        "source-gas-pipelines-004"
+        "source-gas-pipelines-004",
+        "source-gas-pipelines-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -88,7 +92,9 @@
     "course-european-energy-security",
     "course-liquefied-natural-gas"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-3.png"
+  ],
   "sources": "courses/gas-pipelines/sources.json",
   "quizzes": "courses/gas-pipelines/quizzes.json",
   "guideId": "discipline-energy"

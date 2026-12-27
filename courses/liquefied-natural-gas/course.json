@@ -3,7 +3,7 @@
   "title": "Liquefied natural gas",
   "description": "Cooling natural gas to about −162°C makes ocean transport practical. Terminals return it to gas.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 255,
+  "estimatedMinutes": 21,
+  "wordCount": 4050,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/liquefied-natural-gas/lessons/001.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-001"
+        "source-liquefied-natural-gas-001",
+        "source-liquefied-natural-gas-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -45,7 +46,8 @@
       "title": "Natural gas production",
       "markdown": "courses/liquefied-natural-gas/lessons/002.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-002"
+        "source-liquefied-natural-gas-002",
+        "source-liquefied-natural-gas-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -59,7 +61,8 @@
       "title": "Strait of Hormuz",
       "markdown": "courses/liquefied-natural-gas/lessons/003.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-003"
+        "source-liquefied-natural-gas-003",
+        "source-liquefied-natural-gas-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-hormuz",
@@ -73,7 +76,8 @@
       "title": "European energy security",
       "markdown": "courses/liquefied-natural-gas/lessons/004.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-004"
+        "source-liquefied-natural-gas-004",
+        "source-liquefied-natural-gas-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-european-energy-security",
@@ -88,7 +92,10 @@
     "course-strategic-petroleum-reserves",
     "course-marine-insurance-and-freight"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-20.png",
+    "shared-assets/pdv-2000.png"
+  ],
   "sources": "courses/liquefied-natural-gas/sources.json",
   "quizzes": "courses/liquefied-natural-gas/quizzes.json",
   "guideId": "discipline-energy"

@@ -3,7 +3,7 @@
   "title": "Space solar power",
   "description": "Orbital collectors could access extended sunlight but require assembly and energy transmission to Earth.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 21,
+  "wordCount": 4101,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Space solar power",
       "markdown": "courses/space-solar-power/lessons/001.md",
       "sourceIds": [
-        "source-space-solar-power-001"
+        "source-space-solar-power-001",
+        "source-space-solar-power-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-solar-power",
@@ -45,7 +46,8 @@
       "title": "Solar and wind economics",
       "markdown": "courses/space-solar-power/lessons/002.md",
       "sourceIds": [
-        "source-space-solar-power-002"
+        "source-space-solar-power-002",
+        "source-space-solar-power-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-solar-and-wind-economics",
@@ -59,7 +61,8 @@
       "title": "Launch economics",
       "markdown": "courses/space-solar-power/lessons/003.md",
       "sourceIds": [
-        "source-space-solar-power-003"
+        "source-space-solar-power-003",
+        "source-space-solar-power-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-launch-economics",
@@ -73,7 +76,8 @@
       "title": "Thermodynamics",
       "markdown": "courses/space-solar-power/lessons/004.md",
       "sourceIds": [
-        "source-space-solar-power-004"
+        "source-space-solar-power-004",
+        "source-space-solar-power-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",

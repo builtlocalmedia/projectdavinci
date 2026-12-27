@@ -3,7 +3,7 @@
   "title": "Megaprojects",
   "description": "Large projects coordinate interdependent contracts with uncertain durations.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 21,
+  "wordCount": 4027,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Megaprojects",
       "markdown": "courses/megaprojects/lessons/001.md",
       "sourceIds": [
-        "source-megaprojects-001"
+        "source-megaprojects-001",
+        "source-megaprojects-001-reading-1",
+        "source-megaprojects-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-megaprojects",
@@ -45,7 +47,8 @@
       "title": "Structural engineering",
       "markdown": "courses/megaprojects/lessons/002.md",
       "sourceIds": [
-        "source-megaprojects-002"
+        "source-megaprojects-002",
+        "source-megaprojects-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-structural-engineering",
@@ -59,7 +62,8 @@
       "title": "Black swans",
       "markdown": "courses/megaprojects/lessons/003.md",
       "sourceIds": [
-        "source-megaprojects-003"
+        "source-megaprojects-003",
+        "source-megaprojects-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-swans",
@@ -73,7 +77,9 @@
       "title": "Defense procurement",
       "markdown": "courses/megaprojects/lessons/004.md",
       "sourceIds": [
-        "source-megaprojects-004"
+        "source-megaprojects-004",
+        "source-megaprojects-004-reading-1",
+        "source-megaprojects-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-procurement",

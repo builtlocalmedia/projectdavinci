@@ -3,7 +3,7 @@
   "title": "World War II",
   "description": "Expansionist regimes launched interconnected wars across Europe and Asia. Industrial mobilization sustained enormous campaigns.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 20,
+  "wordCount": 3967,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "World War II",
       "markdown": "courses/world-war-ii/lessons/001.md",
       "sourceIds": [
-        "source-world-war-ii-001"
+        "source-world-war-ii-001",
+        "source-world-war-ii-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-war-ii",
@@ -45,7 +46,8 @@
       "title": "World War I",
       "markdown": "courses/world-war-ii/lessons/002.md",
       "sourceIds": [
-        "source-world-war-ii-002"
+        "source-world-war-ii-002",
+        "source-world-war-ii-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-war-i",
@@ -59,7 +61,8 @@
       "title": "Defense industrial base",
       "markdown": "courses/world-war-ii/lessons/003.md",
       "sourceIds": [
-        "source-world-war-ii-003"
+        "source-world-war-ii-003",
+        "source-world-war-ii-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-industrial-base",
@@ -73,7 +76,8 @@
       "title": "Cold War",
       "markdown": "courses/world-war-ii/lessons/004.md",
       "sourceIds": [
-        "source-world-war-ii-004"
+        "source-world-war-ii-004",
+        "source-world-war-ii-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cold-war",

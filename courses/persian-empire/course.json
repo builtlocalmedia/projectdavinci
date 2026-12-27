@@ -3,7 +3,7 @@
   "title": "Persian Empire",
   "description": "Achaemenid rulers governed through regional officials, tribute and communications across diverse communities.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 241,
+  "estimatedMinutes": 21,
+  "wordCount": 4031,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Persian Empire",
       "markdown": "courses/persian-empire/lessons/001.md",
       "sourceIds": [
-        "source-persian-empire-001"
+        "source-persian-empire-001",
+        "source-persian-empire-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-persian-empire",
@@ -45,7 +46,8 @@
       "title": "Assyrian Empire",
       "markdown": "courses/persian-empire/lessons/002.md",
       "sourceIds": [
-        "source-persian-empire-002"
+        "source-persian-empire-002",
+        "source-persian-empire-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-assyrian-empire",
@@ -59,7 +61,8 @@
       "title": "Alexander the Great",
       "markdown": "courses/persian-empire/lessons/003.md",
       "sourceIds": [
-        "source-persian-empire-003"
+        "source-persian-empire-003",
+        "source-persian-empire-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-alexander-the-great",
@@ -73,7 +76,9 @@
       "title": "Geography of power",
       "markdown": "courses/persian-empire/lessons/004.md",
       "sourceIds": [
-        "source-persian-empire-004"
+        "source-persian-empire-004",
+        "source-persian-empire-004-reading-1",
+        "source-persian-empire-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-geography-of-power-short",

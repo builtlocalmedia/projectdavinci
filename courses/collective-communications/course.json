@@ -3,7 +3,7 @@
   "title": "Collective communications",
   "description": "All-reduce combines contributions and returns the combined result to every rank.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 304,
+  "estimatedMinutes": 23,
+  "wordCount": 4478,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Collective communications",
       "markdown": "courses/collective-communications/lessons/001.md",
       "sourceIds": [
-        "source-collective-communications-001"
+        "source-collective-communications-001",
+        "source-collective-communications-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-collective-communications",
@@ -45,7 +46,9 @@
       "title": "Distributed computing",
       "markdown": "courses/collective-communications/lessons/002.md",
       "sourceIds": [
-        "source-collective-communications-002"
+        "source-collective-communications-002",
+        "source-collective-communications-002-reading-1",
+        "source-collective-communications-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-computing",
@@ -59,7 +62,8 @@
       "title": "Distributed model training",
       "markdown": "courses/collective-communications/lessons/003.md",
       "sourceIds": [
-        "source-collective-communications-003"
+        "source-collective-communications-003",
+        "source-collective-communications-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-model-training",
@@ -73,7 +77,9 @@
       "title": "AI networking",
       "markdown": "courses/collective-communications/lessons/004.md",
       "sourceIds": [
-        "source-collective-communications-004"
+        "source-collective-communications-004",
+        "source-collective-communications-004-reading-1",
+        "source-collective-communications-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-networking",
@@ -88,7 +94,9 @@
     "course-mixture-of-experts",
     "course-distributed-model-training"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-114.png"
+  ],
   "sources": "courses/collective-communications/sources.json",
   "quizzes": "courses/collective-communications/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

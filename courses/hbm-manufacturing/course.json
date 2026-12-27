@@ -3,7 +3,7 @@
   "title": "HBM manufacturing",
   "description": "HBM stacks tested memory dies with vertical connections.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 245,
+  "estimatedMinutes": 21,
+  "wordCount": 4161,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "HBM manufacturing",
       "markdown": "courses/hbm-manufacturing/lessons/001.md",
       "sourceIds": [
-        "source-hbm-manufacturing-001"
+        "source-hbm-manufacturing-001",
+        "source-hbm-manufacturing-001-reading-1",
+        "source-hbm-manufacturing-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hbm-manufacturing",
@@ -45,7 +47,8 @@
       "title": "Advanced packaging",
       "markdown": "courses/hbm-manufacturing/lessons/002.md",
       "sourceIds": [
-        "source-hbm-manufacturing-002"
+        "source-hbm-manufacturing-002",
+        "source-hbm-manufacturing-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-advanced-packaging",
@@ -59,7 +62,8 @@
       "title": "High bandwidth memory",
       "markdown": "courses/hbm-manufacturing/lessons/003.md",
       "sourceIds": [
-        "source-hbm-manufacturing-003"
+        "source-hbm-manufacturing-003",
+        "source-hbm-manufacturing-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-bandwidth-memory",
@@ -73,7 +77,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/hbm-manufacturing/lessons/004.md",
       "sourceIds": [
-        "source-hbm-manufacturing-004"
+        "source-hbm-manufacturing-004",
+        "source-hbm-manufacturing-004-reading-1",
+        "source-hbm-manufacturing-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -88,7 +94,9 @@
     "course-asml-euv",
     "course-high-bandwidth-memory"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-138.png"
+  ],
   "sources": "courses/hbm-manufacturing/sources.json",
   "quizzes": "courses/hbm-manufacturing/quizzes.json",
   "guideId": "discipline-semiconductors"

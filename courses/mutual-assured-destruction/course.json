@@ -3,7 +3,7 @@
   "title": "Mutual assured destruction",
   "description": "Mutual vulnerability can discourage a first strike when both sides retain devastating retaliation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 242,
+  "estimatedMinutes": 20,
+  "wordCount": 3944,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Mutual assured destruction",
       "markdown": "courses/mutual-assured-destruction/lessons/001.md",
       "sourceIds": [
-        "source-mutual-assured-destruction-001"
+        "source-mutual-assured-destruction-001",
+        "source-mutual-assured-destruction-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-mutual-assured-destruction",
@@ -45,7 +46,8 @@
       "title": "Nuclear deterrence",
       "markdown": "courses/mutual-assured-destruction/lessons/002.md",
       "sourceIds": [
-        "source-mutual-assured-destruction-002"
+        "source-mutual-assured-destruction-002",
+        "source-mutual-assured-destruction-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-deterrence",
@@ -59,7 +61,8 @@
       "title": "Cold War",
       "markdown": "courses/mutual-assured-destruction/lessons/003.md",
       "sourceIds": [
-        "source-mutual-assured-destruction-003"
+        "source-mutual-assured-destruction-003",
+        "source-mutual-assured-destruction-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cold-war",
@@ -73,7 +76,8 @@
       "title": "Game theory",
       "markdown": "courses/mutual-assured-destruction/lessons/004.md",
       "sourceIds": [
-        "source-mutual-assured-destruction-004"
+        "source-mutual-assured-destruction-004",
+        "source-mutual-assured-destruction-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-game-theory",

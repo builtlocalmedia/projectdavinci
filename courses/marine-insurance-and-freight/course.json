@@ -3,7 +3,7 @@
   "title": "Marine insurance and freight",
   "description": "Freight pays for movement. Insurance transfers defined losses, sometimes with separate war coverage.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 22,
+  "wordCount": 4233,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/marine-insurance-and-freight/lessons/001.md",
       "sourceIds": [
-        "source-marine-insurance-and-freight-001"
+        "source-marine-insurance-and-freight-001",
+        "source-marine-insurance-and-freight-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -45,7 +46,8 @@
       "title": "Flags of convenience",
       "markdown": "courses/marine-insurance-and-freight/lessons/002.md",
       "sourceIds": [
-        "source-marine-insurance-and-freight-002"
+        "source-marine-insurance-and-freight-002",
+        "source-marine-insurance-and-freight-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-flags-of-convenience",
@@ -59,7 +61,8 @@
       "title": "Bab el Mandeb",
       "markdown": "courses/marine-insurance-and-freight/lessons/003.md",
       "sourceIds": [
-        "source-marine-insurance-and-freight-003"
+        "source-marine-insurance-and-freight-003",
+        "source-marine-insurance-and-freight-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bab-el-mandeb",
@@ -73,7 +76,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/marine-insurance-and-freight/lessons/004.md",
       "sourceIds": [
-        "source-marine-insurance-and-freight-004"
+        "source-marine-insurance-and-freight-004",
+        "source-marine-insurance-and-freight-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -88,7 +92,9 @@
     "course-strategic-petroleum-reserves",
     "course-liquefied-natural-gas"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-25.png"
+  ],
   "sources": "courses/marine-insurance-and-freight/sources.json",
   "quizzes": "courses/marine-insurance-and-freight/quizzes.json",
   "guideId": "discipline-trade-logistics"

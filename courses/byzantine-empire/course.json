@@ -3,7 +3,7 @@
   "title": "Byzantine Empire",
   "description": "Constantinople anchored the eastern Roman state across centuries of changing frontiers.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 21,
+  "wordCount": 4117,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Byzantine Empire",
       "markdown": "courses/byzantine-empire/lessons/001.md",
       "sourceIds": [
-        "source-byzantine-empire-001"
+        "source-byzantine-empire-001",
+        "source-byzantine-empire-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-byzantine-empire",
@@ -45,7 +46,8 @@
       "title": "Roman Republic and Empire",
       "markdown": "courses/byzantine-empire/lessons/002.md",
       "sourceIds": [
-        "source-byzantine-empire-002"
+        "source-byzantine-empire-002",
+        "source-byzantine-empire-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-roman-republic-and-empire",
@@ -59,7 +61,8 @@
       "title": "Ottoman Empire",
       "markdown": "courses/byzantine-empire/lessons/003.md",
       "sourceIds": [
-        "source-byzantine-empire-003"
+        "source-byzantine-empire-003",
+        "source-byzantine-empire-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ottoman-empire",
@@ -73,7 +76,9 @@
       "title": "Turkish Straits",
       "markdown": "courses/byzantine-empire/lessons/004.md",
       "sourceIds": [
-        "source-byzantine-empire-004"
+        "source-byzantine-empire-004",
+        "source-byzantine-empire-004-reading-1",
+        "source-byzantine-empire-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-turkish-straits",
@@ -88,7 +93,9 @@
     "course-mongol-empire",
     "course-ottoman-empire"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-24.png"
+  ],
   "sources": "courses/byzantine-empire/sources.json",
   "quizzes": "courses/byzantine-empire/quizzes.json",
   "guideId": "discipline-world-history"

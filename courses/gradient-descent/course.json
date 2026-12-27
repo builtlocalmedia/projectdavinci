@@ -3,7 +3,7 @@
   "title": "Gradient descent",
   "description": "A gradient points toward steepest local increase of loss in Euclidean coordinates.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 276,
+  "estimatedMinutes": 20,
+  "wordCount": 3957,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Gradient descent",
       "markdown": "courses/gradient-descent/lessons/001.md",
       "sourceIds": [
-        "source-gradient-descent-001"
+        "source-gradient-descent-001",
+        "source-gradient-descent-001-reading-1",
+        "source-gradient-descent-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gradient-descent",
@@ -45,7 +47,8 @@
       "title": "Weights and biases",
       "markdown": "courses/gradient-descent/lessons/002.md",
       "sourceIds": [
-        "source-gradient-descent-002"
+        "source-gradient-descent-002",
+        "source-gradient-descent-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-weights-and-biases",
@@ -59,7 +62,8 @@
       "title": "Backpropagation",
       "markdown": "courses/gradient-descent/lessons/003.md",
       "sourceIds": [
-        "source-gradient-descent-003"
+        "source-gradient-descent-003",
+        "source-gradient-descent-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-backpropagation",
@@ -73,7 +77,8 @@
       "title": "Machine learning",
       "markdown": "courses/gradient-descent/lessons/004.md",
       "sourceIds": [
-        "source-gradient-descent-004"
+        "source-gradient-descent-004",
+        "source-gradient-descent-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-machine-learning",

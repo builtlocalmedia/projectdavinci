@@ -3,7 +3,7 @@
   "title": "Supply chain resilience",
   "description": "Two suppliers may share one subcomponent plant.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 237,
+  "estimatedMinutes": 21,
+  "wordCount": 4019,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/supply-chain-resilience/lessons/001.md",
       "sourceIds": [
-        "source-supply-chain-resilience-001"
+        "source-supply-chain-resilience-001",
+        "source-supply-chain-resilience-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -45,7 +46,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/supply-chain-resilience/lessons/002.md",
       "sourceIds": [
-        "source-supply-chain-resilience-002"
+        "source-supply-chain-resilience-002",
+        "source-supply-chain-resilience-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -59,7 +61,8 @@
       "title": "Nearshoring and reshoring",
       "markdown": "courses/supply-chain-resilience/lessons/003.md",
       "sourceIds": [
-        "source-supply-chain-resilience-003"
+        "source-supply-chain-resilience-003",
+        "source-supply-chain-resilience-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nearshoring-and-reshoring",
@@ -73,7 +76,8 @@
       "title": "Path dependence",
       "markdown": "courses/supply-chain-resilience/lessons/004.md",
       "sourceIds": [
-        "source-supply-chain-resilience-004"
+        "source-supply-chain-resilience-004",
+        "source-supply-chain-resilience-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",

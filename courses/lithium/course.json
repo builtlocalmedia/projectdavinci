@@ -3,7 +3,7 @@
   "title": "Lithium",
   "description": "Brines and hard rock feed conversion plants that produce battery chemicals.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 237,
+  "estimatedMinutes": 21,
+  "wordCount": 4118,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Lithium",
       "markdown": "courses/lithium/lessons/001.md",
       "sourceIds": [
-        "source-lithium-001"
+        "source-lithium-001",
+        "source-lithium-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lithium",
@@ -45,7 +46,8 @@
       "title": "Battery storage",
       "markdown": "courses/lithium/lessons/002.md",
       "sourceIds": [
-        "source-lithium-002"
+        "source-lithium-002",
+        "source-lithium-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -59,7 +61,8 @@
       "title": "Graphite",
       "markdown": "courses/lithium/lessons/003.md",
       "sourceIds": [
-        "source-lithium-003"
+        "source-lithium-003",
+        "source-lithium-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-graphite",
@@ -73,7 +76,8 @@
       "title": "Resource curse",
       "markdown": "courses/lithium/lessons/004.md",
       "sourceIds": [
-        "source-lithium-004"
+        "source-lithium-004",
+        "source-lithium-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-resource-curse",
@@ -88,7 +92,9 @@
     "course-nickel",
     "course-rare-earths"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-47.png"
+  ],
   "sources": "courses/lithium/sources.json",
   "quizzes": "courses/lithium/quizzes.json",
   "guideId": "discipline-critical-materials"

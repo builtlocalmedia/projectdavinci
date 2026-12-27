@@ -3,7 +3,7 @@
   "title": "High voltage transmission",
   "description": "Resistive losses scale with current squared.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 20,
+  "wordCount": 3817,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "High voltage transmission",
       "markdown": "courses/high-voltage-transmission/lessons/001.md",
       "sourceIds": [
-        "source-high-voltage-transmission-001"
+        "source-high-voltage-transmission-001",
+        "source-high-voltage-transmission-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -45,7 +46,9 @@
       "title": "Electricity basics",
       "markdown": "courses/high-voltage-transmission/lessons/002.md",
       "sourceIds": [
-        "source-high-voltage-transmission-002"
+        "source-high-voltage-transmission-002",
+        "source-high-voltage-transmission-002-reading-1",
+        "source-high-voltage-transmission-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electricity-basics",
@@ -59,7 +62,8 @@
       "title": "Transformers and substations",
       "markdown": "courses/high-voltage-transmission/lessons/003.md",
       "sourceIds": [
-        "source-high-voltage-transmission-003"
+        "source-high-voltage-transmission-003",
+        "source-high-voltage-transmission-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -73,7 +77,8 @@
       "title": "Copper",
       "markdown": "courses/high-voltage-transmission/lessons/004.md",
       "sourceIds": [
-        "source-high-voltage-transmission-004"
+        "source-high-voltage-transmission-004",
+        "source-high-voltage-transmission-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-copper",
@@ -88,7 +93,9 @@
     "course-generators",
     "course-power-markets"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-70.png"
+  ],
   "sources": "courses/high-voltage-transmission/sources.json",
   "quizzes": "courses/high-voltage-transmission/quizzes.json",
   "guideId": "discipline-power-grids"

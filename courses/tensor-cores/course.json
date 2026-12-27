@@ -3,7 +3,7 @@
   "title": "Tensor cores",
   "description": "Tensor cores accelerate supported matrix operations at selected precisions.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 261,
+  "estimatedMinutes": 23,
+  "wordCount": 4413,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,10 @@
       "title": "Tensor cores",
       "markdown": "courses/tensor-cores/lessons/001.md",
       "sourceIds": [
-        "source-tensor-cores-001"
+        "source-tensor-cores-001",
+        "source-tensor-cores-001-reading-1",
+        "source-tensor-cores-001-reading-2",
+        "source-tensor-cores-001-reading-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tensor-cores",
@@ -45,7 +48,8 @@
       "title": "GPU architecture",
       "markdown": "courses/tensor-cores/lessons/002.md",
       "sourceIds": [
-        "source-tensor-cores-002"
+        "source-tensor-cores-002",
+        "source-tensor-cores-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gpu-architecture",
@@ -59,7 +63,9 @@
       "title": "Inference optimization",
       "markdown": "courses/tensor-cores/lessons/003.md",
       "sourceIds": [
-        "source-tensor-cores-003"
+        "source-tensor-cores-003",
+        "source-tensor-cores-003-reading-1",
+        "source-tensor-cores-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-optimization",
@@ -73,7 +79,8 @@
       "title": "High bandwidth memory",
       "markdown": "courses/tensor-cores/lessons/004.md",
       "sourceIds": [
-        "source-tensor-cores-004"
+        "source-tensor-cores-004",
+        "source-tensor-cores-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-bandwidth-memory",

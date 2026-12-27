@@ -3,7 +3,7 @@
   "title": "South America",
   "description": "The Andes divide Pacific ports from much of the continent’s Atlantic drainage.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 249,
+  "estimatedMinutes": 21,
+  "wordCount": 4141,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "South America",
       "markdown": "courses/south-america/lessons/001.md",
       "sourceIds": [
-        "source-south-america-001"
+        "source-south-america-001",
+        "source-south-america-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-south-america",
@@ -45,7 +46,8 @@
       "title": "Ports",
       "markdown": "courses/south-america/lessons/002.md",
       "sourceIds": [
-        "source-south-america-002"
+        "source-south-america-002",
+        "source-south-america-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -59,7 +61,9 @@
       "title": "Grain exporters",
       "markdown": "courses/south-america/lessons/003.md",
       "sourceIds": [
-        "source-south-america-003"
+        "source-south-america-003",
+        "source-south-america-003-reading-1",
+        "source-south-america-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-exporters",
@@ -73,7 +77,8 @@
       "title": "Resource curse",
       "markdown": "courses/south-america/lessons/004.md",
       "sourceIds": [
-        "source-south-america-004"
+        "source-south-america-004",
+        "source-south-america-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-resource-curse",
@@ -88,7 +93,10 @@
     "course-middle-east",
     "course-india"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-7.png",
+    "shared-assets/pdv-271.png"
+  ],
   "sources": "courses/south-america/sources.json",
   "quizzes": "courses/south-america/quizzes.json",
   "guideId": "discipline-geopolitics"

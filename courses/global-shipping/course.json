@@ -3,7 +3,7 @@
   "title": "Global shipping",
   "description": "Shipping lines sell scheduled slots, while bulk operators often charter whole vessels for specific cargoes.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 244,
+  "estimatedMinutes": 22,
+  "wordCount": 4236,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Global shipping",
       "markdown": "courses/global-shipping/lessons/001.md",
       "sourceIds": [
-        "source-global-shipping-001"
+        "source-global-shipping-001",
+        "source-global-shipping-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-shipping",
@@ -45,7 +46,8 @@
       "title": "Containerization",
       "markdown": "courses/global-shipping/lessons/002.md",
       "sourceIds": [
-        "source-global-shipping-002"
+        "source-global-shipping-002",
+        "source-global-shipping-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-containerization",
@@ -59,7 +61,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/global-shipping/lessons/003.md",
       "sourceIds": [
-        "source-global-shipping-003"
+        "source-global-shipping-003",
+        "source-global-shipping-003-reading-1",
+        "source-global-shipping-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -73,7 +77,9 @@
       "title": "Sea power",
       "markdown": "courses/global-shipping/lessons/004.md",
       "sourceIds": [
-        "source-global-shipping-004"
+        "source-global-shipping-004",
+        "source-global-shipping-004-reading-1",
+        "source-global-shipping-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",

@@ -3,7 +3,7 @@
   "title": "Socrates Plato Aristotle",
   "description": "Socrates probed definitions, Plato explored ideal forms and Aristotle systematized inquiry into causes.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 251,
+  "estimatedMinutes": 21,
+  "wordCount": 4068,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Socrates Plato Aristotle",
       "markdown": "courses/socrates-plato-aristotle/lessons/001.md",
       "sourceIds": [
-        "source-socrates-plato-aristotle-001"
+        "source-socrates-plato-aristotle-001",
+        "source-socrates-plato-aristotle-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-socrates-plato-aristotle",
@@ -45,7 +46,8 @@
       "title": "Western philosophy origins",
       "markdown": "courses/socrates-plato-aristotle/lessons/002.md",
       "sourceIds": [
-        "source-socrates-plato-aristotle-002"
+        "source-socrates-plato-aristotle-002",
+        "source-socrates-plato-aristotle-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-western-philosophy-origins",
@@ -59,7 +61,8 @@
       "title": "Logic",
       "markdown": "courses/socrates-plato-aristotle/lessons/003.md",
       "sourceIds": [
-        "source-socrates-plato-aristotle-003"
+        "source-socrates-plato-aristotle-003",
+        "source-socrates-plato-aristotle-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-logic",
@@ -73,7 +76,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/socrates-plato-aristotle/lessons/004.md",
       "sourceIds": [
-        "source-socrates-plato-aristotle-004"
+        "source-socrates-plato-aristotle-004",
+        "source-socrates-plato-aristotle-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",

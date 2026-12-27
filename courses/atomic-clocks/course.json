@@ -3,7 +3,7 @@
   "title": "Atomic clocks",
   "description": "Atomic transitions provide frequency references. Timing networks distribute that reference to remote clocks.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4056,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Atomic clocks",
       "markdown": "courses/atomic-clocks/lessons/001.md",
       "sourceIds": [
-        "source-atomic-clocks-001"
+        "source-atomic-clocks-001",
+        "source-atomic-clocks-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -45,7 +46,8 @@
       "title": "GPS alternatives",
       "markdown": "courses/atomic-clocks/lessons/002.md",
       "sourceIds": [
-        "source-atomic-clocks-002"
+        "source-atomic-clocks-002",
+        "source-atomic-clocks-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gps-alternatives",
@@ -59,7 +61,8 @@
       "title": "Nature of time",
       "markdown": "courses/atomic-clocks/lessons/003.md",
       "sourceIds": [
-        "source-atomic-clocks-003"
+        "source-atomic-clocks-003",
+        "source-atomic-clocks-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nature-of-time",
@@ -73,7 +76,9 @@
       "title": "Financial network infrastructure",
       "markdown": "courses/atomic-clocks/lessons/004.md",
       "sourceIds": [
-        "source-atomic-clocks-004"
+        "source-atomic-clocks-004",
+        "source-atomic-clocks-004-reading-1",
+        "source-atomic-clocks-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-financial-network-infrastructure",

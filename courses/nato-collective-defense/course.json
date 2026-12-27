@@ -3,7 +3,7 @@
   "title": "NATO collective defense",
   "description": "Article 5 treats an armed attack on one ally as an attack on all. Each chooses actions it deems necessary.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 235,
+  "estimatedMinutes": 22,
+  "wordCount": 4201,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "NATO collective defense",
       "markdown": "courses/nato-collective-defense/lessons/001.md",
       "sourceIds": [
-        "source-nato-collective-defense-001"
+        "source-nato-collective-defense-001",
+        "source-nato-collective-defense-001-reading-1",
+        "source-nato-collective-defense-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nato-collective-defense",
@@ -45,7 +47,9 @@
       "title": "Military alliances",
       "markdown": "courses/nato-collective-defense/lessons/002.md",
       "sourceIds": [
-        "source-nato-collective-defense-002"
+        "source-nato-collective-defense-002",
+        "source-nato-collective-defense-002-reading-1",
+        "source-nato-collective-defense-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-alliances",
@@ -59,7 +63,9 @@
       "title": "US overseas bases",
       "markdown": "courses/nato-collective-defense/lessons/003.md",
       "sourceIds": [
-        "source-nato-collective-defense-003"
+        "source-nato-collective-defense-003",
+        "source-nato-collective-defense-003-reading-1",
+        "source-nato-collective-defense-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-overseas-bases",
@@ -73,7 +79,8 @@
       "title": "Security dilemma",
       "markdown": "courses/nato-collective-defense/lessons/004.md",
       "sourceIds": [
-        "source-nato-collective-defense-004"
+        "source-nato-collective-defense-004",
+        "source-nato-collective-defense-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-security-dilemma",

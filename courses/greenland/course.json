@@ -3,7 +3,7 @@
   "title": "Greenland",
   "description": "Greenland’s location matters for North Atlantic access and polar observation. Mineral extraction also requires power, ports and local consent.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 229,
+  "estimatedMinutes": 20,
+  "wordCount": 3873,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Greenland",
       "markdown": "courses/greenland/lessons/001.md",
       "sourceIds": [
-        "source-greenland-001"
+        "source-greenland-001",
+        "source-greenland-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-greenland",
@@ -45,7 +46,8 @@
       "title": "Arctic",
       "markdown": "courses/greenland/lessons/002.md",
       "sourceIds": [
-        "source-greenland-002"
+        "source-greenland-002",
+        "source-greenland-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-arctic",
@@ -59,7 +61,8 @@
       "title": "Rare earths",
       "markdown": "courses/greenland/lessons/003.md",
       "sourceIds": [
-        "source-greenland-003"
+        "source-greenland-003",
+        "source-greenland-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-rare-earths",
@@ -73,7 +76,9 @@
       "title": "US overseas bases",
       "markdown": "courses/greenland/lessons/004.md",
       "sourceIds": [
-        "source-greenland-004"
+        "source-greenland-004",
+        "source-greenland-004-reading-1",
+        "source-greenland-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-overseas-bases",
@@ -88,7 +93,9 @@
     "course-united-states",
     "course-china"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-14.png"
+  ],
   "sources": "courses/greenland/sources.json",
   "quizzes": "courses/greenland/quizzes.json",
   "guideId": "discipline-geopolitics"

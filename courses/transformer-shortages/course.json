@@ -3,7 +3,7 @@
   "title": "Transformer shortages",
   "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 249,
+  "estimatedMinutes": 20,
+  "wordCount": 3929,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Transformer shortages",
       "markdown": "courses/transformer-shortages/lessons/001.md",
       "sourceIds": [
-        "source-transformer-shortages-001"
+        "source-transformer-shortages-001",
+        "source-transformer-shortages-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformer-shortages",
@@ -45,7 +46,8 @@
       "title": "Transformers and substations",
       "markdown": "courses/transformer-shortages/lessons/002.md",
       "sourceIds": [
-        "source-transformer-shortages-002"
+        "source-transformer-shortages-002",
+        "source-transformer-shortages-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -59,7 +61,8 @@
       "title": "Copper",
       "markdown": "courses/transformer-shortages/lessons/003.md",
       "sourceIds": [
-        "source-transformer-shortages-003"
+        "source-transformer-shortages-003",
+        "source-transformer-shortages-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-copper",
@@ -73,7 +76,8 @@
       "title": "AI electricity demand",
       "markdown": "courses/transformer-shortages/lessons/004.md",
       "sourceIds": [
-        "source-transformer-shortages-004"
+        "source-transformer-shortages-004",
+        "source-transformer-shortages-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",

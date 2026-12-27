@@ -3,7 +3,7 @@
   "title": "Enlightenment",
   "description": "Enlightenment thinkers debated authority, reason, religious tolerance and political legitimacy.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 237,
+  "estimatedMinutes": 21,
+  "wordCount": 4054,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Enlightenment",
       "markdown": "courses/enlightenment/lessons/001.md",
       "sourceIds": [
-        "source-enlightenment-001"
+        "source-enlightenment-001",
+        "source-enlightenment-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-enlightenment",
@@ -45,7 +46,8 @@
       "title": "Classical liberalism",
       "markdown": "courses/enlightenment/lessons/002.md",
       "sourceIds": [
-        "source-enlightenment-002"
+        "source-enlightenment-002",
+        "source-enlightenment-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-liberalism",
@@ -59,7 +61,8 @@
       "title": "American Revolution",
       "markdown": "courses/enlightenment/lessons/003.md",
       "sourceIds": [
-        "source-enlightenment-003"
+        "source-enlightenment-003",
+        "source-enlightenment-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-american-revolution",
@@ -73,7 +76,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/enlightenment/lessons/004.md",
       "sourceIds": [
-        "source-enlightenment-004"
+        "source-enlightenment-004",
+        "source-enlightenment-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",

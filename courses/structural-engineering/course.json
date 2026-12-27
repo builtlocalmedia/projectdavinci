@@ -3,7 +3,7 @@
   "title": "Structural engineering",
   "description": "Loads travel through structural members into foundations.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 245,
+  "estimatedMinutes": 20,
+  "wordCount": 3910,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Structural engineering",
       "markdown": "courses/structural-engineering/lessons/001.md",
       "sourceIds": [
-        "source-structural-engineering-001"
+        "source-structural-engineering-001",
+        "source-structural-engineering-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-structural-engineering",
@@ -45,7 +46,8 @@
       "title": "Classical mechanics",
       "markdown": "courses/structural-engineering/lessons/002.md",
       "sourceIds": [
-        "source-structural-engineering-002"
+        "source-structural-engineering-002",
+        "source-structural-engineering-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-mechanics",
@@ -59,7 +61,8 @@
       "title": "Materials science",
       "markdown": "courses/structural-engineering/lessons/003.md",
       "sourceIds": [
-        "source-structural-engineering-003"
+        "source-structural-engineering-003",
+        "source-structural-engineering-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-materials-science",
@@ -73,7 +76,9 @@
       "title": "Megaprojects",
       "markdown": "courses/structural-engineering/lessons/004.md",
       "sourceIds": [
-        "source-structural-engineering-004"
+        "source-structural-engineering-004",
+        "source-structural-engineering-004-reading-1",
+        "source-structural-engineering-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-megaprojects",

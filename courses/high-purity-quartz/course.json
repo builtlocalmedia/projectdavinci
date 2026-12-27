@@ -3,7 +3,7 @@
   "title": "High purity quartz",
   "description": "Very pure quartz supports crucibles used in silicon crystal growth.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 22,
+  "wordCount": 4261,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "High purity quartz",
       "markdown": "courses/high-purity-quartz/lessons/001.md",
       "sourceIds": [
-        "source-high-purity-quartz-001"
+        "source-high-purity-quartz-001",
+        "source-high-purity-quartz-001-reading-1",
+        "source-high-purity-quartz-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-purity-quartz",
@@ -45,7 +47,8 @@
       "title": "Silicon wafers",
       "markdown": "courses/high-purity-quartz/lessons/002.md",
       "sourceIds": [
-        "source-high-purity-quartz-002"
+        "source-high-purity-quartz-002",
+        "source-high-purity-quartz-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-silicon-wafers",
@@ -59,7 +62,8 @@
       "title": "Chip fabrication",
       "markdown": "courses/high-purity-quartz/lessons/003.md",
       "sourceIds": [
-        "source-high-purity-quartz-003"
+        "source-high-purity-quartz-003",
+        "source-high-purity-quartz-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -73,7 +77,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/high-purity-quartz/lessons/004.md",
       "sourceIds": [
-        "source-high-purity-quartz-004"
+        "source-high-purity-quartz-004",
+        "source-high-purity-quartz-004-reading-1",
+        "source-high-purity-quartz-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -88,7 +94,10 @@
     "course-lithium",
     "course-cobalt"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-133.png",
+    "shared-assets/pdv-138.png"
+  ],
   "sources": "courses/high-purity-quartz/sources.json",
   "quizzes": "courses/high-purity-quartz/quizzes.json",
   "guideId": "discipline-critical-materials"

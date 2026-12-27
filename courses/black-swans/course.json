@@ -3,7 +3,7 @@
   "title": "Black swans",
   "description": "Rare, consequential surprises often acquire convincing explanations after the fact.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 20,
+  "wordCount": 3931,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Black swans",
       "markdown": "courses/black-swans/lessons/001.md",
       "sourceIds": [
-        "source-black-swans-001"
+        "source-black-swans-001",
+        "source-black-swans-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-swans",
@@ -45,7 +46,8 @@
       "title": "Butterfly effect",
       "markdown": "courses/black-swans/lessons/002.md",
       "sourceIds": [
-        "source-black-swans-002"
+        "source-black-swans-002",
+        "source-black-swans-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-butterfly-effect",
@@ -59,7 +61,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/black-swans/lessons/003.md",
       "sourceIds": [
-        "source-black-swans-003"
+        "source-black-swans-003",
+        "source-black-swans-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -73,7 +76,8 @@
       "title": "Banking crises",
       "markdown": "courses/black-swans/lessons/004.md",
       "sourceIds": [
-        "source-black-swans-004"
+        "source-black-swans-004",
+        "source-black-swans-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",

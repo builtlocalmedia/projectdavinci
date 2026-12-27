@@ -3,7 +3,7 @@
   "title": "Coal and industry",
   "description": "Coking coal supplies carbon and structural support in conventional blast furnaces.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 261,
+  "estimatedMinutes": 20,
+  "wordCount": 3996,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Coal and industry",
       "markdown": "courses/coal-and-industry/lessons/001.md",
       "sourceIds": [
-        "source-coal-and-industry-001"
+        "source-coal-and-industry-001",
+        "source-coal-and-industry-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-coal-and-industry",
@@ -45,7 +46,8 @@
       "title": "Industrial Revolution",
       "markdown": "courses/coal-and-industry/lessons/002.md",
       "sourceIds": [
-        "source-coal-and-industry-002"
+        "source-coal-and-industry-002",
+        "source-coal-and-industry-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-industrial-revolution",
@@ -59,7 +61,8 @@
       "title": "Thermodynamics",
       "markdown": "courses/coal-and-industry/lessons/003.md",
       "sourceIds": [
-        "source-coal-and-industry-003"
+        "source-coal-and-industry-003",
+        "source-coal-and-industry-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -73,7 +76,8 @@
       "title": "Inflation and deflation",
       "markdown": "courses/coal-and-industry/lessons/004.md",
       "sourceIds": [
-        "source-coal-and-industry-004"
+        "source-coal-and-industry-004",
+        "source-coal-and-industry-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",

@@ -3,7 +3,7 @@
   "title": "Sovereign AI",
   "description": "Sovereign AI can mean domestic compute, control over data or local model capability.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 248,
+  "estimatedMinutes": 22,
+  "wordCount": 4262,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Sovereign AI",
       "markdown": "courses/sovereign-ai/lessons/001.md",
       "sourceIds": [
-        "source-sovereign-ai-001"
+        "source-sovereign-ai-001",
+        "source-sovereign-ai-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-ai",
@@ -45,7 +46,8 @@
       "title": "Open weights vs proprietary AI",
       "markdown": "courses/sovereign-ai/lessons/002.md",
       "sourceIds": [
-        "source-sovereign-ai-002"
+        "source-sovereign-ai-002",
+        "source-sovereign-ai-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-open-weights-vs-proprietary-ai",
@@ -59,7 +61,8 @@
       "title": "Data sovereignty",
       "markdown": "courses/sovereign-ai/lessons/003.md",
       "sourceIds": [
-        "source-sovereign-ai-003"
+        "source-sovereign-ai-003",
+        "source-sovereign-ai-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-sovereignty",
@@ -73,7 +76,9 @@
       "title": "Chip export controls",
       "markdown": "courses/sovereign-ai/lessons/004.md",
       "sourceIds": [
-        "source-sovereign-ai-004"
+        "source-sovereign-ai-004",
+        "source-sovereign-ai-004-reading-1",
+        "source-sovereign-ai-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-export-controls",

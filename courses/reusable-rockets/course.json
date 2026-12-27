@@ -3,7 +3,7 @@
   "title": "Reusable rockets",
   "description": "Recovering a booster trades payload and recovery expenses against manufacturing savings.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 232,
+  "estimatedMinutes": 21,
+  "wordCount": 4063,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Reusable rockets",
       "markdown": "courses/reusable-rockets/lessons/001.md",
       "sourceIds": [
-        "source-reusable-rockets-001"
+        "source-reusable-rockets-001",
+        "source-reusable-rockets-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reusable-rockets",
@@ -45,7 +46,8 @@
       "title": "Rocket propulsion",
       "markdown": "courses/reusable-rockets/lessons/002.md",
       "sourceIds": [
-        "source-reusable-rockets-002"
+        "source-reusable-rockets-002",
+        "source-reusable-rockets-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-rocket-propulsion",
@@ -59,7 +61,8 @@
       "title": "Launch economics",
       "markdown": "courses/reusable-rockets/lessons/003.md",
       "sourceIds": [
-        "source-reusable-rockets-003"
+        "source-reusable-rockets-003",
+        "source-reusable-rockets-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-launch-economics",
@@ -73,7 +76,8 @@
       "title": "SpaceX commercial spaceflight",
       "markdown": "courses/reusable-rockets/lessons/004.md",
       "sourceIds": [
-        "source-reusable-rockets-004"
+        "source-reusable-rockets-004",
+        "source-reusable-rockets-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-spacex-commercial-spaceflight",

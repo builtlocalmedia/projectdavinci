@@ -3,7 +3,7 @@
   "title": "Aquifer depletion",
   "description": "Groundwater reserves fall when withdrawals exceed recharge over time.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4049,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Aquifer depletion",
       "markdown": "courses/aquifer-depletion/lessons/001.md",
       "sourceIds": [
-        "source-aquifer-depletion-001"
+        "source-aquifer-depletion-001",
+        "source-aquifer-depletion-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-aquifer-depletion",
@@ -45,7 +46,8 @@
       "title": "Water scarcity",
       "markdown": "courses/aquifer-depletion/lessons/002.md",
       "sourceIds": [
-        "source-aquifer-depletion-002"
+        "source-aquifer-depletion-002",
+        "source-aquifer-depletion-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -59,7 +61,8 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/aquifer-depletion/lessons/003.md",
       "sourceIds": [
-        "source-aquifer-depletion-003"
+        "source-aquifer-depletion-003",
+        "source-aquifer-depletion-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",
@@ -73,7 +76,8 @@
       "title": "Agricultural automation",
       "markdown": "courses/aquifer-depletion/lessons/004.md",
       "sourceIds": [
-        "source-aquifer-depletion-004"
+        "source-aquifer-depletion-004",
+        "source-aquifer-depletion-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-agricultural-automation",

@@ -3,7 +3,7 @@
   "title": "Inflation and deflation",
   "description": "Inflation measures change in a broad price index. Disinflation means prices rise more slowly, while deflation means they fall.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 255,
+  "estimatedMinutes": 20,
+  "wordCount": 3944,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Inflation and deflation",
       "markdown": "courses/inflation-and-deflation/lessons/001.md",
       "sourceIds": [
-        "source-inflation-and-deflation-001"
+        "source-inflation-and-deflation-001",
+        "source-inflation-and-deflation-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",
@@ -45,7 +46,8 @@
       "title": "Monetary policy",
       "markdown": "courses/inflation-and-deflation/lessons/002.md",
       "sourceIds": [
-        "source-inflation-and-deflation-002"
+        "source-inflation-and-deflation-002",
+        "source-inflation-and-deflation-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -59,7 +61,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/inflation-and-deflation/lessons/003.md",
       "sourceIds": [
-        "source-inflation-and-deflation-003"
+        "source-inflation-and-deflation-003",
+        "source-inflation-and-deflation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -73,7 +76,8 @@
       "title": "Oil markets",
       "markdown": "courses/inflation-and-deflation/lessons/004.md",
       "sourceIds": [
-        "source-inflation-and-deflation-004"
+        "source-inflation-and-deflation-004",
+        "source-inflation-and-deflation-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",

@@ -3,7 +3,7 @@
   "title": "Rare earths",
   "description": "Closely related elements require difficult separation. Neodymium and praseodymium feed powerful magnets.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 230,
+  "estimatedMinutes": 20,
+  "wordCount": 3960,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Rare earths",
       "markdown": "courses/rare-earths/lessons/001.md",
       "sourceIds": [
-        "source-rare-earths-001"
+        "source-rare-earths-001",
+        "source-rare-earths-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-rare-earths",
@@ -45,7 +46,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/rare-earths/lessons/002.md",
       "sourceIds": [
-        "source-rare-earths-002"
+        "source-rare-earths-002",
+        "source-rare-earths-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -59,7 +61,9 @@
       "title": "Chip export controls",
       "markdown": "courses/rare-earths/lessons/003.md",
       "sourceIds": [
-        "source-rare-earths-003"
+        "source-rare-earths-003",
+        "source-rare-earths-003-reading-1",
+        "source-rare-earths-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-export-controls",
@@ -73,7 +77,8 @@
       "title": "Robotics and automation",
       "markdown": "courses/rare-earths/lessons/004.md",
       "sourceIds": [
-        "source-rare-earths-004"
+        "source-rare-earths-004",
+        "source-rare-earths-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-robotics-and-automation",

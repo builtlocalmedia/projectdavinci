@@ -3,7 +3,7 @@
   "title": "Manufacturing yield",
   "description": "Yield is the fraction of usable dies. Larger dies expose more area to random defects.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 252,
+  "estimatedMinutes": 21,
+  "wordCount": 4132,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/manufacturing-yield/lessons/001.md",
       "sourceIds": [
-        "source-manufacturing-yield-001"
+        "source-manufacturing-yield-001",
+        "source-manufacturing-yield-001-reading-1",
+        "source-manufacturing-yield-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -45,7 +47,8 @@
       "title": "Chip fabrication",
       "markdown": "courses/manufacturing-yield/lessons/002.md",
       "sourceIds": [
-        "source-manufacturing-yield-002"
+        "source-manufacturing-yield-002",
+        "source-manufacturing-yield-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -59,7 +62,8 @@
       "title": "Advanced packaging",
       "markdown": "courses/manufacturing-yield/lessons/003.md",
       "sourceIds": [
-        "source-manufacturing-yield-003"
+        "source-manufacturing-yield-003",
+        "source-manufacturing-yield-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-advanced-packaging",
@@ -73,7 +77,8 @@
       "title": "Economies of scale",
       "markdown": "courses/manufacturing-yield/lessons/004.md",
       "sourceIds": [
-        "source-manufacturing-yield-004"
+        "source-manufacturing-yield-004",
+        "source-manufacturing-yield-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",
@@ -88,7 +93,9 @@
     "course-chiplets",
     "course-hbm-manufacturing"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-138.png"
+  ],
   "sources": "courses/manufacturing-yield/sources.json",
   "quizzes": "courses/manufacturing-yield/quizzes.json",
   "guideId": "discipline-semiconductors"

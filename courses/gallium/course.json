@@ -3,7 +3,7 @@
   "title": "Gallium",
   "description": "Gallium is largely recovered during processing of other ores. Gallium nitride supports high-power electronics.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 233,
+  "estimatedMinutes": 20,
+  "wordCount": 3928,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Gallium",
       "markdown": "courses/gallium/lessons/001.md",
       "sourceIds": [
-        "source-gallium-001"
+        "source-gallium-001",
+        "source-gallium-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gallium",
@@ -45,7 +46,8 @@
       "title": "Semiconductor physics",
       "markdown": "courses/gallium/lessons/002.md",
       "sourceIds": [
-        "source-gallium-002"
+        "source-gallium-002",
+        "source-gallium-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -59,7 +61,9 @@
       "title": "Chipmaking equipment",
       "markdown": "courses/gallium/lessons/003.md",
       "sourceIds": [
-        "source-gallium-003"
+        "source-gallium-003",
+        "source-gallium-003-reading-1",
+        "source-gallium-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chipmaking-equipment",
@@ -73,7 +77,9 @@
       "title": "Chip export controls",
       "markdown": "courses/gallium/lessons/004.md",
       "sourceIds": [
-        "source-gallium-004"
+        "source-gallium-004",
+        "source-gallium-004-reading-1",
+        "source-gallium-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-export-controls",

@@ -3,7 +3,7 @@
   "title": "Extraterrestrial intelligence",
   "description": "Searches constrain signals within particular frequencies, distances and observing times.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 254,
+  "estimatedMinutes": 21,
+  "wordCount": 4029,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Extraterrestrial intelligence",
       "markdown": "courses/extraterrestrial-intelligence/lessons/001.md",
       "sourceIds": [
-        "source-extraterrestrial-intelligence-001"
+        "source-extraterrestrial-intelligence-001",
+        "source-extraterrestrial-intelligence-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-extraterrestrial-intelligence",
@@ -45,7 +46,8 @@
       "title": "Radar",
       "markdown": "courses/extraterrestrial-intelligence/lessons/002.md",
       "sourceIds": [
-        "source-extraterrestrial-intelligence-002"
+        "source-extraterrestrial-intelligence-002",
+        "source-extraterrestrial-intelligence-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-radar",
@@ -59,7 +61,8 @@
       "title": "Epistemology",
       "markdown": "courses/extraterrestrial-intelligence/lessons/003.md",
       "sourceIds": [
-        "source-extraterrestrial-intelligence-003"
+        "source-extraterrestrial-intelligence-003",
+        "source-extraterrestrial-intelligence-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -73,7 +76,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/extraterrestrial-intelligence/lessons/004.md",
       "sourceIds": [
-        "source-extraterrestrial-intelligence-004"
+        "source-extraterrestrial-intelligence-004",
+        "source-extraterrestrial-intelligence-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",

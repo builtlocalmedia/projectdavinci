@@ -3,7 +3,7 @@
   "title": "Space race",
   "description": "Cold War rivalry made spectacular achievements politically valuable.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 232,
+  "estimatedMinutes": 21,
+  "wordCount": 4041,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Space race",
       "markdown": "courses/space-race/lessons/001.md",
       "sourceIds": [
-        "source-space-race-001"
+        "source-space-race-001",
+        "source-space-race-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-race",
@@ -45,7 +46,8 @@
       "title": "Cold War",
       "markdown": "courses/space-race/lessons/002.md",
       "sourceIds": [
-        "source-space-race-002"
+        "source-space-race-002",
+        "source-space-race-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cold-war",
@@ -59,7 +61,8 @@
       "title": "Apollo program",
       "markdown": "courses/space-race/lessons/003.md",
       "sourceIds": [
-        "source-space-race-003"
+        "source-space-race-003",
+        "source-space-race-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-apollo-program",
@@ -73,7 +76,8 @@
       "title": "China space program",
       "markdown": "courses/space-race/lessons/004.md",
       "sourceIds": [
-        "source-space-race-004"
+        "source-space-race-004",
+        "source-space-race-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china-space-program",

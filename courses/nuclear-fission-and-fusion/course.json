@@ -3,7 +3,7 @@
   "title": "Nuclear fission and fusion",
   "description": "Splitting heavy nuclei or combining suitable light nuclei can release binding energy.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 21,
+  "wordCount": 4083,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Nuclear fission and fusion",
       "markdown": "courses/nuclear-fission-and-fusion/lessons/001.md",
       "sourceIds": [
-        "source-nuclear-fission-and-fusion-001"
+        "source-nuclear-fission-and-fusion-001",
+        "source-nuclear-fission-and-fusion-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fission-and-fusion",
@@ -45,7 +46,8 @@
       "title": "Quantum mechanics",
       "markdown": "courses/nuclear-fission-and-fusion/lessons/002.md",
       "sourceIds": [
-        "source-nuclear-fission-and-fusion-002"
+        "source-nuclear-fission-and-fusion-002",
+        "source-nuclear-fission-and-fusion-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -59,7 +61,8 @@
       "title": "Nuclear fuel cycle",
       "markdown": "courses/nuclear-fission-and-fusion/lessons/003.md",
       "sourceIds": [
-        "source-nuclear-fission-and-fusion-003"
+        "source-nuclear-fission-and-fusion-003",
+        "source-nuclear-fission-and-fusion-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fuel-cycle",
@@ -73,7 +76,8 @@
       "title": "Small modular reactors",
       "markdown": "courses/nuclear-fission-and-fusion/lessons/004.md",
       "sourceIds": [
-        "source-nuclear-fission-and-fusion-004"
+        "source-nuclear-fission-and-fusion-004",
+        "source-nuclear-fission-and-fusion-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-small-modular-reactors",

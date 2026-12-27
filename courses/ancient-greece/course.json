@@ -3,7 +3,7 @@
   "title": "Ancient Greece",
   "description": "Independent city-states shared cultural practices but differed sharply in government.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 245,
+  "estimatedMinutes": 21,
+  "wordCount": 4036,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Ancient Greece",
       "markdown": "courses/ancient-greece/lessons/001.md",
       "sourceIds": [
-        "source-ancient-greece-001"
+        "source-ancient-greece-001",
+        "source-ancient-greece-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ancient-greece",
@@ -45,7 +46,8 @@
       "title": "Socrates Plato Aristotle",
       "markdown": "courses/ancient-greece/lessons/002.md",
       "sourceIds": [
-        "source-ancient-greece-002"
+        "source-ancient-greece-002",
+        "source-ancient-greece-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-socrates-plato-aristotle",
@@ -59,7 +61,8 @@
       "title": "Alexander the Great",
       "markdown": "courses/ancient-greece/lessons/003.md",
       "sourceIds": [
-        "source-ancient-greece-003"
+        "source-ancient-greece-003",
+        "source-ancient-greece-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-alexander-the-great",
@@ -73,7 +76,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/ancient-greece/lessons/004.md",
       "sourceIds": [
-        "source-ancient-greece-004"
+        "source-ancient-greece-004",
+        "source-ancient-greece-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",

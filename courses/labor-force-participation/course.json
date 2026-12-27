@@ -3,7 +3,7 @@
   "title": "Labor force participation",
   "description": "The labor force includes employed people and active job seekers under standard definitions.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 20,
+  "wordCount": 3980,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Labor force participation",
       "markdown": "courses/labor-force-participation/lessons/001.md",
       "sourceIds": [
-        "source-labor-force-participation-001"
+        "source-labor-force-participation-001",
+        "source-labor-force-participation-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -45,7 +46,8 @@
       "title": "Population aging",
       "markdown": "courses/labor-force-participation/lessons/002.md",
       "sourceIds": [
-        "source-labor-force-participation-002"
+        "source-labor-force-participation-002",
+        "source-labor-force-participation-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-aging",
@@ -59,7 +61,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/labor-force-participation/lessons/003.md",
       "sourceIds": [
-        "source-labor-force-participation-003"
+        "source-labor-force-participation-003",
+        "source-labor-force-participation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -73,7 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/labor-force-participation/lessons/004.md",
       "sourceIds": [
-        "source-labor-force-participation-004"
+        "source-labor-force-participation-004",
+        "source-labor-force-participation-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",

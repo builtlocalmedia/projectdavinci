@@ -3,7 +3,7 @@
   "title": "Internet exchange points",
   "description": "An IXP lets networks exchange traffic over shared infrastructure.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 238,
+  "estimatedMinutes": 21,
+  "wordCount": 4088,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Internet exchange points",
       "markdown": "courses/internet-exchange-points/lessons/001.md",
       "sourceIds": [
-        "source-internet-exchange-points-001"
+        "source-internet-exchange-points-001",
+        "source-internet-exchange-points-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-exchange-points",
@@ -45,7 +46,9 @@
       "title": "Telecom carriers",
       "markdown": "courses/internet-exchange-points/lessons/002.md",
       "sourceIds": [
-        "source-internet-exchange-points-002"
+        "source-internet-exchange-points-002",
+        "source-internet-exchange-points-002-reading-1",
+        "source-internet-exchange-points-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecom-carriers",
@@ -59,7 +62,8 @@
       "title": "Internet governance",
       "markdown": "courses/internet-exchange-points/lessons/003.md",
       "sourceIds": [
-        "source-internet-exchange-points-003"
+        "source-internet-exchange-points-003",
+        "source-internet-exchange-points-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -73,7 +77,8 @@
       "title": "Network effects",
       "markdown": "courses/internet-exchange-points/lessons/004.md",
       "sourceIds": [
-        "source-internet-exchange-points-004"
+        "source-internet-exchange-points-004",
+        "source-internet-exchange-points-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-network-effects",

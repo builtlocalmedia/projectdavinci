@@ -3,7 +3,7 @@
   "title": "Arctic",
   "description": "Seasonal sea ice changes route availability. Ice class, escort, insurance and rescue coverage determine usable capacity.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 246,
+  "estimatedMinutes": 21,
+  "wordCount": 4134,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Arctic",
       "markdown": "courses/arctic/lessons/001.md",
       "sourceIds": [
-        "source-arctic-001"
+        "source-arctic-001",
+        "source-arctic-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-arctic",
@@ -45,7 +46,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/arctic/lessons/002.md",
       "sourceIds": [
-        "source-arctic-002"
+        "source-arctic-002",
+        "source-arctic-002-reading-1",
+        "source-arctic-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -59,7 +62,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/arctic/lessons/003.md",
       "sourceIds": [
-        "source-arctic-003"
+        "source-arctic-003",
+        "source-arctic-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -73,7 +77,8 @@
       "title": "Greenland",
       "markdown": "courses/arctic/lessons/004.md",
       "sourceIds": [
-        "source-arctic-004"
+        "source-arctic-004",
+        "source-arctic-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-greenland",
@@ -88,7 +93,9 @@
     "course-greenland",
     "course-geography-of-power-short"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-14.png"
+  ],
   "sources": "courses/arctic/sources.json",
   "quizzes": "courses/arctic/quizzes.json",
   "guideId": "discipline-geopolitics"

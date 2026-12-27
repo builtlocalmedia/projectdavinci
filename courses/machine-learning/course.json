@@ -3,7 +3,7 @@
   "title": "Machine learning",
   "description": "A model adjusts parameters to reduce a training error called loss.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 265,
+  "estimatedMinutes": 21,
+  "wordCount": 4048,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Machine learning",
       "markdown": "courses/machine-learning/lessons/001.md",
       "sourceIds": [
-        "source-machine-learning-001"
+        "source-machine-learning-001",
+        "source-machine-learning-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-machine-learning",
@@ -45,7 +46,9 @@
       "title": "Supervised and unsupervised learning",
       "markdown": "courses/machine-learning/lessons/002.md",
       "sourceIds": [
-        "source-machine-learning-002"
+        "source-machine-learning-002",
+        "source-machine-learning-002-reading-1",
+        "source-machine-learning-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supervised-and-unsupervised-learning",
@@ -59,7 +62,9 @@
       "title": "Gradient descent",
       "markdown": "courses/machine-learning/lessons/003.md",
       "sourceIds": [
-        "source-machine-learning-003"
+        "source-machine-learning-003",
+        "source-machine-learning-003-reading-1",
+        "source-machine-learning-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gradient-descent",
@@ -73,7 +78,8 @@
       "title": "Probability and prediction",
       "markdown": "courses/machine-learning/lessons/004.md",
       "sourceIds": [
-        "source-machine-learning-004"
+        "source-machine-learning-004",
+        "source-machine-learning-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-probability-and-prediction",

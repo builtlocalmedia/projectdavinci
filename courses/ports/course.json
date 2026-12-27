@@ -3,7 +3,7 @@
   "title": "Ports",
   "description": "A terminal links berth, cranes, storage and gates in series.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 248,
+  "estimatedMinutes": 21,
+  "wordCount": 4034,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Ports",
       "markdown": "courses/ports/lessons/001.md",
       "sourceIds": [
-        "source-ports-001"
+        "source-ports-001",
+        "source-ports-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -45,7 +46,8 @@
       "title": "Containerization",
       "markdown": "courses/ports/lessons/002.md",
       "sourceIds": [
-        "source-ports-002"
+        "source-ports-002",
+        "source-ports-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-containerization",
@@ -59,7 +61,8 @@
       "title": "US freight rail",
       "markdown": "courses/ports/lessons/003.md",
       "sourceIds": [
-        "source-ports-003"
+        "source-ports-003",
+        "source-ports-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-freight-rail",
@@ -73,7 +76,8 @@
       "title": "Complex systems",
       "markdown": "courses/ports/lessons/004.md",
       "sourceIds": [
-        "source-ports-004"
+        "source-ports-004",
+        "source-ports-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-complex-systems",

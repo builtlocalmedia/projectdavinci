@@ -3,7 +3,7 @@
   "title": "Container ship economics",
   "description": "A ship spreads voyage costs across paying containers. Empty return slots raise cost per loaded box.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 269,
+  "estimatedMinutes": 22,
+  "wordCount": 4230,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Container ship economics",
       "markdown": "courses/container-ship-economics/lessons/001.md",
       "sourceIds": [
-        "source-container-ship-economics-001"
+        "source-container-ship-economics-001",
+        "source-container-ship-economics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-container-ship-economics",
@@ -45,7 +46,8 @@
       "title": "Global shipping",
       "markdown": "courses/container-ship-economics/lessons/002.md",
       "sourceIds": [
-        "source-container-ship-economics-002"
+        "source-container-ship-economics-002",
+        "source-container-ship-economics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-shipping",
@@ -59,7 +61,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/container-ship-economics/lessons/003.md",
       "sourceIds": [
-        "source-container-ship-economics-003"
+        "source-container-ship-economics-003",
+        "source-container-ship-economics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -73,7 +76,8 @@
       "title": "Economies of scale",
       "markdown": "courses/container-ship-economics/lessons/004.md",
       "sourceIds": [
-        "source-container-ship-economics-004"
+        "source-container-ship-economics-004",
+        "source-container-ship-economics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",

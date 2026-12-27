@@ -3,7 +3,7 @@
   "title": "India",
   "description": "India straddles routes between the Gulf and East Asia while importing much of its crude.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 263,
+  "estimatedMinutes": 22,
+  "wordCount": 4265,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "India",
       "markdown": "courses/india/lessons/001.md",
       "sourceIds": [
-        "source-india-001"
+        "source-india-001",
+        "source-india-001-reading-1",
+        "source-india-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-india",
@@ -45,7 +47,8 @@
       "title": "Oil markets",
       "markdown": "courses/india/lessons/002.md",
       "sourceIds": [
-        "source-india-002"
+        "source-india-002",
+        "source-india-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -59,7 +62,8 @@
       "title": "Strait of Malacca",
       "markdown": "courses/india/lessons/003.md",
       "sourceIds": [
-        "source-india-003"
+        "source-india-003",
+        "source-india-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-malacca",
@@ -73,7 +77,8 @@
       "title": "Foreign exchange",
       "markdown": "courses/india/lessons/004.md",
       "sourceIds": [
-        "source-india-004"
+        "source-india-004",
+        "source-india-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-foreign-exchange",
@@ -88,7 +93,11 @@
     "course-arctic",
     "course-taiwan"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-10.png",
+    "shared-assets/pdv-21.png",
+    "shared-assets/pdv-2100.png"
+  ],
   "sources": "courses/india/sources.json",
   "quizzes": "courses/india/quizzes.json",
   "guideId": "discipline-geopolitics"

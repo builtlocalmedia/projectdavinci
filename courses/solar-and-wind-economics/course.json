@@ -3,7 +3,7 @@
   "title": "Solar and wind economics",
   "description": "Wind and solar have low operating fuel costs but weather-dependent output.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 246,
+  "estimatedMinutes": 22,
+  "wordCount": 4266,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Solar and wind economics",
       "markdown": "courses/solar-and-wind-economics/lessons/001.md",
       "sourceIds": [
-        "source-solar-and-wind-economics-001"
+        "source-solar-and-wind-economics-001",
+        "source-solar-and-wind-economics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-solar-and-wind-economics",
@@ -45,7 +46,9 @@
       "title": "Baseload and peak demand",
       "markdown": "courses/solar-and-wind-economics/lessons/002.md",
       "sourceIds": [
-        "source-solar-and-wind-economics-002"
+        "source-solar-and-wind-economics-002",
+        "source-solar-and-wind-economics-002-reading-1",
+        "source-solar-and-wind-economics-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-baseload-and-peak-demand",
@@ -59,7 +62,8 @@
       "title": "Battery storage",
       "markdown": "courses/solar-and-wind-economics/lessons/003.md",
       "sourceIds": [
-        "source-solar-and-wind-economics-003"
+        "source-solar-and-wind-economics-003",
+        "source-solar-and-wind-economics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -73,7 +77,8 @@
       "title": "Power markets",
       "markdown": "courses/solar-and-wind-economics/lessons/004.md",
       "sourceIds": [
-        "source-solar-and-wind-economics-004"
+        "source-solar-and-wind-economics-004",
+        "source-solar-and-wind-economics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",
@@ -88,7 +93,9 @@
     "course-hydrogen-economics",
     "course-freshwater-geopolitics"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-47.png"
+  ],
   "sources": "courses/solar-and-wind-economics/sources.json",
   "quizzes": "courses/solar-and-wind-economics/quizzes.json",
   "guideId": "discipline-energy"

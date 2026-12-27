@@ -3,7 +3,7 @@
   "title": "European energy security",
   "description": "European storage shifts gas from summer to winter while imports replenish it.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 257,
+  "estimatedMinutes": 21,
+  "wordCount": 4126,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "European energy security",
       "markdown": "courses/european-energy-security/lessons/001.md",
       "sourceIds": [
-        "source-european-energy-security-001"
+        "source-european-energy-security-001",
+        "source-european-energy-security-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-european-energy-security",
@@ -45,7 +46,8 @@
       "title": "Gas pipelines",
       "markdown": "courses/european-energy-security/lessons/002.md",
       "sourceIds": [
-        "source-european-energy-security-002"
+        "source-european-energy-security-002",
+        "source-european-energy-security-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -59,7 +61,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/european-energy-security/lessons/003.md",
       "sourceIds": [
-        "source-european-energy-security-003"
+        "source-european-energy-security-003",
+        "source-european-energy-security-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -73,7 +76,8 @@
       "title": "Power markets",
       "markdown": "courses/european-energy-security/lessons/004.md",
       "sourceIds": [
-        "source-european-energy-security-004"
+        "source-european-energy-security-004",
+        "source-european-energy-security-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",

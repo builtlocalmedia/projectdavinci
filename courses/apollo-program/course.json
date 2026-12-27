@@ -3,7 +3,7 @@
   "title": "Apollo program",
   "description": "Apollo separated lunar landing from the spacecraft needed to return to Earth.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 21,
+  "wordCount": 4012,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Apollo program",
       "markdown": "courses/apollo-program/lessons/001.md",
       "sourceIds": [
-        "source-apollo-program-001"
+        "source-apollo-program-001",
+        "source-apollo-program-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-apollo-program",
@@ -45,7 +46,8 @@
       "title": "Space race",
       "markdown": "courses/apollo-program/lessons/002.md",
       "sourceIds": [
-        "source-apollo-program-002"
+        "source-apollo-program-002",
+        "source-apollo-program-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-race",
@@ -59,7 +61,8 @@
       "title": "Rocket propulsion",
       "markdown": "courses/apollo-program/lessons/003.md",
       "sourceIds": [
-        "source-apollo-program-003"
+        "source-apollo-program-003",
+        "source-apollo-program-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-rocket-propulsion",
@@ -73,7 +76,8 @@
       "title": "Lunar economics",
       "markdown": "courses/apollo-program/lessons/004.md",
       "sourceIds": [
-        "source-apollo-program-004"
+        "source-apollo-program-004",
+        "source-apollo-program-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lunar-economics",

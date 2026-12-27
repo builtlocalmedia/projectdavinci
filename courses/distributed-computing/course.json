@@ -3,7 +3,7 @@
   "title": "Distributed computing",
   "description": "Partitioning work introduces coordination, synchronization and potential stragglers.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 280,
+  "estimatedMinutes": 22,
+  "wordCount": 4271,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Distributed computing",
       "markdown": "courses/distributed-computing/lessons/001.md",
       "sourceIds": [
-        "source-distributed-computing-001"
+        "source-distributed-computing-001",
+        "source-distributed-computing-001-reading-1",
+        "source-distributed-computing-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-computing",
@@ -45,7 +47,8 @@
       "title": "Collective communications",
       "markdown": "courses/distributed-computing/lessons/002.md",
       "sourceIds": [
-        "source-distributed-computing-002"
+        "source-distributed-computing-002",
+        "source-distributed-computing-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-collective-communications",
@@ -59,7 +62,8 @@
       "title": "Distributed model training",
       "markdown": "courses/distributed-computing/lessons/003.md",
       "sourceIds": [
-        "source-distributed-computing-003"
+        "source-distributed-computing-003",
+        "source-distributed-computing-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-model-training",
@@ -73,7 +77,8 @@
       "title": "Complex systems",
       "markdown": "courses/distributed-computing/lessons/004.md",
       "sourceIds": [
-        "source-distributed-computing-004"
+        "source-distributed-computing-004",
+        "source-distributed-computing-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-complex-systems",

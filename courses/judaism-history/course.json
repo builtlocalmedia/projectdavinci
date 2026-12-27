@@ -3,7 +3,7 @@
   "title": "Judaism history",
   "description": "Temple worship, exile, diaspora and rabbinic scholarship shaped Jewish practice over time.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 253,
+  "estimatedMinutes": 21,
+  "wordCount": 4096,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Judaism history",
       "markdown": "courses/judaism-history/lessons/001.md",
       "sourceIds": [
-        "source-judaism-history-001"
+        "source-judaism-history-001",
+        "source-judaism-history-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-judaism-history",
@@ -45,7 +46,8 @@
       "title": "Old Testament historical context",
       "markdown": "courses/judaism-history/lessons/002.md",
       "sourceIds": [
-        "source-judaism-history-002"
+        "source-judaism-history-002",
+        "source-judaism-history-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-old-testament-historical-context",
@@ -59,7 +61,8 @@
       "title": "Christianity history",
       "markdown": "courses/judaism-history/lessons/003.md",
       "sourceIds": [
-        "source-judaism-history-003"
+        "source-judaism-history-003",
+        "source-judaism-history-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-christianity-history",
@@ -73,7 +76,8 @@
       "title": "Roman Republic and Empire",
       "markdown": "courses/judaism-history/lessons/004.md",
       "sourceIds": [
-        "source-judaism-history-004"
+        "source-judaism-history-004",
+        "source-judaism-history-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-roman-republic-and-empire",

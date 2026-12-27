@@ -3,7 +3,7 @@
   "title": "AI agents",
   "description": "An agent alternates model decisions, tool actions and observations.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 257,
+  "estimatedMinutes": 21,
+  "wordCount": 4151,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "AI agents",
       "markdown": "courses/ai-agents/lessons/001.md",
       "sourceIds": [
-        "source-ai-agents-001"
+        "source-ai-agents-001",
+        "source-ai-agents-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-agents",
@@ -45,7 +46,8 @@
       "title": "Reasoning models",
       "markdown": "courses/ai-agents/lessons/002.md",
       "sourceIds": [
-        "source-ai-agents-002"
+        "source-ai-agents-002",
+        "source-ai-agents-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reasoning-models",
@@ -59,7 +61,8 @@
       "title": "World models",
       "markdown": "courses/ai-agents/lessons/003.md",
       "sourceIds": [
-        "source-ai-agents-003"
+        "source-ai-agents-003",
+        "source-ai-agents-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-models",
@@ -73,7 +76,8 @@
       "title": "AI ethics",
       "markdown": "courses/ai-agents/lessons/004.md",
       "sourceIds": [
-        "source-ai-agents-004"
+        "source-ai-agents-004",
+        "source-ai-agents-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-ethics",

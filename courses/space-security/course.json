@@ -3,7 +3,7 @@
   "title": "Space security",
   "description": "Civil and military users rely on space-based timing, communications and imagery.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 224,
+  "estimatedMinutes": 20,
+  "wordCount": 3990,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Space security",
       "markdown": "courses/space-security/lessons/001.md",
       "sourceIds": [
-        "source-space-security-001"
+        "source-space-security-001",
+        "source-space-security-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-security",
@@ -45,7 +46,8 @@
       "title": "GPS alternatives",
       "markdown": "courses/space-security/lessons/002.md",
       "sourceIds": [
-        "source-space-security-002"
+        "source-space-security-002",
+        "source-space-security-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gps-alternatives",
@@ -59,7 +61,8 @@
       "title": "Space debris",
       "markdown": "courses/space-security/lessons/003.md",
       "sourceIds": [
-        "source-space-security-003"
+        "source-space-security-003",
+        "source-space-security-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-debris",
@@ -73,7 +76,8 @@
       "title": "Satellite communications",
       "markdown": "courses/space-security/lessons/004.md",
       "sourceIds": [
-        "source-space-security-004"
+        "source-space-security-004",
+        "source-space-security-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellite-communications",

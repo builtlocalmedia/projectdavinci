@@ -3,7 +3,7 @@
   "title": "AI data centers",
   "description": "AI facilities coordinate power, cooling, storage and fabrics around dense compute clusters.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 270,
+  "estimatedMinutes": 22,
+  "wordCount": 4278,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "AI data centers",
       "markdown": "courses/ai-data-centers/lessons/001.md",
       "sourceIds": [
-        "source-ai-data-centers-001"
+        "source-ai-data-centers-001",
+        "source-ai-data-centers-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-data-centers",
@@ -45,7 +46,8 @@
       "title": "Data center power distribution",
       "markdown": "courses/ai-data-centers/lessons/002.md",
       "sourceIds": [
-        "source-ai-data-centers-002"
+        "source-ai-data-centers-002",
+        "source-ai-data-centers-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-center-power-distribution",
@@ -59,7 +61,8 @@
       "title": "Liquid cooling",
       "markdown": "courses/ai-data-centers/lessons/003.md",
       "sourceIds": [
-        "source-ai-data-centers-003"
+        "source-ai-data-centers-003",
+        "source-ai-data-centers-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquid-cooling",
@@ -73,7 +76,8 @@
       "title": "AI electricity demand",
       "markdown": "courses/ai-data-centers/lessons/004.md",
       "sourceIds": [
-        "source-ai-data-centers-004"
+        "source-ai-data-centers-004",
+        "source-ai-data-centers-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",

@@ -3,7 +3,7 @@
   "title": "Japan demographics",
   "description": "Japan’s aging coincides with regional population decline and changing workforce participation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 20,
+  "wordCount": 3959,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Japan demographics",
       "markdown": "courses/japan-demographics/lessons/001.md",
       "sourceIds": [
-        "source-japan-demographics-001"
+        "source-japan-demographics-001",
+        "source-japan-demographics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-japan-demographics",
@@ -45,7 +46,8 @@
       "title": "Population aging",
       "markdown": "courses/japan-demographics/lessons/002.md",
       "sourceIds": [
-        "source-japan-demographics-002"
+        "source-japan-demographics-002",
+        "source-japan-demographics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-aging",
@@ -59,7 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/japan-demographics/lessons/003.md",
       "sourceIds": [
-        "source-japan-demographics-003"
+        "source-japan-demographics-003",
+        "source-japan-demographics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -73,7 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/japan-demographics/lessons/004.md",
       "sourceIds": [
-        "source-japan-demographics-004"
+        "source-japan-demographics-004",
+        "source-japan-demographics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",

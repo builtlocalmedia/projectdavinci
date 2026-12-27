@@ -3,7 +3,7 @@
   "title": "Cable landing stations",
   "description": "Landing facilities connect wet plant to terrestrial backhaul and power.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 222,
+  "estimatedMinutes": 20,
+  "wordCount": 3998,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Cable landing stations",
       "markdown": "courses/cable-landing-stations/lessons/001.md",
       "sourceIds": [
-        "source-cable-landing-stations-001"
+        "source-cable-landing-stations-001",
+        "source-cable-landing-stations-001-reading-1",
+        "source-cable-landing-stations-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cable-landing-stations",
@@ -45,7 +47,8 @@
       "title": "Submarine cables",
       "markdown": "courses/cable-landing-stations/lessons/002.md",
       "sourceIds": [
-        "source-cable-landing-stations-002"
+        "source-cable-landing-stations-002",
+        "source-cable-landing-stations-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-submarine-cables",
@@ -59,7 +62,8 @@
       "title": "Internet exchange points",
       "markdown": "courses/cable-landing-stations/lessons/003.md",
       "sourceIds": [
-        "source-cable-landing-stations-003"
+        "source-cable-landing-stations-003",
+        "source-cable-landing-stations-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-exchange-points",
@@ -73,7 +77,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/cable-landing-stations/lessons/004.md",
       "sourceIds": [
-        "source-cable-landing-stations-004"
+        "source-cable-landing-stations-004",
+        "source-cable-landing-stations-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",

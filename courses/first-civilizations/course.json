@@ -3,7 +3,7 @@
   "title": "First civilizations",
   "description": "Early cities concentrated labor and surplus. Administration helped provision people outside farming.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 233,
+  "estimatedMinutes": 20,
+  "wordCount": 3974,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "First civilizations",
       "markdown": "courses/first-civilizations/lessons/001.md",
       "sourceIds": [
-        "source-first-civilizations-001"
+        "source-first-civilizations-001",
+        "source-first-civilizations-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-first-civilizations",
@@ -45,7 +46,8 @@
       "title": "Mesopotamia",
       "markdown": "courses/first-civilizations/lessons/002.md",
       "sourceIds": [
-        "source-first-civilizations-002"
+        "source-first-civilizations-002",
+        "source-first-civilizations-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-mesopotamia",
@@ -59,7 +61,8 @@
       "title": "Ancient Egypt",
       "markdown": "courses/first-civilizations/lessons/003.md",
       "sourceIds": [
-        "source-first-civilizations-003"
+        "source-first-civilizations-003",
+        "source-first-civilizations-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ancient-egypt",
@@ -73,7 +76,8 @@
       "title": "Global food production",
       "markdown": "courses/first-civilizations/lessons/004.md",
       "sourceIds": [
-        "source-first-civilizations-004"
+        "source-first-civilizations-004",
+        "source-first-civilizations-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-food-production",
@@ -88,7 +92,9 @@
     "course-ancient-egypt",
     "course-assyrian-empire"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-264.png"
+  ],
   "sources": "courses/first-civilizations/sources.json",
   "quizzes": "courses/first-civilizations/quizzes.json",
   "guideId": "discipline-world-history"

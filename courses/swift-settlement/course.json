@@ -3,7 +3,7 @@
   "title": "SWIFT settlement",
   "description": "SWIFT carries standardized instructions. Banks and settlement systems perform the underlying transfers.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 223,
+  "estimatedMinutes": 21,
+  "wordCount": 4116,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/swift-settlement/lessons/001.md",
       "sourceIds": [
-        "source-swift-settlement-001"
+        "source-swift-settlement-001",
+        "source-swift-settlement-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -45,7 +46,9 @@
       "title": "Financial network infrastructure",
       "markdown": "courses/swift-settlement/lessons/002.md",
       "sourceIds": [
-        "source-swift-settlement-002"
+        "source-swift-settlement-002",
+        "source-swift-settlement-002-reading-1",
+        "source-swift-settlement-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-financial-network-infrastructure",
@@ -59,7 +62,8 @@
       "title": "Reserve currencies",
       "markdown": "courses/swift-settlement/lessons/003.md",
       "sourceIds": [
-        "source-swift-settlement-003"
+        "source-swift-settlement-003",
+        "source-swift-settlement-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reserve-currencies",
@@ -73,7 +77,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/swift-settlement/lessons/004.md",
       "sourceIds": [
-        "source-swift-settlement-004"
+        "source-swift-settlement-004",
+        "source-swift-settlement-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",

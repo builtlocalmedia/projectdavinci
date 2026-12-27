@@ -3,7 +3,7 @@
   "title": "GPU interconnects",
   "description": "GPU links carry activations, gradients and other shared data.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 309,
+  "estimatedMinutes": 23,
+  "wordCount": 4407,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "GPU interconnects",
       "markdown": "courses/gpu-interconnects/lessons/001.md",
       "sourceIds": [
-        "source-gpu-interconnects-001"
+        "source-gpu-interconnects-001",
+        "source-gpu-interconnects-001-reading-1",
+        "source-gpu-interconnects-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gpu-interconnects",
@@ -45,7 +47,8 @@
       "title": "Scale up and scale out",
       "markdown": "courses/gpu-interconnects/lessons/002.md",
       "sourceIds": [
-        "source-gpu-interconnects-002"
+        "source-gpu-interconnects-002",
+        "source-gpu-interconnects-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-scale-up-and-scale-out",
@@ -59,7 +62,8 @@
       "title": "Collective communications",
       "markdown": "courses/gpu-interconnects/lessons/003.md",
       "sourceIds": [
-        "source-gpu-interconnects-003"
+        "source-gpu-interconnects-003",
+        "source-gpu-interconnects-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-collective-communications",
@@ -73,7 +77,9 @@
       "title": "AI networking",
       "markdown": "courses/gpu-interconnects/lessons/004.md",
       "sourceIds": [
-        "source-gpu-interconnects-004"
+        "source-gpu-interconnects-004",
+        "source-gpu-interconnects-004-reading-1",
+        "source-gpu-interconnects-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-networking",
@@ -88,7 +94,10 @@
     "course-mixture-of-experts",
     "course-distributed-model-training"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-116.png",
+    "shared-assets/pdv-114.png"
+  ],
   "sources": "courses/gpu-interconnects/sources.json",
   "quizzes": "courses/gpu-interconnects/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

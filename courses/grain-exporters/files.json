@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/grain-exporters/course.json",
-    "bytes": 2935,
-    "sha256": "780f8c15c5eef540ad0e4ae9fcd4620e591bc67eeef93e9d05743e10e5b86c46"
+    "bytes": 3292,
+    "sha256": "1f3d40384534429aa1bffabe255ca2af203b516ecd3624d8116ab4444d72e366"
   },
   {
     "path": "courses/grain-exporters/lessons/001.md",
-    "bytes": 425,
-    "sha256": "a9172e561a597197af539adb02e2a746e56940fec8f8f37e0f525fc224495c95"
+    "bytes": 6590,
+    "sha256": "d1c5f93d7238a6c58b293389e65d86c4af45037e7304999406f52b41cc2f032c"
   },
   {
     "path": "courses/grain-exporters/lessons/002.md",
-    "bytes": 411,
-    "sha256": "6b4672269c8bebf3ea2d66fd414d824ca42b8f10dd12b34d0477869bad0c3459"
+    "bytes": 6713,
+    "sha256": "264b887ef6b7a80ec2d1ae7d3d2add7062989ac7a83819b00a143ebc07bcfc61"
   },
   {
     "path": "courses/grain-exporters/lessons/003.md",
-    "bytes": 420,
-    "sha256": "4fe283ee7f4b60e8cbf63387fdf7cceba0f888dfe520089714e506bd7b27f811"
+    "bytes": 6048,
+    "sha256": "b0283a821ace86b84193143f8119d79657ecd3e0143849b269e2bbe1fa9e4ab2"
   },
   {
     "path": "courses/grain-exporters/lessons/004.md",
-    "bytes": 416,
-    "sha256": "6d03b6d7dd6cbb813e3afe59cf513a411514ffa3b6992fa517454442ddf67f66"
+    "bytes": 6687,
+    "sha256": "0ff0f6597926e8b2d7dd45253924d6352bc33d2c5ca2da0977c9241ba2601c02"
   },
   {
     "path": "courses/grain-exporters/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/grain-exporters/sources.json",
-    "bytes": 874,
-    "sha256": "32bc84e991d544ce0795c2690577248fe365901f64aeeafe9ad6825ce9e117ef"
+    "bytes": 2349,
+    "sha256": "36ece6cb21851643a3b8faa7bf69282b3cf817d8408ef4cc4117302974ca6f1d"
+  },
+  {
+    "path": "shared-assets/pdv-24.png",
+    "bytes": 58748,
+    "sha256": "14d5e292842f02c359cb36dc2de87a75c50c30bddae27fc0f9bd17fd72e9ffaa"
+  },
+  {
+    "path": "shared-assets/pdv-271.png",
+    "bytes": 30703,
+    "sha256": "bd64eb34a6119dd3eb2c2310093fdf65cf30e6ba960f9acbb98035317d7fc2d5"
   }
 ]

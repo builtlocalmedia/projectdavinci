@@ -3,7 +3,7 @@
   "title": "Pension systems",
   "description": "Pay-as-you-go systems draw on current contributions. Funded systems build asset portfolios.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 21,
+  "wordCount": 4125,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Pension systems",
       "markdown": "courses/pension-systems/lessons/001.md",
       "sourceIds": [
-        "source-pension-systems-001"
+        "source-pension-systems-001",
+        "source-pension-systems-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-pension-systems",
@@ -45,7 +46,8 @@
       "title": "Population aging",
       "markdown": "courses/pension-systems/lessons/002.md",
       "sourceIds": [
-        "source-pension-systems-002"
+        "source-pension-systems-002",
+        "source-pension-systems-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-aging",
@@ -59,7 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/pension-systems/lessons/003.md",
       "sourceIds": [
-        "source-pension-systems-003"
+        "source-pension-systems-003",
+        "source-pension-systems-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -73,7 +76,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/pension-systems/lessons/004.md",
       "sourceIds": [
-        "source-pension-systems-004"
+        "source-pension-systems-004",
+        "source-pension-systems-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -88,7 +92,9 @@
     "course-demographics-and-military-power",
     "course-population-growth-and-decline"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-155.png"
+  ],
   "sources": "courses/pension-systems/sources.json",
   "quizzes": "courses/pension-systems/quizzes.json",
   "guideId": "discipline-demographics"

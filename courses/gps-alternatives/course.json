@@ -3,7 +3,7 @@
   "title": "GPS alternatives",
   "description": "Other navigation constellations, inertial systems and terrestrial timing offer different forms of backup.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4030,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "GPS alternatives",
       "markdown": "courses/gps-alternatives/lessons/001.md",
       "sourceIds": [
-        "source-gps-alternatives-001"
+        "source-gps-alternatives-001",
+        "source-gps-alternatives-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gps-alternatives",
@@ -45,7 +46,8 @@
       "title": "Atomic clocks",
       "markdown": "courses/gps-alternatives/lessons/002.md",
       "sourceIds": [
-        "source-gps-alternatives-002"
+        "source-gps-alternatives-002",
+        "source-gps-alternatives-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -59,7 +61,8 @@
       "title": "General and special relativity",
       "markdown": "courses/gps-alternatives/lessons/003.md",
       "sourceIds": [
-        "source-gps-alternatives-003"
+        "source-gps-alternatives-003",
+        "source-gps-alternatives-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-general-and-special-relativity",
@@ -73,7 +76,8 @@
       "title": "Space security",
       "markdown": "courses/gps-alternatives/lessons/004.md",
       "sourceIds": [
-        "source-gps-alternatives-004"
+        "source-gps-alternatives-004",
+        "source-gps-alternatives-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-security",

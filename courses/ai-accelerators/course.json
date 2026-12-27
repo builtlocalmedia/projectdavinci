@@ -3,7 +3,7 @@
   "title": "AI accelerators",
   "description": "Specialized chips devote more silicon to frequent operations and local data movement.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 248,
+  "estimatedMinutes": 21,
+  "wordCount": 4168,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "AI accelerators",
       "markdown": "courses/ai-accelerators/lessons/001.md",
       "sourceIds": [
-        "source-ai-accelerators-001"
+        "source-ai-accelerators-001",
+        "source-ai-accelerators-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-accelerators",
@@ -45,7 +46,8 @@
       "title": "GPU architecture",
       "markdown": "courses/ai-accelerators/lessons/002.md",
       "sourceIds": [
-        "source-ai-accelerators-002"
+        "source-ai-accelerators-002",
+        "source-ai-accelerators-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gpu-architecture",
@@ -59,7 +61,8 @@
       "title": "Broadcom",
       "markdown": "courses/ai-accelerators/lessons/003.md",
       "sourceIds": [
-        "source-ai-accelerators-003"
+        "source-ai-accelerators-003",
+        "source-ai-accelerators-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-broadcom",
@@ -73,7 +76,10 @@
       "title": "Chiplets",
       "markdown": "courses/ai-accelerators/lessons/004.md",
       "sourceIds": [
-        "source-ai-accelerators-004"
+        "source-ai-accelerators-004",
+        "source-ai-accelerators-004-reading-1",
+        "source-ai-accelerators-004-reading-2",
+        "source-ai-accelerators-004-reading-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chiplets",

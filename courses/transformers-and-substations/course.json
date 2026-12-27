@@ -3,7 +3,7 @@
   "title": "Transformers and substations",
   "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 238,
+  "estimatedMinutes": 21,
+  "wordCount": 4063,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Transformers and substations",
       "markdown": "courses/transformers-and-substations/lessons/001.md",
       "sourceIds": [
-        "source-transformers-and-substations-001"
+        "source-transformers-and-substations-001",
+        "source-transformers-and-substations-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -45,7 +46,8 @@
       "title": "AC and DC",
       "markdown": "courses/transformers-and-substations/lessons/002.md",
       "sourceIds": [
-        "source-transformers-and-substations-002"
+        "source-transformers-and-substations-002",
+        "source-transformers-and-substations-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ac-and-dc",
@@ -59,7 +61,8 @@
       "title": "High voltage transmission",
       "markdown": "courses/transformers-and-substations/lessons/003.md",
       "sourceIds": [
-        "source-transformers-and-substations-003"
+        "source-transformers-and-substations-003",
+        "source-transformers-and-substations-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -73,7 +76,8 @@
       "title": "Transformer shortages",
       "markdown": "courses/transformers-and-substations/lessons/004.md",
       "sourceIds": [
-        "source-transformers-and-substations-004"
+        "source-transformers-and-substations-004",
+        "source-transformers-and-substations-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformer-shortages",
@@ -88,7 +92,9 @@
     "course-hvdc",
     "course-us-electric-grid"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-70.png"
+  ],
   "sources": "courses/transformers-and-substations/sources.json",
   "quizzes": "courses/transformers-and-substations/quizzes.json",
   "guideId": "discipline-power-grids"

@@ -3,7 +3,7 @@
   "title": "Nile water politics",
   "description": "Ethiopian hydropower and downstream irrigation create different priorities for reservoir timing.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 230,
+  "estimatedMinutes": 21,
+  "wordCount": 4145,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Nile water politics",
       "markdown": "courses/nile-water-politics/lessons/001.md",
       "sourceIds": [
-        "source-nile-water-politics-001"
+        "source-nile-water-politics-001",
+        "source-nile-water-politics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nile-water-politics",
@@ -45,7 +46,8 @@
       "title": "Transboundary river disputes",
       "markdown": "courses/nile-water-politics/lessons/002.md",
       "sourceIds": [
-        "source-nile-water-politics-002"
+        "source-nile-water-politics-002",
+        "source-nile-water-politics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transboundary-river-disputes",
@@ -59,7 +61,8 @@
       "title": "Ancient Egypt",
       "markdown": "courses/nile-water-politics/lessons/003.md",
       "sourceIds": [
-        "source-nile-water-politics-003"
+        "source-nile-water-politics-003",
+        "source-nile-water-politics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ancient-egypt",
@@ -73,7 +76,8 @@
       "title": "Generators",
       "markdown": "courses/nile-water-politics/lessons/004.md",
       "sourceIds": [
-        "source-nile-water-politics-004"
+        "source-nile-water-politics-004",
+        "source-nile-water-politics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -88,7 +92,9 @@
     "course-fisheries",
     "course-global-food-production"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-277.png"
+  ],
   "sources": "courses/nile-water-politics/sources.json",
   "quizzes": "courses/nile-water-politics/quizzes.json",
   "guideId": "discipline-food-water"

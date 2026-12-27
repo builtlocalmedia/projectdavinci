@@ -3,7 +3,7 @@
   "title": "Intelligence agencies",
   "description": "Collection acquires information. Analysis assesses competing interpretations for policymakers.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 245,
+  "estimatedMinutes": 20,
+  "wordCount": 3887,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Intelligence agencies",
       "markdown": "courses/intelligence-agencies/lessons/001.md",
       "sourceIds": [
-        "source-intelligence-agencies-001"
+        "source-intelligence-agencies-001",
+        "source-intelligence-agencies-001-reading-1",
+        "source-intelligence-agencies-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-intelligence-agencies",
@@ -45,7 +47,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/intelligence-agencies/lessons/002.md",
       "sourceIds": [
-        "source-intelligence-agencies-002"
+        "source-intelligence-agencies-002",
+        "source-intelligence-agencies-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -59,7 +62,8 @@
       "title": "Epistemology",
       "markdown": "courses/intelligence-agencies/lessons/003.md",
       "sourceIds": [
-        "source-intelligence-agencies-003"
+        "source-intelligence-agencies-003",
+        "source-intelligence-agencies-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -73,7 +77,8 @@
       "title": "Hybrid warfare",
       "markdown": "courses/intelligence-agencies/lessons/004.md",
       "sourceIds": [
-        "source-intelligence-agencies-004"
+        "source-intelligence-agencies-004",
+        "source-intelligence-agencies-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hybrid-warfare",

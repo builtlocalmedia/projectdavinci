@@ -3,7 +3,7 @@
   "title": "Central banking",
   "description": "Central banks provide settlement assets to banks and influence short-term funding conditions.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 255,
+  "estimatedMinutes": 21,
+  "wordCount": 4134,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Central banking",
       "markdown": "courses/central-banking/lessons/001.md",
       "sourceIds": [
-        "source-central-banking-001"
+        "source-central-banking-001",
+        "source-central-banking-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-central-banking",
@@ -45,7 +46,8 @@
       "title": "Federal Reserve",
       "markdown": "courses/central-banking/lessons/002.md",
       "sourceIds": [
-        "source-central-banking-002"
+        "source-central-banking-002",
+        "source-central-banking-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-federal-reserve",
@@ -59,7 +61,8 @@
       "title": "Monetary policy",
       "markdown": "courses/central-banking/lessons/003.md",
       "sourceIds": [
-        "source-central-banking-003"
+        "source-central-banking-003",
+        "source-central-banking-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -73,7 +76,8 @@
       "title": "Quantitative easing and tightening",
       "markdown": "courses/central-banking/lessons/004.md",
       "sourceIds": [
-        "source-central-banking-004"
+        "source-central-banking-004",
+        "source-central-banking-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantitative-easing-and-tightening",

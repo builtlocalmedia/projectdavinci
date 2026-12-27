@@ -3,7 +3,7 @@
   "title": "Economic sanctions",
   "description": "Sanctions restrict specified transactions or access to assets and markets.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 230,
+  "estimatedMinutes": 21,
+  "wordCount": 4142,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/economic-sanctions/lessons/001.md",
       "sourceIds": [
-        "source-economic-sanctions-001"
+        "source-economic-sanctions-001",
+        "source-economic-sanctions-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -45,7 +46,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/economic-sanctions/lessons/002.md",
       "sourceIds": [
-        "source-economic-sanctions-002"
+        "source-economic-sanctions-002",
+        "source-economic-sanctions-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -59,7 +61,8 @@
       "title": "De-dollarization",
       "markdown": "courses/economic-sanctions/lessons/003.md",
       "sourceIds": [
-        "source-economic-sanctions-003"
+        "source-economic-sanctions-003",
+        "source-economic-sanctions-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-de-dollarization",
@@ -73,7 +76,8 @@
       "title": "Economic warfare",
       "markdown": "courses/economic-sanctions/lessons/004.md",
       "sourceIds": [
-        "source-economic-sanctions-004"
+        "source-economic-sanctions-004",
+        "source-economic-sanctions-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-warfare",

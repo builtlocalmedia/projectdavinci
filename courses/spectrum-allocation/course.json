@@ -3,7 +3,7 @@
   "title": "Spectrum allocation",
   "description": "Spectrum rules coordinate uses to limit interference across geography and frequency.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4123,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Spectrum allocation",
       "markdown": "courses/spectrum-allocation/lessons/001.md",
       "sourceIds": [
-        "source-spectrum-allocation-001"
+        "source-spectrum-allocation-001",
+        "source-spectrum-allocation-001-reading-1",
+        "source-spectrum-allocation-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-spectrum-allocation",
@@ -45,7 +47,8 @@
       "title": "Satellite communications",
       "markdown": "courses/spectrum-allocation/lessons/002.md",
       "sourceIds": [
-        "source-spectrum-allocation-002"
+        "source-spectrum-allocation-002",
+        "source-spectrum-allocation-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellite-communications",
@@ -59,7 +62,8 @@
       "title": "Internet governance",
       "markdown": "courses/spectrum-allocation/lessons/003.md",
       "sourceIds": [
-        "source-spectrum-allocation-003"
+        "source-spectrum-allocation-003",
+        "source-spectrum-allocation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -73,7 +77,8 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/spectrum-allocation/lessons/004.md",
       "sourceIds": [
-        "source-spectrum-allocation-004"
+        "source-spectrum-allocation-004",
+        "source-spectrum-allocation-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",

@@ -3,7 +3,7 @@
   "title": "Copper",
   "description": "Copper conducts current efficiently and is widely used in wiring.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 251,
+  "estimatedMinutes": 20,
+  "wordCount": 4000,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Copper",
       "markdown": "courses/copper/lessons/001.md",
       "sourceIds": [
-        "source-copper-001"
+        "source-copper-001",
+        "source-copper-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-copper",
@@ -45,7 +46,8 @@
       "title": "High voltage transmission",
       "markdown": "courses/copper/lessons/002.md",
       "sourceIds": [
-        "source-copper-002"
+        "source-copper-002",
+        "source-copper-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -59,7 +61,8 @@
       "title": "Transformer shortages",
       "markdown": "courses/copper/lessons/003.md",
       "sourceIds": [
-        "source-copper-003"
+        "source-copper-003",
+        "source-copper-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformer-shortages",
@@ -73,7 +76,8 @@
       "title": "AI electricity demand",
       "markdown": "courses/copper/lessons/004.md",
       "sourceIds": [
-        "source-copper-004"
+        "source-copper-004",
+        "source-copper-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -88,7 +92,9 @@
     "course-cobalt",
     "course-nickel"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-70.png"
+  ],
   "sources": "courses/copper/sources.json",
   "quizzes": "courses/copper/quizzes.json",
   "guideId": "discipline-critical-materials"

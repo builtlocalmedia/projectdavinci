@@ -3,7 +3,7 @@
   "title": "Fertilizer production",
   "description": "Fertilizer supplies nitrogen, phosphorus and potassium through different industrial pathways.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 233,
+  "estimatedMinutes": 21,
+  "wordCount": 4025,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Fertilizer production",
       "markdown": "courses/fertilizer-production/lessons/001.md",
       "sourceIds": [
-        "source-fertilizer-production-001"
+        "source-fertilizer-production-001",
+        "source-fertilizer-production-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fertilizer-production",
@@ -45,7 +46,8 @@
       "title": "Haber Bosch process",
       "markdown": "courses/fertilizer-production/lessons/002.md",
       "sourceIds": [
-        "source-fertilizer-production-002"
+        "source-fertilizer-production-002",
+        "source-fertilizer-production-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-haber-bosch-process",
@@ -59,7 +61,8 @@
       "title": "Potash",
       "markdown": "courses/fertilizer-production/lessons/003.md",
       "sourceIds": [
-        "source-fertilizer-production-003"
+        "source-fertilizer-production-003",
+        "source-fertilizer-production-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-potash",
@@ -73,7 +76,8 @@
       "title": "Phosphate rock",
       "markdown": "courses/fertilizer-production/lessons/004.md",
       "sourceIds": [
-        "source-fertilizer-production-004"
+        "source-fertilizer-production-004",
+        "source-fertilizer-production-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-phosphate-rock",

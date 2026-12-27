@@ -3,7 +3,7 @@
   "title": "Oil markets",
   "description": "Oil prices reflect the marginal barrel available at a particular place and date.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 257,
+  "estimatedMinutes": 20,
+  "wordCount": 3977,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Oil markets",
       "markdown": "courses/oil-markets/lessons/001.md",
       "sourceIds": [
-        "source-oil-markets-001"
+        "source-oil-markets-001",
+        "source-oil-markets-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -45,7 +46,8 @@
       "title": "Oil extraction",
       "markdown": "courses/oil-markets/lessons/002.md",
       "sourceIds": [
-        "source-oil-markets-002"
+        "source-oil-markets-002",
+        "source-oil-markets-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-extraction",
@@ -59,7 +61,8 @@
       "title": "Brent and WTI",
       "markdown": "courses/oil-markets/lessons/003.md",
       "sourceIds": [
-        "source-oil-markets-003"
+        "source-oil-markets-003",
+        "source-oil-markets-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-brent-and-wti",
@@ -73,7 +76,8 @@
       "title": "Inflation and deflation",
       "markdown": "courses/oil-markets/lessons/004.md",
       "sourceIds": [
-        "source-oil-markets-004"
+        "source-oil-markets-004",
+        "source-oil-markets-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",

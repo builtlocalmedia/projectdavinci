@@ -3,7 +3,7 @@
   "title": "Open weights vs proprietary AI",
   "description": "Open weights allow local inspection and deployment subject to license. Training code and data may remain unavailable.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 21,
+  "wordCount": 4163,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Open weights vs proprietary AI",
       "markdown": "courses/open-weights-vs-proprietary-ai/lessons/001.md",
       "sourceIds": [
-        "source-open-weights-vs-proprietary-ai-001"
+        "source-open-weights-vs-proprietary-ai-001",
+        "source-open-weights-vs-proprietary-ai-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-open-weights-vs-proprietary-ai",
@@ -45,7 +46,8 @@
       "title": "Large language models",
       "markdown": "courses/open-weights-vs-proprietary-ai/lessons/002.md",
       "sourceIds": [
-        "source-open-weights-vs-proprietary-ai-002"
+        "source-open-weights-vs-proprietary-ai-002",
+        "source-open-weights-vs-proprietary-ai-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-large-language-models",
@@ -59,7 +61,8 @@
       "title": "Sovereign AI",
       "markdown": "courses/open-weights-vs-proprietary-ai/lessons/003.md",
       "sourceIds": [
-        "source-open-weights-vs-proprietary-ai-003"
+        "source-open-weights-vs-proprietary-ai-003",
+        "source-open-weights-vs-proprietary-ai-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-ai",
@@ -73,7 +76,8 @@
       "title": "Data sovereignty",
       "markdown": "courses/open-weights-vs-proprietary-ai/lessons/004.md",
       "sourceIds": [
-        "source-open-weights-vs-proprietary-ai-004"
+        "source-open-weights-vs-proprietary-ai-004",
+        "source-open-weights-vs-proprietary-ai-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-sovereignty",

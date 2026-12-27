@@ -3,7 +3,7 @@
   "title": "AI history",
   "description": "Early symbolic AI encoded explicit rules. Statistical methods learn regularities from examples.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 262,
+  "estimatedMinutes": 21,
+  "wordCount": 4043,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "AI history",
       "markdown": "courses/ai-history/lessons/001.md",
       "sourceIds": [
-        "source-ai-history-001"
+        "source-ai-history-001",
+        "source-ai-history-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-history",
@@ -45,7 +46,8 @@
       "title": "Machine learning",
       "markdown": "courses/ai-history/lessons/002.md",
       "sourceIds": [
-        "source-ai-history-002"
+        "source-ai-history-002",
+        "source-ai-history-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-machine-learning",
@@ -59,7 +61,8 @@
       "title": "Neural networks",
       "markdown": "courses/ai-history/lessons/003.md",
       "sourceIds": [
-        "source-ai-history-003"
+        "source-ai-history-003",
+        "source-ai-history-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-neural-networks",
@@ -73,7 +76,8 @@
       "title": "Theories of intelligence",
       "markdown": "courses/ai-history/lessons/004.md",
       "sourceIds": [
-        "source-ai-history-004"
+        "source-ai-history-004",
+        "source-ai-history-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-theories-of-intelligence",

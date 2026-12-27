@@ -3,7 +3,7 @@
   "title": "Cobalt",
   "description": "Cobalt helps stabilize certain battery cathodes. Much production accompanies copper or nickel.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 233,
+  "estimatedMinutes": 20,
+  "wordCount": 3990,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Cobalt",
       "markdown": "courses/cobalt/lessons/001.md",
       "sourceIds": [
-        "source-cobalt-001"
+        "source-cobalt-001",
+        "source-cobalt-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cobalt",
@@ -45,7 +46,8 @@
       "title": "Lithium",
       "markdown": "courses/cobalt/lessons/002.md",
       "sourceIds": [
-        "source-cobalt-002"
+        "source-cobalt-002",
+        "source-cobalt-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lithium",
@@ -59,7 +61,8 @@
       "title": "Nickel",
       "markdown": "courses/cobalt/lessons/003.md",
       "sourceIds": [
-        "source-cobalt-003"
+        "source-cobalt-003",
+        "source-cobalt-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nickel",
@@ -73,7 +76,8 @@
       "title": "Resource curse",
       "markdown": "courses/cobalt/lessons/004.md",
       "sourceIds": [
-        "source-cobalt-004"
+        "source-cobalt-004",
+        "source-cobalt-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-resource-curse",

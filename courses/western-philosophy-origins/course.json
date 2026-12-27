@@ -3,7 +3,7 @@
   "title": "Western philosophy origins",
   "description": "Early Greek philosophers sought general explanations of change, substance and knowledge.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 20,
+  "wordCount": 3994,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Western philosophy origins",
       "markdown": "courses/western-philosophy-origins/lessons/001.md",
       "sourceIds": [
-        "source-western-philosophy-origins-001"
+        "source-western-philosophy-origins-001",
+        "source-western-philosophy-origins-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-western-philosophy-origins",
@@ -45,7 +46,8 @@
       "title": "Socrates Plato Aristotle",
       "markdown": "courses/western-philosophy-origins/lessons/002.md",
       "sourceIds": [
-        "source-western-philosophy-origins-002"
+        "source-western-philosophy-origins-002",
+        "source-western-philosophy-origins-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-socrates-plato-aristotle",
@@ -59,7 +61,8 @@
       "title": "Epistemology",
       "markdown": "courses/western-philosophy-origins/lessons/003.md",
       "sourceIds": [
-        "source-western-philosophy-origins-003"
+        "source-western-philosophy-origins-003",
+        "source-western-philosophy-origins-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -73,7 +76,8 @@
       "title": "Ancient Greece",
       "markdown": "courses/western-philosophy-origins/lessons/004.md",
       "sourceIds": [
-        "source-western-philosophy-origins-004"
+        "source-western-philosophy-origins-004",
+        "source-western-philosophy-origins-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ancient-greece",

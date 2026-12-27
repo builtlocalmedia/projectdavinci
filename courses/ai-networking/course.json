@@ -3,7 +3,7 @@
   "title": "AI networking",
   "description": "Synchronized GPU jobs often generate bursts during collectives.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 309,
+  "estimatedMinutes": 23,
+  "wordCount": 4407,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "AI networking",
       "markdown": "courses/ai-networking/lessons/001.md",
       "sourceIds": [
-        "source-ai-networking-001"
+        "source-ai-networking-001",
+        "source-ai-networking-001-reading-1",
+        "source-ai-networking-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-networking",
@@ -45,7 +47,9 @@
       "title": "GPU interconnects",
       "markdown": "courses/ai-networking/lessons/002.md",
       "sourceIds": [
-        "source-ai-networking-002"
+        "source-ai-networking-002",
+        "source-ai-networking-002-reading-1",
+        "source-ai-networking-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gpu-interconnects",
@@ -59,7 +63,8 @@
       "title": "Collective communications",
       "markdown": "courses/ai-networking/lessons/003.md",
       "sourceIds": [
-        "source-ai-networking-003"
+        "source-ai-networking-003",
+        "source-ai-networking-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-collective-communications",
@@ -73,7 +78,8 @@
       "title": "Scale up and scale out",
       "markdown": "courses/ai-networking/lessons/004.md",
       "sourceIds": [
-        "source-ai-networking-004"
+        "source-ai-networking-004",
+        "source-ai-networking-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-scale-up-and-scale-out",
@@ -88,7 +94,10 @@
     "course-mixture-of-experts",
     "course-distributed-model-training"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-114.png",
+    "shared-assets/pdv-116.png"
+  ],
   "sources": "courses/ai-networking/sources.json",
   "quizzes": "courses/ai-networking/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

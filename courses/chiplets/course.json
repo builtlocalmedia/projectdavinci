@@ -3,7 +3,7 @@
   "title": "Chiplets",
   "description": "Chiplets partition a design across smaller dies, sometimes on different nodes.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 246,
+  "estimatedMinutes": 21,
+  "wordCount": 4182,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,10 @@
       "title": "Chiplets",
       "markdown": "courses/chiplets/lessons/001.md",
       "sourceIds": [
-        "source-chiplets-001"
+        "source-chiplets-001",
+        "source-chiplets-001-reading-1",
+        "source-chiplets-001-reading-2",
+        "source-chiplets-001-reading-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chiplets",
@@ -45,7 +48,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/chiplets/lessons/002.md",
       "sourceIds": [
-        "source-chiplets-002"
+        "source-chiplets-002",
+        "source-chiplets-002-reading-1",
+        "source-chiplets-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -59,7 +64,8 @@
       "title": "Advanced packaging",
       "markdown": "courses/chiplets/lessons/003.md",
       "sourceIds": [
-        "source-chiplets-003"
+        "source-chiplets-003",
+        "source-chiplets-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-advanced-packaging",
@@ -73,7 +79,8 @@
       "title": "AI accelerators",
       "markdown": "courses/chiplets/lessons/004.md",
       "sourceIds": [
-        "source-chiplets-004"
+        "source-chiplets-004",
+        "source-chiplets-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-accelerators",
@@ -88,7 +95,9 @@
     "course-tsmc-samsung-intel",
     "course-fabless-business-model"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-138.png"
+  ],
   "sources": "courses/chiplets/sources.json",
   "quizzes": "courses/chiplets/quizzes.json",
   "guideId": "discipline-semiconductors"

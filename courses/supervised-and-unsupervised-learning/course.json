@@ -3,7 +3,7 @@
   "title": "Supervised and unsupervised learning",
   "description": "Supervised learning uses targets. Unsupervised learning seeks structure without those labels.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 253,
+  "estimatedMinutes": 20,
+  "wordCount": 3925,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Supervised and unsupervised learning",
       "markdown": "courses/supervised-and-unsupervised-learning/lessons/001.md",
       "sourceIds": [
-        "source-supervised-and-unsupervised-learning-001"
+        "source-supervised-and-unsupervised-learning-001",
+        "source-supervised-and-unsupervised-learning-001-reading-1",
+        "source-supervised-and-unsupervised-learning-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supervised-and-unsupervised-learning",
@@ -45,7 +47,8 @@
       "title": "Machine learning",
       "markdown": "courses/supervised-and-unsupervised-learning/lessons/002.md",
       "sourceIds": [
-        "source-supervised-and-unsupervised-learning-002"
+        "source-supervised-and-unsupervised-learning-002",
+        "source-supervised-and-unsupervised-learning-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-machine-learning",
@@ -59,7 +62,8 @@
       "title": "Embeddings",
       "markdown": "courses/supervised-and-unsupervised-learning/lessons/003.md",
       "sourceIds": [
-        "source-supervised-and-unsupervised-learning-003"
+        "source-supervised-and-unsupervised-learning-003",
+        "source-supervised-and-unsupervised-learning-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-embeddings",
@@ -73,7 +77,8 @@
       "title": "AI and employment",
       "markdown": "courses/supervised-and-unsupervised-learning/lessons/004.md",
       "sourceIds": [
-        "source-supervised-and-unsupervised-learning-004"
+        "source-supervised-and-unsupervised-learning-004",
+        "source-supervised-and-unsupervised-learning-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-and-employment",

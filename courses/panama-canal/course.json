@@ -3,7 +3,7 @@
   "title": "Panama Canal",
   "description": "Panama’s locks lift vessels using freshwater. Drought can constrain draft and daily passages.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 22,
+  "wordCount": 4377,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Panama Canal",
       "markdown": "courses/panama-canal/lessons/001.md",
       "sourceIds": [
-        "source-panama-canal-001"
+        "source-panama-canal-001",
+        "source-panama-canal-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-panama-canal",
@@ -45,7 +46,8 @@
       "title": "Water scarcity",
       "markdown": "courses/panama-canal/lessons/002.md",
       "sourceIds": [
-        "source-panama-canal-002"
+        "source-panama-canal-002",
+        "source-panama-canal-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -59,7 +61,8 @@
       "title": "Ports",
       "markdown": "courses/panama-canal/lessons/003.md",
       "sourceIds": [
-        "source-panama-canal-003"
+        "source-panama-canal-003",
+        "source-panama-canal-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -73,7 +76,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/panama-canal/lessons/004.md",
       "sourceIds": [
-        "source-panama-canal-004"
+        "source-panama-canal-004",
+        "source-panama-canal-004-reading-1",
+        "source-panama-canal-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -88,7 +93,9 @@
     "course-container-ship-economics",
     "course-us-freight-rail"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-23.png"
+  ],
   "sources": "courses/panama-canal/sources.json",
   "quizzes": "courses/panama-canal/quizzes.json",
   "guideId": "discipline-trade-logistics"

@@ -3,7 +3,7 @@
   "title": "Napoleonic Wars",
   "description": "Mass mobilization and repeated coalitions transformed European warfare.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 232,
+  "estimatedMinutes": 22,
+  "wordCount": 4225,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Napoleonic Wars",
       "markdown": "courses/napoleonic-wars/lessons/001.md",
       "sourceIds": [
-        "source-napoleonic-wars-001"
+        "source-napoleonic-wars-001",
+        "source-napoleonic-wars-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-napoleonic-wars",
@@ -45,7 +46,8 @@
       "title": "American Revolution",
       "markdown": "courses/napoleonic-wars/lessons/002.md",
       "sourceIds": [
-        "source-napoleonic-wars-002"
+        "source-napoleonic-wars-002",
+        "source-napoleonic-wars-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-american-revolution",
@@ -59,7 +61,9 @@
       "title": "Military logistics",
       "markdown": "courses/napoleonic-wars/lessons/003.md",
       "sourceIds": [
-        "source-napoleonic-wars-003"
+        "source-napoleonic-wars-003",
+        "source-napoleonic-wars-003-reading-1",
+        "source-napoleonic-wars-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-logistics",
@@ -73,7 +77,8 @@
       "title": "Russia",
       "markdown": "courses/napoleonic-wars/lessons/004.md",
       "sourceIds": [
-        "source-napoleonic-wars-004"
+        "source-napoleonic-wars-004",
+        "source-napoleonic-wars-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-russia",
@@ -88,7 +93,9 @@
     "course-world-war-ii",
     "course-cold-war"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-3.png"
+  ],
   "sources": "courses/napoleonic-wars/sources.json",
   "quizzes": "courses/napoleonic-wars/quizzes.json",
   "guideId": "discipline-world-history"

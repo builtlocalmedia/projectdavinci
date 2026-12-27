@@ -3,7 +3,7 @@
   "title": "Industrial Revolution",
   "description": "Fossil energy, mechanization and factory organization expanded output per worker in key sectors.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 20,
+  "wordCount": 3955,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Industrial Revolution",
       "markdown": "courses/industrial-revolution/lessons/001.md",
       "sourceIds": [
-        "source-industrial-revolution-001"
+        "source-industrial-revolution-001",
+        "source-industrial-revolution-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-industrial-revolution",
@@ -45,7 +46,8 @@
       "title": "Coal and industry",
       "markdown": "courses/industrial-revolution/lessons/002.md",
       "sourceIds": [
-        "source-industrial-revolution-002"
+        "source-industrial-revolution-002",
+        "source-industrial-revolution-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-coal-and-industry",
@@ -59,7 +61,8 @@
       "title": "Creative destruction",
       "markdown": "courses/industrial-revolution/lessons/003.md",
       "sourceIds": [
-        "source-industrial-revolution-003"
+        "source-industrial-revolution-003",
+        "source-industrial-revolution-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",
@@ -73,7 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/industrial-revolution/lessons/004.md",
       "sourceIds": [
-        "source-industrial-revolution-004"
+        "source-industrial-revolution-004",
+        "source-industrial-revolution-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",

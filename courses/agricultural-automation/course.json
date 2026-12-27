@@ -3,7 +3,7 @@
   "title": "Agricultural automation",
   "description": "Guidance systems, sensors and automated application can target inputs more precisely.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 231,
+  "estimatedMinutes": 20,
+  "wordCount": 3919,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Agricultural automation",
       "markdown": "courses/agricultural-automation/lessons/001.md",
       "sourceIds": [
-        "source-agricultural-automation-001"
+        "source-agricultural-automation-001",
+        "source-agricultural-automation-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-agricultural-automation",
@@ -45,7 +46,8 @@
       "title": "Robotics and automation",
       "markdown": "courses/agricultural-automation/lessons/002.md",
       "sourceIds": [
-        "source-agricultural-automation-002"
+        "source-agricultural-automation-002",
+        "source-agricultural-automation-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-robotics-and-automation",
@@ -59,7 +61,8 @@
       "title": "Agricultural economics",
       "markdown": "courses/agricultural-automation/lessons/003.md",
       "sourceIds": [
-        "source-agricultural-automation-003"
+        "source-agricultural-automation-003",
+        "source-agricultural-automation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-agricultural-economics",
@@ -73,7 +76,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/agricultural-automation/lessons/004.md",
       "sourceIds": [
-        "source-agricultural-automation-004"
+        "source-agricultural-automation-004",
+        "source-agricultural-automation-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",

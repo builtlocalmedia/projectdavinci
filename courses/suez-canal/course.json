@@ -3,7 +3,7 @@
   "title": "Suez Canal",
   "description": "Suez avoids the Cape detour but requires secure Red Sea access.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 252,
+  "estimatedMinutes": 22,
+  "wordCount": 4288,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Suez Canal",
       "markdown": "courses/suez-canal/lessons/001.md",
       "sourceIds": [
-        "source-suez-canal-001"
+        "source-suez-canal-001",
+        "source-suez-canal-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-suez-canal",
@@ -45,7 +46,8 @@
       "title": "Bab el Mandeb",
       "markdown": "courses/suez-canal/lessons/002.md",
       "sourceIds": [
-        "source-suez-canal-002"
+        "source-suez-canal-002",
+        "source-suez-canal-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bab-el-mandeb",
@@ -59,7 +61,8 @@
       "title": "Container ship economics",
       "markdown": "courses/suez-canal/lessons/003.md",
       "sourceIds": [
-        "source-suez-canal-003"
+        "source-suez-canal-003",
+        "source-suez-canal-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-container-ship-economics",
@@ -73,7 +76,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/suez-canal/lessons/004.md",
       "sourceIds": [
-        "source-suez-canal-004"
+        "source-suez-canal-004",
+        "source-suez-canal-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -88,7 +92,10 @@
     "course-turkish-straits",
     "course-bab-el-mandeb"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-22.png",
+    "shared-assets/pdv-25.png"
+  ],
   "sources": "courses/suez-canal/sources.json",
   "quizzes": "courses/suez-canal/quizzes.json",
   "guideId": "discipline-trade-logistics"

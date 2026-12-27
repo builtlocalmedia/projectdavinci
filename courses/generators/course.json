@@ -3,7 +3,7 @@
   "title": "Generators",
   "description": "Changing magnetic flux through windings induces voltage.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 252,
+  "estimatedMinutes": 21,
+  "wordCount": 4063,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Generators",
       "markdown": "courses/generators/lessons/001.md",
       "sourceIds": [
-        "source-generators-001"
+        "source-generators-001",
+        "source-generators-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -45,7 +46,9 @@
       "title": "Electricity basics",
       "markdown": "courses/generators/lessons/002.md",
       "sourceIds": [
-        "source-generators-002"
+        "source-generators-002",
+        "source-generators-002-reading-1",
+        "source-generators-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electricity-basics",
@@ -59,7 +62,8 @@
       "title": "Frequency synchronization",
       "markdown": "courses/generators/lessons/003.md",
       "sourceIds": [
-        "source-generators-003"
+        "source-generators-003",
+        "source-generators-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frequency-synchronization",
@@ -73,7 +77,9 @@
       "title": "Grid inertia",
       "markdown": "courses/generators/lessons/004.md",
       "sourceIds": [
-        "source-generators-004"
+        "source-generators-004",
+        "source-generators-004-reading-1",
+        "source-generators-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grid-inertia",
@@ -88,7 +94,9 @@
     "course-high-voltage-transmission",
     "course-power-markets"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-74.png"
+  ],
   "sources": "courses/generators/sources.json",
   "quizzes": "courses/generators/quizzes.json",
   "guideId": "discipline-power-grids"

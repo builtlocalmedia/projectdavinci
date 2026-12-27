@@ -3,7 +3,7 @@
   "title": "Africa",
   "description": "Landlocked African economies rely on neighbors’ ports and customs systems.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4151,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Africa",
       "markdown": "courses/africa/lessons/001.md",
       "sourceIds": [
-        "source-africa-001"
+        "source-africa-001",
+        "source-africa-001-reading-1",
+        "source-africa-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-africa",
@@ -45,7 +47,8 @@
       "title": "Ports",
       "markdown": "courses/africa/lessons/002.md",
       "sourceIds": [
-        "source-africa-002"
+        "source-africa-002",
+        "source-africa-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -59,7 +62,8 @@
       "title": "Water scarcity",
       "markdown": "courses/africa/lessons/003.md",
       "sourceIds": [
-        "source-africa-003"
+        "source-africa-003",
+        "source-africa-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -73,7 +77,8 @@
       "title": "Africa population",
       "markdown": "courses/africa/lessons/004.md",
       "sourceIds": [
-        "source-africa-004"
+        "source-africa-004",
+        "source-africa-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-africa-population",
@@ -88,7 +93,9 @@
     "course-taiwan",
     "course-greenland"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-11.png"
+  ],
   "sources": "courses/africa/sources.json",
   "quizzes": "courses/africa/quizzes.json",
   "guideId": "discipline-geopolitics"

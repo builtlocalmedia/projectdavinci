@@ -3,7 +3,7 @@
   "title": "Reasoning models",
   "description": "Some systems spend extra computation exploring or checking intermediate solutions.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 259,
+  "estimatedMinutes": 21,
+  "wordCount": 4196,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Reasoning models",
       "markdown": "courses/reasoning-models/lessons/001.md",
       "sourceIds": [
-        "source-reasoning-models-001"
+        "source-reasoning-models-001",
+        "source-reasoning-models-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reasoning-models",
@@ -45,7 +46,8 @@
       "title": "Post training and alignment",
       "markdown": "courses/reasoning-models/lessons/002.md",
       "sourceIds": [
-        "source-reasoning-models-002"
+        "source-reasoning-models-002",
+        "source-reasoning-models-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-post-training-and-alignment",
@@ -59,7 +61,8 @@
       "title": "AI agents",
       "markdown": "courses/reasoning-models/lessons/003.md",
       "sourceIds": [
-        "source-reasoning-models-003"
+        "source-reasoning-models-003",
+        "source-reasoning-models-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-agents",
@@ -73,7 +76,8 @@
       "title": "Inference economics",
       "markdown": "courses/reasoning-models/lessons/004.md",
       "sourceIds": [
-        "source-reasoning-models-004"
+        "source-reasoning-models-004",
+        "source-reasoning-models-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-economics",

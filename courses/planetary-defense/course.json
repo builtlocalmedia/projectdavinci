@@ -3,7 +3,7 @@
   "title": "Planetary defense",
   "description": "Early discovery extends the time available to refine an orbit and assess possible deflection.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 267,
+  "estimatedMinutes": 20,
+  "wordCount": 3955,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Planetary defense",
       "markdown": "courses/planetary-defense/lessons/001.md",
       "sourceIds": [
-        "source-planetary-defense-001"
+        "source-planetary-defense-001",
+        "source-planetary-defense-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-planetary-defense",
@@ -45,7 +46,8 @@
       "title": "Orbital mechanics",
       "markdown": "courses/planetary-defense/lessons/002.md",
       "sourceIds": [
-        "source-planetary-defense-002"
+        "source-planetary-defense-002",
+        "source-planetary-defense-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-orbital-mechanics",
@@ -59,7 +61,8 @@
       "title": "Classical mechanics",
       "markdown": "courses/planetary-defense/lessons/003.md",
       "sourceIds": [
-        "source-planetary-defense-003"
+        "source-planetary-defense-003",
+        "source-planetary-defense-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-mechanics",
@@ -73,7 +76,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/planetary-defense/lessons/004.md",
       "sourceIds": [
-        "source-planetary-defense-004"
+        "source-planetary-defense-004",
+        "source-planetary-defense-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",

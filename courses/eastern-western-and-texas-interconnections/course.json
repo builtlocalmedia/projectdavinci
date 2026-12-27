@@ -3,7 +3,7 @@
   "title": "Eastern Western and Texas interconnections",
   "description": "Most contiguous US demand lies within three large synchronous regions. Controlled links exchange limited power across boundaries.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 249,
+  "estimatedMinutes": 21,
+  "wordCount": 4013,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Eastern Western and Texas interconnections",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/001.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-001"
+        "source-eastern-western-and-texas-interconnections-001",
+        "source-eastern-western-and-texas-interconnections-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-eastern-western-and-texas-interconnections",
@@ -45,7 +46,8 @@
       "title": "US electric grid",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/002.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-002"
+        "source-eastern-western-and-texas-interconnections-002",
+        "source-eastern-western-and-texas-interconnections-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-electric-grid",
@@ -59,7 +61,8 @@
       "title": "HVDC",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/003.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-003"
+        "source-eastern-western-and-texas-interconnections-003",
+        "source-eastern-western-and-texas-interconnections-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hvdc",
@@ -73,7 +76,8 @@
       "title": "Power markets",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/004.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-004"
+        "source-eastern-western-and-texas-interconnections-004",
+        "source-eastern-western-and-texas-interconnections-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",

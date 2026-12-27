@@ -3,7 +3,7 @@
   "title": "Freshwater geopolitics",
   "description": "Upstream storage changes downstream timing even if annual river flow barely changes.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 22,
+  "wordCount": 4250,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Freshwater geopolitics",
       "markdown": "courses/freshwater-geopolitics/lessons/001.md",
       "sourceIds": [
-        "source-freshwater-geopolitics-001"
+        "source-freshwater-geopolitics-001",
+        "source-freshwater-geopolitics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-freshwater-geopolitics",
@@ -45,7 +46,8 @@
       "title": "Transboundary river disputes",
       "markdown": "courses/freshwater-geopolitics/lessons/002.md",
       "sourceIds": [
-        "source-freshwater-geopolitics-002"
+        "source-freshwater-geopolitics-002",
+        "source-freshwater-geopolitics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transboundary-river-disputes",
@@ -59,7 +61,8 @@
       "title": "Nile water politics",
       "markdown": "courses/freshwater-geopolitics/lessons/003.md",
       "sourceIds": [
-        "source-freshwater-geopolitics-003"
+        "source-freshwater-geopolitics-003",
+        "source-freshwater-geopolitics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nile-water-politics",
@@ -73,7 +76,9 @@
       "title": "Europe",
       "markdown": "courses/freshwater-geopolitics/lessons/004.md",
       "sourceIds": [
-        "source-freshwater-geopolitics-004"
+        "source-freshwater-geopolitics-004",
+        "source-freshwater-geopolitics-004-reading-1",
+        "source-freshwater-geopolitics-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-europe",
@@ -88,7 +93,10 @@
     "course-oil-extraction",
     "course-oil-refining"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-277.png",
+    "shared-assets/pdv-8.png"
+  ],
   "sources": "courses/freshwater-geopolitics/sources.json",
   "quizzes": "courses/freshwater-geopolitics/quizzes.json",
   "guideId": "discipline-energy"

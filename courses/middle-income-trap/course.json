@@ -3,7 +3,7 @@
   "title": "Middle income trap",
   "description": "Early growth through labor shifts and imitation may slow as wages rise.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 249,
+  "estimatedMinutes": 21,
+  "wordCount": 4158,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Middle income trap",
       "markdown": "courses/middle-income-trap/lessons/001.md",
       "sourceIds": [
-        "source-middle-income-trap-001"
+        "source-middle-income-trap-001",
+        "source-middle-income-trap-001-reading-1",
+        "source-middle-income-trap-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-middle-income-trap",
@@ -45,7 +47,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/middle-income-trap/lessons/002.md",
       "sourceIds": [
-        "source-middle-income-trap-002"
+        "source-middle-income-trap-002",
+        "source-middle-income-trap-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -59,7 +62,9 @@
       "title": "India demographics",
       "markdown": "courses/middle-income-trap/lessons/003.md",
       "sourceIds": [
-        "source-middle-income-trap-003"
+        "source-middle-income-trap-003",
+        "source-middle-income-trap-003-reading-1",
+        "source-middle-income-trap-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-india-demographics",
@@ -73,7 +78,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/middle-income-trap/lessons/004.md",
       "sourceIds": [
-        "source-middle-income-trap-004"
+        "source-middle-income-trap-004",
+        "source-middle-income-trap-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",

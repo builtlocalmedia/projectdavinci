@@ -3,7 +3,7 @@
   "title": "Inference economics",
   "description": "Serving cost depends on utilization, context length, output length and hardware.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 275,
+  "estimatedMinutes": 22,
+  "wordCount": 4280,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Inference economics",
       "markdown": "courses/inference-economics/lessons/001.md",
       "sourceIds": [
-        "source-inference-economics-001"
+        "source-inference-economics-001",
+        "source-inference-economics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-economics",
@@ -45,7 +46,9 @@
       "title": "Inference optimization",
       "markdown": "courses/inference-economics/lessons/002.md",
       "sourceIds": [
-        "source-inference-economics-002"
+        "source-inference-economics-002",
+        "source-inference-economics-002-reading-1",
+        "source-inference-economics-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-optimization",
@@ -59,7 +62,9 @@
       "title": "Context windows",
       "markdown": "courses/inference-economics/lessons/003.md",
       "sourceIds": [
-        "source-inference-economics-003"
+        "source-inference-economics-003",
+        "source-inference-economics-003-reading-1",
+        "source-inference-economics-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-context-windows",
@@ -73,7 +78,8 @@
       "title": "Jevons paradox",
       "markdown": "courses/inference-economics/lessons/004.md",
       "sourceIds": [
-        "source-inference-economics-004"
+        "source-inference-economics-004",
+        "source-inference-economics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jevons-paradox",
@@ -88,7 +94,9 @@
     "course-sovereign-ai",
     "course-ai-and-employment"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-324.png"
+  ],
   "sources": "courses/inference-economics/sources.json",
   "quizzes": "courses/inference-economics/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

@@ -3,7 +3,7 @@
   "title": "AI scaling limits",
   "description": "Larger training runs require chips, energy, data and efficient communication.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 265,
+  "estimatedMinutes": 22,
+  "wordCount": 4249,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "AI scaling limits",
       "markdown": "courses/ai-scaling-limits/lessons/001.md",
       "sourceIds": [
-        "source-ai-scaling-limits-001"
+        "source-ai-scaling-limits-001",
+        "source-ai-scaling-limits-001-reading-1",
+        "source-ai-scaling-limits-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-scaling-limits",
@@ -45,7 +47,8 @@
       "title": "Frontier model training costs",
       "markdown": "courses/ai-scaling-limits/lessons/002.md",
       "sourceIds": [
-        "source-ai-scaling-limits-002"
+        "source-ai-scaling-limits-002",
+        "source-ai-scaling-limits-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frontier-model-training-costs",
@@ -59,7 +62,8 @@
       "title": "AI electricity demand",
       "markdown": "courses/ai-scaling-limits/lessons/003.md",
       "sourceIds": [
-        "source-ai-scaling-limits-003"
+        "source-ai-scaling-limits-003",
+        "source-ai-scaling-limits-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -73,7 +77,8 @@
       "title": "Moore’s law",
       "markdown": "courses/ai-scaling-limits/lessons/004.md",
       "sourceIds": [
-        "source-ai-scaling-limits-004"
+        "source-ai-scaling-limits-004",
+        "source-ai-scaling-limits-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-moores-law",

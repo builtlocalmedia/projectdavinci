@@ -3,7 +3,7 @@
   "title": "Drone warfare history",
   "description": "Uncrewed aviation evolved from reconnaissance and target aircraft into diverse systems.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 233,
+  "estimatedMinutes": 21,
+  "wordCount": 4121,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Drone warfare history",
       "markdown": "courses/drone-warfare-history/lessons/001.md",
       "sourceIds": [
-        "source-drone-warfare-history-001"
+        "source-drone-warfare-history-001",
+        "source-drone-warfare-history-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-drone-warfare-history",
@@ -45,7 +46,8 @@
       "title": "Air superiority",
       "markdown": "courses/drone-warfare-history/lessons/002.md",
       "sourceIds": [
-        "source-drone-warfare-history-002"
+        "source-drone-warfare-history-002",
+        "source-drone-warfare-history-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-air-superiority",
@@ -59,7 +61,8 @@
       "title": "Robotics and physical AI",
       "markdown": "courses/drone-warfare-history/lessons/003.md",
       "sourceIds": [
-        "source-drone-warfare-history-003"
+        "source-drone-warfare-history-003",
+        "source-drone-warfare-history-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-robotics-and-physical-ai",
@@ -73,7 +76,9 @@
       "title": "Defense procurement",
       "markdown": "courses/drone-warfare-history/lessons/004.md",
       "sourceIds": [
-        "source-drone-warfare-history-004"
+        "source-drone-warfare-history-004",
+        "source-drone-warfare-history-004-reading-1",
+        "source-drone-warfare-history-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-procurement",

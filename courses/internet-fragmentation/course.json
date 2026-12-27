@@ -3,7 +3,7 @@
   "title": "Internet fragmentation",
   "description": "Legal restrictions, filtering and incompatible standards can divide connectivity.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 226,
+  "estimatedMinutes": 21,
+  "wordCount": 4088,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Internet fragmentation",
       "markdown": "courses/internet-fragmentation/lessons/001.md",
       "sourceIds": [
-        "source-internet-fragmentation-001"
+        "source-internet-fragmentation-001",
+        "source-internet-fragmentation-001-reading-1",
+        "source-internet-fragmentation-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-fragmentation",
@@ -45,7 +47,8 @@
       "title": "Internet governance",
       "markdown": "courses/internet-fragmentation/lessons/002.md",
       "sourceIds": [
-        "source-internet-fragmentation-002"
+        "source-internet-fragmentation-002",
+        "source-internet-fragmentation-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -59,7 +62,8 @@
       "title": "Internet exchange points",
       "markdown": "courses/internet-fragmentation/lessons/003.md",
       "sourceIds": [
-        "source-internet-fragmentation-003"
+        "source-internet-fragmentation-003",
+        "source-internet-fragmentation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-exchange-points",
@@ -73,7 +77,9 @@
       "title": "Telecommunications sovereignty",
       "markdown": "courses/internet-fragmentation/lessons/004.md",
       "sourceIds": [
-        "source-internet-fragmentation-004"
+        "source-internet-fragmentation-004",
+        "source-internet-fragmentation-004-reading-1",
+        "source-internet-fragmentation-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecommunications-sovereignty",

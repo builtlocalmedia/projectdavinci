@@ -3,7 +3,7 @@
   "title": "Agricultural supply chains",
   "description": "Harvests arrive seasonally while food demand persists year-round.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 20,
+  "wordCount": 3951,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Agricultural supply chains",
       "markdown": "courses/agricultural-supply-chains/lessons/001.md",
       "sourceIds": [
-        "source-agricultural-supply-chains-001"
+        "source-agricultural-supply-chains-001",
+        "source-agricultural-supply-chains-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-agricultural-supply-chains",
@@ -45,7 +46,8 @@
       "title": "Global food production",
       "markdown": "courses/agricultural-supply-chains/lessons/002.md",
       "sourceIds": [
-        "source-agricultural-supply-chains-002"
+        "source-agricultural-supply-chains-002",
+        "source-agricultural-supply-chains-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-food-production",
@@ -59,7 +61,8 @@
       "title": "Ports",
       "markdown": "courses/agricultural-supply-chains/lessons/003.md",
       "sourceIds": [
-        "source-agricultural-supply-chains-003"
+        "source-agricultural-supply-chains-003",
+        "source-agricultural-supply-chains-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -73,7 +76,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/agricultural-supply-chains/lessons/004.md",
       "sourceIds": [
-        "source-agricultural-supply-chains-004"
+        "source-agricultural-supply-chains-004",
+        "source-agricultural-supply-chains-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -88,7 +92,10 @@
     "course-ukrainian-agriculture",
     "course-water-scarcity"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-270.png",
+    "shared-assets/pdv-264.png"
+  ],
   "sources": "courses/agricultural-supply-chains/sources.json",
   "quizzes": "courses/agricultural-supply-chains/quizzes.json",
   "guideId": "discipline-food-water"

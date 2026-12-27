@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/oil-refining/course.json",
-    "bytes": 2788,
-    "sha256": "6f673f221c7acca6bba7289263a875125c864284435e488245ff709dc09eb20d"
+    "bytes": 3035,
+    "sha256": "1e0b302d26f0185ba095e3960705477a54e3c63e4b59c4780761ccd583697b4a"
   },
   {
     "path": "courses/oil-refining/lessons/001.md",
-    "bytes": 472,
-    "sha256": "986b7ac6392ae93a4095f44a62c4f70d2df604873b4b46ad36985bbed7033654"
+    "bytes": 7311,
+    "sha256": "7b31ddf8b62e7e738bc32a263e691c828c98c9d1cc23dbf6125096dc1daf185a"
   },
   {
     "path": "courses/oil-refining/lessons/002.md",
-    "bytes": 394,
-    "sha256": "9b00a3b1d1e424fd4ce6a6fbb52e57e27a30373019534a72db1524d04abc1135"
+    "bytes": 6536,
+    "sha256": "20b84a42de9af582e4c38de233bc8aae85ad505c51ffca2de2920b90d0d0c0d0"
   },
   {
     "path": "courses/oil-refining/lessons/003.md",
-    "bytes": 415,
-    "sha256": "461832b428f0453c8016a19d65728e0cf148d09b1997786abb8ced1e7d2cbccd"
+    "bytes": 6191,
+    "sha256": "8f90f3d95746b0d758128b9aa0c410e411c40afbf216de9bef99e8fc9d47d377"
   },
   {
     "path": "courses/oil-refining/lessons/004.md",
-    "bytes": 474,
-    "sha256": "c6961cdf02aebe3444ebcf221c31cfda0dc8225140eb42453e7015961416742d"
+    "bytes": 8058,
+    "sha256": "b4753caf18be33f80bd20dec389472c058a43fafae87ef59357a7fbd7f2fbd9b"
   },
   {
     "path": "courses/oil-refining/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/oil-refining/sources.json",
-    "bytes": 785,
-    "sha256": "8fb8290a773aa81c262f10b01f26a7ba535bd4faccbaec09e5a5d124d99362a1"
+    "bytes": 1731,
+    "sha256": "2cab0abd3123a16433554c67f30ba5c91d197f852dff796fd64027c9773a6fff"
+  },
+  {
+    "path": "shared-assets/pdv-35.png",
+    "bytes": 26406,
+    "sha256": "e763a9c2c39c6d522d70f780a6bfc9a3fdc3e6dc7a580853a344f9329a1ea264"
+  },
+  {
+    "path": "shared-assets/pdv-4.png",
+    "bytes": 64204,
+    "sha256": "17a9b47bca31e516dac4b30ea1fb2f4e8622decc197fd1b40b6aa16dac76da58"
   }
 ]

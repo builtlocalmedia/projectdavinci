@@ -3,7 +3,7 @@
   "title": "Chip fabrication",
   "description": "Fabrication repeats deposition, patterning, etching and measurement.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 22,
+  "wordCount": 4216,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Chip fabrication",
       "markdown": "courses/chip-fabrication/lessons/001.md",
       "sourceIds": [
-        "source-chip-fabrication-001"
+        "source-chip-fabrication-001",
+        "source-chip-fabrication-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -45,7 +46,8 @@
       "title": "Silicon wafers",
       "markdown": "courses/chip-fabrication/lessons/002.md",
       "sourceIds": [
-        "source-chip-fabrication-002"
+        "source-chip-fabrication-002",
+        "source-chip-fabrication-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-silicon-wafers",
@@ -59,7 +61,8 @@
       "title": "Photolithography",
       "markdown": "courses/chip-fabrication/lessons/003.md",
       "sourceIds": [
-        "source-chip-fabrication-003"
+        "source-chip-fabrication-003",
+        "source-chip-fabrication-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-photolithography",
@@ -73,7 +76,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/chip-fabrication/lessons/004.md",
       "sourceIds": [
-        "source-chip-fabrication-004"
+        "source-chip-fabrication-004",
+        "source-chip-fabrication-004-reading-1",
+        "source-chip-fabrication-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -88,7 +93,10 @@
     "course-manufacturing-yield",
     "course-advanced-packaging"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-133.png",
+    "shared-assets/pdv-138.png"
+  ],
   "sources": "courses/chip-fabrication/sources.json",
   "quizzes": "courses/chip-fabrication/quizzes.json",
   "guideId": "discipline-semiconductors"

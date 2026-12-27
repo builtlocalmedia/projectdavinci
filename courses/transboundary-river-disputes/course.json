@@ -3,7 +3,7 @@
   "title": "Transboundary river disputes",
   "description": "Shared basins link upstream choices with downstream farms and cities.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 252,
+  "estimatedMinutes": 21,
+  "wordCount": 4171,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Transboundary river disputes",
       "markdown": "courses/transboundary-river-disputes/lessons/001.md",
       "sourceIds": [
-        "source-transboundary-river-disputes-001"
+        "source-transboundary-river-disputes-001",
+        "source-transboundary-river-disputes-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transboundary-river-disputes",
@@ -45,7 +46,8 @@
       "title": "Freshwater geopolitics",
       "markdown": "courses/transboundary-river-disputes/lessons/002.md",
       "sourceIds": [
-        "source-transboundary-river-disputes-002"
+        "source-transboundary-river-disputes-002",
+        "source-transboundary-river-disputes-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-freshwater-geopolitics",
@@ -59,7 +61,8 @@
       "title": "Nile water politics",
       "markdown": "courses/transboundary-river-disputes/lessons/003.md",
       "sourceIds": [
-        "source-transboundary-river-disputes-003"
+        "source-transboundary-river-disputes-003",
+        "source-transboundary-river-disputes-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nile-water-politics",
@@ -73,7 +76,8 @@
       "title": "Game theory",
       "markdown": "courses/transboundary-river-disputes/lessons/004.md",
       "sourceIds": [
-        "source-transboundary-river-disputes-004"
+        "source-transboundary-river-disputes-004",
+        "source-transboundary-river-disputes-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-game-theory",
@@ -88,7 +92,9 @@
     "course-agricultural-automation",
     "course-fisheries"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-277.png"
+  ],
   "sources": "courses/transboundary-river-disputes/sources.json",
   "quizzes": "courses/transboundary-river-disputes/quizzes.json",
   "guideId": "discipline-food-water"

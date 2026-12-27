@@ -3,7 +3,7 @@
   "title": "Mexico",
   "description": "Mexican factories can replenish US plants by truck within a shared production system.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 246,
+  "estimatedMinutes": 20,
+  "wordCount": 3968,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Mexico",
       "markdown": "courses/mexico/lessons/001.md",
       "sourceIds": [
-        "source-mexico-001"
+        "source-mexico-001",
+        "source-mexico-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-mexico",
@@ -45,7 +46,8 @@
       "title": "Nearshoring and reshoring",
       "markdown": "courses/mexico/lessons/002.md",
       "sourceIds": [
-        "source-mexico-002"
+        "source-mexico-002",
+        "source-mexico-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nearshoring-and-reshoring",
@@ -59,7 +61,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/mexico/lessons/003.md",
       "sourceIds": [
-        "source-mexico-003"
+        "source-mexico-003",
+        "source-mexico-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -73,7 +76,8 @@
       "title": "Tariffs",
       "markdown": "courses/mexico/lessons/004.md",
       "sourceIds": [
-        "source-mexico-004"
+        "source-mexico-004",
+        "source-mexico-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tariffs",
@@ -88,7 +92,9 @@
     "course-us-freight-rail",
     "course-just-in-time-manufacturing"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-6.png"
+  ],
   "sources": "courses/mexico/sources.json",
   "quizzes": "courses/mexico/quizzes.json",
   "guideId": "discipline-geopolitics"

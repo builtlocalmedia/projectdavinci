@@ -3,7 +3,7 @@
   "title": "Context windows",
   "description": "A context window bounds tokens available in a request, including room needed for generation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 271,
+  "estimatedMinutes": 23,
+  "wordCount": 4402,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Context windows",
       "markdown": "courses/context-windows/lessons/001.md",
       "sourceIds": [
-        "source-context-windows-001"
+        "source-context-windows-001",
+        "source-context-windows-001-reading-1",
+        "source-context-windows-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-context-windows",
@@ -45,7 +47,9 @@
       "title": "Attention mechanisms",
       "markdown": "courses/context-windows/lessons/002.md",
       "sourceIds": [
-        "source-context-windows-002"
+        "source-context-windows-002",
+        "source-context-windows-002-reading-1",
+        "source-context-windows-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-attention-mechanisms",
@@ -59,7 +63,9 @@
       "title": "Inference optimization",
       "markdown": "courses/context-windows/lessons/003.md",
       "sourceIds": [
-        "source-context-windows-003"
+        "source-context-windows-003",
+        "source-context-windows-003-reading-1",
+        "source-context-windows-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-optimization",
@@ -73,7 +79,8 @@
       "title": "Inference economics",
       "markdown": "courses/context-windows/lessons/004.md",
       "sourceIds": [
-        "source-context-windows-004"
+        "source-context-windows-004",
+        "source-context-windows-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-economics",

@@ -3,7 +3,7 @@
   "title": "Liquid cooling",
   "description": "Coolant carries heat from cold plates to a separate rejection system.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 267,
+  "estimatedMinutes": 21,
+  "wordCount": 4197,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Liquid cooling",
       "markdown": "courses/liquid-cooling/lessons/001.md",
       "sourceIds": [
-        "source-liquid-cooling-001"
+        "source-liquid-cooling-001",
+        "source-liquid-cooling-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquid-cooling",
@@ -45,7 +46,8 @@
       "title": "AI data centers",
       "markdown": "courses/liquid-cooling/lessons/002.md",
       "sourceIds": [
-        "source-liquid-cooling-002"
+        "source-liquid-cooling-002",
+        "source-liquid-cooling-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-data-centers",
@@ -59,7 +61,8 @@
       "title": "Thermodynamics",
       "markdown": "courses/liquid-cooling/lessons/003.md",
       "sourceIds": [
-        "source-liquid-cooling-003"
+        "source-liquid-cooling-003",
+        "source-liquid-cooling-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -73,7 +76,8 @@
       "title": "Data center power distribution",
       "markdown": "courses/liquid-cooling/lessons/004.md",
       "sourceIds": [
-        "source-liquid-cooling-004"
+        "source-liquid-cooling-004",
+        "source-liquid-cooling-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-center-power-distribution",

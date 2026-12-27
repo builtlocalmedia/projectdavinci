@@ -3,7 +3,7 @@
   "title": "Titanium",
   "description": "Titanium ore has pigment and metal pathways. Aerospace requires qualified metal products.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 227,
+  "estimatedMinutes": 20,
+  "wordCount": 3987,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Titanium",
       "markdown": "courses/titanium/lessons/001.md",
       "sourceIds": [
-        "source-titanium-001"
+        "source-titanium-001",
+        "source-titanium-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-titanium",
@@ -45,7 +46,8 @@
       "title": "Materials science",
       "markdown": "courses/titanium/lessons/002.md",
       "sourceIds": [
-        "source-titanium-002"
+        "source-titanium-002",
+        "source-titanium-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-materials-science",
@@ -59,7 +61,8 @@
       "title": "Jet engines",
       "markdown": "courses/titanium/lessons/003.md",
       "sourceIds": [
-        "source-titanium-003"
+        "source-titanium-003",
+        "source-titanium-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jet-engines",
@@ -73,7 +76,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/titanium/lessons/004.md",
       "sourceIds": [
-        "source-titanium-004"
+        "source-titanium-004",
+        "source-titanium-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",

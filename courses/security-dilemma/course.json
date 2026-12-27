@@ -3,7 +3,7 @@
   "title": "Security dilemma",
   "description": "Defensive preparations can look offensive to neighbors who cannot verify intent.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4032,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Security dilemma",
       "markdown": "courses/security-dilemma/lessons/001.md",
       "sourceIds": [
-        "source-security-dilemma-001"
+        "source-security-dilemma-001",
+        "source-security-dilemma-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-security-dilemma",
@@ -45,7 +46,9 @@
       "title": "Military alliances",
       "markdown": "courses/security-dilemma/lessons/002.md",
       "sourceIds": [
-        "source-security-dilemma-002"
+        "source-security-dilemma-002",
+        "source-security-dilemma-002-reading-1",
+        "source-security-dilemma-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-alliances",
@@ -59,7 +62,8 @@
       "title": "Nuclear deterrence",
       "markdown": "courses/security-dilemma/lessons/003.md",
       "sourceIds": [
-        "source-security-dilemma-003"
+        "source-security-dilemma-003",
+        "source-security-dilemma-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-deterrence",
@@ -73,7 +77,8 @@
       "title": "World War I",
       "markdown": "courses/security-dilemma/lessons/004.md",
       "sourceIds": [
-        "source-security-dilemma-004"
+        "source-security-dilemma-004",
+        "source-security-dilemma-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-war-i",

@@ -3,7 +3,7 @@
   "title": "The Geography of Power",
   "description": "How rivers, borders and trade routes shape the rise and reach of nations.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/earth.webp",
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 17,
-  "wordCount": 3298,
+  "estimatedMinutes": 53,
+  "wordCount": 10521,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -84,7 +84,8 @@
       "title": "Geography and national power",
       "markdown": "courses/geography-of-power/lessons/001.md",
       "sourceIds": [
-        "source-geography-of-power-001"
+        "source-geography-of-power-001",
+        "source-geography-of-power-001-reading-1"
       ],
       "thumbnail": "shared-assets/0.webp",
       "originalCourseId": "course-geography-of-power",
@@ -107,7 +108,8 @@
       "title": "America’s river advantage",
       "markdown": "courses/geography-of-power/lessons/002.md",
       "sourceIds": [
-        "source-geography-of-power-002"
+        "source-geography-of-power-002",
+        "source-geography-of-power-002-reading-1"
       ],
       "thumbnail": "shared-assets/0.webp",
       "originalCourseId": "course-geography-of-power",
@@ -130,7 +132,8 @@
       "title": "Russia and strategic depth",
       "markdown": "courses/geography-of-power/lessons/003.md",
       "sourceIds": [
-        "source-geography-of-power-003"
+        "source-geography-of-power-003",
+        "source-geography-of-power-003-reading-1"
       ],
       "thumbnail": "shared-assets/0.webp",
       "originalCourseId": "course-geography-of-power",
@@ -153,7 +156,8 @@
       "title": "China’s maritime dilemma",
       "markdown": "courses/geography-of-power/lessons/004.md",
       "sourceIds": [
-        "source-geography-of-power-004"
+        "source-geography-of-power-004",
+        "source-geography-of-power-004-reading-1"
       ],
       "thumbnail": "shared-assets/3.webp",
       "originalCourseId": "course-geography-of-power",
@@ -176,7 +180,8 @@
       "title": "Oil and the Strait of Hormuz",
       "markdown": "courses/geography-of-power/lessons/005.md",
       "sourceIds": [
-        "source-geography-of-power-005"
+        "source-geography-of-power-005",
+        "source-geography-of-power-005-reading-1"
       ],
       "thumbnail": "shared-assets/3.webp",
       "originalCourseId": "course-geography-of-power",
@@ -199,7 +204,8 @@
       "title": "Sea power and the Suez detour",
       "markdown": "courses/geography-of-power/lessons/006.md",
       "sourceIds": [
-        "source-geography-of-power-006"
+        "source-geography-of-power-006",
+        "source-geography-of-power-006-reading-1"
       ],
       "thumbnail": "shared-assets/3.webp",
       "originalCourseId": "course-geography-of-power",
@@ -232,7 +238,9 @@
       "title": "Three theories of world power",
       "markdown": "courses/geography-of-power/lessons/007.md",
       "sourceIds": [
-        "source-geography-of-power-007"
+        "source-geography-of-power-007",
+        "source-geography-of-power-007-reading-1",
+        "source-geography-of-power-007-reading-2"
       ],
       "thumbnail": "shared-assets/0.webp",
       "originalCourseId": "course-geography-of-power",
@@ -255,7 +263,9 @@
       "title": "The new geography of chips",
       "markdown": "courses/geography-of-power/lessons/008.md",
       "sourceIds": [
-        "source-geography-of-power-008"
+        "source-geography-of-power-008",
+        "source-geography-of-power-008-reading-1",
+        "source-geography-of-power-008-reading-2"
       ],
       "thumbnail": "shared-assets/0.webp",
       "originalCourseId": "course-geography-of-power",
@@ -281,7 +291,11 @@
   "assets": [
     "shared-assets/0.webp",
     "shared-assets/3.webp",
-    "shared-assets/earth.webp"
+    "shared-assets/earth.webp",
+    "shared-assets/pdv-334.png",
+    "shared-assets/pdv-2100.png",
+    "shared-assets/pdv-2000.png",
+    "shared-assets/pdv-1550.png"
   ],
   "sources": "courses/geography-of-power/sources.json",
   "quizzes": "courses/geography-of-power/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Inference optimization",
   "description": "Prompt processing handles many tokens together. Decoding generates successive tokens and reads cached state.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 266,
+  "estimatedMinutes": 22,
+  "wordCount": 4296,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Inference optimization",
       "markdown": "courses/inference-optimization/lessons/001.md",
       "sourceIds": [
-        "source-inference-optimization-001"
+        "source-inference-optimization-001",
+        "source-inference-optimization-001-reading-1",
+        "source-inference-optimization-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-optimization",
@@ -45,7 +47,8 @@
       "title": "High bandwidth memory",
       "markdown": "courses/inference-optimization/lessons/002.md",
       "sourceIds": [
-        "source-inference-optimization-002"
+        "source-inference-optimization-002",
+        "source-inference-optimization-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-bandwidth-memory",
@@ -59,7 +62,9 @@
       "title": "Context windows",
       "markdown": "courses/inference-optimization/lessons/003.md",
       "sourceIds": [
-        "source-inference-optimization-003"
+        "source-inference-optimization-003",
+        "source-inference-optimization-003-reading-1",
+        "source-inference-optimization-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-context-windows",
@@ -73,7 +78,8 @@
       "title": "Inference economics",
       "markdown": "courses/inference-optimization/lessons/004.md",
       "sourceIds": [
-        "source-inference-optimization-004"
+        "source-inference-optimization-004",
+        "source-inference-optimization-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-economics",

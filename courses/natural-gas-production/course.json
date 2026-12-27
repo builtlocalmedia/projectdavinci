@@ -3,7 +3,7 @@
   "title": "Natural gas production",
   "description": "Gas may come from dedicated wells or alongside oil. Processing removes liquids and impurities.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 257,
+  "estimatedMinutes": 20,
+  "wordCount": 3993,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Natural gas production",
       "markdown": "courses/natural-gas-production/lessons/001.md",
       "sourceIds": [
-        "source-natural-gas-production-001"
+        "source-natural-gas-production-001",
+        "source-natural-gas-production-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -45,7 +46,8 @@
       "title": "Gas pipelines",
       "markdown": "courses/natural-gas-production/lessons/002.md",
       "sourceIds": [
-        "source-natural-gas-production-002"
+        "source-natural-gas-production-002",
+        "source-natural-gas-production-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -59,7 +61,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/natural-gas-production/lessons/003.md",
       "sourceIds": [
-        "source-natural-gas-production-003"
+        "source-natural-gas-production-003",
+        "source-natural-gas-production-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -73,7 +76,8 @@
       "title": "Natural gas and food security",
       "markdown": "courses/natural-gas-production/lessons/004.md",
       "sourceIds": [
-        "source-natural-gas-production-004"
+        "source-natural-gas-production-004",
+        "source-natural-gas-production-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-and-food-security",

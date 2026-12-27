@@ -3,7 +3,7 @@
   "title": "Defense procurement",
   "description": "Procurement trades performance, delivery schedules and lifetime support costs.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 228,
+  "estimatedMinutes": 21,
+  "wordCount": 4134,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Defense procurement",
       "markdown": "courses/defense-procurement/lessons/001.md",
       "sourceIds": [
-        "source-defense-procurement-001"
+        "source-defense-procurement-001",
+        "source-defense-procurement-001-reading-1",
+        "source-defense-procurement-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-procurement",
@@ -45,7 +47,8 @@
       "title": "Defense industrial base",
       "markdown": "courses/defense-procurement/lessons/002.md",
       "sourceIds": [
-        "source-defense-procurement-002"
+        "source-defense-procurement-002",
+        "source-defense-procurement-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-industrial-base",
@@ -59,7 +62,9 @@
       "title": "Military logistics",
       "markdown": "courses/defense-procurement/lessons/003.md",
       "sourceIds": [
-        "source-defense-procurement-003"
+        "source-defense-procurement-003",
+        "source-defense-procurement-003-reading-1",
+        "source-defense-procurement-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-logistics",
@@ -73,7 +78,9 @@
       "title": "Megaprojects",
       "markdown": "courses/defense-procurement/lessons/004.md",
       "sourceIds": [
-        "source-defense-procurement-004"
+        "source-defense-procurement-004",
+        "source-defense-procurement-004-reading-1",
+        "source-defense-procurement-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-megaprojects",

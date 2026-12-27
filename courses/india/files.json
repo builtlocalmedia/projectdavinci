@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/india/course.json",
-    "bytes": 2721,
-    "sha256": "9f03666e4f23d5b8eb51c3d6c03a0fb90c96bd5228f5540f3424180641802b47"
+    "bytes": 3013,
+    "sha256": "213389fad84d5a3c482b64d7cdb10588e41fe97eaef2573495bacd1d4ac8d60a"
   },
   {
     "path": "courses/india/lessons/001.md",
-    "bytes": 406,
-    "sha256": "5ba0951c1ca7fb53e3eece1f85a328692952f8e09c76f0b50a3f9fc6f089e743"
+    "bytes": 6679,
+    "sha256": "88fef337f897a95c0a2ce91f1188851d089ddda8fb3b6a86974e3ea94da44a00"
   },
   {
     "path": "courses/india/lessons/002.md",
-    "bytes": 415,
-    "sha256": "461832b428f0453c8016a19d65728e0cf148d09b1997786abb8ced1e7d2cbccd"
+    "bytes": 6191,
+    "sha256": "8f90f3d95746b0d758128b9aa0c410e411c40afbf216de9bef99e8fc9d47d377"
   },
   {
     "path": "courses/india/lessons/003.md",
-    "bytes": 398,
-    "sha256": "1269367e373415d3550534e5a2306f6b4ae0be8f19a23fe0f48099d524d10ac1"
+    "bytes": 7244,
+    "sha256": "7082fa9742a3defae161cdd6c674e26ede0b248718729ebd5271912257b8a2ac"
   },
   {
     "path": "courses/india/lessons/004.md",
-    "bytes": 433,
-    "sha256": "397a787d072baca99a605630429a1f695e2e534c35f2b131089ff0be0be43869"
+    "bytes": 6754,
+    "sha256": "e0f6e411a318953063c5e048747c2de33cc09b6e31dea372bf812116e809bd9a"
   },
   {
     "path": "courses/india/quizzes.json",
@@ -31,7 +31,22 @@
   },
   {
     "path": "courses/india/sources.json",
-    "bytes": 799,
-    "sha256": "ccb02b3fe0f6577299d977da34084140078d2a580491507a08438b95542ece64"
+    "bytes": 1943,
+    "sha256": "bb6291231e5ba3840cf71612c780c0251bab6ad037977a356c353e2c94a0f4f5"
+  },
+  {
+    "path": "shared-assets/pdv-10.png",
+    "bytes": 53148,
+    "sha256": "aebb02d2d58858d4f2dbce470188e7be01b3542719a544dcdaa58bebfe4674ee"
+  },
+  {
+    "path": "shared-assets/pdv-21.png",
+    "bytes": 28836,
+    "sha256": "2356d002b58a91455f5f639944577d1c8a322f131d2dc2f2767cc91bd395ebe6"
+  },
+  {
+    "path": "shared-assets/pdv-2100.png",
+    "bytes": 69944,
+    "sha256": "ad2a966fc5981a56a091ab64a3af01b806d49e680f37ee5a9f7670d5425d9970"
   }
 ]

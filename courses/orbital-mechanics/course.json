@@ -3,7 +3,7 @@
   "title": "Orbital mechanics",
   "description": "Gravity bends an object’s path while inertia carries it forward.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 258,
+  "estimatedMinutes": 20,
+  "wordCount": 3883,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Orbital mechanics",
       "markdown": "courses/orbital-mechanics/lessons/001.md",
       "sourceIds": [
-        "source-orbital-mechanics-001"
+        "source-orbital-mechanics-001",
+        "source-orbital-mechanics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-orbital-mechanics",
@@ -45,7 +46,8 @@
       "title": "Classical mechanics",
       "markdown": "courses/orbital-mechanics/lessons/002.md",
       "sourceIds": [
-        "source-orbital-mechanics-002"
+        "source-orbital-mechanics-002",
+        "source-orbital-mechanics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-mechanics",
@@ -59,7 +61,8 @@
       "title": "Satellites in orbit",
       "markdown": "courses/orbital-mechanics/lessons/003.md",
       "sourceIds": [
-        "source-orbital-mechanics-003"
+        "source-orbital-mechanics-003",
+        "source-orbital-mechanics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellites-in-orbit",
@@ -73,7 +76,8 @@
       "title": "Orbital regimes",
       "markdown": "courses/orbital-mechanics/lessons/004.md",
       "sourceIds": [
-        "source-orbital-mechanics-004"
+        "source-orbital-mechanics-004",
+        "source-orbital-mechanics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-orbital-regimes",

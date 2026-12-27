@@ -3,7 +3,7 @@
   "title": "Transformers",
   "description": "A transformer block mixes information across positions with attention and transforms features within positions using feedforward layers.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 262,
+  "estimatedMinutes": 21,
+  "wordCount": 4020,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Transformers",
       "markdown": "courses/transformers/lessons/001.md",
       "sourceIds": [
-        "source-transformers-001"
+        "source-transformers-001",
+        "source-transformers-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers",
@@ -45,7 +46,9 @@
       "title": "Attention mechanisms",
       "markdown": "courses/transformers/lessons/002.md",
       "sourceIds": [
-        "source-transformers-002"
+        "source-transformers-002",
+        "source-transformers-002-reading-1",
+        "source-transformers-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-attention-mechanisms",
@@ -59,7 +62,8 @@
       "title": "Embeddings",
       "markdown": "courses/transformers/lessons/003.md",
       "sourceIds": [
-        "source-transformers-003"
+        "source-transformers-003",
+        "source-transformers-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-embeddings",
@@ -73,7 +77,8 @@
       "title": "Large language models",
       "markdown": "courses/transformers/lessons/004.md",
       "sourceIds": [
-        "source-transformers-004"
+        "source-transformers-004",
+        "source-transformers-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-large-language-models",

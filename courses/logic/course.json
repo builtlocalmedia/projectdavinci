@@ -3,7 +3,7 @@
   "title": "Logic",
   "description": "Validity means true premises would guarantee the conclusion. Soundness also requires true premises.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 264,
+  "estimatedMinutes": 21,
+  "wordCount": 4077,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Logic",
       "markdown": "courses/logic/lessons/001.md",
       "sourceIds": [
-        "source-logic-001"
+        "source-logic-001",
+        "source-logic-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-logic",
@@ -45,7 +46,8 @@
       "title": "Epistemology",
       "markdown": "courses/logic/lessons/002.md",
       "sourceIds": [
-        "source-logic-002"
+        "source-logic-002",
+        "source-logic-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -59,7 +61,8 @@
       "title": "Socrates Plato Aristotle",
       "markdown": "courses/logic/lessons/003.md",
       "sourceIds": [
-        "source-logic-003"
+        "source-logic-003",
+        "source-logic-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-socrates-plato-aristotle",
@@ -73,7 +76,8 @@
       "title": "Game theory",
       "markdown": "courses/logic/lessons/004.md",
       "sourceIds": [
-        "source-logic-004"
+        "source-logic-004",
+        "source-logic-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-game-theory",

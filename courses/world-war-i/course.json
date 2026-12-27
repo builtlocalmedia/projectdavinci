@@ -3,7 +3,7 @@
   "title": "World War I",
   "description": "The Sarajevo assassination triggered a crisis involving alliances, mobilization plans and political choices.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 21,
+  "wordCount": 4034,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "World War I",
       "markdown": "courses/world-war-i/lessons/001.md",
       "sourceIds": [
-        "source-world-war-i-001"
+        "source-world-war-i-001",
+        "source-world-war-i-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-war-i",
@@ -45,7 +46,9 @@
       "title": "Military alliances",
       "markdown": "courses/world-war-i/lessons/002.md",
       "sourceIds": [
-        "source-world-war-i-002"
+        "source-world-war-i-002",
+        "source-world-war-i-002-reading-1",
+        "source-world-war-i-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-alliances",
@@ -59,7 +62,8 @@
       "title": "Nationalism",
       "markdown": "courses/world-war-i/lessons/003.md",
       "sourceIds": [
-        "source-world-war-i-003"
+        "source-world-war-i-003",
+        "source-world-war-i-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nationalism",
@@ -73,7 +77,8 @@
       "title": "Security dilemma",
       "markdown": "courses/world-war-i/lessons/004.md",
       "sourceIds": [
-        "source-world-war-i-004"
+        "source-world-war-i-004",
+        "source-world-war-i-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-security-dilemma",

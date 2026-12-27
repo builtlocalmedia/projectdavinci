@@ -3,7 +3,7 @@
   "title": "Flags of convenience",
   "description": "A vessel’s flag identifies its registration state, which may differ from ownership and operation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 241,
+  "estimatedMinutes": 22,
+  "wordCount": 4255,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Flags of convenience",
       "markdown": "courses/flags-of-convenience/lessons/001.md",
       "sourceIds": [
-        "source-flags-of-convenience-001"
+        "source-flags-of-convenience-001",
+        "source-flags-of-convenience-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-flags-of-convenience",
@@ -45,7 +46,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/flags-of-convenience/lessons/002.md",
       "sourceIds": [
-        "source-flags-of-convenience-002"
+        "source-flags-of-convenience-002",
+        "source-flags-of-convenience-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -59,7 +61,9 @@
       "title": "Sea power",
       "markdown": "courses/flags-of-convenience/lessons/003.md",
       "sourceIds": [
-        "source-flags-of-convenience-003"
+        "source-flags-of-convenience-003",
+        "source-flags-of-convenience-003-reading-1",
+        "source-flags-of-convenience-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",
@@ -73,7 +77,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/flags-of-convenience/lessons/004.md",
       "sourceIds": [
-        "source-flags-of-convenience-004"
+        "source-flags-of-convenience-004",
+        "source-flags-of-convenience-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",

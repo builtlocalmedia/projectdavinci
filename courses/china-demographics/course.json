@@ -3,7 +3,7 @@
   "title": "China demographics",
   "description": "Smaller entering cohorts and longer lives change China’s worker age distribution.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4196,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "China demographics",
       "markdown": "courses/china-demographics/lessons/001.md",
       "sourceIds": [
-        "source-china-demographics-001"
+        "source-china-demographics-001",
+        "source-china-demographics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china-demographics",
@@ -45,7 +46,8 @@
       "title": "Population aging",
       "markdown": "courses/china-demographics/lessons/002.md",
       "sourceIds": [
-        "source-china-demographics-002"
+        "source-china-demographics-002",
+        "source-china-demographics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-aging",
@@ -59,7 +61,8 @@
       "title": "China",
       "markdown": "courses/china-demographics/lessons/003.md",
       "sourceIds": [
-        "source-china-demographics-003"
+        "source-china-demographics-003",
+        "source-china-demographics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china",
@@ -73,7 +76,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/china-demographics/lessons/004.md",
       "sourceIds": [
-        "source-china-demographics-004"
+        "source-china-demographics-004",
+        "source-china-demographics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -88,7 +92,9 @@
     "course-india-demographics",
     "course-africa-population"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-2.png"
+  ],
   "sources": "courses/china-demographics/sources.json",
   "quizzes": "courses/china-demographics/quizzes.json",
   "guideId": "discipline-demographics"

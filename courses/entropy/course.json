@@ -3,7 +3,7 @@
   "title": "Entropy",
   "description": "Entropy relates to how many microscopic configurations realize a macroscopic state.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 20,
+  "wordCount": 3988,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Entropy",
       "markdown": "courses/entropy/lessons/001.md",
       "sourceIds": [
-        "source-entropy-001"
+        "source-entropy-001",
+        "source-entropy-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-entropy",
@@ -45,7 +46,8 @@
       "title": "Thermodynamics",
       "markdown": "courses/entropy/lessons/002.md",
       "sourceIds": [
-        "source-entropy-002"
+        "source-entropy-002",
+        "source-entropy-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -59,7 +61,8 @@
       "title": "Quantum mechanics",
       "markdown": "courses/entropy/lessons/003.md",
       "sourceIds": [
-        "source-entropy-003"
+        "source-entropy-003",
+        "source-entropy-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -73,7 +76,8 @@
       "title": "Materials science",
       "markdown": "courses/entropy/lessons/004.md",
       "sourceIds": [
-        "source-entropy-004"
+        "source-entropy-004",
+        "source-entropy-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-materials-science",

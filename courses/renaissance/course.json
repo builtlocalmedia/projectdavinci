@@ -3,7 +3,7 @@
   "title": "The Renaissance in Florence",
   "description": "A portrait could do political work. In sixteenth-century Florence, the Medici needed people to see a ruling dynasty as a natural feature of a city with a republican past.",
   "kind": "briefing",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/1.webp",
   "chapterCount": 0,
   "lessonCount": 1,
-  "estimatedMinutes": 2,
-  "wordCount": 314,
+  "estimatedMinutes": 6,
+  "wordCount": 1195,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "briefing",
@@ -27,7 +27,8 @@
       "title": "The Renaissance in Florence",
       "markdown": "courses/renaissance/lessons/001.md",
       "sourceIds": [
-        "source-renaissance-001"
+        "source-renaissance-001",
+        "source-renaissance-001-reading-1"
       ],
       "thumbnail": "shared-assets/1.webp",
       "originalCourseId": "course-renaissance",
@@ -51,7 +52,8 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/1.webp"
+    "shared-assets/1.webp",
+    "shared-assets/pdv-341.png"
   ],
   "sources": "courses/renaissance/sources.json",
   "quizzes": "courses/renaissance/quizzes.json",

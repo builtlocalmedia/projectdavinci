@@ -3,7 +3,7 @@
   "title": "ASML EUV",
   "description": "EUV uses 13.5 nm radiation and reflective optics in vacuum.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 232,
+  "estimatedMinutes": 20,
+  "wordCount": 3974,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "ASML EUV",
       "markdown": "courses/asml-euv/lessons/001.md",
       "sourceIds": [
-        "source-asml-euv-001"
+        "source-asml-euv-001",
+        "source-asml-euv-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-asml-euv",
@@ -45,7 +46,8 @@
       "title": "Photolithography",
       "markdown": "courses/asml-euv/lessons/002.md",
       "sourceIds": [
-        "source-asml-euv-002"
+        "source-asml-euv-002",
+        "source-asml-euv-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-photolithography",
@@ -59,7 +61,8 @@
       "title": "Lasers",
       "markdown": "courses/asml-euv/lessons/003.md",
       "sourceIds": [
-        "source-asml-euv-003"
+        "source-asml-euv-003",
+        "source-asml-euv-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lasers",
@@ -73,7 +76,9 @@
       "title": "Chip export controls",
       "markdown": "courses/asml-euv/lessons/004.md",
       "sourceIds": [
-        "source-asml-euv-004"
+        "source-asml-euv-004",
+        "source-asml-euv-004-reading-1",
+        "source-asml-euv-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-export-controls",

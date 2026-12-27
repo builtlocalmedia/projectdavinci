@@ -3,7 +3,7 @@
   "title": "Bank money creation",
   "description": "A bank originating a loan normally records a loan asset and a deposit liability.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 258,
+  "estimatedMinutes": 21,
+  "wordCount": 4074,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Bank money creation",
       "markdown": "courses/bank-money-creation/lessons/001.md",
       "sourceIds": [
-        "source-bank-money-creation-001"
+        "source-bank-money-creation-001",
+        "source-bank-money-creation-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bank-money-creation",
@@ -45,7 +46,8 @@
       "title": "Central banking",
       "markdown": "courses/bank-money-creation/lessons/002.md",
       "sourceIds": [
-        "source-bank-money-creation-002"
+        "source-bank-money-creation-002",
+        "source-bank-money-creation-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-central-banking",
@@ -59,7 +61,8 @@
       "title": "Monetary policy",
       "markdown": "courses/bank-money-creation/lessons/003.md",
       "sourceIds": [
-        "source-bank-money-creation-003"
+        "source-bank-money-creation-003",
+        "source-bank-money-creation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -73,7 +76,8 @@
       "title": "Banking crises",
       "markdown": "courses/bank-money-creation/lessons/004.md",
       "sourceIds": [
-        "source-bank-money-creation-004"
+        "source-bank-money-creation-004",
+        "source-bank-money-creation-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",

@@ -3,7 +3,7 @@
   "title": "Cascading blackouts",
   "description": "When a line disconnects, power redistributes through remaining paths according to network physics.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 20,
+  "wordCount": 3962,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Cascading blackouts",
       "markdown": "courses/cascading-blackouts/lessons/001.md",
       "sourceIds": [
-        "source-cascading-blackouts-001"
+        "source-cascading-blackouts-001",
+        "source-cascading-blackouts-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",
@@ -45,7 +46,8 @@
       "title": "Frequency synchronization",
       "markdown": "courses/cascading-blackouts/lessons/002.md",
       "sourceIds": [
-        "source-cascading-blackouts-002"
+        "source-cascading-blackouts-002",
+        "source-cascading-blackouts-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frequency-synchronization",
@@ -59,7 +61,9 @@
       "title": "Grid inertia",
       "markdown": "courses/cascading-blackouts/lessons/003.md",
       "sourceIds": [
-        "source-cascading-blackouts-003"
+        "source-cascading-blackouts-003",
+        "source-cascading-blackouts-003-reading-1",
+        "source-cascading-blackouts-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grid-inertia",
@@ -73,7 +77,10 @@
       "title": "Black start",
       "markdown": "courses/cascading-blackouts/lessons/004.md",
       "sourceIds": [
-        "source-cascading-blackouts-004"
+        "source-cascading-blackouts-004",
+        "source-cascading-blackouts-004-reading-1",
+        "source-cascading-blackouts-004-reading-2",
+        "source-cascading-blackouts-004-reading-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-start",
@@ -88,7 +95,10 @@
     "course-transformer-shortages",
     "course-data-center-power-distribution"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-74.png",
+    "shared-assets/pdv-79.png"
+  ],
   "sources": "courses/cascading-blackouts/sources.json",
   "quizzes": "courses/cascading-blackouts/quizzes.json",
   "guideId": "discipline-power-grids"

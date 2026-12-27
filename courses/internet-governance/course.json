@@ -3,7 +3,7 @@
   "title": "Internet governance",
   "description": "Standards bodies, address registries, naming institutions and governments exercise different authority.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 236,
+  "estimatedMinutes": 22,
+  "wordCount": 4211,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Internet governance",
       "markdown": "courses/internet-governance/lessons/001.md",
       "sourceIds": [
-        "source-internet-governance-001"
+        "source-internet-governance-001",
+        "source-internet-governance-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -45,7 +46,9 @@
       "title": "Internet fragmentation",
       "markdown": "courses/internet-governance/lessons/002.md",
       "sourceIds": [
-        "source-internet-governance-002"
+        "source-internet-governance-002",
+        "source-internet-governance-002-reading-1",
+        "source-internet-governance-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-fragmentation",
@@ -59,7 +62,9 @@
       "title": "Telecommunications sovereignty",
       "markdown": "courses/internet-governance/lessons/003.md",
       "sourceIds": [
-        "source-internet-governance-003"
+        "source-internet-governance-003",
+        "source-internet-governance-003-reading-1",
+        "source-internet-governance-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecommunications-sovereignty",
@@ -73,7 +78,8 @@
       "title": "Path dependence",
       "markdown": "courses/internet-governance/lessons/004.md",
       "sourceIds": [
-        "source-internet-governance-004"
+        "source-internet-governance-004",
+        "source-internet-governance-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",

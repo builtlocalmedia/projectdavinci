@@ -3,7 +3,7 @@
   "title": "Africa population",
   "description": "Youthful age structures can sustain growth even as fertility declines.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 241,
+  "estimatedMinutes": 21,
+  "wordCount": 4192,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Africa population",
       "markdown": "courses/africa-population/lessons/001.md",
       "sourceIds": [
-        "source-africa-population-001"
+        "source-africa-population-001",
+        "source-africa-population-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-africa-population",
@@ -45,7 +46,8 @@
       "title": "Population growth and decline",
       "markdown": "courses/africa-population/lessons/002.md",
       "sourceIds": [
-        "source-africa-population-002"
+        "source-africa-population-002",
+        "source-africa-population-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-growth-and-decline",
@@ -59,7 +61,8 @@
       "title": "Urbanization",
       "markdown": "courses/africa-population/lessons/003.md",
       "sourceIds": [
-        "source-africa-population-003"
+        "source-africa-population-003",
+        "source-africa-population-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-urbanization",
@@ -73,7 +76,9 @@
       "title": "Africa",
       "markdown": "courses/africa-population/lessons/004.md",
       "sourceIds": [
-        "source-africa-population-004"
+        "source-africa-population-004",
+        "source-africa-population-004-reading-1",
+        "source-africa-population-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-africa",
@@ -88,7 +93,9 @@
     "course-urbanization",
     "course-labor-force-participation"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-11.png"
+  ],
   "sources": "courses/africa-population/sources.json",
   "quizzes": "courses/africa-population/quizzes.json",
   "guideId": "discipline-demographics"

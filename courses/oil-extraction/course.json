@@ -3,7 +3,7 @@
   "title": "Oil extraction",
   "description": "Reservoir pressure and rock permeability govern flow. Production typically declines over time.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 21,
+  "wordCount": 4118,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Oil extraction",
       "markdown": "courses/oil-extraction/lessons/001.md",
       "sourceIds": [
-        "source-oil-extraction-001"
+        "source-oil-extraction-001",
+        "source-oil-extraction-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-extraction",
@@ -45,7 +46,9 @@
       "title": "US shale",
       "markdown": "courses/oil-extraction/lessons/002.md",
       "sourceIds": [
-        "source-oil-extraction-002"
+        "source-oil-extraction-002",
+        "source-oil-extraction-002-reading-1",
+        "source-oil-extraction-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-shale",
@@ -59,7 +62,8 @@
       "title": "OPEC plus",
       "markdown": "courses/oil-extraction/lessons/003.md",
       "sourceIds": [
-        "source-oil-extraction-003"
+        "source-oil-extraction-003",
+        "source-oil-extraction-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-opec-plus",
@@ -73,7 +77,8 @@
       "title": "Resource curse",
       "markdown": "courses/oil-extraction/lessons/004.md",
       "sourceIds": [
-        "source-oil-extraction-004"
+        "source-oil-extraction-004",
+        "source-oil-extraction-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-resource-curse",

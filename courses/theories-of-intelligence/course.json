@@ -3,7 +3,7 @@
   "title": "Theories of intelligence",
   "description": "General-factor theories describe shared performance across tasks. Other approaches emphasize specialized skills or adaptation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 259,
+  "estimatedMinutes": 21,
+  "wordCount": 4055,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Theories of intelligence",
       "markdown": "courses/theories-of-intelligence/lessons/001.md",
       "sourceIds": [
-        "source-theories-of-intelligence-001"
+        "source-theories-of-intelligence-001",
+        "source-theories-of-intelligence-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-theories-of-intelligence",
@@ -45,7 +46,8 @@
       "title": "Machine learning",
       "markdown": "courses/theories-of-intelligence/lessons/002.md",
       "sourceIds": [
-        "source-theories-of-intelligence-002"
+        "source-theories-of-intelligence-002",
+        "source-theories-of-intelligence-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-machine-learning",
@@ -59,7 +61,9 @@
       "title": "Artificial general intelligence",
       "markdown": "courses/theories-of-intelligence/lessons/003.md",
       "sourceIds": [
-        "source-theories-of-intelligence-003"
+        "source-theories-of-intelligence-003",
+        "source-theories-of-intelligence-003-reading-1",
+        "source-theories-of-intelligence-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-artificial-general-intelligence",
@@ -73,7 +77,8 @@
       "title": "Epistemology",
       "markdown": "courses/theories-of-intelligence/lessons/004.md",
       "sourceIds": [
-        "source-theories-of-intelligence-004"
+        "source-theories-of-intelligence-004",
+        "source-theories-of-intelligence-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",

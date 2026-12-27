@@ -3,7 +3,7 @@
   "title": "Hybrid warfare",
   "description": "Hybrid warfare describes coordination across military and nonmilitary instruments.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 232,
+  "estimatedMinutes": 20,
+  "wordCount": 3830,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Hybrid warfare",
       "markdown": "courses/hybrid-warfare/lessons/001.md",
       "sourceIds": [
-        "source-hybrid-warfare-001"
+        "source-hybrid-warfare-001",
+        "source-hybrid-warfare-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hybrid-warfare",
@@ -45,7 +46,8 @@
       "title": "Economic warfare",
       "markdown": "courses/hybrid-warfare/lessons/002.md",
       "sourceIds": [
-        "source-hybrid-warfare-002"
+        "source-hybrid-warfare-002",
+        "source-hybrid-warfare-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-warfare",
@@ -59,7 +61,9 @@
       "title": "Intelligence agencies",
       "markdown": "courses/hybrid-warfare/lessons/003.md",
       "sourceIds": [
-        "source-hybrid-warfare-003"
+        "source-hybrid-warfare-003",
+        "source-hybrid-warfare-003-reading-1",
+        "source-hybrid-warfare-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-intelligence-agencies",
@@ -73,7 +77,8 @@
       "title": "Security dilemma",
       "markdown": "courses/hybrid-warfare/lessons/004.md",
       "sourceIds": [
-        "source-hybrid-warfare-004"
+        "source-hybrid-warfare-004",
+        "source-hybrid-warfare-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-security-dilemma",

@@ -3,7 +3,7 @@
   "title": "Rocket propulsion",
   "description": "A rocket accelerates by ejecting momentum in the opposite direction.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 20,
+  "wordCount": 3908,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Rocket propulsion",
       "markdown": "courses/rocket-propulsion/lessons/001.md",
       "sourceIds": [
-        "source-rocket-propulsion-001"
+        "source-rocket-propulsion-001",
+        "source-rocket-propulsion-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-rocket-propulsion",
@@ -45,7 +46,8 @@
       "title": "Classical mechanics",
       "markdown": "courses/rocket-propulsion/lessons/002.md",
       "sourceIds": [
-        "source-rocket-propulsion-002"
+        "source-rocket-propulsion-002",
+        "source-rocket-propulsion-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-mechanics",
@@ -59,7 +61,8 @@
       "title": "Orbital mechanics",
       "markdown": "courses/rocket-propulsion/lessons/003.md",
       "sourceIds": [
-        "source-rocket-propulsion-003"
+        "source-rocket-propulsion-003",
+        "source-rocket-propulsion-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-orbital-mechanics",
@@ -73,7 +76,8 @@
       "title": "Reusable rockets",
       "markdown": "courses/rocket-propulsion/lessons/004.md",
       "sourceIds": [
-        "source-rocket-propulsion-004"
+        "source-rocket-propulsion-004",
+        "source-rocket-propulsion-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reusable-rockets",

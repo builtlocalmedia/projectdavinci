@@ -3,7 +3,7 @@
   "title": "Backpropagation",
   "description": "Backpropagation applies the chain rule backward, reusing derivatives of shared operations.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 269,
+  "estimatedMinutes": 21,
+  "wordCount": 4031,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Backpropagation",
       "markdown": "courses/backpropagation/lessons/001.md",
       "sourceIds": [
-        "source-backpropagation-001"
+        "source-backpropagation-001",
+        "source-backpropagation-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-backpropagation",
@@ -45,7 +46,9 @@
       "title": "Gradient descent",
       "markdown": "courses/backpropagation/lessons/002.md",
       "sourceIds": [
-        "source-backpropagation-002"
+        "source-backpropagation-002",
+        "source-backpropagation-002-reading-1",
+        "source-backpropagation-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gradient-descent",
@@ -59,7 +62,8 @@
       "title": "Neural networks",
       "markdown": "courses/backpropagation/lessons/003.md",
       "sourceIds": [
-        "source-backpropagation-003"
+        "source-backpropagation-003",
+        "source-backpropagation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-neural-networks",
@@ -73,7 +77,8 @@
       "title": "Distributed model training",
       "markdown": "courses/backpropagation/lessons/004.md",
       "sourceIds": [
-        "source-backpropagation-004"
+        "source-backpropagation-004",
+        "source-backpropagation-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-model-training",

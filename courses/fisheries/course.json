@@ -3,7 +3,7 @@
   "title": "Fisheries",
   "description": "Fish stocks replenish biologically while harvest incentives operate vessel by vessel.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 244,
+  "estimatedMinutes": 21,
+  "wordCount": 4114,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Fisheries",
       "markdown": "courses/fisheries/lessons/001.md",
       "sourceIds": [
-        "source-fisheries-001"
+        "source-fisheries-001",
+        "source-fisheries-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fisheries",
@@ -45,7 +46,8 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/fisheries/lessons/002.md",
       "sourceIds": [
-        "source-fisheries-002"
+        "source-fisheries-002",
+        "source-fisheries-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",
@@ -59,7 +61,8 @@
       "title": "Global food production",
       "markdown": "courses/fisheries/lessons/003.md",
       "sourceIds": [
-        "source-fisheries-003"
+        "source-fisheries-003",
+        "source-fisheries-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-food-production",
@@ -73,7 +76,8 @@
       "title": "Transboundary river disputes",
       "markdown": "courses/fisheries/lessons/004.md",
       "sourceIds": [
-        "source-fisheries-004"
+        "source-fisheries-004",
+        "source-fisheries-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transboundary-river-disputes",
@@ -88,7 +92,9 @@
     "course-agricultural-economics",
     "course-grain-and-soybean-markets"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-264.png"
+  ],
   "sources": "courses/fisheries/sources.json",
   "quizzes": "courses/fisheries/quizzes.json",
   "guideId": "discipline-food-water"

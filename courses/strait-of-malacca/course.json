@@ -3,7 +3,7 @@
   "title": "Strait of Malacca",
   "description": "Malacca links the Indian Ocean to East Asian markets via Singapore. Diversion adds sea days.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 22,
+  "wordCount": 4342,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Strait of Malacca",
       "markdown": "courses/strait-of-malacca/lessons/001.md",
       "sourceIds": [
-        "source-strait-of-malacca-001"
+        "source-strait-of-malacca-001",
+        "source-strait-of-malacca-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-malacca",
@@ -45,7 +46,8 @@
       "title": "China",
       "markdown": "courses/strait-of-malacca/lessons/002.md",
       "sourceIds": [
-        "source-strait-of-malacca-002"
+        "source-strait-of-malacca-002",
+        "source-strait-of-malacca-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china",
@@ -59,7 +61,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/strait-of-malacca/lessons/003.md",
       "sourceIds": [
-        "source-strait-of-malacca-003"
+        "source-strait-of-malacca-003",
+        "source-strait-of-malacca-003-reading-1",
+        "source-strait-of-malacca-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -73,7 +77,8 @@
       "title": "Strategic petroleum reserves",
       "markdown": "courses/strait-of-malacca/lessons/004.md",
       "sourceIds": [
-        "source-strait-of-malacca-004"
+        "source-strait-of-malacca-004",
+        "source-strait-of-malacca-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strategic-petroleum-reserves",
@@ -88,7 +93,12 @@
     "course-panama-canal",
     "course-turkish-straits"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-21.png",
+    "shared-assets/pdv-2100.png",
+    "shared-assets/pdv-2.png",
+    "shared-assets/pdv-38.png"
+  ],
   "sources": "courses/strait-of-malacca/sources.json",
   "quizzes": "courses/strait-of-malacca/quizzes.json",
   "guideId": "discipline-trade-logistics"

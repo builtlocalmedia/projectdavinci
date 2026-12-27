@@ -3,7 +3,7 @@
   "title": "Haber Bosch process",
   "description": "Industrial ammonia synthesis combines atmospheric nitrogen with hydrogen using energy and a catalyst.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 252,
+  "estimatedMinutes": 20,
+  "wordCount": 3924,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Haber Bosch process",
       "markdown": "courses/haber-bosch-process/lessons/001.md",
       "sourceIds": [
-        "source-haber-bosch-process-001"
+        "source-haber-bosch-process-001",
+        "source-haber-bosch-process-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-haber-bosch-process",
@@ -45,7 +46,8 @@
       "title": "Natural gas production",
       "markdown": "courses/haber-bosch-process/lessons/002.md",
       "sourceIds": [
-        "source-haber-bosch-process-002"
+        "source-haber-bosch-process-002",
+        "source-haber-bosch-process-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -59,7 +61,8 @@
       "title": "Hydrogen economics",
       "markdown": "courses/haber-bosch-process/lessons/003.md",
       "sourceIds": [
-        "source-haber-bosch-process-003"
+        "source-haber-bosch-process-003",
+        "source-haber-bosch-process-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hydrogen-economics",
@@ -73,7 +76,8 @@
       "title": "Natural gas and food security",
       "markdown": "courses/haber-bosch-process/lessons/004.md",
       "sourceIds": [
-        "source-haber-bosch-process-004"
+        "source-haber-bosch-process-004",
+        "source-haber-bosch-process-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-and-food-security",

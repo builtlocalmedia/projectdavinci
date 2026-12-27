@@ -3,7 +3,7 @@
   "title": "Military logistics",
   "description": "Sustainment includes maintenance, transport, supplies and personnel rotation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 233,
+  "estimatedMinutes": 21,
+  "wordCount": 4021,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Military logistics",
       "markdown": "courses/military-logistics/lessons/001.md",
       "sourceIds": [
-        "source-military-logistics-001"
+        "source-military-logistics-001",
+        "source-military-logistics-001-reading-1",
+        "source-military-logistics-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-logistics",
@@ -45,7 +47,8 @@
       "title": "Global shipping",
       "markdown": "courses/military-logistics/lessons/002.md",
       "sourceIds": [
-        "source-military-logistics-002"
+        "source-military-logistics-002",
+        "source-military-logistics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-shipping",
@@ -59,7 +62,8 @@
       "title": "Defense industrial base",
       "markdown": "courses/military-logistics/lessons/003.md",
       "sourceIds": [
-        "source-military-logistics-003"
+        "source-military-logistics-003",
+        "source-military-logistics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-industrial-base",
@@ -73,7 +77,8 @@
       "title": "Napoleonic Wars",
       "markdown": "courses/military-logistics/lessons/004.md",
       "sourceIds": [
-        "source-military-logistics-004"
+        "source-military-logistics-004",
+        "source-military-logistics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-napoleonic-wars",

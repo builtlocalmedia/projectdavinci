@@ -3,7 +3,7 @@
   "title": "Tariffs",
   "description": "An importer remits a duty. The economic burden can be shared through supplier discounts, margins and retail prices.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 279,
+  "estimatedMinutes": 21,
+  "wordCount": 4111,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Tariffs",
       "markdown": "courses/tariffs/lessons/001.md",
       "sourceIds": [
-        "source-tariffs-001"
+        "source-tariffs-001",
+        "source-tariffs-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tariffs",
@@ -45,7 +46,8 @@
       "title": "Trade deficits",
       "markdown": "courses/tariffs/lessons/002.md",
       "sourceIds": [
-        "source-tariffs-002"
+        "source-tariffs-002",
+        "source-tariffs-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-trade-deficits",
@@ -59,7 +61,8 @@
       "title": "Comparative advantage",
       "markdown": "courses/tariffs/lessons/003.md",
       "sourceIds": [
-        "source-tariffs-003"
+        "source-tariffs-003",
+        "source-tariffs-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-comparative-advantage",
@@ -73,7 +76,9 @@
       "title": "Second order thinking",
       "markdown": "courses/tariffs/lessons/004.md",
       "sourceIds": [
-        "source-tariffs-004"
+        "source-tariffs-004",
+        "source-tariffs-004-reading-1",
+        "source-tariffs-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-second-order-thinking",

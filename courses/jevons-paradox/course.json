@@ -3,7 +3,7 @@
   "title": "Jevons paradox",
   "description": "Efficiency lowers the effective price of a service. Demand can rise enough to increase total resource use.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 280,
+  "estimatedMinutes": 22,
+  "wordCount": 4335,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Jevons paradox",
       "markdown": "courses/jevons-paradox/lessons/001.md",
       "sourceIds": [
-        "source-jevons-paradox-001"
+        "source-jevons-paradox-001",
+        "source-jevons-paradox-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jevons-paradox",
@@ -45,7 +46,9 @@
       "title": "Inference optimization",
       "markdown": "courses/jevons-paradox/lessons/002.md",
       "sourceIds": [
-        "source-jevons-paradox-002"
+        "source-jevons-paradox-002",
+        "source-jevons-paradox-002-reading-1",
+        "source-jevons-paradox-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-optimization",
@@ -59,7 +62,8 @@
       "title": "Inference economics",
       "markdown": "courses/jevons-paradox/lessons/003.md",
       "sourceIds": [
-        "source-jevons-paradox-003"
+        "source-jevons-paradox-003",
+        "source-jevons-paradox-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-economics",
@@ -73,7 +77,8 @@
       "title": "AI electricity demand",
       "markdown": "courses/jevons-paradox/lessons/004.md",
       "sourceIds": [
-        "source-jevons-paradox-004"
+        "source-jevons-paradox-004",
+        "source-jevons-paradox-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -88,7 +93,9 @@
     "course-ai-electricity-demand",
     "course-transformer-shortages"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-324.png"
+  ],
   "sources": "courses/jevons-paradox/sources.json",
   "quizzes": "courses/jevons-paradox/quizzes.json",
   "guideId": "discipline-mental-models"

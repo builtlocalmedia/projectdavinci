@@ -3,7 +3,7 @@
   "title": "Telecommunications sovereignty",
   "description": "Governments may seek domestic control over equipment, operations or standards.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 226,
+  "estimatedMinutes": 21,
+  "wordCount": 4196,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Telecommunications sovereignty",
       "markdown": "courses/telecommunications-sovereignty/lessons/001.md",
       "sourceIds": [
-        "source-telecommunications-sovereignty-001"
+        "source-telecommunications-sovereignty-001",
+        "source-telecommunications-sovereignty-001-reading-1",
+        "source-telecommunications-sovereignty-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecommunications-sovereignty",
@@ -45,7 +47,8 @@
       "title": "Data sovereignty",
       "markdown": "courses/telecommunications-sovereignty/lessons/002.md",
       "sourceIds": [
-        "source-telecommunications-sovereignty-002"
+        "source-telecommunications-sovereignty-002",
+        "source-telecommunications-sovereignty-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-sovereignty",
@@ -59,7 +62,9 @@
       "title": "Internet fragmentation",
       "markdown": "courses/telecommunications-sovereignty/lessons/003.md",
       "sourceIds": [
-        "source-telecommunications-sovereignty-003"
+        "source-telecommunications-sovereignty-003",
+        "source-telecommunications-sovereignty-003-reading-1",
+        "source-telecommunications-sovereignty-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-fragmentation",
@@ -73,7 +78,8 @@
       "title": "Sovereign AI",
       "markdown": "courses/telecommunications-sovereignty/lessons/004.md",
       "sourceIds": [
-        "source-telecommunications-sovereignty-004"
+        "source-telecommunications-sovereignty-004",
+        "source-telecommunications-sovereignty-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-ai",

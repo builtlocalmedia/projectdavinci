@@ -3,7 +3,7 @@
   "title": "Phosphate rock",
   "description": "Phosphate rock supplies phosphorus for fertilizer. Soil nutrient reserves vary widely.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 229,
+  "estimatedMinutes": 21,
+  "wordCount": 4023,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Phosphate rock",
       "markdown": "courses/phosphate-rock/lessons/001.md",
       "sourceIds": [
-        "source-phosphate-rock-001"
+        "source-phosphate-rock-001",
+        "source-phosphate-rock-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-phosphate-rock",
@@ -45,7 +46,8 @@
       "title": "Fertilizer production",
       "markdown": "courses/phosphate-rock/lessons/002.md",
       "sourceIds": [
-        "source-phosphate-rock-002"
+        "source-phosphate-rock-002",
+        "source-phosphate-rock-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fertilizer-production",
@@ -59,7 +61,8 @@
       "title": "Agricultural economics",
       "markdown": "courses/phosphate-rock/lessons/003.md",
       "sourceIds": [
-        "source-phosphate-rock-003"
+        "source-phosphate-rock-003",
+        "source-phosphate-rock-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-agricultural-economics",
@@ -73,7 +76,8 @@
       "title": "Global food production",
       "markdown": "courses/phosphate-rock/lessons/004.md",
       "sourceIds": [
-        "source-phosphate-rock-004"
+        "source-phosphate-rock-004",
+        "source-phosphate-rock-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-food-production",
@@ -88,7 +92,9 @@
     "course-titanium",
     "course-high-purity-quartz"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-264.png"
+  ],
   "sources": "courses/phosphate-rock/sources.json",
   "quizzes": "courses/phosphate-rock/quizzes.json",
   "guideId": "discipline-critical-materials"

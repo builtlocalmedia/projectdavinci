@@ -3,7 +3,7 @@
   "title": "Ancient Egypt",
   "description": "The Nile concentrated settlement and linked regions through transport.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 21,
+  "wordCount": 4116,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Ancient Egypt",
       "markdown": "courses/ancient-egypt/lessons/001.md",
       "sourceIds": [
-        "source-ancient-egypt-001"
+        "source-ancient-egypt-001",
+        "source-ancient-egypt-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ancient-egypt",
@@ -45,7 +46,8 @@
       "title": "Nile water politics",
       "markdown": "courses/ancient-egypt/lessons/002.md",
       "sourceIds": [
-        "source-ancient-egypt-002"
+        "source-ancient-egypt-002",
+        "source-ancient-egypt-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nile-water-politics",
@@ -59,7 +61,8 @@
       "title": "First civilizations",
       "markdown": "courses/ancient-egypt/lessons/003.md",
       "sourceIds": [
-        "source-ancient-egypt-003"
+        "source-ancient-egypt-003",
+        "source-ancient-egypt-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-first-civilizations",
@@ -73,7 +76,9 @@
       "title": "Biblical archaeology",
       "markdown": "courses/ancient-egypt/lessons/004.md",
       "sourceIds": [
-        "source-ancient-egypt-004"
+        "source-ancient-egypt-004",
+        "source-ancient-egypt-004-reading-1",
+        "source-ancient-egypt-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-biblical-archaeology",
@@ -88,7 +93,9 @@
     "course-babylonian-empire",
     "course-persian-empire"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-277.png"
+  ],
   "sources": "courses/ancient-egypt/sources.json",
   "quizzes": "courses/ancient-egypt/quizzes.json",
   "guideId": "discipline-world-history"

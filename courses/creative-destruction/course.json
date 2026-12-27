@@ -3,7 +3,7 @@
   "title": "Creative destruction",
   "description": "Innovation shifts demand and resources toward new producers while destroying existing business models.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 244,
+  "estimatedMinutes": 20,
+  "wordCount": 3915,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Creative destruction",
       "markdown": "courses/creative-destruction/lessons/001.md",
       "sourceIds": [
-        "source-creative-destruction-001"
+        "source-creative-destruction-001",
+        "source-creative-destruction-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",
@@ -45,7 +46,8 @@
       "title": "Industrial Revolution",
       "markdown": "courses/creative-destruction/lessons/002.md",
       "sourceIds": [
-        "source-creative-destruction-002"
+        "source-creative-destruction-002",
+        "source-creative-destruction-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-industrial-revolution",
@@ -59,7 +61,8 @@
       "title": "AI and employment",
       "markdown": "courses/creative-destruction/lessons/003.md",
       "sourceIds": [
-        "source-creative-destruction-003"
+        "source-creative-destruction-003",
+        "source-creative-destruction-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-and-employment",
@@ -73,7 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/creative-destruction/lessons/004.md",
       "sourceIds": [
-        "source-creative-destruction-004"
+        "source-creative-destruction-004",
+        "source-creative-destruction-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",

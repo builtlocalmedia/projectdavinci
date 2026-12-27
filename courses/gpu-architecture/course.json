@@ -3,7 +3,7 @@
   "title": "GPU architecture",
   "description": "GPUs hide memory latency by switching among many groups of threads.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 259,
+  "estimatedMinutes": 22,
+  "wordCount": 4292,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "GPU architecture",
       "markdown": "courses/gpu-architecture/lessons/001.md",
       "sourceIds": [
-        "source-gpu-architecture-001"
+        "source-gpu-architecture-001",
+        "source-gpu-architecture-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gpu-architecture",
@@ -45,7 +46,10 @@
       "title": "Tensor cores",
       "markdown": "courses/gpu-architecture/lessons/002.md",
       "sourceIds": [
-        "source-gpu-architecture-002"
+        "source-gpu-architecture-002",
+        "source-gpu-architecture-002-reading-1",
+        "source-gpu-architecture-002-reading-2",
+        "source-gpu-architecture-002-reading-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tensor-cores",
@@ -59,7 +63,8 @@
       "title": "High bandwidth memory",
       "markdown": "courses/gpu-architecture/lessons/003.md",
       "sourceIds": [
-        "source-gpu-architecture-003"
+        "source-gpu-architecture-003",
+        "source-gpu-architecture-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-bandwidth-memory",
@@ -73,7 +78,8 @@
       "title": "AI accelerators",
       "markdown": "courses/gpu-architecture/lessons/004.md",
       "sourceIds": [
-        "source-gpu-architecture-004"
+        "source-gpu-architecture-004",
+        "source-gpu-architecture-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-accelerators",

@@ -3,7 +3,7 @@
   "title": "Cold War",
   "description": "Superpower competition combined deterrence, ideology, alliances and regional interventions.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 235,
+  "estimatedMinutes": 21,
+  "wordCount": 4013,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Cold War",
       "markdown": "courses/cold-war/lessons/001.md",
       "sourceIds": [
-        "source-cold-war-001"
+        "source-cold-war-001",
+        "source-cold-war-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cold-war",
@@ -45,7 +46,8 @@
       "title": "World War II",
       "markdown": "courses/cold-war/lessons/002.md",
       "sourceIds": [
-        "source-cold-war-002"
+        "source-cold-war-002",
+        "source-cold-war-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-war-ii",
@@ -59,7 +61,8 @@
       "title": "Nuclear deterrence",
       "markdown": "courses/cold-war/lessons/003.md",
       "sourceIds": [
-        "source-cold-war-003"
+        "source-cold-war-003",
+        "source-cold-war-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-deterrence",
@@ -73,7 +76,8 @@
       "title": "Soviet collapse",
       "markdown": "courses/cold-war/lessons/004.md",
       "sourceIds": [
-        "source-cold-war-004"
+        "source-cold-war-004",
+        "source-cold-war-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-soviet-collapse",

@@ -3,7 +3,7 @@
   "title": "Small modular reactors",
   "description": "Small modular designs seek repeatable factory production.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 21,
+  "wordCount": 4012,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Small modular reactors",
       "markdown": "courses/small-modular-reactors/lessons/001.md",
       "sourceIds": [
-        "source-small-modular-reactors-001"
+        "source-small-modular-reactors-001",
+        "source-small-modular-reactors-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-small-modular-reactors",
@@ -45,7 +46,8 @@
       "title": "Nuclear fuel cycle",
       "markdown": "courses/small-modular-reactors/lessons/002.md",
       "sourceIds": [
-        "source-small-modular-reactors-002"
+        "source-small-modular-reactors-002",
+        "source-small-modular-reactors-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fuel-cycle",
@@ -59,7 +61,8 @@
       "title": "Uranium",
       "markdown": "courses/small-modular-reactors/lessons/003.md",
       "sourceIds": [
-        "source-small-modular-reactors-003"
+        "source-small-modular-reactors-003",
+        "source-small-modular-reactors-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-uranium",
@@ -73,7 +76,8 @@
       "title": "Economies of scale",
       "markdown": "courses/small-modular-reactors/lessons/004.md",
       "sourceIds": [
-        "source-small-modular-reactors-004"
+        "source-small-modular-reactors-004",
+        "source-small-modular-reactors-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",

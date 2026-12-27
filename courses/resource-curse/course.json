@@ -3,7 +3,7 @@
   "title": "Resource curse",
   "description": "Resource revenue can intensify patronage, volatility and competition for rents.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 21,
+  "wordCount": 4034,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Resource curse",
       "markdown": "courses/resource-curse/lessons/001.md",
       "sourceIds": [
-        "source-resource-curse-001"
+        "source-resource-curse-001",
+        "source-resource-curse-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-resource-curse",
@@ -45,7 +46,8 @@
       "title": "Sovereign wealth funds",
       "markdown": "courses/resource-curse/lessons/002.md",
       "sourceIds": [
-        "source-resource-curse-002"
+        "source-resource-curse-002",
+        "source-resource-curse-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-wealth-funds",
@@ -59,7 +61,8 @@
       "title": "Dutch disease",
       "markdown": "courses/resource-curse/lessons/003.md",
       "sourceIds": [
-        "source-resource-curse-003"
+        "source-resource-curse-003",
+        "source-resource-curse-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-dutch-disease",
@@ -73,7 +76,8 @@
       "title": "Oil extraction",
       "markdown": "courses/resource-curse/lessons/004.md",
       "sourceIds": [
-        "source-resource-curse-004"
+        "source-resource-curse-004",
+        "source-resource-curse-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-extraction",

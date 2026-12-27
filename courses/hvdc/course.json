@@ -3,7 +3,7 @@
   "title": "HVDC",
   "description": "High voltage DC requires expensive converter terminals but avoids AC cable charging current.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 251,
+  "estimatedMinutes": 21,
+  "wordCount": 4133,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "HVDC",
       "markdown": "courses/hvdc/lessons/001.md",
       "sourceIds": [
-        "source-hvdc-001"
+        "source-hvdc-001",
+        "source-hvdc-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hvdc",
@@ -45,7 +46,8 @@
       "title": "AC and DC",
       "markdown": "courses/hvdc/lessons/002.md",
       "sourceIds": [
-        "source-hvdc-002"
+        "source-hvdc-002",
+        "source-hvdc-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ac-and-dc",
@@ -59,7 +61,8 @@
       "title": "Eastern Western and Texas interconnections",
       "markdown": "courses/hvdc/lessons/003.md",
       "sourceIds": [
-        "source-hvdc-003"
+        "source-hvdc-003",
+        "source-hvdc-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-eastern-western-and-texas-interconnections",
@@ -73,7 +76,8 @@
       "title": "Solar and wind economics",
       "markdown": "courses/hvdc/lessons/004.md",
       "sourceIds": [
-        "source-hvdc-004"
+        "source-hvdc-004",
+        "source-hvdc-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-solar-and-wind-economics",

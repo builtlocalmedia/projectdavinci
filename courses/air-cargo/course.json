@@ -3,7 +3,7 @@
   "title": "Air cargo",
   "description": "High value relative to weight and costly delays favor aircraft.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 227,
+  "estimatedMinutes": 20,
+  "wordCount": 3920,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Air cargo",
       "markdown": "courses/air-cargo/lessons/001.md",
       "sourceIds": [
-        "source-air-cargo-001"
+        "source-air-cargo-001",
+        "source-air-cargo-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-air-cargo",
@@ -45,7 +46,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/air-cargo/lessons/002.md",
       "sourceIds": [
-        "source-air-cargo-002"
+        "source-air-cargo-002",
+        "source-air-cargo-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -59,7 +61,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/air-cargo/lessons/003.md",
       "sourceIds": [
-        "source-air-cargo-003"
+        "source-air-cargo-003",
+        "source-air-cargo-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -73,7 +76,9 @@
       "title": "HBM manufacturing",
       "markdown": "courses/air-cargo/lessons/004.md",
       "sourceIds": [
-        "source-air-cargo-004"
+        "source-air-cargo-004",
+        "source-air-cargo-004-reading-1",
+        "source-air-cargo-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hbm-manufacturing",

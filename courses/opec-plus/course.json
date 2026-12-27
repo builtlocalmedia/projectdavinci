@@ -3,7 +3,7 @@
   "title": "OPEC plus",
   "description": "OPEC+ coordinates production targets among participating exporters.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 262,
+  "estimatedMinutes": 21,
+  "wordCount": 4029,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "OPEC plus",
       "markdown": "courses/opec-plus/lessons/001.md",
       "sourceIds": [
-        "source-opec-plus-001"
+        "source-opec-plus-001",
+        "source-opec-plus-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-opec-plus",
@@ -45,7 +46,8 @@
       "title": "Oil markets",
       "markdown": "courses/opec-plus/lessons/002.md",
       "sourceIds": [
-        "source-opec-plus-002"
+        "source-opec-plus-002",
+        "source-opec-plus-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -59,7 +61,8 @@
       "title": "Strategic petroleum reserves",
       "markdown": "courses/opec-plus/lessons/003.md",
       "sourceIds": [
-        "source-opec-plus-003"
+        "source-opec-plus-003",
+        "source-opec-plus-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strategic-petroleum-reserves",
@@ -73,7 +76,8 @@
       "title": "Game theory",
       "markdown": "courses/opec-plus/lessons/004.md",
       "sourceIds": [
-        "source-opec-plus-004"
+        "source-opec-plus-004",
+        "source-opec-plus-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-game-theory",
@@ -88,7 +92,9 @@
     "course-us-shale",
     "course-sovereign-wealth-funds"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-38.png"
+  ],
   "sources": "courses/opec-plus/sources.json",
   "quizzes": "courses/opec-plus/quizzes.json",
   "guideId": "discipline-energy"

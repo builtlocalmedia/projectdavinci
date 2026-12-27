@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/turkish-straits/course.json",
-    "bytes": 2895,
-    "sha256": "c7b89f84c0a5b4fc7b6ad1b1a6727b30220dfa88d33a81a4c52c70b709abd07a"
+    "bytes": 3250,
+    "sha256": "c108e072c8794fe05e286789844bf053972ccfb65853406ac32d4dcff446976c"
   },
   {
     "path": "courses/turkish-straits/lessons/001.md",
-    "bytes": 435,
-    "sha256": "50045f220ebd0dc7744f2bf5a8d68fef08a5e7338eb45d96871b00eb497ad0b2"
+    "bytes": 6687,
+    "sha256": "0ff0f6597926e8b2d7dd45253924d6352bc33d2c5ca2da0977c9241ba2601c02"
   },
   {
     "path": "courses/turkish-straits/lessons/002.md",
-    "bytes": 420,
-    "sha256": "4fe283ee7f4b60e8cbf63387fdf7cceba0f888dfe520089714e506bd7b27f811"
+    "bytes": 6048,
+    "sha256": "b0283a821ace86b84193143f8119d79657ecd3e0143849b269e2bbe1fa9e4ab2"
   },
   {
     "path": "courses/turkish-straits/lessons/003.md",
-    "bytes": 400,
-    "sha256": "95d15a549871ec583e25b7b3ebb8fe920b09da80281e1d52e51c3bed30828bd1"
+    "bytes": 7447,
+    "sha256": "232a14a8c7c8f5c26a7a259b2d40453d6b81d5a7cbe54642cd96515c187b344b"
   },
   {
     "path": "courses/turkish-straits/lessons/004.md",
-    "bytes": 428,
-    "sha256": "a43019bed6971eb9c650061ea4afd215f2682d1ecca18dfcc641fac7d191369d"
+    "bytes": 7425,
+    "sha256": "8a59410b6b5c3b11556079ed1305a944624dc2bc648fa5f74ff920494d0443c9"
   },
   {
     "path": "courses/turkish-straits/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/turkish-straits/sources.json",
-    "bytes": 1006,
-    "sha256": "726787a3a03cdee280edb76b8c9b654d1ce2dbf67c9cf9fb8864379778167c68"
+    "bytes": 2474,
+    "sha256": "c8b86576a970e2f3b15d5639c891941bfd551a5440b54534a3519052c5d8ee36"
+  },
+  {
+    "path": "shared-assets/pdv-24.png",
+    "bytes": 58748,
+    "sha256": "14d5e292842f02c359cb36dc2de87a75c50c30bddae27fc0f9bd17fd72e9ffaa"
+  },
+  {
+    "path": "shared-assets/pdv-3.png",
+    "bytes": 60006,
+    "sha256": "7389fbdac41f65d5c983d3cd11544abcd5f817bb1b3ba39b2202c20bb53e73b1"
   }
 ]

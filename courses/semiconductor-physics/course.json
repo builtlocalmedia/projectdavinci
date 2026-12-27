@@ -3,7 +3,7 @@
   "title": "Semiconductor physics",
   "description": "Doping changes populations of mobile carriers. Electric fields can control conduction.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 230,
+  "estimatedMinutes": 21,
+  "wordCount": 4049,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Semiconductor physics",
       "markdown": "courses/semiconductor-physics/lessons/001.md",
       "sourceIds": [
-        "source-semiconductor-physics-001"
+        "source-semiconductor-physics-001",
+        "source-semiconductor-physics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -45,7 +46,8 @@
       "title": "Transistor history",
       "markdown": "courses/semiconductor-physics/lessons/002.md",
       "sourceIds": [
-        "source-semiconductor-physics-002"
+        "source-semiconductor-physics-002",
+        "source-semiconductor-physics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transistor-history",
@@ -59,7 +61,8 @@
       "title": "Silicon wafers",
       "markdown": "courses/semiconductor-physics/lessons/003.md",
       "sourceIds": [
-        "source-semiconductor-physics-003"
+        "source-semiconductor-physics-003",
+        "source-semiconductor-physics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-silicon-wafers",
@@ -73,7 +76,8 @@
       "title": "Gallium",
       "markdown": "courses/semiconductor-physics/lessons/004.md",
       "sourceIds": [
-        "source-semiconductor-physics-004"
+        "source-semiconductor-physics-004",
+        "source-semiconductor-physics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gallium",
@@ -88,7 +92,9 @@
     "course-photolithography",
     "course-asml-euv"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-133.png"
+  ],
   "sources": "courses/semiconductor-physics/sources.json",
   "quizzes": "courses/semiconductor-physics/quizzes.json",
   "guideId": "discipline-semiconductors"

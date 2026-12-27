@@ -3,7 +3,7 @@
   "title": "Mars colonization",
   "description": "Mars missions must sustain crews across communication delays and infrequent transfer opportunities.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 237,
+  "estimatedMinutes": 20,
+  "wordCount": 3937,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Mars colonization",
       "markdown": "courses/mars-colonization/lessons/001.md",
       "sourceIds": [
-        "source-mars-colonization-001"
+        "source-mars-colonization-001",
+        "source-mars-colonization-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-mars-colonization",
@@ -45,7 +46,8 @@
       "title": "Lunar economics",
       "markdown": "courses/mars-colonization/lessons/002.md",
       "sourceIds": [
-        "source-mars-colonization-002"
+        "source-mars-colonization-002",
+        "source-mars-colonization-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lunar-economics",
@@ -59,7 +61,8 @@
       "title": "Launch economics",
       "markdown": "courses/mars-colonization/lessons/003.md",
       "sourceIds": [
-        "source-mars-colonization-003"
+        "source-mars-colonization-003",
+        "source-mars-colonization-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-launch-economics",
@@ -73,7 +76,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/mars-colonization/lessons/004.md",
       "sourceIds": [
-        "source-mars-colonization-004"
+        "source-mars-colonization-004",
+        "source-mars-colonization-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",

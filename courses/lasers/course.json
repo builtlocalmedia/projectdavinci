@@ -3,7 +3,7 @@
   "title": "Lasers",
   "description": "Stimulated emission amplifies matched light in a gain medium.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 20,
+  "wordCount": 3900,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Lasers",
       "markdown": "courses/lasers/lessons/001.md",
       "sourceIds": [
-        "source-lasers-001"
+        "source-lasers-001",
+        "source-lasers-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lasers",
@@ -45,7 +46,8 @@
       "title": "Quantum mechanics",
       "markdown": "courses/lasers/lessons/002.md",
       "sourceIds": [
-        "source-lasers-002"
+        "source-lasers-002",
+        "source-lasers-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -59,7 +61,8 @@
       "title": "Fiber optics",
       "markdown": "courses/lasers/lessons/003.md",
       "sourceIds": [
-        "source-lasers-003"
+        "source-lasers-003",
+        "source-lasers-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fiber-optics",
@@ -73,7 +76,8 @@
       "title": "ASML EUV",
       "markdown": "courses/lasers/lessons/004.md",
       "sourceIds": [
-        "source-lasers-004"
+        "source-lasers-004",
+        "source-lasers-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-asml-euv",

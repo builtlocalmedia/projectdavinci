@@ -3,7 +3,7 @@
   "title": "Probability and prediction",
   "description": "A predictive distribution assigns probabilities across possible outcomes.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 268,
+  "estimatedMinutes": 20,
+  "wordCount": 3926,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Probability and prediction",
       "markdown": "courses/probability-and-prediction/lessons/001.md",
       "sourceIds": [
-        "source-probability-and-prediction-001"
+        "source-probability-and-prediction-001",
+        "source-probability-and-prediction-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-probability-and-prediction",
@@ -45,7 +46,8 @@
       "title": "Large language models",
       "markdown": "courses/probability-and-prediction/lessons/002.md",
       "sourceIds": [
-        "source-probability-and-prediction-002"
+        "source-probability-and-prediction-002",
+        "source-probability-and-prediction-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-large-language-models",
@@ -59,7 +61,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/probability-and-prediction/lessons/003.md",
       "sourceIds": [
-        "source-probability-and-prediction-003"
+        "source-probability-and-prediction-003",
+        "source-probability-and-prediction-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -73,7 +76,8 @@
       "title": "Reasoning models",
       "markdown": "courses/probability-and-prediction/lessons/004.md",
       "sourceIds": [
-        "source-probability-and-prediction-004"
+        "source-probability-and-prediction-004",
+        "source-probability-and-prediction-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reasoning-models",

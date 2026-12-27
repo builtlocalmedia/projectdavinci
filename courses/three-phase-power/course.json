@@ -3,7 +3,7 @@
   "title": "Three phase power",
   "description": "Three sinusoidal phases offset by 120 degrees deliver steady total power under balanced sinusoidal conditions.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 238,
+  "estimatedMinutes": 21,
+  "wordCount": 4071,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Three phase power",
       "markdown": "courses/three-phase-power/lessons/001.md",
       "sourceIds": [
-        "source-three-phase-power-001"
+        "source-three-phase-power-001",
+        "source-three-phase-power-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-three-phase-power",
@@ -45,7 +46,8 @@
       "title": "AC and DC",
       "markdown": "courses/three-phase-power/lessons/002.md",
       "sourceIds": [
-        "source-three-phase-power-002"
+        "source-three-phase-power-002",
+        "source-three-phase-power-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ac-and-dc",
@@ -59,7 +61,8 @@
       "title": "Generators",
       "markdown": "courses/three-phase-power/lessons/003.md",
       "sourceIds": [
-        "source-three-phase-power-003"
+        "source-three-phase-power-003",
+        "source-three-phase-power-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -73,7 +76,8 @@
       "title": "Data center power distribution",
       "markdown": "courses/three-phase-power/lessons/004.md",
       "sourceIds": [
-        "source-three-phase-power-004"
+        "source-three-phase-power-004",
+        "source-three-phase-power-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-center-power-distribution",

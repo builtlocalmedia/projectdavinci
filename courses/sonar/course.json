@@ -3,7 +3,7 @@
   "title": "Sonar",
   "description": "Active sonar times returning sound. Passive sonar listens to existing sources.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 231,
+  "estimatedMinutes": 21,
+  "wordCount": 4024,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Sonar",
       "markdown": "courses/sonar/lessons/001.md",
       "sourceIds": [
-        "source-sonar-001"
+        "source-sonar-001",
+        "source-sonar-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sonar",
@@ -45,7 +46,8 @@
       "title": "Radar",
       "markdown": "courses/sonar/lessons/002.md",
       "sourceIds": [
-        "source-sonar-002"
+        "source-sonar-002",
+        "source-sonar-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-radar",
@@ -59,7 +61,8 @@
       "title": "Classical mechanics",
       "markdown": "courses/sonar/lessons/003.md",
       "sourceIds": [
-        "source-sonar-003"
+        "source-sonar-003",
+        "source-sonar-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-mechanics",
@@ -73,7 +76,9 @@
       "title": "Submarines and deterrence",
       "markdown": "courses/sonar/lessons/004.md",
       "sourceIds": [
-        "source-sonar-004"
+        "source-sonar-004",
+        "source-sonar-004-reading-1",
+        "source-sonar-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-submarines-and-deterrence",

@@ -3,7 +3,7 @@
   "title": "TSMC Samsung Intel",
   "description": "TSMC focuses on foundry services. Samsung and Intel also design products.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 229,
+  "estimatedMinutes": 22,
+  "wordCount": 4260,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "TSMC Samsung Intel",
       "markdown": "courses/tsmc-samsung-intel/lessons/001.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-001"
+        "source-tsmc-samsung-intel-001",
+        "source-tsmc-samsung-intel-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tsmc-samsung-intel",
@@ -45,7 +46,9 @@
       "title": "Fabless business model",
       "markdown": "courses/tsmc-samsung-intel/lessons/002.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-002"
+        "source-tsmc-samsung-intel-002",
+        "source-tsmc-samsung-intel-002-reading-1",
+        "source-tsmc-samsung-intel-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fabless-business-model",
@@ -59,7 +62,8 @@
       "title": "Chip fabrication",
       "markdown": "courses/tsmc-samsung-intel/lessons/003.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-003"
+        "source-tsmc-samsung-intel-003",
+        "source-tsmc-samsung-intel-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -73,7 +77,8 @@
       "title": "Taiwan",
       "markdown": "courses/tsmc-samsung-intel/lessons/004.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-004"
+        "source-tsmc-samsung-intel-004",
+        "source-tsmc-samsung-intel-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-taiwan",
@@ -88,7 +93,9 @@
     "course-broadcom",
     "course-chipmaking-equipment"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-13.png"
+  ],
   "sources": "courses/tsmc-samsung-intel/sources.json",
   "quizzes": "courses/tsmc-samsung-intel/quizzes.json",
   "guideId": "discipline-semiconductors"

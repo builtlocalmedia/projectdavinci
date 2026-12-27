@@ -3,7 +3,7 @@
   "title": "Nature of time",
   "description": "Proper time is what a clock measures along its path through spacetime.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 253,
+  "estimatedMinutes": 21,
+  "wordCount": 4091,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Nature of time",
       "markdown": "courses/nature-of-time/lessons/001.md",
       "sourceIds": [
-        "source-nature-of-time-001"
+        "source-nature-of-time-001",
+        "source-nature-of-time-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nature-of-time",
@@ -45,7 +46,8 @@
       "title": "General and special relativity",
       "markdown": "courses/nature-of-time/lessons/002.md",
       "sourceIds": [
-        "source-nature-of-time-002"
+        "source-nature-of-time-002",
+        "source-nature-of-time-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-general-and-special-relativity",
@@ -59,7 +61,8 @@
       "title": "Atomic clocks",
       "markdown": "courses/nature-of-time/lessons/003.md",
       "sourceIds": [
-        "source-nature-of-time-003"
+        "source-nature-of-time-003",
+        "source-nature-of-time-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -73,7 +76,8 @@
       "title": "Orbital mechanics",
       "markdown": "courses/nature-of-time/lessons/004.md",
       "sourceIds": [
-        "source-nature-of-time-004"
+        "source-nature-of-time-004",
+        "source-nature-of-time-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-orbital-mechanics",

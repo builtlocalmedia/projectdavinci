@@ -3,7 +3,7 @@
   "title": "Materials science",
   "description": "Composition and processing shape microstructure, which affects bulk properties.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 228,
+  "estimatedMinutes": 20,
+  "wordCount": 3853,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Materials science",
       "markdown": "courses/materials-science/lessons/001.md",
       "sourceIds": [
-        "source-materials-science-001"
+        "source-materials-science-001",
+        "source-materials-science-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-materials-science",
@@ -45,7 +46,8 @@
       "title": "Semiconductor physics",
       "markdown": "courses/materials-science/lessons/002.md",
       "sourceIds": [
-        "source-materials-science-002"
+        "source-materials-science-002",
+        "source-materials-science-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -59,7 +61,8 @@
       "title": "Titanium",
       "markdown": "courses/materials-science/lessons/003.md",
       "sourceIds": [
-        "source-materials-science-003"
+        "source-materials-science-003",
+        "source-materials-science-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-titanium",
@@ -73,7 +76,8 @@
       "title": "Structural engineering",
       "markdown": "courses/materials-science/lessons/004.md",
       "sourceIds": [
-        "source-materials-science-004"
+        "source-materials-science-004",
+        "source-materials-science-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-structural-engineering",

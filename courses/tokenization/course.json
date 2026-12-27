@@ -3,7 +3,7 @@
   "title": "Tokenization",
   "description": "Tokenizers divide text into vocabulary units, often fragments of words.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 253,
+  "estimatedMinutes": 21,
+  "wordCount": 4106,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Tokenization",
       "markdown": "courses/tokenization/lessons/001.md",
       "sourceIds": [
-        "source-tokenization-001"
+        "source-tokenization-001",
+        "source-tokenization-001-reading-1",
+        "source-tokenization-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tokenization",
@@ -45,7 +47,8 @@
       "title": "Embeddings",
       "markdown": "courses/tokenization/lessons/002.md",
       "sourceIds": [
-        "source-tokenization-002"
+        "source-tokenization-002",
+        "source-tokenization-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-embeddings",
@@ -59,7 +62,8 @@
       "title": "Large language models",
       "markdown": "courses/tokenization/lessons/003.md",
       "sourceIds": [
-        "source-tokenization-003"
+        "source-tokenization-003",
+        "source-tokenization-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-large-language-models",
@@ -73,7 +77,8 @@
       "title": "Inference economics",
       "markdown": "courses/tokenization/lessons/004.md",
       "sourceIds": [
-        "source-tokenization-004"
+        "source-tokenization-004",
+        "source-tokenization-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-economics",

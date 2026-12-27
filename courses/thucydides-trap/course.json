@@ -3,7 +3,7 @@
   "title": "Thucydides trap",
   "description": "The thesis argues that a rising power can alarm an established one and increase conflict risk.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 259,
+  "estimatedMinutes": 21,
+  "wordCount": 4101,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Thucydides trap",
       "markdown": "courses/thucydides-trap/lessons/001.md",
       "sourceIds": [
-        "source-thucydides-trap-001"
+        "source-thucydides-trap-001",
+        "source-thucydides-trap-001-reading-1",
+        "source-thucydides-trap-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thucydides-trap",
@@ -45,7 +47,8 @@
       "title": "Security dilemma",
       "markdown": "courses/thucydides-trap/lessons/002.md",
       "sourceIds": [
-        "source-thucydides-trap-002"
+        "source-thucydides-trap-002",
+        "source-thucydides-trap-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-security-dilemma",
@@ -59,7 +62,8 @@
       "title": "China",
       "markdown": "courses/thucydides-trap/lessons/003.md",
       "sourceIds": [
-        "source-thucydides-trap-003"
+        "source-thucydides-trap-003",
+        "source-thucydides-trap-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china",
@@ -73,7 +77,9 @@
       "title": "United States",
       "markdown": "courses/thucydides-trap/lessons/004.md",
       "sourceIds": [
-        "source-thucydides-trap-004"
+        "source-thucydides-trap-004",
+        "source-thucydides-trap-004-reading-1",
+        "source-thucydides-trap-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-united-states",
@@ -88,7 +94,10 @@
     "course-lindy-effect",
     "course-black-swans"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-2.png",
+    "shared-assets/pdv-1.png"
+  ],
   "sources": "courses/thucydides-trap/sources.json",
   "quizzes": "courses/thucydides-trap/quizzes.json",
   "guideId": "discipline-mental-models"

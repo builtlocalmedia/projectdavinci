@@ -3,7 +3,7 @@
   "title": "Grain and soybean markets",
   "description": "Corn, wheat and soy compete for acreage and enter different feed and food markets.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 21,
+  "wordCount": 4051,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Grain and soybean markets",
       "markdown": "courses/grain-and-soybean-markets/lessons/001.md",
       "sourceIds": [
-        "source-grain-and-soybean-markets-001"
+        "source-grain-and-soybean-markets-001",
+        "source-grain-and-soybean-markets-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-and-soybean-markets",
@@ -45,7 +46,9 @@
       "title": "Grain exporters",
       "markdown": "courses/grain-and-soybean-markets/lessons/002.md",
       "sourceIds": [
-        "source-grain-and-soybean-markets-002"
+        "source-grain-and-soybean-markets-002",
+        "source-grain-and-soybean-markets-002-reading-1",
+        "source-grain-and-soybean-markets-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-exporters",
@@ -59,7 +62,8 @@
       "title": "Ukrainian agriculture",
       "markdown": "courses/grain-and-soybean-markets/lessons/003.md",
       "sourceIds": [
-        "source-grain-and-soybean-markets-003"
+        "source-grain-and-soybean-markets-003",
+        "source-grain-and-soybean-markets-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ukrainian-agriculture",
@@ -73,7 +77,8 @@
       "title": "Fertilizer production",
       "markdown": "courses/grain-and-soybean-markets/lessons/004.md",
       "sourceIds": [
-        "source-grain-and-soybean-markets-004"
+        "source-grain-and-soybean-markets-004",
+        "source-grain-and-soybean-markets-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fertilizer-production",
@@ -88,7 +93,9 @@
     "course-haber-bosch-process",
     "course-natural-gas-and-food-security"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-271.png"
+  ],
   "sources": "courses/grain-and-soybean-markets/sources.json",
   "quizzes": "courses/grain-and-soybean-markets/quizzes.json",
   "guideId": "discipline-food-water"

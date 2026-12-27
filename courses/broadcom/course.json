@@ -3,7 +3,7 @@
   "title": "Broadcom",
   "description": "Broadcom supplies switching silicon and custom accelerators among other products.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 271,
+  "estimatedMinutes": 22,
+  "wordCount": 4328,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Broadcom",
       "markdown": "courses/broadcom/lessons/001.md",
       "sourceIds": [
-        "source-broadcom-001"
+        "source-broadcom-001",
+        "source-broadcom-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-broadcom",
@@ -45,7 +46,9 @@
       "title": "Fabless business model",
       "markdown": "courses/broadcom/lessons/002.md",
       "sourceIds": [
-        "source-broadcom-002"
+        "source-broadcom-002",
+        "source-broadcom-002-reading-1",
+        "source-broadcom-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fabless-business-model",
@@ -59,7 +62,8 @@
       "title": "AI accelerators",
       "markdown": "courses/broadcom/lessons/003.md",
       "sourceIds": [
-        "source-broadcom-003"
+        "source-broadcom-003",
+        "source-broadcom-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-accelerators",
@@ -73,7 +77,9 @@
       "title": "AI networking",
       "markdown": "courses/broadcom/lessons/004.md",
       "sourceIds": [
-        "source-broadcom-004"
+        "source-broadcom-004",
+        "source-broadcom-004-reading-1",
+        "source-broadcom-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-networking",
@@ -88,7 +94,9 @@
     "course-china-semiconductor-industry",
     "course-chip-export-controls"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-114.png"
+  ],
   "sources": "courses/broadcom/sources.json",
   "quizzes": "courses/broadcom/quizzes.json",
   "guideId": "discipline-semiconductors"

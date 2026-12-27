@@ -3,7 +3,7 @@
   "title": "Reserve currencies",
   "description": "Reserve managers value liquidity, safety and access to deep asset markets.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 231,
+  "estimatedMinutes": 21,
+  "wordCount": 4062,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Reserve currencies",
       "markdown": "courses/reserve-currencies/lessons/001.md",
       "sourceIds": [
-        "source-reserve-currencies-001"
+        "source-reserve-currencies-001",
+        "source-reserve-currencies-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reserve-currencies",
@@ -45,7 +46,9 @@
       "title": "Petrodollar",
       "markdown": "courses/reserve-currencies/lessons/002.md",
       "sourceIds": [
-        "source-reserve-currencies-002"
+        "source-reserve-currencies-002",
+        "source-reserve-currencies-002-reading-1",
+        "source-reserve-currencies-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-petrodollar",
@@ -59,7 +62,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/reserve-currencies/lessons/003.md",
       "sourceIds": [
-        "source-reserve-currencies-003"
+        "source-reserve-currencies-003",
+        "source-reserve-currencies-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -73,7 +77,8 @@
       "title": "De-dollarization",
       "markdown": "courses/reserve-currencies/lessons/004.md",
       "sourceIds": [
-        "source-reserve-currencies-004"
+        "source-reserve-currencies-004",
+        "source-reserve-currencies-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-de-dollarization",

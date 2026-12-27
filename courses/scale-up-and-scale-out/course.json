@@ -3,7 +3,7 @@
   "title": "Scale up and scale out",
   "description": "Scale-up tightly couples accelerators within a domain. Scale-out connects domains through a wider network.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 293,
+  "estimatedMinutes": 22,
+  "wordCount": 4308,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Scale up and scale out",
       "markdown": "courses/scale-up-and-scale-out/lessons/001.md",
       "sourceIds": [
-        "source-scale-up-and-scale-out-001"
+        "source-scale-up-and-scale-out-001",
+        "source-scale-up-and-scale-out-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-scale-up-and-scale-out",
@@ -45,7 +46,9 @@
       "title": "GPU interconnects",
       "markdown": "courses/scale-up-and-scale-out/lessons/002.md",
       "sourceIds": [
-        "source-scale-up-and-scale-out-002"
+        "source-scale-up-and-scale-out-002",
+        "source-scale-up-and-scale-out-002-reading-1",
+        "source-scale-up-and-scale-out-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gpu-interconnects",
@@ -59,7 +62,9 @@
       "title": "AI networking",
       "markdown": "courses/scale-up-and-scale-out/lessons/003.md",
       "sourceIds": [
-        "source-scale-up-and-scale-out-003"
+        "source-scale-up-and-scale-out-003",
+        "source-scale-up-and-scale-out-003-reading-1",
+        "source-scale-up-and-scale-out-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-networking",
@@ -73,7 +78,8 @@
       "title": "AI data centers",
       "markdown": "courses/scale-up-and-scale-out/lessons/004.md",
       "sourceIds": [
-        "source-scale-up-and-scale-out-004"
+        "source-scale-up-and-scale-out-004",
+        "source-scale-up-and-scale-out-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-data-centers",
@@ -88,7 +94,10 @@
     "course-mixture-of-experts",
     "course-distributed-model-training"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-116.png",
+    "shared-assets/pdv-114.png"
+  ],
   "sources": "courses/scale-up-and-scale-out/sources.json",
   "quizzes": "courses/scale-up-and-scale-out/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

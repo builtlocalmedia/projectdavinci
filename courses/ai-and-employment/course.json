@@ -3,7 +3,7 @@
   "title": "AI and employment",
   "description": "Jobs bundle tasks with different exposure to automation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 237,
+  "estimatedMinutes": 20,
+  "wordCount": 3878,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "AI and employment",
       "markdown": "courses/ai-and-employment/lessons/001.md",
       "sourceIds": [
-        "source-ai-and-employment-001"
+        "source-ai-and-employment-001",
+        "source-ai-and-employment-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-and-employment",
@@ -45,7 +46,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/ai-and-employment/lessons/002.md",
       "sourceIds": [
-        "source-ai-and-employment-002"
+        "source-ai-and-employment-002",
+        "source-ai-and-employment-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -59,7 +61,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/ai-and-employment/lessons/003.md",
       "sourceIds": [
-        "source-ai-and-employment-003"
+        "source-ai-and-employment-003",
+        "source-ai-and-employment-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -73,7 +76,8 @@
       "title": "Creative destruction",
       "markdown": "courses/ai-and-employment/lessons/004.md",
       "sourceIds": [
-        "source-ai-and-employment-004"
+        "source-ai-and-employment-004",
+        "source-ai-and-employment-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",

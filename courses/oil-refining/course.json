@@ -3,7 +3,7 @@
   "title": "Oil refining",
   "description": "Distillation separates fractions by boiling range. Conversion units turn heavy streams into lighter products.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 261,
+  "estimatedMinutes": 23,
+  "wordCount": 4407,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Oil refining",
       "markdown": "courses/oil-refining/lessons/001.md",
       "sourceIds": [
-        "source-oil-refining-001"
+        "source-oil-refining-001",
+        "source-oil-refining-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-refining",
@@ -45,7 +46,8 @@
       "title": "Brent and WTI",
       "markdown": "courses/oil-refining/lessons/002.md",
       "sourceIds": [
-        "source-oil-refining-002"
+        "source-oil-refining-002",
+        "source-oil-refining-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-brent-and-wti",
@@ -59,7 +61,8 @@
       "title": "Oil markets",
       "markdown": "courses/oil-refining/lessons/003.md",
       "sourceIds": [
-        "source-oil-refining-003"
+        "source-oil-refining-003",
+        "source-oil-refining-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -73,7 +76,8 @@
       "title": "Cuba",
       "markdown": "courses/oil-refining/lessons/004.md",
       "sourceIds": [
-        "source-oil-refining-004"
+        "source-oil-refining-004",
+        "source-oil-refining-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cuba",
@@ -88,7 +92,10 @@
     "course-economic-sanctions",
     "course-black-start"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-35.png",
+    "shared-assets/pdv-4.png"
+  ],
   "sources": "courses/oil-refining/sources.json",
   "quizzes": "courses/oil-refining/quizzes.json",
   "guideId": "discipline-energy"

@@ -3,7 +3,7 @@
   "title": "Strait of Hormuz",
   "description": "Gulf oil and LNG leave through a narrow passage. Only some crude has pipeline alternatives.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 260,
+  "estimatedMinutes": 21,
+  "wordCount": 4119,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Strait of Hormuz",
       "markdown": "courses/strait-of-hormuz/lessons/001.md",
       "sourceIds": [
-        "source-strait-of-hormuz-001"
+        "source-strait-of-hormuz-001",
+        "source-strait-of-hormuz-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-hormuz",
@@ -45,7 +46,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/strait-of-hormuz/lessons/002.md",
       "sourceIds": [
-        "source-strait-of-hormuz-002"
+        "source-strait-of-hormuz-002",
+        "source-strait-of-hormuz-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -59,7 +61,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/strait-of-hormuz/lessons/003.md",
       "sourceIds": [
-        "source-strait-of-hormuz-003"
+        "source-strait-of-hormuz-003",
+        "source-strait-of-hormuz-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -73,7 +76,8 @@
       "title": "Inflation and deflation",
       "markdown": "courses/strait-of-hormuz/lessons/004.md",
       "sourceIds": [
-        "source-strait-of-hormuz-004"
+        "source-strait-of-hormuz-004",
+        "source-strait-of-hormuz-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",
@@ -88,7 +92,10 @@
     "course-liquefied-natural-gas",
     "course-marine-insurance-and-freight"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-20.png",
+    "shared-assets/pdv-2000.png"
+  ],
   "sources": "courses/strait-of-hormuz/sources.json",
   "quizzes": "courses/strait-of-hormuz/quizzes.json",
   "guideId": "discipline-trade-logistics"

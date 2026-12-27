@@ -3,7 +3,7 @@
   "title": "Helium",
   "description": "Helium occurs in recoverable concentrations in certain gas fields. Its low boiling point enables cryogenic cooling.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 231,
+  "estimatedMinutes": 21,
+  "wordCount": 4060,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Helium",
       "markdown": "courses/helium/lessons/001.md",
       "sourceIds": [
-        "source-helium-001"
+        "source-helium-001",
+        "source-helium-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-helium",
@@ -45,7 +46,8 @@
       "title": "Chip fabrication",
       "markdown": "courses/helium/lessons/002.md",
       "sourceIds": [
-        "source-helium-002"
+        "source-helium-002",
+        "source-helium-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -59,7 +61,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/helium/lessons/003.md",
       "sourceIds": [
-        "source-helium-003"
+        "source-helium-003",
+        "source-helium-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -73,7 +76,8 @@
       "title": "Natural gas production",
       "markdown": "courses/helium/lessons/004.md",
       "sourceIds": [
-        "source-helium-004"
+        "source-helium-004",
+        "source-helium-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",

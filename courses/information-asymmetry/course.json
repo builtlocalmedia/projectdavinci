@@ -3,7 +3,7 @@
   "title": "Information asymmetry",
   "description": "A seller may know quality better than the buyer. Uniform offers can drive good suppliers out.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 270,
+  "estimatedMinutes": 21,
+  "wordCount": 4106,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Information asymmetry",
       "markdown": "courses/information-asymmetry/lessons/001.md",
       "sourceIds": [
-        "source-information-asymmetry-001"
+        "source-information-asymmetry-001",
+        "source-information-asymmetry-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-information-asymmetry",
@@ -45,7 +46,8 @@
       "title": "Banking crises",
       "markdown": "courses/information-asymmetry/lessons/002.md",
       "sourceIds": [
-        "source-information-asymmetry-002"
+        "source-information-asymmetry-002",
+        "source-information-asymmetry-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",
@@ -59,7 +61,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/information-asymmetry/lessons/003.md",
       "sourceIds": [
-        "source-information-asymmetry-003"
+        "source-information-asymmetry-003",
+        "source-information-asymmetry-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -73,7 +76,8 @@
       "title": "Game theory",
       "markdown": "courses/information-asymmetry/lessons/004.md",
       "sourceIds": [
-        "source-information-asymmetry-004"
+        "source-information-asymmetry-004",
+        "source-information-asymmetry-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-game-theory",

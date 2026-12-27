@@ -3,7 +3,7 @@
   "title": "Battery storage",
   "description": "Battery power measures instantaneous output. Energy measures duration.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 236,
+  "estimatedMinutes": 21,
+  "wordCount": 4138,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Battery storage",
       "markdown": "courses/battery-storage/lessons/001.md",
       "sourceIds": [
-        "source-battery-storage-001"
+        "source-battery-storage-001",
+        "source-battery-storage-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -45,7 +46,9 @@
       "title": "Baseload and peak demand",
       "markdown": "courses/battery-storage/lessons/002.md",
       "sourceIds": [
-        "source-battery-storage-002"
+        "source-battery-storage-002",
+        "source-battery-storage-002-reading-1",
+        "source-battery-storage-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-baseload-and-peak-demand",
@@ -59,7 +62,8 @@
       "title": "Lithium",
       "markdown": "courses/battery-storage/lessons/003.md",
       "sourceIds": [
-        "source-battery-storage-003"
+        "source-battery-storage-003",
+        "source-battery-storage-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lithium",
@@ -73,7 +77,8 @@
       "title": "Graphite",
       "markdown": "courses/battery-storage/lessons/004.md",
       "sourceIds": [
-        "source-battery-storage-004"
+        "source-battery-storage-004",
+        "source-battery-storage-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-graphite",
@@ -88,7 +93,9 @@
     "course-freshwater-geopolitics",
     "course-oil-markets"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-47.png"
+  ],
   "sources": "courses/battery-storage/sources.json",
   "quizzes": "courses/battery-storage/quizzes.json",
   "guideId": "discipline-energy"

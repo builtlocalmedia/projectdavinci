@@ -3,7 +3,7 @@
   "title": "Sovereign debt",
   "description": "Governments refinance maturing debt. Sustainability depends on interest costs, growth and the budget before interest.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 254,
+  "estimatedMinutes": 21,
+  "wordCount": 4142,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Sovereign debt",
       "markdown": "courses/sovereign-debt/lessons/001.md",
       "sourceIds": [
-        "source-sovereign-debt-001"
+        "source-sovereign-debt-001",
+        "source-sovereign-debt-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-debt",
@@ -45,7 +46,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/sovereign-debt/lessons/002.md",
       "sourceIds": [
-        "source-sovereign-debt-002"
+        "source-sovereign-debt-002",
+        "source-sovereign-debt-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -59,7 +61,8 @@
       "title": "Foreign exchange",
       "markdown": "courses/sovereign-debt/lessons/003.md",
       "sourceIds": [
-        "source-sovereign-debt-003"
+        "source-sovereign-debt-003",
+        "source-sovereign-debt-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-foreign-exchange",
@@ -73,7 +76,8 @@
       "title": "Balance of payments",
       "markdown": "courses/sovereign-debt/lessons/004.md",
       "sourceIds": [
-        "source-sovereign-debt-004"
+        "source-sovereign-debt-004",
+        "source-sovereign-debt-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-balance-of-payments",
@@ -88,7 +92,9 @@
     "course-banking-crises",
     "course-central-banking"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-155.png"
+  ],
   "sources": "courses/sovereign-debt/sources.json",
   "quizzes": "courses/sovereign-debt/quizzes.json",
   "guideId": "discipline-global-finance"

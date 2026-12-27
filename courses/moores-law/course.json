@@ -3,7 +3,7 @@
   "title": "Moore’s law",
   "description": "Moore observed rapid growth in economically integrated component counts.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 231,
+  "estimatedMinutes": 22,
+  "wordCount": 4201,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Moore’s law",
       "markdown": "courses/moores-law/lessons/001.md",
       "sourceIds": [
-        "source-moores-law-001"
+        "source-moores-law-001",
+        "source-moores-law-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-moores-law",
@@ -45,7 +46,8 @@
       "title": "Process nodes",
       "markdown": "courses/moores-law/lessons/002.md",
       "sourceIds": [
-        "source-moores-law-002"
+        "source-moores-law-002",
+        "source-moores-law-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-process-nodes",
@@ -59,7 +61,10 @@
       "title": "Chiplets",
       "markdown": "courses/moores-law/lessons/003.md",
       "sourceIds": [
-        "source-moores-law-003"
+        "source-moores-law-003",
+        "source-moores-law-003-reading-1",
+        "source-moores-law-003-reading-2",
+        "source-moores-law-003-reading-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chiplets",
@@ -73,7 +78,9 @@
       "title": "AI scaling limits",
       "markdown": "courses/moores-law/lessons/004.md",
       "sourceIds": [
-        "source-moores-law-004"
+        "source-moores-law-004",
+        "source-moores-law-004-reading-1",
+        "source-moores-law-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-scaling-limits",

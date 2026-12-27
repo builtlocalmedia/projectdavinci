@@ -3,7 +3,7 @@
   "title": "Nationalism",
   "description": "Nationalism connects political legitimacy to a people understood as a nation.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 21,
+  "wordCount": 4052,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Nationalism",
       "markdown": "courses/nationalism/lessons/001.md",
       "sourceIds": [
-        "source-nationalism-001"
+        "source-nationalism-001",
+        "source-nationalism-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nationalism",
@@ -45,7 +46,8 @@
       "title": "American Revolution",
       "markdown": "courses/nationalism/lessons/002.md",
       "sourceIds": [
-        "source-nationalism-002"
+        "source-nationalism-002",
+        "source-nationalism-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-american-revolution",
@@ -59,7 +61,8 @@
       "title": "World War I",
       "markdown": "courses/nationalism/lessons/003.md",
       "sourceIds": [
-        "source-nationalism-003"
+        "source-nationalism-003",
+        "source-nationalism-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-war-i",
@@ -73,7 +76,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/nationalism/lessons/004.md",
       "sourceIds": [
-        "source-nationalism-004"
+        "source-nationalism-004",
+        "source-nationalism-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",

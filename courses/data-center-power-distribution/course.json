@@ -3,7 +3,7 @@
   "title": "Data center power distribution",
   "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 265,
+  "estimatedMinutes": 22,
+  "wordCount": 4251,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Data center power distribution",
       "markdown": "courses/data-center-power-distribution/lessons/001.md",
       "sourceIds": [
-        "source-data-center-power-distribution-001"
+        "source-data-center-power-distribution-001",
+        "source-data-center-power-distribution-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-center-power-distribution",
@@ -45,7 +46,8 @@
       "title": "AI electricity demand",
       "markdown": "courses/data-center-power-distribution/lessons/002.md",
       "sourceIds": [
-        "source-data-center-power-distribution-002"
+        "source-data-center-power-distribution-002",
+        "source-data-center-power-distribution-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -59,7 +61,8 @@
       "title": "Liquid cooling",
       "markdown": "courses/data-center-power-distribution/lessons/003.md",
       "sourceIds": [
-        "source-data-center-power-distribution-003"
+        "source-data-center-power-distribution-003",
+        "source-data-center-power-distribution-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquid-cooling",
@@ -73,7 +76,9 @@
       "title": "Microgrids",
       "markdown": "courses/data-center-power-distribution/lessons/004.md",
       "sourceIds": [
-        "source-data-center-power-distribution-004"
+        "source-data-center-power-distribution-004",
+        "source-data-center-power-distribution-004-reading-1",
+        "source-data-center-power-distribution-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-microgrids",

@@ -3,7 +3,7 @@
   "title": "US electric grid",
   "description": "Generators feed transmission, substations reduce voltage and distribution delivers locally.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 244,
+  "estimatedMinutes": 20,
+  "wordCount": 3977,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "US electric grid",
       "markdown": "courses/us-electric-grid/lessons/001.md",
       "sourceIds": [
-        "source-us-electric-grid-001"
+        "source-us-electric-grid-001",
+        "source-us-electric-grid-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-electric-grid",
@@ -45,7 +46,8 @@
       "title": "Transformers and substations",
       "markdown": "courses/us-electric-grid/lessons/002.md",
       "sourceIds": [
-        "source-us-electric-grid-002"
+        "source-us-electric-grid-002",
+        "source-us-electric-grid-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -59,7 +61,8 @@
       "title": "Eastern Western and Texas interconnections",
       "markdown": "courses/us-electric-grid/lessons/003.md",
       "sourceIds": [
-        "source-us-electric-grid-003"
+        "source-us-electric-grid-003",
+        "source-us-electric-grid-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-eastern-western-and-texas-interconnections",
@@ -73,7 +76,8 @@
       "title": "Cascading blackouts",
       "markdown": "courses/us-electric-grid/lessons/004.md",
       "sourceIds": [
-        "source-us-electric-grid-004"
+        "source-us-electric-grid-004",
+        "source-us-electric-grid-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",

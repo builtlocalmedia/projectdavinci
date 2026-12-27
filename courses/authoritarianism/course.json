@@ -3,7 +3,7 @@
   "title": "Authoritarianism",
   "description": "Authoritarian rulers limit effective political competition while depending on coalitions and information.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 227,
+  "estimatedMinutes": 21,
+  "wordCount": 4058,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Authoritarianism",
       "markdown": "courses/authoritarianism/lessons/001.md",
       "sourceIds": [
-        "source-authoritarianism-001"
+        "source-authoritarianism-001",
+        "source-authoritarianism-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-authoritarianism",
@@ -45,7 +46,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/authoritarianism/lessons/002.md",
       "sourceIds": [
-        "source-authoritarianism-002"
+        "source-authoritarianism-002",
+        "source-authoritarianism-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",
@@ -59,7 +61,8 @@
       "title": "Nationalism",
       "markdown": "courses/authoritarianism/lessons/003.md",
       "sourceIds": [
-        "source-authoritarianism-003"
+        "source-authoritarianism-003",
+        "source-authoritarianism-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nationalism",
@@ -73,7 +76,9 @@
       "title": "Intelligence agencies",
       "markdown": "courses/authoritarianism/lessons/004.md",
       "sourceIds": [
-        "source-authoritarianism-004"
+        "source-authoritarianism-004",
+        "source-authoritarianism-004-reading-1",
+        "source-authoritarianism-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-intelligence-agencies",

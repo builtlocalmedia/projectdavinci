@@ -3,7 +3,7 @@
   "title": "Financial network infrastructure",
   "description": "Financial infrastructure links messaging, clearing and final settlement.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 233,
+  "estimatedMinutes": 21,
+  "wordCount": 4078,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Financial network infrastructure",
       "markdown": "courses/financial-network-infrastructure/lessons/001.md",
       "sourceIds": [
-        "source-financial-network-infrastructure-001"
+        "source-financial-network-infrastructure-001",
+        "source-financial-network-infrastructure-001-reading-1",
+        "source-financial-network-infrastructure-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-financial-network-infrastructure",
@@ -45,7 +47,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/financial-network-infrastructure/lessons/002.md",
       "sourceIds": [
-        "source-financial-network-infrastructure-002"
+        "source-financial-network-infrastructure-002",
+        "source-financial-network-infrastructure-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -59,7 +62,8 @@
       "title": "Atomic clocks",
       "markdown": "courses/financial-network-infrastructure/lessons/003.md",
       "sourceIds": [
-        "source-financial-network-infrastructure-003"
+        "source-financial-network-infrastructure-003",
+        "source-financial-network-infrastructure-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -73,7 +77,8 @@
       "title": "Banking crises",
       "markdown": "courses/financial-network-infrastructure/lessons/004.md",
       "sourceIds": [
-        "source-financial-network-infrastructure-004"
+        "source-financial-network-infrastructure-004",
+        "source-financial-network-infrastructure-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",

@@ -3,7 +3,7 @@
   "title": "Ottoman Empire",
   "description": "Ottoman rulers governed varied provinces through changing military and fiscal arrangements.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 242,
+  "estimatedMinutes": 21,
+  "wordCount": 4105,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Ottoman Empire",
       "markdown": "courses/ottoman-empire/lessons/001.md",
       "sourceIds": [
-        "source-ottoman-empire-001"
+        "source-ottoman-empire-001",
+        "source-ottoman-empire-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ottoman-empire",
@@ -45,7 +46,8 @@
       "title": "Byzantine Empire",
       "markdown": "courses/ottoman-empire/lessons/002.md",
       "sourceIds": [
-        "source-ottoman-empire-002"
+        "source-ottoman-empire-002",
+        "source-ottoman-empire-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-byzantine-empire",
@@ -59,7 +61,8 @@
       "title": "Age of exploration",
       "markdown": "courses/ottoman-empire/lessons/003.md",
       "sourceIds": [
-        "source-ottoman-empire-003"
+        "source-ottoman-empire-003",
+        "source-ottoman-empire-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-age-of-exploration",
@@ -73,7 +76,9 @@
       "title": "Turkish Straits",
       "markdown": "courses/ottoman-empire/lessons/004.md",
       "sourceIds": [
-        "source-ottoman-empire-004"
+        "source-ottoman-empire-004",
+        "source-ottoman-empire-004-reading-1",
+        "source-ottoman-empire-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-turkish-straits",
@@ -88,7 +93,9 @@
     "course-age-of-exploration",
     "course-enlightenment"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-24.png"
+  ],
   "sources": "courses/ottoman-empire/sources.json",
   "quizzes": "courses/ottoman-empire/quizzes.json",
   "guideId": "discipline-world-history"

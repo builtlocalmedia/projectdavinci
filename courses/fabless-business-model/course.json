@@ -3,7 +3,7 @@
   "title": "Fabless business model",
   "description": "Fabless firms design chips and contract fabrication.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 21,
+  "wordCount": 4170,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Fabless business model",
       "markdown": "courses/fabless-business-model/lessons/001.md",
       "sourceIds": [
-        "source-fabless-business-model-001"
+        "source-fabless-business-model-001",
+        "source-fabless-business-model-001-reading-1",
+        "source-fabless-business-model-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fabless-business-model",
@@ -45,7 +47,8 @@
       "title": "TSMC Samsung Intel",
       "markdown": "courses/fabless-business-model/lessons/002.md",
       "sourceIds": [
-        "source-fabless-business-model-002"
+        "source-fabless-business-model-002",
+        "source-fabless-business-model-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tsmc-samsung-intel",
@@ -59,7 +62,8 @@
       "title": "Broadcom",
       "markdown": "courses/fabless-business-model/lessons/003.md",
       "sourceIds": [
-        "source-fabless-business-model-003"
+        "source-fabless-business-model-003",
+        "source-fabless-business-model-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-broadcom",
@@ -73,7 +77,8 @@
       "title": "Economies of scale",
       "markdown": "courses/fabless-business-model/lessons/004.md",
       "sourceIds": [
-        "source-fabless-business-model-004"
+        "source-fabless-business-model-004",
+        "source-fabless-business-model-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",

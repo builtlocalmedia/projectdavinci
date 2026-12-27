@@ -3,7 +3,7 @@
   "title": "Assyrian Empire",
   "description": "Assyrian kings combined provincial administration with tribute and forced resettlement.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 238,
+  "estimatedMinutes": 21,
+  "wordCount": 4044,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Assyrian Empire",
       "markdown": "courses/assyrian-empire/lessons/001.md",
       "sourceIds": [
-        "source-assyrian-empire-001"
+        "source-assyrian-empire-001",
+        "source-assyrian-empire-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-assyrian-empire",
@@ -45,7 +46,8 @@
       "title": "Babylonian Empire",
       "markdown": "courses/assyrian-empire/lessons/002.md",
       "sourceIds": [
-        "source-assyrian-empire-002"
+        "source-assyrian-empire-002",
+        "source-assyrian-empire-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-babylonian-empire",
@@ -59,7 +61,8 @@
       "title": "Old Testament historical context",
       "markdown": "courses/assyrian-empire/lessons/003.md",
       "sourceIds": [
-        "source-assyrian-empire-003"
+        "source-assyrian-empire-003",
+        "source-assyrian-empire-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-old-testament-historical-context",
@@ -73,7 +76,9 @@
       "title": "Military logistics",
       "markdown": "courses/assyrian-empire/lessons/004.md",
       "sourceIds": [
-        "source-assyrian-empire-004"
+        "source-assyrian-empire-004",
+        "source-assyrian-empire-004-reading-1",
+        "source-assyrian-empire-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-logistics",

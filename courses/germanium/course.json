@@ -3,7 +3,7 @@
   "title": "Germanium",
   "description": "Germanium recovered from some zinc streams contributes to optical fibers and infrared optics.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 236,
+  "estimatedMinutes": 21,
+  "wordCount": 4176,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Germanium",
       "markdown": "courses/germanium/lessons/001.md",
       "sourceIds": [
-        "source-germanium-001"
+        "source-germanium-001",
+        "source-germanium-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-germanium",
@@ -45,7 +46,8 @@
       "title": "Fiber optics",
       "markdown": "courses/germanium/lessons/002.md",
       "sourceIds": [
-        "source-germanium-002"
+        "source-germanium-002",
+        "source-germanium-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fiber-optics",
@@ -59,7 +61,8 @@
       "title": "Submarine cables",
       "markdown": "courses/germanium/lessons/003.md",
       "sourceIds": [
-        "source-germanium-003"
+        "source-germanium-003",
+        "source-germanium-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-submarine-cables",
@@ -73,7 +76,9 @@
       "title": "Chip export controls",
       "markdown": "courses/germanium/lessons/004.md",
       "sourceIds": [
-        "source-germanium-004"
+        "source-germanium-004",
+        "source-germanium-004-reading-1",
+        "source-germanium-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-export-controls",

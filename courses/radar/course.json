@@ -3,7 +3,7 @@
   "title": "Radar",
   "description": "Radar estimates range from a reflected radio signal’s round-trip delay.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 227,
+  "estimatedMinutes": 21,
+  "wordCount": 4041,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Radar",
       "markdown": "courses/radar/lessons/001.md",
       "sourceIds": [
-        "source-radar-001"
+        "source-radar-001",
+        "source-radar-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-radar",
@@ -45,7 +46,8 @@
       "title": "Electromagnetism",
       "markdown": "courses/radar/lessons/002.md",
       "sourceIds": [
-        "source-radar-002"
+        "source-radar-002",
+        "source-radar-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electromagnetism",
@@ -59,7 +61,8 @@
       "title": "Sonar",
       "markdown": "courses/radar/lessons/003.md",
       "sourceIds": [
-        "source-radar-003"
+        "source-radar-003",
+        "source-radar-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sonar",
@@ -73,7 +76,8 @@
       "title": "Satellite communications",
       "markdown": "courses/radar/lessons/004.md",
       "sourceIds": [
-        "source-radar-004"
+        "source-radar-004",
+        "source-radar-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellite-communications",

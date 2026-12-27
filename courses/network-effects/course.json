@@ -3,7 +3,7 @@
   "title": "Network effects",
   "description": "A service gains value as more compatible participants join.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 242,
+  "estimatedMinutes": 21,
+  "wordCount": 4066,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Network effects",
       "markdown": "courses/network-effects/lessons/001.md",
       "sourceIds": [
-        "source-network-effects-001"
+        "source-network-effects-001",
+        "source-network-effects-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-network-effects",
@@ -45,7 +46,8 @@
       "title": "Internet exchange points",
       "markdown": "courses/network-effects/lessons/002.md",
       "sourceIds": [
-        "source-network-effects-002"
+        "source-network-effects-002",
+        "source-network-effects-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-exchange-points",
@@ -59,7 +61,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/network-effects/lessons/003.md",
       "sourceIds": [
-        "source-network-effects-003"
+        "source-network-effects-003",
+        "source-network-effects-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -73,7 +76,8 @@
       "title": "Path dependence",
       "markdown": "courses/network-effects/lessons/004.md",
       "sourceIds": [
-        "source-network-effects-004"
+        "source-network-effects-004",
+        "source-network-effects-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",

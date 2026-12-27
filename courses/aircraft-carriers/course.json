@@ -3,7 +3,7 @@
   "title": "Aircraft carriers",
   "description": "Carriers provide mobile aviation capacity without depending entirely on local airfields.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 220,
+  "estimatedMinutes": 21,
+  "wordCount": 4122,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Aircraft carriers",
       "markdown": "courses/aircraft-carriers/lessons/001.md",
       "sourceIds": [
-        "source-aircraft-carriers-001"
+        "source-aircraft-carriers-001",
+        "source-aircraft-carriers-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-aircraft-carriers",
@@ -45,7 +46,9 @@
       "title": "Sea power",
       "markdown": "courses/aircraft-carriers/lessons/002.md",
       "sourceIds": [
-        "source-aircraft-carriers-002"
+        "source-aircraft-carriers-002",
+        "source-aircraft-carriers-002-reading-1",
+        "source-aircraft-carriers-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",
@@ -59,7 +62,9 @@
       "title": "US overseas bases",
       "markdown": "courses/aircraft-carriers/lessons/003.md",
       "sourceIds": [
-        "source-aircraft-carriers-003"
+        "source-aircraft-carriers-003",
+        "source-aircraft-carriers-003-reading-1",
+        "source-aircraft-carriers-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-overseas-bases",
@@ -73,7 +78,9 @@
       "title": "Military logistics",
       "markdown": "courses/aircraft-carriers/lessons/004.md",
       "sourceIds": [
-        "source-aircraft-carriers-004"
+        "source-aircraft-carriers-004",
+        "source-aircraft-carriers-004-reading-1",
+        "source-aircraft-carriers-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-logistics",

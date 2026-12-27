@@ -3,7 +3,7 @@
   "title": "Graphite",
   "description": "Graphite stores lithium in many battery anodes. Both natural and synthetic routes require processing.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 225,
+  "estimatedMinutes": 21,
+  "wordCount": 4086,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Graphite",
       "markdown": "courses/graphite/lessons/001.md",
       "sourceIds": [
-        "source-graphite-001"
+        "source-graphite-001",
+        "source-graphite-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-graphite",
@@ -45,7 +46,8 @@
       "title": "Lithium",
       "markdown": "courses/graphite/lessons/002.md",
       "sourceIds": [
-        "source-graphite-002"
+        "source-graphite-002",
+        "source-graphite-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lithium",
@@ -59,7 +61,8 @@
       "title": "Battery storage",
       "markdown": "courses/graphite/lessons/003.md",
       "sourceIds": [
-        "source-graphite-003"
+        "source-graphite-003",
+        "source-graphite-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -73,7 +76,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/graphite/lessons/004.md",
       "sourceIds": [
-        "source-graphite-004"
+        "source-graphite-004",
+        "source-graphite-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -88,7 +92,9 @@
     "course-phosphate-rock",
     "course-neon-gas"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-47.png"
+  ],
   "sources": "courses/graphite/sources.json",
   "quizzes": "courses/graphite/quizzes.json",
   "guideId": "discipline-critical-materials"

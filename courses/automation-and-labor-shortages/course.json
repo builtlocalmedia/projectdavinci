@@ -3,7 +3,7 @@
   "title": "Automation and labor shortages",
   "description": "Automation replaces some tasks and complements others.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 241,
+  "estimatedMinutes": 20,
+  "wordCount": 3848,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/automation-and-labor-shortages/lessons/001.md",
       "sourceIds": [
-        "source-automation-and-labor-shortages-001"
+        "source-automation-and-labor-shortages-001",
+        "source-automation-and-labor-shortages-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -45,7 +46,8 @@
       "title": "AI and employment",
       "markdown": "courses/automation-and-labor-shortages/lessons/002.md",
       "sourceIds": [
-        "source-automation-and-labor-shortages-002"
+        "source-automation-and-labor-shortages-002",
+        "source-automation-and-labor-shortages-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-and-employment",
@@ -59,7 +61,8 @@
       "title": "Robotics and automation",
       "markdown": "courses/automation-and-labor-shortages/lessons/003.md",
       "sourceIds": [
-        "source-automation-and-labor-shortages-003"
+        "source-automation-and-labor-shortages-003",
+        "source-automation-and-labor-shortages-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-robotics-and-automation",
@@ -73,7 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/automation-and-labor-shortages/lessons/004.md",
       "sourceIds": [
-        "source-automation-and-labor-shortages-004"
+        "source-automation-and-labor-shortages-004",
+        "source-automation-and-labor-shortages-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",

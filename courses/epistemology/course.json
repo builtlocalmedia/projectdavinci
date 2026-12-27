@@ -3,7 +3,7 @@
   "title": "Epistemology",
   "description": "Epistemology studies knowledge and justification. A true belief may result from luck.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 254,
+  "estimatedMinutes": 21,
+  "wordCount": 4116,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Epistemology",
       "markdown": "courses/epistemology/lessons/001.md",
       "sourceIds": [
-        "source-epistemology-001"
+        "source-epistemology-001",
+        "source-epistemology-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -45,7 +46,8 @@
       "title": "Logic",
       "markdown": "courses/epistemology/lessons/002.md",
       "sourceIds": [
-        "source-epistemology-002"
+        "source-epistemology-002",
+        "source-epistemology-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-logic",
@@ -59,7 +61,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/epistemology/lessons/003.md",
       "sourceIds": [
-        "source-epistemology-003"
+        "source-epistemology-003",
+        "source-epistemology-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -73,7 +76,9 @@
       "title": "Intelligence agencies",
       "markdown": "courses/epistemology/lessons/004.md",
       "sourceIds": [
-        "source-epistemology-004"
+        "source-epistemology-004",
+        "source-epistemology-004-reading-1",
+        "source-epistemology-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-intelligence-agencies",

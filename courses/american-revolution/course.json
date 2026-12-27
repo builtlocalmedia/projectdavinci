@@ -3,7 +3,7 @@
   "title": "American Revolution",
   "description": "Postwar imperial taxation intensified disputes about representation and sovereignty.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 21,
+  "wordCount": 4056,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "American Revolution",
       "markdown": "courses/american-revolution/lessons/001.md",
       "sourceIds": [
-        "source-american-revolution-001"
+        "source-american-revolution-001",
+        "source-american-revolution-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-american-revolution",
@@ -45,7 +46,8 @@
       "title": "Enlightenment",
       "markdown": "courses/american-revolution/lessons/002.md",
       "sourceIds": [
-        "source-american-revolution-002"
+        "source-american-revolution-002",
+        "source-american-revolution-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-enlightenment",
@@ -59,7 +61,8 @@
       "title": "British Empire",
       "markdown": "courses/american-revolution/lessons/003.md",
       "sourceIds": [
-        "source-american-revolution-003"
+        "source-american-revolution-003",
+        "source-american-revolution-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-british-empire",
@@ -73,7 +76,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/american-revolution/lessons/004.md",
       "sourceIds": [
-        "source-american-revolution-004"
+        "source-american-revolution-004",
+        "source-american-revolution-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",

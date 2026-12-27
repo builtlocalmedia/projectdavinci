@@ -3,7 +3,7 @@
   "title": "Classical mechanics",
   "description": "Net force changes momentum. For constant mass, acceleration equals force divided by mass.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 20,
+  "wordCount": 3872,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Classical mechanics",
       "markdown": "courses/classical-mechanics/lessons/001.md",
       "sourceIds": [
-        "source-classical-mechanics-001"
+        "source-classical-mechanics-001",
+        "source-classical-mechanics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-mechanics",
@@ -45,7 +46,8 @@
       "title": "Rocket propulsion",
       "markdown": "courses/classical-mechanics/lessons/002.md",
       "sourceIds": [
-        "source-classical-mechanics-002"
+        "source-classical-mechanics-002",
+        "source-classical-mechanics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-rocket-propulsion",
@@ -59,7 +61,8 @@
       "title": "Orbital mechanics",
       "markdown": "courses/classical-mechanics/lessons/003.md",
       "sourceIds": [
-        "source-classical-mechanics-003"
+        "source-classical-mechanics-003",
+        "source-classical-mechanics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-orbital-mechanics",
@@ -73,7 +76,8 @@
       "title": "Structural engineering",
       "markdown": "courses/classical-mechanics/lessons/004.md",
       "sourceIds": [
-        "source-classical-mechanics-004"
+        "source-classical-mechanics-004",
+        "source-classical-mechanics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-structural-engineering",

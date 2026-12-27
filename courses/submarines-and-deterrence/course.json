@@ -3,7 +3,7 @@
   "title": "Submarines and deterrence",
   "description": "Concealed submarines can preserve retaliatory capability after an initial attack.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 229,
+  "estimatedMinutes": 20,
+  "wordCount": 3964,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Submarines and deterrence",
       "markdown": "courses/submarines-and-deterrence/lessons/001.md",
       "sourceIds": [
-        "source-submarines-and-deterrence-001"
+        "source-submarines-and-deterrence-001",
+        "source-submarines-and-deterrence-001-reading-1",
+        "source-submarines-and-deterrence-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-submarines-and-deterrence",
@@ -45,7 +47,8 @@
       "title": "Nuclear deterrence",
       "markdown": "courses/submarines-and-deterrence/lessons/002.md",
       "sourceIds": [
-        "source-submarines-and-deterrence-002"
+        "source-submarines-and-deterrence-002",
+        "source-submarines-and-deterrence-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-deterrence",
@@ -59,7 +62,8 @@
       "title": "Mutual assured destruction",
       "markdown": "courses/submarines-and-deterrence/lessons/003.md",
       "sourceIds": [
-        "source-submarines-and-deterrence-003"
+        "source-submarines-and-deterrence-003",
+        "source-submarines-and-deterrence-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-mutual-assured-destruction",
@@ -73,7 +77,8 @@
       "title": "Security dilemma",
       "markdown": "courses/submarines-and-deterrence/lessons/004.md",
       "sourceIds": [
-        "source-submarines-and-deterrence-004"
+        "source-submarines-and-deterrence-004",
+        "source-submarines-and-deterrence-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-security-dilemma",

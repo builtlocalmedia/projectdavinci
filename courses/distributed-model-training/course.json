@@ -3,7 +3,7 @@
   "title": "Distributed model training",
   "description": "Data parallelism replicates a model across batches. Tensor parallelism divides individual operations. Pipeline parallelism separates layers.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 304,
+  "estimatedMinutes": 23,
+  "wordCount": 4478,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Distributed model training",
       "markdown": "courses/distributed-model-training/lessons/001.md",
       "sourceIds": [
-        "source-distributed-model-training-001"
+        "source-distributed-model-training-001",
+        "source-distributed-model-training-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-model-training",
@@ -45,7 +46,9 @@
       "title": "Distributed computing",
       "markdown": "courses/distributed-model-training/lessons/002.md",
       "sourceIds": [
-        "source-distributed-model-training-002"
+        "source-distributed-model-training-002",
+        "source-distributed-model-training-002-reading-1",
+        "source-distributed-model-training-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-computing",
@@ -59,7 +62,8 @@
       "title": "Collective communications",
       "markdown": "courses/distributed-model-training/lessons/003.md",
       "sourceIds": [
-        "source-distributed-model-training-003"
+        "source-distributed-model-training-003",
+        "source-distributed-model-training-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-collective-communications",
@@ -73,7 +77,9 @@
       "title": "AI networking",
       "markdown": "courses/distributed-model-training/lessons/004.md",
       "sourceIds": [
-        "source-distributed-model-training-004"
+        "source-distributed-model-training-004",
+        "source-distributed-model-training-004-reading-1",
+        "source-distributed-model-training-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-networking",
@@ -88,7 +94,9 @@
     "course-mixture-of-experts",
     "course-collective-communications"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-114.png"
+  ],
   "sources": "courses/distributed-model-training/sources.json",
   "quizzes": "courses/distributed-model-training/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

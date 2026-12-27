@@ -3,7 +3,7 @@
   "title": "Trade deficits",
   "description": "A trade deficit means imports exceed exports over an interval.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 278,
+  "estimatedMinutes": 21,
+  "wordCount": 4064,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Trade deficits",
       "markdown": "courses/trade-deficits/lessons/001.md",
       "sourceIds": [
-        "source-trade-deficits-001"
+        "source-trade-deficits-001",
+        "source-trade-deficits-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-trade-deficits",
@@ -45,7 +46,8 @@
       "title": "Balance of payments",
       "markdown": "courses/trade-deficits/lessons/002.md",
       "sourceIds": [
-        "source-trade-deficits-002"
+        "source-trade-deficits-002",
+        "source-trade-deficits-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-balance-of-payments",
@@ -59,7 +61,8 @@
       "title": "Tariffs",
       "markdown": "courses/trade-deficits/lessons/003.md",
       "sourceIds": [
-        "source-trade-deficits-003"
+        "source-trade-deficits-003",
+        "source-trade-deficits-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tariffs",
@@ -73,7 +76,8 @@
       "title": "Comparative advantage",
       "markdown": "courses/trade-deficits/lessons/004.md",
       "sourceIds": [
-        "source-trade-deficits-004"
+        "source-trade-deficits-004",
+        "source-trade-deficits-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-comparative-advantage",

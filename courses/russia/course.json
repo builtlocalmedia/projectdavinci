@@ -3,7 +3,7 @@
   "title": "Russia",
   "description": "Russian oil can travel by tanker to new buyers more readily than pipeline gas confined to existing connections.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 246,
+  "estimatedMinutes": 22,
+  "wordCount": 4300,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Russia",
       "markdown": "courses/russia/lessons/001.md",
       "sourceIds": [
-        "source-russia-001"
+        "source-russia-001",
+        "source-russia-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-russia",
@@ -45,7 +46,8 @@
       "title": "Gas pipelines",
       "markdown": "courses/russia/lessons/002.md",
       "sourceIds": [
-        "source-russia-002"
+        "source-russia-002",
+        "source-russia-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -59,7 +61,8 @@
       "title": "European energy security",
       "markdown": "courses/russia/lessons/003.md",
       "sourceIds": [
-        "source-russia-003"
+        "source-russia-003",
+        "source-russia-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-european-energy-security",
@@ -73,7 +76,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/russia/lessons/004.md",
       "sourceIds": [
-        "source-russia-004"
+        "source-russia-004",
+        "source-russia-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -88,7 +92,9 @@
     "course-european-energy-security",
     "course-liquefied-natural-gas"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-3.png"
+  ],
   "sources": "courses/russia/sources.json",
   "quizzes": "courses/russia/quizzes.json",
   "guideId": "discipline-geopolitics"

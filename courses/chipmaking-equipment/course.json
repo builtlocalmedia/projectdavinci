@@ -3,7 +3,7 @@
   "title": "Chipmaking equipment",
   "description": "Deposition adds films, etching removes material and metrology measures results.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 235,
+  "estimatedMinutes": 19,
+  "wordCount": 3715,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Chipmaking equipment",
       "markdown": "courses/chipmaking-equipment/lessons/001.md",
       "sourceIds": [
-        "source-chipmaking-equipment-001"
+        "source-chipmaking-equipment-001",
+        "source-chipmaking-equipment-001-reading-1",
+        "source-chipmaking-equipment-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chipmaking-equipment",
@@ -45,7 +47,8 @@
       "title": "Photolithography",
       "markdown": "courses/chipmaking-equipment/lessons/002.md",
       "sourceIds": [
-        "source-chipmaking-equipment-002"
+        "source-chipmaking-equipment-002",
+        "source-chipmaking-equipment-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-photolithography",
@@ -59,7 +62,8 @@
       "title": "ASML EUV",
       "markdown": "courses/chipmaking-equipment/lessons/003.md",
       "sourceIds": [
-        "source-chipmaking-equipment-003"
+        "source-chipmaking-equipment-003",
+        "source-chipmaking-equipment-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-asml-euv",
@@ -73,7 +77,8 @@
       "title": "China semiconductor industry",
       "markdown": "courses/chipmaking-equipment/lessons/004.md",
       "sourceIds": [
-        "source-chipmaking-equipment-004"
+        "source-chipmaking-equipment-004",
+        "source-chipmaking-equipment-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china-semiconductor-industry",

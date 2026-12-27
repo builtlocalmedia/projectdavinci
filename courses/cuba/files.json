@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/cuba/course.json",
-    "bytes": 2759,
-    "sha256": "9dd3f1f27453da9367924781983349821ebd1a4d3e30ffe8242a3828dbcd4905"
+    "bytes": 3048,
+    "sha256": "dd3d45b934bc096b07aff5db49325888ab6338bba1e9dd20e2a909e87f84fb4b"
   },
   {
     "path": "courses/cuba/lessons/001.md",
-    "bytes": 493,
-    "sha256": "21620842d9d7fcac9905c3168902f0eaae88cb906f07f7bf3450c3f7564586ad"
+    "bytes": 8058,
+    "sha256": "b4753caf18be33f80bd20dec389472c058a43fafae87ef59357a7fbd7f2fbd9b"
   },
   {
     "path": "courses/cuba/lessons/002.md",
-    "bytes": 415,
-    "sha256": "461832b428f0453c8016a19d65728e0cf148d09b1997786abb8ced1e7d2cbccd"
+    "bytes": 6191,
+    "sha256": "8f90f3d95746b0d758128b9aa0c410e411c40afbf216de9bef99e8fc9d47d377"
   },
   {
     "path": "courses/cuba/lessons/003.md",
-    "bytes": 435,
-    "sha256": "b2ecf3d5323e752d8d0a662f510698e47b0dc4bb1325f690ea519277f32d88b3"
+    "bytes": 5773,
+    "sha256": "641df28e0b153babd8e40f8c2a3139983c0eb8b979416e8e04cf00dd2b0d6bbf"
   },
   {
     "path": "courses/cuba/lessons/004.md",
-    "bytes": 414,
-    "sha256": "c66adb3e3b34611d47483a7cfd27f1452151e89ca18c46b1d6cedc10c95138f1"
+    "bytes": 7089,
+    "sha256": "43bb4c85ae65d6cdd8d60892a0078ea8728bc9997dc7989c9fc6440a564017cb"
   },
   {
     "path": "courses/cuba/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/cuba/sources.json",
-    "bytes": 743,
-    "sha256": "1b2537ac94681299f11cdf9935b99d276978a88e56b0c86750fa3eb490eec527"
+    "bytes": 2245,
+    "sha256": "c9f27b5dfaad01faf907f7766951a5a03d750265eee94181bf30f8e4b8fe5111"
+  },
+  {
+    "path": "shared-assets/pdv-4.png",
+    "bytes": 64204,
+    "sha256": "17a9b47bca31e516dac4b30ea1fb2f4e8622decc197fd1b40b6aa16dac76da58"
+  },
+  {
+    "path": "shared-assets/pdv-79.png",
+    "bytes": 57912,
+    "sha256": "a8105b7029fe79b257c01e9559bbfa732999ab41d2886620a24d98864ff45e69"
   }
 ]

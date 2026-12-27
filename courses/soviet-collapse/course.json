@@ -3,7 +3,7 @@
   "title": "Soviet collapse",
   "description": "Economic stagnation, political reform and republic-level nationalism interacted during the late Soviet crisis.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 238,
+  "estimatedMinutes": 21,
+  "wordCount": 4125,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Soviet collapse",
       "markdown": "courses/soviet-collapse/lessons/001.md",
       "sourceIds": [
-        "source-soviet-collapse-001"
+        "source-soviet-collapse-001",
+        "source-soviet-collapse-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-soviet-collapse",
@@ -45,7 +46,8 @@
       "title": "Cold War",
       "markdown": "courses/soviet-collapse/lessons/002.md",
       "sourceIds": [
-        "source-soviet-collapse-002"
+        "source-soviet-collapse-002",
+        "source-soviet-collapse-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cold-war",
@@ -59,7 +61,8 @@
       "title": "Russia",
       "markdown": "courses/soviet-collapse/lessons/003.md",
       "sourceIds": [
-        "source-soviet-collapse-003"
+        "source-soviet-collapse-003",
+        "source-soviet-collapse-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-russia",
@@ -73,7 +76,8 @@
       "title": "Authoritarianism",
       "markdown": "courses/soviet-collapse/lessons/004.md",
       "sourceIds": [
-        "source-soviet-collapse-004"
+        "source-soviet-collapse-004",
+        "source-soviet-collapse-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-authoritarianism",
@@ -88,7 +92,9 @@
     "course-authoritarianism",
     "course-military-alliances"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-3.png"
+  ],
   "sources": "courses/soviet-collapse/sources.json",
   "quizzes": "courses/soviet-collapse/quizzes.json",
   "guideId": "discipline-world-history"

@@ -3,7 +3,7 @@
   "title": "Private equity",
   "description": "Buyout funds combine equity with borrowed funds to acquire businesses.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 245,
+  "estimatedMinutes": 21,
+  "wordCount": 4062,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Private equity",
       "markdown": "courses/private-equity/lessons/001.md",
       "sourceIds": [
-        "source-private-equity-001"
+        "source-private-equity-001",
+        "source-private-equity-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-private-equity",
@@ -45,7 +46,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/private-equity/lessons/002.md",
       "sourceIds": [
-        "source-private-equity-002"
+        "source-private-equity-002",
+        "source-private-equity-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -59,7 +61,8 @@
       "title": "Banking crises",
       "markdown": "courses/private-equity/lessons/003.md",
       "sourceIds": [
-        "source-private-equity-003"
+        "source-private-equity-003",
+        "source-private-equity-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",
@@ -73,7 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/private-equity/lessons/004.md",
       "sourceIds": [
-        "source-private-equity-004"
+        "source-private-equity-004",
+        "source-private-equity-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -88,7 +92,10 @@
     "course-tariffs",
     "course-productivity-and-growth"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-167.png",
+    "shared-assets/pdv-155.png"
+  ],
   "sources": "courses/private-equity/sources.json",
   "quizzes": "courses/private-equity/quizzes.json",
   "guideId": "discipline-global-finance"

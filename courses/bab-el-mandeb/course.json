@@ -3,7 +3,7 @@
   "title": "Bab el Mandeb",
   "description": "Bab el-Mandeb links the Gulf of Aden to the Red Sea.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 241,
+  "estimatedMinutes": 22,
+  "wordCount": 4218,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Bab el Mandeb",
       "markdown": "courses/bab-el-mandeb/lessons/001.md",
       "sourceIds": [
-        "source-bab-el-mandeb-001"
+        "source-bab-el-mandeb-001",
+        "source-bab-el-mandeb-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bab-el-mandeb",
@@ -45,7 +46,8 @@
       "title": "Suez Canal",
       "markdown": "courses/bab-el-mandeb/lessons/002.md",
       "sourceIds": [
-        "source-bab-el-mandeb-002"
+        "source-bab-el-mandeb-002",
+        "source-bab-el-mandeb-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-suez-canal",
@@ -59,7 +61,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/bab-el-mandeb/lessons/003.md",
       "sourceIds": [
-        "source-bab-el-mandeb-003"
+        "source-bab-el-mandeb-003",
+        "source-bab-el-mandeb-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -73,7 +76,9 @@
       "title": "Sea power",
       "markdown": "courses/bab-el-mandeb/lessons/004.md",
       "sourceIds": [
-        "source-bab-el-mandeb-004"
+        "source-bab-el-mandeb-004",
+        "source-bab-el-mandeb-004-reading-1",
+        "source-bab-el-mandeb-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",
@@ -88,7 +93,10 @@
     "course-us-freight-rail",
     "course-air-cargo"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-25.png",
+    "shared-assets/pdv-22.png"
+  ],
   "sources": "courses/bab-el-mandeb/sources.json",
   "quizzes": "courses/bab-el-mandeb/quizzes.json",
   "guideId": "discipline-trade-logistics"

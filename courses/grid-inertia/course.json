@@ -3,7 +3,7 @@
   "title": "Grid inertia",
   "description": "Rotating mass temporarily supplies energy as speed falls.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 248,
+  "estimatedMinutes": 22,
+  "wordCount": 4226,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "Grid inertia",
       "markdown": "courses/grid-inertia/lessons/001.md",
       "sourceIds": [
-        "source-grid-inertia-001"
+        "source-grid-inertia-001",
+        "source-grid-inertia-001-reading-1",
+        "source-grid-inertia-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grid-inertia",
@@ -45,7 +47,8 @@
       "title": "Frequency synchronization",
       "markdown": "courses/grid-inertia/lessons/002.md",
       "sourceIds": [
-        "source-grid-inertia-002"
+        "source-grid-inertia-002",
+        "source-grid-inertia-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frequency-synchronization",
@@ -59,7 +62,8 @@
       "title": "Cascading blackouts",
       "markdown": "courses/grid-inertia/lessons/003.md",
       "sourceIds": [
-        "source-grid-inertia-003"
+        "source-grid-inertia-003",
+        "source-grid-inertia-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",
@@ -73,7 +77,8 @@
       "title": "Battery storage",
       "markdown": "courses/grid-inertia/lessons/004.md",
       "sourceIds": [
-        "source-grid-inertia-004"
+        "source-grid-inertia-004",
+        "source-grid-inertia-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -88,7 +93,10 @@
     "course-black-start",
     "course-transformer-shortages"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-74.png",
+    "shared-assets/pdv-47.png"
+  ],
   "sources": "courses/grid-inertia/sources.json",
   "quizzes": "courses/grid-inertia/quizzes.json",
   "guideId": "discipline-power-grids"

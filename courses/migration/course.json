@@ -3,7 +3,7 @@
   "title": "Migration",
   "description": "Migration responds to wage gaps, safety, networks and admission rules.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 242,
+  "estimatedMinutes": 21,
+  "wordCount": 4071,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Migration",
       "markdown": "courses/migration/lessons/001.md",
       "sourceIds": [
-        "source-migration-001"
+        "source-migration-001",
+        "source-migration-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-migration",
@@ -45,7 +46,8 @@
       "title": "Population growth and decline",
       "markdown": "courses/migration/lessons/002.md",
       "sourceIds": [
-        "source-migration-002"
+        "source-migration-002",
+        "source-migration-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-population-growth-and-decline",
@@ -59,7 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/migration/lessons/003.md",
       "sourceIds": [
-        "source-migration-003"
+        "source-migration-003",
+        "source-migration-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -73,7 +76,8 @@
       "title": "Housing affordability",
       "markdown": "courses/migration/lessons/004.md",
       "sourceIds": [
-        "source-migration-004"
+        "source-migration-004",
+        "source-migration-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-housing-affordability",

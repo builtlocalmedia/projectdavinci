@@ -3,7 +3,7 @@
   "title": "Taiwan",
   "description": "Taiwan combines advanced fabrication, specialized suppliers and imported energy.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 241,
+  "estimatedMinutes": 22,
+  "wordCount": 4242,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Taiwan",
       "markdown": "courses/taiwan/lessons/001.md",
       "sourceIds": [
-        "source-taiwan-001"
+        "source-taiwan-001",
+        "source-taiwan-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-taiwan",
@@ -45,7 +46,8 @@
       "title": "TSMC Samsung Intel",
       "markdown": "courses/taiwan/lessons/002.md",
       "sourceIds": [
-        "source-taiwan-002"
+        "source-taiwan-002",
+        "source-taiwan-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tsmc-samsung-intel",
@@ -59,7 +61,8 @@
       "title": "Advanced packaging",
       "markdown": "courses/taiwan/lessons/003.md",
       "sourceIds": [
-        "source-taiwan-003"
+        "source-taiwan-003",
+        "source-taiwan-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-advanced-packaging",
@@ -73,7 +76,8 @@
       "title": "Strait of Malacca",
       "markdown": "courses/taiwan/lessons/004.md",
       "sourceIds": [
-        "source-taiwan-004"
+        "source-taiwan-004",
+        "source-taiwan-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-malacca",
@@ -88,7 +92,11 @@
     "course-hbm-manufacturing",
     "course-high-bandwidth-memory"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-13.png",
+    "shared-assets/pdv-21.png",
+    "shared-assets/pdv-2100.png"
+  ],
   "sources": "courses/taiwan/sources.json",
   "quizzes": "courses/taiwan/quizzes.json",
   "guideId": "discipline-geopolitics"

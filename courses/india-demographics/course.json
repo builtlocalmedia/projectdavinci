@@ -3,7 +3,7 @@
   "title": "India demographics",
   "description": "A growing working-age share can raise income per person if productive employment expands.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 250,
+  "estimatedMinutes": 21,
+  "wordCount": 4110,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,9 @@
       "title": "India demographics",
       "markdown": "courses/india-demographics/lessons/001.md",
       "sourceIds": [
-        "source-india-demographics-001"
+        "source-india-demographics-001",
+        "source-india-demographics-001-reading-1",
+        "source-india-demographics-001-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-india-demographics",
@@ -45,7 +47,8 @@
       "title": "Labor force participation",
       "markdown": "courses/india-demographics/lessons/002.md",
       "sourceIds": [
-        "source-india-demographics-002"
+        "source-india-demographics-002",
+        "source-india-demographics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -59,7 +62,9 @@
       "title": "India",
       "markdown": "courses/india-demographics/lessons/003.md",
       "sourceIds": [
-        "source-india-demographics-003"
+        "source-india-demographics-003",
+        "source-india-demographics-003-reading-1",
+        "source-india-demographics-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-india",
@@ -73,7 +78,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/india-demographics/lessons/004.md",
       "sourceIds": [
-        "source-india-demographics-004"
+        "source-india-demographics-004",
+        "source-india-demographics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -88,7 +94,9 @@
     "course-migration",
     "course-urbanization"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-10.png"
+  ],
   "sources": "courses/india-demographics/sources.json",
   "quizzes": "courses/india-demographics/quizzes.json",
   "guideId": "discipline-demographics"

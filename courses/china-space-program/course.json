@@ -3,7 +3,7 @@
   "title": "China space program",
   "description": "China’s crewed station, lunar exploration and navigation programs serve distinct purposes.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 223,
+  "estimatedMinutes": 20,
+  "wordCount": 3985,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "China space program",
       "markdown": "courses/china-space-program/lessons/001.md",
       "sourceIds": [
-        "source-china-space-program-001"
+        "source-china-space-program-001",
+        "source-china-space-program-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china-space-program",
@@ -45,7 +46,8 @@
       "title": "Space race",
       "markdown": "courses/china-space-program/lessons/002.md",
       "sourceIds": [
-        "source-china-space-program-002"
+        "source-china-space-program-002",
+        "source-china-space-program-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-race",
@@ -59,7 +61,8 @@
       "title": "GPS alternatives",
       "markdown": "courses/china-space-program/lessons/003.md",
       "sourceIds": [
-        "source-china-space-program-003"
+        "source-china-space-program-003",
+        "source-china-space-program-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gps-alternatives",
@@ -73,7 +76,8 @@
       "title": "Space security",
       "markdown": "courses/china-space-program/lessons/004.md",
       "sourceIds": [
-        "source-china-space-program-004"
+        "source-china-space-program-004",
+        "source-china-space-program-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-security",

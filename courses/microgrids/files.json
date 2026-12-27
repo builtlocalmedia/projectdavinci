@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/microgrids/course.json",
-    "bytes": 2799,
-    "sha256": "c10c5ce9008b7189b933b523d67c80d0e0438e33faab7c14d5af22a0939dffbb"
+    "bytes": 3168,
+    "sha256": "8f4f0406609477f999daee88bddc94a7ec6feb24e74f22ce6431391d159bd06f"
   },
   {
     "path": "courses/microgrids/lessons/001.md",
-    "bytes": 429,
-    "sha256": "0880da0ae06cee6078390d86cbe9218d467935ee4abe228f3b7e5693389e109b"
+    "bytes": 6980,
+    "sha256": "d050d293900de206f89802dcf326eb4ab7836cadf1a919820a1bdf9b754d89ce"
   },
   {
     "path": "courses/microgrids/lessons/002.md",
-    "bytes": 341,
-    "sha256": "bb1e7153f70c52af1ef806f0d21f3170b249bddb40c9f9e4d325b1824dabaf53"
+    "bytes": 7184,
+    "sha256": "1f67cb00a609d54813ddced36fc103f388681cf24e38739271c573f7319ba5c8"
   },
   {
     "path": "courses/microgrids/lessons/003.md",
-    "bytes": 435,
-    "sha256": "b2ecf3d5323e752d8d0a662f510698e47b0dc4bb1325f690ea519277f32d88b3"
+    "bytes": 5773,
+    "sha256": "641df28e0b153babd8e40f8c2a3139983c0eb8b979416e8e04cf00dd2b0d6bbf"
   },
   {
     "path": "courses/microgrids/lessons/004.md",
-    "bytes": 418,
-    "sha256": "46dc28d4db6781ef7c4ae6e32de9eb8085f45174b38332f087282b2b53c28570"
+    "bytes": 6795,
+    "sha256": "e72145769df194c188726bd460532c96ad57929b603899ed79b41e96584c39a7"
   },
   {
     "path": "courses/microgrids/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/microgrids/sources.json",
-    "bytes": 784,
-    "sha256": "385fde338cffa1caa01a83d85031b3bd2011f7263adff37cb875074363cb9a10"
+    "bytes": 2619,
+    "sha256": "24cbf2a45afa1edf798e732159ec4b39b40c1539562a63de83b76a44520f9928"
+  },
+  {
+    "path": "shared-assets/pdv-47.png",
+    "bytes": 28035,
+    "sha256": "13a966de7e827e37c006fbd71c9de08ff8501075581aff6b1e7e743b31b738a6"
+  },
+  {
+    "path": "shared-assets/pdv-79.png",
+    "bytes": 57912,
+    "sha256": "a8105b7029fe79b257c01e9559bbfa732999ab41d2886620a24d98864ff45e69"
   }
 ]

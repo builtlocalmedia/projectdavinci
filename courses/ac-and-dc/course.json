@@ -3,7 +3,7 @@
   "title": "AC and DC",
   "description": "AC reverses periodically. DC maintains polarity.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 21,
+  "wordCount": 4017,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "AC and DC",
       "markdown": "courses/ac-and-dc/lessons/001.md",
       "sourceIds": [
-        "source-ac-and-dc-001"
+        "source-ac-and-dc-001",
+        "source-ac-and-dc-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ac-and-dc",
@@ -45,7 +46,8 @@
       "title": "Transformers and substations",
       "markdown": "courses/ac-and-dc/lessons/002.md",
       "sourceIds": [
-        "source-ac-and-dc-002"
+        "source-ac-and-dc-002",
+        "source-ac-and-dc-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -59,7 +61,8 @@
       "title": "HVDC",
       "markdown": "courses/ac-and-dc/lessons/003.md",
       "sourceIds": [
-        "source-ac-and-dc-003"
+        "source-ac-and-dc-003",
+        "source-ac-and-dc-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hvdc",
@@ -73,7 +76,8 @@
       "title": "High voltage transmission",
       "markdown": "courses/ac-and-dc/lessons/004.md",
       "sourceIds": [
-        "source-ac-and-dc-004"
+        "source-ac-and-dc-004",
+        "source-ac-and-dc-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -88,7 +92,9 @@
     "course-transformers-and-substations",
     "course-high-voltage-transmission"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-70.png"
+  ],
   "sources": "courses/ac-and-dc/sources.json",
   "quizzes": "courses/ac-and-dc/quizzes.json",
   "guideId": "discipline-power-grids"

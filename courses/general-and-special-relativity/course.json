@@ -3,7 +3,7 @@
   "title": "General and special relativity",
   "description": "Special relativity links clock rates to motion. General relativity also accounts for gravitational effects.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 244,
+  "estimatedMinutes": 21,
+  "wordCount": 4089,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "General and special relativity",
       "markdown": "courses/general-and-special-relativity/lessons/001.md",
       "sourceIds": [
-        "source-general-and-special-relativity-001"
+        "source-general-and-special-relativity-001",
+        "source-general-and-special-relativity-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-general-and-special-relativity",
@@ -45,7 +46,8 @@
       "title": "Nature of time",
       "markdown": "courses/general-and-special-relativity/lessons/002.md",
       "sourceIds": [
-        "source-general-and-special-relativity-002"
+        "source-general-and-special-relativity-002",
+        "source-general-and-special-relativity-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nature-of-time",
@@ -59,7 +61,8 @@
       "title": "Atomic clocks",
       "markdown": "courses/general-and-special-relativity/lessons/003.md",
       "sourceIds": [
-        "source-general-and-special-relativity-003"
+        "source-general-and-special-relativity-003",
+        "source-general-and-special-relativity-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -73,7 +76,8 @@
       "title": "GPS alternatives",
       "markdown": "courses/general-and-special-relativity/lessons/004.md",
       "sourceIds": [
-        "source-general-and-special-relativity-004"
+        "source-general-and-special-relativity-004",
+        "source-general-and-special-relativity-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gps-alternatives",

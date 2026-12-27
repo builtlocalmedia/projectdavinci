@@ -3,7 +3,7 @@
   "title": "Neon gas",
   "description": "Neon from air separation serves some lithography laser gas mixtures.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 223,
+  "estimatedMinutes": 20,
+  "wordCount": 3816,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Neon gas",
       "markdown": "courses/neon-gas/lessons/001.md",
       "sourceIds": [
-        "source-neon-gas-001"
+        "source-neon-gas-001",
+        "source-neon-gas-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-neon-gas",
@@ -45,7 +46,8 @@
       "title": "Photolithography",
       "markdown": "courses/neon-gas/lessons/002.md",
       "sourceIds": [
-        "source-neon-gas-002"
+        "source-neon-gas-002",
+        "source-neon-gas-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-photolithography",
@@ -59,7 +61,9 @@
       "title": "Chipmaking equipment",
       "markdown": "courses/neon-gas/lessons/003.md",
       "sourceIds": [
-        "source-neon-gas-003"
+        "source-neon-gas-003",
+        "source-neon-gas-003-reading-1",
+        "source-neon-gas-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chipmaking-equipment",
@@ -73,7 +77,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/neon-gas/lessons/004.md",
       "sourceIds": [
-        "source-neon-gas-004"
+        "source-neon-gas-004",
+        "source-neon-gas-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",

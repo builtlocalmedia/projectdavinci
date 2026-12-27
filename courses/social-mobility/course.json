@@ -3,7 +3,7 @@
   "title": "Social mobility",
   "description": "Absolute mobility compares living standards across generations. Relative mobility compares ranks.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 237,
+  "estimatedMinutes": 21,
+  "wordCount": 4046,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Social mobility",
       "markdown": "courses/social-mobility/lessons/001.md",
       "sourceIds": [
-        "source-social-mobility-001"
+        "source-social-mobility-001",
+        "source-social-mobility-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-social-mobility",
@@ -45,7 +46,8 @@
       "title": "Housing affordability",
       "markdown": "courses/social-mobility/lessons/002.md",
       "sourceIds": [
-        "source-social-mobility-002"
+        "source-social-mobility-002",
+        "source-social-mobility-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-housing-affordability",
@@ -59,7 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/social-mobility/lessons/003.md",
       "sourceIds": [
-        "source-social-mobility-003"
+        "source-social-mobility-003",
+        "source-social-mobility-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -73,7 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/social-mobility/lessons/004.md",
       "sourceIds": [
-        "source-social-mobility-004"
+        "source-social-mobility-004",
+        "source-social-mobility-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",

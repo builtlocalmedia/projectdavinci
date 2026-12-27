@@ -3,7 +3,7 @@
   "title": "Quantum mechanics",
   "description": "Quantum states assign amplitudes to outcomes. Amplitudes can reinforce or cancel before probabilities are calculated.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 232,
+  "estimatedMinutes": 20,
+  "wordCount": 3957,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Quantum mechanics",
       "markdown": "courses/quantum-mechanics/lessons/001.md",
       "sourceIds": [
-        "source-quantum-mechanics-001"
+        "source-quantum-mechanics-001",
+        "source-quantum-mechanics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -45,7 +46,8 @@
       "title": "Electromagnetism",
       "markdown": "courses/quantum-mechanics/lessons/002.md",
       "sourceIds": [
-        "source-quantum-mechanics-002"
+        "source-quantum-mechanics-002",
+        "source-quantum-mechanics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electromagnetism",
@@ -59,7 +61,8 @@
       "title": "Semiconductor physics",
       "markdown": "courses/quantum-mechanics/lessons/003.md",
       "sourceIds": [
-        "source-quantum-mechanics-003"
+        "source-quantum-mechanics-003",
+        "source-quantum-mechanics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -73,7 +76,8 @@
       "title": "Lasers",
       "markdown": "courses/quantum-mechanics/lessons/004.md",
       "sourceIds": [
-        "source-quantum-mechanics-004"
+        "source-quantum-mechanics-004",
+        "source-quantum-mechanics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lasers",

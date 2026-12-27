@@ -3,7 +3,7 @@
   "title": "Quantitative easing and tightening",
   "description": "Asset purchases exchange securities for reserves. Balance-sheet runoff reverses part of this expansion.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 251,
+  "estimatedMinutes": 21,
+  "wordCount": 4102,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Quantitative easing and tightening",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/001.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-001"
+        "source-quantitative-easing-and-tightening-001",
+        "source-quantitative-easing-and-tightening-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantitative-easing-and-tightening",
@@ -45,7 +46,8 @@
       "title": "Central banking",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/002.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-002"
+        "source-quantitative-easing-and-tightening-002",
+        "source-quantitative-easing-and-tightening-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-central-banking",
@@ -59,7 +61,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/003.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-003"
+        "source-quantitative-easing-and-tightening-003",
+        "source-quantitative-easing-and-tightening-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -73,7 +76,8 @@
       "title": "Monetary policy",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/004.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-004"
+        "source-quantitative-easing-and-tightening-004",
+        "source-quantitative-easing-and-tightening-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -88,7 +92,9 @@
     "course-swift-settlement",
     "course-de-dollarization"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-155.png"
+  ],
   "sources": "courses/quantitative-easing-and-tightening/sources.json",
   "quizzes": "courses/quantitative-easing-and-tightening/quizzes.json",
   "guideId": "discipline-global-finance"

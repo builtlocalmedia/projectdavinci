@@ -3,7 +3,7 @@
   "title": "Embeddings",
   "description": "An embedding maps an item to a vector whose geometry reflects training objectives.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 260,
+  "estimatedMinutes": 21,
+  "wordCount": 4141,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Embeddings",
       "markdown": "courses/embeddings/lessons/001.md",
       "sourceIds": [
-        "source-embeddings-001"
+        "source-embeddings-001",
+        "source-embeddings-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-embeddings",
@@ -45,7 +46,9 @@
       "title": "Tokenization",
       "markdown": "courses/embeddings/lessons/002.md",
       "sourceIds": [
-        "source-embeddings-002"
+        "source-embeddings-002",
+        "source-embeddings-002-reading-1",
+        "source-embeddings-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tokenization",
@@ -59,7 +62,9 @@
       "title": "Attention mechanisms",
       "markdown": "courses/embeddings/lessons/003.md",
       "sourceIds": [
-        "source-embeddings-003"
+        "source-embeddings-003",
+        "source-embeddings-003-reading-1",
+        "source-embeddings-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-attention-mechanisms",
@@ -73,7 +78,9 @@
       "title": "Multimodal models",
       "markdown": "courses/embeddings/lessons/004.md",
       "sourceIds": [
-        "source-embeddings-004"
+        "source-embeddings-004",
+        "source-embeddings-004-reading-1",
+        "source-embeddings-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-multimodal-models",

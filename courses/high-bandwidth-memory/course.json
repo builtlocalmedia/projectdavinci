@@ -3,7 +3,7 @@
   "title": "High bandwidth memory",
   "description": "HBM stacks memory dies and uses wide interfaces close to the processor.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 253,
+  "estimatedMinutes": 22,
+  "wordCount": 4243,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "High bandwidth memory",
       "markdown": "courses/high-bandwidth-memory/lessons/001.md",
       "sourceIds": [
-        "source-high-bandwidth-memory-001"
+        "source-high-bandwidth-memory-001",
+        "source-high-bandwidth-memory-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-bandwidth-memory",
@@ -45,7 +46,9 @@
       "title": "HBM manufacturing",
       "markdown": "courses/high-bandwidth-memory/lessons/002.md",
       "sourceIds": [
-        "source-high-bandwidth-memory-002"
+        "source-high-bandwidth-memory-002",
+        "source-high-bandwidth-memory-002-reading-1",
+        "source-high-bandwidth-memory-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hbm-manufacturing",
@@ -59,7 +62,8 @@
       "title": "GPU architecture",
       "markdown": "courses/high-bandwidth-memory/lessons/003.md",
       "sourceIds": [
-        "source-high-bandwidth-memory-003"
+        "source-high-bandwidth-memory-003",
+        "source-high-bandwidth-memory-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gpu-architecture",
@@ -73,7 +77,9 @@
       "title": "Inference optimization",
       "markdown": "courses/high-bandwidth-memory/lessons/004.md",
       "sourceIds": [
-        "source-high-bandwidth-memory-004"
+        "source-high-bandwidth-memory-004",
+        "source-high-bandwidth-memory-004-reading-1",
+        "source-high-bandwidth-memory-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-optimization",

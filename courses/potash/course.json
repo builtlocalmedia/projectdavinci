@@ -3,7 +3,7 @@
   "title": "Potash",
   "description": "Potash supplies potassium for crops. Bulk shipments rely on economical rail and port access.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 21,
+  "wordCount": 4192,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Potash",
       "markdown": "courses/potash/lessons/001.md",
       "sourceIds": [
-        "source-potash-001"
+        "source-potash-001",
+        "source-potash-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-potash",
@@ -45,7 +46,8 @@
       "title": "Fertilizer production",
       "markdown": "courses/potash/lessons/002.md",
       "sourceIds": [
-        "source-potash-002"
+        "source-potash-002",
+        "source-potash-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fertilizer-production",
@@ -59,7 +61,8 @@
       "title": "Grain and soybean markets",
       "markdown": "courses/potash/lessons/003.md",
       "sourceIds": [
-        "source-potash-003"
+        "source-potash-003",
+        "source-potash-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-and-soybean-markets",
@@ -73,7 +76,8 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/potash/lessons/004.md",
       "sourceIds": [
-        "source-potash-004"
+        "source-potash-004",
+        "source-potash-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",

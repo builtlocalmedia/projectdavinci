@@ -3,7 +3,7 @@
   "title": "Protestant Reformation",
   "description": "Disputes over authority, salvation and church practice divided Western Christianity.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 21,
+  "wordCount": 4072,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Protestant Reformation",
       "markdown": "courses/protestant-reformation/lessons/001.md",
       "sourceIds": [
-        "source-protestant-reformation-001"
+        "source-protestant-reformation-001",
+        "source-protestant-reformation-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-protestant-reformation",
@@ -45,7 +46,8 @@
       "title": "Christianity history",
       "markdown": "courses/protestant-reformation/lessons/002.md",
       "sourceIds": [
-        "source-protestant-reformation-002"
+        "source-protestant-reformation-002",
+        "source-protestant-reformation-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-christianity-history",
@@ -59,7 +61,8 @@
       "title": "Renaissance",
       "markdown": "courses/protestant-reformation/lessons/003.md",
       "sourceIds": [
-        "source-protestant-reformation-003"
+        "source-protestant-reformation-003",
+        "source-protestant-reformation-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-renaissance-short",
@@ -73,7 +76,8 @@
       "title": "Enlightenment",
       "markdown": "courses/protestant-reformation/lessons/004.md",
       "sourceIds": [
-        "source-protestant-reformation-004"
+        "source-protestant-reformation-004",
+        "source-protestant-reformation-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-enlightenment",

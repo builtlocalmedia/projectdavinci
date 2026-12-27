@@ -3,7 +3,7 @@
   "title": "Capitalism",
   "description": "Capitalism combines private control of productive assets with market exchange and investment for returns.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 21,
+  "wordCount": 4047,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Capitalism",
       "markdown": "courses/capitalism/lessons/001.md",
       "sourceIds": [
-        "source-capitalism-001"
+        "source-capitalism-001",
+        "source-capitalism-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-capitalism",
@@ -45,7 +46,8 @@
       "title": "Industrial Revolution",
       "markdown": "courses/capitalism/lessons/002.md",
       "sourceIds": [
-        "source-capitalism-002"
+        "source-capitalism-002",
+        "source-capitalism-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-industrial-revolution",
@@ -59,7 +61,8 @@
       "title": "Socialism and communism",
       "markdown": "courses/capitalism/lessons/003.md",
       "sourceIds": [
-        "source-capitalism-003"
+        "source-capitalism-003",
+        "source-capitalism-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-socialism-and-communism",
@@ -73,7 +76,8 @@
       "title": "Creative destruction",
       "markdown": "courses/capitalism/lessons/004.md",
       "sourceIds": [
-        "source-capitalism-004"
+        "source-capitalism-004",
+        "source-capitalism-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",

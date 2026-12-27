@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/renaissance/course.json",
-    "bytes": 1651,
-    "sha256": "4d6467560d7a837b0f7cbacf1e0d762cd42b95185dc5f9d0a6726843bce7502f"
+    "bytes": 1729,
+    "sha256": "f3ad201e549462923371a8a03f0d22e7aa1e9f45fa43e7b3f3f1ce914cf7b874"
   },
   {
     "path": "courses/renaissance/lessons/001.md",
-    "bytes": 2014,
-    "sha256": "80914b30d6ceb1a8612f026055e632addcc5c68c1469abf8e8336b6040392adc"
+    "bytes": 7405,
+    "sha256": "2bab760218952d2cd4de64a31031bcb6f73a7584914da8c4bfa57b6cf40f0f29"
   },
   {
     "path": "courses/renaissance/quizzes.json",
@@ -16,12 +16,17 @@
   },
   {
     "path": "courses/renaissance/sources.json",
-    "bytes": 235,
-    "sha256": "d73045b6695e262e3755e90748fb3dd163cbb56cad413376290bb0ca121446ea"
+    "bytes": 465,
+    "sha256": "34824c4745724e11b69971af412f5ebe11c0f5cd83c1dd7ac8836f0de3cb5673"
   },
   {
     "path": "shared-assets/1.webp",
     "bytes": 34100,
     "sha256": "720f5476d7b8a14d8457fa3e9553b75c32c215770f92f1370a43f0828f1bd4db"
+  },
+  {
+    "path": "shared-assets/pdv-341.png",
+    "bytes": 60847,
+    "sha256": "d4373a4474a1f9889fe34cb2998a33fc5fc9890fcd4aabea61b0f3dd9e962dd2"
   }
 ]

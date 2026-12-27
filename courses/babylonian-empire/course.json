@@ -3,7 +3,7 @@
   "title": "Babylonian Empire",
   "description": "Hammurabi’s kingdom and the much later Neo-Babylonian state belonged to different eras.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 238,
+  "estimatedMinutes": 21,
+  "wordCount": 4023,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Babylonian Empire",
       "markdown": "courses/babylonian-empire/lessons/001.md",
       "sourceIds": [
-        "source-babylonian-empire-001"
+        "source-babylonian-empire-001",
+        "source-babylonian-empire-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-babylonian-empire",
@@ -45,7 +46,8 @@
       "title": "Mesopotamia",
       "markdown": "courses/babylonian-empire/lessons/002.md",
       "sourceIds": [
-        "source-babylonian-empire-002"
+        "source-babylonian-empire-002",
+        "source-babylonian-empire-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-mesopotamia",
@@ -59,7 +61,8 @@
       "title": "Persian Empire",
       "markdown": "courses/babylonian-empire/lessons/003.md",
       "sourceIds": [
-        "source-babylonian-empire-003"
+        "source-babylonian-empire-003",
+        "source-babylonian-empire-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-persian-empire",
@@ -73,7 +76,8 @@
       "title": "Old Testament historical context",
       "markdown": "courses/babylonian-empire/lessons/004.md",
       "sourceIds": [
-        "source-babylonian-empire-004"
+        "source-babylonian-empire-004",
+        "source-babylonian-empire-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-old-testament-historical-context",

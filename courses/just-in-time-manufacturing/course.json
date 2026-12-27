@@ -3,7 +3,7 @@
   "title": "Just in time manufacturing",
   "description": "Frequent deliveries reduce inventory and expose defects quickly.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 234,
+  "estimatedMinutes": 20,
+  "wordCount": 3861,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/just-in-time-manufacturing/lessons/001.md",
       "sourceIds": [
-        "source-just-in-time-manufacturing-001"
+        "source-just-in-time-manufacturing-001",
+        "source-just-in-time-manufacturing-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -45,7 +46,8 @@
       "title": "Ports",
       "markdown": "courses/just-in-time-manufacturing/lessons/002.md",
       "sourceIds": [
-        "source-just-in-time-manufacturing-002"
+        "source-just-in-time-manufacturing-002",
+        "source-just-in-time-manufacturing-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -59,7 +61,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/just-in-time-manufacturing/lessons/003.md",
       "sourceIds": [
-        "source-just-in-time-manufacturing-003"
+        "source-just-in-time-manufacturing-003",
+        "source-just-in-time-manufacturing-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -73,7 +76,8 @@
       "title": "Black swans",
       "markdown": "courses/just-in-time-manufacturing/lessons/004.md",
       "sourceIds": [
-        "source-just-in-time-manufacturing-004"
+        "source-just-in-time-manufacturing-004",
+        "source-just-in-time-manufacturing-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-swans",

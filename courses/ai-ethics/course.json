@@ -3,7 +3,7 @@
   "title": "AI ethics",
   "description": "AI ethics examines competing values in design and deployment.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 259,
+  "estimatedMinutes": 21,
+  "wordCount": 4058,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "AI ethics",
       "markdown": "courses/ai-ethics/lessons/001.md",
       "sourceIds": [
-        "source-ai-ethics-001"
+        "source-ai-ethics-001",
+        "source-ai-ethics-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-ethics",
@@ -45,7 +46,8 @@
       "title": "Post training and alignment",
       "markdown": "courses/ai-ethics/lessons/002.md",
       "sourceIds": [
-        "source-ai-ethics-002"
+        "source-ai-ethics-002",
+        "source-ai-ethics-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-post-training-and-alignment",
@@ -59,7 +61,8 @@
       "title": "AI alignment and existential risk",
       "markdown": "courses/ai-ethics/lessons/003.md",
       "sourceIds": [
-        "source-ai-ethics-003"
+        "source-ai-ethics-003",
+        "source-ai-ethics-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-alignment-and-existential-risk",
@@ -73,7 +76,8 @@
       "title": "Epistemology",
       "markdown": "courses/ai-ethics/lessons/004.md",
       "sourceIds": [
-        "source-ai-ethics-004"
+        "source-ai-ethics-004",
+        "source-ai-ethics-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",

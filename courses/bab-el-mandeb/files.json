@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/bab-el-mandeb/course.json",
-    "bytes": 2818,
-    "sha256": "9ee165fdde1b30f4b4348d7069408fa02e511b17be15f6996e98b0647a269f53"
+    "bytes": 3116,
+    "sha256": "140f03e5042c22146bd1ababd78c725d957307faaf77ee22bebaf830514ecd8d"
   },
   {
     "path": "courses/bab-el-mandeb/lessons/001.md",
-    "bytes": 402,
-    "sha256": "69d27c8fbc57df09b452b3a27180a2122cfd18c40532f303d2b63c832064f65b"
+    "bytes": 6269,
+    "sha256": "786abf44979d870b5ea3bf4f6f642562ce1f9174cfe2a1a99d9b9149464b5871"
   },
   {
     "path": "courses/bab-el-mandeb/lessons/002.md",
-    "bytes": 387,
-    "sha256": "f8732def4f33eb7b9566aa3dfc26323b75830e0d16fa549b65b64ad4be636e36"
+    "bytes": 6132,
+    "sha256": "e859e7c021cf37e7502ec8bdaec86a8b1b09b9a482bc4ca321e652b7e6bbe16e"
   },
   {
     "path": "courses/bab-el-mandeb/lessons/003.md",
-    "bytes": 419,
-    "sha256": "66536a813de24449a7b7c42f556ba682824ecc3de899a46b8be7cb0843a2c9ac"
+    "bytes": 6855,
+    "sha256": "4d6d76026503d53ae131c8c6fa1d964a5449aeba17584ae9acbe3d8057017c5f"
   },
   {
     "path": "courses/bab-el-mandeb/lessons/004.md",
-    "bytes": 431,
-    "sha256": "4b557ea21dfca6ab73a3092cb2c10c4f6bb94ad8d78e4d8d1774ade01ff214d0"
+    "bytes": 6552,
+    "sha256": "91f74d10b3ba891d573530096b919a2cd067b96aaaacad7cb80b508f0d27cff1"
   },
   {
     "path": "courses/bab-el-mandeb/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/bab-el-mandeb/sources.json",
-    "bytes": 922,
-    "sha256": "70398a80dd309def49fc3ad89d8e01a0fce2e1a662bfde2a60f2049916e2a806"
+    "bytes": 2142,
+    "sha256": "aa352ef00cba95ef10fa3db7c0ecb44478cb8ab2c86d8e0f47bdefc824ae5584"
+  },
+  {
+    "path": "shared-assets/pdv-22.png",
+    "bytes": 44356,
+    "sha256": "bf8a74f5eed21f307641e4ea8ba1a306b8d25799dde6bce1e2a19a23f8ecd5bd"
+  },
+  {
+    "path": "shared-assets/pdv-25.png",
+    "bytes": 44781,
+    "sha256": "6b8a5db39bfaed1d7acd263dbc9933e6009aa434ee288f49dec97780a69fb692"
   }
 ]

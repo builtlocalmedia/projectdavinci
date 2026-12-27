@@ -3,7 +3,7 @@
   "title": "Nickel",
   "description": "Stainless steel and batteries use nickel in different processed forms.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 229,
+  "estimatedMinutes": 21,
+  "wordCount": 4122,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Nickel",
       "markdown": "courses/nickel/lessons/001.md",
       "sourceIds": [
-        "source-nickel-001"
+        "source-nickel-001",
+        "source-nickel-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nickel",
@@ -45,7 +46,8 @@
       "title": "Cobalt",
       "markdown": "courses/nickel/lessons/002.md",
       "sourceIds": [
-        "source-nickel-002"
+        "source-nickel-002",
+        "source-nickel-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cobalt",
@@ -59,7 +61,8 @@
       "title": "Battery storage",
       "markdown": "courses/nickel/lessons/003.md",
       "sourceIds": [
-        "source-nickel-003"
+        "source-nickel-003",
+        "source-nickel-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -73,7 +76,8 @@
       "title": "Coal and industry",
       "markdown": "courses/nickel/lessons/004.md",
       "sourceIds": [
-        "source-nickel-004"
+        "source-nickel-004",
+        "source-nickel-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-coal-and-industry",
@@ -88,7 +92,9 @@
     "course-gallium",
     "course-germanium"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-47.png"
+  ],
   "sources": "courses/nickel/sources.json",
   "quizzes": "courses/nickel/quizzes.json",
   "guideId": "discipline-critical-materials"

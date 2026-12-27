@@ -3,7 +3,7 @@
   "title": "Air superiority",
   "description": "Air superiority describes sufficient freedom to operate in a particular area and period.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 20,
+  "wordCount": 3938,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Air superiority",
       "markdown": "courses/air-superiority/lessons/001.md",
       "sourceIds": [
-        "source-air-superiority-001"
+        "source-air-superiority-001",
+        "source-air-superiority-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-air-superiority",
@@ -45,7 +46,8 @@
       "title": "Drone warfare history",
       "markdown": "courses/air-superiority/lessons/002.md",
       "sourceIds": [
-        "source-air-superiority-002"
+        "source-air-superiority-002",
+        "source-air-superiority-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-drone-warfare-history",
@@ -59,7 +61,9 @@
       "title": "Military logistics",
       "markdown": "courses/air-superiority/lessons/003.md",
       "sourceIds": [
-        "source-air-superiority-003"
+        "source-air-superiority-003",
+        "source-air-superiority-003-reading-1",
+        "source-air-superiority-003-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-logistics",
@@ -73,7 +77,8 @@
       "title": "Military strategy",
       "markdown": "courses/air-superiority/lessons/004.md",
       "sourceIds": [
-        "source-air-superiority-004"
+        "source-air-superiority-004",
+        "source-air-superiority-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-military-strategy",

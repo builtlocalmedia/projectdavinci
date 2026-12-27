@@ -3,7 +3,7 @@
   "title": "Defense industrial base",
   "description": "Defense production depends on qualified suppliers, skilled labor and predictable orders.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 218,
+  "estimatedMinutes": 21,
+  "wordCount": 4123,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Defense industrial base",
       "markdown": "courses/defense-industrial-base/lessons/001.md",
       "sourceIds": [
-        "source-defense-industrial-base-001"
+        "source-defense-industrial-base-001",
+        "source-defense-industrial-base-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-industrial-base",
@@ -45,7 +46,9 @@
       "title": "Defense procurement",
       "markdown": "courses/defense-industrial-base/lessons/002.md",
       "sourceIds": [
-        "source-defense-industrial-base-002"
+        "source-defense-industrial-base-002",
+        "source-defense-industrial-base-002-reading-1",
+        "source-defense-industrial-base-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-defense-procurement",
@@ -59,7 +62,8 @@
       "title": "Supply chain resilience",
       "markdown": "courses/defense-industrial-base/lessons/003.md",
       "sourceIds": [
-        "source-defense-industrial-base-003"
+        "source-defense-industrial-base-003",
+        "source-defense-industrial-base-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -73,7 +77,10 @@
       "title": "Chiplets",
       "markdown": "courses/defense-industrial-base/lessons/004.md",
       "sourceIds": [
-        "source-defense-industrial-base-004"
+        "source-defense-industrial-base-004",
+        "source-defense-industrial-base-004-reading-1",
+        "source-defense-industrial-base-004-reading-2",
+        "source-defense-industrial-base-004-reading-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chiplets",

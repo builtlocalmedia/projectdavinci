@@ -3,7 +3,7 @@
   "title": "Islam origins",
   "description": "Islam emerged in seventh-century Arabia around Muhammad’s proclamation and the early Muslim community.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 243,
+  "estimatedMinutes": 21,
+  "wordCount": 4012,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Islam origins",
       "markdown": "courses/islam-origins/lessons/001.md",
       "sourceIds": [
-        "source-islam-origins-001"
+        "source-islam-origins-001",
+        "source-islam-origins-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-islam-origins",
@@ -45,7 +46,8 @@
       "title": "Islamic Golden Age",
       "markdown": "courses/islam-origins/lessons/002.md",
       "sourceIds": [
-        "source-islam-origins-002"
+        "source-islam-origins-002",
+        "source-islam-origins-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-islamic-golden-age",
@@ -59,7 +61,8 @@
       "title": "Ottoman Empire",
       "markdown": "courses/islam-origins/lessons/003.md",
       "sourceIds": [
-        "source-islam-origins-003"
+        "source-islam-origins-003",
+        "source-islam-origins-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ottoman-empire",
@@ -73,7 +76,8 @@
       "title": "Judaism history",
       "markdown": "courses/islam-origins/lessons/004.md",
       "sourceIds": [
-        "source-islam-origins-004"
+        "source-islam-origins-004",
+        "source-islam-origins-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-judaism-history",

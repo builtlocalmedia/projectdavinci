@@ -3,7 +3,7 @@
   "title": "Natural gas and food security",
   "description": "Natural gas commonly provides both energy and hydrogen feedstock for ammonia production.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 264,
+  "estimatedMinutes": 20,
+  "wordCount": 3862,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Natural gas and food security",
       "markdown": "courses/natural-gas-and-food-security/lessons/001.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-001"
+        "source-natural-gas-and-food-security-001",
+        "source-natural-gas-and-food-security-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-and-food-security",
@@ -45,7 +46,8 @@
       "title": "Natural gas production",
       "markdown": "courses/natural-gas-and-food-security/lessons/002.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-002"
+        "source-natural-gas-and-food-security-002",
+        "source-natural-gas-and-food-security-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -59,7 +61,8 @@
       "title": "Haber Bosch process",
       "markdown": "courses/natural-gas-and-food-security/lessons/003.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-003"
+        "source-natural-gas-and-food-security-003",
+        "source-natural-gas-and-food-security-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-haber-bosch-process",
@@ -73,7 +76,8 @@
       "title": "Inflation and deflation",
       "markdown": "courses/natural-gas-and-food-security/lessons/004.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-004"
+        "source-natural-gas-and-food-security-004",
+        "source-natural-gas-and-food-security-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",

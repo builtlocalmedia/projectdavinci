@@ -3,7 +3,7 @@
   "title": "Silicon wafers",
   "description": "Crystal growth, slicing and polishing prepare a flat substrate.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 239,
+  "estimatedMinutes": 22,
+  "wordCount": 4261,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Silicon wafers",
       "markdown": "courses/silicon-wafers/lessons/001.md",
       "sourceIds": [
-        "source-silicon-wafers-001"
+        "source-silicon-wafers-001",
+        "source-silicon-wafers-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-silicon-wafers",
@@ -45,7 +46,9 @@
       "title": "High purity quartz",
       "markdown": "courses/silicon-wafers/lessons/002.md",
       "sourceIds": [
-        "source-silicon-wafers-002"
+        "source-silicon-wafers-002",
+        "source-silicon-wafers-002-reading-1",
+        "source-silicon-wafers-002-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-purity-quartz",
@@ -59,7 +62,8 @@
       "title": "Chip fabrication",
       "markdown": "courses/silicon-wafers/lessons/003.md",
       "sourceIds": [
-        "source-silicon-wafers-003"
+        "source-silicon-wafers-003",
+        "source-silicon-wafers-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -73,7 +77,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/silicon-wafers/lessons/004.md",
       "sourceIds": [
-        "source-silicon-wafers-004"
+        "source-silicon-wafers-004",
+        "source-silicon-wafers-004-reading-1",
+        "source-silicon-wafers-004-reading-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -88,7 +94,10 @@
     "course-asml-euv",
     "course-chip-fabrication"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/pdv-133.png",
+    "shared-assets/pdv-138.png"
+  ],
   "sources": "courses/silicon-wafers/sources.json",
   "quizzes": "courses/silicon-wafers/quizzes.json",
   "guideId": "discipline-semiconductors"

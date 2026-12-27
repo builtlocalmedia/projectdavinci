@@ -3,7 +3,7 @@
   "title": "Classical liberalism",
   "description": "Classical liberal thought emphasizes individual liberty, limited government and legal protections.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 240,
+  "estimatedMinutes": 21,
+  "wordCount": 4103,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Classical liberalism",
       "markdown": "courses/classical-liberalism/lessons/001.md",
       "sourceIds": [
-        "source-classical-liberalism-001"
+        "source-classical-liberalism-001",
+        "source-classical-liberalism-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-classical-liberalism",
@@ -45,7 +46,8 @@
       "title": "Enlightenment",
       "markdown": "courses/classical-liberalism/lessons/002.md",
       "sourceIds": [
-        "source-classical-liberalism-002"
+        "source-classical-liberalism-002",
+        "source-classical-liberalism-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-enlightenment",
@@ -59,7 +61,8 @@
       "title": "Democracy and republicanism",
       "markdown": "courses/classical-liberalism/lessons/003.md",
       "sourceIds": [
-        "source-classical-liberalism-003"
+        "source-classical-liberalism-003",
+        "source-classical-liberalism-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-democracy-and-republicanism",
@@ -73,7 +76,8 @@
       "title": "Capitalism",
       "markdown": "courses/classical-liberalism/lessons/004.md",
       "sourceIds": [
-        "source-classical-liberalism-004"
+        "source-classical-liberalism-004",
+        "source-classical-liberalism-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-capitalism",

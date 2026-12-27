@@ -3,7 +3,7 @@
   "title": "Islamic Golden Age",
   "description": "Translation, patronage and scholarly exchange connected Greek, Persian, Indian and Arabic traditions.",
   "kind": "short-course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 2,
-  "wordCount": 247,
+  "estimatedMinutes": 21,
+  "wordCount": 4065,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,7 +31,8 @@
       "title": "Islamic Golden Age",
       "markdown": "courses/islamic-golden-age/lessons/001.md",
       "sourceIds": [
-        "source-islamic-golden-age-001"
+        "source-islamic-golden-age-001",
+        "source-islamic-golden-age-001-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-islamic-golden-age",
@@ -45,7 +46,8 @@
       "title": "Islam origins",
       "markdown": "courses/islamic-golden-age/lessons/002.md",
       "sourceIds": [
-        "source-islamic-golden-age-002"
+        "source-islamic-golden-age-002",
+        "source-islamic-golden-age-002-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-islam-origins",
@@ -59,7 +61,8 @@
       "title": "Byzantine Empire",
       "markdown": "courses/islamic-golden-age/lessons/003.md",
       "sourceIds": [
-        "source-islamic-golden-age-003"
+        "source-islamic-golden-age-003",
+        "source-islamic-golden-age-003-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-byzantine-empire",
@@ -73,7 +76,8 @@
       "title": "Renaissance",
       "markdown": "courses/islamic-golden-age/lessons/004.md",
       "sourceIds": [
-        "source-islamic-golden-age-004"
+        "source-islamic-golden-age-004",
+        "source-islamic-golden-age-004-reading-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-renaissance-short",
