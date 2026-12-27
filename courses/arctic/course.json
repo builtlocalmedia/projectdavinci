@@ -1,0 +1,95 @@
+{
+  "id": "course-arctic",
+  "title": "Arctic",
+  "description": "Seasonal sea ice changes route availability. Ice class, escort, insurance and rescue coverage determine usable capacity.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-arctic"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic22",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-arctic-001",
+      "title": "Arctic",
+      "markdown": "courses/arctic/lessons/001.md",
+      "sourceIds": [
+        "source-arctic-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-arctic",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-arctic-002",
+      "title": "Shipping lanes",
+      "markdown": "courses/arctic/lessons/002.md",
+      "sourceIds": [
+        "source-arctic-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-shipping-lanes",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-arctic-003",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/arctic/lessons/003.md",
+      "sourceIds": [
+        "source-arctic-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-arctic-004",
+      "title": "Greenland",
+      "markdown": "courses/arctic/lessons/004.md",
+      "sourceIds": [
+        "source-arctic-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-greenland",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-taiwan",
+    "course-greenland",
+    "course-geography-of-power-short"
+  ],
+  "assets": [],
+  "sources": "courses/arctic/sources.json",
+  "quizzes": "courses/arctic/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-post-cold-war-order",
+  "title": "Post Cold War order",
+  "description": "US predominance after 1991 coincided with market integration and changing regional balances.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-post-cold-war-order"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 126,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic238",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-post-cold-war-order-001",
+      "title": "Post Cold War order",
+      "markdown": "courses/post-cold-war-order/lessons/001.md",
+      "sourceIds": [
+        "source-post-cold-war-order-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-post-cold-war-order",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-post-cold-war-order-002",
+      "title": "Soviet collapse",
+      "markdown": "courses/post-cold-war-order/lessons/002.md",
+      "sourceIds": [
+        "source-post-cold-war-order-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-soviet-collapse",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-post-cold-war-order-003",
+      "title": "NATO collective defense",
+      "markdown": "courses/post-cold-war-order/lessons/003.md",
+      "sourceIds": [
+        "source-post-cold-war-order-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nato-collective-defense",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-post-cold-war-order-004",
+      "title": "Thucydides trap",
+      "markdown": "courses/post-cold-war-order/lessons/004.md",
+      "sourceIds": [
+        "source-post-cold-war-order-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-thucydides-trap",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-first-civilizations",
+    "course-mesopotamia",
+    "course-ancient-egypt"
+  ],
+  "assets": [],
+  "sources": "courses/post-cold-war-order/sources.json",
+  "quizzes": "courses/post-cold-war-order/quizzes.json",
+  "guideId": "discipline-world-history"
+}

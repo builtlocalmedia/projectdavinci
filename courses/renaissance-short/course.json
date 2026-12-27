@@ -1,0 +1,95 @@
+{
+  "id": "course-renaissance-short",
+  "title": "Renaissance",
+  "description": "Humanists studied ancient texts through language and comparison. Patrons funded art for devotion, reputation and authority.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-renaissance-short"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic227",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-renaissance-short-001",
+      "title": "Renaissance",
+      "markdown": "courses/renaissance-short/lessons/001.md",
+      "sourceIds": [
+        "source-renaissance-short-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-renaissance-short",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-renaissance-short-002",
+      "title": "Islamic Golden Age",
+      "markdown": "courses/renaissance-short/lessons/002.md",
+      "sourceIds": [
+        "source-renaissance-short-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-islamic-golden-age",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-renaissance-short-003",
+      "title": "Protestant Reformation",
+      "markdown": "courses/renaissance-short/lessons/003.md",
+      "sourceIds": [
+        "source-renaissance-short-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-protestant-reformation",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-renaissance-short-004",
+      "title": "Creative destruction",
+      "markdown": "courses/renaissance-short/lessons/004.md",
+      "sourceIds": [
+        "source-renaissance-short-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-creative-destruction",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-renaissance",
+    "course-enlightenment",
+    "course-creative-destruction"
+  ],
+  "assets": [],
+  "sources": "courses/renaissance-short/sources.json",
+  "quizzes": "courses/renaissance-short/quizzes.json",
+  "guideId": "discipline-world-history"
+}

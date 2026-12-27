@@ -1,0 +1,95 @@
+{
+  "id": "course-bab-el-mandeb",
+  "title": "Bab el Mandeb",
+  "description": "Bab el-Mandeb links the Gulf of Aden to the Red Sea.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-bab-el-mandeb"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic35",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-bab-el-mandeb-001",
+      "title": "Bab el Mandeb",
+      "markdown": "courses/bab-el-mandeb/lessons/001.md",
+      "sourceIds": [
+        "source-bab-el-mandeb-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bab-el-mandeb",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-bab-el-mandeb-002",
+      "title": "Suez Canal",
+      "markdown": "courses/bab-el-mandeb/lessons/002.md",
+      "sourceIds": [
+        "source-bab-el-mandeb-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-suez-canal",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-bab-el-mandeb-003",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/bab-el-mandeb/lessons/003.md",
+      "sourceIds": [
+        "source-bab-el-mandeb-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-bab-el-mandeb-004",
+      "title": "Sea power",
+      "markdown": "courses/bab-el-mandeb/lessons/004.md",
+      "sourceIds": [
+        "source-bab-el-mandeb-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sea-power",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ports",
+    "course-us-freight-rail",
+    "course-air-cargo"
+  ],
+  "assets": [],
+  "sources": "courses/bab-el-mandeb/sources.json",
+  "quizzes": "courses/bab-el-mandeb/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

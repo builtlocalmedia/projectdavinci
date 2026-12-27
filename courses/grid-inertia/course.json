@@ -1,0 +1,95 @@
+{
+  "id": "course-grid-inertia",
+  "title": "Grid inertia",
+  "description": "Rotating mass temporarily supplies energy as speed falls.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-grid-inertia"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic87",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-grid-inertia-001",
+      "title": "Grid inertia",
+      "markdown": "courses/grid-inertia/lessons/001.md",
+      "sourceIds": [
+        "source-grid-inertia-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grid-inertia",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grid-inertia-002",
+      "title": "Frequency synchronization",
+      "markdown": "courses/grid-inertia/lessons/002.md",
+      "sourceIds": [
+        "source-grid-inertia-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frequency-synchronization",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grid-inertia-003",
+      "title": "Cascading blackouts",
+      "markdown": "courses/grid-inertia/lessons/003.md",
+      "sourceIds": [
+        "source-grid-inertia-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cascading-blackouts",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grid-inertia-004",
+      "title": "Battery storage",
+      "markdown": "courses/grid-inertia/lessons/004.md",
+      "sourceIds": [
+        "source-grid-inertia-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-battery-storage",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cascading-blackouts",
+    "course-black-start",
+    "course-transformer-shortages"
+  ],
+  "assets": [],
+  "sources": "courses/grid-inertia/sources.json",
+  "quizzes": "courses/grid-inertia/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

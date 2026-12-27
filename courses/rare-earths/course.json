@@ -1,0 +1,95 @@
+{
+  "id": "course-rare-earths",
+  "title": "Rare earths",
+  "description": "Closely related elements require difficult separation. Neodymium and praseodymium feed powerful magnets.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-rare-earths"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 97,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic64",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-rare-earths-001",
+      "title": "Rare earths",
+      "markdown": "courses/rare-earths/lessons/001.md",
+      "sourceIds": [
+        "source-rare-earths-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-rare-earths",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-rare-earths-002",
+      "title": "Supply chain resilience",
+      "markdown": "courses/rare-earths/lessons/002.md",
+      "sourceIds": [
+        "source-rare-earths-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-supply-chain-resilience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-rare-earths-003",
+      "title": "Chip export controls",
+      "markdown": "courses/rare-earths/lessons/003.md",
+      "sourceIds": [
+        "source-rare-earths-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-export-controls",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-rare-earths-004",
+      "title": "Robotics and automation",
+      "markdown": "courses/rare-earths/lessons/004.md",
+      "sourceIds": [
+        "source-rare-earths-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-automation",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-chip-export-controls",
+    "course-supply-chain-resilience",
+    "course-robotics-and-automation"
+  ],
+  "assets": [],
+  "sources": "courses/rare-earths/sources.json",
+  "quizzes": "courses/rare-earths/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

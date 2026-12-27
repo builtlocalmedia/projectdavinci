@@ -1,0 +1,95 @@
+{
+  "id": "course-jevons-paradox",
+  "title": "Jevons paradox",
+  "description": "Efficiency lowers the effective price of a service. Demand can rise enough to increase total resource use.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-jevons-paradox"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 130,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic334",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-jevons-paradox-001",
+      "title": "Jevons paradox",
+      "markdown": "courses/jevons-paradox/lessons/001.md",
+      "sourceIds": [
+        "source-jevons-paradox-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-jevons-paradox",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-jevons-paradox-002",
+      "title": "Inference optimization",
+      "markdown": "courses/jevons-paradox/lessons/002.md",
+      "sourceIds": [
+        "source-jevons-paradox-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-optimization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-jevons-paradox-003",
+      "title": "Inference economics",
+      "markdown": "courses/jevons-paradox/lessons/003.md",
+      "sourceIds": [
+        "source-jevons-paradox-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-economics",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-jevons-paradox-004",
+      "title": "AI electricity demand",
+      "markdown": "courses/jevons-paradox/lessons/004.md",
+      "sourceIds": [
+        "source-jevons-paradox-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-electricity-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-data-centers",
+    "course-ai-electricity-demand",
+    "course-transformer-shortages"
+  ],
+  "assets": [],
+  "sources": "courses/jevons-paradox/sources.json",
+  "quizzes": "courses/jevons-paradox/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-air-cargo",
+  "title": "Air cargo",
+  "description": "High value relative to weight and costly delays favor aircraft.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-air-cargo"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 93,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic38",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-air-cargo-001",
+      "title": "Air cargo",
+      "markdown": "courses/air-cargo/lessons/001.md",
+      "sourceIds": [
+        "source-air-cargo-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-air-cargo",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-air-cargo-002",
+      "title": "Just in time manufacturing",
+      "markdown": "courses/air-cargo/lessons/002.md",
+      "sourceIds": [
+        "source-air-cargo-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-just-in-time-manufacturing",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-air-cargo-003",
+      "title": "Supply chain resilience",
+      "markdown": "courses/air-cargo/lessons/003.md",
+      "sourceIds": [
+        "source-air-cargo-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-supply-chain-resilience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-air-cargo-004",
+      "title": "HBM manufacturing",
+      "markdown": "courses/air-cargo/lessons/004.md",
+      "sourceIds": [
+        "source-air-cargo-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hbm-manufacturing",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-just-in-time-manufacturing",
+    "course-supply-chain-resilience",
+    "course-nearshoring-and-reshoring"
+  ],
+  "assets": [],
+  "sources": "courses/air-cargo/sources.json",
+  "quizzes": "courses/air-cargo/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

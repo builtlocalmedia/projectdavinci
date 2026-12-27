@@ -1,0 +1,95 @@
+{
+  "id": "course-power-markets",
+  "title": "Power markets",
+  "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-power-markets"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic86",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-power-markets-001",
+      "title": "Power markets",
+      "markdown": "courses/power-markets/lessons/001.md",
+      "sourceIds": [
+        "source-power-markets-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-markets",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-markets-002",
+      "title": "Baseload and peak demand",
+      "markdown": "courses/power-markets/lessons/002.md",
+      "sourceIds": [
+        "source-power-markets-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-baseload-and-peak-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-markets-003",
+      "title": "High voltage transmission",
+      "markdown": "courses/power-markets/lessons/003.md",
+      "sourceIds": [
+        "source-power-markets-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-voltage-transmission",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-markets-004",
+      "title": "European energy security",
+      "markdown": "courses/power-markets/lessons/004.md",
+      "sourceIds": [
+        "source-power-markets-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-european-energy-security",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-data-centers",
+    "course-ai-electricity-demand",
+    "course-transformer-shortages"
+  ],
+  "assets": [],
+  "sources": "courses/power-markets/sources.json",
+  "quizzes": "courses/power-markets/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

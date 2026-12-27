@@ -1,0 +1,95 @@
+{
+  "id": "course-democracy-and-republicanism",
+  "title": "Democracy and republicanism",
+  "description": "Democracy concerns popular power. Republican traditions emphasize public government and freedom from domination.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-democracy-and-republicanism"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic321",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-democracy-and-republicanism-001",
+      "title": "Democracy and republicanism",
+      "markdown": "courses/democracy-and-republicanism/lessons/001.md",
+      "sourceIds": [
+        "source-democracy-and-republicanism-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-democracy-and-republicanism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-democracy-and-republicanism-002",
+      "title": "Roman Republic and Empire",
+      "markdown": "courses/democracy-and-republicanism/lessons/002.md",
+      "sourceIds": [
+        "source-democracy-and-republicanism-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-roman-republic-and-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-democracy-and-republicanism-003",
+      "title": "Classical liberalism",
+      "markdown": "courses/democracy-and-republicanism/lessons/003.md",
+      "sourceIds": [
+        "source-democracy-and-republicanism-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-liberalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-democracy-and-republicanism-004",
+      "title": "Authoritarianism",
+      "markdown": "courses/democracy-and-republicanism/lessons/004.md",
+      "sourceIds": [
+        "source-democracy-and-republicanism-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-authoritarianism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-ethics",
+    "course-western-philosophy-origins",
+    "course-socrates-plato-aristotle"
+  ],
+  "assets": [],
+  "sources": "courses/democracy-and-republicanism/sources.json",
+  "quizzes": "courses/democracy-and-republicanism/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

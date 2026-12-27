@@ -1,0 +1,95 @@
+{
+  "id": "course-battery-storage",
+  "title": "Battery storage",
+  "description": "Battery power measures instantaneous output. Energy measures duration.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-battery-storage"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic57",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-battery-storage-001",
+      "title": "Battery storage",
+      "markdown": "courses/battery-storage/lessons/001.md",
+      "sourceIds": [
+        "source-battery-storage-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-battery-storage",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-battery-storage-002",
+      "title": "Baseload and peak demand",
+      "markdown": "courses/battery-storage/lessons/002.md",
+      "sourceIds": [
+        "source-battery-storage-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-baseload-and-peak-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-battery-storage-003",
+      "title": "Lithium",
+      "markdown": "courses/battery-storage/lessons/003.md",
+      "sourceIds": [
+        "source-battery-storage-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lithium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-battery-storage-004",
+      "title": "Graphite",
+      "markdown": "courses/battery-storage/lessons/004.md",
+      "sourceIds": [
+        "source-battery-storage-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-graphite",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-hydrogen-economics",
+    "course-freshwater-geopolitics",
+    "course-oil-markets"
+  ],
+  "assets": [],
+  "sources": "courses/battery-storage/sources.json",
+  "quizzes": "courses/battery-storage/quizzes.json",
+  "guideId": "discipline-energy"
+}

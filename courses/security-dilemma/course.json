@@ -1,0 +1,95 @@
+{
+  "id": "course-security-dilemma",
+  "title": "Security dilemma",
+  "description": "Defensive preparations can look offensive to neighbors who cannot verify intent.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-security-dilemma"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic328",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-security-dilemma-001",
+      "title": "Security dilemma",
+      "markdown": "courses/security-dilemma/lessons/001.md",
+      "sourceIds": [
+        "source-security-dilemma-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-security-dilemma",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-security-dilemma-002",
+      "title": "Military alliances",
+      "markdown": "courses/security-dilemma/lessons/002.md",
+      "sourceIds": [
+        "source-security-dilemma-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-alliances",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-security-dilemma-003",
+      "title": "Nuclear deterrence",
+      "markdown": "courses/security-dilemma/lessons/003.md",
+      "sourceIds": [
+        "source-security-dilemma-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-deterrence",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-security-dilemma-004",
+      "title": "World War I",
+      "markdown": "courses/security-dilemma/lessons/004.md",
+      "sourceIds": [
+        "source-security-dilemma-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-war-i",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-gas-pipelines",
+    "course-european-energy-security"
+  ],
+  "assets": [],
+  "sources": "courses/security-dilemma/sources.json",
+  "quizzes": "courses/security-dilemma/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

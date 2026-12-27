@@ -1,0 +1,95 @@
+{
+  "id": "course-classical-liberalism",
+  "title": "Classical liberalism",
+  "description": "Classical liberal thought emphasizes individual liberty, limited government and legal protections.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-classical-liberalism"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic319",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-classical-liberalism-001",
+      "title": "Classical liberalism",
+      "markdown": "courses/classical-liberalism/lessons/001.md",
+      "sourceIds": [
+        "source-classical-liberalism-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-liberalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-classical-liberalism-002",
+      "title": "Enlightenment",
+      "markdown": "courses/classical-liberalism/lessons/002.md",
+      "sourceIds": [
+        "source-classical-liberalism-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-enlightenment",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-classical-liberalism-003",
+      "title": "Democracy and republicanism",
+      "markdown": "courses/classical-liberalism/lessons/003.md",
+      "sourceIds": [
+        "source-classical-liberalism-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-democracy-and-republicanism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-classical-liberalism-004",
+      "title": "Capitalism",
+      "markdown": "courses/classical-liberalism/lessons/004.md",
+      "sourceIds": [
+        "source-classical-liberalism-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-capitalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-authoritarianism",
+    "course-democracy-and-republicanism",
+    "course-ai-ethics"
+  ],
+  "assets": [],
+  "sources": "courses/classical-liberalism/sources.json",
+  "quizzes": "courses/classical-liberalism/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

@@ -1,0 +1,1824 @@
+{
+  "disciplines": [
+    {
+      "id": "discipline-geopolitics",
+      "title": "Geopolitics",
+      "guide": {
+        "title": "Trace a national interest",
+        "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+        "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+      }
+    },
+    {
+      "id": "discipline-trade-logistics",
+      "title": "Trade & logistics",
+      "guide": {
+        "title": "Follow a shipment",
+        "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+        "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+      }
+    },
+    {
+      "id": "discipline-energy",
+      "title": "Energy",
+      "guide": {
+        "title": "Balance a market",
+        "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+        "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+      }
+    },
+    {
+      "id": "discipline-critical-materials",
+      "title": "Critical materials",
+      "guide": {
+        "title": "Follow the material",
+        "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+        "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+      }
+    },
+    {
+      "id": "discipline-power-grids",
+      "title": "Power grids",
+      "guide": {
+        "title": "Separate power from energy",
+        "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+        "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+      }
+    },
+    {
+      "id": "discipline-artificial-intelligence",
+      "title": "Artificial intelligence",
+      "guide": {
+        "title": "From model to system",
+        "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+        "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+      }
+    },
+    {
+      "id": "discipline-semiconductors",
+      "title": "Semiconductors",
+      "guide": {
+        "title": "Count usable output",
+        "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+        "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+      }
+    },
+    {
+      "id": "discipline-global-finance",
+      "title": "Global finance",
+      "guide": {
+        "title": "Follow both balance sheets",
+        "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+        "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+      }
+    },
+    {
+      "id": "discipline-strategy",
+      "title": "Strategy",
+      "guide": {
+        "title": "Connect means to ends",
+        "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+        "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+      }
+    },
+    {
+      "id": "discipline-connectivity",
+      "title": "Connectivity",
+      "guide": {
+        "title": "Trace a service",
+        "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+        "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+      }
+    },
+    {
+      "id": "discipline-world-history",
+      "title": "World history",
+      "guide": {
+        "title": "Read the historical record",
+        "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+        "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+      }
+    },
+    {
+      "id": "discipline-physics-engineering",
+      "title": "Physics & engineering",
+      "guide": {
+        "title": "Choose the boundary",
+        "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+        "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+      }
+    },
+    {
+      "id": "discipline-space",
+      "title": "Space",
+      "guide": {
+        "title": "Price the mission",
+        "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+        "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+      }
+    },
+    {
+      "id": "discipline-food-water",
+      "title": "Food & water",
+      "guide": {
+        "title": "Follow the harvest",
+        "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+        "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+      }
+    },
+    {
+      "id": "discipline-demographics",
+      "title": "Demographics",
+      "guide": {
+        "title": "Follow a cohort",
+        "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+        "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+      }
+    },
+    {
+      "id": "discipline-ideas-religion",
+      "title": "Ideas & religion",
+      "guide": {
+        "title": "Reconstruct an argument",
+        "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+        "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+      }
+    },
+    {
+      "id": "discipline-mental-models",
+      "title": "Mental models",
+      "guide": {
+        "title": "Test the model’s boundaries",
+        "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+        "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+      }
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subject-geography-of-power-short",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Geography of power"
+    },
+    {
+      "id": "subject-united-states",
+      "disciplineId": "discipline-geopolitics",
+      "title": "United States"
+    },
+    {
+      "id": "subject-china",
+      "disciplineId": "discipline-geopolitics",
+      "title": "China"
+    },
+    {
+      "id": "subject-russia",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Russia"
+    },
+    {
+      "id": "subject-cuba",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Cuba"
+    },
+    {
+      "id": "subject-north-korea",
+      "disciplineId": "discipline-geopolitics",
+      "title": "North Korea"
+    },
+    {
+      "id": "subject-mexico",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Mexico"
+    },
+    {
+      "id": "subject-south-america",
+      "disciplineId": "discipline-geopolitics",
+      "title": "South America"
+    },
+    {
+      "id": "subject-europe",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Europe"
+    },
+    {
+      "id": "subject-middle-east",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Middle East"
+    },
+    {
+      "id": "subject-india",
+      "disciplineId": "discipline-geopolitics",
+      "title": "India"
+    },
+    {
+      "id": "subject-africa",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Africa"
+    },
+    {
+      "id": "subject-arctic",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Arctic"
+    },
+    {
+      "id": "subject-taiwan",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Taiwan"
+    },
+    {
+      "id": "subject-greenland",
+      "disciplineId": "discipline-geopolitics",
+      "title": "Greenland"
+    },
+    {
+      "id": "subject-global-shipping",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Global shipping"
+    },
+    {
+      "id": "subject-containerization",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Containerization"
+    },
+    {
+      "id": "subject-container-ship-economics",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Container ship economics"
+    },
+    {
+      "id": "subject-marine-insurance-and-freight",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Marine insurance and freight"
+    },
+    {
+      "id": "subject-shipping-lanes",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Shipping lanes"
+    },
+    {
+      "id": "subject-strait-of-hormuz",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Strait of Hormuz"
+    },
+    {
+      "id": "subject-strait-of-malacca",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Strait of Malacca"
+    },
+    {
+      "id": "subject-suez-canal",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Suez Canal"
+    },
+    {
+      "id": "subject-panama-canal",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Panama Canal"
+    },
+    {
+      "id": "subject-turkish-straits",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Turkish Straits"
+    },
+    {
+      "id": "subject-bab-el-mandeb",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Bab el Mandeb"
+    },
+    {
+      "id": "subject-ports",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Ports"
+    },
+    {
+      "id": "subject-us-freight-rail",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "US freight rail"
+    },
+    {
+      "id": "subject-air-cargo",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Air cargo"
+    },
+    {
+      "id": "subject-just-in-time-manufacturing",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Just in time manufacturing"
+    },
+    {
+      "id": "subject-supply-chain-resilience",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Supply chain resilience"
+    },
+    {
+      "id": "subject-nearshoring-and-reshoring",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Nearshoring and reshoring"
+    },
+    {
+      "id": "subject-flags-of-convenience",
+      "disciplineId": "discipline-trade-logistics",
+      "title": "Flags of convenience"
+    },
+    {
+      "id": "subject-oil-markets",
+      "disciplineId": "discipline-energy",
+      "title": "Oil markets"
+    },
+    {
+      "id": "subject-oil-extraction",
+      "disciplineId": "discipline-energy",
+      "title": "Oil extraction"
+    },
+    {
+      "id": "subject-oil-refining",
+      "disciplineId": "discipline-energy",
+      "title": "Oil refining"
+    },
+    {
+      "id": "subject-brent-and-wti",
+      "disciplineId": "discipline-energy",
+      "title": "Brent and WTI"
+    },
+    {
+      "id": "subject-opec-plus",
+      "disciplineId": "discipline-energy",
+      "title": "OPEC plus"
+    },
+    {
+      "id": "subject-strategic-petroleum-reserves",
+      "disciplineId": "discipline-energy",
+      "title": "Strategic petroleum reserves"
+    },
+    {
+      "id": "subject-us-shale",
+      "disciplineId": "discipline-energy",
+      "title": "US shale"
+    },
+    {
+      "id": "subject-natural-gas-production",
+      "disciplineId": "discipline-energy",
+      "title": "Natural gas production"
+    },
+    {
+      "id": "subject-liquefied-natural-gas",
+      "disciplineId": "discipline-energy",
+      "title": "Liquefied natural gas"
+    },
+    {
+      "id": "subject-gas-pipelines",
+      "disciplineId": "discipline-energy",
+      "title": "Gas pipelines"
+    },
+    {
+      "id": "subject-european-energy-security",
+      "disciplineId": "discipline-energy",
+      "title": "European energy security"
+    },
+    {
+      "id": "subject-nuclear-fuel-cycle",
+      "disciplineId": "discipline-energy",
+      "title": "Nuclear fuel cycle"
+    },
+    {
+      "id": "subject-coal-and-industry",
+      "disciplineId": "discipline-energy",
+      "title": "Coal and industry"
+    },
+    {
+      "id": "subject-solar-and-wind-economics",
+      "disciplineId": "discipline-energy",
+      "title": "Solar and wind economics"
+    },
+    {
+      "id": "subject-battery-storage",
+      "disciplineId": "discipline-energy",
+      "title": "Battery storage"
+    },
+    {
+      "id": "subject-hydrogen-economics",
+      "disciplineId": "discipline-energy",
+      "title": "Hydrogen economics"
+    },
+    {
+      "id": "subject-freshwater-geopolitics",
+      "disciplineId": "discipline-energy",
+      "title": "Freshwater geopolitics"
+    },
+    {
+      "id": "subject-copper",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Copper"
+    },
+    {
+      "id": "subject-lithium",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Lithium"
+    },
+    {
+      "id": "subject-cobalt",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Cobalt"
+    },
+    {
+      "id": "subject-nickel",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Nickel"
+    },
+    {
+      "id": "subject-rare-earths",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Rare earths"
+    },
+    {
+      "id": "subject-gallium",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Gallium"
+    },
+    {
+      "id": "subject-germanium",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Germanium"
+    },
+    {
+      "id": "subject-helium",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Helium"
+    },
+    {
+      "id": "subject-uranium",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Uranium"
+    },
+    {
+      "id": "subject-graphite",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Graphite"
+    },
+    {
+      "id": "subject-potash",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Potash"
+    },
+    {
+      "id": "subject-phosphate-rock",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Phosphate rock"
+    },
+    {
+      "id": "subject-neon-gas",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Neon gas"
+    },
+    {
+      "id": "subject-titanium",
+      "disciplineId": "discipline-critical-materials",
+      "title": "Titanium"
+    },
+    {
+      "id": "subject-high-purity-quartz",
+      "disciplineId": "discipline-critical-materials",
+      "title": "High purity quartz"
+    },
+    {
+      "id": "subject-electricity-basics",
+      "disciplineId": "discipline-power-grids",
+      "title": "Electricity basics"
+    },
+    {
+      "id": "subject-generators",
+      "disciplineId": "discipline-power-grids",
+      "title": "Generators"
+    },
+    {
+      "id": "subject-ac-and-dc",
+      "disciplineId": "discipline-power-grids",
+      "title": "AC and DC"
+    },
+    {
+      "id": "subject-three-phase-power",
+      "disciplineId": "discipline-power-grids",
+      "title": "Three phase power"
+    },
+    {
+      "id": "subject-transformers-and-substations",
+      "disciplineId": "discipline-power-grids",
+      "title": "Transformers and substations"
+    },
+    {
+      "id": "subject-high-voltage-transmission",
+      "disciplineId": "discipline-power-grids",
+      "title": "High voltage transmission"
+    },
+    {
+      "id": "subject-hvdc",
+      "disciplineId": "discipline-power-grids",
+      "title": "HVDC"
+    },
+    {
+      "id": "subject-us-electric-grid",
+      "disciplineId": "discipline-power-grids",
+      "title": "US electric grid"
+    },
+    {
+      "id": "subject-eastern-western-and-texas-interconnections",
+      "disciplineId": "discipline-power-grids",
+      "title": "Eastern Western and Texas interconnections"
+    },
+    {
+      "id": "subject-frequency-synchronization",
+      "disciplineId": "discipline-power-grids",
+      "title": "Frequency synchronization"
+    },
+    {
+      "id": "subject-baseload-and-peak-demand",
+      "disciplineId": "discipline-power-grids",
+      "title": "Baseload and peak demand"
+    },
+    {
+      "id": "subject-power-markets",
+      "disciplineId": "discipline-power-grids",
+      "title": "Power markets"
+    },
+    {
+      "id": "subject-grid-inertia",
+      "disciplineId": "discipline-power-grids",
+      "title": "Grid inertia"
+    },
+    {
+      "id": "subject-cascading-blackouts",
+      "disciplineId": "discipline-power-grids",
+      "title": "Cascading blackouts"
+    },
+    {
+      "id": "subject-black-start",
+      "disciplineId": "discipline-power-grids",
+      "title": "Black start"
+    },
+    {
+      "id": "subject-transformer-shortages",
+      "disciplineId": "discipline-power-grids",
+      "title": "Transformer shortages"
+    },
+    {
+      "id": "subject-data-center-power-distribution",
+      "disciplineId": "discipline-power-grids",
+      "title": "Data center power distribution"
+    },
+    {
+      "id": "subject-ai-electricity-demand",
+      "disciplineId": "discipline-power-grids",
+      "title": "AI electricity demand"
+    },
+    {
+      "id": "subject-small-modular-reactors",
+      "disciplineId": "discipline-power-grids",
+      "title": "Small modular reactors"
+    },
+    {
+      "id": "subject-microgrids",
+      "disciplineId": "discipline-power-grids",
+      "title": "Microgrids"
+    },
+    {
+      "id": "subject-ai-history",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI history"
+    },
+    {
+      "id": "subject-machine-learning",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Machine learning"
+    },
+    {
+      "id": "subject-supervised-and-unsupervised-learning",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Supervised and unsupervised learning"
+    },
+    {
+      "id": "subject-neural-networks",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Neural networks"
+    },
+    {
+      "id": "subject-weights-and-biases",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Weights and biases"
+    },
+    {
+      "id": "subject-gradient-descent",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Gradient descent"
+    },
+    {
+      "id": "subject-backpropagation",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Backpropagation"
+    },
+    {
+      "id": "subject-embeddings",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Embeddings"
+    },
+    {
+      "id": "subject-probability-and-prediction",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Probability and prediction"
+    },
+    {
+      "id": "subject-transformers",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Transformers"
+    },
+    {
+      "id": "subject-attention-mechanisms",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Attention mechanisms"
+    },
+    {
+      "id": "subject-tokenization",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Tokenization"
+    },
+    {
+      "id": "subject-large-language-models",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Large language models"
+    },
+    {
+      "id": "subject-context-windows",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Context windows"
+    },
+    {
+      "id": "subject-training-vs-inference",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Training vs inference"
+    },
+    {
+      "id": "subject-reinforcement-learning",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Reinforcement learning"
+    },
+    {
+      "id": "subject-post-training-and-alignment",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Post training and alignment"
+    },
+    {
+      "id": "subject-reasoning-models",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Reasoning models"
+    },
+    {
+      "id": "subject-mixture-of-experts",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Mixture of experts"
+    },
+    {
+      "id": "subject-multimodal-models",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Multimodal models"
+    },
+    {
+      "id": "subject-ai-agents",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI agents"
+    },
+    {
+      "id": "subject-world-models",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "World models"
+    },
+    {
+      "id": "subject-robotics-and-physical-ai",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Robotics and physical AI"
+    },
+    {
+      "id": "subject-gpu-architecture",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "GPU architecture"
+    },
+    {
+      "id": "subject-tensor-cores",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Tensor cores"
+    },
+    {
+      "id": "subject-high-bandwidth-memory",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "High bandwidth memory"
+    },
+    {
+      "id": "subject-gpu-interconnects",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "GPU interconnects"
+    },
+    {
+      "id": "subject-distributed-computing",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Distributed computing"
+    },
+    {
+      "id": "subject-distributed-model-training",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Distributed model training"
+    },
+    {
+      "id": "subject-ai-networking",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI networking"
+    },
+    {
+      "id": "subject-collective-communications",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Collective communications"
+    },
+    {
+      "id": "subject-scale-up-and-scale-out",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Scale up and scale out"
+    },
+    {
+      "id": "subject-ai-data-centers",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI data centers"
+    },
+    {
+      "id": "subject-liquid-cooling",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Liquid cooling"
+    },
+    {
+      "id": "subject-inference-optimization",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Inference optimization"
+    },
+    {
+      "id": "subject-ai-accelerators",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI accelerators"
+    },
+    {
+      "id": "subject-frontier-model-training-costs",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Frontier model training costs"
+    },
+    {
+      "id": "subject-inference-economics",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Inference economics"
+    },
+    {
+      "id": "subject-open-weights-vs-proprietary-ai",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Open weights vs proprietary AI"
+    },
+    {
+      "id": "subject-sovereign-ai",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Sovereign AI"
+    },
+    {
+      "id": "subject-ai-and-employment",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI and employment"
+    },
+    {
+      "id": "subject-ai-national-security",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI national security"
+    },
+    {
+      "id": "subject-artificial-general-intelligence",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Artificial general intelligence"
+    },
+    {
+      "id": "subject-ai-alignment-and-existential-risk",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI alignment and existential risk"
+    },
+    {
+      "id": "subject-theories-of-intelligence",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "Theories of intelligence"
+    },
+    {
+      "id": "subject-ai-scaling-limits",
+      "disciplineId": "discipline-artificial-intelligence",
+      "title": "AI scaling limits"
+    },
+    {
+      "id": "subject-transistor-history",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Transistor history"
+    },
+    {
+      "id": "subject-semiconductor-physics",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Semiconductor physics"
+    },
+    {
+      "id": "subject-silicon-wafers",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Silicon wafers"
+    },
+    {
+      "id": "subject-photolithography",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Photolithography"
+    },
+    {
+      "id": "subject-asml-euv",
+      "disciplineId": "discipline-semiconductors",
+      "title": "ASML EUV"
+    },
+    {
+      "id": "subject-chip-fabrication",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Chip fabrication"
+    },
+    {
+      "id": "subject-process-nodes",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Process nodes"
+    },
+    {
+      "id": "subject-manufacturing-yield",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Manufacturing yield"
+    },
+    {
+      "id": "subject-advanced-packaging",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Advanced packaging"
+    },
+    {
+      "id": "subject-chiplets",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Chiplets"
+    },
+    {
+      "id": "subject-hbm-manufacturing",
+      "disciplineId": "discipline-semiconductors",
+      "title": "HBM manufacturing"
+    },
+    {
+      "id": "subject-tsmc-samsung-intel",
+      "disciplineId": "discipline-semiconductors",
+      "title": "TSMC Samsung Intel"
+    },
+    {
+      "id": "subject-fabless-business-model",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Fabless business model"
+    },
+    {
+      "id": "subject-broadcom",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Broadcom"
+    },
+    {
+      "id": "subject-chipmaking-equipment",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Chipmaking equipment"
+    },
+    {
+      "id": "subject-china-semiconductor-industry",
+      "disciplineId": "discipline-semiconductors",
+      "title": "China semiconductor industry"
+    },
+    {
+      "id": "subject-chip-export-controls",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Chip export controls"
+    },
+    {
+      "id": "subject-moores-law",
+      "disciplineId": "discipline-semiconductors",
+      "title": "Moore’s law"
+    },
+    {
+      "id": "subject-history-of-money",
+      "disciplineId": "discipline-global-finance",
+      "title": "History of money"
+    },
+    {
+      "id": "subject-bank-money-creation",
+      "disciplineId": "discipline-global-finance",
+      "title": "Bank money creation"
+    },
+    {
+      "id": "subject-central-banking",
+      "disciplineId": "discipline-global-finance",
+      "title": "Central banking"
+    },
+    {
+      "id": "subject-federal-reserve",
+      "disciplineId": "discipline-global-finance",
+      "title": "Federal Reserve"
+    },
+    {
+      "id": "subject-monetary-policy",
+      "disciplineId": "discipline-global-finance",
+      "title": "Monetary policy"
+    },
+    {
+      "id": "subject-inflation-and-deflation",
+      "disciplineId": "discipline-global-finance",
+      "title": "Inflation and deflation"
+    },
+    {
+      "id": "subject-treasury-bonds",
+      "disciplineId": "discipline-global-finance",
+      "title": "Treasury bonds"
+    },
+    {
+      "id": "subject-sovereign-debt",
+      "disciplineId": "discipline-global-finance",
+      "title": "Sovereign debt"
+    },
+    {
+      "id": "subject-reserve-currencies",
+      "disciplineId": "discipline-global-finance",
+      "title": "Reserve currencies"
+    },
+    {
+      "id": "subject-petrodollar",
+      "disciplineId": "discipline-global-finance",
+      "title": "Petrodollar"
+    },
+    {
+      "id": "subject-foreign-exchange",
+      "disciplineId": "discipline-global-finance",
+      "title": "Foreign exchange"
+    },
+    {
+      "id": "subject-trade-deficits",
+      "disciplineId": "discipline-global-finance",
+      "title": "Trade deficits"
+    },
+    {
+      "id": "subject-balance-of-payments",
+      "disciplineId": "discipline-global-finance",
+      "title": "Balance of payments"
+    },
+    {
+      "id": "subject-quantitative-easing-and-tightening",
+      "disciplineId": "discipline-global-finance",
+      "title": "Quantitative easing and tightening"
+    },
+    {
+      "id": "subject-economic-sanctions",
+      "disciplineId": "discipline-global-finance",
+      "title": "Economic sanctions"
+    },
+    {
+      "id": "subject-swift-settlement",
+      "disciplineId": "discipline-global-finance",
+      "title": "SWIFT settlement"
+    },
+    {
+      "id": "subject-de-dollarization",
+      "disciplineId": "discipline-global-finance",
+      "title": "De-dollarization"
+    },
+    {
+      "id": "subject-sovereign-wealth-funds",
+      "disciplineId": "discipline-global-finance",
+      "title": "Sovereign wealth funds"
+    },
+    {
+      "id": "subject-private-equity",
+      "disciplineId": "discipline-global-finance",
+      "title": "Private equity"
+    },
+    {
+      "id": "subject-banking-crises",
+      "disciplineId": "discipline-global-finance",
+      "title": "Banking crises"
+    },
+    {
+      "id": "subject-tariffs",
+      "disciplineId": "discipline-global-finance",
+      "title": "Tariffs"
+    },
+    {
+      "id": "subject-productivity-and-growth",
+      "disciplineId": "discipline-global-finance",
+      "title": "Productivity and growth"
+    },
+    {
+      "id": "subject-military-strategy",
+      "disciplineId": "discipline-strategy",
+      "title": "Military strategy"
+    },
+    {
+      "id": "subject-military-logistics",
+      "disciplineId": "discipline-strategy",
+      "title": "Military logistics"
+    },
+    {
+      "id": "subject-sea-power",
+      "disciplineId": "discipline-strategy",
+      "title": "Sea power"
+    },
+    {
+      "id": "subject-aircraft-carriers",
+      "disciplineId": "discipline-strategy",
+      "title": "Aircraft carriers"
+    },
+    {
+      "id": "subject-submarines-and-deterrence",
+      "disciplineId": "discipline-strategy",
+      "title": "Submarines and deterrence"
+    },
+    {
+      "id": "subject-air-superiority",
+      "disciplineId": "discipline-strategy",
+      "title": "Air superiority"
+    },
+    {
+      "id": "subject-nuclear-deterrence",
+      "disciplineId": "discipline-strategy",
+      "title": "Nuclear deterrence"
+    },
+    {
+      "id": "subject-mutual-assured-destruction",
+      "disciplineId": "discipline-strategy",
+      "title": "Mutual assured destruction"
+    },
+    {
+      "id": "subject-nato-collective-defense",
+      "disciplineId": "discipline-strategy",
+      "title": "NATO collective defense"
+    },
+    {
+      "id": "subject-military-alliances",
+      "disciplineId": "discipline-strategy",
+      "title": "Military alliances"
+    },
+    {
+      "id": "subject-us-overseas-bases",
+      "disciplineId": "discipline-strategy",
+      "title": "US overseas bases"
+    },
+    {
+      "id": "subject-intelligence-agencies",
+      "disciplineId": "discipline-strategy",
+      "title": "Intelligence agencies"
+    },
+    {
+      "id": "subject-economic-warfare",
+      "disciplineId": "discipline-strategy",
+      "title": "Economic warfare"
+    },
+    {
+      "id": "subject-hybrid-warfare",
+      "disciplineId": "discipline-strategy",
+      "title": "Hybrid warfare"
+    },
+    {
+      "id": "subject-defense-industrial-base",
+      "disciplineId": "discipline-strategy",
+      "title": "Defense industrial base"
+    },
+    {
+      "id": "subject-drone-warfare-history",
+      "disciplineId": "discipline-strategy",
+      "title": "Drone warfare history"
+    },
+    {
+      "id": "subject-space-security",
+      "disciplineId": "discipline-strategy",
+      "title": "Space security"
+    },
+    {
+      "id": "subject-defense-procurement",
+      "disciplineId": "discipline-strategy",
+      "title": "Defense procurement"
+    },
+    {
+      "id": "subject-submarine-cables",
+      "disciplineId": "discipline-connectivity",
+      "title": "Submarine cables"
+    },
+    {
+      "id": "subject-cable-landing-stations",
+      "disciplineId": "discipline-connectivity",
+      "title": "Cable landing stations"
+    },
+    {
+      "id": "subject-internet-exchange-points",
+      "disciplineId": "discipline-connectivity",
+      "title": "Internet exchange points"
+    },
+    {
+      "id": "subject-internet-governance",
+      "disciplineId": "discipline-connectivity",
+      "title": "Internet governance"
+    },
+    {
+      "id": "subject-telecom-carriers",
+      "disciplineId": "discipline-connectivity",
+      "title": "Telecom carriers"
+    },
+    {
+      "id": "subject-satellite-communications",
+      "disciplineId": "discipline-connectivity",
+      "title": "Satellite communications"
+    },
+    {
+      "id": "subject-leo-constellations",
+      "disciplineId": "discipline-connectivity",
+      "title": "LEO constellations"
+    },
+    {
+      "id": "subject-gps-alternatives",
+      "disciplineId": "discipline-connectivity",
+      "title": "GPS alternatives"
+    },
+    {
+      "id": "subject-atomic-clocks",
+      "disciplineId": "discipline-connectivity",
+      "title": "Atomic clocks"
+    },
+    {
+      "id": "subject-spectrum-allocation",
+      "disciplineId": "discipline-connectivity",
+      "title": "Spectrum allocation"
+    },
+    {
+      "id": "subject-telecommunications-sovereignty",
+      "disciplineId": "discipline-connectivity",
+      "title": "Telecommunications sovereignty"
+    },
+    {
+      "id": "subject-internet-fragmentation",
+      "disciplineId": "discipline-connectivity",
+      "title": "Internet fragmentation"
+    },
+    {
+      "id": "subject-cloud-infrastructure",
+      "disciplineId": "discipline-connectivity",
+      "title": "Cloud infrastructure"
+    },
+    {
+      "id": "subject-data-sovereignty",
+      "disciplineId": "discipline-connectivity",
+      "title": "Data sovereignty"
+    },
+    {
+      "id": "subject-financial-network-infrastructure",
+      "disciplineId": "discipline-connectivity",
+      "title": "Financial network infrastructure"
+    },
+    {
+      "id": "subject-first-civilizations",
+      "disciplineId": "discipline-world-history",
+      "title": "First civilizations"
+    },
+    {
+      "id": "subject-mesopotamia",
+      "disciplineId": "discipline-world-history",
+      "title": "Mesopotamia"
+    },
+    {
+      "id": "subject-ancient-egypt",
+      "disciplineId": "discipline-world-history",
+      "title": "Ancient Egypt"
+    },
+    {
+      "id": "subject-assyrian-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "Assyrian Empire"
+    },
+    {
+      "id": "subject-babylonian-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "Babylonian Empire"
+    },
+    {
+      "id": "subject-persian-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "Persian Empire"
+    },
+    {
+      "id": "subject-ancient-greece",
+      "disciplineId": "discipline-world-history",
+      "title": "Ancient Greece"
+    },
+    {
+      "id": "subject-alexander-the-great",
+      "disciplineId": "discipline-world-history",
+      "title": "Alexander the Great"
+    },
+    {
+      "id": "subject-roman-republic-and-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "Roman Republic and Empire"
+    },
+    {
+      "id": "subject-byzantine-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "Byzantine Empire"
+    },
+    {
+      "id": "subject-islamic-golden-age",
+      "disciplineId": "discipline-world-history",
+      "title": "Islamic Golden Age"
+    },
+    {
+      "id": "subject-mongol-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "Mongol Empire"
+    },
+    {
+      "id": "subject-ottoman-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "Ottoman Empire"
+    },
+    {
+      "id": "subject-renaissance-short",
+      "disciplineId": "discipline-world-history",
+      "title": "Renaissance"
+    },
+    {
+      "id": "subject-age-of-exploration",
+      "disciplineId": "discipline-world-history",
+      "title": "Age of exploration"
+    },
+    {
+      "id": "subject-enlightenment",
+      "disciplineId": "discipline-world-history",
+      "title": "Enlightenment"
+    },
+    {
+      "id": "subject-industrial-revolution",
+      "disciplineId": "discipline-world-history",
+      "title": "Industrial Revolution"
+    },
+    {
+      "id": "subject-british-empire",
+      "disciplineId": "discipline-world-history",
+      "title": "British Empire"
+    },
+    {
+      "id": "subject-american-revolution",
+      "disciplineId": "discipline-world-history",
+      "title": "American Revolution"
+    },
+    {
+      "id": "subject-napoleonic-wars",
+      "disciplineId": "discipline-world-history",
+      "title": "Napoleonic Wars"
+    },
+    {
+      "id": "subject-world-war-i",
+      "disciplineId": "discipline-world-history",
+      "title": "World War I"
+    },
+    {
+      "id": "subject-world-war-ii",
+      "disciplineId": "discipline-world-history",
+      "title": "World War II"
+    },
+    {
+      "id": "subject-cold-war",
+      "disciplineId": "discipline-world-history",
+      "title": "Cold War"
+    },
+    {
+      "id": "subject-soviet-collapse",
+      "disciplineId": "discipline-world-history",
+      "title": "Soviet collapse"
+    },
+    {
+      "id": "subject-post-cold-war-order",
+      "disciplineId": "discipline-world-history",
+      "title": "Post Cold War order"
+    },
+    {
+      "id": "subject-classical-mechanics",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Classical mechanics"
+    },
+    {
+      "id": "subject-thermodynamics",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Thermodynamics"
+    },
+    {
+      "id": "subject-entropy",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Entropy"
+    },
+    {
+      "id": "subject-electromagnetism",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Electromagnetism"
+    },
+    {
+      "id": "subject-nuclear-fission-and-fusion",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Nuclear fission and fusion"
+    },
+    {
+      "id": "subject-quantum-mechanics",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Quantum mechanics"
+    },
+    {
+      "id": "subject-general-and-special-relativity",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "General and special relativity"
+    },
+    {
+      "id": "subject-nature-of-time",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Nature of time"
+    },
+    {
+      "id": "subject-rocket-propulsion",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Rocket propulsion"
+    },
+    {
+      "id": "subject-jet-engines",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Jet engines"
+    },
+    {
+      "id": "subject-aerodynamics",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Aerodynamics"
+    },
+    {
+      "id": "subject-radar",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Radar"
+    },
+    {
+      "id": "subject-sonar",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Sonar"
+    },
+    {
+      "id": "subject-lasers",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Lasers"
+    },
+    {
+      "id": "subject-fiber-optics",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Fiber optics"
+    },
+    {
+      "id": "subject-structural-engineering",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Structural engineering"
+    },
+    {
+      "id": "subject-megaprojects",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Megaprojects"
+    },
+    {
+      "id": "subject-materials-science",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Materials science"
+    },
+    {
+      "id": "subject-robotics-and-automation",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Robotics and automation"
+    },
+    {
+      "id": "subject-orbital-mechanics",
+      "disciplineId": "discipline-space",
+      "title": "Orbital mechanics"
+    },
+    {
+      "id": "subject-satellites-in-orbit",
+      "disciplineId": "discipline-space",
+      "title": "Satellites in orbit"
+    },
+    {
+      "id": "subject-orbital-regimes",
+      "disciplineId": "discipline-space",
+      "title": "Orbital regimes"
+    },
+    {
+      "id": "subject-reusable-rockets",
+      "disciplineId": "discipline-space",
+      "title": "Reusable rockets"
+    },
+    {
+      "id": "subject-launch-economics",
+      "disciplineId": "discipline-space",
+      "title": "Launch economics"
+    },
+    {
+      "id": "subject-apollo-program",
+      "disciplineId": "discipline-space",
+      "title": "Apollo program"
+    },
+    {
+      "id": "subject-space-race",
+      "disciplineId": "discipline-space",
+      "title": "Space race"
+    },
+    {
+      "id": "subject-spacex-commercial-spaceflight",
+      "disciplineId": "discipline-space",
+      "title": "SpaceX commercial spaceflight"
+    },
+    {
+      "id": "subject-china-space-program",
+      "disciplineId": "discipline-space",
+      "title": "China space program"
+    },
+    {
+      "id": "subject-lunar-economics",
+      "disciplineId": "discipline-space",
+      "title": "Lunar economics"
+    },
+    {
+      "id": "subject-asteroid-mining",
+      "disciplineId": "discipline-space",
+      "title": "Asteroid mining"
+    },
+    {
+      "id": "subject-space-debris",
+      "disciplineId": "discipline-space",
+      "title": "Space debris"
+    },
+    {
+      "id": "subject-planetary-defense",
+      "disciplineId": "discipline-space",
+      "title": "Planetary defense"
+    },
+    {
+      "id": "subject-space-solar-power",
+      "disciplineId": "discipline-space",
+      "title": "Space solar power"
+    },
+    {
+      "id": "subject-mars-colonization",
+      "disciplineId": "discipline-space",
+      "title": "Mars colonization"
+    },
+    {
+      "id": "subject-extraterrestrial-intelligence",
+      "disciplineId": "discipline-space",
+      "title": "Extraterrestrial intelligence"
+    },
+    {
+      "id": "subject-global-food-production",
+      "disciplineId": "discipline-food-water",
+      "title": "Global food production"
+    },
+    {
+      "id": "subject-agricultural-economics",
+      "disciplineId": "discipline-food-water",
+      "title": "Agricultural economics"
+    },
+    {
+      "id": "subject-grain-and-soybean-markets",
+      "disciplineId": "discipline-food-water",
+      "title": "Grain and soybean markets"
+    },
+    {
+      "id": "subject-fertilizer-production",
+      "disciplineId": "discipline-food-water",
+      "title": "Fertilizer production"
+    },
+    {
+      "id": "subject-haber-bosch-process",
+      "disciplineId": "discipline-food-water",
+      "title": "Haber Bosch process"
+    },
+    {
+      "id": "subject-natural-gas-and-food-security",
+      "disciplineId": "discipline-food-water",
+      "title": "Natural gas and food security"
+    },
+    {
+      "id": "subject-agricultural-supply-chains",
+      "disciplineId": "discipline-food-water",
+      "title": "Agricultural supply chains"
+    },
+    {
+      "id": "subject-grain-exporters",
+      "disciplineId": "discipline-food-water",
+      "title": "Grain exporters"
+    },
+    {
+      "id": "subject-ukrainian-agriculture",
+      "disciplineId": "discipline-food-water",
+      "title": "Ukrainian agriculture"
+    },
+    {
+      "id": "subject-water-scarcity",
+      "disciplineId": "discipline-food-water",
+      "title": "Water scarcity"
+    },
+    {
+      "id": "subject-aquifer-depletion",
+      "disciplineId": "discipline-food-water",
+      "title": "Aquifer depletion"
+    },
+    {
+      "id": "subject-desalination",
+      "disciplineId": "discipline-food-water",
+      "title": "Desalination"
+    },
+    {
+      "id": "subject-transboundary-river-disputes",
+      "disciplineId": "discipline-food-water",
+      "title": "Transboundary river disputes"
+    },
+    {
+      "id": "subject-nile-water-politics",
+      "disciplineId": "discipline-food-water",
+      "title": "Nile water politics"
+    },
+    {
+      "id": "subject-agricultural-automation",
+      "disciplineId": "discipline-food-water",
+      "title": "Agricultural automation"
+    },
+    {
+      "id": "subject-fisheries",
+      "disciplineId": "discipline-food-water",
+      "title": "Fisheries"
+    },
+    {
+      "id": "subject-population-growth-and-decline",
+      "disciplineId": "discipline-demographics",
+      "title": "Population growth and decline"
+    },
+    {
+      "id": "subject-fertility-rates",
+      "disciplineId": "discipline-demographics",
+      "title": "Fertility rates"
+    },
+    {
+      "id": "subject-population-aging",
+      "disciplineId": "discipline-demographics",
+      "title": "Population aging"
+    },
+    {
+      "id": "subject-china-demographics",
+      "disciplineId": "discipline-demographics",
+      "title": "China demographics"
+    },
+    {
+      "id": "subject-japan-demographics",
+      "disciplineId": "discipline-demographics",
+      "title": "Japan demographics"
+    },
+    {
+      "id": "subject-india-demographics",
+      "disciplineId": "discipline-demographics",
+      "title": "India demographics"
+    },
+    {
+      "id": "subject-africa-population",
+      "disciplineId": "discipline-demographics",
+      "title": "Africa population"
+    },
+    {
+      "id": "subject-migration",
+      "disciplineId": "discipline-demographics",
+      "title": "Migration"
+    },
+    {
+      "id": "subject-urbanization",
+      "disciplineId": "discipline-demographics",
+      "title": "Urbanization"
+    },
+    {
+      "id": "subject-labor-force-participation",
+      "disciplineId": "discipline-demographics",
+      "title": "Labor force participation"
+    },
+    {
+      "id": "subject-social-mobility",
+      "disciplineId": "discipline-demographics",
+      "title": "Social mobility"
+    },
+    {
+      "id": "subject-housing-affordability",
+      "disciplineId": "discipline-demographics",
+      "title": "Housing affordability"
+    },
+    {
+      "id": "subject-pension-systems",
+      "disciplineId": "discipline-demographics",
+      "title": "Pension systems"
+    },
+    {
+      "id": "subject-automation-and-labor-shortages",
+      "disciplineId": "discipline-demographics",
+      "title": "Automation and labor shortages"
+    },
+    {
+      "id": "subject-demographics-and-military-power",
+      "disciplineId": "discipline-demographics",
+      "title": "Demographics and military power"
+    },
+    {
+      "id": "subject-western-philosophy-origins",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Western philosophy origins"
+    },
+    {
+      "id": "subject-socrates-plato-aristotle",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Socrates Plato Aristotle"
+    },
+    {
+      "id": "subject-stoicism",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Stoicism"
+    },
+    {
+      "id": "subject-epistemology",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Epistemology"
+    },
+    {
+      "id": "subject-logic",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Logic"
+    },
+    {
+      "id": "subject-christianity-history",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Christianity history"
+    },
+    {
+      "id": "subject-biblical-archaeology",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Biblical archaeology"
+    },
+    {
+      "id": "subject-old-testament-historical-context",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Old Testament historical context"
+    },
+    {
+      "id": "subject-islam-origins",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Islam origins"
+    },
+    {
+      "id": "subject-judaism-history",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Judaism history"
+    },
+    {
+      "id": "subject-protestant-reformation",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Protestant Reformation"
+    },
+    {
+      "id": "subject-capitalism",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Capitalism"
+    },
+    {
+      "id": "subject-socialism-and-communism",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Socialism and communism"
+    },
+    {
+      "id": "subject-nationalism",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Nationalism"
+    },
+    {
+      "id": "subject-classical-liberalism",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Classical liberalism"
+    },
+    {
+      "id": "subject-authoritarianism",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Authoritarianism"
+    },
+    {
+      "id": "subject-democracy-and-republicanism",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "Democracy and republicanism"
+    },
+    {
+      "id": "subject-ai-ethics",
+      "disciplineId": "discipline-ideas-religion",
+      "title": "AI ethics"
+    },
+    {
+      "id": "subject-game-theory",
+      "disciplineId": "discipline-mental-models",
+      "title": "Game theory"
+    },
+    {
+      "id": "subject-complex-systems",
+      "disciplineId": "discipline-mental-models",
+      "title": "Complex systems"
+    },
+    {
+      "id": "subject-butterfly-effect",
+      "disciplineId": "discipline-mental-models",
+      "title": "Butterfly effect"
+    },
+    {
+      "id": "subject-network-effects",
+      "disciplineId": "discipline-mental-models",
+      "title": "Network effects"
+    },
+    {
+      "id": "subject-tragedy-of-the-commons",
+      "disciplineId": "discipline-mental-models",
+      "title": "Tragedy of the commons"
+    },
+    {
+      "id": "subject-security-dilemma",
+      "disciplineId": "discipline-mental-models",
+      "title": "Security dilemma"
+    },
+    {
+      "id": "subject-resource-curse",
+      "disciplineId": "discipline-mental-models",
+      "title": "Resource curse"
+    },
+    {
+      "id": "subject-dutch-disease",
+      "disciplineId": "discipline-mental-models",
+      "title": "Dutch disease"
+    },
+    {
+      "id": "subject-creative-destruction",
+      "disciplineId": "discipline-mental-models",
+      "title": "Creative destruction"
+    },
+    {
+      "id": "subject-middle-income-trap",
+      "disciplineId": "discipline-mental-models",
+      "title": "Middle income trap"
+    },
+    {
+      "id": "subject-thucydides-trap",
+      "disciplineId": "discipline-mental-models",
+      "title": "Thucydides trap"
+    },
+    {
+      "id": "subject-jevons-paradox",
+      "disciplineId": "discipline-mental-models",
+      "title": "Jevons paradox"
+    },
+    {
+      "id": "subject-lindy-effect",
+      "disciplineId": "discipline-mental-models",
+      "title": "Lindy effect"
+    },
+    {
+      "id": "subject-black-swans",
+      "disciplineId": "discipline-mental-models",
+      "title": "Black swans"
+    },
+    {
+      "id": "subject-second-order-thinking",
+      "disciplineId": "discipline-mental-models",
+      "title": "Second order thinking"
+    },
+    {
+      "id": "subject-bayesian-reasoning",
+      "disciplineId": "discipline-mental-models",
+      "title": "Bayesian reasoning"
+    },
+    {
+      "id": "subject-information-asymmetry",
+      "disciplineId": "discipline-mental-models",
+      "title": "Information asymmetry"
+    },
+    {
+      "id": "subject-comparative-advantage",
+      "disciplineId": "discipline-mental-models",
+      "title": "Comparative advantage"
+    },
+    {
+      "id": "subject-economies-of-scale",
+      "disciplineId": "discipline-mental-models",
+      "title": "Economies of scale"
+    },
+    {
+      "id": "subject-path-dependence",
+      "disciplineId": "discipline-mental-models",
+      "title": "Path dependence"
+    }
+  ]
+}

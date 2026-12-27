@@ -1,0 +1,95 @@
+{
+  "id": "course-gps-alternatives",
+  "title": "GPS alternatives",
+  "description": "Other navigation constellations, inertial systems and terrestrial timing offer different forms of backup.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-gps-alternatives"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic206",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-gps-alternatives-001",
+      "title": "GPS alternatives",
+      "markdown": "courses/gps-alternatives/lessons/001.md",
+      "sourceIds": [
+        "source-gps-alternatives-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gps-alternatives",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gps-alternatives-002",
+      "title": "Atomic clocks",
+      "markdown": "courses/gps-alternatives/lessons/002.md",
+      "sourceIds": [
+        "source-gps-alternatives-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atomic-clocks",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gps-alternatives-003",
+      "title": "General and special relativity",
+      "markdown": "courses/gps-alternatives/lessons/003.md",
+      "sourceIds": [
+        "source-gps-alternatives-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-general-and-special-relativity",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gps-alternatives-004",
+      "title": "Space security",
+      "markdown": "courses/gps-alternatives/lessons/004.md",
+      "sourceIds": [
+        "source-gps-alternatives-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-security",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-atomic-clocks",
+    "course-spectrum-allocation",
+    "course-telecommunications-sovereignty"
+  ],
+  "assets": [],
+  "sources": "courses/gps-alternatives/sources.json",
+  "quizzes": "courses/gps-alternatives/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

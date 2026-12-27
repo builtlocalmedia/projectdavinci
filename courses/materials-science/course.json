@@ -1,0 +1,95 @@
+{
+  "id": "course-materials-science",
+  "title": "Materials science",
+  "description": "Composition and processing shape microstructure, which affects bulk properties.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-materials-science"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic256",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-materials-science-001",
+      "title": "Materials science",
+      "markdown": "courses/materials-science/lessons/001.md",
+      "sourceIds": [
+        "source-materials-science-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-materials-science",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-materials-science-002",
+      "title": "Semiconductor physics",
+      "markdown": "courses/materials-science/lessons/002.md",
+      "sourceIds": [
+        "source-materials-science-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-semiconductor-physics",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-materials-science-003",
+      "title": "Titanium",
+      "markdown": "courses/materials-science/lessons/003.md",
+      "sourceIds": [
+        "source-materials-science-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-titanium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-materials-science-004",
+      "title": "Structural engineering",
+      "markdown": "courses/materials-science/lessons/004.md",
+      "sourceIds": [
+        "source-materials-science-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-structural-engineering",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-automation",
+    "course-classical-mechanics",
+    "course-thermodynamics"
+  ],
+  "assets": [],
+  "sources": "courses/materials-science/sources.json",
+  "quizzes": "courses/materials-science/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-oil-refining",
+  "title": "Oil refining",
+  "description": "Distillation separates fractions by boiling range. Conversion units turn heavy streams into lighter products.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-oil-refining"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 121,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic45",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-oil-refining-001",
+      "title": "Oil refining",
+      "markdown": "courses/oil-refining/lessons/001.md",
+      "sourceIds": [
+        "source-oil-refining-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-refining",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-refining-002",
+      "title": "Brent and WTI",
+      "markdown": "courses/oil-refining/lessons/002.md",
+      "sourceIds": [
+        "source-oil-refining-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-brent-and-wti",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-refining-003",
+      "title": "Oil markets",
+      "markdown": "courses/oil-refining/lessons/003.md",
+      "sourceIds": [
+        "source-oil-refining-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-refining-004",
+      "title": "Cuba",
+      "markdown": "courses/oil-refining/lessons/004.md",
+      "sourceIds": [
+        "source-oil-refining-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cuba",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cuba",
+    "course-economic-sanctions",
+    "course-black-start"
+  ],
+  "assets": [],
+  "sources": "courses/oil-refining/sources.json",
+  "quizzes": "courses/oil-refining/quizzes.json",
+  "guideId": "discipline-energy"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-internet-governance",
+  "title": "Internet governance",
+  "description": "Standards bodies, address registries, naming institutions and governments exercise different authority.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-internet-governance"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic202",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-internet-governance-001",
+      "title": "Internet governance",
+      "markdown": "courses/internet-governance/lessons/001.md",
+      "sourceIds": [
+        "source-internet-governance-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-internet-governance",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-internet-governance-002",
+      "title": "Internet fragmentation",
+      "markdown": "courses/internet-governance/lessons/002.md",
+      "sourceIds": [
+        "source-internet-governance-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-internet-fragmentation",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-internet-governance-003",
+      "title": "Telecommunications sovereignty",
+      "markdown": "courses/internet-governance/lessons/003.md",
+      "sourceIds": [
+        "source-internet-governance-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-telecommunications-sovereignty",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-internet-governance-004",
+      "title": "Path dependence",
+      "markdown": "courses/internet-governance/lessons/004.md",
+      "sourceIds": [
+        "source-internet-governance-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-path-dependence",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-telecom-carriers",
+    "course-satellite-communications",
+    "course-leo-constellations"
+  ],
+  "assets": [],
+  "sources": "courses/internet-governance/sources.json",
+  "quizzes": "courses/internet-governance/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

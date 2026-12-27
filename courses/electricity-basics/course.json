@@ -1,0 +1,95 @@
+{
+  "id": "course-electricity-basics",
+  "title": "Electricity basics",
+  "description": "Voltage measures energy per charge. Current measures charge per second.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-electricity-basics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic75",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-electricity-basics-001",
+      "title": "Electricity basics",
+      "markdown": "courses/electricity-basics/lessons/001.md",
+      "sourceIds": [
+        "source-electricity-basics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-electricity-basics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-electricity-basics-002",
+      "title": "Electromagnetism",
+      "markdown": "courses/electricity-basics/lessons/002.md",
+      "sourceIds": [
+        "source-electricity-basics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-electromagnetism",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-electricity-basics-003",
+      "title": "Generators",
+      "markdown": "courses/electricity-basics/lessons/003.md",
+      "sourceIds": [
+        "source-electricity-basics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-generators",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-electricity-basics-004",
+      "title": "High voltage transmission",
+      "markdown": "courses/electricity-basics/lessons/004.md",
+      "sourceIds": [
+        "source-electricity-basics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-voltage-transmission",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-generators",
+    "course-ac-and-dc",
+    "course-three-phase-power"
+  ],
+  "assets": [],
+  "sources": "courses/electricity-basics/sources.json",
+  "quizzes": "courses/electricity-basics/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

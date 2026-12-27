@@ -1,0 +1,95 @@
+{
+  "id": "course-private-equity",
+  "title": "Private equity",
+  "description": "Buyout funds combine equity with borrowed funds to acquire businesses.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-private-equity"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic177",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-private-equity-001",
+      "title": "Private equity",
+      "markdown": "courses/private-equity/lessons/001.md",
+      "sourceIds": [
+        "source-private-equity-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-private-equity",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-private-equity-002",
+      "title": "Treasury bonds",
+      "markdown": "courses/private-equity/lessons/002.md",
+      "sourceIds": [
+        "source-private-equity-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-treasury-bonds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-private-equity-003",
+      "title": "Banking crises",
+      "markdown": "courses/private-equity/lessons/003.md",
+      "sourceIds": [
+        "source-private-equity-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-private-equity-004",
+      "title": "Productivity and growth",
+      "markdown": "courses/private-equity/lessons/004.md",
+      "sourceIds": [
+        "source-private-equity-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-banking-crises",
+    "course-tariffs",
+    "course-productivity-and-growth"
+  ],
+  "assets": [],
+  "sources": "courses/private-equity/sources.json",
+  "quizzes": "courses/private-equity/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

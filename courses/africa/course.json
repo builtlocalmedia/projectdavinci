@@ -1,0 +1,95 @@
+{
+  "id": "course-africa",
+  "title": "Africa",
+  "description": "Landlocked African economies rely on neighbors’ ports and customs systems.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-africa"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 95,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic21",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-africa-001",
+      "title": "Africa",
+      "markdown": "courses/africa/lessons/001.md",
+      "sourceIds": [
+        "source-africa-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-africa",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-africa-002",
+      "title": "Ports",
+      "markdown": "courses/africa/lessons/002.md",
+      "sourceIds": [
+        "source-africa-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ports",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-africa-003",
+      "title": "Water scarcity",
+      "markdown": "courses/africa/lessons/003.md",
+      "sourceIds": [
+        "source-africa-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-water-scarcity",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-africa-004",
+      "title": "Africa population",
+      "markdown": "courses/africa/lessons/004.md",
+      "sourceIds": [
+        "source-africa-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-africa-population",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-arctic",
+    "course-taiwan",
+    "course-greenland"
+  ],
+  "assets": [],
+  "sources": "courses/africa/sources.json",
+  "quizzes": "courses/africa/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

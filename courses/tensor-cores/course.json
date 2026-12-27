@@ -1,0 +1,95 @@
+{
+  "id": "course-tensor-cores",
+  "title": "Tensor cores",
+  "description": "Tensor cores accelerate supported matrix operations at selected precisions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-tensor-cores"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 115,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic119",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-tensor-cores-001",
+      "title": "Tensor cores",
+      "markdown": "courses/tensor-cores/lessons/001.md",
+      "sourceIds": [
+        "source-tensor-cores-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tensor-cores",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tensor-cores-002",
+      "title": "GPU architecture",
+      "markdown": "courses/tensor-cores/lessons/002.md",
+      "sourceIds": [
+        "source-tensor-cores-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gpu-architecture",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tensor-cores-003",
+      "title": "Inference optimization",
+      "markdown": "courses/tensor-cores/lessons/003.md",
+      "sourceIds": [
+        "source-tensor-cores-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-optimization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tensor-cores-004",
+      "title": "High bandwidth memory",
+      "markdown": "courses/tensor-cores/lessons/004.md",
+      "sourceIds": [
+        "source-tensor-cores-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-bandwidth-memory",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-high-bandwidth-memory",
+    "course-gpu-interconnects",
+    "course-distributed-computing"
+  ],
+  "assets": [],
+  "sources": "courses/tensor-cores/sources.json",
+  "quizzes": "courses/tensor-cores/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-accelerators",
+  "title": "AI accelerators",
+  "description": "Specialized chips devote more silicon to frequent operations and local data movement.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-ai-accelerators"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic130",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-accelerators-001",
+      "title": "AI accelerators",
+      "markdown": "courses/ai-accelerators/lessons/001.md",
+      "sourceIds": [
+        "source-ai-accelerators-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-accelerators",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-accelerators-002",
+      "title": "GPU architecture",
+      "markdown": "courses/ai-accelerators/lessons/002.md",
+      "sourceIds": [
+        "source-ai-accelerators-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gpu-architecture",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-accelerators-003",
+      "title": "Broadcom",
+      "markdown": "courses/ai-accelerators/lessons/003.md",
+      "sourceIds": [
+        "source-ai-accelerators-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-broadcom",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-accelerators-004",
+      "title": "Chiplets",
+      "markdown": "courses/ai-accelerators/lessons/004.md",
+      "sourceIds": [
+        "source-ai-accelerators-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chiplets",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-frontier-model-training-costs",
+    "course-inference-economics",
+    "course-open-weights-vs-proprietary-ai"
+  ],
+  "assets": [],
+  "sources": "courses/ai-accelerators/sources.json",
+  "quizzes": "courses/ai-accelerators/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

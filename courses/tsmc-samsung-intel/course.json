@@ -1,0 +1,95 @@
+{
+  "id": "course-tsmc-samsung-intel",
+  "title": "TSMC Samsung Intel",
+  "description": "TSMC focuses on foundry services. Samsung and Intel also design products.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-tsmc-samsung-intel"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 95,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic152",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-tsmc-samsung-intel-001",
+      "title": "TSMC Samsung Intel",
+      "markdown": "courses/tsmc-samsung-intel/lessons/001.md",
+      "sourceIds": [
+        "source-tsmc-samsung-intel-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tsmc-samsung-intel",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tsmc-samsung-intel-002",
+      "title": "Fabless business model",
+      "markdown": "courses/tsmc-samsung-intel/lessons/002.md",
+      "sourceIds": [
+        "source-tsmc-samsung-intel-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fabless-business-model",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tsmc-samsung-intel-003",
+      "title": "Chip fabrication",
+      "markdown": "courses/tsmc-samsung-intel/lessons/003.md",
+      "sourceIds": [
+        "source-tsmc-samsung-intel-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-fabrication",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tsmc-samsung-intel-004",
+      "title": "Taiwan",
+      "markdown": "courses/tsmc-samsung-intel/lessons/004.md",
+      "sourceIds": [
+        "source-tsmc-samsung-intel-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-taiwan",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-fabless-business-model",
+    "course-broadcom",
+    "course-chipmaking-equipment"
+  ],
+  "assets": [],
+  "sources": "courses/tsmc-samsung-intel/sources.json",
+  "quizzes": "courses/tsmc-samsung-intel/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

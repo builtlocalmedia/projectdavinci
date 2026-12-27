@@ -1,0 +1,95 @@
+{
+  "id": "course-tokenization",
+  "title": "Tokenization",
+  "description": "Tokenizers divide text into vocabulary units, often fragments of words.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-tokenization"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic106",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-tokenization-001",
+      "title": "Tokenization",
+      "markdown": "courses/tokenization/lessons/001.md",
+      "sourceIds": [
+        "source-tokenization-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tokenization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tokenization-002",
+      "title": "Embeddings",
+      "markdown": "courses/tokenization/lessons/002.md",
+      "sourceIds": [
+        "source-tokenization-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-embeddings",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tokenization-003",
+      "title": "Large language models",
+      "markdown": "courses/tokenization/lessons/003.md",
+      "sourceIds": [
+        "source-tokenization-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-large-language-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tokenization-004",
+      "title": "Inference economics",
+      "markdown": "courses/tokenization/lessons/004.md",
+      "sourceIds": [
+        "source-tokenization-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-economics",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-large-language-models",
+    "course-context-windows",
+    "course-training-vs-inference"
+  ],
+  "assets": [],
+  "sources": "courses/tokenization/sources.json",
+  "quizzes": "courses/tokenization/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

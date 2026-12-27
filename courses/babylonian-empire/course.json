@@ -1,0 +1,95 @@
+{
+  "id": "course-babylonian-empire",
+  "title": "Babylonian Empire",
+  "description": "Hammurabi’s kingdom and the much later Neo-Babylonian state belonged to different eras.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-babylonian-empire"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic218",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-babylonian-empire-001",
+      "title": "Babylonian Empire",
+      "markdown": "courses/babylonian-empire/lessons/001.md",
+      "sourceIds": [
+        "source-babylonian-empire-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-babylonian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-babylonian-empire-002",
+      "title": "Mesopotamia",
+      "markdown": "courses/babylonian-empire/lessons/002.md",
+      "sourceIds": [
+        "source-babylonian-empire-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mesopotamia",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-babylonian-empire-003",
+      "title": "Persian Empire",
+      "markdown": "courses/babylonian-empire/lessons/003.md",
+      "sourceIds": [
+        "source-babylonian-empire-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-persian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-babylonian-empire-004",
+      "title": "Old Testament historical context",
+      "markdown": "courses/babylonian-empire/lessons/004.md",
+      "sourceIds": [
+        "source-babylonian-empire-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-old-testament-historical-context",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-persian-empire",
+    "course-ancient-greece",
+    "course-alexander-the-great"
+  ],
+  "assets": [],
+  "sources": "courses/babylonian-empire/sources.json",
+  "quizzes": "courses/babylonian-empire/quizzes.json",
+  "guideId": "discipline-world-history"
+}

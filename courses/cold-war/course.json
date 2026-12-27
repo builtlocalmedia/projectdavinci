@@ -1,0 +1,95 @@
+{
+  "id": "course-cold-war",
+  "title": "Cold War",
+  "description": "Superpower competition combined deterrence, ideology, alliances and regional interventions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-cold-war"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic236",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-cold-war-001",
+      "title": "Cold War",
+      "markdown": "courses/cold-war/lessons/001.md",
+      "sourceIds": [
+        "source-cold-war-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cold-war",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cold-war-002",
+      "title": "World War II",
+      "markdown": "courses/cold-war/lessons/002.md",
+      "sourceIds": [
+        "source-cold-war-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-war-ii",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cold-war-003",
+      "title": "Nuclear deterrence",
+      "markdown": "courses/cold-war/lessons/003.md",
+      "sourceIds": [
+        "source-cold-war-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-deterrence",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cold-war-004",
+      "title": "Soviet collapse",
+      "markdown": "courses/cold-war/lessons/004.md",
+      "sourceIds": [
+        "source-cold-war-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-soviet-collapse",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-soviet-collapse",
+    "course-post-cold-war-order",
+    "course-first-civilizations"
+  ],
+  "assets": [],
+  "sources": "courses/cold-war/sources.json",
+  "quizzes": "courses/cold-war/quizzes.json",
+  "guideId": "discipline-world-history"
+}

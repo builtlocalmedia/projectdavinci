@@ -1,0 +1,95 @@
+{
+  "id": "course-united-states",
+  "title": "United States",
+  "description": "The Mississippi basin connects farms to ocean shipping. Two oceans raise the cost of foreign invasion while supporting maritime trade.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-united-states"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 119,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic11",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-united-states-001",
+      "title": "United States",
+      "markdown": "courses/united-states/lessons/001.md",
+      "sourceIds": [
+        "source-united-states-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-united-states",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-united-states-002",
+      "title": "Geography of power",
+      "markdown": "courses/united-states/lessons/002.md",
+      "sourceIds": [
+        "source-united-states-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-power-short",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-united-states-003",
+      "title": "US freight rail",
+      "markdown": "courses/united-states/lessons/003.md",
+      "sourceIds": [
+        "source-united-states-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-freight-rail",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-united-states-004",
+      "title": "Reserve currencies",
+      "markdown": "courses/united-states/lessons/004.md",
+      "sourceIds": [
+        "source-united-states-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reserve-currencies",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china",
+    "course-russia",
+    "course-cuba"
+  ],
+  "assets": [],
+  "sources": "courses/united-states/sources.json",
+  "quizzes": "courses/united-states/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

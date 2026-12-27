@@ -1,0 +1,95 @@
+{
+  "id": "course-treasury-bonds",
+  "title": "Treasury bonds",
+  "description": "Fixed Treasury payments become less attractive when new yields rise, reducing existing bond prices.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-treasury-bonds"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic165",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-treasury-bonds-001",
+      "title": "Treasury bonds",
+      "markdown": "courses/treasury-bonds/lessons/001.md",
+      "sourceIds": [
+        "source-treasury-bonds-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-treasury-bonds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-treasury-bonds-002",
+      "title": "Monetary policy",
+      "markdown": "courses/treasury-bonds/lessons/002.md",
+      "sourceIds": [
+        "source-treasury-bonds-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-treasury-bonds-003",
+      "title": "Sovereign debt",
+      "markdown": "courses/treasury-bonds/lessons/003.md",
+      "sourceIds": [
+        "source-treasury-bonds-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sovereign-debt",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-treasury-bonds-004",
+      "title": "Banking crises",
+      "markdown": "courses/treasury-bonds/lessons/004.md",
+      "sourceIds": [
+        "source-treasury-bonds-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-reserve-currencies",
+    "course-swift-settlement",
+    "course-petrodollar"
+  ],
+  "assets": [],
+  "sources": "courses/treasury-bonds/sources.json",
+  "quizzes": "courses/treasury-bonds/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

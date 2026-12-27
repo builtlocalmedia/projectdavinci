@@ -1,0 +1,95 @@
+{
+  "id": "course-cuba",
+  "title": "Cuba",
+  "description": "Cuba sits near major Gulf shipping approaches but imports much of its fuel. Proximity alone confers little control over passing vessels.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-cuba"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic14",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-cuba-001",
+      "title": "Cuba",
+      "markdown": "courses/cuba/lessons/001.md",
+      "sourceIds": [
+        "source-cuba-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cuba",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cuba-002",
+      "title": "Oil markets",
+      "markdown": "courses/cuba/lessons/002.md",
+      "sourceIds": [
+        "source-cuba-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cuba-003",
+      "title": "Black start",
+      "markdown": "courses/cuba/lessons/003.md",
+      "sourceIds": [
+        "source-cuba-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-start",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cuba-004",
+      "title": "Economic sanctions",
+      "markdown": "courses/cuba/lessons/004.md",
+      "sourceIds": [
+        "source-cuba-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-sanctions",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-economic-sanctions",
+    "course-oil-refining",
+    "course-black-start"
+  ],
+  "assets": [],
+  "sources": "courses/cuba/sources.json",
+  "quizzes": "courses/cuba/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

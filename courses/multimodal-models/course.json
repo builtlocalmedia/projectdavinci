@@ -1,0 +1,95 @@
+{
+  "id": "course-multimodal-models",
+  "title": "Multimodal models",
+  "description": "Multimodal models align representations across text, images or audio.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-multimodal-models"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic114",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-multimodal-models-001",
+      "title": "Multimodal models",
+      "markdown": "courses/multimodal-models/lessons/001.md",
+      "sourceIds": [
+        "source-multimodal-models-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-multimodal-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-multimodal-models-002",
+      "title": "Embeddings",
+      "markdown": "courses/multimodal-models/lessons/002.md",
+      "sourceIds": [
+        "source-multimodal-models-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-embeddings",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-multimodal-models-003",
+      "title": "Large language models",
+      "markdown": "courses/multimodal-models/lessons/003.md",
+      "sourceIds": [
+        "source-multimodal-models-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-large-language-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-multimodal-models-004",
+      "title": "Robotics and physical AI",
+      "markdown": "courses/multimodal-models/lessons/004.md",
+      "sourceIds": [
+        "source-multimodal-models-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-physical-ai",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-agents",
+    "course-world-models",
+    "course-robotics-and-physical-ai"
+  ],
+  "assets": [],
+  "sources": "courses/multimodal-models/sources.json",
+  "quizzes": "courses/multimodal-models/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

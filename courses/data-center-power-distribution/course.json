@@ -1,0 +1,95 @@
+{
+  "id": "course-data-center-power-distribution",
+  "title": "Data center power distribution",
+  "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-data-center-power-distribution"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 120,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic91",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-data-center-power-distribution-001",
+      "title": "Data center power distribution",
+      "markdown": "courses/data-center-power-distribution/lessons/001.md",
+      "sourceIds": [
+        "source-data-center-power-distribution-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-data-center-power-distribution",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-data-center-power-distribution-002",
+      "title": "AI electricity demand",
+      "markdown": "courses/data-center-power-distribution/lessons/002.md",
+      "sourceIds": [
+        "source-data-center-power-distribution-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-electricity-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-data-center-power-distribution-003",
+      "title": "Liquid cooling",
+      "markdown": "courses/data-center-power-distribution/lessons/003.md",
+      "sourceIds": [
+        "source-data-center-power-distribution-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquid-cooling",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-data-center-power-distribution-004",
+      "title": "Microgrids",
+      "markdown": "courses/data-center-power-distribution/lessons/004.md",
+      "sourceIds": [
+        "source-data-center-power-distribution-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-microgrids",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-electricity-demand",
+    "course-small-modular-reactors",
+    "course-microgrids"
+  ],
+  "assets": [],
+  "sources": "courses/data-center-power-distribution/sources.json",
+  "quizzes": "courses/data-center-power-distribution/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

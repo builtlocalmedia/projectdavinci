@@ -1,0 +1,95 @@
+{
+  "id": "course-game-theory",
+  "title": "Game theory",
+  "description": "A player’s best choice depends on others’ choices. A Nash equilibrium leaves no unilateral improvement.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-game-theory"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 114,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic323",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-game-theory-001",
+      "title": "Game theory",
+      "markdown": "courses/game-theory/lessons/001.md",
+      "sourceIds": [
+        "source-game-theory-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-game-theory",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-game-theory-002",
+      "title": "Security dilemma",
+      "markdown": "courses/game-theory/lessons/002.md",
+      "sourceIds": [
+        "source-game-theory-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-security-dilemma",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-game-theory-003",
+      "title": "Tragedy of the commons",
+      "markdown": "courses/game-theory/lessons/003.md",
+      "sourceIds": [
+        "source-game-theory-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tragedy-of-the-commons",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-game-theory-004",
+      "title": "OPEC plus",
+      "markdown": "courses/game-theory/lessons/004.md",
+      "sourceIds": [
+        "source-game-theory-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-opec-plus",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-complex-systems",
+    "course-butterfly-effect",
+    "course-network-effects"
+  ],
+  "assets": [],
+  "sources": "courses/game-theory/sources.json",
+  "quizzes": "courses/game-theory/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

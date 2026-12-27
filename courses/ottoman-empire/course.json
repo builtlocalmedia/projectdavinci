@@ -1,0 +1,95 @@
+{
+  "id": "course-ottoman-empire",
+  "title": "Ottoman Empire",
+  "description": "Ottoman rulers governed varied provinces through changing military and fiscal arrangements.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-ottoman-empire"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic226",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ottoman-empire-001",
+      "title": "Ottoman Empire",
+      "markdown": "courses/ottoman-empire/lessons/001.md",
+      "sourceIds": [
+        "source-ottoman-empire-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ottoman-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ottoman-empire-002",
+      "title": "Byzantine Empire",
+      "markdown": "courses/ottoman-empire/lessons/002.md",
+      "sourceIds": [
+        "source-ottoman-empire-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-byzantine-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ottoman-empire-003",
+      "title": "Age of exploration",
+      "markdown": "courses/ottoman-empire/lessons/003.md",
+      "sourceIds": [
+        "source-ottoman-empire-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-age-of-exploration",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ottoman-empire-004",
+      "title": "Turkish Straits",
+      "markdown": "courses/ottoman-empire/lessons/004.md",
+      "sourceIds": [
+        "source-ottoman-empire-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-turkish-straits",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-renaissance-short",
+    "course-age-of-exploration",
+    "course-enlightenment"
+  ],
+  "assets": [],
+  "sources": "courses/ottoman-empire/sources.json",
+  "quizzes": "courses/ottoman-empire/quizzes.json",
+  "guideId": "discipline-world-history"
+}

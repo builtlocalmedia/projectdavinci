@@ -1,0 +1,95 @@
+{
+  "id": "course-oil-extraction",
+  "title": "Oil extraction",
+  "description": "Reservoir pressure and rock permeability govern flow. Production typically declines over time.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-oil-extraction"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 102,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic44",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-oil-extraction-001",
+      "title": "Oil extraction",
+      "markdown": "courses/oil-extraction/lessons/001.md",
+      "sourceIds": [
+        "source-oil-extraction-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-extraction",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-extraction-002",
+      "title": "US shale",
+      "markdown": "courses/oil-extraction/lessons/002.md",
+      "sourceIds": [
+        "source-oil-extraction-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-shale",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-extraction-003",
+      "title": "OPEC plus",
+      "markdown": "courses/oil-extraction/lessons/003.md",
+      "sourceIds": [
+        "source-oil-extraction-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-opec-plus",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-extraction-004",
+      "title": "Resource curse",
+      "markdown": "courses/oil-extraction/lessons/004.md",
+      "sourceIds": [
+        "source-oil-extraction-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-resource-curse",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-oil-refining",
+    "course-brent-and-wti",
+    "course-opec-plus"
+  ],
+  "assets": [],
+  "sources": "courses/oil-extraction/sources.json",
+  "quizzes": "courses/oil-extraction/quizzes.json",
+  "guideId": "discipline-energy"
+}

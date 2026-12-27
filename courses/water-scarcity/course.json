@@ -1,0 +1,95 @@
+{
+  "id": "course-water-scarcity",
+  "title": "Water scarcity",
+  "description": "Availability varies by location, season, quality and access.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-water-scarcity"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 94,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic283",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-water-scarcity-001",
+      "title": "Water scarcity",
+      "markdown": "courses/water-scarcity/lessons/001.md",
+      "sourceIds": [
+        "source-water-scarcity-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-water-scarcity",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-water-scarcity-002",
+      "title": "Aquifer depletion",
+      "markdown": "courses/water-scarcity/lessons/002.md",
+      "sourceIds": [
+        "source-water-scarcity-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aquifer-depletion",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-water-scarcity-003",
+      "title": "Desalination",
+      "markdown": "courses/water-scarcity/lessons/003.md",
+      "sourceIds": [
+        "source-water-scarcity-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-desalination",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-water-scarcity-004",
+      "title": "Freshwater geopolitics",
+      "markdown": "courses/water-scarcity/lessons/004.md",
+      "sourceIds": [
+        "source-water-scarcity-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-freshwater-geopolitics",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-panama-canal",
+    "course-container-ship-economics",
+    "course-us-freight-rail"
+  ],
+  "assets": [],
+  "sources": "courses/water-scarcity/sources.json",
+  "quizzes": "courses/water-scarcity/quizzes.json",
+  "guideId": "discipline-food-water"
+}

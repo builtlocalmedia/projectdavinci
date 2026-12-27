@@ -1,0 +1,95 @@
+{
+  "id": "course-napoleonic-wars",
+  "title": "Napoleonic Wars",
+  "description": "Mass mobilization and repeated coalitions transformed European warfare.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-napoleonic-wars"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic233",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-napoleonic-wars-001",
+      "title": "Napoleonic Wars",
+      "markdown": "courses/napoleonic-wars/lessons/001.md",
+      "sourceIds": [
+        "source-napoleonic-wars-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-napoleonic-wars",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-napoleonic-wars-002",
+      "title": "American Revolution",
+      "markdown": "courses/napoleonic-wars/lessons/002.md",
+      "sourceIds": [
+        "source-napoleonic-wars-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-american-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-napoleonic-wars-003",
+      "title": "Military logistics",
+      "markdown": "courses/napoleonic-wars/lessons/003.md",
+      "sourceIds": [
+        "source-napoleonic-wars-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-logistics",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-napoleonic-wars-004",
+      "title": "Russia",
+      "markdown": "courses/napoleonic-wars/lessons/004.md",
+      "sourceIds": [
+        "source-napoleonic-wars-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-russia",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-world-war-i",
+    "course-world-war-ii",
+    "course-cold-war"
+  ],
+  "assets": [],
+  "sources": "courses/napoleonic-wars/sources.json",
+  "quizzes": "courses/napoleonic-wars/quizzes.json",
+  "guideId": "discipline-world-history"
+}

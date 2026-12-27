@@ -1,0 +1,95 @@
+{
+  "id": "course-leo-constellations",
+  "title": "LEO constellations",
+  "description": "Lower satellites shorten propagation delay but move rapidly relative to users.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-leo-constellations"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic205",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-leo-constellations-001",
+      "title": "LEO constellations",
+      "markdown": "courses/leo-constellations/lessons/001.md",
+      "sourceIds": [
+        "source-leo-constellations-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-leo-constellations",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-leo-constellations-002",
+      "title": "Satellite communications",
+      "markdown": "courses/leo-constellations/lessons/002.md",
+      "sourceIds": [
+        "source-leo-constellations-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellite-communications",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-leo-constellations-003",
+      "title": "Satellites in orbit",
+      "markdown": "courses/leo-constellations/lessons/003.md",
+      "sourceIds": [
+        "source-leo-constellations-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellites-in-orbit",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-leo-constellations-004",
+      "title": "Space debris",
+      "markdown": "courses/leo-constellations/lessons/004.md",
+      "sourceIds": [
+        "source-leo-constellations-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-debris",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-gps-alternatives",
+    "course-atomic-clocks",
+    "course-spectrum-allocation"
+  ],
+  "assets": [],
+  "sources": "courses/leo-constellations/sources.json",
+  "quizzes": "courses/leo-constellations/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

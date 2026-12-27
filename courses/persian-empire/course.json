@@ -1,0 +1,95 @@
+{
+  "id": "course-persian-empire",
+  "title": "Persian Empire",
+  "description": "Achaemenid rulers governed through regional officials, tribute and communications across diverse communities.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-persian-empire"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic219",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-persian-empire-001",
+      "title": "Persian Empire",
+      "markdown": "courses/persian-empire/lessons/001.md",
+      "sourceIds": [
+        "source-persian-empire-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-persian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-persian-empire-002",
+      "title": "Assyrian Empire",
+      "markdown": "courses/persian-empire/lessons/002.md",
+      "sourceIds": [
+        "source-persian-empire-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-assyrian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-persian-empire-003",
+      "title": "Alexander the Great",
+      "markdown": "courses/persian-empire/lessons/003.md",
+      "sourceIds": [
+        "source-persian-empire-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-alexander-the-great",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-persian-empire-004",
+      "title": "Geography of power",
+      "markdown": "courses/persian-empire/lessons/004.md",
+      "sourceIds": [
+        "source-persian-empire-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-power-short",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ancient-greece",
+    "course-alexander-the-great",
+    "course-roman-republic-and-empire"
+  ],
+  "assets": [],
+  "sources": "courses/persian-empire/sources.json",
+  "quizzes": "courses/persian-empire/quizzes.json",
+  "guideId": "discipline-world-history"
+}

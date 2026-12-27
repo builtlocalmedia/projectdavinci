@@ -1,0 +1,95 @@
+{
+  "id": "course-natural-gas-and-food-security",
+  "title": "Natural gas and food security",
+  "description": "Natural gas commonly provides both energy and hydrogen feedstock for ammonia production.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-natural-gas-and-food-security"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 128,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic279",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-natural-gas-and-food-security-001",
+      "title": "Natural gas and food security",
+      "markdown": "courses/natural-gas-and-food-security/lessons/001.md",
+      "sourceIds": [
+        "source-natural-gas-and-food-security-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-and-food-security",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-natural-gas-and-food-security-002",
+      "title": "Natural gas production",
+      "markdown": "courses/natural-gas-and-food-security/lessons/002.md",
+      "sourceIds": [
+        "source-natural-gas-and-food-security-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-production",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-natural-gas-and-food-security-003",
+      "title": "Haber Bosch process",
+      "markdown": "courses/natural-gas-and-food-security/lessons/003.md",
+      "sourceIds": [
+        "source-natural-gas-and-food-security-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-haber-bosch-process",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-natural-gas-and-food-security-004",
+      "title": "Inflation and deflation",
+      "markdown": "courses/natural-gas-and-food-security/lessons/004.md",
+      "sourceIds": [
+        "source-natural-gas-and-food-security-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inflation-and-deflation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-natural-gas-production",
+    "course-haber-bosch-process",
+    "course-fertilizer-production"
+  ],
+  "assets": [],
+  "sources": "courses/natural-gas-and-food-security/sources.json",
+  "quizzes": "courses/natural-gas-and-food-security/quizzes.json",
+  "guideId": "discipline-food-water"
+}

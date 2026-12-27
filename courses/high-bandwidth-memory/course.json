@@ -1,0 +1,95 @@
+{
+  "id": "course-high-bandwidth-memory",
+  "title": "High bandwidth memory",
+  "description": "HBM stacks memory dies and uses wide interfaces close to the processor.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-high-bandwidth-memory"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic120",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-high-bandwidth-memory-001",
+      "title": "High bandwidth memory",
+      "markdown": "courses/high-bandwidth-memory/lessons/001.md",
+      "sourceIds": [
+        "source-high-bandwidth-memory-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-bandwidth-memory",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-high-bandwidth-memory-002",
+      "title": "HBM manufacturing",
+      "markdown": "courses/high-bandwidth-memory/lessons/002.md",
+      "sourceIds": [
+        "source-high-bandwidth-memory-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hbm-manufacturing",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-high-bandwidth-memory-003",
+      "title": "GPU architecture",
+      "markdown": "courses/high-bandwidth-memory/lessons/003.md",
+      "sourceIds": [
+        "source-high-bandwidth-memory-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gpu-architecture",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-high-bandwidth-memory-004",
+      "title": "Inference optimization",
+      "markdown": "courses/high-bandwidth-memory/lessons/004.md",
+      "sourceIds": [
+        "source-high-bandwidth-memory-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-optimization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-taiwan",
+    "course-asml-euv",
+    "course-hbm-manufacturing"
+  ],
+  "assets": [],
+  "sources": "courses/high-bandwidth-memory/sources.json",
+  "quizzes": "courses/high-bandwidth-memory/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-lunar-economics",
+  "title": "Lunar economics",
+  "description": "Local water could support crews or propellant production if extraction proves practical.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-lunar-economics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic267",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-lunar-economics-001",
+      "title": "Lunar economics",
+      "markdown": "courses/lunar-economics/lessons/001.md",
+      "sourceIds": [
+        "source-lunar-economics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lunar-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lunar-economics-002",
+      "title": "Launch economics",
+      "markdown": "courses/lunar-economics/lessons/002.md",
+      "sourceIds": [
+        "source-lunar-economics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-launch-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lunar-economics-003",
+      "title": "Asteroid mining",
+      "markdown": "courses/lunar-economics/lessons/003.md",
+      "sourceIds": [
+        "source-lunar-economics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-asteroid-mining",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lunar-economics-004",
+      "title": "Mars colonization",
+      "markdown": "courses/lunar-economics/lessons/004.md",
+      "sourceIds": [
+        "source-lunar-economics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mars-colonization",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-asteroid-mining",
+    "course-space-debris",
+    "course-planetary-defense"
+  ],
+  "assets": [],
+  "sources": "courses/lunar-economics/sources.json",
+  "quizzes": "courses/lunar-economics/quizzes.json",
+  "guideId": "discipline-space"
+}

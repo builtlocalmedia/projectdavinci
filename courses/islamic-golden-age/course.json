@@ -1,0 +1,95 @@
+{
+  "id": "course-islamic-golden-age",
+  "title": "Islamic Golden Age",
+  "description": "Translation, patronage and scholarly exchange connected Greek, Persian, Indian and Arabic traditions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-islamic-golden-age"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic224",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-islamic-golden-age-001",
+      "title": "Islamic Golden Age",
+      "markdown": "courses/islamic-golden-age/lessons/001.md",
+      "sourceIds": [
+        "source-islamic-golden-age-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-islamic-golden-age",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-islamic-golden-age-002",
+      "title": "Islam origins",
+      "markdown": "courses/islamic-golden-age/lessons/002.md",
+      "sourceIds": [
+        "source-islamic-golden-age-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-islam-origins",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-islamic-golden-age-003",
+      "title": "Byzantine Empire",
+      "markdown": "courses/islamic-golden-age/lessons/003.md",
+      "sourceIds": [
+        "source-islamic-golden-age-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-byzantine-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-islamic-golden-age-004",
+      "title": "Renaissance",
+      "markdown": "courses/islamic-golden-age/lessons/004.md",
+      "sourceIds": [
+        "source-islamic-golden-age-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-renaissance-short",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-mongol-empire",
+    "course-ottoman-empire",
+    "course-renaissance-short"
+  ],
+  "assets": [],
+  "sources": "courses/islamic-golden-age/sources.json",
+  "quizzes": "courses/islamic-golden-age/quizzes.json",
+  "guideId": "discipline-world-history"
+}

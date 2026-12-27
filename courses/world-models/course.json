@@ -1,0 +1,95 @@
+{
+  "id": "course-world-models",
+  "title": "World models",
+  "description": "A world model predicts how a state changes after an action.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-world-models"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 119,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic116",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-world-models-001",
+      "title": "World models",
+      "markdown": "courses/world-models/lessons/001.md",
+      "sourceIds": [
+        "source-world-models-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-models-002",
+      "title": "Reinforcement learning",
+      "markdown": "courses/world-models/lessons/002.md",
+      "sourceIds": [
+        "source-world-models-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reinforcement-learning",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-models-003",
+      "title": "Robotics and physical AI",
+      "markdown": "courses/world-models/lessons/003.md",
+      "sourceIds": [
+        "source-world-models-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-physical-ai",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-models-004",
+      "title": "Butterfly effect",
+      "markdown": "courses/world-models/lessons/004.md",
+      "sourceIds": [
+        "source-world-models-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-butterfly-effect",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-physical-ai",
+    "course-gpu-architecture",
+    "course-tensor-cores"
+  ],
+  "assets": [],
+  "sources": "courses/world-models/sources.json",
+  "quizzes": "courses/world-models/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

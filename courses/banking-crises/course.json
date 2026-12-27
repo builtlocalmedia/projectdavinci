@@ -1,0 +1,95 @@
+{
+  "id": "course-banking-crises",
+  "title": "Banking crises",
+  "description": "Banks fund longer-lived assets with liabilities that can leave quickly.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-banking-crises"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 118,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic178",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-banking-crises-001",
+      "title": "Banking crises",
+      "markdown": "courses/banking-crises/lessons/001.md",
+      "sourceIds": [
+        "source-banking-crises-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-banking-crises-002",
+      "title": "Bank money creation",
+      "markdown": "courses/banking-crises/lessons/002.md",
+      "sourceIds": [
+        "source-banking-crises-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bank-money-creation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-banking-crises-003",
+      "title": "Central banking",
+      "markdown": "courses/banking-crises/lessons/003.md",
+      "sourceIds": [
+        "source-banking-crises-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-central-banking",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-banking-crises-004",
+      "title": "Treasury bonds",
+      "markdown": "courses/banking-crises/lessons/004.md",
+      "sourceIds": [
+        "source-banking-crises-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-treasury-bonds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-sovereign-debt",
+    "course-treasury-bonds",
+    "course-central-banking"
+  ],
+  "assets": [],
+  "sources": "courses/banking-crises/sources.json",
+  "quizzes": "courses/banking-crises/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-american-revolution",
+  "title": "American Revolution",
+  "description": "Postwar imperial taxation intensified disputes about representation and sovereignty.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-american-revolution"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic232",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-american-revolution-001",
+      "title": "American Revolution",
+      "markdown": "courses/american-revolution/lessons/001.md",
+      "sourceIds": [
+        "source-american-revolution-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-american-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-american-revolution-002",
+      "title": "Enlightenment",
+      "markdown": "courses/american-revolution/lessons/002.md",
+      "sourceIds": [
+        "source-american-revolution-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-enlightenment",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-american-revolution-003",
+      "title": "British Empire",
+      "markdown": "courses/american-revolution/lessons/003.md",
+      "sourceIds": [
+        "source-american-revolution-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-british-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-american-revolution-004",
+      "title": "Democracy and republicanism",
+      "markdown": "courses/american-revolution/lessons/004.md",
+      "sourceIds": [
+        "source-american-revolution-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-democracy-and-republicanism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-napoleonic-wars",
+    "course-world-war-i",
+    "course-world-war-ii"
+  ],
+  "assets": [],
+  "sources": "courses/american-revolution/sources.json",
+  "quizzes": "courses/american-revolution/quizzes.json",
+  "guideId": "discipline-world-history"
+}

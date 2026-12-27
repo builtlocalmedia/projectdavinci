@@ -1,0 +1,95 @@
+{
+  "id": "course-chip-fabrication",
+  "title": "Chip fabrication",
+  "description": "Fabrication repeats deposition, patterning, etching and measurement.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-chip-fabrication"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic146",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-chip-fabrication-001",
+      "title": "Chip fabrication",
+      "markdown": "courses/chip-fabrication/lessons/001.md",
+      "sourceIds": [
+        "source-chip-fabrication-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-fabrication",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chip-fabrication-002",
+      "title": "Silicon wafers",
+      "markdown": "courses/chip-fabrication/lessons/002.md",
+      "sourceIds": [
+        "source-chip-fabrication-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-silicon-wafers",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chip-fabrication-003",
+      "title": "Photolithography",
+      "markdown": "courses/chip-fabrication/lessons/003.md",
+      "sourceIds": [
+        "source-chip-fabrication-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-photolithography",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chip-fabrication-004",
+      "title": "Manufacturing yield",
+      "markdown": "courses/chip-fabrication/lessons/004.md",
+      "sourceIds": [
+        "source-chip-fabrication-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-process-nodes",
+    "course-manufacturing-yield",
+    "course-advanced-packaging"
+  ],
+  "assets": [],
+  "sources": "courses/chip-fabrication/sources.json",
+  "quizzes": "courses/chip-fabrication/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

@@ -1,0 +1,454 @@
+{
+  "note": "Cross-disciplinary reading lists. Hypothetical scenarios explore possibilities, not predictions.",
+  "paths": [
+    {
+      "id": "path-hormuz-closes-for-30-days",
+      "title": "Hormuz closes for 30 days",
+      "description": "Track a physical interruption through shipping, fuel prices and monetary policy.",
+      "steps": [
+        {
+          "courseId": "course-strait-of-hormuz"
+        },
+        {
+          "courseId": "course-strategic-petroleum-reserves"
+        },
+        {
+          "courseId": "course-liquefied-natural-gas"
+        },
+        {
+          "courseId": "course-marine-insurance-and-freight"
+        },
+        {
+          "courseId": "course-inflation-and-deflation"
+        },
+        {
+          "courseId": "course-monetary-policy"
+        }
+      ]
+    },
+    {
+      "id": "path-from-natural-gas-to-the-grocery-bill",
+      "title": "From natural gas to the grocery bill",
+      "description": "Explore the timing between a fuel shock and a harvest.",
+      "steps": [
+        {
+          "courseId": "course-natural-gas-production"
+        },
+        {
+          "courseId": "course-haber-bosch-process"
+        },
+        {
+          "courseId": "course-natural-gas-and-food-security"
+        },
+        {
+          "courseId": "course-fertilizer-production"
+        },
+        {
+          "courseId": "course-grain-and-soybean-markets"
+        },
+        {
+          "courseId": "course-inflation-and-deflation"
+        }
+      ]
+    },
+    {
+      "id": "path-taiwan-and-the-chip-supply-chain",
+      "title": "Taiwan and the chip supply chain",
+      "description": "Separate access to a factory from access to its output.",
+      "steps": [
+        {
+          "courseId": "course-taiwan"
+        },
+        {
+          "courseId": "course-asml-euv"
+        },
+        {
+          "courseId": "course-hbm-manufacturing"
+        },
+        {
+          "courseId": "course-high-bandwidth-memory"
+        },
+        {
+          "courseId": "course-gpu-architecture"
+        },
+        {
+          "courseId": "course-frontier-model-training-costs"
+        }
+      ]
+    },
+    {
+      "id": "path-why-a-gpu-cluster-slows-down",
+      "title": "Why a GPU cluster slows down",
+      "description": "Follow the critical path from the model to the fabric.",
+      "steps": [
+        {
+          "courseId": "course-transformers"
+        },
+        {
+          "courseId": "course-mixture-of-experts"
+        },
+        {
+          "courseId": "course-distributed-model-training"
+        },
+        {
+          "courseId": "course-collective-communications"
+        },
+        {
+          "courseId": "course-gpu-interconnects"
+        },
+        {
+          "courseId": "course-ai-networking"
+        },
+        {
+          "courseId": "course-scale-up-and-scale-out"
+        }
+      ]
+    },
+    {
+      "id": "path-what-if-ai-demand-outgrows-the-grid",
+      "title": "What if AI demand outgrows the grid?",
+      "description": "Find the limits on compute and the possible effects of efficiency.",
+      "steps": [
+        {
+          "courseId": "course-ai-data-centers"
+        },
+        {
+          "courseId": "course-ai-electricity-demand"
+        },
+        {
+          "courseId": "course-transformer-shortages"
+        },
+        {
+          "courseId": "course-baseload-and-peak-demand"
+        },
+        {
+          "courseId": "course-power-markets"
+        },
+        {
+          "courseId": "course-jevons-paradox"
+        }
+      ]
+    },
+    {
+      "id": "path-cuba-and-a-changing-us-relationship",
+      "title": "Cuba and a changing US relationship",
+      "description": "Trace energy and investment constraints under a hypothetical opening.",
+      "steps": [
+        {
+          "courseId": "course-cuba"
+        },
+        {
+          "courseId": "course-economic-sanctions"
+        },
+        {
+          "courseId": "course-oil-refining"
+        },
+        {
+          "courseId": "course-black-start"
+        },
+        {
+          "courseId": "course-ports"
+        },
+        {
+          "courseId": "course-migration"
+        }
+      ]
+    },
+    {
+      "id": "path-russia-and-european-gas",
+      "title": "Russia and European gas",
+      "description": "Compare the timing of commodity, infrastructure and political responses.",
+      "steps": [
+        {
+          "courseId": "course-russia"
+        },
+        {
+          "courseId": "course-gas-pipelines"
+        },
+        {
+          "courseId": "course-european-energy-security"
+        },
+        {
+          "courseId": "course-liquefied-natural-gas"
+        },
+        {
+          "courseId": "course-europe"
+        },
+        {
+          "courseId": "course-security-dilemma"
+        }
+      ]
+    },
+    {
+      "id": "path-mexico-and-north-american-production",
+      "title": "Mexico and North American production",
+      "description": "Examine the economics of moving a factory closer.",
+      "steps": [
+        {
+          "courseId": "course-mexico"
+        },
+        {
+          "courseId": "course-nearshoring-and-reshoring"
+        },
+        {
+          "courseId": "course-us-freight-rail"
+        },
+        {
+          "courseId": "course-just-in-time-manufacturing"
+        },
+        {
+          "courseId": "course-tariffs"
+        },
+        {
+          "courseId": "course-comparative-advantage"
+        }
+      ]
+    },
+    {
+      "id": "path-the-renaissance-and-ai",
+      "title": "The Renaissance and AI",
+      "description": "Connect patronage, reproducibility and control over ideas.",
+      "steps": [
+        {
+          "courseId": "course-renaissance",
+          "lessonId": "lesson-renaissance-001"
+        },
+        {
+          "courseId": "course-renaissance-short"
+        },
+        {
+          "courseId": "course-enlightenment"
+        },
+        {
+          "courseId": "course-creative-destruction"
+        },
+        {
+          "courseId": "course-open-weights-vs-proprietary-ai"
+        },
+        {
+          "courseId": "course-ai-ethics"
+        }
+      ]
+    },
+    {
+      "id": "path-thinking-beyond-the-headline",
+      "title": "Thinking beyond the headline",
+      "description": "Distinguish surprises, forecasts and second-order effects.",
+      "steps": [
+        {
+          "courseId": "course-black-swans"
+        },
+        {
+          "courseId": "course-second-order-thinking"
+        },
+        {
+          "courseId": "course-bayesian-reasoning"
+        },
+        {
+          "courseId": "course-butterfly-effect"
+        },
+        {
+          "courseId": "course-complex-systems"
+        }
+      ]
+    },
+    {
+      "id": "path-a-fading-reserve-currency",
+      "title": "A fading reserve currency?",
+      "description": "Distinguish settlement from reserves and asset markets.",
+      "steps": [
+        {
+          "courseId": "course-reserve-currencies"
+        },
+        {
+          "courseId": "course-swift-settlement"
+        },
+        {
+          "courseId": "course-petrodollar"
+        },
+        {
+          "courseId": "course-de-dollarization"
+        },
+        {
+          "courseId": "course-treasury-bonds"
+        }
+      ]
+    },
+    {
+      "id": "path-if-rare-earth-exports-fall",
+      "title": "If rare earth exports fall",
+      "description": "Follow suppliers through substitution and industrial demand.",
+      "steps": [
+        {
+          "courseId": "course-rare-earths"
+        },
+        {
+          "courseId": "course-chip-export-controls"
+        },
+        {
+          "courseId": "course-supply-chain-resilience"
+        },
+        {
+          "courseId": "course-robotics-and-automation"
+        },
+        {
+          "courseId": "course-path-dependence"
+        }
+      ]
+    },
+    {
+      "id": "path-a-sovereign-debt-crisis",
+      "title": "A sovereign debt crisis",
+      "description": "Trace refinancing, banking losses and the response.",
+      "steps": [
+        {
+          "courseId": "course-sovereign-debt"
+        },
+        {
+          "courseId": "course-treasury-bonds"
+        },
+        {
+          "courseId": "course-banking-crises"
+        },
+        {
+          "courseId": "course-central-banking"
+        },
+        {
+          "courseId": "course-foreign-exchange"
+        }
+      ]
+    },
+    {
+      "id": "path-drought-at-the-panama-canal",
+      "title": "Drought at the Panama Canal",
+      "description": "Consider the competing uses of scarce freshwater.",
+      "steps": [
+        {
+          "courseId": "course-water-scarcity"
+        },
+        {
+          "courseId": "course-panama-canal"
+        },
+        {
+          "courseId": "course-container-ship-economics"
+        },
+        {
+          "courseId": "course-us-freight-rail"
+        },
+        {
+          "courseId": "course-shipping-lanes"
+        }
+      ]
+    },
+    {
+      "id": "path-oil-at-30-a-barrel",
+      "title": "Oil at $30 a barrel",
+      "description": "Compare prices, fiscal buffers and drilling incentives.",
+      "steps": [
+        {
+          "courseId": "course-oil-markets"
+        },
+        {
+          "courseId": "course-opec-plus"
+        },
+        {
+          "courseId": "course-us-shale"
+        },
+        {
+          "courseId": "course-sovereign-wealth-funds"
+        },
+        {
+          "courseId": "course-dutch-disease"
+        }
+      ]
+    },
+    {
+      "id": "path-if-fusion-becomes-commercial",
+      "title": "If fusion becomes commercial",
+      "description": "Consider what changes after energy leaves the generator.",
+      "steps": [
+        {
+          "courseId": "course-nuclear-fission-and-fusion"
+        },
+        {
+          "courseId": "course-generators"
+        },
+        {
+          "courseId": "course-high-voltage-transmission"
+        },
+        {
+          "courseId": "course-power-markets"
+        },
+        {
+          "courseId": "course-jevons-paradox"
+        }
+      ]
+    },
+    {
+      "id": "path-robotics-and-cheaper-manufacturing",
+      "title": "Robotics and cheaper manufacturing",
+      "description": "Follow the implications for factories and workers.",
+      "steps": [
+        {
+          "courseId": "course-robotics-and-physical-ai"
+        },
+        {
+          "courseId": "course-robotics-and-automation"
+        },
+        {
+          "courseId": "course-automation-and-labor-shortages"
+        },
+        {
+          "courseId": "course-nearshoring-and-reshoring"
+        },
+        {
+          "courseId": "course-productivity-and-growth"
+        }
+      ]
+    },
+    {
+      "id": "path-what-would-general-ai-change",
+      "title": "What would general AI change?",
+      "description": "Compare definitions, complementary skills and institutions.",
+      "steps": [
+        {
+          "courseId": "course-artificial-general-intelligence"
+        },
+        {
+          "courseId": "course-theories-of-intelligence"
+        },
+        {
+          "courseId": "course-ai-and-employment"
+        },
+        {
+          "courseId": "course-ai-alignment-and-existential-risk"
+        },
+        {
+          "courseId": "course-ai-ethics"
+        }
+      ]
+    },
+    {
+      "id": "path-russian-leadership-transition",
+      "title": "Russian leadership transition",
+      "description": "Separate enduring geographic pressures from political decisions.",
+      "steps": [
+        {
+          "courseId": "course-russia"
+        },
+        {
+          "courseId": "course-soviet-collapse"
+        },
+        {
+          "courseId": "course-authoritarianism"
+        },
+        {
+          "courseId": "course-military-alliances"
+        },
+        {
+          "courseId": "course-gas-pipelines"
+        }
+      ]
+    }
+  ]
+}

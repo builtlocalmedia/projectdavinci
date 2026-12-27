@@ -1,0 +1,95 @@
+{
+  "id": "course-silicon-wafers",
+  "title": "Silicon wafers",
+  "description": "Crystal growth, slicing and polishing prepare a flat substrate.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-silicon-wafers"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic143",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-silicon-wafers-001",
+      "title": "Silicon wafers",
+      "markdown": "courses/silicon-wafers/lessons/001.md",
+      "sourceIds": [
+        "source-silicon-wafers-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-silicon-wafers",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-silicon-wafers-002",
+      "title": "High purity quartz",
+      "markdown": "courses/silicon-wafers/lessons/002.md",
+      "sourceIds": [
+        "source-silicon-wafers-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-purity-quartz",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-silicon-wafers-003",
+      "title": "Chip fabrication",
+      "markdown": "courses/silicon-wafers/lessons/003.md",
+      "sourceIds": [
+        "source-silicon-wafers-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-fabrication",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-silicon-wafers-004",
+      "title": "Manufacturing yield",
+      "markdown": "courses/silicon-wafers/lessons/004.md",
+      "sourceIds": [
+        "source-silicon-wafers-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-photolithography",
+    "course-asml-euv",
+    "course-chip-fabrication"
+  ],
+  "assets": [],
+  "sources": "courses/silicon-wafers/sources.json",
+  "quizzes": "courses/silicon-wafers/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

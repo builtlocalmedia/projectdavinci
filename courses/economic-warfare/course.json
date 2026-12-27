@@ -1,0 +1,95 @@
+{
+  "id": "course-economic-warfare",
+  "title": "Economic warfare",
+  "description": "Economic pressure aims to change incentives by restricting access to markets or inputs.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-economic-warfare"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic193",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-economic-warfare-001",
+      "title": "Economic warfare",
+      "markdown": "courses/economic-warfare/lessons/001.md",
+      "sourceIds": [
+        "source-economic-warfare-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-warfare",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-economic-warfare-002",
+      "title": "Economic sanctions",
+      "markdown": "courses/economic-warfare/lessons/002.md",
+      "sourceIds": [
+        "source-economic-warfare-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-sanctions",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-economic-warfare-003",
+      "title": "SWIFT settlement",
+      "markdown": "courses/economic-warfare/lessons/003.md",
+      "sourceIds": [
+        "source-economic-warfare-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-swift-settlement",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-economic-warfare-004",
+      "title": "Chip export controls",
+      "markdown": "courses/economic-warfare/lessons/004.md",
+      "sourceIds": [
+        "source-economic-warfare-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-export-controls",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-hybrid-warfare",
+    "course-defense-industrial-base",
+    "course-drone-warfare-history"
+  ],
+  "assets": [],
+  "sources": "courses/economic-warfare/sources.json",
+  "quizzes": "courses/economic-warfare/quizzes.json",
+  "guideId": "discipline-strategy"
+}

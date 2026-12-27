@@ -1,0 +1,95 @@
+{
+  "id": "course-cloud-infrastructure",
+  "title": "Cloud infrastructure",
+  "description": "Cloud infrastructure pools compute, networking and storage behind service interfaces.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-cloud-infrastructure"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic211",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-cloud-infrastructure-001",
+      "title": "Cloud infrastructure",
+      "markdown": "courses/cloud-infrastructure/lessons/001.md",
+      "sourceIds": [
+        "source-cloud-infrastructure-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cloud-infrastructure",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cloud-infrastructure-002",
+      "title": "Distributed computing",
+      "markdown": "courses/cloud-infrastructure/lessons/002.md",
+      "sourceIds": [
+        "source-cloud-infrastructure-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-distributed-computing",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cloud-infrastructure-003",
+      "title": "Data sovereignty",
+      "markdown": "courses/cloud-infrastructure/lessons/003.md",
+      "sourceIds": [
+        "source-cloud-infrastructure-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-data-sovereignty",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cloud-infrastructure-004",
+      "title": "AI data centers",
+      "markdown": "courses/cloud-infrastructure/lessons/004.md",
+      "sourceIds": [
+        "source-cloud-infrastructure-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-data-centers",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-data-sovereignty",
+    "course-financial-network-infrastructure",
+    "course-submarine-cables"
+  ],
+  "assets": [],
+  "sources": "courses/cloud-infrastructure/sources.json",
+  "quizzes": "courses/cloud-infrastructure/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

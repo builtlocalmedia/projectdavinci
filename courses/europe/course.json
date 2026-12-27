@@ -1,0 +1,95 @@
+{
+  "id": "course-europe",
+  "title": "Europe",
+  "description": "Europe combines a large common market with national differences in energy systems.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-europe"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 114,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic18",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-europe-001",
+      "title": "Europe",
+      "markdown": "courses/europe/lessons/001.md",
+      "sourceIds": [
+        "source-europe-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-europe",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-europe-002",
+      "title": "European energy security",
+      "markdown": "courses/europe/lessons/002.md",
+      "sourceIds": [
+        "source-europe-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-european-energy-security",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-europe-003",
+      "title": "Power markets",
+      "markdown": "courses/europe/lessons/003.md",
+      "sourceIds": [
+        "source-europe-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-markets",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-europe-004",
+      "title": "NATO collective defense",
+      "markdown": "courses/europe/lessons/004.md",
+      "sourceIds": [
+        "source-europe-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nato-collective-defense",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-gas-pipelines",
+    "course-european-energy-security"
+  ],
+  "assets": [],
+  "sources": "courses/europe/sources.json",
+  "quizzes": "courses/europe/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

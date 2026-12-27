@@ -1,0 +1,95 @@
+{
+  "id": "course-radar",
+  "title": "Radar",
+  "description": "Radar estimates range from a reflected radio signal’s round-trip delay.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-radar"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 94,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic250",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-radar-001",
+      "title": "Radar",
+      "markdown": "courses/radar/lessons/001.md",
+      "sourceIds": [
+        "source-radar-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-radar",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-radar-002",
+      "title": "Electromagnetism",
+      "markdown": "courses/radar/lessons/002.md",
+      "sourceIds": [
+        "source-radar-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-electromagnetism",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-radar-003",
+      "title": "Sonar",
+      "markdown": "courses/radar/lessons/003.md",
+      "sourceIds": [
+        "source-radar-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sonar",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-radar-004",
+      "title": "Satellite communications",
+      "markdown": "courses/radar/lessons/004.md",
+      "sourceIds": [
+        "source-radar-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellite-communications",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-sonar",
+    "course-lasers",
+    "course-fiber-optics"
+  ],
+  "assets": [],
+  "sources": "courses/radar/sources.json",
+  "quizzes": "courses/radar/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

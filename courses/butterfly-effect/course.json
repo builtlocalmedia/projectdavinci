@@ -1,0 +1,95 @@
+{
+  "id": "course-butterfly-effect",
+  "title": "Butterfly effect",
+  "description": "Sensitive dependence means nearby initial states can diverge rapidly under deterministic rules.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-butterfly-effect"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic325",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-butterfly-effect-001",
+      "title": "Butterfly effect",
+      "markdown": "courses/butterfly-effect/lessons/001.md",
+      "sourceIds": [
+        "source-butterfly-effect-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-butterfly-effect",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-butterfly-effect-002",
+      "title": "Complex systems",
+      "markdown": "courses/butterfly-effect/lessons/002.md",
+      "sourceIds": [
+        "source-butterfly-effect-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-complex-systems",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-butterfly-effect-003",
+      "title": "World models",
+      "markdown": "courses/butterfly-effect/lessons/003.md",
+      "sourceIds": [
+        "source-butterfly-effect-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-butterfly-effect-004",
+      "title": "Black swans",
+      "markdown": "courses/butterfly-effect/lessons/004.md",
+      "sourceIds": [
+        "source-butterfly-effect-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-swans",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-black-swans",
+    "course-second-order-thinking",
+    "course-bayesian-reasoning"
+  ],
+  "assets": [],
+  "sources": "courses/butterfly-effect/sources.json",
+  "quizzes": "courses/butterfly-effect/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-taiwan",
+  "title": "Taiwan",
+  "description": "Taiwan combines advanced fabrication, specialized suppliers and imported energy.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-taiwan"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic23",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-taiwan-001",
+      "title": "Taiwan",
+      "markdown": "courses/taiwan/lessons/001.md",
+      "sourceIds": [
+        "source-taiwan-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-taiwan",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-taiwan-002",
+      "title": "TSMC Samsung Intel",
+      "markdown": "courses/taiwan/lessons/002.md",
+      "sourceIds": [
+        "source-taiwan-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tsmc-samsung-intel",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-taiwan-003",
+      "title": "Advanced packaging",
+      "markdown": "courses/taiwan/lessons/003.md",
+      "sourceIds": [
+        "source-taiwan-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-advanced-packaging",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-taiwan-004",
+      "title": "Strait of Malacca",
+      "markdown": "courses/taiwan/lessons/004.md",
+      "sourceIds": [
+        "source-taiwan-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-malacca",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-asml-euv",
+    "course-hbm-manufacturing",
+    "course-high-bandwidth-memory"
+  ],
+  "assets": [],
+  "sources": "courses/taiwan/sources.json",
+  "quizzes": "courses/taiwan/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

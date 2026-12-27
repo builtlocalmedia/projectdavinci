@@ -1,0 +1,95 @@
+{
+  "id": "course-inference-optimization",
+  "title": "Inference optimization",
+  "description": "Prompt processing handles many tokens together. Decoding generates successive tokens and reads cached state.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-inference-optimization"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic129",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-inference-optimization-001",
+      "title": "Inference optimization",
+      "markdown": "courses/inference-optimization/lessons/001.md",
+      "sourceIds": [
+        "source-inference-optimization-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-optimization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inference-optimization-002",
+      "title": "High bandwidth memory",
+      "markdown": "courses/inference-optimization/lessons/002.md",
+      "sourceIds": [
+        "source-inference-optimization-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-bandwidth-memory",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inference-optimization-003",
+      "title": "Context windows",
+      "markdown": "courses/inference-optimization/lessons/003.md",
+      "sourceIds": [
+        "source-inference-optimization-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-context-windows",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inference-optimization-004",
+      "title": "Inference economics",
+      "markdown": "courses/inference-optimization/lessons/004.md",
+      "sourceIds": [
+        "source-inference-optimization-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-economics",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-accelerators",
+    "course-frontier-model-training-costs",
+    "course-inference-economics"
+  ],
+  "assets": [],
+  "sources": "courses/inference-optimization/sources.json",
+  "quizzes": "courses/inference-optimization/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

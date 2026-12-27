@@ -1,0 +1,95 @@
+{
+  "id": "course-flags-of-convenience",
+  "title": "Flags of convenience",
+  "description": "A vessel’s flag identifies its registration state, which may differ from ownership and operation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-flags-of-convenience"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic42",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-flags-of-convenience-001",
+      "title": "Flags of convenience",
+      "markdown": "courses/flags-of-convenience/lessons/001.md",
+      "sourceIds": [
+        "source-flags-of-convenience-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-flags-of-convenience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-flags-of-convenience-002",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/flags-of-convenience/lessons/002.md",
+      "sourceIds": [
+        "source-flags-of-convenience-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-flags-of-convenience-003",
+      "title": "Sea power",
+      "markdown": "courses/flags-of-convenience/lessons/003.md",
+      "sourceIds": [
+        "source-flags-of-convenience-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sea-power",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-flags-of-convenience-004",
+      "title": "Economic sanctions",
+      "markdown": "courses/flags-of-convenience/lessons/004.md",
+      "sourceIds": [
+        "source-flags-of-convenience-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-sanctions",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-global-shipping",
+    "course-containerization",
+    "course-container-ship-economics"
+  ],
+  "assets": [],
+  "sources": "courses/flags-of-convenience/sources.json",
+  "quizzes": "courses/flags-of-convenience/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

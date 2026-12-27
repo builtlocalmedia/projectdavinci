@@ -1,0 +1,95 @@
+{
+  "id": "course-small-modular-reactors",
+  "title": "Small modular reactors",
+  "description": "Small modular designs seek repeatable factory production.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-small-modular-reactors"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic93",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-small-modular-reactors-001",
+      "title": "Small modular reactors",
+      "markdown": "courses/small-modular-reactors/lessons/001.md",
+      "sourceIds": [
+        "source-small-modular-reactors-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-small-modular-reactors",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-small-modular-reactors-002",
+      "title": "Nuclear fuel cycle",
+      "markdown": "courses/small-modular-reactors/lessons/002.md",
+      "sourceIds": [
+        "source-small-modular-reactors-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-fuel-cycle",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-small-modular-reactors-003",
+      "title": "Uranium",
+      "markdown": "courses/small-modular-reactors/lessons/003.md",
+      "sourceIds": [
+        "source-small-modular-reactors-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-uranium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-small-modular-reactors-004",
+      "title": "Economies of scale",
+      "markdown": "courses/small-modular-reactors/lessons/004.md",
+      "sourceIds": [
+        "source-small-modular-reactors-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economies-of-scale",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-microgrids",
+    "course-electricity-basics",
+    "course-generators"
+  ],
+  "assets": [],
+  "sources": "courses/small-modular-reactors/sources.json",
+  "quizzes": "courses/small-modular-reactors/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-nature-of-time",
+  "title": "Nature of time",
+  "description": "Proper time is what a clock measures along its path through spacetime.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-nature-of-time"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic246",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-nature-of-time-001",
+      "title": "Nature of time",
+      "markdown": "courses/nature-of-time/lessons/001.md",
+      "sourceIds": [
+        "source-nature-of-time-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nature-of-time",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nature-of-time-002",
+      "title": "General and special relativity",
+      "markdown": "courses/nature-of-time/lessons/002.md",
+      "sourceIds": [
+        "source-nature-of-time-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-general-and-special-relativity",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nature-of-time-003",
+      "title": "Atomic clocks",
+      "markdown": "courses/nature-of-time/lessons/003.md",
+      "sourceIds": [
+        "source-nature-of-time-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atomic-clocks",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nature-of-time-004",
+      "title": "Orbital mechanics",
+      "markdown": "courses/nature-of-time/lessons/004.md",
+      "sourceIds": [
+        "source-nature-of-time-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-mechanics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-rocket-propulsion",
+    "course-jet-engines",
+    "course-aerodynamics"
+  ],
+  "assets": [],
+  "sources": "courses/nature-of-time/sources.json",
+  "quizzes": "courses/nature-of-time/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

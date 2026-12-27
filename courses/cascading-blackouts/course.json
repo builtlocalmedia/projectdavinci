@@ -1,0 +1,95 @@
+{
+  "id": "course-cascading-blackouts",
+  "title": "Cascading blackouts",
+  "description": "When a line disconnects, power redistributes through remaining paths according to network physics.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-cascading-blackouts"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 114,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic88",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-cascading-blackouts-001",
+      "title": "Cascading blackouts",
+      "markdown": "courses/cascading-blackouts/lessons/001.md",
+      "sourceIds": [
+        "source-cascading-blackouts-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cascading-blackouts",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cascading-blackouts-002",
+      "title": "Frequency synchronization",
+      "markdown": "courses/cascading-blackouts/lessons/002.md",
+      "sourceIds": [
+        "source-cascading-blackouts-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frequency-synchronization",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cascading-blackouts-003",
+      "title": "Grid inertia",
+      "markdown": "courses/cascading-blackouts/lessons/003.md",
+      "sourceIds": [
+        "source-cascading-blackouts-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grid-inertia",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cascading-blackouts-004",
+      "title": "Black start",
+      "markdown": "courses/cascading-blackouts/lessons/004.md",
+      "sourceIds": [
+        "source-cascading-blackouts-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-start",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-black-start",
+    "course-transformer-shortages",
+    "course-data-center-power-distribution"
+  ],
+  "assets": [],
+  "sources": "courses/cascading-blackouts/sources.json",
+  "quizzes": "courses/cascading-blackouts/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

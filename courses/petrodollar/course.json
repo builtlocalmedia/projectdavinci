@@ -1,0 +1,95 @@
+{
+  "id": "course-petrodollar",
+  "title": "Petrodollar",
+  "description": "Dollar-priced oil generates dollar receipts. Exporters can spend them or invest across currencies.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-petrodollar"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic168",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-petrodollar-001",
+      "title": "Petrodollar",
+      "markdown": "courses/petrodollar/lessons/001.md",
+      "sourceIds": [
+        "source-petrodollar-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-petrodollar",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-petrodollar-002",
+      "title": "Oil markets",
+      "markdown": "courses/petrodollar/lessons/002.md",
+      "sourceIds": [
+        "source-petrodollar-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-petrodollar-003",
+      "title": "Reserve currencies",
+      "markdown": "courses/petrodollar/lessons/003.md",
+      "sourceIds": [
+        "source-petrodollar-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reserve-currencies",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-petrodollar-004",
+      "title": "Foreign exchange",
+      "markdown": "courses/petrodollar/lessons/004.md",
+      "sourceIds": [
+        "source-petrodollar-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-foreign-exchange",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-reserve-currencies",
+    "course-swift-settlement",
+    "course-de-dollarization"
+  ],
+  "assets": [],
+  "sources": "courses/petrodollar/sources.json",
+  "quizzes": "courses/petrodollar/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-geography-of-power-short",
+  "title": "Geography of power",
+  "description": "Distance becomes power when alternatives are costly. A port can charge more when inland producers lack another outlet.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-geography-of-power-short"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic10",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-geography-of-power-short-001",
+      "title": "Geography of power",
+      "markdown": "courses/geography-of-power-short/lessons/001.md",
+      "sourceIds": [
+        "source-geography-of-power-short-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-power-short",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-short-002",
+      "title": "Shipping lanes",
+      "markdown": "courses/geography-of-power-short/lessons/002.md",
+      "sourceIds": [
+        "source-geography-of-power-short-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-shipping-lanes",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-short-003",
+      "title": "Sea power",
+      "markdown": "courses/geography-of-power-short/lessons/003.md",
+      "sourceIds": [
+        "source-geography-of-power-short-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sea-power",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-short-004",
+      "title": "Path dependence",
+      "markdown": "courses/geography-of-power-short/lessons/004.md",
+      "sourceIds": [
+        "source-geography-of-power-short-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-path-dependence",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-united-states",
+    "course-china",
+    "course-russia"
+  ],
+  "assets": [],
+  "sources": "courses/geography-of-power-short/sources.json",
+  "quizzes": "courses/geography-of-power-short/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-pension-systems",
+  "title": "Pension systems",
+  "description": "Pay-as-you-go systems draw on current contributions. Funded systems build asset portfolios.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-pension-systems"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic302",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-pension-systems-001",
+      "title": "Pension systems",
+      "markdown": "courses/pension-systems/lessons/001.md",
+      "sourceIds": [
+        "source-pension-systems-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-pension-systems",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-pension-systems-002",
+      "title": "Population aging",
+      "markdown": "courses/pension-systems/lessons/002.md",
+      "sourceIds": [
+        "source-pension-systems-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-aging",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-pension-systems-003",
+      "title": "Labor force participation",
+      "markdown": "courses/pension-systems/lessons/003.md",
+      "sourceIds": [
+        "source-pension-systems-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-labor-force-participation",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-pension-systems-004",
+      "title": "Treasury bonds",
+      "markdown": "courses/pension-systems/lessons/004.md",
+      "sourceIds": [
+        "source-pension-systems-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-treasury-bonds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-automation-and-labor-shortages",
+    "course-demographics-and-military-power",
+    "course-population-growth-and-decline"
+  ],
+  "assets": [],
+  "sources": "courses/pension-systems/sources.json",
+  "quizzes": "courses/pension-systems/quizzes.json",
+  "guideId": "discipline-demographics"
+}

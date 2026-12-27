@@ -1,0 +1,95 @@
+{
+  "id": "course-extraterrestrial-intelligence",
+  "title": "Extraterrestrial intelligence",
+  "description": "Searches constrain signals within particular frequencies, distances and observing times.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-extraterrestrial-intelligence"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic273",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-extraterrestrial-intelligence-001",
+      "title": "Extraterrestrial intelligence",
+      "markdown": "courses/extraterrestrial-intelligence/lessons/001.md",
+      "sourceIds": [
+        "source-extraterrestrial-intelligence-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-extraterrestrial-intelligence",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-extraterrestrial-intelligence-002",
+      "title": "Radar",
+      "markdown": "courses/extraterrestrial-intelligence/lessons/002.md",
+      "sourceIds": [
+        "source-extraterrestrial-intelligence-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-radar",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-extraterrestrial-intelligence-003",
+      "title": "Epistemology",
+      "markdown": "courses/extraterrestrial-intelligence/lessons/003.md",
+      "sourceIds": [
+        "source-extraterrestrial-intelligence-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-epistemology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-extraterrestrial-intelligence-004",
+      "title": "Bayesian reasoning",
+      "markdown": "courses/extraterrestrial-intelligence/lessons/004.md",
+      "sourceIds": [
+        "source-extraterrestrial-intelligence-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bayesian-reasoning",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-orbital-mechanics",
+    "course-satellites-in-orbit",
+    "course-orbital-regimes"
+  ],
+  "assets": [],
+  "sources": "courses/extraterrestrial-intelligence/sources.json",
+  "quizzes": "courses/extraterrestrial-intelligence/quizzes.json",
+  "guideId": "discipline-space"
+}

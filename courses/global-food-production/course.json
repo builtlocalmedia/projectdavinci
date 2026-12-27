@@ -1,0 +1,95 @@
+{
+  "id": "course-global-food-production",
+  "title": "Global food production",
+  "description": "Food supply depends on harvested area, yield and losses through distribution.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-global-food-production"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 94,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic274",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-global-food-production-001",
+      "title": "Global food production",
+      "markdown": "courses/global-food-production/lessons/001.md",
+      "sourceIds": [
+        "source-global-food-production-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-global-food-production",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-global-food-production-002",
+      "title": "Agricultural economics",
+      "markdown": "courses/global-food-production/lessons/002.md",
+      "sourceIds": [
+        "source-global-food-production-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-economics",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-global-food-production-003",
+      "title": "Agricultural supply chains",
+      "markdown": "courses/global-food-production/lessons/003.md",
+      "sourceIds": [
+        "source-global-food-production-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-supply-chains",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-global-food-production-004",
+      "title": "Water scarcity",
+      "markdown": "courses/global-food-production/lessons/004.md",
+      "sourceIds": [
+        "source-global-food-production-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-water-scarcity",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-agricultural-economics",
+    "course-grain-and-soybean-markets",
+    "course-fertilizer-production"
+  ],
+  "assets": [],
+  "sources": "courses/global-food-production/sources.json",
+  "quizzes": "courses/global-food-production/quizzes.json",
+  "guideId": "discipline-food-water"
+}

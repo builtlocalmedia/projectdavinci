@@ -1,0 +1,95 @@
+{
+  "id": "course-mongol-empire",
+  "title": "Mongol Empire",
+  "description": "Mongol conquest linked distant regions under related ruling houses while inflicting enormous destruction.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-mongol-empire"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 96,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic225",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-mongol-empire-001",
+      "title": "Mongol Empire",
+      "markdown": "courses/mongol-empire/lessons/001.md",
+      "sourceIds": [
+        "source-mongol-empire-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mongol-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mongol-empire-002",
+      "title": "Persian Empire",
+      "markdown": "courses/mongol-empire/lessons/002.md",
+      "sourceIds": [
+        "source-mongol-empire-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-persian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mongol-empire-003",
+      "title": "Ottoman Empire",
+      "markdown": "courses/mongol-empire/lessons/003.md",
+      "sourceIds": [
+        "source-mongol-empire-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ottoman-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mongol-empire-004",
+      "title": "Shipping lanes",
+      "markdown": "courses/mongol-empire/lessons/004.md",
+      "sourceIds": [
+        "source-mongol-empire-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-shipping-lanes",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ottoman-empire",
+    "course-renaissance-short",
+    "course-age-of-exploration"
+  ],
+  "assets": [],
+  "sources": "courses/mongol-empire/sources.json",
+  "quizzes": "courses/mongol-empire/quizzes.json",
+  "guideId": "discipline-world-history"
+}

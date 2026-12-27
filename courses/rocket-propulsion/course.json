@@ -1,0 +1,95 @@
+{
+  "id": "course-rocket-propulsion",
+  "title": "Rocket propulsion",
+  "description": "A rocket accelerates by ejecting momentum in the opposite direction.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-rocket-propulsion"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic247",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-rocket-propulsion-001",
+      "title": "Rocket propulsion",
+      "markdown": "courses/rocket-propulsion/lessons/001.md",
+      "sourceIds": [
+        "source-rocket-propulsion-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-rocket-propulsion",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-rocket-propulsion-002",
+      "title": "Classical mechanics",
+      "markdown": "courses/rocket-propulsion/lessons/002.md",
+      "sourceIds": [
+        "source-rocket-propulsion-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-rocket-propulsion-003",
+      "title": "Orbital mechanics",
+      "markdown": "courses/rocket-propulsion/lessons/003.md",
+      "sourceIds": [
+        "source-rocket-propulsion-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-mechanics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-rocket-propulsion-004",
+      "title": "Reusable rockets",
+      "markdown": "courses/rocket-propulsion/lessons/004.md",
+      "sourceIds": [
+        "source-rocket-propulsion-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reusable-rockets",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-jet-engines",
+    "course-aerodynamics",
+    "course-radar"
+  ],
+  "assets": [],
+  "sources": "courses/rocket-propulsion/sources.json",
+  "quizzes": "courses/rocket-propulsion/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

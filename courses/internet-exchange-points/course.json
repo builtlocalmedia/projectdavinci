@@ -1,0 +1,95 @@
+{
+  "id": "course-internet-exchange-points",
+  "title": "Internet exchange points",
+  "description": "An IXP lets networks exchange traffic over shared infrastructure.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-internet-exchange-points"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 102,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic201",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-internet-exchange-points-001",
+      "title": "Internet exchange points",
+      "markdown": "courses/internet-exchange-points/lessons/001.md",
+      "sourceIds": [
+        "source-internet-exchange-points-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-internet-exchange-points",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-internet-exchange-points-002",
+      "title": "Telecom carriers",
+      "markdown": "courses/internet-exchange-points/lessons/002.md",
+      "sourceIds": [
+        "source-internet-exchange-points-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-telecom-carriers",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-internet-exchange-points-003",
+      "title": "Internet governance",
+      "markdown": "courses/internet-exchange-points/lessons/003.md",
+      "sourceIds": [
+        "source-internet-exchange-points-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-internet-governance",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-internet-exchange-points-004",
+      "title": "Network effects",
+      "markdown": "courses/internet-exchange-points/lessons/004.md",
+      "sourceIds": [
+        "source-internet-exchange-points-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-network-effects",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-internet-governance",
+    "course-telecom-carriers",
+    "course-satellite-communications"
+  ],
+  "assets": [],
+  "sources": "courses/internet-exchange-points/sources.json",
+  "quizzes": "courses/internet-exchange-points/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

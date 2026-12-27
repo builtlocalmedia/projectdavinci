@@ -1,0 +1,95 @@
+{
+  "id": "course-military-alliances",
+  "title": "Military alliances",
+  "description": "Alliances pool capabilities while creating fears of abandonment and entanglement.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-military-alliances"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic190",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-military-alliances-001",
+      "title": "Military alliances",
+      "markdown": "courses/military-alliances/lessons/001.md",
+      "sourceIds": [
+        "source-military-alliances-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-alliances",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-military-alliances-002",
+      "title": "NATO collective defense",
+      "markdown": "courses/military-alliances/lessons/002.md",
+      "sourceIds": [
+        "source-military-alliances-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nato-collective-defense",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-military-alliances-003",
+      "title": "Security dilemma",
+      "markdown": "courses/military-alliances/lessons/003.md",
+      "sourceIds": [
+        "source-military-alliances-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-security-dilemma",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-military-alliances-004",
+      "title": "World War I",
+      "markdown": "courses/military-alliances/lessons/004.md",
+      "sourceIds": [
+        "source-military-alliances-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-war-i",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-soviet-collapse",
+    "course-authoritarianism"
+  ],
+  "assets": [],
+  "sources": "courses/military-alliances/sources.json",
+  "quizzes": "courses/military-alliances/quizzes.json",
+  "guideId": "discipline-strategy"
+}

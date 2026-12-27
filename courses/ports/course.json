@@ -1,0 +1,95 @@
+{
+  "id": "course-ports",
+  "title": "Ports",
+  "description": "A terminal links berth, cranes, storage and gates in series.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-ports"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic36",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ports-001",
+      "title": "Ports",
+      "markdown": "courses/ports/lessons/001.md",
+      "sourceIds": [
+        "source-ports-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ports",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ports-002",
+      "title": "Containerization",
+      "markdown": "courses/ports/lessons/002.md",
+      "sourceIds": [
+        "source-ports-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-containerization",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ports-003",
+      "title": "US freight rail",
+      "markdown": "courses/ports/lessons/003.md",
+      "sourceIds": [
+        "source-ports-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-freight-rail",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ports-004",
+      "title": "Complex systems",
+      "markdown": "courses/ports/lessons/004.md",
+      "sourceIds": [
+        "source-ports-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-complex-systems",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cuba",
+    "course-economic-sanctions",
+    "course-oil-refining"
+  ],
+  "assets": [],
+  "sources": "courses/ports/sources.json",
+  "quizzes": "courses/ports/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

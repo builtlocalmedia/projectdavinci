@@ -1,0 +1,95 @@
+{
+  "id": "course-fertility-rates",
+  "title": "Fertility rates",
+  "description": "Period fertility summarizes current age-specific birth rates across a hypothetical lifetime.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-fertility-rates"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic291",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-fertility-rates-001",
+      "title": "Fertility rates",
+      "markdown": "courses/fertility-rates/lessons/001.md",
+      "sourceIds": [
+        "source-fertility-rates-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fertility-rates",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fertility-rates-002",
+      "title": "Population growth and decline",
+      "markdown": "courses/fertility-rates/lessons/002.md",
+      "sourceIds": [
+        "source-fertility-rates-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-growth-and-decline",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fertility-rates-003",
+      "title": "Population aging",
+      "markdown": "courses/fertility-rates/lessons/003.md",
+      "sourceIds": [
+        "source-fertility-rates-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-aging",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fertility-rates-004",
+      "title": "Pension systems",
+      "markdown": "courses/fertility-rates/lessons/004.md",
+      "sourceIds": [
+        "source-fertility-rates-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-pension-systems",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-population-aging",
+    "course-china-demographics",
+    "course-japan-demographics"
+  ],
+  "assets": [],
+  "sources": "courses/fertility-rates/sources.json",
+  "quizzes": "courses/fertility-rates/quizzes.json",
+  "guideId": "discipline-demographics"
+}

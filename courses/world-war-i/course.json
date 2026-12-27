@@ -1,0 +1,95 @@
+{
+  "id": "course-world-war-i",
+  "title": "World War I",
+  "description": "The Sarajevo assassination triggered a crisis involving alliances, mobilization plans and political choices.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-world-war-i"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic234",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-world-war-i-001",
+      "title": "World War I",
+      "markdown": "courses/world-war-i/lessons/001.md",
+      "sourceIds": [
+        "source-world-war-i-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-war-i",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-war-i-002",
+      "title": "Military alliances",
+      "markdown": "courses/world-war-i/lessons/002.md",
+      "sourceIds": [
+        "source-world-war-i-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-alliances",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-war-i-003",
+      "title": "Nationalism",
+      "markdown": "courses/world-war-i/lessons/003.md",
+      "sourceIds": [
+        "source-world-war-i-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nationalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-war-i-004",
+      "title": "Security dilemma",
+      "markdown": "courses/world-war-i/lessons/004.md",
+      "sourceIds": [
+        "source-world-war-i-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-security-dilemma",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-world-war-ii",
+    "course-cold-war",
+    "course-soviet-collapse"
+  ],
+  "assets": [],
+  "sources": "courses/world-war-i/sources.json",
+  "quizzes": "courses/world-war-i/quizzes.json",
+  "guideId": "discipline-world-history"
+}

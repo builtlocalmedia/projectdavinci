@@ -1,0 +1,95 @@
+{
+  "id": "course-us-electric-grid",
+  "title": "US electric grid",
+  "description": "Generators feed transmission, substations reduce voltage and distribution delivers locally.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-us-electric-grid"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic82",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-us-electric-grid-001",
+      "title": "US electric grid",
+      "markdown": "courses/us-electric-grid/lessons/001.md",
+      "sourceIds": [
+        "source-us-electric-grid-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-electric-grid",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-electric-grid-002",
+      "title": "Transformers and substations",
+      "markdown": "courses/us-electric-grid/lessons/002.md",
+      "sourceIds": [
+        "source-us-electric-grid-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformers-and-substations",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-electric-grid-003",
+      "title": "Eastern Western and Texas interconnections",
+      "markdown": "courses/us-electric-grid/lessons/003.md",
+      "sourceIds": [
+        "source-us-electric-grid-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-eastern-western-and-texas-interconnections",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-electric-grid-004",
+      "title": "Cascading blackouts",
+      "markdown": "courses/us-electric-grid/lessons/004.md",
+      "sourceIds": [
+        "source-us-electric-grid-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cascading-blackouts",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-eastern-western-and-texas-interconnections",
+    "course-frequency-synchronization",
+    "course-baseload-and-peak-demand"
+  ],
+  "assets": [],
+  "sources": "courses/us-electric-grid/sources.json",
+  "quizzes": "courses/us-electric-grid/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

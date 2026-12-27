@@ -1,0 +1,95 @@
+{
+  "id": "course-automation-and-labor-shortages",
+  "title": "Automation and labor shortages",
+  "description": "Automation replaces some tasks and complements others.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-automation-and-labor-shortages"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic303",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-automation-and-labor-shortages-001",
+      "title": "Automation and labor shortages",
+      "markdown": "courses/automation-and-labor-shortages/lessons/001.md",
+      "sourceIds": [
+        "source-automation-and-labor-shortages-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-automation-and-labor-shortages",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-automation-and-labor-shortages-002",
+      "title": "AI and employment",
+      "markdown": "courses/automation-and-labor-shortages/lessons/002.md",
+      "sourceIds": [
+        "source-automation-and-labor-shortages-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-and-employment",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-automation-and-labor-shortages-003",
+      "title": "Robotics and automation",
+      "markdown": "courses/automation-and-labor-shortages/lessons/003.md",
+      "sourceIds": [
+        "source-automation-and-labor-shortages-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-automation",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-automation-and-labor-shortages-004",
+      "title": "Productivity and growth",
+      "markdown": "courses/automation-and-labor-shortages/lessons/004.md",
+      "sourceIds": [
+        "source-automation-and-labor-shortages-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-physical-ai",
+    "course-robotics-and-automation",
+    "course-nearshoring-and-reshoring"
+  ],
+  "assets": [],
+  "sources": "courses/automation-and-labor-shortages/sources.json",
+  "quizzes": "courses/automation-and-labor-shortages/quizzes.json",
+  "guideId": "discipline-demographics"
+}

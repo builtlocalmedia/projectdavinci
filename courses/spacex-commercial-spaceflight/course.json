@@ -1,0 +1,95 @@
+{
+  "id": "course-spacex-commercial-spaceflight",
+  "title": "SpaceX commercial spaceflight",
+  "description": "Commercial launch contracts and government demand helped support privately developed vehicles.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-spacex-commercial-spaceflight"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic265",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-spacex-commercial-spaceflight-001",
+      "title": "SpaceX commercial spaceflight",
+      "markdown": "courses/spacex-commercial-spaceflight/lessons/001.md",
+      "sourceIds": [
+        "source-spacex-commercial-spaceflight-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-spacex-commercial-spaceflight",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-spacex-commercial-spaceflight-002",
+      "title": "Reusable rockets",
+      "markdown": "courses/spacex-commercial-spaceflight/lessons/002.md",
+      "sourceIds": [
+        "source-spacex-commercial-spaceflight-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reusable-rockets",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-spacex-commercial-spaceflight-003",
+      "title": "Launch economics",
+      "markdown": "courses/spacex-commercial-spaceflight/lessons/003.md",
+      "sourceIds": [
+        "source-spacex-commercial-spaceflight-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-launch-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-spacex-commercial-spaceflight-004",
+      "title": "Defense procurement",
+      "markdown": "courses/spacex-commercial-spaceflight/lessons/004.md",
+      "sourceIds": [
+        "source-spacex-commercial-spaceflight-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-defense-procurement",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china-space-program",
+    "course-lunar-economics",
+    "course-asteroid-mining"
+  ],
+  "assets": [],
+  "sources": "courses/spacex-commercial-spaceflight/sources.json",
+  "quizzes": "courses/spacex-commercial-spaceflight/quizzes.json",
+  "guideId": "discipline-space"
+}

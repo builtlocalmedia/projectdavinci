@@ -1,0 +1,95 @@
+{
+  "id": "course-monetary-policy",
+  "title": "Monetary policy",
+  "description": "Policy rates affect financing, asset prices and expectations with uneven delays.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-monetary-policy"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic163",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-monetary-policy-001",
+      "title": "Monetary policy",
+      "markdown": "courses/monetary-policy/lessons/001.md",
+      "sourceIds": [
+        "source-monetary-policy-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-monetary-policy-002",
+      "title": "Inflation and deflation",
+      "markdown": "courses/monetary-policy/lessons/002.md",
+      "sourceIds": [
+        "source-monetary-policy-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inflation-and-deflation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-monetary-policy-003",
+      "title": "Treasury bonds",
+      "markdown": "courses/monetary-policy/lessons/003.md",
+      "sourceIds": [
+        "source-monetary-policy-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-treasury-bonds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-monetary-policy-004",
+      "title": "Banking crises",
+      "markdown": "courses/monetary-policy/lessons/004.md",
+      "sourceIds": [
+        "source-monetary-policy-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strait-of-hormuz",
+    "course-strategic-petroleum-reserves",
+    "course-liquefied-natural-gas"
+  ],
+  "assets": [],
+  "sources": "courses/monetary-policy/sources.json",
+  "quizzes": "courses/monetary-policy/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

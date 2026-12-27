@@ -1,0 +1,95 @@
+{
+  "id": "course-moores-law",
+  "title": "Moore’s law",
+  "description": "Moore observed rapid growth in economically integrated component counts.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-moores-law"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic158",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-moores-law-001",
+      "title": "Moore’s law",
+      "markdown": "courses/moores-law/lessons/001.md",
+      "sourceIds": [
+        "source-moores-law-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-moores-law",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-moores-law-002",
+      "title": "Process nodes",
+      "markdown": "courses/moores-law/lessons/002.md",
+      "sourceIds": [
+        "source-moores-law-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-process-nodes",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-moores-law-003",
+      "title": "Chiplets",
+      "markdown": "courses/moores-law/lessons/003.md",
+      "sourceIds": [
+        "source-moores-law-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chiplets",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-moores-law-004",
+      "title": "AI scaling limits",
+      "markdown": "courses/moores-law/lessons/004.md",
+      "sourceIds": [
+        "source-moores-law-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-scaling-limits",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-transistor-history",
+    "course-semiconductor-physics",
+    "course-silicon-wafers"
+  ],
+  "assets": [],
+  "sources": "courses/moores-law/sources.json",
+  "quizzes": "courses/moores-law/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

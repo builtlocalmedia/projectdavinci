@@ -1,0 +1,95 @@
+{
+  "id": "course-general-and-special-relativity",
+  "title": "General and special relativity",
+  "description": "Special relativity links clock rates to motion. General relativity also accounts for gravitational effects.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-general-and-special-relativity"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic245",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-general-and-special-relativity-001",
+      "title": "General and special relativity",
+      "markdown": "courses/general-and-special-relativity/lessons/001.md",
+      "sourceIds": [
+        "source-general-and-special-relativity-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-general-and-special-relativity",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-general-and-special-relativity-002",
+      "title": "Nature of time",
+      "markdown": "courses/general-and-special-relativity/lessons/002.md",
+      "sourceIds": [
+        "source-general-and-special-relativity-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nature-of-time",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-general-and-special-relativity-003",
+      "title": "Atomic clocks",
+      "markdown": "courses/general-and-special-relativity/lessons/003.md",
+      "sourceIds": [
+        "source-general-and-special-relativity-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atomic-clocks",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-general-and-special-relativity-004",
+      "title": "GPS alternatives",
+      "markdown": "courses/general-and-special-relativity/lessons/004.md",
+      "sourceIds": [
+        "source-general-and-special-relativity-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gps-alternatives",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nature-of-time",
+    "course-rocket-propulsion",
+    "course-jet-engines"
+  ],
+  "assets": [],
+  "sources": "courses/general-and-special-relativity/sources.json",
+  "quizzes": "courses/general-and-special-relativity/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

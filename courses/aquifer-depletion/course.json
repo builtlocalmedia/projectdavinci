@@ -1,0 +1,95 @@
+{
+  "id": "course-aquifer-depletion",
+  "title": "Aquifer depletion",
+  "description": "Groundwater reserves fall when withdrawals exceed recharge over time.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-aquifer-depletion"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 96,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic284",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-aquifer-depletion-001",
+      "title": "Aquifer depletion",
+      "markdown": "courses/aquifer-depletion/lessons/001.md",
+      "sourceIds": [
+        "source-aquifer-depletion-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aquifer-depletion",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-aquifer-depletion-002",
+      "title": "Water scarcity",
+      "markdown": "courses/aquifer-depletion/lessons/002.md",
+      "sourceIds": [
+        "source-aquifer-depletion-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-water-scarcity",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-aquifer-depletion-003",
+      "title": "Tragedy of the commons",
+      "markdown": "courses/aquifer-depletion/lessons/003.md",
+      "sourceIds": [
+        "source-aquifer-depletion-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tragedy-of-the-commons",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-aquifer-depletion-004",
+      "title": "Agricultural automation",
+      "markdown": "courses/aquifer-depletion/lessons/004.md",
+      "sourceIds": [
+        "source-aquifer-depletion-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-automation",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-desalination",
+    "course-transboundary-river-disputes",
+    "course-nile-water-politics"
+  ],
+  "assets": [],
+  "sources": "courses/aquifer-depletion/sources.json",
+  "quizzes": "courses/aquifer-depletion/quizzes.json",
+  "guideId": "discipline-food-water"
+}

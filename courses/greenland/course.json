@@ -1,0 +1,95 @@
+{
+  "id": "course-greenland",
+  "title": "Greenland",
+  "description": "Greenland’s location matters for North Atlantic access and polar observation. Mineral extraction also requires power, ports and local consent.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-greenland"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic24",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-greenland-001",
+      "title": "Greenland",
+      "markdown": "courses/greenland/lessons/001.md",
+      "sourceIds": [
+        "source-greenland-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-greenland",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-greenland-002",
+      "title": "Arctic",
+      "markdown": "courses/greenland/lessons/002.md",
+      "sourceIds": [
+        "source-greenland-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-arctic",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-greenland-003",
+      "title": "Rare earths",
+      "markdown": "courses/greenland/lessons/003.md",
+      "sourceIds": [
+        "source-greenland-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-rare-earths",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-greenland-004",
+      "title": "US overseas bases",
+      "markdown": "courses/greenland/lessons/004.md",
+      "sourceIds": [
+        "source-greenland-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-overseas-bases",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power-short",
+    "course-united-states",
+    "course-china"
+  ],
+  "assets": [],
+  "sources": "courses/greenland/sources.json",
+  "quizzes": "courses/greenland/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

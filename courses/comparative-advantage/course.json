@@ -1,0 +1,95 @@
+{
+  "id": "course-comparative-advantage",
+  "title": "Comparative advantage",
+  "description": "Opportunity cost measures what is forgone. Trade can help even if one producer is faster at everything.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-comparative-advantage"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 124,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic340",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-comparative-advantage-001",
+      "title": "Comparative advantage",
+      "markdown": "courses/comparative-advantage/lessons/001.md",
+      "sourceIds": [
+        "source-comparative-advantage-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-comparative-advantage",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-comparative-advantage-002",
+      "title": "Trade deficits",
+      "markdown": "courses/comparative-advantage/lessons/002.md",
+      "sourceIds": [
+        "source-comparative-advantage-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-trade-deficits",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-comparative-advantage-003",
+      "title": "Tariffs",
+      "markdown": "courses/comparative-advantage/lessons/003.md",
+      "sourceIds": [
+        "source-comparative-advantage-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tariffs",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-comparative-advantage-004",
+      "title": "Nearshoring and reshoring",
+      "markdown": "courses/comparative-advantage/lessons/004.md",
+      "sourceIds": [
+        "source-comparative-advantage-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nearshoring-and-reshoring",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-mexico",
+    "course-nearshoring-and-reshoring",
+    "course-us-freight-rail"
+  ],
+  "assets": [],
+  "sources": "courses/comparative-advantage/sources.json",
+  "quizzes": "courses/comparative-advantage/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

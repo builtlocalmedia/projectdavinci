@@ -1,0 +1,95 @@
+{
+  "id": "course-turkish-straits",
+  "title": "Turkish Straits",
+  "description": "The Bosporus and Dardanelles connect Black Sea ports to the Mediterranean through the Sea of Marmara.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-turkish-straits"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic34",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-turkish-straits-001",
+      "title": "Turkish Straits",
+      "markdown": "courses/turkish-straits/lessons/001.md",
+      "sourceIds": [
+        "source-turkish-straits-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-turkish-straits",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-turkish-straits-002",
+      "title": "Ukrainian agriculture",
+      "markdown": "courses/turkish-straits/lessons/002.md",
+      "sourceIds": [
+        "source-turkish-straits-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ukrainian-agriculture",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-turkish-straits-003",
+      "title": "Shipping lanes",
+      "markdown": "courses/turkish-straits/lessons/003.md",
+      "sourceIds": [
+        "source-turkish-straits-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-shipping-lanes",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-turkish-straits-004",
+      "title": "Russia",
+      "markdown": "courses/turkish-straits/lessons/004.md",
+      "sourceIds": [
+        "source-turkish-straits-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-russia",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-bab-el-mandeb",
+    "course-ports",
+    "course-us-freight-rail"
+  ],
+  "assets": [],
+  "sources": "courses/turkish-straits/sources.json",
+  "quizzes": "courses/turkish-straits/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

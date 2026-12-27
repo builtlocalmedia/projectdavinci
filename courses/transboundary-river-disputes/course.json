@@ -1,0 +1,95 @@
+{
+  "id": "course-transboundary-river-disputes",
+  "title": "Transboundary river disputes",
+  "description": "Shared basins link upstream choices with downstream farms and cities.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-transboundary-river-disputes"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic286",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-transboundary-river-disputes-001",
+      "title": "Transboundary river disputes",
+      "markdown": "courses/transboundary-river-disputes/lessons/001.md",
+      "sourceIds": [
+        "source-transboundary-river-disputes-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transboundary-river-disputes",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transboundary-river-disputes-002",
+      "title": "Freshwater geopolitics",
+      "markdown": "courses/transboundary-river-disputes/lessons/002.md",
+      "sourceIds": [
+        "source-transboundary-river-disputes-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-freshwater-geopolitics",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transboundary-river-disputes-003",
+      "title": "Nile water politics",
+      "markdown": "courses/transboundary-river-disputes/lessons/003.md",
+      "sourceIds": [
+        "source-transboundary-river-disputes-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nile-water-politics",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transboundary-river-disputes-004",
+      "title": "Game theory",
+      "markdown": "courses/transboundary-river-disputes/lessons/004.md",
+      "sourceIds": [
+        "source-transboundary-river-disputes-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-game-theory",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nile-water-politics",
+    "course-agricultural-automation",
+    "course-fisheries"
+  ],
+  "assets": [],
+  "sources": "courses/transboundary-river-disputes/sources.json",
+  "quizzes": "courses/transboundary-river-disputes/quizzes.json",
+  "guideId": "discipline-food-water"
+}

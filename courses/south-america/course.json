@@ -1,0 +1,95 @@
+{
+  "id": "course-south-america",
+  "title": "South America",
+  "description": "The Andes divide Pacific ports from much of the continent’s Atlantic drainage.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-south-america"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic17",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-south-america-001",
+      "title": "South America",
+      "markdown": "courses/south-america/lessons/001.md",
+      "sourceIds": [
+        "source-south-america-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-south-america",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-south-america-002",
+      "title": "Ports",
+      "markdown": "courses/south-america/lessons/002.md",
+      "sourceIds": [
+        "source-south-america-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ports",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-south-america-003",
+      "title": "Grain exporters",
+      "markdown": "courses/south-america/lessons/003.md",
+      "sourceIds": [
+        "source-south-america-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-exporters",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-south-america-004",
+      "title": "Resource curse",
+      "markdown": "courses/south-america/lessons/004.md",
+      "sourceIds": [
+        "source-south-america-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-resource-curse",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-europe",
+    "course-middle-east",
+    "course-india"
+  ],
+  "assets": [],
+  "sources": "courses/south-america/sources.json",
+  "quizzes": "courses/south-america/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

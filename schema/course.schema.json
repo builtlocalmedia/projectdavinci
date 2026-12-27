@@ -1,0 +1,367 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "description",
+    "kind",
+    "version",
+    "disciplineIds",
+    "subjectIds",
+    "cover",
+    "chapterCount",
+    "lessonCount",
+    "estimatedMinutes",
+    "wordCount",
+    "difficulty",
+    "publicationStatus",
+    "completeness",
+    "originalRoute",
+    "disciplineGuide",
+    "chapters",
+    "lessons",
+    "relatedCourseIds",
+    "assets",
+    "sources",
+    "quizzes",
+    "guideId"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "course",
+        "short-course",
+        "briefing"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "disciplineIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]+$"
+      }
+    },
+    "subjectIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]+$"
+      }
+    },
+    "cover": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "chapterCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "lessonCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "estimatedMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "wordCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "difficulty": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "publicationStatus": {
+      "enum": [
+        "published",
+        "draft",
+        "archived"
+      ]
+    },
+    "completeness": {
+      "type": "string",
+      "minLength": 1
+    },
+    "originalRoute": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "disciplineGuide": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "title",
+            "method",
+            "example"
+          ],
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "method": {
+              "type": "string",
+              "minLength": 1
+            },
+            "example": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "lessonIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lessonIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]+$"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "markdown",
+          "sourceIds",
+          "thumbnail",
+          "originalCourseId",
+          "related",
+          "sourceCategory",
+          "role",
+          "interactive"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "markdown": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]+$"
+            }
+          },
+          "thumbnail": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "originalCourseId": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]+$"
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "courseId",
+                "lessonId"
+              ],
+              "properties": {
+                "courseId": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]+$"
+                },
+                "lessonId": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]+$"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "sourceCategory": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "interactive": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "type",
+                  "label",
+                  "inputLabel",
+                  "minDays",
+                  "maxDays",
+                  "defaultDays",
+                  "formula",
+                  "example",
+                  "caption"
+                ],
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "weekly-fleet"
+                    ]
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "inputLabel": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minDays": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "maxDays": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "defaultDays": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "formula": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "example": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "caption": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "relatedCourseIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]+$"
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "sources": {
+      "type": "string",
+      "minLength": 1
+    },
+    "quizzes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "guideId": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

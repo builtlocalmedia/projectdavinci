@@ -1,0 +1,95 @@
+{
+  "id": "course-supervised-and-unsupervised-learning",
+  "title": "Supervised and unsupervised learning",
+  "description": "Supervised learning uses targets. Unsupervised learning seeks structure without those labels.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-supervised-and-unsupervised-learning"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 115,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic97",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-supervised-and-unsupervised-learning-001",
+      "title": "Supervised and unsupervised learning",
+      "markdown": "courses/supervised-and-unsupervised-learning/lessons/001.md",
+      "sourceIds": [
+        "source-supervised-and-unsupervised-learning-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-supervised-and-unsupervised-learning",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-supervised-and-unsupervised-learning-002",
+      "title": "Machine learning",
+      "markdown": "courses/supervised-and-unsupervised-learning/lessons/002.md",
+      "sourceIds": [
+        "source-supervised-and-unsupervised-learning-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-machine-learning",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-supervised-and-unsupervised-learning-003",
+      "title": "Embeddings",
+      "markdown": "courses/supervised-and-unsupervised-learning/lessons/003.md",
+      "sourceIds": [
+        "source-supervised-and-unsupervised-learning-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-embeddings",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-supervised-and-unsupervised-learning-004",
+      "title": "AI and employment",
+      "markdown": "courses/supervised-and-unsupervised-learning/lessons/004.md",
+      "sourceIds": [
+        "source-supervised-and-unsupervised-learning-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-and-employment",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-neural-networks",
+    "course-weights-and-biases",
+    "course-gradient-descent"
+  ],
+  "assets": [],
+  "sources": "courses/supervised-and-unsupervised-learning/sources.json",
+  "quizzes": "courses/supervised-and-unsupervised-learning/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

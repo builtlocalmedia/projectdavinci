@@ -1,0 +1,95 @@
+{
+  "id": "course-history-of-money",
+  "title": "History of money",
+  "description": "Money serves as unit of account, means of payment and store of value. These functions can separate.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-history-of-money"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 121,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic159",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-history-of-money-001",
+      "title": "History of money",
+      "markdown": "courses/history-of-money/lessons/001.md",
+      "sourceIds": [
+        "source-history-of-money-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-money",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-money-002",
+      "title": "Bank money creation",
+      "markdown": "courses/history-of-money/lessons/002.md",
+      "sourceIds": [
+        "source-history-of-money-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bank-money-creation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-money-003",
+      "title": "Central banking",
+      "markdown": "courses/history-of-money/lessons/003.md",
+      "sourceIds": [
+        "source-history-of-money-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-central-banking",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-money-004",
+      "title": "Reserve currencies",
+      "markdown": "courses/history-of-money/lessons/004.md",
+      "sourceIds": [
+        "source-history-of-money-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reserve-currencies",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-bank-money-creation",
+    "course-central-banking",
+    "course-federal-reserve"
+  ],
+  "assets": [],
+  "sources": "courses/history-of-money/sources.json",
+  "quizzes": "courses/history-of-money/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

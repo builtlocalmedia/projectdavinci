@@ -1,0 +1,95 @@
+{
+  "id": "course-gas-pipelines",
+  "title": "Gas pipelines",
+  "description": "Compression sustains flow along pipelines. Connections and direction constrain destinations.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-gas-pipelines"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 116,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic52",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-gas-pipelines-001",
+      "title": "Gas pipelines",
+      "markdown": "courses/gas-pipelines/lessons/001.md",
+      "sourceIds": [
+        "source-gas-pipelines-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gas-pipelines",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gas-pipelines-002",
+      "title": "Russia",
+      "markdown": "courses/gas-pipelines/lessons/002.md",
+      "sourceIds": [
+        "source-gas-pipelines-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-russia",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gas-pipelines-003",
+      "title": "European energy security",
+      "markdown": "courses/gas-pipelines/lessons/003.md",
+      "sourceIds": [
+        "source-gas-pipelines-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-european-energy-security",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gas-pipelines-004",
+      "title": "Liquefied natural gas",
+      "markdown": "courses/gas-pipelines/lessons/004.md",
+      "sourceIds": [
+        "source-gas-pipelines-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquefied-natural-gas",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-european-energy-security",
+    "course-liquefied-natural-gas"
+  ],
+  "assets": [],
+  "sources": "courses/gas-pipelines/sources.json",
+  "quizzes": "courses/gas-pipelines/quizzes.json",
+  "guideId": "discipline-energy"
+}

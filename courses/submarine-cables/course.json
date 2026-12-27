@@ -1,0 +1,95 @@
+{
+  "id": "course-submarine-cables",
+  "title": "Submarine cables",
+  "description": "Subsea optical fibers carry large data flows between continents. Repeaters compensate for loss along long spans.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-submarine-cables"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 101,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic199",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-submarine-cables-001",
+      "title": "Submarine cables",
+      "markdown": "courses/submarine-cables/lessons/001.md",
+      "sourceIds": [
+        "source-submarine-cables-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-submarine-cables",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-submarine-cables-002",
+      "title": "Fiber optics",
+      "markdown": "courses/submarine-cables/lessons/002.md",
+      "sourceIds": [
+        "source-submarine-cables-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fiber-optics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-submarine-cables-003",
+      "title": "Cable landing stations",
+      "markdown": "courses/submarine-cables/lessons/003.md",
+      "sourceIds": [
+        "source-submarine-cables-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cable-landing-stations",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-submarine-cables-004",
+      "title": "Telecom carriers",
+      "markdown": "courses/submarine-cables/lessons/004.md",
+      "sourceIds": [
+        "source-submarine-cables-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-telecom-carriers",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cable-landing-stations",
+    "course-internet-exchange-points",
+    "course-internet-governance"
+  ],
+  "assets": [],
+  "sources": "courses/submarine-cables/sources.json",
+  "quizzes": "courses/submarine-cables/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

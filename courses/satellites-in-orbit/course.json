@@ -1,0 +1,95 @@
+{
+  "id": "course-satellites-in-orbit",
+  "title": "Satellites in orbit",
+  "description": "An orbiting satellite continually falls around Earth. Gravity remains substantial at low altitude.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-satellites-in-orbit"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic259",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-satellites-in-orbit-001",
+      "title": "Satellites in orbit",
+      "markdown": "courses/satellites-in-orbit/lessons/001.md",
+      "sourceIds": [
+        "source-satellites-in-orbit-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellites-in-orbit",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-satellites-in-orbit-002",
+      "title": "Orbital mechanics",
+      "markdown": "courses/satellites-in-orbit/lessons/002.md",
+      "sourceIds": [
+        "source-satellites-in-orbit-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-mechanics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-satellites-in-orbit-003",
+      "title": "Orbital regimes",
+      "markdown": "courses/satellites-in-orbit/lessons/003.md",
+      "sourceIds": [
+        "source-satellites-in-orbit-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-regimes",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-satellites-in-orbit-004",
+      "title": "LEO constellations",
+      "markdown": "courses/satellites-in-orbit/lessons/004.md",
+      "sourceIds": [
+        "source-satellites-in-orbit-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-leo-constellations",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-orbital-regimes",
+    "course-reusable-rockets",
+    "course-launch-economics"
+  ],
+  "assets": [],
+  "sources": "courses/satellites-in-orbit/sources.json",
+  "quizzes": "courses/satellites-in-orbit/quizzes.json",
+  "guideId": "discipline-space"
+}

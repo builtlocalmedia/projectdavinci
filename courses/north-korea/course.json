@@ -1,0 +1,95 @@
+{
+  "id": "course-north-korea",
+  "title": "North Korea",
+  "description": "North Korea’s external trade is concentrated on China. Border restrictions therefore affect both exports and access to inputs.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-north-korea"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic15",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-north-korea-001",
+      "title": "North Korea",
+      "markdown": "courses/north-korea/lessons/001.md",
+      "sourceIds": [
+        "source-north-korea-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-north-korea",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-north-korea-002",
+      "title": "Economic sanctions",
+      "markdown": "courses/north-korea/lessons/002.md",
+      "sourceIds": [
+        "source-north-korea-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-sanctions",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-north-korea-003",
+      "title": "China",
+      "markdown": "courses/north-korea/lessons/003.md",
+      "sourceIds": [
+        "source-north-korea-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-north-korea-004",
+      "title": "Drone warfare history",
+      "markdown": "courses/north-korea/lessons/004.md",
+      "sourceIds": [
+        "source-north-korea-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-drone-warfare-history",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-mexico",
+    "course-south-america",
+    "course-europe"
+  ],
+  "assets": [],
+  "sources": "courses/north-korea/sources.json",
+  "quizzes": "courses/north-korea/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

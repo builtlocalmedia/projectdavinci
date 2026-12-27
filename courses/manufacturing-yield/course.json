@@ -1,0 +1,95 @@
+{
+  "id": "course-manufacturing-yield",
+  "title": "Manufacturing yield",
+  "description": "Yield is the fraction of usable dies. Larger dies expose more area to random defects.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-manufacturing-yield"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic148",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-manufacturing-yield-001",
+      "title": "Manufacturing yield",
+      "markdown": "courses/manufacturing-yield/lessons/001.md",
+      "sourceIds": [
+        "source-manufacturing-yield-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-manufacturing-yield-002",
+      "title": "Chip fabrication",
+      "markdown": "courses/manufacturing-yield/lessons/002.md",
+      "sourceIds": [
+        "source-manufacturing-yield-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-fabrication",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-manufacturing-yield-003",
+      "title": "Advanced packaging",
+      "markdown": "courses/manufacturing-yield/lessons/003.md",
+      "sourceIds": [
+        "source-manufacturing-yield-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-advanced-packaging",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-manufacturing-yield-004",
+      "title": "Economies of scale",
+      "markdown": "courses/manufacturing-yield/lessons/004.md",
+      "sourceIds": [
+        "source-manufacturing-yield-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economies-of-scale",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-advanced-packaging",
+    "course-chiplets",
+    "course-hbm-manufacturing"
+  ],
+  "assets": [],
+  "sources": "courses/manufacturing-yield/sources.json",
+  "quizzes": "courses/manufacturing-yield/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

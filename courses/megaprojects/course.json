@@ -1,0 +1,95 @@
+{
+  "id": "course-megaprojects",
+  "title": "Megaprojects",
+  "description": "Large projects coordinate interdependent contracts with uncertain durations.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-megaprojects"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic255",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-megaprojects-001",
+      "title": "Megaprojects",
+      "markdown": "courses/megaprojects/lessons/001.md",
+      "sourceIds": [
+        "source-megaprojects-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-megaprojects",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-megaprojects-002",
+      "title": "Structural engineering",
+      "markdown": "courses/megaprojects/lessons/002.md",
+      "sourceIds": [
+        "source-megaprojects-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-structural-engineering",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-megaprojects-003",
+      "title": "Black swans",
+      "markdown": "courses/megaprojects/lessons/003.md",
+      "sourceIds": [
+        "source-megaprojects-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-swans",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-megaprojects-004",
+      "title": "Defense procurement",
+      "markdown": "courses/megaprojects/lessons/004.md",
+      "sourceIds": [
+        "source-megaprojects-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-defense-procurement",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-materials-science",
+    "course-robotics-and-automation",
+    "course-classical-mechanics"
+  ],
+  "assets": [],
+  "sources": "courses/megaprojects/sources.json",
+  "quizzes": "courses/megaprojects/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

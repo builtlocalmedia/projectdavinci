@@ -1,0 +1,95 @@
+{
+  "id": "course-containerization",
+  "title": "Containerization",
+  "description": "Standard boxes transfer between ship, rail and truck without unpacking the contents.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-containerization"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic26",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-containerization-001",
+      "title": "Containerization",
+      "markdown": "courses/containerization/lessons/001.md",
+      "sourceIds": [
+        "source-containerization-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-containerization",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-containerization-002",
+      "title": "Ports",
+      "markdown": "courses/containerization/lessons/002.md",
+      "sourceIds": [
+        "source-containerization-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ports",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-containerization-003",
+      "title": "US freight rail",
+      "markdown": "courses/containerization/lessons/003.md",
+      "sourceIds": [
+        "source-containerization-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-freight-rail",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-containerization-004",
+      "title": "Economies of scale",
+      "markdown": "courses/containerization/lessons/004.md",
+      "sourceIds": [
+        "source-containerization-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economies-of-scale",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-container-ship-economics",
+    "course-marine-insurance-and-freight",
+    "course-shipping-lanes"
+  ],
+  "assets": [],
+  "sources": "courses/containerization/sources.json",
+  "quizzes": "courses/containerization/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

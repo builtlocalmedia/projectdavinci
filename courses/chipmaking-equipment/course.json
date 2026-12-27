@@ -1,0 +1,95 @@
+{
+  "id": "course-chipmaking-equipment",
+  "title": "Chipmaking equipment",
+  "description": "Deposition adds films, etching removes material and metrology measures results.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-chipmaking-equipment"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 98,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic155",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-chipmaking-equipment-001",
+      "title": "Chipmaking equipment",
+      "markdown": "courses/chipmaking-equipment/lessons/001.md",
+      "sourceIds": [
+        "source-chipmaking-equipment-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chipmaking-equipment",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chipmaking-equipment-002",
+      "title": "Photolithography",
+      "markdown": "courses/chipmaking-equipment/lessons/002.md",
+      "sourceIds": [
+        "source-chipmaking-equipment-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-photolithography",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chipmaking-equipment-003",
+      "title": "ASML EUV",
+      "markdown": "courses/chipmaking-equipment/lessons/003.md",
+      "sourceIds": [
+        "source-chipmaking-equipment-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-asml-euv",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chipmaking-equipment-004",
+      "title": "China semiconductor industry",
+      "markdown": "courses/chipmaking-equipment/lessons/004.md",
+      "sourceIds": [
+        "source-chipmaking-equipment-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-semiconductor-industry",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china-semiconductor-industry",
+    "course-chip-export-controls",
+    "course-moores-law"
+  ],
+  "assets": [],
+  "sources": "courses/chipmaking-equipment/sources.json",
+  "quizzes": "courses/chipmaking-equipment/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-microgrids",
+  "title": "Microgrids",
+  "description": "A microgrid can balance local resources and loads when disconnected if designed for islanding.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-microgrids"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic94",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-microgrids-001",
+      "title": "Microgrids",
+      "markdown": "courses/microgrids/lessons/001.md",
+      "sourceIds": [
+        "source-microgrids-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-microgrids",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-microgrids-002",
+      "title": "Battery storage",
+      "markdown": "courses/microgrids/lessons/002.md",
+      "sourceIds": [
+        "source-microgrids-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-battery-storage",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-microgrids-003",
+      "title": "Black start",
+      "markdown": "courses/microgrids/lessons/003.md",
+      "sourceIds": [
+        "source-microgrids-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-start",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-microgrids-004",
+      "title": "Solar and wind economics",
+      "markdown": "courses/microgrids/lessons/004.md",
+      "sourceIds": [
+        "source-microgrids-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-solar-and-wind-economics",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electricity-basics",
+    "course-generators",
+    "course-ac-and-dc"
+  ],
+  "assets": [],
+  "sources": "courses/microgrids/sources.json",
+  "quizzes": "courses/microgrids/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-space-security",
+  "title": "Space security",
+  "description": "Civil and military users rely on space-based timing, communications and imagery.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-space-security"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 98,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic197",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-space-security-001",
+      "title": "Space security",
+      "markdown": "courses/space-security/lessons/001.md",
+      "sourceIds": [
+        "source-space-security-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-security",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-security-002",
+      "title": "GPS alternatives",
+      "markdown": "courses/space-security/lessons/002.md",
+      "sourceIds": [
+        "source-space-security-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gps-alternatives",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-security-003",
+      "title": "Space debris",
+      "markdown": "courses/space-security/lessons/003.md",
+      "sourceIds": [
+        "source-space-security-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-debris",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-security-004",
+      "title": "Satellite communications",
+      "markdown": "courses/space-security/lessons/004.md",
+      "sourceIds": [
+        "source-space-security-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellite-communications",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-defense-procurement",
+    "course-military-strategy",
+    "course-military-logistics"
+  ],
+  "assets": [],
+  "sources": "courses/space-security/sources.json",
+  "quizzes": "courses/space-security/quizzes.json",
+  "guideId": "discipline-strategy"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-process-nodes",
+  "title": "Process nodes",
+  "description": "Modern node labels describe manufacturing generations rather than a single universal dimension.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-process-nodes"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic147",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-process-nodes-001",
+      "title": "Process nodes",
+      "markdown": "courses/process-nodes/lessons/001.md",
+      "sourceIds": [
+        "source-process-nodes-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-process-nodes",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-process-nodes-002",
+      "title": "Moore’s law",
+      "markdown": "courses/process-nodes/lessons/002.md",
+      "sourceIds": [
+        "source-process-nodes-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-moores-law",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-process-nodes-003",
+      "title": "Manufacturing yield",
+      "markdown": "courses/process-nodes/lessons/003.md",
+      "sourceIds": [
+        "source-process-nodes-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-process-nodes-004",
+      "title": "Chiplets",
+      "markdown": "courses/process-nodes/lessons/004.md",
+      "sourceIds": [
+        "source-process-nodes-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chiplets",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-manufacturing-yield",
+    "course-advanced-packaging",
+    "course-chiplets"
+  ],
+  "assets": [],
+  "sources": "courses/process-nodes/sources.json",
+  "quizzes": "courses/process-nodes/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-national-security",
+  "title": "AI national security",
+  "description": "National security uses depend on reliability, accountability and secure access to compute.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-ai-national-security"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 118,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic136",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-national-security-001",
+      "title": "AI national security",
+      "markdown": "courses/ai-national-security/lessons/001.md",
+      "sourceIds": [
+        "source-ai-national-security-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-national-security",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-national-security-002",
+      "title": "Sovereign AI",
+      "markdown": "courses/ai-national-security/lessons/002.md",
+      "sourceIds": [
+        "source-ai-national-security-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sovereign-ai",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-national-security-003",
+      "title": "AI alignment and existential risk",
+      "markdown": "courses/ai-national-security/lessons/003.md",
+      "sourceIds": [
+        "source-ai-national-security-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-alignment-and-existential-risk",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-national-security-004",
+      "title": "Drone warfare history",
+      "markdown": "courses/ai-national-security/lessons/004.md",
+      "sourceIds": [
+        "source-ai-national-security-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-drone-warfare-history",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-artificial-general-intelligence",
+    "course-ai-alignment-and-existential-risk",
+    "course-theories-of-intelligence"
+  ],
+  "assets": [],
+  "sources": "courses/ai-national-security/sources.json",
+  "quizzes": "courses/ai-national-security/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

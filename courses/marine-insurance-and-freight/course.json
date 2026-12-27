@@ -1,0 +1,95 @@
+{
+  "id": "course-marine-insurance-and-freight",
+  "title": "Marine insurance and freight",
+  "description": "Freight pays for movement. Insurance transfers defined losses, sometimes with separate war coverage.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-marine-insurance-and-freight"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic28",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-marine-insurance-and-freight-001",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/marine-insurance-and-freight/lessons/001.md",
+      "sourceIds": [
+        "source-marine-insurance-and-freight-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-marine-insurance-and-freight-002",
+      "title": "Flags of convenience",
+      "markdown": "courses/marine-insurance-and-freight/lessons/002.md",
+      "sourceIds": [
+        "source-marine-insurance-and-freight-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-flags-of-convenience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-marine-insurance-and-freight-003",
+      "title": "Bab el Mandeb",
+      "markdown": "courses/marine-insurance-and-freight/lessons/003.md",
+      "sourceIds": [
+        "source-marine-insurance-and-freight-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bab-el-mandeb",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-marine-insurance-and-freight-004",
+      "title": "Economic sanctions",
+      "markdown": "courses/marine-insurance-and-freight/lessons/004.md",
+      "sourceIds": [
+        "source-marine-insurance-and-freight-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-sanctions",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strait-of-hormuz",
+    "course-strategic-petroleum-reserves",
+    "course-liquefied-natural-gas"
+  ],
+  "assets": [],
+  "sources": "courses/marine-insurance-and-freight/sources.json",
+  "quizzes": "courses/marine-insurance-and-freight/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

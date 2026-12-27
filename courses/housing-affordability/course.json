@@ -1,0 +1,95 @@
+{
+  "id": "course-housing-affordability",
+  "title": "Housing affordability",
+  "description": "Purchase affordability depends on income, prices, financing and recurring expenses.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-housing-affordability"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic301",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-housing-affordability-001",
+      "title": "Housing affordability",
+      "markdown": "courses/housing-affordability/lessons/001.md",
+      "sourceIds": [
+        "source-housing-affordability-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-housing-affordability",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-housing-affordability-002",
+      "title": "Urbanization",
+      "markdown": "courses/housing-affordability/lessons/002.md",
+      "sourceIds": [
+        "source-housing-affordability-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-urbanization",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-housing-affordability-003",
+      "title": "Monetary policy",
+      "markdown": "courses/housing-affordability/lessons/003.md",
+      "sourceIds": [
+        "source-housing-affordability-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-housing-affordability-004",
+      "title": "Social mobility",
+      "markdown": "courses/housing-affordability/lessons/004.md",
+      "sourceIds": [
+        "source-housing-affordability-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-social-mobility",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-pension-systems",
+    "course-automation-and-labor-shortages",
+    "course-demographics-and-military-power"
+  ],
+  "assets": [],
+  "sources": "courses/housing-affordability/sources.json",
+  "quizzes": "courses/housing-affordability/quizzes.json",
+  "guideId": "discipline-demographics"
+}

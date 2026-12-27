@@ -1,0 +1,95 @@
+{
+  "id": "course-robotics-and-automation",
+  "title": "Robotics and automation",
+  "description": "Feedback compares measured state with a target and corrects deviation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-robotics-and-automation"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic257",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-robotics-and-automation-001",
+      "title": "Robotics and automation",
+      "markdown": "courses/robotics-and-automation/lessons/001.md",
+      "sourceIds": [
+        "source-robotics-and-automation-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-automation",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-robotics-and-automation-002",
+      "title": "Robotics and physical AI",
+      "markdown": "courses/robotics-and-automation/lessons/002.md",
+      "sourceIds": [
+        "source-robotics-and-automation-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-physical-ai",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-robotics-and-automation-003",
+      "title": "World models",
+      "markdown": "courses/robotics-and-automation/lessons/003.md",
+      "sourceIds": [
+        "source-robotics-and-automation-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-robotics-and-automation-004",
+      "title": "Agricultural automation",
+      "markdown": "courses/robotics-and-automation/lessons/004.md",
+      "sourceIds": [
+        "source-robotics-and-automation-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-automation",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-rare-earths",
+    "course-chip-export-controls",
+    "course-supply-chain-resilience"
+  ],
+  "assets": [],
+  "sources": "courses/robotics-and-automation/sources.json",
+  "quizzes": "courses/robotics-and-automation/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

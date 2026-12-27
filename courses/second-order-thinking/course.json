@@ -1,0 +1,95 @@
+{
+  "id": "course-second-order-thinking",
+  "title": "Second order thinking",
+  "description": "A policy changes behavior, which then changes the outcome again.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-second-order-thinking"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 121,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic337",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-second-order-thinking-001",
+      "title": "Second order thinking",
+      "markdown": "courses/second-order-thinking/lessons/001.md",
+      "sourceIds": [
+        "source-second-order-thinking-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-second-order-thinking",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-second-order-thinking-002",
+      "title": "Tariffs",
+      "markdown": "courses/second-order-thinking/lessons/002.md",
+      "sourceIds": [
+        "source-second-order-thinking-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tariffs",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-second-order-thinking-003",
+      "title": "Jevons paradox",
+      "markdown": "courses/second-order-thinking/lessons/003.md",
+      "sourceIds": [
+        "source-second-order-thinking-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-jevons-paradox",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-second-order-thinking-004",
+      "title": "Complex systems",
+      "markdown": "courses/second-order-thinking/lessons/004.md",
+      "sourceIds": [
+        "source-second-order-thinking-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-complex-systems",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-black-swans",
+    "course-bayesian-reasoning",
+    "course-butterfly-effect"
+  ],
+  "assets": [],
+  "sources": "courses/second-order-thinking/sources.json",
+  "quizzes": "courses/second-order-thinking/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

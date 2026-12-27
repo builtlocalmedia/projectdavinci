@@ -1,0 +1,95 @@
+{
+  "id": "course-africa-population",
+  "title": "Africa population",
+  "description": "Youthful age structures can sustain growth even as fertility declines.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-africa-population"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 101,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic296",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-africa-population-001",
+      "title": "Africa population",
+      "markdown": "courses/africa-population/lessons/001.md",
+      "sourceIds": [
+        "source-africa-population-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-africa-population",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-africa-population-002",
+      "title": "Population growth and decline",
+      "markdown": "courses/africa-population/lessons/002.md",
+      "sourceIds": [
+        "source-africa-population-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-growth-and-decline",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-africa-population-003",
+      "title": "Urbanization",
+      "markdown": "courses/africa-population/lessons/003.md",
+      "sourceIds": [
+        "source-africa-population-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-urbanization",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-africa-population-004",
+      "title": "Africa",
+      "markdown": "courses/africa-population/lessons/004.md",
+      "sourceIds": [
+        "source-africa-population-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-africa",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-migration",
+    "course-urbanization",
+    "course-labor-force-participation"
+  ],
+  "assets": [],
+  "sources": "courses/africa-population/sources.json",
+  "quizzes": "courses/africa-population/quizzes.json",
+  "guideId": "discipline-demographics"
+}

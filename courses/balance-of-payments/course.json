@@ -1,0 +1,95 @@
+{
+  "id": "course-balance-of-payments",
+  "title": "Balance of payments",
+  "description": "The current account covers trade, income and transfers. Financial flows provide accounting counterparts.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-balance-of-payments"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 122,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic171",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-balance-of-payments-001",
+      "title": "Balance of payments",
+      "markdown": "courses/balance-of-payments/lessons/001.md",
+      "sourceIds": [
+        "source-balance-of-payments-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-balance-of-payments",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-balance-of-payments-002",
+      "title": "Trade deficits",
+      "markdown": "courses/balance-of-payments/lessons/002.md",
+      "sourceIds": [
+        "source-balance-of-payments-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-trade-deficits",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-balance-of-payments-003",
+      "title": "Foreign exchange",
+      "markdown": "courses/balance-of-payments/lessons/003.md",
+      "sourceIds": [
+        "source-balance-of-payments-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-foreign-exchange",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-balance-of-payments-004",
+      "title": "Sovereign debt",
+      "markdown": "courses/balance-of-payments/lessons/004.md",
+      "sourceIds": [
+        "source-balance-of-payments-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sovereign-debt",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-quantitative-easing-and-tightening",
+    "course-economic-sanctions",
+    "course-swift-settlement"
+  ],
+  "assets": [],
+  "sources": "courses/balance-of-payments/sources.json",
+  "quizzes": "courses/balance-of-payments/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

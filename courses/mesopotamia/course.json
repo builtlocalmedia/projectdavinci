@@ -1,0 +1,95 @@
+{
+  "id": "course-mesopotamia",
+  "title": "Mesopotamia",
+  "description": "Southern Mesopotamian cities coordinated irrigation, storage and exchange. Clay tablets preserve many transactions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-mesopotamia"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic215",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-mesopotamia-001",
+      "title": "Mesopotamia",
+      "markdown": "courses/mesopotamia/lessons/001.md",
+      "sourceIds": [
+        "source-mesopotamia-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mesopotamia",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mesopotamia-002",
+      "title": "First civilizations",
+      "markdown": "courses/mesopotamia/lessons/002.md",
+      "sourceIds": [
+        "source-mesopotamia-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-first-civilizations",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mesopotamia-003",
+      "title": "Babylonian Empire",
+      "markdown": "courses/mesopotamia/lessons/003.md",
+      "sourceIds": [
+        "source-mesopotamia-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-babylonian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mesopotamia-004",
+      "title": "Transboundary river disputes",
+      "markdown": "courses/mesopotamia/lessons/004.md",
+      "sourceIds": [
+        "source-mesopotamia-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transboundary-river-disputes",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ancient-egypt",
+    "course-assyrian-empire",
+    "course-babylonian-empire"
+  ],
+  "assets": [],
+  "sources": "courses/mesopotamia/sources.json",
+  "quizzes": "courses/mesopotamia/quizzes.json",
+  "guideId": "discipline-world-history"
+}

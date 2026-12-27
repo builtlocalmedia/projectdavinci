@@ -1,0 +1,95 @@
+{
+  "id": "course-nuclear-deterrence",
+  "title": "Nuclear deterrence",
+  "description": "Deterrence depends on perceived capability, credibility and communication.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-nuclear-deterrence"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic187",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-nuclear-deterrence-001",
+      "title": "Nuclear deterrence",
+      "markdown": "courses/nuclear-deterrence/lessons/001.md",
+      "sourceIds": [
+        "source-nuclear-deterrence-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-deterrence",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nuclear-deterrence-002",
+      "title": "Mutual assured destruction",
+      "markdown": "courses/nuclear-deterrence/lessons/002.md",
+      "sourceIds": [
+        "source-nuclear-deterrence-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mutual-assured-destruction",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nuclear-deterrence-003",
+      "title": "Submarines and deterrence",
+      "markdown": "courses/nuclear-deterrence/lessons/003.md",
+      "sourceIds": [
+        "source-nuclear-deterrence-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-submarines-and-deterrence",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nuclear-deterrence-004",
+      "title": "Security dilemma",
+      "markdown": "courses/nuclear-deterrence/lessons/004.md",
+      "sourceIds": [
+        "source-nuclear-deterrence-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-security-dilemma",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-mutual-assured-destruction",
+    "course-nato-collective-defense",
+    "course-military-alliances"
+  ],
+  "assets": [],
+  "sources": "courses/nuclear-deterrence/sources.json",
+  "quizzes": "courses/nuclear-deterrence/quizzes.json",
+  "guideId": "discipline-strategy"
+}

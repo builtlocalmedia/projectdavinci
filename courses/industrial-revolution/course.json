@@ -1,0 +1,95 @@
+{
+  "id": "course-industrial-revolution",
+  "title": "Industrial Revolution",
+  "description": "Fossil energy, mechanization and factory organization expanded output per worker in key sectors.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-industrial-revolution"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic230",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-industrial-revolution-001",
+      "title": "Industrial Revolution",
+      "markdown": "courses/industrial-revolution/lessons/001.md",
+      "sourceIds": [
+        "source-industrial-revolution-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-industrial-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-industrial-revolution-002",
+      "title": "Coal and industry",
+      "markdown": "courses/industrial-revolution/lessons/002.md",
+      "sourceIds": [
+        "source-industrial-revolution-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-coal-and-industry",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-industrial-revolution-003",
+      "title": "Creative destruction",
+      "markdown": "courses/industrial-revolution/lessons/003.md",
+      "sourceIds": [
+        "source-industrial-revolution-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-creative-destruction",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-industrial-revolution-004",
+      "title": "Productivity and growth",
+      "markdown": "courses/industrial-revolution/lessons/004.md",
+      "sourceIds": [
+        "source-industrial-revolution-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-british-empire",
+    "course-american-revolution",
+    "course-napoleonic-wars"
+  ],
+  "assets": [],
+  "sources": "courses/industrial-revolution/sources.json",
+  "quizzes": "courses/industrial-revolution/quizzes.json",
+  "guideId": "discipline-world-history"
+}

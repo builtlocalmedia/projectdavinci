@@ -1,0 +1,95 @@
+{
+  "id": "course-middle-income-trap",
+  "title": "Middle income trap",
+  "description": "Early growth through labor shifts and imitation may slow as wages rise.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-middle-income-trap"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 114,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic332",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-middle-income-trap-001",
+      "title": "Middle income trap",
+      "markdown": "courses/middle-income-trap/lessons/001.md",
+      "sourceIds": [
+        "source-middle-income-trap-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-middle-income-trap",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-middle-income-trap-002",
+      "title": "Productivity and growth",
+      "markdown": "courses/middle-income-trap/lessons/002.md",
+      "sourceIds": [
+        "source-middle-income-trap-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-middle-income-trap-003",
+      "title": "India demographics",
+      "markdown": "courses/middle-income-trap/lessons/003.md",
+      "sourceIds": [
+        "source-middle-income-trap-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-india-demographics",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-middle-income-trap-004",
+      "title": "Automation and labor shortages",
+      "markdown": "courses/middle-income-trap/lessons/004.md",
+      "sourceIds": [
+        "source-middle-income-trap-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-automation-and-labor-shortages",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thucydides-trap",
+    "course-jevons-paradox",
+    "course-lindy-effect"
+  ],
+  "assets": [],
+  "sources": "courses/middle-income-trap/sources.json",
+  "quizzes": "courses/middle-income-trap/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

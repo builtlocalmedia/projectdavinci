@@ -1,0 +1,95 @@
+{
+  "id": "course-coal-and-industry",
+  "title": "Coal and industry",
+  "description": "Coking coal supplies carbon and structural support in conventional blast furnaces.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-coal-and-industry"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 122,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic55",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-coal-and-industry-001",
+      "title": "Coal and industry",
+      "markdown": "courses/coal-and-industry/lessons/001.md",
+      "sourceIds": [
+        "source-coal-and-industry-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-coal-and-industry",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-coal-and-industry-002",
+      "title": "Industrial Revolution",
+      "markdown": "courses/coal-and-industry/lessons/002.md",
+      "sourceIds": [
+        "source-coal-and-industry-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-industrial-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-coal-and-industry-003",
+      "title": "Thermodynamics",
+      "markdown": "courses/coal-and-industry/lessons/003.md",
+      "sourceIds": [
+        "source-coal-and-industry-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-thermodynamics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-coal-and-industry-004",
+      "title": "Inflation and deflation",
+      "markdown": "courses/coal-and-industry/lessons/004.md",
+      "sourceIds": [
+        "source-coal-and-industry-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inflation-and-deflation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-solar-and-wind-economics",
+    "course-battery-storage",
+    "course-hydrogen-economics"
+  ],
+  "assets": [],
+  "sources": "courses/coal-and-industry/sources.json",
+  "quizzes": "courses/coal-and-industry/quizzes.json",
+  "guideId": "discipline-energy"
+}

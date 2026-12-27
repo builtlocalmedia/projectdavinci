@@ -1,0 +1,95 @@
+{
+  "id": "course-apollo-program",
+  "title": "Apollo program",
+  "description": "Apollo separated lunar landing from the spacecraft needed to return to Earth.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-apollo-program"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 98,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic263",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-apollo-program-001",
+      "title": "Apollo program",
+      "markdown": "courses/apollo-program/lessons/001.md",
+      "sourceIds": [
+        "source-apollo-program-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-apollo-program",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-apollo-program-002",
+      "title": "Space race",
+      "markdown": "courses/apollo-program/lessons/002.md",
+      "sourceIds": [
+        "source-apollo-program-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-race",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-apollo-program-003",
+      "title": "Rocket propulsion",
+      "markdown": "courses/apollo-program/lessons/003.md",
+      "sourceIds": [
+        "source-apollo-program-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-rocket-propulsion",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-apollo-program-004",
+      "title": "Lunar economics",
+      "markdown": "courses/apollo-program/lessons/004.md",
+      "sourceIds": [
+        "source-apollo-program-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lunar-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-space-race",
+    "course-spacex-commercial-spaceflight",
+    "course-china-space-program"
+  ],
+  "assets": [],
+  "sources": "courses/apollo-program/sources.json",
+  "quizzes": "courses/apollo-program/quizzes.json",
+  "guideId": "discipline-space"
+}

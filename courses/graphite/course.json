@@ -1,0 +1,95 @@
+{
+  "id": "course-graphite",
+  "title": "Graphite",
+  "description": "Graphite stores lithium in many battery anodes. Both natural and synthetic routes require processing.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-graphite"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 95,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic69",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-graphite-001",
+      "title": "Graphite",
+      "markdown": "courses/graphite/lessons/001.md",
+      "sourceIds": [
+        "source-graphite-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-graphite",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-graphite-002",
+      "title": "Lithium",
+      "markdown": "courses/graphite/lessons/002.md",
+      "sourceIds": [
+        "source-graphite-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lithium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-graphite-003",
+      "title": "Battery storage",
+      "markdown": "courses/graphite/lessons/003.md",
+      "sourceIds": [
+        "source-graphite-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-battery-storage",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-graphite-004",
+      "title": "Supply chain resilience",
+      "markdown": "courses/graphite/lessons/004.md",
+      "sourceIds": [
+        "source-graphite-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-supply-chain-resilience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-potash",
+    "course-phosphate-rock",
+    "course-neon-gas"
+  ],
+  "assets": [],
+  "sources": "courses/graphite/sources.json",
+  "quizzes": "courses/graphite/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-advanced-packaging",
+  "title": "Advanced packaging",
+  "description": "Advanced packages connect multiple dies through dense wiring or stacking.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-advanced-packaging"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 100,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic149",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-advanced-packaging-001",
+      "title": "Advanced packaging",
+      "markdown": "courses/advanced-packaging/lessons/001.md",
+      "sourceIds": [
+        "source-advanced-packaging-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-advanced-packaging",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-advanced-packaging-002",
+      "title": "Chiplets",
+      "markdown": "courses/advanced-packaging/lessons/002.md",
+      "sourceIds": [
+        "source-advanced-packaging-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chiplets",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-advanced-packaging-003",
+      "title": "HBM manufacturing",
+      "markdown": "courses/advanced-packaging/lessons/003.md",
+      "sourceIds": [
+        "source-advanced-packaging-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hbm-manufacturing",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-advanced-packaging-004",
+      "title": "High bandwidth memory",
+      "markdown": "courses/advanced-packaging/lessons/004.md",
+      "sourceIds": [
+        "source-advanced-packaging-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-bandwidth-memory",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-chiplets",
+    "course-hbm-manufacturing",
+    "course-tsmc-samsung-intel"
+  ],
+  "assets": [],
+  "sources": "courses/advanced-packaging/sources.json",
+  "quizzes": "courses/advanced-packaging/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

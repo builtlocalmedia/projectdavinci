@@ -1,0 +1,143 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "markdown",
+    "sourceIds",
+    "thumbnail",
+    "originalCourseId",
+    "related",
+    "sourceCategory",
+    "role",
+    "interactive"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "markdown": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]+$"
+      }
+    },
+    "thumbnail": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "originalCourseId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]+$"
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "courseId",
+          "lessonId"
+        ],
+        "properties": {
+          "courseId": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]+$"
+          },
+          "lessonId": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]+$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sourceCategory": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "type": "string",
+      "minLength": 1
+    },
+    "interactive": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "label",
+            "inputLabel",
+            "minDays",
+            "maxDays",
+            "defaultDays",
+            "formula",
+            "example",
+            "caption"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "weekly-fleet"
+              ]
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "inputLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minDays": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "maxDays": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "defaultDays": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "formula": {
+              "type": "string",
+              "minLength": 1
+            },
+            "example": {
+              "type": "string",
+              "minLength": 1
+            },
+            "caption": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

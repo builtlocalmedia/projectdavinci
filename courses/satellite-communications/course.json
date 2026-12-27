@@ -1,0 +1,95 @@
+{
+  "id": "course-satellite-communications",
+  "title": "Satellite communications",
+  "description": "Radio links connect ground terminals through orbiting relays.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-satellite-communications"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 102,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic204",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-satellite-communications-001",
+      "title": "Satellite communications",
+      "markdown": "courses/satellite-communications/lessons/001.md",
+      "sourceIds": [
+        "source-satellite-communications-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellite-communications",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-satellite-communications-002",
+      "title": "LEO constellations",
+      "markdown": "courses/satellite-communications/lessons/002.md",
+      "sourceIds": [
+        "source-satellite-communications-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-leo-constellations",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-satellite-communications-003",
+      "title": "Orbital regimes",
+      "markdown": "courses/satellite-communications/lessons/003.md",
+      "sourceIds": [
+        "source-satellite-communications-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-regimes",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-satellite-communications-004",
+      "title": "Spectrum allocation",
+      "markdown": "courses/satellite-communications/lessons/004.md",
+      "sourceIds": [
+        "source-satellite-communications-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-spectrum-allocation",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-leo-constellations",
+    "course-gps-alternatives",
+    "course-atomic-clocks"
+  ],
+  "assets": [],
+  "sources": "courses/satellite-communications/sources.json",
+  "quizzes": "courses/satellite-communications/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

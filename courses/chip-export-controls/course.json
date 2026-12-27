@@ -1,0 +1,95 @@
+{
+  "id": "course-chip-export-controls",
+  "title": "Chip export controls",
+  "description": "Controls may target equipment, performance levels, destinations or end users.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-chip-export-controls"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 102,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic157",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-chip-export-controls-001",
+      "title": "Chip export controls",
+      "markdown": "courses/chip-export-controls/lessons/001.md",
+      "sourceIds": [
+        "source-chip-export-controls-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-export-controls",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chip-export-controls-002",
+      "title": "China semiconductor industry",
+      "markdown": "courses/chip-export-controls/lessons/002.md",
+      "sourceIds": [
+        "source-chip-export-controls-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-semiconductor-industry",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chip-export-controls-003",
+      "title": "Economic sanctions",
+      "markdown": "courses/chip-export-controls/lessons/003.md",
+      "sourceIds": [
+        "source-chip-export-controls-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-sanctions",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chip-export-controls-004",
+      "title": "Rare earths",
+      "markdown": "courses/chip-export-controls/lessons/004.md",
+      "sourceIds": [
+        "source-chip-export-controls-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-rare-earths",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-rare-earths",
+    "course-supply-chain-resilience",
+    "course-robotics-and-automation"
+  ],
+  "assets": [],
+  "sources": "courses/chip-export-controls/sources.json",
+  "quizzes": "courses/chip-export-controls/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

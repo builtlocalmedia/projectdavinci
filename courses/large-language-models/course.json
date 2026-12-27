@@ -1,0 +1,95 @@
+{
+  "id": "course-large-language-models",
+  "title": "Large language models",
+  "description": "Autoregressive models estimate the next token conditional on previous tokens.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-large-language-models"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic107",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-large-language-models-001",
+      "title": "Large language models",
+      "markdown": "courses/large-language-models/lessons/001.md",
+      "sourceIds": [
+        "source-large-language-models-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-large-language-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-large-language-models-002",
+      "title": "Transformers",
+      "markdown": "courses/large-language-models/lessons/002.md",
+      "sourceIds": [
+        "source-large-language-models-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformers",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-large-language-models-003",
+      "title": "Tokenization",
+      "markdown": "courses/large-language-models/lessons/003.md",
+      "sourceIds": [
+        "source-large-language-models-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tokenization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-large-language-models-004",
+      "title": "Training vs inference",
+      "markdown": "courses/large-language-models/lessons/004.md",
+      "sourceIds": [
+        "source-large-language-models-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-training-vs-inference",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-context-windows",
+    "course-training-vs-inference",
+    "course-reinforcement-learning"
+  ],
+  "assets": [],
+  "sources": "courses/large-language-models/sources.json",
+  "quizzes": "courses/large-language-models/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

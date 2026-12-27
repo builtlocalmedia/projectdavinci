@@ -1,0 +1,95 @@
+{
+  "id": "course-network-effects",
+  "title": "Network effects",
+  "description": "A service gains value as more compatible participants join.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-network-effects"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic326",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-network-effects-001",
+      "title": "Network effects",
+      "markdown": "courses/network-effects/lessons/001.md",
+      "sourceIds": [
+        "source-network-effects-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-network-effects",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-network-effects-002",
+      "title": "Internet exchange points",
+      "markdown": "courses/network-effects/lessons/002.md",
+      "sourceIds": [
+        "source-network-effects-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-internet-exchange-points",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-network-effects-003",
+      "title": "SWIFT settlement",
+      "markdown": "courses/network-effects/lessons/003.md",
+      "sourceIds": [
+        "source-network-effects-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-swift-settlement",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-network-effects-004",
+      "title": "Path dependence",
+      "markdown": "courses/network-effects/lessons/004.md",
+      "sourceIds": [
+        "source-network-effects-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-path-dependence",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-tragedy-of-the-commons",
+    "course-security-dilemma",
+    "course-resource-curse"
+  ],
+  "assets": [],
+  "sources": "courses/network-effects/sources.json",
+  "quizzes": "courses/network-effects/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

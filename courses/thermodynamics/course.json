@@ -1,0 +1,95 @@
+{
+  "id": "course-thermodynamics",
+  "title": "Thermodynamics",
+  "description": "Energy is conserved, but a cyclic heat engine must reject some heat to a cooler reservoir.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-thermodynamics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 116,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic240",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-thermodynamics-001",
+      "title": "Thermodynamics",
+      "markdown": "courses/thermodynamics/lessons/001.md",
+      "sourceIds": [
+        "source-thermodynamics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-thermodynamics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-thermodynamics-002",
+      "title": "Entropy",
+      "markdown": "courses/thermodynamics/lessons/002.md",
+      "sourceIds": [
+        "source-thermodynamics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-entropy",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-thermodynamics-003",
+      "title": "Jet engines",
+      "markdown": "courses/thermodynamics/lessons/003.md",
+      "sourceIds": [
+        "source-thermodynamics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-jet-engines",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-thermodynamics-004",
+      "title": "Liquid cooling",
+      "markdown": "courses/thermodynamics/lessons/004.md",
+      "sourceIds": [
+        "source-thermodynamics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquid-cooling",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-entropy",
+    "course-electromagnetism",
+    "course-nuclear-fission-and-fusion"
+  ],
+  "assets": [],
+  "sources": "courses/thermodynamics/sources.json",
+  "quizzes": "courses/thermodynamics/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

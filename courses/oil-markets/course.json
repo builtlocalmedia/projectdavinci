@@ -1,0 +1,95 @@
+{
+  "id": "course-oil-markets",
+  "title": "Oil markets",
+  "description": "Oil prices reflect the marginal barrel available at a particular place and date.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-oil-markets"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 118,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic43",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-oil-markets-001",
+      "title": "Oil markets",
+      "markdown": "courses/oil-markets/lessons/001.md",
+      "sourceIds": [
+        "source-oil-markets-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-markets-002",
+      "title": "Oil extraction",
+      "markdown": "courses/oil-markets/lessons/002.md",
+      "sourceIds": [
+        "source-oil-markets-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-extraction",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-markets-003",
+      "title": "Brent and WTI",
+      "markdown": "courses/oil-markets/lessons/003.md",
+      "sourceIds": [
+        "source-oil-markets-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-brent-and-wti",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-oil-markets-004",
+      "title": "Inflation and deflation",
+      "markdown": "courses/oil-markets/lessons/004.md",
+      "sourceIds": [
+        "source-oil-markets-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inflation-and-deflation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-opec-plus",
+    "course-us-shale",
+    "course-sovereign-wealth-funds"
+  ],
+  "assets": [],
+  "sources": "courses/oil-markets/sources.json",
+  "quizzes": "courses/oil-markets/quizzes.json",
+  "guideId": "discipline-energy"
+}

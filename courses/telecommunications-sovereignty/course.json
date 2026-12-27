@@ -1,0 +1,95 @@
+{
+  "id": "course-telecommunications-sovereignty",
+  "title": "Telecommunications sovereignty",
+  "description": "Governments may seek domestic control over equipment, operations or standards.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-telecommunications-sovereignty"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 102,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic209",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-telecommunications-sovereignty-001",
+      "title": "Telecommunications sovereignty",
+      "markdown": "courses/telecommunications-sovereignty/lessons/001.md",
+      "sourceIds": [
+        "source-telecommunications-sovereignty-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-telecommunications-sovereignty",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-telecommunications-sovereignty-002",
+      "title": "Data sovereignty",
+      "markdown": "courses/telecommunications-sovereignty/lessons/002.md",
+      "sourceIds": [
+        "source-telecommunications-sovereignty-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-data-sovereignty",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-telecommunications-sovereignty-003",
+      "title": "Internet fragmentation",
+      "markdown": "courses/telecommunications-sovereignty/lessons/003.md",
+      "sourceIds": [
+        "source-telecommunications-sovereignty-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-internet-fragmentation",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-telecommunications-sovereignty-004",
+      "title": "Sovereign AI",
+      "markdown": "courses/telecommunications-sovereignty/lessons/004.md",
+      "sourceIds": [
+        "source-telecommunications-sovereignty-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sovereign-ai",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-internet-fragmentation",
+    "course-cloud-infrastructure",
+    "course-data-sovereignty"
+  ],
+  "assets": [],
+  "sources": "courses/telecommunications-sovereignty/sources.json",
+  "quizzes": "courses/telecommunications-sovereignty/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

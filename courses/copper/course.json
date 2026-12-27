@@ -1,0 +1,95 @@
+{
+  "id": "course-copper",
+  "title": "Copper",
+  "description": "Copper conducts current efficiently and is widely used in wiring.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-copper"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic60",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-copper-001",
+      "title": "Copper",
+      "markdown": "courses/copper/lessons/001.md",
+      "sourceIds": [
+        "source-copper-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-copper",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-copper-002",
+      "title": "High voltage transmission",
+      "markdown": "courses/copper/lessons/002.md",
+      "sourceIds": [
+        "source-copper-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-voltage-transmission",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-copper-003",
+      "title": "Transformer shortages",
+      "markdown": "courses/copper/lessons/003.md",
+      "sourceIds": [
+        "source-copper-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformer-shortages",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-copper-004",
+      "title": "AI electricity demand",
+      "markdown": "courses/copper/lessons/004.md",
+      "sourceIds": [
+        "source-copper-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-electricity-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-lithium",
+    "course-cobalt",
+    "course-nickel"
+  ],
+  "assets": [],
+  "sources": "courses/copper/sources.json",
+  "quizzes": "courses/copper/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

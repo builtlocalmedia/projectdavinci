@@ -1,0 +1,95 @@
+{
+  "id": "course-transistor-history",
+  "title": "Transistor history",
+  "description": "Transistors replaced many vacuum-tube functions with solid-state switching and amplification.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-transistor-history"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic141",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-transistor-history-001",
+      "title": "Transistor history",
+      "markdown": "courses/transistor-history/lessons/001.md",
+      "sourceIds": [
+        "source-transistor-history-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transistor-history",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transistor-history-002",
+      "title": "Semiconductor physics",
+      "markdown": "courses/transistor-history/lessons/002.md",
+      "sourceIds": [
+        "source-transistor-history-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-semiconductor-physics",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transistor-history-003",
+      "title": "Quantum mechanics",
+      "markdown": "courses/transistor-history/lessons/003.md",
+      "sourceIds": [
+        "source-transistor-history-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-quantum-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transistor-history-004",
+      "title": "Moore’s law",
+      "markdown": "courses/transistor-history/lessons/004.md",
+      "sourceIds": [
+        "source-transistor-history-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-moores-law",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-semiconductor-physics",
+    "course-silicon-wafers",
+    "course-photolithography"
+  ],
+  "assets": [],
+  "sources": "courses/transistor-history/sources.json",
+  "quizzes": "courses/transistor-history/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

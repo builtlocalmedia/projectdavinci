@@ -1,0 +1,59 @@
+{
+  "id": "course-assyria-and-judah",
+  "title": "Assyria and the kingdom of Judah",
+  "description": "In 701 BCE the Assyrian king Sennacherib captured Lachish, a fortified city in Judah. He then had the victory represented on the walls of his palace at Nineveh.",
+  "kind": "briefing",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-assyrian-empire"
+  ],
+  "cover": "shared-assets/2.webp",
+  "chapterCount": 0,
+  "lessonCount": 1,
+  "estimatedMinutes": 1,
+  "wordCount": 124,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "briefing",
+  "originalRoute": "#read9",
+  "disciplineGuide": null,
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-assyria-and-judah-001",
+      "title": "Assyria and the kingdom of Judah",
+      "markdown": "courses/assyria-and-judah/lessons/001.md",
+      "sourceIds": [
+        "source-assyria-and-judah-001"
+      ],
+      "thumbnail": "shared-assets/2.webp",
+      "originalCourseId": "course-assyria-and-judah",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-003"
+        },
+        {
+          "courseId": "course-renaissance",
+          "lessonId": "lesson-renaissance-001"
+        }
+      ],
+      "sourceCategory": "History",
+      "role": "briefing",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power",
+    "course-renaissance"
+  ],
+  "assets": [
+    "shared-assets/2.webp"
+  ],
+  "sources": "courses/assyria-and-judah/sources.json",
+  "quizzes": "courses/assyria-and-judah/quizzes.json",
+  "guideId": null
+}

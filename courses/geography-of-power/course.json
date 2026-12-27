@@ -1,0 +1,289 @@
+{
+  "id": "course-geography-of-power",
+  "title": "The Geography of Power",
+  "description": "How rivers, borders and trade routes shape the rise and reach of nations.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-geography-of-power-short"
+  ],
+  "cover": "shared-assets/earth.webp",
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 8,
+  "wordCount": 1600,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#course",
+  "disciplineGuide": null,
+  "chapters": [
+    {
+      "id": "chapter-geography-of-power-001",
+      "title": "Geography and national power",
+      "lessonIds": [
+        "lesson-geography-of-power-001"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-power-002",
+      "title": "America’s river advantage",
+      "lessonIds": [
+        "lesson-geography-of-power-002"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-power-003",
+      "title": "Russia and strategic depth",
+      "lessonIds": [
+        "lesson-geography-of-power-003"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-power-004",
+      "title": "China’s maritime dilemma",
+      "lessonIds": [
+        "lesson-geography-of-power-004"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-power-005",
+      "title": "Oil and the Strait of Hormuz",
+      "lessonIds": [
+        "lesson-geography-of-power-005"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-power-006",
+      "title": "Sea power and the Suez detour",
+      "lessonIds": [
+        "lesson-geography-of-power-006"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-power-007",
+      "title": "Three theories of world power",
+      "lessonIds": [
+        "lesson-geography-of-power-007"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-power-008",
+      "title": "The new geography of chips",
+      "lessonIds": [
+        "lesson-geography-of-power-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geography-of-power-001",
+      "title": "Geography and national power",
+      "markdown": "courses/geography-of-power/lessons/001.md",
+      "sourceIds": [
+        "source-geography-of-power-001"
+      ],
+      "thumbnail": "shared-assets/0.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-002"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-004"
+        }
+      ],
+      "sourceCategory": "Geopolitics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-002",
+      "title": "America’s river advantage",
+      "markdown": "courses/geography-of-power/lessons/002.md",
+      "sourceIds": [
+        "source-geography-of-power-002"
+      ],
+      "thumbnail": "shared-assets/0.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-001"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-006"
+        }
+      ],
+      "sourceCategory": "Economics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-003",
+      "title": "Russia and strategic depth",
+      "markdown": "courses/geography-of-power/lessons/003.md",
+      "sourceIds": [
+        "source-geography-of-power-003"
+      ],
+      "thumbnail": "shared-assets/0.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-assyria-and-judah",
+          "lessonId": "lesson-assyria-and-judah-001"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-007"
+        }
+      ],
+      "sourceCategory": "History",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-004",
+      "title": "China’s maritime dilemma",
+      "markdown": "courses/geography-of-power/lessons/004.md",
+      "sourceIds": [
+        "source-geography-of-power-004"
+      ],
+      "thumbnail": "shared-assets/3.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-005"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-008"
+        }
+      ],
+      "sourceCategory": "Geopolitics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-005",
+      "title": "Oil and the Strait of Hormuz",
+      "markdown": "courses/geography-of-power/lessons/005.md",
+      "sourceIds": [
+        "source-geography-of-power-005"
+      ],
+      "thumbnail": "shared-assets/3.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-004"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-006"
+        }
+      ],
+      "sourceCategory": "Energy",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-006",
+      "title": "Sea power and the Suez detour",
+      "markdown": "courses/geography-of-power/lessons/006.md",
+      "sourceIds": [
+        "source-geography-of-power-006"
+      ],
+      "thumbnail": "shared-assets/3.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-005"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-002"
+        }
+      ],
+      "sourceCategory": "Economics",
+      "role": "chapter",
+      "interactive": {
+        "type": "weekly-fleet",
+        "label": "Round trip",
+        "inputLabel": "Round trip days",
+        "minDays": 70,
+        "maxDays": 140,
+        "defaultDays": 91,
+        "formula": "ceil(days / 7)",
+        "example": "91 days → 13 ships",
+        "caption": "One weekly sailing, rounded up to whole vessels."
+      }
+    },
+    {
+      "id": "lesson-geography-of-power-007",
+      "title": "Three theories of world power",
+      "markdown": "courses/geography-of-power/lessons/007.md",
+      "sourceIds": [
+        "source-geography-of-power-007"
+      ],
+      "thumbnail": "shared-assets/0.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-004"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-003"
+        }
+      ],
+      "sourceCategory": "Geopolitics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-power-008",
+      "title": "The new geography of chips",
+      "markdown": "courses/geography-of-power/lessons/008.md",
+      "sourceIds": [
+        "source-geography-of-power-008"
+      ],
+      "thumbnail": "shared-assets/0.webp",
+      "originalCourseId": "course-geography-of-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-004"
+        },
+        {
+          "courseId": "course-renaissance",
+          "lessonId": "lesson-renaissance-001"
+        }
+      ],
+      "sourceCategory": "Technology",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-assyria-and-judah",
+    "course-renaissance"
+  ],
+  "assets": [
+    "shared-assets/0.webp",
+    "shared-assets/3.webp",
+    "shared-assets/earth.webp"
+  ],
+  "sources": "courses/geography-of-power/sources.json",
+  "quizzes": "courses/geography-of-power/quizzes.json",
+  "guideId": null
+}

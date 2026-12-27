@@ -1,0 +1,95 @@
+{
+  "id": "course-china-space-program",
+  "title": "China space program",
+  "description": "China’s crewed station, lunar exploration and navigation programs serve distinct purposes.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-china-space-program"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 98,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic266",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-china-space-program-001",
+      "title": "China space program",
+      "markdown": "courses/china-space-program/lessons/001.md",
+      "sourceIds": [
+        "source-china-space-program-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-space-program",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-space-program-002",
+      "title": "Space race",
+      "markdown": "courses/china-space-program/lessons/002.md",
+      "sourceIds": [
+        "source-china-space-program-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-race",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-space-program-003",
+      "title": "GPS alternatives",
+      "markdown": "courses/china-space-program/lessons/003.md",
+      "sourceIds": [
+        "source-china-space-program-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gps-alternatives",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-space-program-004",
+      "title": "Space security",
+      "markdown": "courses/china-space-program/lessons/004.md",
+      "sourceIds": [
+        "source-china-space-program-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-security",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-lunar-economics",
+    "course-asteroid-mining",
+    "course-space-debris"
+  ],
+  "assets": [],
+  "sources": "courses/china-space-program/sources.json",
+  "quizzes": "courses/china-space-program/quizzes.json",
+  "guideId": "discipline-space"
+}

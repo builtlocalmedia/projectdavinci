@@ -1,0 +1,95 @@
+{
+  "id": "course-reusable-rockets",
+  "title": "Reusable rockets",
+  "description": "Recovering a booster trades payload and recovery expenses against manufacturing savings.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-reusable-rockets"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic261",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-reusable-rockets-001",
+      "title": "Reusable rockets",
+      "markdown": "courses/reusable-rockets/lessons/001.md",
+      "sourceIds": [
+        "source-reusable-rockets-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reusable-rockets",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reusable-rockets-002",
+      "title": "Rocket propulsion",
+      "markdown": "courses/reusable-rockets/lessons/002.md",
+      "sourceIds": [
+        "source-reusable-rockets-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-rocket-propulsion",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reusable-rockets-003",
+      "title": "Launch economics",
+      "markdown": "courses/reusable-rockets/lessons/003.md",
+      "sourceIds": [
+        "source-reusable-rockets-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-launch-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reusable-rockets-004",
+      "title": "SpaceX commercial spaceflight",
+      "markdown": "courses/reusable-rockets/lessons/004.md",
+      "sourceIds": [
+        "source-reusable-rockets-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-spacex-commercial-spaceflight",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-launch-economics",
+    "course-apollo-program",
+    "course-space-race"
+  ],
+  "assets": [],
+  "sources": "courses/reusable-rockets/sources.json",
+  "quizzes": "courses/reusable-rockets/quizzes.json",
+  "guideId": "discipline-space"
+}

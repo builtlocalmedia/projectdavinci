@@ -1,0 +1,95 @@
+{
+  "id": "course-financial-network-infrastructure",
+  "title": "Financial network infrastructure",
+  "description": "Financial infrastructure links messaging, clearing and final settlement.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-connectivity"
+  ],
+  "subjectIds": [
+    "subject-financial-network-infrastructure"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 101,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic213",
+  "disciplineGuide": {
+    "title": "Trace a service",
+    "method": "Draw physical paths first, then commercial and logical connections. Identify which provider operates each link and where a shared facility or clock underlies several services.",
+    "example": "Two nominally independent services can both disappear after one utility failure. Independence is a property of failure modes, not the number of contracts."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-financial-network-infrastructure-001",
+      "title": "Financial network infrastructure",
+      "markdown": "courses/financial-network-infrastructure/lessons/001.md",
+      "sourceIds": [
+        "source-financial-network-infrastructure-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-financial-network-infrastructure",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-financial-network-infrastructure-002",
+      "title": "SWIFT settlement",
+      "markdown": "courses/financial-network-infrastructure/lessons/002.md",
+      "sourceIds": [
+        "source-financial-network-infrastructure-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-swift-settlement",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-financial-network-infrastructure-003",
+      "title": "Atomic clocks",
+      "markdown": "courses/financial-network-infrastructure/lessons/003.md",
+      "sourceIds": [
+        "source-financial-network-infrastructure-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atomic-clocks",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-financial-network-infrastructure-004",
+      "title": "Banking crises",
+      "markdown": "courses/financial-network-infrastructure/lessons/004.md",
+      "sourceIds": [
+        "source-financial-network-infrastructure-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-submarine-cables",
+    "course-cable-landing-stations",
+    "course-internet-exchange-points"
+  ],
+  "assets": [],
+  "sources": "courses/financial-network-infrastructure/sources.json",
+  "quizzes": "courses/financial-network-infrastructure/quizzes.json",
+  "guideId": "discipline-connectivity"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "course-renaissance",
+  "title": "The Renaissance in Florence",
+  "description": "A portrait could do political work. In sixteenth-century Florence, the Medici needed people to see a ruling dynasty as a natural feature of a city with a republican past.",
+  "kind": "briefing",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-renaissance-short"
+  ],
+  "cover": "shared-assets/1.webp",
+  "chapterCount": 0,
+  "lessonCount": 1,
+  "estimatedMinutes": 1,
+  "wordCount": 131,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "briefing",
+  "originalRoute": "#read8",
+  "disciplineGuide": null,
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-renaissance-001",
+      "title": "The Renaissance in Florence",
+      "markdown": "courses/renaissance/lessons/001.md",
+      "sourceIds": [
+        "source-renaissance-001"
+      ],
+      "thumbnail": "shared-assets/1.webp",
+      "originalCourseId": "course-renaissance",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-008"
+        },
+        {
+          "courseId": "course-assyria-and-judah",
+          "lessonId": "lesson-assyria-and-judah-001"
+        }
+      ],
+      "sourceCategory": "History",
+      "role": "briefing",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-assyria-and-judah",
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/1.webp"
+  ],
+  "sources": "courses/renaissance/sources.json",
+  "quizzes": "courses/renaissance/quizzes.json",
+  "guideId": null
+}

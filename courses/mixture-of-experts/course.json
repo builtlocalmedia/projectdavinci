@@ -1,0 +1,95 @@
+{
+  "id": "course-mixture-of-experts",
+  "title": "Mixture of experts",
+  "description": "A router selects a subset of expert networks for each token.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-mixture-of-experts"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic113",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-mixture-of-experts-001",
+      "title": "Mixture of experts",
+      "markdown": "courses/mixture-of-experts/lessons/001.md",
+      "sourceIds": [
+        "source-mixture-of-experts-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mixture-of-experts",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mixture-of-experts-002",
+      "title": "Transformers",
+      "markdown": "courses/mixture-of-experts/lessons/002.md",
+      "sourceIds": [
+        "source-mixture-of-experts-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformers",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mixture-of-experts-003",
+      "title": "AI networking",
+      "markdown": "courses/mixture-of-experts/lessons/003.md",
+      "sourceIds": [
+        "source-mixture-of-experts-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-networking",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mixture-of-experts-004",
+      "title": "High bandwidth memory",
+      "markdown": "courses/mixture-of-experts/lessons/004.md",
+      "sourceIds": [
+        "source-mixture-of-experts-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-bandwidth-memory",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-transformers",
+    "course-distributed-model-training",
+    "course-collective-communications"
+  ],
+  "assets": [],
+  "sources": "courses/mixture-of-experts/sources.json",
+  "quizzes": "courses/mixture-of-experts/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

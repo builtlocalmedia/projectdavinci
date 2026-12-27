@@ -1,0 +1,95 @@
+{
+  "id": "course-agricultural-automation",
+  "title": "Agricultural automation",
+  "description": "Guidance systems, sensors and automated application can target inputs more precisely.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-agricultural-automation"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic288",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-agricultural-automation-001",
+      "title": "Agricultural automation",
+      "markdown": "courses/agricultural-automation/lessons/001.md",
+      "sourceIds": [
+        "source-agricultural-automation-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-automation",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-automation-002",
+      "title": "Robotics and automation",
+      "markdown": "courses/agricultural-automation/lessons/002.md",
+      "sourceIds": [
+        "source-agricultural-automation-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-automation",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-automation-003",
+      "title": "Agricultural economics",
+      "markdown": "courses/agricultural-automation/lessons/003.md",
+      "sourceIds": [
+        "source-agricultural-automation-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-economics",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-automation-004",
+      "title": "Automation and labor shortages",
+      "markdown": "courses/agricultural-automation/lessons/004.md",
+      "sourceIds": [
+        "source-agricultural-automation-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-automation-and-labor-shortages",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-fisheries",
+    "course-global-food-production",
+    "course-agricultural-economics"
+  ],
+  "assets": [],
+  "sources": "courses/agricultural-automation/sources.json",
+  "quizzes": "courses/agricultural-automation/quizzes.json",
+  "guideId": "discipline-food-water"
+}

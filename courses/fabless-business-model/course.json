@@ -1,0 +1,95 @@
+{
+  "id": "course-fabless-business-model",
+  "title": "Fabless business model",
+  "description": "Fabless firms design chips and contract fabrication.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-fabless-business-model"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic153",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-fabless-business-model-001",
+      "title": "Fabless business model",
+      "markdown": "courses/fabless-business-model/lessons/001.md",
+      "sourceIds": [
+        "source-fabless-business-model-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fabless-business-model",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fabless-business-model-002",
+      "title": "TSMC Samsung Intel",
+      "markdown": "courses/fabless-business-model/lessons/002.md",
+      "sourceIds": [
+        "source-fabless-business-model-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tsmc-samsung-intel",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fabless-business-model-003",
+      "title": "Broadcom",
+      "markdown": "courses/fabless-business-model/lessons/003.md",
+      "sourceIds": [
+        "source-fabless-business-model-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-broadcom",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fabless-business-model-004",
+      "title": "Economies of scale",
+      "markdown": "courses/fabless-business-model/lessons/004.md",
+      "sourceIds": [
+        "source-fabless-business-model-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economies-of-scale",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-broadcom",
+    "course-chipmaking-equipment",
+    "course-china-semiconductor-industry"
+  ],
+  "assets": [],
+  "sources": "courses/fabless-business-model/sources.json",
+  "quizzes": "courses/fabless-business-model/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

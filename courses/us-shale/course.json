@@ -1,0 +1,95 @@
+{
+  "id": "course-us-shale",
+  "title": "US shale",
+  "description": "Horizontal wells access long stretches of tight rock. Early production can decline rapidly.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-us-shale"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic49",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-us-shale-001",
+      "title": "US shale",
+      "markdown": "courses/us-shale/lessons/001.md",
+      "sourceIds": [
+        "source-us-shale-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-shale",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-shale-002",
+      "title": "Oil extraction",
+      "markdown": "courses/us-shale/lessons/002.md",
+      "sourceIds": [
+        "source-us-shale-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-extraction",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-shale-003",
+      "title": "Natural gas production",
+      "markdown": "courses/us-shale/lessons/003.md",
+      "sourceIds": [
+        "source-us-shale-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-production",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-shale-004",
+      "title": "OPEC plus",
+      "markdown": "courses/us-shale/lessons/004.md",
+      "sourceIds": [
+        "source-us-shale-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-opec-plus",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-oil-markets",
+    "course-opec-plus",
+    "course-sovereign-wealth-funds"
+  ],
+  "assets": [],
+  "sources": "courses/us-shale/sources.json",
+  "quizzes": "courses/us-shale/quizzes.json",
+  "guideId": "discipline-energy"
+}

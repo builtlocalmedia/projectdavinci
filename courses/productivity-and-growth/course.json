@@ -1,0 +1,95 @@
+{
+  "id": "course-productivity-and-growth",
+  "title": "Productivity and growth",
+  "description": "Output per hour can rise through capital investment, skills or better organization.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-productivity-and-growth"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic180",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-productivity-and-growth-001",
+      "title": "Productivity and growth",
+      "markdown": "courses/productivity-and-growth/lessons/001.md",
+      "sourceIds": [
+        "source-productivity-and-growth-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-productivity-and-growth-002",
+      "title": "Automation and labor shortages",
+      "markdown": "courses/productivity-and-growth/lessons/002.md",
+      "sourceIds": [
+        "source-productivity-and-growth-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-automation-and-labor-shortages",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-productivity-and-growth-003",
+      "title": "Creative destruction",
+      "markdown": "courses/productivity-and-growth/lessons/003.md",
+      "sourceIds": [
+        "source-productivity-and-growth-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-creative-destruction",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-productivity-and-growth-004",
+      "title": "Labor force participation",
+      "markdown": "courses/productivity-and-growth/lessons/004.md",
+      "sourceIds": [
+        "source-productivity-and-growth-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-labor-force-participation",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-physical-ai",
+    "course-robotics-and-automation",
+    "course-automation-and-labor-shortages"
+  ],
+  "assets": [],
+  "sources": "courses/productivity-and-growth/sources.json",
+  "quizzes": "courses/productivity-and-growth/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

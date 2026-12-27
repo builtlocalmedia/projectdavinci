@@ -1,0 +1,95 @@
+{
+  "id": "course-india",
+  "title": "India",
+  "description": "India straddles routes between the Gulf and East Asia while importing much of its crude.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-india"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 123,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic20",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-india-001",
+      "title": "India",
+      "markdown": "courses/india/lessons/001.md",
+      "sourceIds": [
+        "source-india-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-india",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-india-002",
+      "title": "Oil markets",
+      "markdown": "courses/india/lessons/002.md",
+      "sourceIds": [
+        "source-india-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-india-003",
+      "title": "Strait of Malacca",
+      "markdown": "courses/india/lessons/003.md",
+      "sourceIds": [
+        "source-india-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-malacca",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-india-004",
+      "title": "Foreign exchange",
+      "markdown": "courses/india/lessons/004.md",
+      "sourceIds": [
+        "source-india-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-foreign-exchange",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-africa",
+    "course-arctic",
+    "course-taiwan"
+  ],
+  "assets": [],
+  "sources": "courses/india/sources.json",
+  "quizzes": "courses/india/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

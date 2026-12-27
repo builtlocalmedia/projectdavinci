@@ -1,0 +1,95 @@
+{
+  "id": "course-grain-exporters",
+  "title": "Grain exporters",
+  "description": "Exportable surplus equals supply remaining after domestic use and stock decisions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-grain-exporters"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 115,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic281",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-grain-exporters-001",
+      "title": "Grain exporters",
+      "markdown": "courses/grain-exporters/lessons/001.md",
+      "sourceIds": [
+        "source-grain-exporters-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-exporters",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grain-exporters-002",
+      "title": "Grain and soybean markets",
+      "markdown": "courses/grain-exporters/lessons/002.md",
+      "sourceIds": [
+        "source-grain-exporters-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-and-soybean-markets",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grain-exporters-003",
+      "title": "Ukrainian agriculture",
+      "markdown": "courses/grain-exporters/lessons/003.md",
+      "sourceIds": [
+        "source-grain-exporters-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ukrainian-agriculture",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grain-exporters-004",
+      "title": "Turkish Straits",
+      "markdown": "courses/grain-exporters/lessons/004.md",
+      "sourceIds": [
+        "source-grain-exporters-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-turkish-straits",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ukrainian-agriculture",
+    "course-water-scarcity",
+    "course-aquifer-depletion"
+  ],
+  "assets": [],
+  "sources": "courses/grain-exporters/sources.json",
+  "quizzes": "courses/grain-exporters/quizzes.json",
+  "guideId": "discipline-food-water"
+}

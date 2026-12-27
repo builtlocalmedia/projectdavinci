@@ -1,0 +1,95 @@
+{
+  "id": "course-social-mobility",
+  "title": "Social mobility",
+  "description": "Absolute mobility compares living standards across generations. Relative mobility compares ranks.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-social-mobility"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic300",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-social-mobility-001",
+      "title": "Social mobility",
+      "markdown": "courses/social-mobility/lessons/001.md",
+      "sourceIds": [
+        "source-social-mobility-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-social-mobility",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-social-mobility-002",
+      "title": "Housing affordability",
+      "markdown": "courses/social-mobility/lessons/002.md",
+      "sourceIds": [
+        "source-social-mobility-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-housing-affordability",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-social-mobility-003",
+      "title": "Labor force participation",
+      "markdown": "courses/social-mobility/lessons/003.md",
+      "sourceIds": [
+        "source-social-mobility-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-labor-force-participation",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-social-mobility-004",
+      "title": "Productivity and growth",
+      "markdown": "courses/social-mobility/lessons/004.md",
+      "sourceIds": [
+        "source-social-mobility-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-housing-affordability",
+    "course-pension-systems",
+    "course-automation-and-labor-shortages"
+  ],
+  "assets": [],
+  "sources": "courses/social-mobility/sources.json",
+  "quizzes": "courses/social-mobility/quizzes.json",
+  "guideId": "discipline-demographics"
+}

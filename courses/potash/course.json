@@ -1,0 +1,95 @@
+{
+  "id": "course-potash",
+  "title": "Potash",
+  "description": "Potash supplies potassium for crops. Bulk shipments rely on economical rail and port access.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-potash"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic70",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-potash-001",
+      "title": "Potash",
+      "markdown": "courses/potash/lessons/001.md",
+      "sourceIds": [
+        "source-potash-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-potash",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-potash-002",
+      "title": "Fertilizer production",
+      "markdown": "courses/potash/lessons/002.md",
+      "sourceIds": [
+        "source-potash-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fertilizer-production",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-potash-003",
+      "title": "Grain and soybean markets",
+      "markdown": "courses/potash/lessons/003.md",
+      "sourceIds": [
+        "source-potash-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-and-soybean-markets",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-potash-004",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/potash/lessons/004.md",
+      "sourceIds": [
+        "source-potash-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-phosphate-rock",
+    "course-neon-gas",
+    "course-titanium"
+  ],
+  "assets": [],
+  "sources": "courses/potash/sources.json",
+  "quizzes": "courses/potash/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

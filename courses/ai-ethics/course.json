@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-ethics",
+  "title": "AI ethics",
+  "description": "AI ethics examines competing values in design and deployment.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-ai-ethics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 116,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic322",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-ethics-001",
+      "title": "AI ethics",
+      "markdown": "courses/ai-ethics/lessons/001.md",
+      "sourceIds": [
+        "source-ai-ethics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-ethics",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-ethics-002",
+      "title": "Post training and alignment",
+      "markdown": "courses/ai-ethics/lessons/002.md",
+      "sourceIds": [
+        "source-ai-ethics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-post-training-and-alignment",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-ethics-003",
+      "title": "AI alignment and existential risk",
+      "markdown": "courses/ai-ethics/lessons/003.md",
+      "sourceIds": [
+        "source-ai-ethics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-alignment-and-existential-risk",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-ethics-004",
+      "title": "Epistemology",
+      "markdown": "courses/ai-ethics/lessons/004.md",
+      "sourceIds": [
+        "source-ai-ethics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-epistemology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-renaissance",
+    "course-renaissance-short",
+    "course-enlightenment"
+  ],
+  "assets": [],
+  "sources": "courses/ai-ethics/sources.json",
+  "quizzes": "courses/ai-ethics/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

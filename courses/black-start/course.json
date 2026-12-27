@@ -1,0 +1,95 @@
+{
+  "id": "course-black-start",
+  "title": "Black start",
+  "description": "Black-start resources can begin without outside grid power and energize other plants.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-black-start"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic89",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-black-start-001",
+      "title": "Black start",
+      "markdown": "courses/black-start/lessons/001.md",
+      "sourceIds": [
+        "source-black-start-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-start",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-black-start-002",
+      "title": "Cascading blackouts",
+      "markdown": "courses/black-start/lessons/002.md",
+      "sourceIds": [
+        "source-black-start-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cascading-blackouts",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-black-start-003",
+      "title": "Generators",
+      "markdown": "courses/black-start/lessons/003.md",
+      "sourceIds": [
+        "source-black-start-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-generators",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-black-start-004",
+      "title": "Microgrids",
+      "markdown": "courses/black-start/lessons/004.md",
+      "sourceIds": [
+        "source-black-start-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-microgrids",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cuba",
+    "course-economic-sanctions",
+    "course-oil-refining"
+  ],
+  "assets": [],
+  "sources": "courses/black-start/sources.json",
+  "quizzes": "courses/black-start/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

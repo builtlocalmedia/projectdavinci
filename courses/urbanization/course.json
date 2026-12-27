@@ -1,0 +1,95 @@
+{
+  "id": "course-urbanization",
+  "title": "Urbanization",
+  "description": "Dense cities improve matching between workers and employers but increase congestion and land demand.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-urbanization"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 98,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic298",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-urbanization-001",
+      "title": "Urbanization",
+      "markdown": "courses/urbanization/lessons/001.md",
+      "sourceIds": [
+        "source-urbanization-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-urbanization",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-urbanization-002",
+      "title": "Housing affordability",
+      "markdown": "courses/urbanization/lessons/002.md",
+      "sourceIds": [
+        "source-urbanization-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-housing-affordability",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-urbanization-003",
+      "title": "Migration",
+      "markdown": "courses/urbanization/lessons/003.md",
+      "sourceIds": [
+        "source-urbanization-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-migration",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-urbanization-004",
+      "title": "Ports",
+      "markdown": "courses/urbanization/lessons/004.md",
+      "sourceIds": [
+        "source-urbanization-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ports",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-labor-force-participation",
+    "course-social-mobility",
+    "course-housing-affordability"
+  ],
+  "assets": [],
+  "sources": "courses/urbanization/sources.json",
+  "quizzes": "courses/urbanization/quizzes.json",
+  "guideId": "discipline-demographics"
+}

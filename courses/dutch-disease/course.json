@@ -1,0 +1,95 @@
+{
+  "id": "course-dutch-disease",
+  "title": "Dutch disease",
+  "description": "An export boom raises domestic spending and can appreciate the real exchange rate.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-dutch-disease"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic330",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-dutch-disease-001",
+      "title": "Dutch disease",
+      "markdown": "courses/dutch-disease/lessons/001.md",
+      "sourceIds": [
+        "source-dutch-disease-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-dutch-disease",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-dutch-disease-002",
+      "title": "Foreign exchange",
+      "markdown": "courses/dutch-disease/lessons/002.md",
+      "sourceIds": [
+        "source-dutch-disease-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-foreign-exchange",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-dutch-disease-003",
+      "title": "Sovereign wealth funds",
+      "markdown": "courses/dutch-disease/lessons/003.md",
+      "sourceIds": [
+        "source-dutch-disease-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sovereign-wealth-funds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-dutch-disease-004",
+      "title": "Trade deficits",
+      "markdown": "courses/dutch-disease/lessons/004.md",
+      "sourceIds": [
+        "source-dutch-disease-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-trade-deficits",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-oil-markets",
+    "course-opec-plus",
+    "course-us-shale"
+  ],
+  "assets": [],
+  "sources": "courses/dutch-disease/sources.json",
+  "quizzes": "courses/dutch-disease/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

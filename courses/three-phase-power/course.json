@@ -1,0 +1,95 @@
+{
+  "id": "course-three-phase-power",
+  "title": "Three phase power",
+  "description": "Three sinusoidal phases offset by 120 degrees deliver steady total power under balanced sinusoidal conditions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-three-phase-power"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic78",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-three-phase-power-001",
+      "title": "Three phase power",
+      "markdown": "courses/three-phase-power/lessons/001.md",
+      "sourceIds": [
+        "source-three-phase-power-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-three-phase-power",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-three-phase-power-002",
+      "title": "AC and DC",
+      "markdown": "courses/three-phase-power/lessons/002.md",
+      "sourceIds": [
+        "source-three-phase-power-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ac-and-dc",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-three-phase-power-003",
+      "title": "Generators",
+      "markdown": "courses/three-phase-power/lessons/003.md",
+      "sourceIds": [
+        "source-three-phase-power-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-generators",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-three-phase-power-004",
+      "title": "Data center power distribution",
+      "markdown": "courses/three-phase-power/lessons/004.md",
+      "sourceIds": [
+        "source-three-phase-power-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-data-center-power-distribution",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-transformers-and-substations",
+    "course-high-voltage-transmission",
+    "course-hvdc"
+  ],
+  "assets": [],
+  "sources": "courses/three-phase-power/sources.json",
+  "quizzes": "courses/three-phase-power/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

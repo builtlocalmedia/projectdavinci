@@ -1,0 +1,95 @@
+{
+  "id": "course-world-war-ii",
+  "title": "World War II",
+  "description": "Expansionist regimes launched interconnected wars across Europe and Asia. Industrial mobilization sustained enormous campaigns.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-world-war-ii"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic235",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-world-war-ii-001",
+      "title": "World War II",
+      "markdown": "courses/world-war-ii/lessons/001.md",
+      "sourceIds": [
+        "source-world-war-ii-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-war-ii",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-war-ii-002",
+      "title": "World War I",
+      "markdown": "courses/world-war-ii/lessons/002.md",
+      "sourceIds": [
+        "source-world-war-ii-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-war-i",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-war-ii-003",
+      "title": "Defense industrial base",
+      "markdown": "courses/world-war-ii/lessons/003.md",
+      "sourceIds": [
+        "source-world-war-ii-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-defense-industrial-base",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-world-war-ii-004",
+      "title": "Cold War",
+      "markdown": "courses/world-war-ii/lessons/004.md",
+      "sourceIds": [
+        "source-world-war-ii-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cold-war",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cold-war",
+    "course-soviet-collapse",
+    "course-post-cold-war-order"
+  ],
+  "assets": [],
+  "sources": "courses/world-war-ii/sources.json",
+  "quizzes": "courses/world-war-ii/quizzes.json",
+  "guideId": "discipline-world-history"
+}

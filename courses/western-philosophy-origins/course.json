@@ -1,0 +1,95 @@
+{
+  "id": "course-western-philosophy-origins",
+  "title": "Western philosophy origins",
+  "description": "Early Greek philosophers sought general explanations of change, substance and knowledge.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-western-philosophy-origins"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic305",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-western-philosophy-origins-001",
+      "title": "Western philosophy origins",
+      "markdown": "courses/western-philosophy-origins/lessons/001.md",
+      "sourceIds": [
+        "source-western-philosophy-origins-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-western-philosophy-origins",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-western-philosophy-origins-002",
+      "title": "Socrates Plato Aristotle",
+      "markdown": "courses/western-philosophy-origins/lessons/002.md",
+      "sourceIds": [
+        "source-western-philosophy-origins-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-socrates-plato-aristotle",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-western-philosophy-origins-003",
+      "title": "Epistemology",
+      "markdown": "courses/western-philosophy-origins/lessons/003.md",
+      "sourceIds": [
+        "source-western-philosophy-origins-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-epistemology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-western-philosophy-origins-004",
+      "title": "Ancient Greece",
+      "markdown": "courses/western-philosophy-origins/lessons/004.md",
+      "sourceIds": [
+        "source-western-philosophy-origins-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ancient-greece",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-socrates-plato-aristotle",
+    "course-stoicism",
+    "course-epistemology"
+  ],
+  "assets": [],
+  "sources": "courses/western-philosophy-origins/sources.json",
+  "quizzes": "courses/western-philosophy-origins/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

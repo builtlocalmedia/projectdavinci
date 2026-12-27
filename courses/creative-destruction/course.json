@@ -1,0 +1,95 @@
+{
+  "id": "course-creative-destruction",
+  "title": "Creative destruction",
+  "description": "Innovation shifts demand and resources toward new producers while destroying existing business models.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-creative-destruction"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic331",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-creative-destruction-001",
+      "title": "Creative destruction",
+      "markdown": "courses/creative-destruction/lessons/001.md",
+      "sourceIds": [
+        "source-creative-destruction-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-creative-destruction",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-creative-destruction-002",
+      "title": "Industrial Revolution",
+      "markdown": "courses/creative-destruction/lessons/002.md",
+      "sourceIds": [
+        "source-creative-destruction-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-industrial-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-creative-destruction-003",
+      "title": "AI and employment",
+      "markdown": "courses/creative-destruction/lessons/003.md",
+      "sourceIds": [
+        "source-creative-destruction-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-and-employment",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-creative-destruction-004",
+      "title": "Productivity and growth",
+      "markdown": "courses/creative-destruction/lessons/004.md",
+      "sourceIds": [
+        "source-creative-destruction-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-renaissance",
+    "course-renaissance-short",
+    "course-enlightenment"
+  ],
+  "assets": [],
+  "sources": "courses/creative-destruction/sources.json",
+  "quizzes": "courses/creative-destruction/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

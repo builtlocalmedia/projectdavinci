@@ -1,0 +1,95 @@
+{
+  "id": "course-baseload-and-peak-demand",
+  "title": "Baseload and peak demand",
+  "description": "Baseload describes persistent minimum demand. Peak capacity must cover rare high hours.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-baseload-and-peak-demand"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic85",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-baseload-and-peak-demand-001",
+      "title": "Baseload and peak demand",
+      "markdown": "courses/baseload-and-peak-demand/lessons/001.md",
+      "sourceIds": [
+        "source-baseload-and-peak-demand-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-baseload-and-peak-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-baseload-and-peak-demand-002",
+      "title": "Power markets",
+      "markdown": "courses/baseload-and-peak-demand/lessons/002.md",
+      "sourceIds": [
+        "source-baseload-and-peak-demand-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-markets",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-baseload-and-peak-demand-003",
+      "title": "Solar and wind economics",
+      "markdown": "courses/baseload-and-peak-demand/lessons/003.md",
+      "sourceIds": [
+        "source-baseload-and-peak-demand-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-solar-and-wind-economics",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-baseload-and-peak-demand-004",
+      "title": "Battery storage",
+      "markdown": "courses/baseload-and-peak-demand/lessons/004.md",
+      "sourceIds": [
+        "source-baseload-and-peak-demand-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-battery-storage",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-data-centers",
+    "course-ai-electricity-demand",
+    "course-transformer-shortages"
+  ],
+  "assets": [],
+  "sources": "courses/baseload-and-peak-demand/sources.json",
+  "quizzes": "courses/baseload-and-peak-demand/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-china",
+  "title": "China",
+  "description": "China’s coastal industrial clusters pair deep supplier networks with access to container routes.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-china"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic12",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-china-001",
+      "title": "China",
+      "markdown": "courses/china/lessons/001.md",
+      "sourceIds": [
+        "source-china-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-002",
+      "title": "Strait of Malacca",
+      "markdown": "courses/china/lessons/002.md",
+      "sourceIds": [
+        "source-china-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-malacca",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-003",
+      "title": "China semiconductor industry",
+      "markdown": "courses/china/lessons/003.md",
+      "sourceIds": [
+        "source-china-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-semiconductor-industry",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-004",
+      "title": "China demographics",
+      "markdown": "courses/china/lessons/004.md",
+      "sourceIds": [
+        "source-china-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-demographics",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-cuba",
+    "course-north-korea"
+  ],
+  "assets": [],
+  "sources": "courses/china/sources.json",
+  "quizzes": "courses/china/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

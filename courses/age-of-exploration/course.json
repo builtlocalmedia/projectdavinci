@@ -1,0 +1,95 @@
+{
+  "id": "course-age-of-exploration",
+  "title": "Age of exploration",
+  "description": "Ocean voyages connected markets through navigation, state finance, conquest and coerced labor.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-age-of-exploration"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 120,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic228",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-age-of-exploration-001",
+      "title": "Age of exploration",
+      "markdown": "courses/age-of-exploration/lessons/001.md",
+      "sourceIds": [
+        "source-age-of-exploration-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-age-of-exploration",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-age-of-exploration-002",
+      "title": "British Empire",
+      "markdown": "courses/age-of-exploration/lessons/002.md",
+      "sourceIds": [
+        "source-age-of-exploration-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-british-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-age-of-exploration-003",
+      "title": "Sea power",
+      "markdown": "courses/age-of-exploration/lessons/003.md",
+      "sourceIds": [
+        "source-age-of-exploration-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sea-power",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-age-of-exploration-004",
+      "title": "Comparative advantage",
+      "markdown": "courses/age-of-exploration/lessons/004.md",
+      "sourceIds": [
+        "source-age-of-exploration-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-comparative-advantage",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-enlightenment",
+    "course-industrial-revolution",
+    "course-british-empire"
+  ],
+  "assets": [],
+  "sources": "courses/age-of-exploration/sources.json",
+  "quizzes": "courses/age-of-exploration/quizzes.json",
+  "guideId": "discipline-world-history"
+}

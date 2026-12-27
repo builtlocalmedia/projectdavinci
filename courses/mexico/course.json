@@ -1,0 +1,95 @@
+{
+  "id": "course-mexico",
+  "title": "Mexico",
+  "description": "Mexican factories can replenish US plants by truck within a shared production system.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-mexico"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic16",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-mexico-001",
+      "title": "Mexico",
+      "markdown": "courses/mexico/lessons/001.md",
+      "sourceIds": [
+        "source-mexico-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mexico",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mexico-002",
+      "title": "Nearshoring and reshoring",
+      "markdown": "courses/mexico/lessons/002.md",
+      "sourceIds": [
+        "source-mexico-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nearshoring-and-reshoring",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mexico-003",
+      "title": "Just in time manufacturing",
+      "markdown": "courses/mexico/lessons/003.md",
+      "sourceIds": [
+        "source-mexico-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-just-in-time-manufacturing",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mexico-004",
+      "title": "Tariffs",
+      "markdown": "courses/mexico/lessons/004.md",
+      "sourceIds": [
+        "source-mexico-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tariffs",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nearshoring-and-reshoring",
+    "course-us-freight-rail",
+    "course-just-in-time-manufacturing"
+  ],
+  "assets": [],
+  "sources": "courses/mexico/sources.json",
+  "quizzes": "courses/mexico/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

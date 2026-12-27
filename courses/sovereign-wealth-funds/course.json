@@ -1,0 +1,95 @@
+{
+  "id": "course-sovereign-wealth-funds",
+  "title": "Sovereign wealth funds",
+  "description": "State-owned portfolios may stabilize budgets or save resource income for future generations.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-sovereign-wealth-funds"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic176",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-sovereign-wealth-funds-001",
+      "title": "Sovereign wealth funds",
+      "markdown": "courses/sovereign-wealth-funds/lessons/001.md",
+      "sourceIds": [
+        "source-sovereign-wealth-funds-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sovereign-wealth-funds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sovereign-wealth-funds-002",
+      "title": "Oil markets",
+      "markdown": "courses/sovereign-wealth-funds/lessons/002.md",
+      "sourceIds": [
+        "source-sovereign-wealth-funds-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sovereign-wealth-funds-003",
+      "title": "Resource curse",
+      "markdown": "courses/sovereign-wealth-funds/lessons/003.md",
+      "sourceIds": [
+        "source-sovereign-wealth-funds-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-resource-curse",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sovereign-wealth-funds-004",
+      "title": "Dutch disease",
+      "markdown": "courses/sovereign-wealth-funds/lessons/004.md",
+      "sourceIds": [
+        "source-sovereign-wealth-funds-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-dutch-disease",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-oil-markets",
+    "course-opec-plus",
+    "course-us-shale"
+  ],
+  "assets": [],
+  "sources": "courses/sovereign-wealth-funds/sources.json",
+  "quizzes": "courses/sovereign-wealth-funds/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

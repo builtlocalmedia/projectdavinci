@@ -1,0 +1,95 @@
+{
+  "id": "course-liquefied-natural-gas",
+  "title": "Liquefied natural gas",
+  "description": "Cooling natural gas to about −162°C makes ocean transport practical. Terminals return it to gas.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-liquefied-natural-gas"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 116,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic51",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-liquefied-natural-gas-001",
+      "title": "Liquefied natural gas",
+      "markdown": "courses/liquefied-natural-gas/lessons/001.md",
+      "sourceIds": [
+        "source-liquefied-natural-gas-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquefied-natural-gas",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-liquefied-natural-gas-002",
+      "title": "Natural gas production",
+      "markdown": "courses/liquefied-natural-gas/lessons/002.md",
+      "sourceIds": [
+        "source-liquefied-natural-gas-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-production",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-liquefied-natural-gas-003",
+      "title": "Strait of Hormuz",
+      "markdown": "courses/liquefied-natural-gas/lessons/003.md",
+      "sourceIds": [
+        "source-liquefied-natural-gas-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-hormuz",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-liquefied-natural-gas-004",
+      "title": "European energy security",
+      "markdown": "courses/liquefied-natural-gas/lessons/004.md",
+      "sourceIds": [
+        "source-liquefied-natural-gas-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-european-energy-security",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strait-of-hormuz",
+    "course-strategic-petroleum-reserves",
+    "course-marine-insurance-and-freight"
+  ],
+  "assets": [],
+  "sources": "courses/liquefied-natural-gas/sources.json",
+  "quizzes": "courses/liquefied-natural-gas/quizzes.json",
+  "guideId": "discipline-energy"
+}

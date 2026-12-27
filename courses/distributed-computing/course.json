@@ -1,0 +1,95 @@
+{
+  "id": "course-distributed-computing",
+  "title": "Distributed computing",
+  "description": "Partitioning work introduces coordination, synchronization and potential stragglers.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-distributed-computing"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 116,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic122",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-distributed-computing-001",
+      "title": "Distributed computing",
+      "markdown": "courses/distributed-computing/lessons/001.md",
+      "sourceIds": [
+        "source-distributed-computing-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-distributed-computing",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-distributed-computing-002",
+      "title": "Collective communications",
+      "markdown": "courses/distributed-computing/lessons/002.md",
+      "sourceIds": [
+        "source-distributed-computing-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-collective-communications",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-distributed-computing-003",
+      "title": "Distributed model training",
+      "markdown": "courses/distributed-computing/lessons/003.md",
+      "sourceIds": [
+        "source-distributed-computing-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-distributed-model-training",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-distributed-computing-004",
+      "title": "Complex systems",
+      "markdown": "courses/distributed-computing/lessons/004.md",
+      "sourceIds": [
+        "source-distributed-computing-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-complex-systems",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-distributed-model-training",
+    "course-ai-networking",
+    "course-collective-communications"
+  ],
+  "assets": [],
+  "sources": "courses/distributed-computing/sources.json",
+  "quizzes": "courses/distributed-computing/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

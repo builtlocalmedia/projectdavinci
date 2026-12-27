@@ -1,0 +1,95 @@
+{
+  "id": "course-us-overseas-bases",
+  "title": "US overseas bases",
+  "description": "Overseas facilities shorten travel times and support sustained presence.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-us-overseas-bases"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic191",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-us-overseas-bases-001",
+      "title": "US overseas bases",
+      "markdown": "courses/us-overseas-bases/lessons/001.md",
+      "sourceIds": [
+        "source-us-overseas-bases-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-overseas-bases",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-overseas-bases-002",
+      "title": "Military alliances",
+      "markdown": "courses/us-overseas-bases/lessons/002.md",
+      "sourceIds": [
+        "source-us-overseas-bases-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-alliances",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-overseas-bases-003",
+      "title": "Aircraft carriers",
+      "markdown": "courses/us-overseas-bases/lessons/003.md",
+      "sourceIds": [
+        "source-us-overseas-bases-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aircraft-carriers",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-us-overseas-bases-004",
+      "title": "Geography of power",
+      "markdown": "courses/us-overseas-bases/lessons/004.md",
+      "sourceIds": [
+        "source-us-overseas-bases-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-power-short",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-intelligence-agencies",
+    "course-economic-warfare",
+    "course-hybrid-warfare"
+  ],
+  "assets": [],
+  "sources": "courses/us-overseas-bases/sources.json",
+  "quizzes": "courses/us-overseas-bases/quizzes.json",
+  "guideId": "discipline-strategy"
+}

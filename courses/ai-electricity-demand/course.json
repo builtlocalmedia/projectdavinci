@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-electricity-demand",
+  "title": "AI electricity demand",
+  "description": "Multiply average IT power by facility overhead ratio and operating hours.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-ai-electricity-demand"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 128,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic92",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-electricity-demand-001",
+      "title": "AI electricity demand",
+      "markdown": "courses/ai-electricity-demand/lessons/001.md",
+      "sourceIds": [
+        "source-ai-electricity-demand-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-electricity-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-electricity-demand-002",
+      "title": "AI data centers",
+      "markdown": "courses/ai-electricity-demand/lessons/002.md",
+      "sourceIds": [
+        "source-ai-electricity-demand-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-data-centers",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-electricity-demand-003",
+      "title": "Baseload and peak demand",
+      "markdown": "courses/ai-electricity-demand/lessons/003.md",
+      "sourceIds": [
+        "source-ai-electricity-demand-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-baseload-and-peak-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-electricity-demand-004",
+      "title": "Jevons paradox",
+      "markdown": "courses/ai-electricity-demand/lessons/004.md",
+      "sourceIds": [
+        "source-ai-electricity-demand-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-jevons-paradox",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-data-centers",
+    "course-transformer-shortages",
+    "course-baseload-and-peak-demand"
+  ],
+  "assets": [],
+  "sources": "courses/ai-electricity-demand/sources.json",
+  "quizzes": "courses/ai-electricity-demand/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

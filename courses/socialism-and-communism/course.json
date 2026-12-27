@@ -1,0 +1,95 @@
+{
+  "id": "course-socialism-and-communism",
+  "title": "Socialism and communism",
+  "description": "Socialism encompasses varied forms of social ownership. Marxist communism envisions a classless society.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-socialism-and-communism"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic317",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-socialism-and-communism-001",
+      "title": "Socialism and communism",
+      "markdown": "courses/socialism-and-communism/lessons/001.md",
+      "sourceIds": [
+        "source-socialism-and-communism-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-socialism-and-communism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-socialism-and-communism-002",
+      "title": "Capitalism",
+      "markdown": "courses/socialism-and-communism/lessons/002.md",
+      "sourceIds": [
+        "source-socialism-and-communism-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-capitalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-socialism-and-communism-003",
+      "title": "Cold War",
+      "markdown": "courses/socialism-and-communism/lessons/003.md",
+      "sourceIds": [
+        "source-socialism-and-communism-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cold-war",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-socialism-and-communism-004",
+      "title": "Soviet collapse",
+      "markdown": "courses/socialism-and-communism/lessons/004.md",
+      "sourceIds": [
+        "source-socialism-and-communism-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-soviet-collapse",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nationalism",
+    "course-classical-liberalism",
+    "course-authoritarianism"
+  ],
+  "assets": [],
+  "sources": "courses/socialism-and-communism/sources.json",
+  "quizzes": "courses/socialism-and-communism/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

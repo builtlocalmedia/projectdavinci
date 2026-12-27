@@ -1,0 +1,95 @@
+{
+  "id": "course-labor-force-participation",
+  "title": "Labor force participation",
+  "description": "The labor force includes employed people and active job seekers under standard definitions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-labor-force-participation"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic299",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-labor-force-participation-001",
+      "title": "Labor force participation",
+      "markdown": "courses/labor-force-participation/lessons/001.md",
+      "sourceIds": [
+        "source-labor-force-participation-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-labor-force-participation",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-labor-force-participation-002",
+      "title": "Population aging",
+      "markdown": "courses/labor-force-participation/lessons/002.md",
+      "sourceIds": [
+        "source-labor-force-participation-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-aging",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-labor-force-participation-003",
+      "title": "Automation and labor shortages",
+      "markdown": "courses/labor-force-participation/lessons/003.md",
+      "sourceIds": [
+        "source-labor-force-participation-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-automation-and-labor-shortages",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-labor-force-participation-004",
+      "title": "Productivity and growth",
+      "markdown": "courses/labor-force-participation/lessons/004.md",
+      "sourceIds": [
+        "source-labor-force-participation-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-social-mobility",
+    "course-housing-affordability",
+    "course-pension-systems"
+  ],
+  "assets": [],
+  "sources": "courses/labor-force-participation/sources.json",
+  "quizzes": "courses/labor-force-participation/quizzes.json",
+  "guideId": "discipline-demographics"
+}

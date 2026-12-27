@@ -1,0 +1,95 @@
+{
+  "id": "course-central-banking",
+  "title": "Central banking",
+  "description": "Central banks provide settlement assets to banks and influence short-term funding conditions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-central-banking"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 115,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic161",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-central-banking-001",
+      "title": "Central banking",
+      "markdown": "courses/central-banking/lessons/001.md",
+      "sourceIds": [
+        "source-central-banking-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-central-banking",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-central-banking-002",
+      "title": "Federal Reserve",
+      "markdown": "courses/central-banking/lessons/002.md",
+      "sourceIds": [
+        "source-central-banking-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-federal-reserve",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-central-banking-003",
+      "title": "Monetary policy",
+      "markdown": "courses/central-banking/lessons/003.md",
+      "sourceIds": [
+        "source-central-banking-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-central-banking-004",
+      "title": "Quantitative easing and tightening",
+      "markdown": "courses/central-banking/lessons/004.md",
+      "sourceIds": [
+        "source-central-banking-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-quantitative-easing-and-tightening",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-sovereign-debt",
+    "course-treasury-bonds",
+    "course-banking-crises"
+  ],
+  "assets": [],
+  "sources": "courses/central-banking/sources.json",
+  "quizzes": "courses/central-banking/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

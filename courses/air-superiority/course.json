@@ -1,0 +1,95 @@
+{
+  "id": "course-air-superiority",
+  "title": "Air superiority",
+  "description": "Air superiority describes sufficient freedom to operate in a particular area and period.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-air-superiority"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic186",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-air-superiority-001",
+      "title": "Air superiority",
+      "markdown": "courses/air-superiority/lessons/001.md",
+      "sourceIds": [
+        "source-air-superiority-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-air-superiority",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-air-superiority-002",
+      "title": "Drone warfare history",
+      "markdown": "courses/air-superiority/lessons/002.md",
+      "sourceIds": [
+        "source-air-superiority-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-drone-warfare-history",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-air-superiority-003",
+      "title": "Military logistics",
+      "markdown": "courses/air-superiority/lessons/003.md",
+      "sourceIds": [
+        "source-air-superiority-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-logistics",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-air-superiority-004",
+      "title": "Military strategy",
+      "markdown": "courses/air-superiority/lessons/004.md",
+      "sourceIds": [
+        "source-air-superiority-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-strategy",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nuclear-deterrence",
+    "course-mutual-assured-destruction",
+    "course-nato-collective-defense"
+  ],
+  "assets": [],
+  "sources": "courses/air-superiority/sources.json",
+  "quizzes": "courses/air-superiority/quizzes.json",
+  "guideId": "discipline-strategy"
+}

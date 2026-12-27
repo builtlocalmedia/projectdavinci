@@ -1,0 +1,95 @@
+{
+  "id": "course-asml-euv",
+  "title": "ASML EUV",
+  "description": "EUV uses 13.5 nm radiation and reflective optics in vacuum.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-asml-euv"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 101,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic145",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-asml-euv-001",
+      "title": "ASML EUV",
+      "markdown": "courses/asml-euv/lessons/001.md",
+      "sourceIds": [
+        "source-asml-euv-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-asml-euv",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-asml-euv-002",
+      "title": "Photolithography",
+      "markdown": "courses/asml-euv/lessons/002.md",
+      "sourceIds": [
+        "source-asml-euv-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-photolithography",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-asml-euv-003",
+      "title": "Lasers",
+      "markdown": "courses/asml-euv/lessons/003.md",
+      "sourceIds": [
+        "source-asml-euv-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lasers",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-asml-euv-004",
+      "title": "Chip export controls",
+      "markdown": "courses/asml-euv/lessons/004.md",
+      "sourceIds": [
+        "source-asml-euv-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-export-controls",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-taiwan",
+    "course-hbm-manufacturing",
+    "course-high-bandwidth-memory"
+  ],
+  "assets": [],
+  "sources": "courses/asml-euv/sources.json",
+  "quizzes": "courses/asml-euv/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

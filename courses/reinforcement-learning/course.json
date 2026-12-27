@@ -1,0 +1,95 @@
+{
+  "id": "course-reinforcement-learning",
+  "title": "Reinforcement learning",
+  "description": "A policy selects actions to maximize expected cumulative reward.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-reinforcement-learning"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic110",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-reinforcement-learning-001",
+      "title": "Reinforcement learning",
+      "markdown": "courses/reinforcement-learning/lessons/001.md",
+      "sourceIds": [
+        "source-reinforcement-learning-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reinforcement-learning",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reinforcement-learning-002",
+      "title": "World models",
+      "markdown": "courses/reinforcement-learning/lessons/002.md",
+      "sourceIds": [
+        "source-reinforcement-learning-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reinforcement-learning-003",
+      "title": "Post training and alignment",
+      "markdown": "courses/reinforcement-learning/lessons/003.md",
+      "sourceIds": [
+        "source-reinforcement-learning-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-post-training-and-alignment",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reinforcement-learning-004",
+      "title": "AI alignment and existential risk",
+      "markdown": "courses/reinforcement-learning/lessons/004.md",
+      "sourceIds": [
+        "source-reinforcement-learning-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-alignment-and-existential-risk",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-post-training-and-alignment",
+    "course-reasoning-models",
+    "course-mixture-of-experts"
+  ],
+  "assets": [],
+  "sources": "courses/reinforcement-learning/sources.json",
+  "quizzes": "courses/reinforcement-learning/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

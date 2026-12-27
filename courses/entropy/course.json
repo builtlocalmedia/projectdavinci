@@ -1,0 +1,95 @@
+{
+  "id": "course-entropy",
+  "title": "Entropy",
+  "description": "Entropy relates to how many microscopic configurations realize a macroscopic state.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-entropy"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 114,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic241",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-entropy-001",
+      "title": "Entropy",
+      "markdown": "courses/entropy/lessons/001.md",
+      "sourceIds": [
+        "source-entropy-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-entropy",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-entropy-002",
+      "title": "Thermodynamics",
+      "markdown": "courses/entropy/lessons/002.md",
+      "sourceIds": [
+        "source-entropy-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-thermodynamics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-entropy-003",
+      "title": "Quantum mechanics",
+      "markdown": "courses/entropy/lessons/003.md",
+      "sourceIds": [
+        "source-entropy-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-quantum-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-entropy-004",
+      "title": "Materials science",
+      "markdown": "courses/entropy/lessons/004.md",
+      "sourceIds": [
+        "source-entropy-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-materials-science",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electromagnetism",
+    "course-nuclear-fission-and-fusion",
+    "course-quantum-mechanics"
+  ],
+  "assets": [],
+  "sources": "courses/entropy/sources.json",
+  "quizzes": "courses/entropy/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

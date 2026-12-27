@@ -1,0 +1,95 @@
+{
+  "id": "course-weights-and-biases",
+  "title": "Weights and biases",
+  "description": "Weights scale inputs and a bias shifts the sum before activation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-weights-and-biases"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 126,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic99",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-weights-and-biases-001",
+      "title": "Weights and biases",
+      "markdown": "courses/weights-and-biases/lessons/001.md",
+      "sourceIds": [
+        "source-weights-and-biases-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-weights-and-biases",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-weights-and-biases-002",
+      "title": "Neural networks",
+      "markdown": "courses/weights-and-biases/lessons/002.md",
+      "sourceIds": [
+        "source-weights-and-biases-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-neural-networks",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-weights-and-biases-003",
+      "title": "Gradient descent",
+      "markdown": "courses/weights-and-biases/lessons/003.md",
+      "sourceIds": [
+        "source-weights-and-biases-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gradient-descent",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-weights-and-biases-004",
+      "title": "Backpropagation",
+      "markdown": "courses/weights-and-biases/lessons/004.md",
+      "sourceIds": [
+        "source-weights-and-biases-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-backpropagation",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-gradient-descent",
+    "course-backpropagation",
+    "course-embeddings"
+  ],
+  "assets": [],
+  "sources": "courses/weights-and-biases/sources.json",
+  "quizzes": "courses/weights-and-biases/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-nationalism",
+  "title": "Nationalism",
+  "description": "Nationalism connects political legitimacy to a people understood as a nation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-nationalism"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic318",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-nationalism-001",
+      "title": "Nationalism",
+      "markdown": "courses/nationalism/lessons/001.md",
+      "sourceIds": [
+        "source-nationalism-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nationalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nationalism-002",
+      "title": "American Revolution",
+      "markdown": "courses/nationalism/lessons/002.md",
+      "sourceIds": [
+        "source-nationalism-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-american-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nationalism-003",
+      "title": "World War I",
+      "markdown": "courses/nationalism/lessons/003.md",
+      "sourceIds": [
+        "source-nationalism-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-war-i",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nationalism-004",
+      "title": "Democracy and republicanism",
+      "markdown": "courses/nationalism/lessons/004.md",
+      "sourceIds": [
+        "source-nationalism-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-democracy-and-republicanism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-liberalism",
+    "course-authoritarianism",
+    "course-democracy-and-republicanism"
+  ],
+  "assets": [],
+  "sources": "courses/nationalism/sources.json",
+  "quizzes": "courses/nationalism/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

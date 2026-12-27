@@ -1,0 +1,95 @@
+{
+  "id": "course-brent-and-wti",
+  "title": "Brent and WTI",
+  "description": "Brent reflects seaborne pricing. WTI futures connect to delivery at Cushing, Oklahoma.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-brent-and-wti"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic46",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-brent-and-wti-001",
+      "title": "Brent and WTI",
+      "markdown": "courses/brent-and-wti/lessons/001.md",
+      "sourceIds": [
+        "source-brent-and-wti-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-brent-and-wti",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-brent-and-wti-002",
+      "title": "Oil markets",
+      "markdown": "courses/brent-and-wti/lessons/002.md",
+      "sourceIds": [
+        "source-brent-and-wti-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-brent-and-wti-003",
+      "title": "Gas pipelines",
+      "markdown": "courses/brent-and-wti/lessons/003.md",
+      "sourceIds": [
+        "source-brent-and-wti-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gas-pipelines",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-brent-and-wti-004",
+      "title": "Foreign exchange",
+      "markdown": "courses/brent-and-wti/lessons/004.md",
+      "sourceIds": [
+        "source-brent-and-wti-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-foreign-exchange",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-opec-plus",
+    "course-strategic-petroleum-reserves",
+    "course-us-shale"
+  ],
+  "assets": [],
+  "sources": "courses/brent-and-wti/sources.json",
+  "quizzes": "courses/brent-and-wti/quizzes.json",
+  "guideId": "discipline-energy"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-probability-and-prediction",
+  "title": "Probability and prediction",
+  "description": "A predictive distribution assigns probabilities across possible outcomes.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-probability-and-prediction"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 121,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic103",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-probability-and-prediction-001",
+      "title": "Probability and prediction",
+      "markdown": "courses/probability-and-prediction/lessons/001.md",
+      "sourceIds": [
+        "source-probability-and-prediction-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-probability-and-prediction",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-probability-and-prediction-002",
+      "title": "Large language models",
+      "markdown": "courses/probability-and-prediction/lessons/002.md",
+      "sourceIds": [
+        "source-probability-and-prediction-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-large-language-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-probability-and-prediction-003",
+      "title": "Bayesian reasoning",
+      "markdown": "courses/probability-and-prediction/lessons/003.md",
+      "sourceIds": [
+        "source-probability-and-prediction-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bayesian-reasoning",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-probability-and-prediction-004",
+      "title": "Reasoning models",
+      "markdown": "courses/probability-and-prediction/lessons/004.md",
+      "sourceIds": [
+        "source-probability-and-prediction-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reasoning-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-transformers",
+    "course-attention-mechanisms",
+    "course-tokenization"
+  ],
+  "assets": [],
+  "sources": "courses/probability-and-prediction/sources.json",
+  "quizzes": "courses/probability-and-prediction/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

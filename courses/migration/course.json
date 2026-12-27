@@ -1,0 +1,95 @@
+{
+  "id": "course-migration",
+  "title": "Migration",
+  "description": "Migration responds to wage gaps, safety, networks and admission rules.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-migration"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic297",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-migration-001",
+      "title": "Migration",
+      "markdown": "courses/migration/lessons/001.md",
+      "sourceIds": [
+        "source-migration-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-migration",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-migration-002",
+      "title": "Population growth and decline",
+      "markdown": "courses/migration/lessons/002.md",
+      "sourceIds": [
+        "source-migration-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-growth-and-decline",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-migration-003",
+      "title": "Labor force participation",
+      "markdown": "courses/migration/lessons/003.md",
+      "sourceIds": [
+        "source-migration-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-labor-force-participation",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-migration-004",
+      "title": "Housing affordability",
+      "markdown": "courses/migration/lessons/004.md",
+      "sourceIds": [
+        "source-migration-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-housing-affordability",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cuba",
+    "course-economic-sanctions",
+    "course-oil-refining"
+  ],
+  "assets": [],
+  "sources": "courses/migration/sources.json",
+  "quizzes": "courses/migration/quizzes.json",
+  "guideId": "discipline-demographics"
+}

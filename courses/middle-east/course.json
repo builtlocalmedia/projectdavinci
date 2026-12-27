@@ -1,0 +1,95 @@
+{
+  "id": "course-middle-east",
+  "title": "Middle East",
+  "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-middle-east"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 115,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic19",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-middle-east-001",
+      "title": "Middle East",
+      "markdown": "courses/middle-east/lessons/001.md",
+      "sourceIds": [
+        "source-middle-east-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-middle-east",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-middle-east-002",
+      "title": "Strait of Hormuz",
+      "markdown": "courses/middle-east/lessons/002.md",
+      "sourceIds": [
+        "source-middle-east-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-hormuz",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-middle-east-003",
+      "title": "Liquefied natural gas",
+      "markdown": "courses/middle-east/lessons/003.md",
+      "sourceIds": [
+        "source-middle-east-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquefied-natural-gas",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-middle-east-004",
+      "title": "Quantitative easing and tightening",
+      "markdown": "courses/middle-east/lessons/004.md",
+      "sourceIds": [
+        "source-middle-east-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-quantitative-easing-and-tightening",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-india",
+    "course-africa",
+    "course-arctic"
+  ],
+  "assets": [],
+  "sources": "courses/middle-east/sources.json",
+  "quizzes": "courses/middle-east/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

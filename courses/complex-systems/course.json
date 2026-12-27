@@ -1,0 +1,95 @@
+{
+  "id": "course-complex-systems",
+  "title": "Complex systems",
+  "description": "Local interactions and feedback generate system-level patterns.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-complex-systems"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 115,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic324",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-complex-systems-001",
+      "title": "Complex systems",
+      "markdown": "courses/complex-systems/lessons/001.md",
+      "sourceIds": [
+        "source-complex-systems-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-complex-systems",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-complex-systems-002",
+      "title": "Butterfly effect",
+      "markdown": "courses/complex-systems/lessons/002.md",
+      "sourceIds": [
+        "source-complex-systems-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-butterfly-effect",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-complex-systems-003",
+      "title": "Second order thinking",
+      "markdown": "courses/complex-systems/lessons/003.md",
+      "sourceIds": [
+        "source-complex-systems-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-second-order-thinking",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-complex-systems-004",
+      "title": "Cascading blackouts",
+      "markdown": "courses/complex-systems/lessons/004.md",
+      "sourceIds": [
+        "source-complex-systems-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cascading-blackouts",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-black-swans",
+    "course-second-order-thinking",
+    "course-bayesian-reasoning"
+  ],
+  "assets": [],
+  "sources": "courses/complex-systems/sources.json",
+  "quizzes": "courses/complex-systems/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

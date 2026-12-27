@@ -1,0 +1,95 @@
+{
+  "id": "course-orbital-mechanics",
+  "title": "Orbital mechanics",
+  "description": "Gravity bends an object’s path while inertia carries it forward.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-orbital-mechanics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 118,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic258",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-orbital-mechanics-001",
+      "title": "Orbital mechanics",
+      "markdown": "courses/orbital-mechanics/lessons/001.md",
+      "sourceIds": [
+        "source-orbital-mechanics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-mechanics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-orbital-mechanics-002",
+      "title": "Classical mechanics",
+      "markdown": "courses/orbital-mechanics/lessons/002.md",
+      "sourceIds": [
+        "source-orbital-mechanics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-orbital-mechanics-003",
+      "title": "Satellites in orbit",
+      "markdown": "courses/orbital-mechanics/lessons/003.md",
+      "sourceIds": [
+        "source-orbital-mechanics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellites-in-orbit",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-orbital-mechanics-004",
+      "title": "Orbital regimes",
+      "markdown": "courses/orbital-mechanics/lessons/004.md",
+      "sourceIds": [
+        "source-orbital-mechanics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-regimes",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-satellites-in-orbit",
+    "course-orbital-regimes",
+    "course-reusable-rockets"
+  ],
+  "assets": [],
+  "sources": "courses/orbital-mechanics/sources.json",
+  "quizzes": "courses/orbital-mechanics/quizzes.json",
+  "guideId": "discipline-space"
+}

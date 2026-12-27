@@ -1,0 +1,95 @@
+{
+  "id": "course-thucydides-trap",
+  "title": "Thucydides trap",
+  "description": "The thesis argues that a rising power can alarm an established one and increase conflict risk.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-thucydides-trap"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 121,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic333",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-thucydides-trap-001",
+      "title": "Thucydides trap",
+      "markdown": "courses/thucydides-trap/lessons/001.md",
+      "sourceIds": [
+        "source-thucydides-trap-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-thucydides-trap",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-thucydides-trap-002",
+      "title": "Security dilemma",
+      "markdown": "courses/thucydides-trap/lessons/002.md",
+      "sourceIds": [
+        "source-thucydides-trap-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-security-dilemma",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-thucydides-trap-003",
+      "title": "China",
+      "markdown": "courses/thucydides-trap/lessons/003.md",
+      "sourceIds": [
+        "source-thucydides-trap-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-thucydides-trap-004",
+      "title": "United States",
+      "markdown": "courses/thucydides-trap/lessons/004.md",
+      "sourceIds": [
+        "source-thucydides-trap-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-united-states",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-jevons-paradox",
+    "course-lindy-effect",
+    "course-black-swans"
+  ],
+  "assets": [],
+  "sources": "courses/thucydides-trap/sources.json",
+  "quizzes": "courses/thucydides-trap/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

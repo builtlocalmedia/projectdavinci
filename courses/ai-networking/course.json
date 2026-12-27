@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-networking",
+  "title": "AI networking",
+  "description": "Synchronized GPU jobs often generate bursts during collectives.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-ai-networking"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 122,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic124",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-networking-001",
+      "title": "AI networking",
+      "markdown": "courses/ai-networking/lessons/001.md",
+      "sourceIds": [
+        "source-ai-networking-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-networking",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-networking-002",
+      "title": "GPU interconnects",
+      "markdown": "courses/ai-networking/lessons/002.md",
+      "sourceIds": [
+        "source-ai-networking-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gpu-interconnects",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-networking-003",
+      "title": "Collective communications",
+      "markdown": "courses/ai-networking/lessons/003.md",
+      "sourceIds": [
+        "source-ai-networking-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-collective-communications",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-networking-004",
+      "title": "Scale up and scale out",
+      "markdown": "courses/ai-networking/lessons/004.md",
+      "sourceIds": [
+        "source-ai-networking-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-scale-up-and-scale-out",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-transformers",
+    "course-mixture-of-experts",
+    "course-distributed-model-training"
+  ],
+  "assets": [],
+  "sources": "courses/ai-networking/sources.json",
+  "quizzes": "courses/ai-networking/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

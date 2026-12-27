@@ -1,0 +1,95 @@
+{
+  "id": "course-germanium",
+  "title": "Germanium",
+  "description": "Germanium recovered from some zinc streams contributes to optical fibers and infrared optics.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-germanium"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic66",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-germanium-001",
+      "title": "Germanium",
+      "markdown": "courses/germanium/lessons/001.md",
+      "sourceIds": [
+        "source-germanium-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-germanium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-germanium-002",
+      "title": "Fiber optics",
+      "markdown": "courses/germanium/lessons/002.md",
+      "sourceIds": [
+        "source-germanium-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fiber-optics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-germanium-003",
+      "title": "Submarine cables",
+      "markdown": "courses/germanium/lessons/003.md",
+      "sourceIds": [
+        "source-germanium-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-submarine-cables",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-germanium-004",
+      "title": "Chip export controls",
+      "markdown": "courses/germanium/lessons/004.md",
+      "sourceIds": [
+        "source-germanium-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-export-controls",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-helium",
+    "course-uranium",
+    "course-graphite"
+  ],
+  "assets": [],
+  "sources": "courses/germanium/sources.json",
+  "quizzes": "courses/germanium/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

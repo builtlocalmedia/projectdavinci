@@ -1,0 +1,95 @@
+{
+  "id": "course-assyrian-empire",
+  "title": "Assyrian Empire",
+  "description": "Assyrian kings combined provincial administration with tribute and forced resettlement.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-assyrian-empire"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic217",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-assyrian-empire-001",
+      "title": "Assyrian Empire",
+      "markdown": "courses/assyrian-empire/lessons/001.md",
+      "sourceIds": [
+        "source-assyrian-empire-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-assyrian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-assyrian-empire-002",
+      "title": "Babylonian Empire",
+      "markdown": "courses/assyrian-empire/lessons/002.md",
+      "sourceIds": [
+        "source-assyrian-empire-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-babylonian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-assyrian-empire-003",
+      "title": "Old Testament historical context",
+      "markdown": "courses/assyrian-empire/lessons/003.md",
+      "sourceIds": [
+        "source-assyrian-empire-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-old-testament-historical-context",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-assyrian-empire-004",
+      "title": "Military logistics",
+      "markdown": "courses/assyrian-empire/lessons/004.md",
+      "sourceIds": [
+        "source-assyrian-empire-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-logistics",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-babylonian-empire",
+    "course-persian-empire",
+    "course-ancient-greece"
+  ],
+  "assets": [],
+  "sources": "courses/assyrian-empire/sources.json",
+  "quizzes": "courses/assyrian-empire/quizzes.json",
+  "guideId": "discipline-world-history"
+}

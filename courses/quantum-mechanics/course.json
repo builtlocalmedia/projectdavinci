@@ -1,0 +1,95 @@
+{
+  "id": "course-quantum-mechanics",
+  "title": "Quantum mechanics",
+  "description": "Quantum states assign amplitudes to outcomes. Amplitudes can reinforce or cancel before probabilities are calculated.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-quantum-mechanics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 101,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic244",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-quantum-mechanics-001",
+      "title": "Quantum mechanics",
+      "markdown": "courses/quantum-mechanics/lessons/001.md",
+      "sourceIds": [
+        "source-quantum-mechanics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-quantum-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-quantum-mechanics-002",
+      "title": "Electromagnetism",
+      "markdown": "courses/quantum-mechanics/lessons/002.md",
+      "sourceIds": [
+        "source-quantum-mechanics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-electromagnetism",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-quantum-mechanics-003",
+      "title": "Semiconductor physics",
+      "markdown": "courses/quantum-mechanics/lessons/003.md",
+      "sourceIds": [
+        "source-quantum-mechanics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-semiconductor-physics",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-quantum-mechanics-004",
+      "title": "Lasers",
+      "markdown": "courses/quantum-mechanics/lessons/004.md",
+      "sourceIds": [
+        "source-quantum-mechanics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lasers",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-general-and-special-relativity",
+    "course-nature-of-time",
+    "course-rocket-propulsion"
+  ],
+  "assets": [],
+  "sources": "courses/quantum-mechanics/sources.json",
+  "quizzes": "courses/quantum-mechanics/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

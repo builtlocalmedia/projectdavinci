@@ -1,0 +1,95 @@
+{
+  "id": "course-information-asymmetry",
+  "title": "Information asymmetry",
+  "description": "A seller may know quality better than the buyer. Uniform offers can drive good suppliers out.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-information-asymmetry"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 123,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic339",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-information-asymmetry-001",
+      "title": "Information asymmetry",
+      "markdown": "courses/information-asymmetry/lessons/001.md",
+      "sourceIds": [
+        "source-information-asymmetry-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-information-asymmetry",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-information-asymmetry-002",
+      "title": "Banking crises",
+      "markdown": "courses/information-asymmetry/lessons/002.md",
+      "sourceIds": [
+        "source-information-asymmetry-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-information-asymmetry-003",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/information-asymmetry/lessons/003.md",
+      "sourceIds": [
+        "source-information-asymmetry-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-information-asymmetry-004",
+      "title": "Game theory",
+      "markdown": "courses/information-asymmetry/lessons/004.md",
+      "sourceIds": [
+        "source-information-asymmetry-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-game-theory",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-comparative-advantage",
+    "course-economies-of-scale",
+    "course-path-dependence"
+  ],
+  "assets": [],
+  "sources": "courses/information-asymmetry/sources.json",
+  "quizzes": "courses/information-asymmetry/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

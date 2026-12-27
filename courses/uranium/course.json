@@ -1,0 +1,95 @@
+{
+  "id": "course-uranium",
+  "title": "Uranium",
+  "description": "Uranium ore provides feed for nuclear fuel. Utilities contract across long preparation cycles.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-uranium"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic68",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-uranium-001",
+      "title": "Uranium",
+      "markdown": "courses/uranium/lessons/001.md",
+      "sourceIds": [
+        "source-uranium-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-uranium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-uranium-002",
+      "title": "Nuclear fuel cycle",
+      "markdown": "courses/uranium/lessons/002.md",
+      "sourceIds": [
+        "source-uranium-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-fuel-cycle",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-uranium-003",
+      "title": "Small modular reactors",
+      "markdown": "courses/uranium/lessons/003.md",
+      "sourceIds": [
+        "source-uranium-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-small-modular-reactors",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-uranium-004",
+      "title": "Nuclear fission and fusion",
+      "markdown": "courses/uranium/lessons/004.md",
+      "sourceIds": [
+        "source-uranium-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-fission-and-fusion",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-graphite",
+    "course-potash",
+    "course-phosphate-rock"
+  ],
+  "assets": [],
+  "sources": "courses/uranium/sources.json",
+  "quizzes": "courses/uranium/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

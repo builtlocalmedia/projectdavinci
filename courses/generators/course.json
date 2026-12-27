@@ -1,0 +1,95 @@
+{
+  "id": "course-generators",
+  "title": "Generators",
+  "description": "Changing magnetic flux through windings induces voltage.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-generators"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic76",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-generators-001",
+      "title": "Generators",
+      "markdown": "courses/generators/lessons/001.md",
+      "sourceIds": [
+        "source-generators-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-generators",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-generators-002",
+      "title": "Electricity basics",
+      "markdown": "courses/generators/lessons/002.md",
+      "sourceIds": [
+        "source-generators-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-electricity-basics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-generators-003",
+      "title": "Frequency synchronization",
+      "markdown": "courses/generators/lessons/003.md",
+      "sourceIds": [
+        "source-generators-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frequency-synchronization",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-generators-004",
+      "title": "Grid inertia",
+      "markdown": "courses/generators/lessons/004.md",
+      "sourceIds": [
+        "source-generators-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grid-inertia",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nuclear-fission-and-fusion",
+    "course-high-voltage-transmission",
+    "course-power-markets"
+  ],
+  "assets": [],
+  "sources": "courses/generators/sources.json",
+  "quizzes": "courses/generators/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

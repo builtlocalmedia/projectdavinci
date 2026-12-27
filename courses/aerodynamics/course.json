@@ -1,0 +1,95 @@
+{
+  "id": "course-aerodynamics",
+  "title": "Aerodynamics",
+  "description": "A wing changes airflow momentum through a pressure distribution across its surfaces.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-aerodynamics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic249",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-aerodynamics-001",
+      "title": "Aerodynamics",
+      "markdown": "courses/aerodynamics/lessons/001.md",
+      "sourceIds": [
+        "source-aerodynamics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aerodynamics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-aerodynamics-002",
+      "title": "Classical mechanics",
+      "markdown": "courses/aerodynamics/lessons/002.md",
+      "sourceIds": [
+        "source-aerodynamics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-aerodynamics-003",
+      "title": "Jet engines",
+      "markdown": "courses/aerodynamics/lessons/003.md",
+      "sourceIds": [
+        "source-aerodynamics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-jet-engines",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-aerodynamics-004",
+      "title": "Aircraft carriers",
+      "markdown": "courses/aerodynamics/lessons/004.md",
+      "sourceIds": [
+        "source-aerodynamics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aircraft-carriers",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-radar",
+    "course-sonar",
+    "course-lasers"
+  ],
+  "assets": [],
+  "sources": "courses/aerodynamics/sources.json",
+  "quizzes": "courses/aerodynamics/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

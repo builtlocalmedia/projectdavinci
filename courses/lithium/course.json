@@ -1,0 +1,95 @@
+{
+  "id": "course-lithium",
+  "title": "Lithium",
+  "description": "Brines and hard rock feed conversion plants that produce battery chemicals.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-lithium"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic61",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-lithium-001",
+      "title": "Lithium",
+      "markdown": "courses/lithium/lessons/001.md",
+      "sourceIds": [
+        "source-lithium-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lithium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lithium-002",
+      "title": "Battery storage",
+      "markdown": "courses/lithium/lessons/002.md",
+      "sourceIds": [
+        "source-lithium-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-battery-storage",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lithium-003",
+      "title": "Graphite",
+      "markdown": "courses/lithium/lessons/003.md",
+      "sourceIds": [
+        "source-lithium-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-graphite",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lithium-004",
+      "title": "Resource curse",
+      "markdown": "courses/lithium/lessons/004.md",
+      "sourceIds": [
+        "source-lithium-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-resource-curse",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cobalt",
+    "course-nickel",
+    "course-rare-earths"
+  ],
+  "assets": [],
+  "sources": "courses/lithium/sources.json",
+  "quizzes": "courses/lithium/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

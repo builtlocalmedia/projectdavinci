@@ -1,0 +1,95 @@
+{
+  "id": "course-fiber-optics",
+  "title": "Fiber optics",
+  "description": "A higher-index core guides optical modes along a fiber.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-fiber-optics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 97,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic253",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-fiber-optics-001",
+      "title": "Fiber optics",
+      "markdown": "courses/fiber-optics/lessons/001.md",
+      "sourceIds": [
+        "source-fiber-optics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fiber-optics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fiber-optics-002",
+      "title": "Lasers",
+      "markdown": "courses/fiber-optics/lessons/002.md",
+      "sourceIds": [
+        "source-fiber-optics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lasers",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fiber-optics-003",
+      "title": "Submarine cables",
+      "markdown": "courses/fiber-optics/lessons/003.md",
+      "sourceIds": [
+        "source-fiber-optics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-submarine-cables",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fiber-optics-004",
+      "title": "Cable landing stations",
+      "markdown": "courses/fiber-optics/lessons/004.md",
+      "sourceIds": [
+        "source-fiber-optics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cable-landing-stations",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-structural-engineering",
+    "course-megaprojects",
+    "course-materials-science"
+  ],
+  "assets": [],
+  "sources": "courses/fiber-optics/sources.json",
+  "quizzes": "courses/fiber-optics/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

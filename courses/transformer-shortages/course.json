@@ -1,0 +1,95 @@
+{
+  "id": "course-transformer-shortages",
+  "title": "Transformer shortages",
+  "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-transformer-shortages"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic90",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-transformer-shortages-001",
+      "title": "Transformer shortages",
+      "markdown": "courses/transformer-shortages/lessons/001.md",
+      "sourceIds": [
+        "source-transformer-shortages-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformer-shortages",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transformer-shortages-002",
+      "title": "Transformers and substations",
+      "markdown": "courses/transformer-shortages/lessons/002.md",
+      "sourceIds": [
+        "source-transformer-shortages-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformers-and-substations",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transformer-shortages-003",
+      "title": "Copper",
+      "markdown": "courses/transformer-shortages/lessons/003.md",
+      "sourceIds": [
+        "source-transformer-shortages-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-copper",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transformer-shortages-004",
+      "title": "AI electricity demand",
+      "markdown": "courses/transformer-shortages/lessons/004.md",
+      "sourceIds": [
+        "source-transformer-shortages-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-electricity-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-data-centers",
+    "course-ai-electricity-demand",
+    "course-baseload-and-peak-demand"
+  ],
+  "assets": [],
+  "sources": "courses/transformer-shortages/sources.json",
+  "quizzes": "courses/transformer-shortages/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-nile-water-politics",
+  "title": "Nile water politics",
+  "description": "Ethiopian hydropower and downstream irrigation create different priorities for reservoir timing.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-nile-water-politics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 100,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic287",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-nile-water-politics-001",
+      "title": "Nile water politics",
+      "markdown": "courses/nile-water-politics/lessons/001.md",
+      "sourceIds": [
+        "source-nile-water-politics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nile-water-politics",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nile-water-politics-002",
+      "title": "Transboundary river disputes",
+      "markdown": "courses/nile-water-politics/lessons/002.md",
+      "sourceIds": [
+        "source-nile-water-politics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transboundary-river-disputes",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nile-water-politics-003",
+      "title": "Ancient Egypt",
+      "markdown": "courses/nile-water-politics/lessons/003.md",
+      "sourceIds": [
+        "source-nile-water-politics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ancient-egypt",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nile-water-politics-004",
+      "title": "Generators",
+      "markdown": "courses/nile-water-politics/lessons/004.md",
+      "sourceIds": [
+        "source-nile-water-politics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-generators",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-agricultural-automation",
+    "course-fisheries",
+    "course-global-food-production"
+  ],
+  "assets": [],
+  "sources": "courses/nile-water-politics/sources.json",
+  "quizzes": "courses/nile-water-politics/quizzes.json",
+  "guideId": "discipline-food-water"
+}

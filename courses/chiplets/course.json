@@ -1,0 +1,95 @@
+{
+  "id": "course-chiplets",
+  "title": "Chiplets",
+  "description": "Chiplets partition a design across smaller dies, sometimes on different nodes.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-chiplets"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic150",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-chiplets-001",
+      "title": "Chiplets",
+      "markdown": "courses/chiplets/lessons/001.md",
+      "sourceIds": [
+        "source-chiplets-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chiplets",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chiplets-002",
+      "title": "Manufacturing yield",
+      "markdown": "courses/chiplets/lessons/002.md",
+      "sourceIds": [
+        "source-chiplets-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chiplets-003",
+      "title": "Advanced packaging",
+      "markdown": "courses/chiplets/lessons/003.md",
+      "sourceIds": [
+        "source-chiplets-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-advanced-packaging",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chiplets-004",
+      "title": "AI accelerators",
+      "markdown": "courses/chiplets/lessons/004.md",
+      "sourceIds": [
+        "source-chiplets-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-accelerators",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-hbm-manufacturing",
+    "course-tsmc-samsung-intel",
+    "course-fabless-business-model"
+  ],
+  "assets": [],
+  "sources": "courses/chiplets/sources.json",
+  "quizzes": "courses/chiplets/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

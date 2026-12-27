@@ -1,0 +1,95 @@
+{
+  "id": "course-asteroid-mining",
+  "title": "Asteroid mining",
+  "description": "Resource estimates based on terrestrial prices omit extraction, transport and demand effects.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-asteroid-mining"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic268",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-asteroid-mining-001",
+      "title": "Asteroid mining",
+      "markdown": "courses/asteroid-mining/lessons/001.md",
+      "sourceIds": [
+        "source-asteroid-mining-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-asteroid-mining",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-asteroid-mining-002",
+      "title": "Lunar economics",
+      "markdown": "courses/asteroid-mining/lessons/002.md",
+      "sourceIds": [
+        "source-asteroid-mining-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lunar-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-asteroid-mining-003",
+      "title": "Launch economics",
+      "markdown": "courses/asteroid-mining/lessons/003.md",
+      "sourceIds": [
+        "source-asteroid-mining-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-launch-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-asteroid-mining-004",
+      "title": "Oil markets",
+      "markdown": "courses/asteroid-mining/lessons/004.md",
+      "sourceIds": [
+        "source-asteroid-mining-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-space-debris",
+    "course-planetary-defense",
+    "course-space-solar-power"
+  ],
+  "assets": [],
+  "sources": "courses/asteroid-mining/sources.json",
+  "quizzes": "courses/asteroid-mining/quizzes.json",
+  "guideId": "discipline-space"
+}

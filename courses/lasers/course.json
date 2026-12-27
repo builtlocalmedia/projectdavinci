@@ -1,0 +1,95 @@
+{
+  "id": "course-lasers",
+  "title": "Lasers",
+  "description": "Stimulated emission amplifies matched light in a gain medium.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-lasers"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic252",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-lasers-001",
+      "title": "Lasers",
+      "markdown": "courses/lasers/lessons/001.md",
+      "sourceIds": [
+        "source-lasers-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lasers",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lasers-002",
+      "title": "Quantum mechanics",
+      "markdown": "courses/lasers/lessons/002.md",
+      "sourceIds": [
+        "source-lasers-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-quantum-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lasers-003",
+      "title": "Fiber optics",
+      "markdown": "courses/lasers/lessons/003.md",
+      "sourceIds": [
+        "source-lasers-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fiber-optics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lasers-004",
+      "title": "ASML EUV",
+      "markdown": "courses/lasers/lessons/004.md",
+      "sourceIds": [
+        "source-lasers-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-asml-euv",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-fiber-optics",
+    "course-structural-engineering",
+    "course-megaprojects"
+  ],
+  "assets": [],
+  "sources": "courses/lasers/sources.json",
+  "quizzes": "courses/lasers/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

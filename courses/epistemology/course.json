@@ -1,0 +1,95 @@
+{
+  "id": "course-epistemology",
+  "title": "Epistemology",
+  "description": "Epistemology studies knowledge and justification. A true belief may result from luck.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-epistemology"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 118,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic308",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-epistemology-001",
+      "title": "Epistemology",
+      "markdown": "courses/epistemology/lessons/001.md",
+      "sourceIds": [
+        "source-epistemology-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-epistemology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-epistemology-002",
+      "title": "Logic",
+      "markdown": "courses/epistemology/lessons/002.md",
+      "sourceIds": [
+        "source-epistemology-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-logic",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-epistemology-003",
+      "title": "Bayesian reasoning",
+      "markdown": "courses/epistemology/lessons/003.md",
+      "sourceIds": [
+        "source-epistemology-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bayesian-reasoning",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-epistemology-004",
+      "title": "Intelligence agencies",
+      "markdown": "courses/epistemology/lessons/004.md",
+      "sourceIds": [
+        "source-epistemology-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-intelligence-agencies",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-logic",
+    "course-christianity-history",
+    "course-biblical-archaeology"
+  ],
+  "assets": [],
+  "sources": "courses/epistemology/sources.json",
+  "quizzes": "courses/epistemology/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

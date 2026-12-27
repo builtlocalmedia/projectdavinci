@@ -1,0 +1,95 @@
+{
+  "id": "course-gpu-architecture",
+  "title": "GPU architecture",
+  "description": "GPUs hide memory latency by switching among many groups of threads.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-gpu-architecture"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 114,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic118",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-gpu-architecture-001",
+      "title": "GPU architecture",
+      "markdown": "courses/gpu-architecture/lessons/001.md",
+      "sourceIds": [
+        "source-gpu-architecture-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gpu-architecture",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gpu-architecture-002",
+      "title": "Tensor cores",
+      "markdown": "courses/gpu-architecture/lessons/002.md",
+      "sourceIds": [
+        "source-gpu-architecture-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tensor-cores",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gpu-architecture-003",
+      "title": "High bandwidth memory",
+      "markdown": "courses/gpu-architecture/lessons/003.md",
+      "sourceIds": [
+        "source-gpu-architecture-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-bandwidth-memory",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gpu-architecture-004",
+      "title": "AI accelerators",
+      "markdown": "courses/gpu-architecture/lessons/004.md",
+      "sourceIds": [
+        "source-gpu-architecture-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-accelerators",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-taiwan",
+    "course-asml-euv",
+    "course-hbm-manufacturing"
+  ],
+  "assets": [],
+  "sources": "courses/gpu-architecture/sources.json",
+  "quizzes": "courses/gpu-architecture/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

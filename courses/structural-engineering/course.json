@@ -1,0 +1,95 @@
+{
+  "id": "course-structural-engineering",
+  "title": "Structural engineering",
+  "description": "Loads travel through structural members into foundations.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-structural-engineering"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic254",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-structural-engineering-001",
+      "title": "Structural engineering",
+      "markdown": "courses/structural-engineering/lessons/001.md",
+      "sourceIds": [
+        "source-structural-engineering-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-structural-engineering",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-structural-engineering-002",
+      "title": "Classical mechanics",
+      "markdown": "courses/structural-engineering/lessons/002.md",
+      "sourceIds": [
+        "source-structural-engineering-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-structural-engineering-003",
+      "title": "Materials science",
+      "markdown": "courses/structural-engineering/lessons/003.md",
+      "sourceIds": [
+        "source-structural-engineering-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-materials-science",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-structural-engineering-004",
+      "title": "Megaprojects",
+      "markdown": "courses/structural-engineering/lessons/004.md",
+      "sourceIds": [
+        "source-structural-engineering-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-megaprojects",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-megaprojects",
+    "course-materials-science",
+    "course-robotics-and-automation"
+  ],
+  "assets": [],
+  "sources": "courses/structural-engineering/sources.json",
+  "quizzes": "courses/structural-engineering/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

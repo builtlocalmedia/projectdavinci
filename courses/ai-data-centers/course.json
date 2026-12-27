@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-data-centers",
+  "title": "AI data centers",
+  "description": "AI facilities coordinate power, cooling, storage and fabrics around dense compute clusters.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-ai-data-centers"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 119,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic127",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-data-centers-001",
+      "title": "AI data centers",
+      "markdown": "courses/ai-data-centers/lessons/001.md",
+      "sourceIds": [
+        "source-ai-data-centers-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-data-centers",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-data-centers-002",
+      "title": "Data center power distribution",
+      "markdown": "courses/ai-data-centers/lessons/002.md",
+      "sourceIds": [
+        "source-ai-data-centers-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-data-center-power-distribution",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-data-centers-003",
+      "title": "Liquid cooling",
+      "markdown": "courses/ai-data-centers/lessons/003.md",
+      "sourceIds": [
+        "source-ai-data-centers-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquid-cooling",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-data-centers-004",
+      "title": "AI electricity demand",
+      "markdown": "courses/ai-data-centers/lessons/004.md",
+      "sourceIds": [
+        "source-ai-data-centers-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-electricity-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ai-electricity-demand",
+    "course-transformer-shortages",
+    "course-baseload-and-peak-demand"
+  ],
+  "assets": [],
+  "sources": "courses/ai-data-centers/sources.json",
+  "quizzes": "courses/ai-data-centers/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

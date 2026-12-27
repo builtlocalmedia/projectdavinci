@@ -1,0 +1,95 @@
+{
+  "id": "course-space-race",
+  "title": "Space race",
+  "description": "Cold War rivalry made spectacular achievements politically valuable.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-space-race"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 98,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic264",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-space-race-001",
+      "title": "Space race",
+      "markdown": "courses/space-race/lessons/001.md",
+      "sourceIds": [
+        "source-space-race-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-race",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-race-002",
+      "title": "Cold War",
+      "markdown": "courses/space-race/lessons/002.md",
+      "sourceIds": [
+        "source-space-race-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cold-war",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-race-003",
+      "title": "Apollo program",
+      "markdown": "courses/space-race/lessons/003.md",
+      "sourceIds": [
+        "source-space-race-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-apollo-program",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-race-004",
+      "title": "China space program",
+      "markdown": "courses/space-race/lessons/004.md",
+      "sourceIds": [
+        "source-space-race-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-space-program",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-spacex-commercial-spaceflight",
+    "course-china-space-program",
+    "course-lunar-economics"
+  ],
+  "assets": [],
+  "sources": "courses/space-race/sources.json",
+  "quizzes": "courses/space-race/quizzes.json",
+  "guideId": "discipline-space"
+}

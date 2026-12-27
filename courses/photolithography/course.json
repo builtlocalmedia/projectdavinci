@@ -1,0 +1,95 @@
+{
+  "id": "course-photolithography",
+  "title": "Photolithography",
+  "description": "Patterned light changes resist chemistry so selected areas can be processed.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-photolithography"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic144",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-photolithography-001",
+      "title": "Photolithography",
+      "markdown": "courses/photolithography/lessons/001.md",
+      "sourceIds": [
+        "source-photolithography-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-photolithography",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-photolithography-002",
+      "title": "ASML EUV",
+      "markdown": "courses/photolithography/lessons/002.md",
+      "sourceIds": [
+        "source-photolithography-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-asml-euv",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-photolithography-003",
+      "title": "Chip fabrication",
+      "markdown": "courses/photolithography/lessons/003.md",
+      "sourceIds": [
+        "source-photolithography-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-fabrication",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-photolithography-004",
+      "title": "Neon gas",
+      "markdown": "courses/photolithography/lessons/004.md",
+      "sourceIds": [
+        "source-photolithography-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-neon-gas",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-asml-euv",
+    "course-chip-fabrication",
+    "course-process-nodes"
+  ],
+  "assets": [],
+  "sources": "courses/photolithography/sources.json",
+  "quizzes": "courses/photolithography/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-military-logistics",
+  "title": "Military logistics",
+  "description": "Sustainment includes maintenance, transport, supplies and personnel rotation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-military-logistics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 101,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic182",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-military-logistics-001",
+      "title": "Military logistics",
+      "markdown": "courses/military-logistics/lessons/001.md",
+      "sourceIds": [
+        "source-military-logistics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-logistics",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-military-logistics-002",
+      "title": "Global shipping",
+      "markdown": "courses/military-logistics/lessons/002.md",
+      "sourceIds": [
+        "source-military-logistics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-global-shipping",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-military-logistics-003",
+      "title": "Defense industrial base",
+      "markdown": "courses/military-logistics/lessons/003.md",
+      "sourceIds": [
+        "source-military-logistics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-defense-industrial-base",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-military-logistics-004",
+      "title": "Napoleonic Wars",
+      "markdown": "courses/military-logistics/lessons/004.md",
+      "sourceIds": [
+        "source-military-logistics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-napoleonic-wars",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-sea-power",
+    "course-aircraft-carriers",
+    "course-submarines-and-deterrence"
+  ],
+  "assets": [],
+  "sources": "courses/military-logistics/sources.json",
+  "quizzes": "courses/military-logistics/quizzes.json",
+  "guideId": "discipline-strategy"
+}

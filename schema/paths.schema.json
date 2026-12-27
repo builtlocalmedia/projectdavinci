@@ -1,0 +1,80 @@
+{
+  "type": "object",
+  "required": [
+    "note",
+    "paths"
+  ],
+  "properties": {
+    "note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "paths": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "description",
+          "steps"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "required": [
+                    "courseId",
+                    "lessonId"
+                  ],
+                  "properties": {
+                    "courseId": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]+$"
+                    },
+                    "lessonId": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]+$"
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "courseId"
+                  ],
+                  "properties": {
+                    "courseId": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]+$"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              ]
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

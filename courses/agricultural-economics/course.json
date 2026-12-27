@@ -1,0 +1,95 @@
+{
+  "id": "course-agricultural-economics",
+  "title": "Agricultural economics",
+  "description": "Farmers choose acreage before knowing harvest prices and weather.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-agricultural-economics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 118,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic275",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-agricultural-economics-001",
+      "title": "Agricultural economics",
+      "markdown": "courses/agricultural-economics/lessons/001.md",
+      "sourceIds": [
+        "source-agricultural-economics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-economics",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-economics-002",
+      "title": "Grain and soybean markets",
+      "markdown": "courses/agricultural-economics/lessons/002.md",
+      "sourceIds": [
+        "source-agricultural-economics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-and-soybean-markets",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-economics-003",
+      "title": "Fertilizer production",
+      "markdown": "courses/agricultural-economics/lessons/003.md",
+      "sourceIds": [
+        "source-agricultural-economics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fertilizer-production",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-economics-004",
+      "title": "Comparative advantage",
+      "markdown": "courses/agricultural-economics/lessons/004.md",
+      "sourceIds": [
+        "source-agricultural-economics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-comparative-advantage",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-grain-and-soybean-markets",
+    "course-fertilizer-production",
+    "course-haber-bosch-process"
+  ],
+  "assets": [],
+  "sources": "courses/agricultural-economics/sources.json",
+  "quizzes": "courses/agricultural-economics/quizzes.json",
+  "guideId": "discipline-food-water"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-reserve-currencies",
+  "title": "Reserve currencies",
+  "description": "Reserve managers value liquidity, safety and access to deep asset markets.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-reserve-currencies"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 100,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic167",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-reserve-currencies-001",
+      "title": "Reserve currencies",
+      "markdown": "courses/reserve-currencies/lessons/001.md",
+      "sourceIds": [
+        "source-reserve-currencies-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reserve-currencies",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reserve-currencies-002",
+      "title": "Petrodollar",
+      "markdown": "courses/reserve-currencies/lessons/002.md",
+      "sourceIds": [
+        "source-reserve-currencies-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-petrodollar",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reserve-currencies-003",
+      "title": "SWIFT settlement",
+      "markdown": "courses/reserve-currencies/lessons/003.md",
+      "sourceIds": [
+        "source-reserve-currencies-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-swift-settlement",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-reserve-currencies-004",
+      "title": "De-dollarization",
+      "markdown": "courses/reserve-currencies/lessons/004.md",
+      "sourceIds": [
+        "source-reserve-currencies-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-de-dollarization",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-swift-settlement",
+    "course-petrodollar",
+    "course-de-dollarization"
+  ],
+  "assets": [],
+  "sources": "courses/reserve-currencies/sources.json",
+  "quizzes": "courses/reserve-currencies/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

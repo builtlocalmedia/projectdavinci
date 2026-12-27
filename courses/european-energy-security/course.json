@@ -1,0 +1,95 @@
+{
+  "id": "course-european-energy-security",
+  "title": "European energy security",
+  "description": "European storage shifts gas from summer to winter while imports replenish it.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-european-energy-security"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic53",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-european-energy-security-001",
+      "title": "European energy security",
+      "markdown": "courses/european-energy-security/lessons/001.md",
+      "sourceIds": [
+        "source-european-energy-security-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-european-energy-security",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-european-energy-security-002",
+      "title": "Gas pipelines",
+      "markdown": "courses/european-energy-security/lessons/002.md",
+      "sourceIds": [
+        "source-european-energy-security-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gas-pipelines",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-european-energy-security-003",
+      "title": "Liquefied natural gas",
+      "markdown": "courses/european-energy-security/lessons/003.md",
+      "sourceIds": [
+        "source-european-energy-security-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquefied-natural-gas",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-european-energy-security-004",
+      "title": "Power markets",
+      "markdown": "courses/european-energy-security/lessons/004.md",
+      "sourceIds": [
+        "source-european-energy-security-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-markets",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-gas-pipelines",
+    "course-liquefied-natural-gas"
+  ],
+  "assets": [],
+  "sources": "courses/european-energy-security/sources.json",
+  "quizzes": "courses/european-energy-security/quizzes.json",
+  "guideId": "discipline-energy"
+}

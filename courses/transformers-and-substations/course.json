@@ -1,0 +1,95 @@
+{
+  "id": "course-transformers-and-substations",
+  "title": "Transformers and substations",
+  "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-transformers-and-substations"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 101,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic79",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-transformers-and-substations-001",
+      "title": "Transformers and substations",
+      "markdown": "courses/transformers-and-substations/lessons/001.md",
+      "sourceIds": [
+        "source-transformers-and-substations-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformers-and-substations",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transformers-and-substations-002",
+      "title": "AC and DC",
+      "markdown": "courses/transformers-and-substations/lessons/002.md",
+      "sourceIds": [
+        "source-transformers-and-substations-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ac-and-dc",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transformers-and-substations-003",
+      "title": "High voltage transmission",
+      "markdown": "courses/transformers-and-substations/lessons/003.md",
+      "sourceIds": [
+        "source-transformers-and-substations-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-voltage-transmission",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-transformers-and-substations-004",
+      "title": "Transformer shortages",
+      "markdown": "courses/transformers-and-substations/lessons/004.md",
+      "sourceIds": [
+        "source-transformers-and-substations-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformer-shortages",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-high-voltage-transmission",
+    "course-hvdc",
+    "course-us-electric-grid"
+  ],
+  "assets": [],
+  "sources": "courses/transformers-and-substations/sources.json",
+  "quizzes": "courses/transformers-and-substations/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

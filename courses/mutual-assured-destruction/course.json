@@ -1,0 +1,95 @@
+{
+  "id": "course-mutual-assured-destruction",
+  "title": "Mutual assured destruction",
+  "description": "Mutual vulnerability can discourage a first strike when both sides retain devastating retaliation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-mutual-assured-destruction"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic188",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-mutual-assured-destruction-001",
+      "title": "Mutual assured destruction",
+      "markdown": "courses/mutual-assured-destruction/lessons/001.md",
+      "sourceIds": [
+        "source-mutual-assured-destruction-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mutual-assured-destruction",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mutual-assured-destruction-002",
+      "title": "Nuclear deterrence",
+      "markdown": "courses/mutual-assured-destruction/lessons/002.md",
+      "sourceIds": [
+        "source-mutual-assured-destruction-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-deterrence",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mutual-assured-destruction-003",
+      "title": "Cold War",
+      "markdown": "courses/mutual-assured-destruction/lessons/003.md",
+      "sourceIds": [
+        "source-mutual-assured-destruction-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cold-war",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mutual-assured-destruction-004",
+      "title": "Game theory",
+      "markdown": "courses/mutual-assured-destruction/lessons/004.md",
+      "sourceIds": [
+        "source-mutual-assured-destruction-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-game-theory",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nato-collective-defense",
+    "course-military-alliances",
+    "course-us-overseas-bases"
+  ],
+  "assets": [],
+  "sources": "courses/mutual-assured-destruction/sources.json",
+  "quizzes": "courses/mutual-assured-destruction/quizzes.json",
+  "guideId": "discipline-strategy"
+}

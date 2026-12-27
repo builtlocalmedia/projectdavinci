@@ -1,0 +1,95 @@
+{
+  "id": "course-haber-bosch-process",
+  "title": "Haber Bosch process",
+  "description": "Industrial ammonia synthesis combines atmospheric nitrogen with hydrogen using energy and a catalyst.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-haber-bosch-process"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 118,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic278",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-haber-bosch-process-001",
+      "title": "Haber Bosch process",
+      "markdown": "courses/haber-bosch-process/lessons/001.md",
+      "sourceIds": [
+        "source-haber-bosch-process-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-haber-bosch-process",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-haber-bosch-process-002",
+      "title": "Natural gas production",
+      "markdown": "courses/haber-bosch-process/lessons/002.md",
+      "sourceIds": [
+        "source-haber-bosch-process-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-production",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-haber-bosch-process-003",
+      "title": "Hydrogen economics",
+      "markdown": "courses/haber-bosch-process/lessons/003.md",
+      "sourceIds": [
+        "source-haber-bosch-process-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hydrogen-economics",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-haber-bosch-process-004",
+      "title": "Natural gas and food security",
+      "markdown": "courses/haber-bosch-process/lessons/004.md",
+      "sourceIds": [
+        "source-haber-bosch-process-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-and-food-security",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-natural-gas-production",
+    "course-natural-gas-and-food-security",
+    "course-fertilizer-production"
+  ],
+  "assets": [],
+  "sources": "courses/haber-bosch-process/sources.json",
+  "quizzes": "courses/haber-bosch-process/quizzes.json",
+  "guideId": "discipline-food-water"
+}

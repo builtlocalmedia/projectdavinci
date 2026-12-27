@@ -1,0 +1,95 @@
+{
+  "id": "course-robotics-and-physical-ai",
+  "title": "Robotics and physical AI",
+  "description": "Robots close a loop from perception through planning to action and new sensor readings.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-robotics-and-physical-ai"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic117",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-robotics-and-physical-ai-001",
+      "title": "Robotics and physical AI",
+      "markdown": "courses/robotics-and-physical-ai/lessons/001.md",
+      "sourceIds": [
+        "source-robotics-and-physical-ai-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-physical-ai",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-robotics-and-physical-ai-002",
+      "title": "World models",
+      "markdown": "courses/robotics-and-physical-ai/lessons/002.md",
+      "sourceIds": [
+        "source-robotics-and-physical-ai-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-world-models",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-robotics-and-physical-ai-003",
+      "title": "Robotics and automation",
+      "markdown": "courses/robotics-and-physical-ai/lessons/003.md",
+      "sourceIds": [
+        "source-robotics-and-physical-ai-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-robotics-and-automation",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-robotics-and-physical-ai-004",
+      "title": "Automation and labor shortages",
+      "markdown": "courses/robotics-and-physical-ai/lessons/004.md",
+      "sourceIds": [
+        "source-robotics-and-physical-ai-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-automation-and-labor-shortages",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-automation",
+    "course-automation-and-labor-shortages",
+    "course-nearshoring-and-reshoring"
+  ],
+  "assets": [],
+  "sources": "courses/robotics-and-physical-ai/sources.json",
+  "quizzes": "courses/robotics-and-physical-ai/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

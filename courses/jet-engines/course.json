@@ -1,0 +1,95 @@
+{
+  "id": "course-jet-engines",
+  "title": "Jet engines",
+  "description": "A compressor raises air pressure, combustion adds energy and a turbine powers the compressor.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-jet-engines"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic248",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-jet-engines-001",
+      "title": "Jet engines",
+      "markdown": "courses/jet-engines/lessons/001.md",
+      "sourceIds": [
+        "source-jet-engines-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-jet-engines",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-jet-engines-002",
+      "title": "Thermodynamics",
+      "markdown": "courses/jet-engines/lessons/002.md",
+      "sourceIds": [
+        "source-jet-engines-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-thermodynamics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-jet-engines-003",
+      "title": "Aerodynamics",
+      "markdown": "courses/jet-engines/lessons/003.md",
+      "sourceIds": [
+        "source-jet-engines-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aerodynamics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-jet-engines-004",
+      "title": "Air cargo",
+      "markdown": "courses/jet-engines/lessons/004.md",
+      "sourceIds": [
+        "source-jet-engines-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-air-cargo",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-aerodynamics",
+    "course-radar",
+    "course-sonar"
+  ],
+  "assets": [],
+  "sources": "courses/jet-engines/sources.json",
+  "quizzes": "courses/jet-engines/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

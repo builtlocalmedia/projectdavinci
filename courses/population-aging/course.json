@@ -1,0 +1,95 @@
+{
+  "id": "course-population-aging",
+  "title": "Population aging",
+  "description": "Lower fertility and longer survival change the ratio of retirees to workers.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-population-aging"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic292",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-population-aging-001",
+      "title": "Population aging",
+      "markdown": "courses/population-aging/lessons/001.md",
+      "sourceIds": [
+        "source-population-aging-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-aging",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-population-aging-002",
+      "title": "Fertility rates",
+      "markdown": "courses/population-aging/lessons/002.md",
+      "sourceIds": [
+        "source-population-aging-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fertility-rates",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-population-aging-003",
+      "title": "Labor force participation",
+      "markdown": "courses/population-aging/lessons/003.md",
+      "sourceIds": [
+        "source-population-aging-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-labor-force-participation",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-population-aging-004",
+      "title": "Pension systems",
+      "markdown": "courses/population-aging/lessons/004.md",
+      "sourceIds": [
+        "source-population-aging-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-pension-systems",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china-demographics",
+    "course-japan-demographics",
+    "course-india-demographics"
+  ],
+  "assets": [],
+  "sources": "courses/population-aging/sources.json",
+  "quizzes": "courses/population-aging/quizzes.json",
+  "guideId": "discipline-demographics"
+}

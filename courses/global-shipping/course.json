@@ -1,0 +1,95 @@
+{
+  "id": "course-global-shipping",
+  "title": "Global shipping",
+  "description": "Shipping lines sell scheduled slots, while bulk operators often charter whole vessels for specific cargoes.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-global-shipping"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic25",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-global-shipping-001",
+      "title": "Global shipping",
+      "markdown": "courses/global-shipping/lessons/001.md",
+      "sourceIds": [
+        "source-global-shipping-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-global-shipping",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-global-shipping-002",
+      "title": "Containerization",
+      "markdown": "courses/global-shipping/lessons/002.md",
+      "sourceIds": [
+        "source-global-shipping-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-containerization",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-global-shipping-003",
+      "title": "Shipping lanes",
+      "markdown": "courses/global-shipping/lessons/003.md",
+      "sourceIds": [
+        "source-global-shipping-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-shipping-lanes",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-global-shipping-004",
+      "title": "Sea power",
+      "markdown": "courses/global-shipping/lessons/004.md",
+      "sourceIds": [
+        "source-global-shipping-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sea-power",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-containerization",
+    "course-container-ship-economics",
+    "course-marine-insurance-and-freight"
+  ],
+  "assets": [],
+  "sources": "courses/global-shipping/sources.json",
+  "quizzes": "courses/global-shipping/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-training-vs-inference",
+  "title": "Training vs inference",
+  "description": "Training adjusts weights using feedback. Ordinary inference applies learned weights to inputs.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-training-vs-inference"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 126,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic109",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-training-vs-inference-001",
+      "title": "Training vs inference",
+      "markdown": "courses/training-vs-inference/lessons/001.md",
+      "sourceIds": [
+        "source-training-vs-inference-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-training-vs-inference",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-training-vs-inference-002",
+      "title": "Distributed model training",
+      "markdown": "courses/training-vs-inference/lessons/002.md",
+      "sourceIds": [
+        "source-training-vs-inference-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-distributed-model-training",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-training-vs-inference-003",
+      "title": "Inference optimization",
+      "markdown": "courses/training-vs-inference/lessons/003.md",
+      "sourceIds": [
+        "source-training-vs-inference-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-optimization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-training-vs-inference-004",
+      "title": "Frontier model training costs",
+      "markdown": "courses/training-vs-inference/lessons/004.md",
+      "sourceIds": [
+        "source-training-vs-inference-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-model-training-costs",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-reinforcement-learning",
+    "course-post-training-and-alignment",
+    "course-reasoning-models"
+  ],
+  "assets": [],
+  "sources": "courses/training-vs-inference/sources.json",
+  "quizzes": "courses/training-vs-inference/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

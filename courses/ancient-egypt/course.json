@@ -1,0 +1,95 @@
+{
+  "id": "course-ancient-egypt",
+  "title": "Ancient Egypt",
+  "description": "The Nile concentrated settlement and linked regions through transport.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-ancient-egypt"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 100,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic216",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ancient-egypt-001",
+      "title": "Ancient Egypt",
+      "markdown": "courses/ancient-egypt/lessons/001.md",
+      "sourceIds": [
+        "source-ancient-egypt-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ancient-egypt",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ancient-egypt-002",
+      "title": "Nile water politics",
+      "markdown": "courses/ancient-egypt/lessons/002.md",
+      "sourceIds": [
+        "source-ancient-egypt-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nile-water-politics",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ancient-egypt-003",
+      "title": "First civilizations",
+      "markdown": "courses/ancient-egypt/lessons/003.md",
+      "sourceIds": [
+        "source-ancient-egypt-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-first-civilizations",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ancient-egypt-004",
+      "title": "Biblical archaeology",
+      "markdown": "courses/ancient-egypt/lessons/004.md",
+      "sourceIds": [
+        "source-ancient-egypt-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-biblical-archaeology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-assyrian-empire",
+    "course-babylonian-empire",
+    "course-persian-empire"
+  ],
+  "assets": [],
+  "sources": "courses/ancient-egypt/sources.json",
+  "quizzes": "courses/ancient-egypt/quizzes.json",
+  "guideId": "discipline-world-history"
+}

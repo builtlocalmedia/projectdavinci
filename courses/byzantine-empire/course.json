@@ -1,0 +1,95 @@
+{
+  "id": "course-byzantine-empire",
+  "title": "Byzantine Empire",
+  "description": "Constantinople anchored the eastern Roman state across centuries of changing frontiers.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-byzantine-empire"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic223",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-byzantine-empire-001",
+      "title": "Byzantine Empire",
+      "markdown": "courses/byzantine-empire/lessons/001.md",
+      "sourceIds": [
+        "source-byzantine-empire-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-byzantine-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-byzantine-empire-002",
+      "title": "Roman Republic and Empire",
+      "markdown": "courses/byzantine-empire/lessons/002.md",
+      "sourceIds": [
+        "source-byzantine-empire-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-roman-republic-and-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-byzantine-empire-003",
+      "title": "Ottoman Empire",
+      "markdown": "courses/byzantine-empire/lessons/003.md",
+      "sourceIds": [
+        "source-byzantine-empire-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ottoman-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-byzantine-empire-004",
+      "title": "Turkish Straits",
+      "markdown": "courses/byzantine-empire/lessons/004.md",
+      "sourceIds": [
+        "source-byzantine-empire-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-turkish-straits",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-islamic-golden-age",
+    "course-mongol-empire",
+    "course-ottoman-empire"
+  ],
+  "assets": [],
+  "sources": "courses/byzantine-empire/sources.json",
+  "quizzes": "courses/byzantine-empire/quizzes.json",
+  "guideId": "discipline-world-history"
+}

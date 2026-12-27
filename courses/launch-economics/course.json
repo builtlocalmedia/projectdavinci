@@ -1,0 +1,95 @@
+{
+  "id": "course-launch-economics",
+  "title": "Launch economics",
+  "description": "Launch price includes vehicle, operations, integration and risk.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-launch-economics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic262",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-launch-economics-001",
+      "title": "Launch economics",
+      "markdown": "courses/launch-economics/lessons/001.md",
+      "sourceIds": [
+        "source-launch-economics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-launch-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-launch-economics-002",
+      "title": "Reusable rockets",
+      "markdown": "courses/launch-economics/lessons/002.md",
+      "sourceIds": [
+        "source-launch-economics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-reusable-rockets",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-launch-economics-003",
+      "title": "SpaceX commercial spaceflight",
+      "markdown": "courses/launch-economics/lessons/003.md",
+      "sourceIds": [
+        "source-launch-economics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-spacex-commercial-spaceflight",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-launch-economics-004",
+      "title": "Economies of scale",
+      "markdown": "courses/launch-economics/lessons/004.md",
+      "sourceIds": [
+        "source-launch-economics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economies-of-scale",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-apollo-program",
+    "course-space-race",
+    "course-spacex-commercial-spaceflight"
+  ],
+  "assets": [],
+  "sources": "courses/launch-economics/sources.json",
+  "quizzes": "courses/launch-economics/quizzes.json",
+  "guideId": "discipline-space"
+}

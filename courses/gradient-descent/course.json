@@ -1,0 +1,95 @@
+{
+  "id": "course-gradient-descent",
+  "title": "Gradient descent",
+  "description": "A gradient points toward steepest local increase of loss in Euclidean coordinates.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-gradient-descent"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 128,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic100",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-gradient-descent-001",
+      "title": "Gradient descent",
+      "markdown": "courses/gradient-descent/lessons/001.md",
+      "sourceIds": [
+        "source-gradient-descent-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gradient-descent",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gradient-descent-002",
+      "title": "Weights and biases",
+      "markdown": "courses/gradient-descent/lessons/002.md",
+      "sourceIds": [
+        "source-gradient-descent-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-weights-and-biases",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gradient-descent-003",
+      "title": "Backpropagation",
+      "markdown": "courses/gradient-descent/lessons/003.md",
+      "sourceIds": [
+        "source-gradient-descent-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-backpropagation",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-gradient-descent-004",
+      "title": "Machine learning",
+      "markdown": "courses/gradient-descent/lessons/004.md",
+      "sourceIds": [
+        "source-gradient-descent-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-machine-learning",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-backpropagation",
+    "course-embeddings",
+    "course-probability-and-prediction"
+  ],
+  "assets": [],
+  "sources": "courses/gradient-descent/sources.json",
+  "quizzes": "courses/gradient-descent/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

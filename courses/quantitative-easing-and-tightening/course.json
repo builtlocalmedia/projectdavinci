@@ -1,0 +1,95 @@
+{
+  "id": "course-quantitative-easing-and-tightening",
+  "title": "Quantitative easing and tightening",
+  "description": "Asset purchases exchange securities for reserves. Balance-sheet runoff reverses part of this expansion.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-quantitative-easing-and-tightening"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic172",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-quantitative-easing-and-tightening-001",
+      "title": "Quantitative easing and tightening",
+      "markdown": "courses/quantitative-easing-and-tightening/lessons/001.md",
+      "sourceIds": [
+        "source-quantitative-easing-and-tightening-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-quantitative-easing-and-tightening",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-quantitative-easing-and-tightening-002",
+      "title": "Central banking",
+      "markdown": "courses/quantitative-easing-and-tightening/lessons/002.md",
+      "sourceIds": [
+        "source-quantitative-easing-and-tightening-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-central-banking",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-quantitative-easing-and-tightening-003",
+      "title": "Treasury bonds",
+      "markdown": "courses/quantitative-easing-and-tightening/lessons/003.md",
+      "sourceIds": [
+        "source-quantitative-easing-and-tightening-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-treasury-bonds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-quantitative-easing-and-tightening-004",
+      "title": "Monetary policy",
+      "markdown": "courses/quantitative-easing-and-tightening/lessons/004.md",
+      "sourceIds": [
+        "source-quantitative-easing-and-tightening-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-economic-sanctions",
+    "course-swift-settlement",
+    "course-de-dollarization"
+  ],
+  "assets": [],
+  "sources": "courses/quantitative-easing-and-tightening/sources.json",
+  "quizzes": "courses/quantitative-easing-and-tightening/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

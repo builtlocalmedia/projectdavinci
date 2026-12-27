@@ -1,0 +1,95 @@
+{
+  "id": "course-lindy-effect",
+  "title": "Lindy effect",
+  "description": "For some long-lived phenomena, survival to an older age predicts a longer remaining lifetime.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-lindy-effect"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 127,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic335",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-lindy-effect-001",
+      "title": "Lindy effect",
+      "markdown": "courses/lindy-effect/lessons/001.md",
+      "sourceIds": [
+        "source-lindy-effect-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lindy-effect",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lindy-effect-002",
+      "title": "Bayesian reasoning",
+      "markdown": "courses/lindy-effect/lessons/002.md",
+      "sourceIds": [
+        "source-lindy-effect-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bayesian-reasoning",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lindy-effect-003",
+      "title": "Black swans",
+      "markdown": "courses/lindy-effect/lessons/003.md",
+      "sourceIds": [
+        "source-lindy-effect-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-swans",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-lindy-effect-004",
+      "title": "Path dependence",
+      "markdown": "courses/lindy-effect/lessons/004.md",
+      "sourceIds": [
+        "source-lindy-effect-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-path-dependence",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-black-swans",
+    "course-second-order-thinking",
+    "course-bayesian-reasoning"
+  ],
+  "assets": [],
+  "sources": "courses/lindy-effect/sources.json",
+  "quizzes": "courses/lindy-effect/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

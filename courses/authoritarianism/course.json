@@ -1,0 +1,95 @@
+{
+  "id": "course-authoritarianism",
+  "title": "Authoritarianism",
+  "description": "Authoritarian rulers limit effective political competition while depending on coalitions and information.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-authoritarianism"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic320",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-authoritarianism-001",
+      "title": "Authoritarianism",
+      "markdown": "courses/authoritarianism/lessons/001.md",
+      "sourceIds": [
+        "source-authoritarianism-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-authoritarianism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-authoritarianism-002",
+      "title": "Democracy and republicanism",
+      "markdown": "courses/authoritarianism/lessons/002.md",
+      "sourceIds": [
+        "source-authoritarianism-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-democracy-and-republicanism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-authoritarianism-003",
+      "title": "Nationalism",
+      "markdown": "courses/authoritarianism/lessons/003.md",
+      "sourceIds": [
+        "source-authoritarianism-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nationalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-authoritarianism-004",
+      "title": "Intelligence agencies",
+      "markdown": "courses/authoritarianism/lessons/004.md",
+      "sourceIds": [
+        "source-authoritarianism-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-intelligence-agencies",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-soviet-collapse",
+    "course-military-alliances"
+  ],
+  "assets": [],
+  "sources": "courses/authoritarianism/sources.json",
+  "quizzes": "courses/authoritarianism/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

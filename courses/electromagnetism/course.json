@@ -1,0 +1,95 @@
+{
+  "id": "course-electromagnetism",
+  "title": "Electromagnetism",
+  "description": "Electric charges source electric fields. Changing magnetic flux induces an electric field.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-electromagnetism"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 103,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic242",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-electromagnetism-001",
+      "title": "Electromagnetism",
+      "markdown": "courses/electromagnetism/lessons/001.md",
+      "sourceIds": [
+        "source-electromagnetism-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-electromagnetism",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-electromagnetism-002",
+      "title": "Electricity basics",
+      "markdown": "courses/electromagnetism/lessons/002.md",
+      "sourceIds": [
+        "source-electromagnetism-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-electricity-basics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-electromagnetism-003",
+      "title": "Generators",
+      "markdown": "courses/electromagnetism/lessons/003.md",
+      "sourceIds": [
+        "source-electromagnetism-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-generators",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-electromagnetism-004",
+      "title": "Fiber optics",
+      "markdown": "courses/electromagnetism/lessons/004.md",
+      "sourceIds": [
+        "source-electromagnetism-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fiber-optics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nuclear-fission-and-fusion",
+    "course-quantum-mechanics",
+    "course-general-and-special-relativity"
+  ],
+  "assets": [],
+  "sources": "courses/electromagnetism/sources.json",
+  "quizzes": "courses/electromagnetism/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

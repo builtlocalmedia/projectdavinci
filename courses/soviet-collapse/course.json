@@ -1,0 +1,95 @@
+{
+  "id": "course-soviet-collapse",
+  "title": "Soviet collapse",
+  "description": "Economic stagnation, political reform and republic-level nationalism interacted during the late Soviet crisis.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-soviet-collapse"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic237",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-soviet-collapse-001",
+      "title": "Soviet collapse",
+      "markdown": "courses/soviet-collapse/lessons/001.md",
+      "sourceIds": [
+        "source-soviet-collapse-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-soviet-collapse",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-soviet-collapse-002",
+      "title": "Cold War",
+      "markdown": "courses/soviet-collapse/lessons/002.md",
+      "sourceIds": [
+        "source-soviet-collapse-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cold-war",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-soviet-collapse-003",
+      "title": "Russia",
+      "markdown": "courses/soviet-collapse/lessons/003.md",
+      "sourceIds": [
+        "source-soviet-collapse-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-russia",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-soviet-collapse-004",
+      "title": "Authoritarianism",
+      "markdown": "courses/soviet-collapse/lessons/004.md",
+      "sourceIds": [
+        "source-soviet-collapse-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-authoritarianism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia",
+    "course-authoritarianism",
+    "course-military-alliances"
+  ],
+  "assets": [],
+  "sources": "courses/soviet-collapse/sources.json",
+  "quizzes": "courses/soviet-collapse/quizzes.json",
+  "guideId": "discipline-world-history"
+}

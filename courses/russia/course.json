@@ -1,0 +1,95 @@
+{
+  "id": "course-russia",
+  "title": "Russia",
+  "description": "Russian oil can travel by tanker to new buyers more readily than pipeline gas confined to existing connections.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitics"
+  ],
+  "subjectIds": [
+    "subject-russia"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic13",
+  "disciplineGuide": {
+    "title": "Trace a national interest",
+    "method": "Start with a map of production and population. Identify one essential flow crossing a border. Who grants access, who collects revenue, and who has a credible alternative?",
+    "example": "A map can suggest an incentive. To infer intent, compare budget commitments, negotiated agreements and the choices leaders made when alternatives were available."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-russia-001",
+      "title": "Russia",
+      "markdown": "courses/russia/lessons/001.md",
+      "sourceIds": [
+        "source-russia-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-russia",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-russia-002",
+      "title": "Gas pipelines",
+      "markdown": "courses/russia/lessons/002.md",
+      "sourceIds": [
+        "source-russia-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gas-pipelines",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-russia-003",
+      "title": "European energy security",
+      "markdown": "courses/russia/lessons/003.md",
+      "sourceIds": [
+        "source-russia-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-european-energy-security",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-russia-004",
+      "title": "Economic sanctions",
+      "markdown": "courses/russia/lessons/004.md",
+      "sourceIds": [
+        "source-russia-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economic-sanctions",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-gas-pipelines",
+    "course-european-energy-security",
+    "course-liquefied-natural-gas"
+  ],
+  "assets": [],
+  "sources": "courses/russia/sources.json",
+  "quizzes": "courses/russia/quizzes.json",
+  "guideId": "discipline-geopolitics"
+}

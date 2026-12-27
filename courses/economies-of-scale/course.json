@@ -1,0 +1,95 @@
+{
+  "id": "course-economies-of-scale",
+  "title": "Economies of scale",
+  "description": "Average cost can decline as output spreads fixed costs or supports specialization.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-economies-of-scale"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 125,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic341",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-economies-of-scale-001",
+      "title": "Economies of scale",
+      "markdown": "courses/economies-of-scale/lessons/001.md",
+      "sourceIds": [
+        "source-economies-of-scale-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-economies-of-scale",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-economies-of-scale-002",
+      "title": "Container ship economics",
+      "markdown": "courses/economies-of-scale/lessons/002.md",
+      "sourceIds": [
+        "source-economies-of-scale-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-container-ship-economics",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-economies-of-scale-003",
+      "title": "Manufacturing yield",
+      "markdown": "courses/economies-of-scale/lessons/003.md",
+      "sourceIds": [
+        "source-economies-of-scale-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-economies-of-scale-004",
+      "title": "Launch economics",
+      "markdown": "courses/economies-of-scale/lessons/004.md",
+      "sourceIds": [
+        "source-economies-of-scale-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-launch-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-path-dependence",
+    "course-game-theory",
+    "course-complex-systems"
+  ],
+  "assets": [],
+  "sources": "courses/economies-of-scale/sources.json",
+  "quizzes": "courses/economies-of-scale/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

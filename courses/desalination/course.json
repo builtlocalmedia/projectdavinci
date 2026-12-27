@@ -1,0 +1,95 @@
+{
+  "id": "course-desalination",
+  "title": "Desalination",
+  "description": "Reverse osmosis uses pressure to separate freshwater from saline feed.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-desalination"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic285",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-desalination-001",
+      "title": "Desalination",
+      "markdown": "courses/desalination/lessons/001.md",
+      "sourceIds": [
+        "source-desalination-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-desalination",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-desalination-002",
+      "title": "Water scarcity",
+      "markdown": "courses/desalination/lessons/002.md",
+      "sourceIds": [
+        "source-desalination-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-water-scarcity",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-desalination-003",
+      "title": "Thermodynamics",
+      "markdown": "courses/desalination/lessons/003.md",
+      "sourceIds": [
+        "source-desalination-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-thermodynamics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-desalination-004",
+      "title": "Power markets",
+      "markdown": "courses/desalination/lessons/004.md",
+      "sourceIds": [
+        "source-desalination-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-markets",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-transboundary-river-disputes",
+    "course-nile-water-politics",
+    "course-agricultural-automation"
+  ],
+  "assets": [],
+  "sources": "courses/desalination/sources.json",
+  "quizzes": "courses/desalination/quizzes.json",
+  "guideId": "discipline-food-water"
+}

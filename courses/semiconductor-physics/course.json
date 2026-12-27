@@ -1,0 +1,95 @@
+{
+  "id": "course-semiconductor-physics",
+  "title": "Semiconductor physics",
+  "description": "Doping changes populations of mobile carriers. Electric fields can control conduction.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-semiconductor-physics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic142",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-semiconductor-physics-001",
+      "title": "Semiconductor physics",
+      "markdown": "courses/semiconductor-physics/lessons/001.md",
+      "sourceIds": [
+        "source-semiconductor-physics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-semiconductor-physics",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-semiconductor-physics-002",
+      "title": "Transistor history",
+      "markdown": "courses/semiconductor-physics/lessons/002.md",
+      "sourceIds": [
+        "source-semiconductor-physics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transistor-history",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-semiconductor-physics-003",
+      "title": "Silicon wafers",
+      "markdown": "courses/semiconductor-physics/lessons/003.md",
+      "sourceIds": [
+        "source-semiconductor-physics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-silicon-wafers",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-semiconductor-physics-004",
+      "title": "Gallium",
+      "markdown": "courses/semiconductor-physics/lessons/004.md",
+      "sourceIds": [
+        "source-semiconductor-physics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gallium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-silicon-wafers",
+    "course-photolithography",
+    "course-asml-euv"
+  ],
+  "assets": [],
+  "sources": "courses/semiconductor-physics/sources.json",
+  "quizzes": "courses/semiconductor-physics/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

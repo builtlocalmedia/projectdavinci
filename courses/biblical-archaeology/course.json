@@ -1,0 +1,95 @@
+{
+  "id": "course-biblical-archaeology",
+  "title": "Biblical archaeology",
+  "description": "Archaeology compares settlements, inscriptions and physical remains with textual traditions.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-biblical-archaeology"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic311",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-biblical-archaeology-001",
+      "title": "Biblical archaeology",
+      "markdown": "courses/biblical-archaeology/lessons/001.md",
+      "sourceIds": [
+        "source-biblical-archaeology-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-biblical-archaeology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-biblical-archaeology-002",
+      "title": "Old Testament historical context",
+      "markdown": "courses/biblical-archaeology/lessons/002.md",
+      "sourceIds": [
+        "source-biblical-archaeology-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-old-testament-historical-context",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-biblical-archaeology-003",
+      "title": "Assyrian Empire",
+      "markdown": "courses/biblical-archaeology/lessons/003.md",
+      "sourceIds": [
+        "source-biblical-archaeology-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-assyrian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-biblical-archaeology-004",
+      "title": "Epistemology",
+      "markdown": "courses/biblical-archaeology/lessons/004.md",
+      "sourceIds": [
+        "source-biblical-archaeology-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-epistemology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-old-testament-historical-context",
+    "course-islam-origins",
+    "course-judaism-history"
+  ],
+  "assets": [],
+  "sources": "courses/biblical-archaeology/sources.json",
+  "quizzes": "courses/biblical-archaeology/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

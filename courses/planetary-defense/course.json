@@ -1,0 +1,95 @@
+{
+  "id": "course-planetary-defense",
+  "title": "Planetary defense",
+  "description": "Early discovery extends the time available to refine an orbit and assess possible deflection.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-planetary-defense"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 125,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic270",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-planetary-defense-001",
+      "title": "Planetary defense",
+      "markdown": "courses/planetary-defense/lessons/001.md",
+      "sourceIds": [
+        "source-planetary-defense-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-planetary-defense",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-planetary-defense-002",
+      "title": "Orbital mechanics",
+      "markdown": "courses/planetary-defense/lessons/002.md",
+      "sourceIds": [
+        "source-planetary-defense-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-mechanics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-planetary-defense-003",
+      "title": "Classical mechanics",
+      "markdown": "courses/planetary-defense/lessons/003.md",
+      "sourceIds": [
+        "source-planetary-defense-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-planetary-defense-004",
+      "title": "Bayesian reasoning",
+      "markdown": "courses/planetary-defense/lessons/004.md",
+      "sourceIds": [
+        "source-planetary-defense-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bayesian-reasoning",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-space-solar-power",
+    "course-mars-colonization",
+    "course-extraterrestrial-intelligence"
+  ],
+  "assets": [],
+  "sources": "courses/planetary-defense/sources.json",
+  "quizzes": "courses/planetary-defense/quizzes.json",
+  "guideId": "discipline-space"
+}

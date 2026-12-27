@@ -1,0 +1,95 @@
+{
+  "id": "course-fisheries",
+  "title": "Fisheries",
+  "description": "Fish stocks replenish biologically while harvest incentives operate vessel by vessel.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-fisheries"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 108,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic289",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-fisheries-001",
+      "title": "Fisheries",
+      "markdown": "courses/fisheries/lessons/001.md",
+      "sourceIds": [
+        "source-fisheries-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fisheries",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fisheries-002",
+      "title": "Tragedy of the commons",
+      "markdown": "courses/fisheries/lessons/002.md",
+      "sourceIds": [
+        "source-fisheries-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tragedy-of-the-commons",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fisheries-003",
+      "title": "Global food production",
+      "markdown": "courses/fisheries/lessons/003.md",
+      "sourceIds": [
+        "source-fisheries-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-global-food-production",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fisheries-004",
+      "title": "Transboundary river disputes",
+      "markdown": "courses/fisheries/lessons/004.md",
+      "sourceIds": [
+        "source-fisheries-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transboundary-river-disputes",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-global-food-production",
+    "course-agricultural-economics",
+    "course-grain-and-soybean-markets"
+  ],
+  "assets": [],
+  "sources": "courses/fisheries/sources.json",
+  "quizzes": "courses/fisheries/quizzes.json",
+  "guideId": "discipline-food-water"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-high-purity-quartz",
+  "title": "High purity quartz",
+  "description": "Very pure quartz supports crucibles used in silicon crystal growth.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-high-purity-quartz"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic74",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-high-purity-quartz-001",
+      "title": "High purity quartz",
+      "markdown": "courses/high-purity-quartz/lessons/001.md",
+      "sourceIds": [
+        "source-high-purity-quartz-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-purity-quartz",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-high-purity-quartz-002",
+      "title": "Silicon wafers",
+      "markdown": "courses/high-purity-quartz/lessons/002.md",
+      "sourceIds": [
+        "source-high-purity-quartz-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-silicon-wafers",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-high-purity-quartz-003",
+      "title": "Chip fabrication",
+      "markdown": "courses/high-purity-quartz/lessons/003.md",
+      "sourceIds": [
+        "source-high-purity-quartz-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-fabrication",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-high-purity-quartz-004",
+      "title": "Manufacturing yield",
+      "markdown": "courses/high-purity-quartz/lessons/004.md",
+      "sourceIds": [
+        "source-high-purity-quartz-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-copper",
+    "course-lithium",
+    "course-cobalt"
+  ],
+  "assets": [],
+  "sources": "courses/high-purity-quartz/sources.json",
+  "quizzes": "courses/high-purity-quartz/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

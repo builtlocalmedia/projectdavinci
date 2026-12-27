@@ -1,0 +1,95 @@
+{
+  "id": "course-black-swans",
+  "title": "Black swans",
+  "description": "Rare, consequential surprises often acquire convincing explanations after the fact.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-black-swans"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic336",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-black-swans-001",
+      "title": "Black swans",
+      "markdown": "courses/black-swans/lessons/001.md",
+      "sourceIds": [
+        "source-black-swans-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-black-swans",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-black-swans-002",
+      "title": "Butterfly effect",
+      "markdown": "courses/black-swans/lessons/002.md",
+      "sourceIds": [
+        "source-black-swans-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-butterfly-effect",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-black-swans-003",
+      "title": "Supply chain resilience",
+      "markdown": "courses/black-swans/lessons/003.md",
+      "sourceIds": [
+        "source-black-swans-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-supply-chain-resilience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-black-swans-004",
+      "title": "Banking crises",
+      "markdown": "courses/black-swans/lessons/004.md",
+      "sourceIds": [
+        "source-black-swans-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-second-order-thinking",
+    "course-bayesian-reasoning",
+    "course-butterfly-effect"
+  ],
+  "assets": [],
+  "sources": "courses/black-swans/sources.json",
+  "quizzes": "courses/black-swans/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

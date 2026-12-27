@@ -1,0 +1,95 @@
+{
+  "id": "course-japan-demographics",
+  "title": "Japan demographics",
+  "description": "Japan’s aging coincides with regional population decline and changing workforce participation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-japan-demographics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic294",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-japan-demographics-001",
+      "title": "Japan demographics",
+      "markdown": "courses/japan-demographics/lessons/001.md",
+      "sourceIds": [
+        "source-japan-demographics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-japan-demographics",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-japan-demographics-002",
+      "title": "Population aging",
+      "markdown": "courses/japan-demographics/lessons/002.md",
+      "sourceIds": [
+        "source-japan-demographics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-aging",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-japan-demographics-003",
+      "title": "Labor force participation",
+      "markdown": "courses/japan-demographics/lessons/003.md",
+      "sourceIds": [
+        "source-japan-demographics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-labor-force-participation",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-japan-demographics-004",
+      "title": "Productivity and growth",
+      "markdown": "courses/japan-demographics/lessons/004.md",
+      "sourceIds": [
+        "source-japan-demographics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-india-demographics",
+    "course-africa-population",
+    "course-migration"
+  ],
+  "assets": [],
+  "sources": "courses/japan-demographics/sources.json",
+  "quizzes": "courses/japan-demographics/quizzes.json",
+  "guideId": "discipline-demographics"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-frontier-model-training-costs",
+  "title": "Frontier model training costs",
+  "description": "Accelerator count times hours times effective hourly cost gives a first estimate for a training run.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-frontier-model-training-costs"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 125,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic131",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-frontier-model-training-costs-001",
+      "title": "Frontier model training costs",
+      "markdown": "courses/frontier-model-training-costs/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-model-training-costs-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-model-training-costs",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-model-training-costs-002",
+      "title": "Distributed model training",
+      "markdown": "courses/frontier-model-training-costs/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-model-training-costs-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-distributed-model-training",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-model-training-costs-003",
+      "title": "AI data centers",
+      "markdown": "courses/frontier-model-training-costs/lessons/003.md",
+      "sourceIds": [
+        "source-frontier-model-training-costs-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-data-centers",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-model-training-costs-004",
+      "title": "AI scaling limits",
+      "markdown": "courses/frontier-model-training-costs/lessons/004.md",
+      "sourceIds": [
+        "source-frontier-model-training-costs-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-scaling-limits",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-taiwan",
+    "course-asml-euv",
+    "course-hbm-manufacturing"
+  ],
+  "assets": [],
+  "sources": "courses/frontier-model-training-costs/sources.json",
+  "quizzes": "courses/frontier-model-training-costs/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

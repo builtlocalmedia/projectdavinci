@@ -1,0 +1,95 @@
+{
+  "id": "course-intelligence-agencies",
+  "title": "Intelligence agencies",
+  "description": "Collection acquires information. Analysis assesses competing interpretations for policymakers.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-intelligence-agencies"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic192",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-intelligence-agencies-001",
+      "title": "Intelligence agencies",
+      "markdown": "courses/intelligence-agencies/lessons/001.md",
+      "sourceIds": [
+        "source-intelligence-agencies-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-intelligence-agencies",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-intelligence-agencies-002",
+      "title": "Bayesian reasoning",
+      "markdown": "courses/intelligence-agencies/lessons/002.md",
+      "sourceIds": [
+        "source-intelligence-agencies-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bayesian-reasoning",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-intelligence-agencies-003",
+      "title": "Epistemology",
+      "markdown": "courses/intelligence-agencies/lessons/003.md",
+      "sourceIds": [
+        "source-intelligence-agencies-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-epistemology",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-intelligence-agencies-004",
+      "title": "Hybrid warfare",
+      "markdown": "courses/intelligence-agencies/lessons/004.md",
+      "sourceIds": [
+        "source-intelligence-agencies-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hybrid-warfare",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-economic-warfare",
+    "course-hybrid-warfare",
+    "course-defense-industrial-base"
+  ],
+  "assets": [],
+  "sources": "courses/intelligence-agencies/sources.json",
+  "quizzes": "courses/intelligence-agencies/quizzes.json",
+  "guideId": "discipline-strategy"
+}

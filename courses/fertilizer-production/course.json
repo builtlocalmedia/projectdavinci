@@ -1,0 +1,95 @@
+{
+  "id": "course-fertilizer-production",
+  "title": "Fertilizer production",
+  "description": "Fertilizer supplies nitrogen, phosphorus and potassium through different industrial pathways.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-fertilizer-production"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic277",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-fertilizer-production-001",
+      "title": "Fertilizer production",
+      "markdown": "courses/fertilizer-production/lessons/001.md",
+      "sourceIds": [
+        "source-fertilizer-production-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fertilizer-production",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fertilizer-production-002",
+      "title": "Haber Bosch process",
+      "markdown": "courses/fertilizer-production/lessons/002.md",
+      "sourceIds": [
+        "source-fertilizer-production-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-haber-bosch-process",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fertilizer-production-003",
+      "title": "Potash",
+      "markdown": "courses/fertilizer-production/lessons/003.md",
+      "sourceIds": [
+        "source-fertilizer-production-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-potash",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-fertilizer-production-004",
+      "title": "Phosphate rock",
+      "markdown": "courses/fertilizer-production/lessons/004.md",
+      "sourceIds": [
+        "source-fertilizer-production-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-phosphate-rock",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-natural-gas-production",
+    "course-haber-bosch-process",
+    "course-natural-gas-and-food-security"
+  ],
+  "assets": [],
+  "sources": "courses/fertilizer-production/sources.json",
+  "quizzes": "courses/fertilizer-production/quizzes.json",
+  "guideId": "discipline-food-water"
+}

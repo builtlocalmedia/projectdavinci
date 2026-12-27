@@ -1,0 +1,95 @@
+{
+  "id": "course-population-growth-and-decline",
+  "title": "Population growth and decline",
+  "description": "Population changes through births minus deaths plus net migration.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-demographics"
+  ],
+  "subjectIds": [
+    "subject-population-growth-and-decline"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic290",
+  "disciplineGuide": {
+    "title": "Follow a cohort",
+    "method": "Distinguish the size of an age group from the fraction participating in work. Track how employment, migration and productivity change alongside headcount.",
+    "example": "If workers decline by 5% but output per worker rises 6%, total output rises about 0.7%. Demographic pressure does not mechanically dictate GDP."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-population-growth-and-decline-001",
+      "title": "Population growth and decline",
+      "markdown": "courses/population-growth-and-decline/lessons/001.md",
+      "sourceIds": [
+        "source-population-growth-and-decline-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-growth-and-decline",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-population-growth-and-decline-002",
+      "title": "Fertility rates",
+      "markdown": "courses/population-growth-and-decline/lessons/002.md",
+      "sourceIds": [
+        "source-population-growth-and-decline-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fertility-rates",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-population-growth-and-decline-003",
+      "title": "Migration",
+      "markdown": "courses/population-growth-and-decline/lessons/003.md",
+      "sourceIds": [
+        "source-population-growth-and-decline-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-migration",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-population-growth-and-decline-004",
+      "title": "Population aging",
+      "markdown": "courses/population-growth-and-decline/lessons/004.md",
+      "sourceIds": [
+        "source-population-growth-and-decline-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-population-aging",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-fertility-rates",
+    "course-population-aging",
+    "course-china-demographics"
+  ],
+  "assets": [],
+  "sources": "courses/population-growth-and-decline/sources.json",
+  "quizzes": "courses/population-growth-and-decline/quizzes.json",
+  "guideId": "discipline-demographics"
+}

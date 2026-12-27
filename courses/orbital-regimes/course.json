@@ -1,0 +1,95 @@
+{
+  "id": "course-orbital-regimes",
+  "title": "Orbital regimes",
+  "description": "Low orbits reduce delay. Geostationary orbit matches Earth’s rotation above the equator.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-orbital-regimes"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic260",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-orbital-regimes-001",
+      "title": "Orbital regimes",
+      "markdown": "courses/orbital-regimes/lessons/001.md",
+      "sourceIds": [
+        "source-orbital-regimes-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-regimes",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-orbital-regimes-002",
+      "title": "Orbital mechanics",
+      "markdown": "courses/orbital-regimes/lessons/002.md",
+      "sourceIds": [
+        "source-orbital-regimes-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-mechanics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-orbital-regimes-003",
+      "title": "Satellite communications",
+      "markdown": "courses/orbital-regimes/lessons/003.md",
+      "sourceIds": [
+        "source-orbital-regimes-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-satellite-communications",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-orbital-regimes-004",
+      "title": "Space debris",
+      "markdown": "courses/orbital-regimes/lessons/004.md",
+      "sourceIds": [
+        "source-orbital-regimes-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-debris",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-reusable-rockets",
+    "course-launch-economics",
+    "course-apollo-program"
+  ],
+  "assets": [],
+  "sources": "courses/orbital-regimes/sources.json",
+  "quizzes": "courses/orbital-regimes/quizzes.json",
+  "guideId": "discipline-space"
+}

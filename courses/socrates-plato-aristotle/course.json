@@ -1,0 +1,95 @@
+{
+  "id": "course-socrates-plato-aristotle",
+  "title": "Socrates Plato Aristotle",
+  "description": "Socrates probed definitions, Plato explored ideal forms and Aristotle systematized inquiry into causes.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-socrates-plato-aristotle"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic306",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-socrates-plato-aristotle-001",
+      "title": "Socrates Plato Aristotle",
+      "markdown": "courses/socrates-plato-aristotle/lessons/001.md",
+      "sourceIds": [
+        "source-socrates-plato-aristotle-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-socrates-plato-aristotle",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-socrates-plato-aristotle-002",
+      "title": "Western philosophy origins",
+      "markdown": "courses/socrates-plato-aristotle/lessons/002.md",
+      "sourceIds": [
+        "source-socrates-plato-aristotle-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-western-philosophy-origins",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-socrates-plato-aristotle-003",
+      "title": "Logic",
+      "markdown": "courses/socrates-plato-aristotle/lessons/003.md",
+      "sourceIds": [
+        "source-socrates-plato-aristotle-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-logic",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-socrates-plato-aristotle-004",
+      "title": "Democracy and republicanism",
+      "markdown": "courses/socrates-plato-aristotle/lessons/004.md",
+      "sourceIds": [
+        "source-socrates-plato-aristotle-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-democracy-and-republicanism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-stoicism",
+    "course-epistemology",
+    "course-logic"
+  ],
+  "assets": [],
+  "sources": "courses/socrates-plato-aristotle/sources.json",
+  "quizzes": "courses/socrates-plato-aristotle/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

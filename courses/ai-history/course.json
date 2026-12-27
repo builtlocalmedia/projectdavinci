@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-history",
+  "title": "AI history",
+  "description": "Early symbolic AI encoded explicit rules. Statistical methods learn regularities from examples.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-ai-history"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 122,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic95",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-history-001",
+      "title": "AI history",
+      "markdown": "courses/ai-history/lessons/001.md",
+      "sourceIds": [
+        "source-ai-history-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-history",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-history-002",
+      "title": "Machine learning",
+      "markdown": "courses/ai-history/lessons/002.md",
+      "sourceIds": [
+        "source-ai-history-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-machine-learning",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-history-003",
+      "title": "Neural networks",
+      "markdown": "courses/ai-history/lessons/003.md",
+      "sourceIds": [
+        "source-ai-history-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-neural-networks",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-history-004",
+      "title": "Theories of intelligence",
+      "markdown": "courses/ai-history/lessons/004.md",
+      "sourceIds": [
+        "source-ai-history-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-theories-of-intelligence",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-machine-learning",
+    "course-supervised-and-unsupervised-learning",
+    "course-neural-networks"
+  ],
+  "assets": [],
+  "sources": "courses/ai-history/sources.json",
+  "quizzes": "courses/ai-history/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

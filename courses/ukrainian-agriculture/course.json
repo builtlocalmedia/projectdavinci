@@ -1,0 +1,95 @@
+{
+  "id": "course-ukrainian-agriculture",
+  "title": "Ukrainian agriculture",
+  "description": "Ukrainian grain depends on storage and export corridors connecting farms to buyers.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-ukrainian-agriculture"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic282",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ukrainian-agriculture-001",
+      "title": "Ukrainian agriculture",
+      "markdown": "courses/ukrainian-agriculture/lessons/001.md",
+      "sourceIds": [
+        "source-ukrainian-agriculture-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ukrainian-agriculture",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ukrainian-agriculture-002",
+      "title": "Turkish Straits",
+      "markdown": "courses/ukrainian-agriculture/lessons/002.md",
+      "sourceIds": [
+        "source-ukrainian-agriculture-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-turkish-straits",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ukrainian-agriculture-003",
+      "title": "Grain exporters",
+      "markdown": "courses/ukrainian-agriculture/lessons/003.md",
+      "sourceIds": [
+        "source-ukrainian-agriculture-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-exporters",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ukrainian-agriculture-004",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/ukrainian-agriculture/lessons/004.md",
+      "sourceIds": [
+        "source-ukrainian-agriculture-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-water-scarcity",
+    "course-aquifer-depletion",
+    "course-desalination"
+  ],
+  "assets": [],
+  "sources": "courses/ukrainian-agriculture/sources.json",
+  "quizzes": "courses/ukrainian-agriculture/quizzes.json",
+  "guideId": "discipline-food-water"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-enlightenment",
+  "title": "Enlightenment",
+  "description": "Enlightenment thinkers debated authority, reason, religious tolerance and political legitimacy.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-enlightenment"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic229",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-enlightenment-001",
+      "title": "Enlightenment",
+      "markdown": "courses/enlightenment/lessons/001.md",
+      "sourceIds": [
+        "source-enlightenment-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-enlightenment",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-enlightenment-002",
+      "title": "Classical liberalism",
+      "markdown": "courses/enlightenment/lessons/002.md",
+      "sourceIds": [
+        "source-enlightenment-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-liberalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-enlightenment-003",
+      "title": "American Revolution",
+      "markdown": "courses/enlightenment/lessons/003.md",
+      "sourceIds": [
+        "source-enlightenment-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-american-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-enlightenment-004",
+      "title": "Democracy and republicanism",
+      "markdown": "courses/enlightenment/lessons/004.md",
+      "sourceIds": [
+        "source-enlightenment-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-democracy-and-republicanism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-renaissance",
+    "course-renaissance-short",
+    "course-creative-destruction"
+  ],
+  "assets": [],
+  "sources": "courses/enlightenment/sources.json",
+  "quizzes": "courses/enlightenment/quizzes.json",
+  "guideId": "discipline-world-history"
+}

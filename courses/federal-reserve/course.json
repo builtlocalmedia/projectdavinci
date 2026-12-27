@@ -1,0 +1,95 @@
+{
+  "id": "course-federal-reserve",
+  "title": "Federal Reserve",
+  "description": "The Federal Reserve combines a public board with regional Reserve Banks. The FOMC determines monetary policy.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-federal-reserve"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 114,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic162",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-federal-reserve-001",
+      "title": "Federal Reserve",
+      "markdown": "courses/federal-reserve/lessons/001.md",
+      "sourceIds": [
+        "source-federal-reserve-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-federal-reserve",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-federal-reserve-002",
+      "title": "Central banking",
+      "markdown": "courses/federal-reserve/lessons/002.md",
+      "sourceIds": [
+        "source-federal-reserve-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-central-banking",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-federal-reserve-003",
+      "title": "Monetary policy",
+      "markdown": "courses/federal-reserve/lessons/003.md",
+      "sourceIds": [
+        "source-federal-reserve-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-federal-reserve-004",
+      "title": "Treasury bonds",
+      "markdown": "courses/federal-reserve/lessons/004.md",
+      "sourceIds": [
+        "source-federal-reserve-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-treasury-bonds",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-monetary-policy",
+    "course-inflation-and-deflation",
+    "course-treasury-bonds"
+  ],
+  "assets": [],
+  "sources": "courses/federal-reserve/sources.json",
+  "quizzes": "courses/federal-reserve/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

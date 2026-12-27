@@ -1,0 +1,95 @@
+{
+  "id": "course-distributed-model-training",
+  "title": "Distributed model training",
+  "description": "Data parallelism replicates a model across batches. Tensor parallelism divides individual operations. Pipeline parallelism separates layers.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-distributed-model-training"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 117,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic123",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-distributed-model-training-001",
+      "title": "Distributed model training",
+      "markdown": "courses/distributed-model-training/lessons/001.md",
+      "sourceIds": [
+        "source-distributed-model-training-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-distributed-model-training",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-distributed-model-training-002",
+      "title": "Distributed computing",
+      "markdown": "courses/distributed-model-training/lessons/002.md",
+      "sourceIds": [
+        "source-distributed-model-training-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-distributed-computing",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-distributed-model-training-003",
+      "title": "Collective communications",
+      "markdown": "courses/distributed-model-training/lessons/003.md",
+      "sourceIds": [
+        "source-distributed-model-training-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-collective-communications",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-distributed-model-training-004",
+      "title": "AI networking",
+      "markdown": "courses/distributed-model-training/lessons/004.md",
+      "sourceIds": [
+        "source-distributed-model-training-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-networking",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-transformers",
+    "course-mixture-of-experts",
+    "course-collective-communications"
+  ],
+  "assets": [],
+  "sources": "courses/distributed-model-training/sources.json",
+  "quizzes": "courses/distributed-model-training/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-capitalism",
+  "title": "Capitalism",
+  "description": "Capitalism combines private control of productive assets with market exchange and investment for returns.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-capitalism"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic316",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-capitalism-001",
+      "title": "Capitalism",
+      "markdown": "courses/capitalism/lessons/001.md",
+      "sourceIds": [
+        "source-capitalism-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-capitalism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-capitalism-002",
+      "title": "Industrial Revolution",
+      "markdown": "courses/capitalism/lessons/002.md",
+      "sourceIds": [
+        "source-capitalism-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-industrial-revolution",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-capitalism-003",
+      "title": "Socialism and communism",
+      "markdown": "courses/capitalism/lessons/003.md",
+      "sourceIds": [
+        "source-capitalism-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-socialism-and-communism",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-capitalism-004",
+      "title": "Creative destruction",
+      "markdown": "courses/capitalism/lessons/004.md",
+      "sourceIds": [
+        "source-capitalism-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-creative-destruction",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-socialism-and-communism",
+    "course-nationalism",
+    "course-classical-liberalism"
+  ],
+  "assets": [],
+  "sources": "courses/capitalism/sources.json",
+  "quizzes": "courses/capitalism/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

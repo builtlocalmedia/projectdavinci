@@ -1,0 +1,95 @@
+{
+  "id": "course-space-debris",
+  "title": "Space debris",
+  "description": "Fast-moving debris can damage satellites and collisions can create more fragments.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-space-debris"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 107,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic269",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-space-debris-001",
+      "title": "Space debris",
+      "markdown": "courses/space-debris/lessons/001.md",
+      "sourceIds": [
+        "source-space-debris-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-space-debris",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-debris-002",
+      "title": "Orbital regimes",
+      "markdown": "courses/space-debris/lessons/002.md",
+      "sourceIds": [
+        "source-space-debris-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-regimes",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-debris-003",
+      "title": "LEO constellations",
+      "markdown": "courses/space-debris/lessons/003.md",
+      "sourceIds": [
+        "source-space-debris-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-leo-constellations",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-space-debris-004",
+      "title": "Tragedy of the commons",
+      "markdown": "courses/space-debris/lessons/004.md",
+      "sourceIds": [
+        "source-space-debris-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tragedy-of-the-commons",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-planetary-defense",
+    "course-space-solar-power",
+    "course-mars-colonization"
+  ],
+  "assets": [],
+  "sources": "courses/space-debris/sources.json",
+  "quizzes": "courses/space-debris/quizzes.json",
+  "guideId": "discipline-space"
+}

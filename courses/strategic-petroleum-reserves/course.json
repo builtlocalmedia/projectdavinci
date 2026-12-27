@@ -1,0 +1,95 @@
+{
+  "id": "course-strategic-petroleum-reserves",
+  "title": "Strategic petroleum reserves",
+  "description": "Public crude stocks bridge temporary disruptions through releases to refiners.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-strategic-petroleum-reserves"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic48",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-strategic-petroleum-reserves-001",
+      "title": "Strategic petroleum reserves",
+      "markdown": "courses/strategic-petroleum-reserves/lessons/001.md",
+      "sourceIds": [
+        "source-strategic-petroleum-reserves-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-petroleum-reserves",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-petroleum-reserves-002",
+      "title": "Oil markets",
+      "markdown": "courses/strategic-petroleum-reserves/lessons/002.md",
+      "sourceIds": [
+        "source-strategic-petroleum-reserves-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-petroleum-reserves-003",
+      "title": "Strait of Hormuz",
+      "markdown": "courses/strategic-petroleum-reserves/lessons/003.md",
+      "sourceIds": [
+        "source-strategic-petroleum-reserves-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-hormuz",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-petroleum-reserves-004",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/strategic-petroleum-reserves/lessons/004.md",
+      "sourceIds": [
+        "source-strategic-petroleum-reserves-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strait-of-hormuz",
+    "course-liquefied-natural-gas",
+    "course-marine-insurance-and-freight"
+  ],
+  "assets": [],
+  "sources": "courses/strategic-petroleum-reserves/sources.json",
+  "quizzes": "courses/strategic-petroleum-reserves/quizzes.json",
+  "guideId": "discipline-energy"
+}

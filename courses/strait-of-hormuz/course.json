@@ -1,0 +1,95 @@
+{
+  "id": "course-strait-of-hormuz",
+  "title": "Strait of Hormuz",
+  "description": "Gulf oil and LNG leave through a narrow passage. Only some crude has pipeline alternatives.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-strait-of-hormuz"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 120,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic30",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-strait-of-hormuz-001",
+      "title": "Strait of Hormuz",
+      "markdown": "courses/strait-of-hormuz/lessons/001.md",
+      "sourceIds": [
+        "source-strait-of-hormuz-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-hormuz",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strait-of-hormuz-002",
+      "title": "Liquefied natural gas",
+      "markdown": "courses/strait-of-hormuz/lessons/002.md",
+      "sourceIds": [
+        "source-strait-of-hormuz-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquefied-natural-gas",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strait-of-hormuz-003",
+      "title": "Marine insurance and freight",
+      "markdown": "courses/strait-of-hormuz/lessons/003.md",
+      "sourceIds": [
+        "source-strait-of-hormuz-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-marine-insurance-and-freight",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strait-of-hormuz-004",
+      "title": "Inflation and deflation",
+      "markdown": "courses/strait-of-hormuz/lessons/004.md",
+      "sourceIds": [
+        "source-strait-of-hormuz-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inflation-and-deflation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strategic-petroleum-reserves",
+    "course-liquefied-natural-gas",
+    "course-marine-insurance-and-freight"
+  ],
+  "assets": [],
+  "sources": "courses/strait-of-hormuz/sources.json",
+  "quizzes": "courses/strait-of-hormuz/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

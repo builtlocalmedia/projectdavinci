@@ -1,0 +1,95 @@
+{
+  "id": "course-hbm-manufacturing",
+  "title": "HBM manufacturing",
+  "description": "HBM stacks tested memory dies with vertical connections.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-hbm-manufacturing"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic151",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-hbm-manufacturing-001",
+      "title": "HBM manufacturing",
+      "markdown": "courses/hbm-manufacturing/lessons/001.md",
+      "sourceIds": [
+        "source-hbm-manufacturing-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hbm-manufacturing",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-hbm-manufacturing-002",
+      "title": "Advanced packaging",
+      "markdown": "courses/hbm-manufacturing/lessons/002.md",
+      "sourceIds": [
+        "source-hbm-manufacturing-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-advanced-packaging",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-hbm-manufacturing-003",
+      "title": "High bandwidth memory",
+      "markdown": "courses/hbm-manufacturing/lessons/003.md",
+      "sourceIds": [
+        "source-hbm-manufacturing-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-bandwidth-memory",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-hbm-manufacturing-004",
+      "title": "Manufacturing yield",
+      "markdown": "courses/hbm-manufacturing/lessons/004.md",
+      "sourceIds": [
+        "source-hbm-manufacturing-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-manufacturing-yield",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-taiwan",
+    "course-asml-euv",
+    "course-high-bandwidth-memory"
+  ],
+  "assets": [],
+  "sources": "courses/hbm-manufacturing/sources.json",
+  "quizzes": "courses/hbm-manufacturing/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

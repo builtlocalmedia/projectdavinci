@@ -1,0 +1,95 @@
+{
+  "id": "course-nuclear-fuel-cycle",
+  "title": "Nuclear fuel cycle",
+  "description": "Mining, conversion, fuel preparation and reactor operation are distinct industrial stages.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-nuclear-fuel-cycle"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 112,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic54",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-nuclear-fuel-cycle-001",
+      "title": "Nuclear fuel cycle",
+      "markdown": "courses/nuclear-fuel-cycle/lessons/001.md",
+      "sourceIds": [
+        "source-nuclear-fuel-cycle-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-fuel-cycle",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nuclear-fuel-cycle-002",
+      "title": "Uranium",
+      "markdown": "courses/nuclear-fuel-cycle/lessons/002.md",
+      "sourceIds": [
+        "source-nuclear-fuel-cycle-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-uranium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nuclear-fuel-cycle-003",
+      "title": "Nuclear fission and fusion",
+      "markdown": "courses/nuclear-fuel-cycle/lessons/003.md",
+      "sourceIds": [
+        "source-nuclear-fuel-cycle-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nuclear-fission-and-fusion",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-nuclear-fuel-cycle-004",
+      "title": "Small modular reactors",
+      "markdown": "courses/nuclear-fuel-cycle/lessons/004.md",
+      "sourceIds": [
+        "source-nuclear-fuel-cycle-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-small-modular-reactors",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-coal-and-industry",
+    "course-solar-and-wind-economics",
+    "course-battery-storage"
+  ],
+  "assets": [],
+  "sources": "courses/nuclear-fuel-cycle/sources.json",
+  "quizzes": "courses/nuclear-fuel-cycle/quizzes.json",
+  "guideId": "discipline-energy"
+}

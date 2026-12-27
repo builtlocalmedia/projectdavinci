@@ -1,0 +1,95 @@
+{
+  "id": "course-solar-and-wind-economics",
+  "title": "Solar and wind economics",
+  "description": "Wind and solar have low operating fuel costs but weather-dependent output.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-solar-and-wind-economics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic56",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-solar-and-wind-economics-001",
+      "title": "Solar and wind economics",
+      "markdown": "courses/solar-and-wind-economics/lessons/001.md",
+      "sourceIds": [
+        "source-solar-and-wind-economics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-solar-and-wind-economics",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-solar-and-wind-economics-002",
+      "title": "Baseload and peak demand",
+      "markdown": "courses/solar-and-wind-economics/lessons/002.md",
+      "sourceIds": [
+        "source-solar-and-wind-economics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-baseload-and-peak-demand",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-solar-and-wind-economics-003",
+      "title": "Battery storage",
+      "markdown": "courses/solar-and-wind-economics/lessons/003.md",
+      "sourceIds": [
+        "source-solar-and-wind-economics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-battery-storage",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-solar-and-wind-economics-004",
+      "title": "Power markets",
+      "markdown": "courses/solar-and-wind-economics/lessons/004.md",
+      "sourceIds": [
+        "source-solar-and-wind-economics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-markets",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-battery-storage",
+    "course-hydrogen-economics",
+    "course-freshwater-geopolitics"
+  ],
+  "assets": [],
+  "sources": "courses/solar-and-wind-economics/sources.json",
+  "quizzes": "courses/solar-and-wind-economics/quizzes.json",
+  "guideId": "discipline-energy"
+}

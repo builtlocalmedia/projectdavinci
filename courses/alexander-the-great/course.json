@@ -1,0 +1,95 @@
+{
+  "id": "course-alexander-the-great",
+  "title": "Alexander the Great",
+  "description": "Macedonian victories incorporated much of the Persian Empire. Alexander’s death exposed succession problems.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-alexander-the-great"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic221",
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-alexander-the-great-001",
+      "title": "Alexander the Great",
+      "markdown": "courses/alexander-the-great/lessons/001.md",
+      "sourceIds": [
+        "source-alexander-the-great-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-alexander-the-great",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-alexander-the-great-002",
+      "title": "Ancient Greece",
+      "markdown": "courses/alexander-the-great/lessons/002.md",
+      "sourceIds": [
+        "source-alexander-the-great-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ancient-greece",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-alexander-the-great-003",
+      "title": "Persian Empire",
+      "markdown": "courses/alexander-the-great/lessons/003.md",
+      "sourceIds": [
+        "source-alexander-the-great-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-persian-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-alexander-the-great-004",
+      "title": "Military strategy",
+      "markdown": "courses/alexander-the-great/lessons/004.md",
+      "sourceIds": [
+        "source-alexander-the-great-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-military-strategy",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-roman-republic-and-empire",
+    "course-byzantine-empire",
+    "course-islamic-golden-age"
+  ],
+  "assets": [],
+  "sources": "courses/alexander-the-great/sources.json",
+  "quizzes": "courses/alexander-the-great/quizzes.json",
+  "guideId": "discipline-world-history"
+}

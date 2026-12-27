@@ -1,0 +1,95 @@
+{
+  "id": "course-china-semiconductor-industry",
+  "title": "China semiconductor industry",
+  "description": "China invests across design, fabrication and equipment supply.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-semiconductors"
+  ],
+  "subjectIds": [
+    "subject-china-semiconductor-industry"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 102,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic156",
+  "disciplineGuide": {
+    "title": "Count usable output",
+    "method": "Separate design, fabrication, assembly and test. At each stage multiply input units by yield. Check whether suppliers can change without redesign or requalification.",
+    "example": "At 90% fabrication yield and 90% subsequent assembly yield, 1,000 candidate units produce roughly 810 finished units."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-china-semiconductor-industry-001",
+      "title": "China semiconductor industry",
+      "markdown": "courses/china-semiconductor-industry/lessons/001.md",
+      "sourceIds": [
+        "source-china-semiconductor-industry-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-semiconductor-industry",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-semiconductor-industry-002",
+      "title": "China",
+      "markdown": "courses/china-semiconductor-industry/lessons/002.md",
+      "sourceIds": [
+        "source-china-semiconductor-industry-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-semiconductor-industry-003",
+      "title": "Chipmaking equipment",
+      "markdown": "courses/china-semiconductor-industry/lessons/003.md",
+      "sourceIds": [
+        "source-china-semiconductor-industry-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chipmaking-equipment",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-semiconductor-industry-004",
+      "title": "Chip export controls",
+      "markdown": "courses/china-semiconductor-industry/lessons/004.md",
+      "sourceIds": [
+        "source-china-semiconductor-industry-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chip-export-controls",
+      "related": [],
+      "sourceCategory": "Semiconductors",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-chip-export-controls",
+    "course-moores-law",
+    "course-transistor-history"
+  ],
+  "assets": [],
+  "sources": "courses/china-semiconductor-industry/sources.json",
+  "quizzes": "courses/china-semiconductor-industry/quizzes.json",
+  "guideId": "discipline-semiconductors"
+}

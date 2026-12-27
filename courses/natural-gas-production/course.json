@@ -1,0 +1,95 @@
+{
+  "id": "course-natural-gas-production",
+  "title": "Natural gas production",
+  "description": "Gas may come from dedicated wells or alongside oil. Processing removes liquids and impurities.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-natural-gas-production"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 121,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic50",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-natural-gas-production-001",
+      "title": "Natural gas production",
+      "markdown": "courses/natural-gas-production/lessons/001.md",
+      "sourceIds": [
+        "source-natural-gas-production-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-production",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-natural-gas-production-002",
+      "title": "Gas pipelines",
+      "markdown": "courses/natural-gas-production/lessons/002.md",
+      "sourceIds": [
+        "source-natural-gas-production-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-gas-pipelines",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-natural-gas-production-003",
+      "title": "Liquefied natural gas",
+      "markdown": "courses/natural-gas-production/lessons/003.md",
+      "sourceIds": [
+        "source-natural-gas-production-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-liquefied-natural-gas",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-natural-gas-production-004",
+      "title": "Natural gas and food security",
+      "markdown": "courses/natural-gas-production/lessons/004.md",
+      "sourceIds": [
+        "source-natural-gas-production-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-natural-gas-and-food-security",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-haber-bosch-process",
+    "course-natural-gas-and-food-security",
+    "course-fertilizer-production"
+  ],
+  "assets": [],
+  "sources": "courses/natural-gas-production/sources.json",
+  "quizzes": "courses/natural-gas-production/quizzes.json",
+  "guideId": "discipline-energy"
+}

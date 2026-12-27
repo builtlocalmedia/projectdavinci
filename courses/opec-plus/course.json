@@ -1,0 +1,95 @@
+{
+  "id": "course-opec-plus",
+  "title": "OPEC plus",
+  "description": "OPEC+ coordinates production targets among participating exporters.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-opec-plus"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 116,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic47",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-opec-plus-001",
+      "title": "OPEC plus",
+      "markdown": "courses/opec-plus/lessons/001.md",
+      "sourceIds": [
+        "source-opec-plus-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-opec-plus",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-opec-plus-002",
+      "title": "Oil markets",
+      "markdown": "courses/opec-plus/lessons/002.md",
+      "sourceIds": [
+        "source-opec-plus-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-opec-plus-003",
+      "title": "Strategic petroleum reserves",
+      "markdown": "courses/opec-plus/lessons/003.md",
+      "sourceIds": [
+        "source-opec-plus-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-petroleum-reserves",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-opec-plus-004",
+      "title": "Game theory",
+      "markdown": "courses/opec-plus/lessons/004.md",
+      "sourceIds": [
+        "source-opec-plus-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-game-theory",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-oil-markets",
+    "course-us-shale",
+    "course-sovereign-wealth-funds"
+  ],
+  "assets": [],
+  "sources": "courses/opec-plus/sources.json",
+  "quizzes": "courses/opec-plus/quizzes.json",
+  "guideId": "discipline-energy"
+}

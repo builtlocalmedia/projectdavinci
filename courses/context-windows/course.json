@@ -1,0 +1,95 @@
+{
+  "id": "course-context-windows",
+  "title": "Context windows",
+  "description": "A context window bounds tokens available in a request, including room needed for generation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-context-windows"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 122,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic108",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-context-windows-001",
+      "title": "Context windows",
+      "markdown": "courses/context-windows/lessons/001.md",
+      "sourceIds": [
+        "source-context-windows-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-context-windows",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-context-windows-002",
+      "title": "Attention mechanisms",
+      "markdown": "courses/context-windows/lessons/002.md",
+      "sourceIds": [
+        "source-context-windows-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-attention-mechanisms",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-context-windows-003",
+      "title": "Inference optimization",
+      "markdown": "courses/context-windows/lessons/003.md",
+      "sourceIds": [
+        "source-context-windows-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-optimization",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-context-windows-004",
+      "title": "Inference economics",
+      "markdown": "courses/context-windows/lessons/004.md",
+      "sourceIds": [
+        "source-context-windows-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inference-economics",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-training-vs-inference",
+    "course-reinforcement-learning",
+    "course-post-training-and-alignment"
+  ],
+  "assets": [],
+  "sources": "courses/context-windows/sources.json",
+  "quizzes": "courses/context-windows/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

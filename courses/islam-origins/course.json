@@ -1,0 +1,95 @@
+{
+  "id": "course-islam-origins",
+  "title": "Islam origins",
+  "description": "Islam emerged in seventh-century Arabia around Muhammad’s proclamation and the early Muslim community.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-ideas-religion"
+  ],
+  "subjectIds": [
+    "subject-islam-origins"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic313",
+  "disciplineGuide": {
+    "title": "Reconstruct an argument",
+    "method": "Identify a claim, its premises and what would follow if they were true. Separate historical claims about what people believed from judgments about what they ought to believe.",
+    "example": "Read a primary text alongside its political setting. An argument for liberty can have a narrower intended audience than later readers assume."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-islam-origins-001",
+      "title": "Islam origins",
+      "markdown": "courses/islam-origins/lessons/001.md",
+      "sourceIds": [
+        "source-islam-origins-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-islam-origins",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-islam-origins-002",
+      "title": "Islamic Golden Age",
+      "markdown": "courses/islam-origins/lessons/002.md",
+      "sourceIds": [
+        "source-islam-origins-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-islamic-golden-age",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-islam-origins-003",
+      "title": "Ottoman Empire",
+      "markdown": "courses/islam-origins/lessons/003.md",
+      "sourceIds": [
+        "source-islam-origins-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ottoman-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-islam-origins-004",
+      "title": "Judaism history",
+      "markdown": "courses/islam-origins/lessons/004.md",
+      "sourceIds": [
+        "source-islam-origins-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-judaism-history",
+      "related": [],
+      "sourceCategory": "Ideas & religion",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-judaism-history",
+    "course-protestant-reformation",
+    "course-capitalism"
+  ],
+  "assets": [],
+  "sources": "courses/islam-origins/sources.json",
+  "quizzes": "courses/islam-origins/quizzes.json",
+  "guideId": "discipline-ideas-religion"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-sonar",
+  "title": "Sonar",
+  "description": "Active sonar times returning sound. Passive sonar listens to existing sources.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-sonar"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 104,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic251",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-sonar-001",
+      "title": "Sonar",
+      "markdown": "courses/sonar/lessons/001.md",
+      "sourceIds": [
+        "source-sonar-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sonar",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sonar-002",
+      "title": "Radar",
+      "markdown": "courses/sonar/lessons/002.md",
+      "sourceIds": [
+        "source-sonar-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-radar",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sonar-003",
+      "title": "Classical mechanics",
+      "markdown": "courses/sonar/lessons/003.md",
+      "sourceIds": [
+        "source-sonar-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sonar-004",
+      "title": "Submarines and deterrence",
+      "markdown": "courses/sonar/lessons/004.md",
+      "sourceIds": [
+        "source-sonar-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-submarines-and-deterrence",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-lasers",
+    "course-fiber-optics",
+    "course-structural-engineering"
+  ],
+  "assets": [],
+  "sources": "courses/sonar/sources.json",
+  "quizzes": "courses/sonar/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

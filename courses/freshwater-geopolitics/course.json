@@ -1,0 +1,95 @@
+{
+  "id": "course-freshwater-geopolitics",
+  "title": "Freshwater geopolitics",
+  "description": "Upstream storage changes downstream timing even if annual river flow barely changes.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-energy"
+  ],
+  "subjectIds": [
+    "subject-freshwater-geopolitics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic59",
+  "disciplineGuide": {
+    "title": "Balance a market",
+    "method": "Write the balance as production plus imports minus exports and consumption. The remainder changes inventories. Distinguish a stock in barrels from a flow in barrels per day.",
+    "example": "A deficit of 2 million barrels daily drains 60 million barrels in 30 days, assuming unchanged demand and no replacement flows."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-freshwater-geopolitics-001",
+      "title": "Freshwater geopolitics",
+      "markdown": "courses/freshwater-geopolitics/lessons/001.md",
+      "sourceIds": [
+        "source-freshwater-geopolitics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-freshwater-geopolitics",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-freshwater-geopolitics-002",
+      "title": "Transboundary river disputes",
+      "markdown": "courses/freshwater-geopolitics/lessons/002.md",
+      "sourceIds": [
+        "source-freshwater-geopolitics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transboundary-river-disputes",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-freshwater-geopolitics-003",
+      "title": "Nile water politics",
+      "markdown": "courses/freshwater-geopolitics/lessons/003.md",
+      "sourceIds": [
+        "source-freshwater-geopolitics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-nile-water-politics",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-freshwater-geopolitics-004",
+      "title": "Europe",
+      "markdown": "courses/freshwater-geopolitics/lessons/004.md",
+      "sourceIds": [
+        "source-freshwater-geopolitics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-europe",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-oil-markets",
+    "course-oil-extraction",
+    "course-oil-refining"
+  ],
+  "assets": [],
+  "sources": "courses/freshwater-geopolitics/sources.json",
+  "quizzes": "courses/freshwater-geopolitics/quizzes.json",
+  "guideId": "discipline-energy"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-inflation-and-deflation",
+  "title": "Inflation and deflation",
+  "description": "Inflation measures change in a broad price index. Disinflation means prices rise more slowly, while deflation means they fall.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-inflation-and-deflation"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 116,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic164",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-inflation-and-deflation-001",
+      "title": "Inflation and deflation",
+      "markdown": "courses/inflation-and-deflation/lessons/001.md",
+      "sourceIds": [
+        "source-inflation-and-deflation-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inflation-and-deflation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inflation-and-deflation-002",
+      "title": "Monetary policy",
+      "markdown": "courses/inflation-and-deflation/lessons/002.md",
+      "sourceIds": [
+        "source-inflation-and-deflation-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inflation-and-deflation-003",
+      "title": "Productivity and growth",
+      "markdown": "courses/inflation-and-deflation/lessons/003.md",
+      "sourceIds": [
+        "source-inflation-and-deflation-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inflation-and-deflation-004",
+      "title": "Oil markets",
+      "markdown": "courses/inflation-and-deflation/lessons/004.md",
+      "sourceIds": [
+        "source-inflation-and-deflation-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-oil-markets",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strait-of-hormuz",
+    "course-strategic-petroleum-reserves",
+    "course-liquefied-natural-gas"
+  ],
+  "assets": [],
+  "sources": "courses/inflation-and-deflation/sources.json",
+  "quizzes": "courses/inflation-and-deflation/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

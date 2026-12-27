@@ -1,0 +1,95 @@
+{
+  "id": "course-path-dependence",
+  "title": "Path dependence",
+  "description": "Early decisions alter later switching costs through equipment, skills and compatible products.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-path-dependence"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic342",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-path-dependence-001",
+      "title": "Path dependence",
+      "markdown": "courses/path-dependence/lessons/001.md",
+      "sourceIds": [
+        "source-path-dependence-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-path-dependence",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-path-dependence-002",
+      "title": "US freight rail",
+      "markdown": "courses/path-dependence/lessons/002.md",
+      "sourceIds": [
+        "source-path-dependence-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-freight-rail",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-path-dependence-003",
+      "title": "Network effects",
+      "markdown": "courses/path-dependence/lessons/003.md",
+      "sourceIds": [
+        "source-path-dependence-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-network-effects",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-path-dependence-004",
+      "title": "Internet governance",
+      "markdown": "courses/path-dependence/lessons/004.md",
+      "sourceIds": [
+        "source-path-dependence-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-internet-governance",
+      "related": [],
+      "sourceCategory": "Connectivity",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-rare-earths",
+    "course-chip-export-controls",
+    "course-supply-chain-resilience"
+  ],
+  "assets": [],
+  "sources": "courses/path-dependence/sources.json",
+  "quizzes": "courses/path-dependence/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

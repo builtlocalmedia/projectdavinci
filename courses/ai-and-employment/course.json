@@ -1,0 +1,95 @@
+{
+  "id": "course-ai-and-employment",
+  "title": "AI and employment",
+  "description": "Jobs bundle tasks with different exposure to automation.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-ai-and-employment"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic135",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ai-and-employment-001",
+      "title": "AI and employment",
+      "markdown": "courses/ai-and-employment/lessons/001.md",
+      "sourceIds": [
+        "source-ai-and-employment-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ai-and-employment",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-and-employment-002",
+      "title": "Automation and labor shortages",
+      "markdown": "courses/ai-and-employment/lessons/002.md",
+      "sourceIds": [
+        "source-ai-and-employment-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-automation-and-labor-shortages",
+      "related": [],
+      "sourceCategory": "Demographics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-and-employment-003",
+      "title": "Productivity and growth",
+      "markdown": "courses/ai-and-employment/lessons/003.md",
+      "sourceIds": [
+        "source-ai-and-employment-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-productivity-and-growth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ai-and-employment-004",
+      "title": "Creative destruction",
+      "markdown": "courses/ai-and-employment/lessons/004.md",
+      "sourceIds": [
+        "source-ai-and-employment-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-creative-destruction",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-artificial-general-intelligence",
+    "course-theories-of-intelligence",
+    "course-ai-alignment-and-existential-risk"
+  ],
+  "assets": [],
+  "sources": "courses/ai-and-employment/sources.json",
+  "quizzes": "courses/ai-and-employment/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

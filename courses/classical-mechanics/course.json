@@ -1,0 +1,95 @@
+{
+  "id": "course-classical-mechanics",
+  "title": "Classical mechanics",
+  "description": "Net force changes momentum. For constant mass, acceleration equals force divided by mass.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-classical-mechanics"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic239",
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-classical-mechanics-001",
+      "title": "Classical mechanics",
+      "markdown": "courses/classical-mechanics/lessons/001.md",
+      "sourceIds": [
+        "source-classical-mechanics-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-classical-mechanics",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-classical-mechanics-002",
+      "title": "Rocket propulsion",
+      "markdown": "courses/classical-mechanics/lessons/002.md",
+      "sourceIds": [
+        "source-classical-mechanics-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-rocket-propulsion",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-classical-mechanics-003",
+      "title": "Orbital mechanics",
+      "markdown": "courses/classical-mechanics/lessons/003.md",
+      "sourceIds": [
+        "source-classical-mechanics-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-orbital-mechanics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-classical-mechanics-004",
+      "title": "Structural engineering",
+      "markdown": "courses/classical-mechanics/lessons/004.md",
+      "sourceIds": [
+        "source-classical-mechanics-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-structural-engineering",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-entropy",
+    "course-electromagnetism"
+  ],
+  "assets": [],
+  "sources": "courses/classical-mechanics/sources.json",
+  "quizzes": "courses/classical-mechanics/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

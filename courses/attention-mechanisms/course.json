@@ -1,0 +1,95 @@
+{
+  "id": "course-attention-mechanisms",
+  "title": "Attention mechanisms",
+  "description": "A query scores keys. Softmax converts scores to weights used to combine values.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-artificial-intelligence"
+  ],
+  "subjectIds": [
+    "subject-attention-mechanisms"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 122,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic105",
+  "disciplineGuide": {
+    "title": "From model to system",
+    "method": "Trace one request through input representation, computation, memory transfers and output. Decide what is trained, what is supplied at runtime and what evidence would reveal a failure.",
+    "example": "If computation takes 60% of total time and becomes twice as fast, the job still needs 70% of its original time. That is about a 1.43× speedup."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-attention-mechanisms-001",
+      "title": "Attention mechanisms",
+      "markdown": "courses/attention-mechanisms/lessons/001.md",
+      "sourceIds": [
+        "source-attention-mechanisms-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-attention-mechanisms",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-attention-mechanisms-002",
+      "title": "Embeddings",
+      "markdown": "courses/attention-mechanisms/lessons/002.md",
+      "sourceIds": [
+        "source-attention-mechanisms-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-embeddings",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-attention-mechanisms-003",
+      "title": "Transformers",
+      "markdown": "courses/attention-mechanisms/lessons/003.md",
+      "sourceIds": [
+        "source-attention-mechanisms-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformers",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-attention-mechanisms-004",
+      "title": "Context windows",
+      "markdown": "courses/attention-mechanisms/lessons/004.md",
+      "sourceIds": [
+        "source-attention-mechanisms-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-context-windows",
+      "related": [],
+      "sourceCategory": "Artificial intelligence",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-tokenization",
+    "course-large-language-models",
+    "course-context-windows"
+  ],
+  "assets": [],
+  "sources": "courses/attention-mechanisms/sources.json",
+  "quizzes": "courses/attention-mechanisms/quizzes.json",
+  "guideId": "discipline-artificial-intelligence"
+}

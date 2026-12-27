@@ -1,0 +1,95 @@
+{
+  "id": "course-eastern-western-and-texas-interconnections",
+  "title": "Eastern Western and Texas interconnections",
+  "description": "Most contiguous US demand lies within three large synchronous regions. Controlled links exchange limited power across boundaries.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-eastern-western-and-texas-interconnections"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic83",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-eastern-western-and-texas-interconnections-001",
+      "title": "Eastern Western and Texas interconnections",
+      "markdown": "courses/eastern-western-and-texas-interconnections/lessons/001.md",
+      "sourceIds": [
+        "source-eastern-western-and-texas-interconnections-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-eastern-western-and-texas-interconnections",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-eastern-western-and-texas-interconnections-002",
+      "title": "US electric grid",
+      "markdown": "courses/eastern-western-and-texas-interconnections/lessons/002.md",
+      "sourceIds": [
+        "source-eastern-western-and-texas-interconnections-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-us-electric-grid",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-eastern-western-and-texas-interconnections-003",
+      "title": "HVDC",
+      "markdown": "courses/eastern-western-and-texas-interconnections/lessons/003.md",
+      "sourceIds": [
+        "source-eastern-western-and-texas-interconnections-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hvdc",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-eastern-western-and-texas-interconnections-004",
+      "title": "Power markets",
+      "markdown": "courses/eastern-western-and-texas-interconnections/lessons/004.md",
+      "sourceIds": [
+        "source-eastern-western-and-texas-interconnections-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-markets",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-frequency-synchronization",
+    "course-baseload-and-peak-demand",
+    "course-power-markets"
+  ],
+  "assets": [],
+  "sources": "courses/eastern-western-and-texas-interconnections/sources.json",
+  "quizzes": "courses/eastern-western-and-texas-interconnections/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

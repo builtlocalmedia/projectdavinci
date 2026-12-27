@@ -1,0 +1,95 @@
+{
+  "id": "course-strait-of-malacca",
+  "title": "Strait of Malacca",
+  "description": "Malacca links the Indian Ocean to East Asian markets via Singapore. Diversion adds sea days.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-trade-logistics"
+  ],
+  "subjectIds": [
+    "subject-strait-of-malacca"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic31",
+  "disciplineGuide": {
+    "title": "Follow a shipment",
+    "method": "Break a shipment into sailing time, queueing, handling and inland movement. Multiply the cycle time by required departures per day to estimate equipment needs.",
+    "example": "A ten-day delay costs little for a warehouse holding months of stock. The same delay can stop a plant supplied every morning."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-strait-of-malacca-001",
+      "title": "Strait of Malacca",
+      "markdown": "courses/strait-of-malacca/lessons/001.md",
+      "sourceIds": [
+        "source-strait-of-malacca-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strait-of-malacca",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strait-of-malacca-002",
+      "title": "China",
+      "markdown": "courses/strait-of-malacca/lessons/002.md",
+      "sourceIds": [
+        "source-strait-of-malacca-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china",
+      "related": [],
+      "sourceCategory": "Geopolitics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strait-of-malacca-003",
+      "title": "Shipping lanes",
+      "markdown": "courses/strait-of-malacca/lessons/003.md",
+      "sourceIds": [
+        "source-strait-of-malacca-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-shipping-lanes",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strait-of-malacca-004",
+      "title": "Strategic petroleum reserves",
+      "markdown": "courses/strait-of-malacca/lessons/004.md",
+      "sourceIds": [
+        "source-strait-of-malacca-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-petroleum-reserves",
+      "related": [],
+      "sourceCategory": "Energy",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-suez-canal",
+    "course-panama-canal",
+    "course-turkish-straits"
+  ],
+  "assets": [],
+  "sources": "courses/strait-of-malacca/sources.json",
+  "quizzes": "courses/strait-of-malacca/quizzes.json",
+  "guideId": "discipline-trade-logistics"
+}

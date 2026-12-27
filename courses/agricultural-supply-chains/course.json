@@ -1,0 +1,95 @@
+{
+  "id": "course-agricultural-supply-chains",
+  "title": "Agricultural supply chains",
+  "description": "Harvests arrive seasonally while food demand persists year-round.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-agricultural-supply-chains"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 97,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic280",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-agricultural-supply-chains-001",
+      "title": "Agricultural supply chains",
+      "markdown": "courses/agricultural-supply-chains/lessons/001.md",
+      "sourceIds": [
+        "source-agricultural-supply-chains-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-agricultural-supply-chains",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-supply-chains-002",
+      "title": "Global food production",
+      "markdown": "courses/agricultural-supply-chains/lessons/002.md",
+      "sourceIds": [
+        "source-agricultural-supply-chains-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-global-food-production",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-supply-chains-003",
+      "title": "Ports",
+      "markdown": "courses/agricultural-supply-chains/lessons/003.md",
+      "sourceIds": [
+        "source-agricultural-supply-chains-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ports",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-agricultural-supply-chains-004",
+      "title": "Just in time manufacturing",
+      "markdown": "courses/agricultural-supply-chains/lessons/004.md",
+      "sourceIds": [
+        "source-agricultural-supply-chains-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-just-in-time-manufacturing",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-grain-exporters",
+    "course-ukrainian-agriculture",
+    "course-water-scarcity"
+  ],
+  "assets": [],
+  "sources": "courses/agricultural-supply-chains/sources.json",
+  "quizzes": "courses/agricultural-supply-chains/quizzes.json",
+  "guideId": "discipline-food-water"
+}

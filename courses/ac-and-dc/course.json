@@ -1,0 +1,95 @@
+{
+  "id": "course-ac-and-dc",
+  "title": "AC and DC",
+  "description": "AC reverses periodically. DC maintains polarity.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-ac-and-dc"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 106,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic77",
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-ac-and-dc-001",
+      "title": "AC and DC",
+      "markdown": "courses/ac-and-dc/lessons/001.md",
+      "sourceIds": [
+        "source-ac-and-dc-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ac-and-dc",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ac-and-dc-002",
+      "title": "Transformers and substations",
+      "markdown": "courses/ac-and-dc/lessons/002.md",
+      "sourceIds": [
+        "source-ac-and-dc-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-transformers-and-substations",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ac-and-dc-003",
+      "title": "HVDC",
+      "markdown": "courses/ac-and-dc/lessons/003.md",
+      "sourceIds": [
+        "source-ac-and-dc-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-hvdc",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-ac-and-dc-004",
+      "title": "High voltage transmission",
+      "markdown": "courses/ac-and-dc/lessons/004.md",
+      "sourceIds": [
+        "source-ac-and-dc-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-high-voltage-transmission",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-three-phase-power",
+    "course-transformers-and-substations",
+    "course-high-voltage-transmission"
+  ],
+  "assets": [],
+  "sources": "courses/ac-and-dc/sources.json",
+  "quizzes": "courses/ac-and-dc/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

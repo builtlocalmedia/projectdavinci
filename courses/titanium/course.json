@@ -1,0 +1,95 @@
+{
+  "id": "course-titanium",
+  "title": "Titanium",
+  "description": "Titanium ore has pigment and metal pathways. Aerospace requires qualified metal products.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-critical-materials"
+  ],
+  "subjectIds": [
+    "subject-titanium"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 94,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic73",
+  "disciplineGuide": {
+    "title": "Follow the material",
+    "method": "Trace extraction, refining, conversion, qualification and final use separately. At each step identify the leading producer and whether an alternative already meets the buyer’s specification.",
+    "example": "An alternative supplier with a six-month qualification cycle offers little protection against a two-week shortage unless the work was done in advance."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-titanium-001",
+      "title": "Titanium",
+      "markdown": "courses/titanium/lessons/001.md",
+      "sourceIds": [
+        "source-titanium-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-titanium",
+      "related": [],
+      "sourceCategory": "Critical materials",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-titanium-002",
+      "title": "Materials science",
+      "markdown": "courses/titanium/lessons/002.md",
+      "sourceIds": [
+        "source-titanium-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-materials-science",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-titanium-003",
+      "title": "Jet engines",
+      "markdown": "courses/titanium/lessons/003.md",
+      "sourceIds": [
+        "source-titanium-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-jet-engines",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-titanium-004",
+      "title": "Supply chain resilience",
+      "markdown": "courses/titanium/lessons/004.md",
+      "sourceIds": [
+        "source-titanium-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-supply-chain-resilience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-high-purity-quartz",
+    "course-copper",
+    "course-lithium"
+  ],
+  "assets": [],
+  "sources": "courses/titanium/sources.json",
+  "quizzes": "courses/titanium/quizzes.json",
+  "guideId": "discipline-critical-materials"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "course-mars-colonization",
+  "title": "Mars colonization",
+  "description": "Mars missions must sustain crews across communication delays and infrequent transfer opportunities.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-space"
+  ],
+  "subjectIds": [
+    "subject-mars-colonization"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 99,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic272",
+  "disciplineGuide": {
+    "title": "Price the mission",
+    "method": "Separate launch, operations, communications and replacement. Compare the cost of a year of delivered service rather than the advertised price of a launch.",
+    "example": "A five-year satellite carrying twice the payload can still cost more per service year than a ten-year platform if replacement dominates."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-mars-colonization-001",
+      "title": "Mars colonization",
+      "markdown": "courses/mars-colonization/lessons/001.md",
+      "sourceIds": [
+        "source-mars-colonization-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-mars-colonization",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mars-colonization-002",
+      "title": "Lunar economics",
+      "markdown": "courses/mars-colonization/lessons/002.md",
+      "sourceIds": [
+        "source-mars-colonization-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-lunar-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mars-colonization-003",
+      "title": "Launch economics",
+      "markdown": "courses/mars-colonization/lessons/003.md",
+      "sourceIds": [
+        "source-mars-colonization-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-launch-economics",
+      "related": [],
+      "sourceCategory": "Space",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-mars-colonization-004",
+      "title": "Supply chain resilience",
+      "markdown": "courses/mars-colonization/lessons/004.md",
+      "sourceIds": [
+        "source-mars-colonization-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-supply-chain-resilience",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-extraterrestrial-intelligence",
+    "course-orbital-mechanics",
+    "course-satellites-in-orbit"
+  ],
+  "assets": [],
+  "sources": "courses/mars-colonization/sources.json",
+  "quizzes": "courses/mars-colonization/quizzes.json",
+  "guideId": "discipline-space"
+}

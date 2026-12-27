@@ -1,0 +1,95 @@
+{
+  "id": "course-sea-power",
+  "title": "Sea power",
+  "description": "Sea power combines commercial shipping, ports, access agreements and naval protection.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-strategy"
+  ],
+  "subjectIds": [
+    "subject-sea-power"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 100,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic183",
+  "disciplineGuide": {
+    "title": "Connect means to ends",
+    "method": "Separate declared objectives from capabilities, observed behavior and actual outcomes. Look for a rival explanation consistent with the same evidence.",
+    "example": "A deployment can signal reassurance to allies and danger to a rival. Changes in readiness, duration and diplomacy help discriminate among explanations."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-sea-power-001",
+      "title": "Sea power",
+      "markdown": "courses/sea-power/lessons/001.md",
+      "sourceIds": [
+        "source-sea-power-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-sea-power",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sea-power-002",
+      "title": "Shipping lanes",
+      "markdown": "courses/sea-power/lessons/002.md",
+      "sourceIds": [
+        "source-sea-power-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-shipping-lanes",
+      "related": [],
+      "sourceCategory": "Trade & logistics",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sea-power-003",
+      "title": "Aircraft carriers",
+      "markdown": "courses/sea-power/lessons/003.md",
+      "sourceIds": [
+        "source-sea-power-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aircraft-carriers",
+      "related": [],
+      "sourceCategory": "Strategy",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-sea-power-004",
+      "title": "British Empire",
+      "markdown": "courses/sea-power/lessons/004.md",
+      "sourceIds": [
+        "source-sea-power-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-british-empire",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-aircraft-carriers",
+    "course-submarines-and-deterrence",
+    "course-air-superiority"
+  ],
+  "assets": [],
+  "sources": "courses/sea-power/sources.json",
+  "quizzes": "courses/sea-power/quizzes.json",
+  "guideId": "discipline-strategy"
+}

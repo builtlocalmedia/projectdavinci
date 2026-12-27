@@ -1,0 +1,95 @@
+{
+  "id": "course-bank-money-creation",
+  "title": "Bank money creation",
+  "description": "A bank originating a loan normally records a loan asset and a deposit liability.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-bank-money-creation"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 115,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic160",
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-bank-money-creation-001",
+      "title": "Bank money creation",
+      "markdown": "courses/bank-money-creation/lessons/001.md",
+      "sourceIds": [
+        "source-bank-money-creation-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-bank-money-creation",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-bank-money-creation-002",
+      "title": "Central banking",
+      "markdown": "courses/bank-money-creation/lessons/002.md",
+      "sourceIds": [
+        "source-bank-money-creation-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-central-banking",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-bank-money-creation-003",
+      "title": "Monetary policy",
+      "markdown": "courses/bank-money-creation/lessons/003.md",
+      "sourceIds": [
+        "source-bank-money-creation-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-monetary-policy",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-bank-money-creation-004",
+      "title": "Banking crises",
+      "markdown": "courses/bank-money-creation/lessons/004.md",
+      "sourceIds": [
+        "source-bank-money-creation-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-banking-crises",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-central-banking",
+    "course-federal-reserve",
+    "course-monetary-policy"
+  ],
+  "assets": [],
+  "sources": "courses/bank-money-creation/sources.json",
+  "quizzes": "courses/bank-money-creation/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

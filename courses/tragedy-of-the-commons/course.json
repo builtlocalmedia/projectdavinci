@@ -1,0 +1,95 @@
+{
+  "id": "course-tragedy-of-the-commons",
+  "title": "Tragedy of the commons",
+  "description": "Users receive private gains from extraction while sharing depletion costs.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-mental-models"
+  ],
+  "subjectIds": [
+    "subject-tragedy-of-the-commons"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 110,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic327",
+  "disciplineGuide": {
+    "title": "Test the model’s boundaries",
+    "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
+    "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-tragedy-of-the-commons-001",
+      "title": "Tragedy of the commons",
+      "markdown": "courses/tragedy-of-the-commons/lessons/001.md",
+      "sourceIds": [
+        "source-tragedy-of-the-commons-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-tragedy-of-the-commons",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tragedy-of-the-commons-002",
+      "title": "Fisheries",
+      "markdown": "courses/tragedy-of-the-commons/lessons/002.md",
+      "sourceIds": [
+        "source-tragedy-of-the-commons-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fisheries",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tragedy-of-the-commons-003",
+      "title": "Aquifer depletion",
+      "markdown": "courses/tragedy-of-the-commons/lessons/003.md",
+      "sourceIds": [
+        "source-tragedy-of-the-commons-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-aquifer-depletion",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-tragedy-of-the-commons-004",
+      "title": "Game theory",
+      "markdown": "courses/tragedy-of-the-commons/lessons/004.md",
+      "sourceIds": [
+        "source-tragedy-of-the-commons-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-game-theory",
+      "related": [],
+      "sourceCategory": "Mental models",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-security-dilemma",
+    "course-resource-curse",
+    "course-dutch-disease"
+  ],
+  "assets": [],
+  "sources": "courses/tragedy-of-the-commons/sources.json",
+  "quizzes": "courses/tragedy-of-the-commons/quizzes.json",
+  "guideId": "discipline-mental-models"
+}

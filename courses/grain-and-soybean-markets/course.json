@@ -1,0 +1,95 @@
+{
+  "id": "course-grain-and-soybean-markets",
+  "title": "Grain and soybean markets",
+  "description": "Corn, wheat and soy compete for acreage and enter different feed and food markets.",
+  "kind": "short-course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-food-water"
+  ],
+  "subjectIds": [
+    "subject-grain-and-soybean-markets"
+  ],
+  "cover": null,
+  "chapterCount": 0,
+  "lessonCount": 4,
+  "estimatedMinutes": 1,
+  "wordCount": 111,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": "#topic276",
+  "disciplineGuide": {
+    "title": "Follow the harvest",
+    "method": "Trace inputs, farm yields, storage losses, exportable surplus and local purchasing power. Identify the season during which a disruption matters most.",
+    "example": "With production of 100 and domestic demand of 80, losing 10 units of production halves exportable surplus if demand and inventories stay unchanged."
+  },
+  "chapters": [],
+  "lessons": [
+    {
+      "id": "lesson-grain-and-soybean-markets-001",
+      "title": "Grain and soybean markets",
+      "markdown": "courses/grain-and-soybean-markets/lessons/001.md",
+      "sourceIds": [
+        "source-grain-and-soybean-markets-001"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-and-soybean-markets",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "primary",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grain-and-soybean-markets-002",
+      "title": "Grain exporters",
+      "markdown": "courses/grain-and-soybean-markets/lessons/002.md",
+      "sourceIds": [
+        "source-grain-and-soybean-markets-002"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-grain-exporters",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grain-and-soybean-markets-003",
+      "title": "Ukrainian agriculture",
+      "markdown": "courses/grain-and-soybean-markets/lessons/003.md",
+      "sourceIds": [
+        "source-grain-and-soybean-markets-003"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-ukrainian-agriculture",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    },
+    {
+      "id": "lesson-grain-and-soybean-markets-004",
+      "title": "Fertilizer production",
+      "markdown": "courses/grain-and-soybean-markets/lessons/004.md",
+      "sourceIds": [
+        "source-grain-and-soybean-markets-004"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-fertilizer-production",
+      "related": [],
+      "sourceCategory": "Food & water",
+      "role": "connection",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-natural-gas-production",
+    "course-haber-bosch-process",
+    "course-natural-gas-and-food-security"
+  ],
+  "assets": [],
+  "sources": "courses/grain-and-soybean-markets/sources.json",
+  "quizzes": "courses/grain-and-soybean-markets/quizzes.json",
+  "guideId": "discipline-food-water"
+}
