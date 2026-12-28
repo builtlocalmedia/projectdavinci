@@ -1,0 +1,176 @@
+{
+  "id": "course-cyber-china-telecommunications-and-critical-services",
+  "title": "China, telecommunications and critical services",
+  "description": "Compare espionage, infrastructure concerns and commercial exposure without assuming that every observed capability has been used.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-cyber"
+  ],
+  "subjectIds": [
+    "subject-cyber-china-telecommunications-and-critical-services"
+  ],
+  "cover": null,
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5750,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read an attribution carefully",
+    "method": "Separate observed impact, assessed responsibility and possible intent. Translate uncertainty into defensive priorities for the affected business.",
+    "example": "A public indictment records allegations. Technical reporting, admissions and court findings carry different evidentiary weight."
+  },
+  "chapters": [
+    {
+      "id": "chapter-cyber-china-telecommunications-and-critical-services-001",
+      "title": "APT41 and overlapping motives",
+      "lessonIds": [
+        "lesson-cyber-china-telecommunications-and-critical-services-001"
+      ]
+    },
+    {
+      "id": "chapter-cyber-china-telecommunications-and-critical-services-002",
+      "title": "APT10 and managed service providers",
+      "lessonIds": [
+        "lesson-cyber-china-telecommunications-and-critical-services-002"
+      ]
+    },
+    {
+      "id": "chapter-cyber-china-telecommunications-and-critical-services-003",
+      "title": "Volt Typhoon and infrastructure risk",
+      "lessonIds": [
+        "lesson-cyber-china-telecommunications-and-critical-services-003"
+      ]
+    },
+    {
+      "id": "chapter-cyber-china-telecommunications-and-critical-services-004",
+      "title": "Salt Typhoon and the value of metadata",
+      "lessonIds": [
+        "lesson-cyber-china-telecommunications-and-critical-services-004"
+      ]
+    },
+    {
+      "id": "chapter-cyber-china-telecommunications-and-critical-services-005",
+      "title": "Microsoft Exchange and shared exposure",
+      "lessonIds": [
+        "lesson-cyber-china-telecommunications-and-critical-services-005"
+      ]
+    },
+    {
+      "id": "chapter-cyber-china-telecommunications-and-critical-services-006",
+      "title": "Cloud concentration and substitution time",
+      "lessonIds": [
+        "lesson-cyber-china-telecommunications-and-critical-services-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-cyber-china-telecommunications-and-critical-services-001",
+      "title": "APT41 and overlapping motives",
+      "markdown": "courses/cyber-china-telecommunications-and-critical-services/lessons/001.md",
+      "sourceIds": [
+        "source-cyber-china-telecommunications-and-critical-services-001-1",
+        "source-cyber-china-telecommunications-and-critical-services-001-2",
+        "source-cyber-china-telecommunications-and-critical-services-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-china-telecommunications-and-critical-services",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-china-telecommunications-and-critical-services-002",
+      "title": "APT10 and managed service providers",
+      "markdown": "courses/cyber-china-telecommunications-and-critical-services/lessons/002.md",
+      "sourceIds": [
+        "source-cyber-china-telecommunications-and-critical-services-002-1",
+        "source-cyber-china-telecommunications-and-critical-services-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-china-telecommunications-and-critical-services",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-china-telecommunications-and-critical-services-003",
+      "title": "Volt Typhoon and infrastructure risk",
+      "markdown": "courses/cyber-china-telecommunications-and-critical-services/lessons/003.md",
+      "sourceIds": [
+        "source-cyber-china-telecommunications-and-critical-services-003-1",
+        "source-cyber-china-telecommunications-and-critical-services-003-2",
+        "source-cyber-china-telecommunications-and-critical-services-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-china-telecommunications-and-critical-services",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-china-telecommunications-and-critical-services-004",
+      "title": "Salt Typhoon and the value of metadata",
+      "markdown": "courses/cyber-china-telecommunications-and-critical-services/lessons/004.md",
+      "sourceIds": [
+        "source-cyber-china-telecommunications-and-critical-services-004-1",
+        "source-cyber-china-telecommunications-and-critical-services-004-2",
+        "source-cyber-china-telecommunications-and-critical-services-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-china-telecommunications-and-critical-services",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-china-telecommunications-and-critical-services-005",
+      "title": "Microsoft Exchange and shared exposure",
+      "markdown": "courses/cyber-china-telecommunications-and-critical-services/lessons/005.md",
+      "sourceIds": [
+        "source-cyber-china-telecommunications-and-critical-services-005-1",
+        "source-cyber-china-telecommunications-and-critical-services-005-2",
+        "source-cyber-china-telecommunications-and-critical-services-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-china-telecommunications-and-critical-services",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-china-telecommunications-and-critical-services-006",
+      "title": "Cloud concentration and substitution time",
+      "markdown": "courses/cyber-china-telecommunications-and-critical-services/lessons/006.md",
+      "sourceIds": [
+        "source-cyber-china-telecommunications-and-critical-services-006-1",
+        "source-cyber-china-telecommunications-and-critical-services-006-2",
+        "source-cyber-china-telecommunications-and-critical-services-006-3",
+        "source-cyber-china-telecommunications-and-critical-services-006-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-china-telecommunications-and-critical-services",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cyber-north-korea-iran-and-western-intelligence"
+  ],
+  "assets": [],
+  "sources": "courses/cyber-china-telecommunications-and-critical-services/sources.json",
+  "quizzes": "courses/cyber-china-telecommunications-and-critical-services/quizzes.json",
+  "guideId": "discipline-cyber"
+}

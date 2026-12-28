@@ -1,0 +1,170 @@
+{
+  "id": "course-study-transatlantic-tunnels",
+  "title": "Transatlantic tunnels",
+  "description": "Compare floating, immersed and bored crossings using pressure, spoil and rescue constraints.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-study-transatlantic-tunnels"
+  ],
+  "cover": "shared-assets/desk-2-0.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 30,
+  "wordCount": 5971,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-transatlantic-tunnels-001",
+      "title": "Transatlantic tunnel",
+      "lessonIds": [
+        "lesson-study-transatlantic-tunnels-001"
+      ]
+    },
+    {
+      "id": "chapter-study-transatlantic-tunnels-002",
+      "title": "Submerged floating tunnel",
+      "lessonIds": [
+        "lesson-study-transatlantic-tunnels-002"
+      ]
+    },
+    {
+      "id": "chapter-study-transatlantic-tunnels-003",
+      "title": "Undersea tunnel",
+      "lessonIds": [
+        "lesson-study-transatlantic-tunnels-003"
+      ]
+    },
+    {
+      "id": "chapter-study-transatlantic-tunnels-004",
+      "title": "Channel Tunnel",
+      "lessonIds": [
+        "lesson-study-transatlantic-tunnels-004"
+      ]
+    },
+    {
+      "id": "chapter-study-transatlantic-tunnels-005",
+      "title": "Tunnel boring machine",
+      "lessonIds": [
+        "lesson-study-transatlantic-tunnels-005"
+      ]
+    },
+    {
+      "id": "chapter-study-transatlantic-tunnels-006",
+      "title": "Immersed tube",
+      "lessonIds": [
+        "lesson-study-transatlantic-tunnels-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-transatlantic-tunnels-001",
+      "title": "Transatlantic tunnel",
+      "markdown": "courses/study-transatlantic-tunnels/lessons/001.md",
+      "sourceIds": [
+        "source-study-transatlantic-tunnels-001-1",
+        "source-study-transatlantic-tunnels-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-transatlantic-tunnels",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-transatlantic-tunnels-002",
+      "title": "Submerged floating tunnel",
+      "markdown": "courses/study-transatlantic-tunnels/lessons/002.md",
+      "sourceIds": [
+        "source-study-transatlantic-tunnels-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-transatlantic-tunnels",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-transatlantic-tunnels-003",
+      "title": "Undersea tunnel",
+      "markdown": "courses/study-transatlantic-tunnels/lessons/003.md",
+      "sourceIds": [
+        "source-study-transatlantic-tunnels-003-1",
+        "source-study-transatlantic-tunnels-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-transatlantic-tunnels",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-transatlantic-tunnels-004",
+      "title": "Channel Tunnel",
+      "markdown": "courses/study-transatlantic-tunnels/lessons/004.md",
+      "sourceIds": [
+        "source-study-transatlantic-tunnels-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-transatlantic-tunnels",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-transatlantic-tunnels-005",
+      "title": "Tunnel boring machine",
+      "markdown": "courses/study-transatlantic-tunnels/lessons/005.md",
+      "sourceIds": [
+        "source-study-transatlantic-tunnels-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-transatlantic-tunnels",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-transatlantic-tunnels-006",
+      "title": "Immersed tube",
+      "markdown": "courses/study-transatlantic-tunnels/lessons/006.md",
+      "sourceIds": [
+        "source-study-transatlantic-tunnels-006-1",
+        "source-study-transatlantic-tunnels-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-transatlantic-tunnels",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-hyperloop",
+    "course-study-autonomous-shipping"
+  ],
+  "assets": [
+    "shared-assets/desk-2-0.png"
+  ],
+  "sources": "courses/study-transatlantic-tunnels/sources.json",
+  "quizzes": "courses/study-transatlantic-tunnels/quizzes.json",
+  "guideId": "discipline-frontier"
+}

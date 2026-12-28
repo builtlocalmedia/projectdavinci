@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-morocco",
+  "title": "Morocco · Country profile",
+  "description": "How can one short sea crossing reshape a manufacturing sector? Frequent services across the Strait of Gibraltar allow factories to supply European customers on short schedules.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-morocco"
+  ],
+  "cover": "shared-assets/atlas-48.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5783,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-morocco-001",
+      "title": "How can one short sea crossing reshape a manufacturing sector?",
+      "lessonIds": [
+        "lesson-atlas-morocco-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-morocco-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-morocco-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-morocco-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-morocco-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-morocco-004",
+      "title": "How Morocco earns income",
+      "lessonIds": [
+        "lesson-atlas-morocco-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-morocco-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-morocco-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-morocco-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-morocco-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-morocco-001",
+      "title": "How can one short sea crossing reshape a manufacturing sector?",
+      "markdown": "courses/atlas-morocco/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-morocco-001-1",
+        "source-atlas-morocco-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-morocco",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-morocco-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-morocco/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-morocco-002-1",
+        "source-atlas-morocco-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-morocco",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-morocco-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-morocco/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-morocco-003-1",
+        "source-atlas-morocco-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-morocco",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-morocco-004",
+      "title": "How Morocco earns income",
+      "markdown": "courses/atlas-morocco/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-morocco-004-1",
+        "source-atlas-morocco-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-morocco",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-morocco-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-morocco/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-morocco-005-1",
+        "source-atlas-morocco-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-morocco",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-morocco-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-morocco/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-morocco-006-1",
+        "source-atlas-morocco-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-morocco",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-48.png"
+  ],
+  "sources": "courses/atlas-morocco/sources.json",
+  "quizzes": "courses/atlas-morocco/quizzes.json",
+  "guideId": "discipline-atlas"
+}

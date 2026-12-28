@@ -1,0 +1,208 @@
+{
+  "id": "course-study-who-makes-the-machines",
+  "title": "Who makes the machines",
+  "description": "Investigate tools, precision, supplier qualification and the limits of industrial self-sufficiency.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-industry"
+  ],
+  "subjectIds": [
+    "subject-study-who-makes-the-machines"
+  ],
+  "cover": null,
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 38,
+  "wordCount": 7452,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Trace the production chain",
+    "method": "Sketch inputs, conversion, quality testing and delivery. Identify which input takes longest to replace.",
+    "example": "A machine tool costing little relative to the factory can set the pace for the entire production line."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-who-makes-the-machines-001",
+      "title": "Transformer",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-001"
+      ]
+    },
+    {
+      "id": "chapter-study-who-makes-the-machines-002",
+      "title": "Aircraft engine",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-002"
+      ]
+    },
+    {
+      "id": "chapter-study-who-makes-the-machines-003",
+      "title": "Shipbuilding",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-003"
+      ]
+    },
+    {
+      "id": "chapter-study-who-makes-the-machines-004",
+      "title": "Machine tool",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-004"
+      ]
+    },
+    {
+      "id": "chapter-study-who-makes-the-machines-005",
+      "title": "Photolithography",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-005"
+      ]
+    },
+    {
+      "id": "chapter-study-who-makes-the-machines-006",
+      "title": "Semiconductor industry",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-006"
+      ]
+    },
+    {
+      "id": "chapter-study-who-makes-the-machines-007",
+      "title": "Import substitution industrialization",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-007"
+      ]
+    },
+    {
+      "id": "chapter-study-who-makes-the-machines-008",
+      "title": "Industrial policy",
+      "lessonIds": [
+        "lesson-study-who-makes-the-machines-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-who-makes-the-machines-001",
+      "title": "Transformer",
+      "markdown": "courses/study-who-makes-the-machines/lessons/001.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-makes-the-machines-002",
+      "title": "Aircraft engine",
+      "markdown": "courses/study-who-makes-the-machines/lessons/002.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-makes-the-machines-003",
+      "title": "Shipbuilding",
+      "markdown": "courses/study-who-makes-the-machines/lessons/003.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-003-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-makes-the-machines-004",
+      "title": "Machine tool",
+      "markdown": "courses/study-who-makes-the-machines/lessons/004.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-makes-the-machines-005",
+      "title": "Photolithography",
+      "markdown": "courses/study-who-makes-the-machines/lessons/005.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-makes-the-machines-006",
+      "title": "Semiconductor industry",
+      "markdown": "courses/study-who-makes-the-machines/lessons/006.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-006-1",
+        "source-study-who-makes-the-machines-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-makes-the-machines-007",
+      "title": "Import substitution industrialization",
+      "markdown": "courses/study-who-makes-the-machines/lessons/007.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-007-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-makes-the-machines-008",
+      "title": "Industrial policy",
+      "markdown": "courses/study-who-makes-the-machines/lessons/008.md",
+      "sourceIds": [
+        "source-study-who-makes-the-machines-008-1",
+        "source-study-who-makes-the-machines-008-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-makes-the-machines",
+      "related": [],
+      "sourceCategory": "Strategic resources & industrial civilization",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-the-industrial-foundations-of-civilization"
+  ],
+  "assets": [],
+  "sources": "courses/study-who-makes-the-machines/sources.json",
+  "quizzes": "courses/study-who-makes-the-machines/quizzes.json",
+  "guideId": "discipline-industry"
+}

@@ -1,0 +1,174 @@
+{
+  "id": "course-atlas-oman",
+  "title": "Oman · Country profile",
+  "description": "Why can a port outside a strait matter? A vessel calling at Duqm or Salalah approaches from the Arabian Sea without entering the Persian Gulf.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-oman"
+  ],
+  "cover": "shared-assets/atlas-59.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5748,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-oman-001",
+      "title": "Why can a port outside a strait matter?",
+      "lessonIds": [
+        "lesson-atlas-oman-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-oman-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-oman-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-oman-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-oman-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-oman-004",
+      "title": "How Oman earns income",
+      "lessonIds": [
+        "lesson-atlas-oman-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-oman-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-oman-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-oman-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-oman-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-oman-001",
+      "title": "Why can a port outside a strait matter?",
+      "markdown": "courses/atlas-oman/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-oman-001-1",
+        "source-atlas-oman-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-oman",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-oman-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-oman/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-oman-002-1",
+        "source-atlas-oman-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-oman",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-oman-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-oman/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-oman-003-1",
+        "source-atlas-oman-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-oman",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-oman-004",
+      "title": "How Oman earns income",
+      "markdown": "courses/atlas-oman/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-oman-004-1",
+        "source-atlas-oman-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-oman",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-oman-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-oman/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-oman-005-1",
+        "source-atlas-oman-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-oman",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-oman-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-oman/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-oman-006-1",
+        "source-atlas-oman-006-2",
+        "source-atlas-oman-006-3",
+        "source-atlas-oman-006-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-oman",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-59.png"
+  ],
+  "sources": "courses/atlas-oman/sources.json",
+  "quizzes": "courses/atlas-oman/quizzes.json",
+  "guideId": "discipline-atlas"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-italy",
+  "title": "Italy · Country profile",
+  "description": "How can small firms compete in global manufacturing? A specialized district lets separate companies share nearby tooling, skills and suppliers.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-italy"
+  ],
+  "cover": "shared-assets/atlas-54.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5777,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-italy-001",
+      "title": "How can small firms compete in global manufacturing?",
+      "lessonIds": [
+        "lesson-atlas-italy-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-italy-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-italy-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-italy-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-italy-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-italy-004",
+      "title": "How Italy earns income",
+      "lessonIds": [
+        "lesson-atlas-italy-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-italy-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-italy-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-italy-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-italy-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-italy-001",
+      "title": "How can small firms compete in global manufacturing?",
+      "markdown": "courses/atlas-italy/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-italy-001-1",
+        "source-atlas-italy-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-italy",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-italy-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-italy/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-italy-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-italy",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-italy-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-italy/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-italy-003-1",
+        "source-atlas-italy-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-italy",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-italy-004",
+      "title": "How Italy earns income",
+      "markdown": "courses/atlas-italy/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-italy-004-1",
+        "source-atlas-italy-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-italy",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-italy-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-italy/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-italy-005-1",
+        "source-atlas-italy-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-italy",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-italy-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-italy/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-italy-006-1",
+        "source-atlas-italy-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-italy",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-54.png"
+  ],
+  "sources": "courses/atlas-italy/sources.json",
+  "quizzes": "courses/atlas-italy/quizzes.json",
+  "guideId": "discipline-atlas"
+}

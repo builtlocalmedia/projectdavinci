@@ -1,0 +1,238 @@
+{
+  "id": "course-study-operating-a-synchronized-system",
+  "title": "Operating a synchronized system",
+  "description": "Connect grid frequency, voltage, reserves and variable generation to the work of an operator.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-study-operating-a-synchronized-system"
+  ],
+  "cover": null,
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 44,
+  "wordCount": 8719,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-operating-a-synchronized-system-001",
+      "title": "Electric power distribution",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-001"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-002",
+      "title": "Electric power transmission",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-002"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-003",
+      "title": "Voltage regulation",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-003"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-004",
+      "title": "Automatic generation control",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-004"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-005",
+      "title": "Wide area synchronous grid",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-005"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-006",
+      "title": "Grid energy storage",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-006"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-007",
+      "title": "Variable renewable energy",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-007"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-008",
+      "title": "Demand response",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-008"
+      ]
+    },
+    {
+      "id": "chapter-study-operating-a-synchronized-system-009",
+      "title": "Intermittent energy source",
+      "lessonIds": [
+        "lesson-study-operating-a-synchronized-system-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-operating-a-synchronized-system-001",
+      "title": "Electric power distribution",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/001.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-001-1",
+        "source-study-operating-a-synchronized-system-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-002",
+      "title": "Electric power transmission",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/002.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-002-1",
+        "source-study-operating-a-synchronized-system-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-003",
+      "title": "Voltage regulation",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/003.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-003-1",
+        "source-study-operating-a-synchronized-system-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-004",
+      "title": "Automatic generation control",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/004.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-004-1",
+        "source-study-operating-a-synchronized-system-004-2",
+        "source-study-operating-a-synchronized-system-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-005",
+      "title": "Wide area synchronous grid",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/005.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-005-1",
+        "source-study-operating-a-synchronized-system-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-006",
+      "title": "Grid energy storage",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/006.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-006-1",
+        "source-study-operating-a-synchronized-system-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-007",
+      "title": "Variable renewable energy",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/007.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-007-1",
+        "source-study-operating-a-synchronized-system-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-008",
+      "title": "Demand response",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/008.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-008-1",
+        "source-study-operating-a-synchronized-system-008-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-operating-a-synchronized-system-009",
+      "title": "Intermittent energy source",
+      "markdown": "courses/study-operating-a-synchronized-system/lessons/009.md",
+      "sourceIds": [
+        "source-study-operating-a-synchronized-system-009-1",
+        "source-study-operating-a-synchronized-system-009-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-operating-a-synchronized-system",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-dispatch-and-the-cost-of-a-megawatt",
+    "course-study-who-runs-the-us-grid"
+  ],
+  "assets": [],
+  "sources": "courses/study-operating-a-synchronized-system/sources.json",
+  "quizzes": "courses/study-operating-a-synchronized-system/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

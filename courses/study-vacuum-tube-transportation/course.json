@@ -1,0 +1,171 @@
+{
+  "id": "course-study-vacuum-tube-transportation",
+  "title": "Vacuum tube transportation",
+  "description": "Why pressure moves a carrier, how a tube holds a vacuum and what it takes to support a moving vehicle.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-study-vacuum-tube-transportation"
+  ],
+  "cover": null,
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 30,
+  "wordCount": 5894,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-vacuum-tube-transportation-001",
+      "title": "Pneumatic tube",
+      "lessonIds": [
+        "lesson-study-vacuum-tube-transportation-001"
+      ]
+    },
+    {
+      "id": "chapter-study-vacuum-tube-transportation-002",
+      "title": "Atmospheric railway",
+      "lessonIds": [
+        "lesson-study-vacuum-tube-transportation-002"
+      ]
+    },
+    {
+      "id": "chapter-study-vacuum-tube-transportation-003",
+      "title": "Vactrain",
+      "lessonIds": [
+        "lesson-study-vacuum-tube-transportation-003"
+      ]
+    },
+    {
+      "id": "chapter-study-vacuum-tube-transportation-004",
+      "title": "Vacuum pump",
+      "lessonIds": [
+        "lesson-study-vacuum-tube-transportation-004"
+      ]
+    },
+    {
+      "id": "chapter-study-vacuum-tube-transportation-005",
+      "title": "Vacuum chamber",
+      "lessonIds": [
+        "lesson-study-vacuum-tube-transportation-005"
+      ]
+    },
+    {
+      "id": "chapter-study-vacuum-tube-transportation-006",
+      "title": "Magnetic levitation",
+      "lessonIds": [
+        "lesson-study-vacuum-tube-transportation-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-vacuum-tube-transportation-001",
+      "title": "Pneumatic tube",
+      "markdown": "courses/study-vacuum-tube-transportation/lessons/001.md",
+      "sourceIds": [
+        "source-study-vacuum-tube-transportation-001-1",
+        "source-study-vacuum-tube-transportation-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-vacuum-tube-transportation",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-vacuum-tube-transportation-002",
+      "title": "Atmospheric railway",
+      "markdown": "courses/study-vacuum-tube-transportation/lessons/002.md",
+      "sourceIds": [
+        "source-study-vacuum-tube-transportation-002-1",
+        "source-study-vacuum-tube-transportation-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-vacuum-tube-transportation",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-vacuum-tube-transportation-003",
+      "title": "Vactrain",
+      "markdown": "courses/study-vacuum-tube-transportation/lessons/003.md",
+      "sourceIds": [
+        "source-study-vacuum-tube-transportation-003-1",
+        "source-study-vacuum-tube-transportation-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-vacuum-tube-transportation",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-vacuum-tube-transportation-004",
+      "title": "Vacuum pump",
+      "markdown": "courses/study-vacuum-tube-transportation/lessons/004.md",
+      "sourceIds": [
+        "source-study-vacuum-tube-transportation-004-1",
+        "source-study-vacuum-tube-transportation-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-vacuum-tube-transportation",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-vacuum-tube-transportation-005",
+      "title": "Vacuum chamber",
+      "markdown": "courses/study-vacuum-tube-transportation/lessons/005.md",
+      "sourceIds": [
+        "source-study-vacuum-tube-transportation-005-1",
+        "source-study-vacuum-tube-transportation-005-2",
+        "source-study-vacuum-tube-transportation-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-vacuum-tube-transportation",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-vacuum-tube-transportation-006",
+      "title": "Magnetic levitation",
+      "markdown": "courses/study-vacuum-tube-transportation/lessons/006.md",
+      "sourceIds": [
+        "source-study-vacuum-tube-transportation-006-1",
+        "source-study-vacuum-tube-transportation-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-vacuum-tube-transportation",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-hyperloop"
+  ],
+  "assets": [],
+  "sources": "courses/study-vacuum-tube-transportation/sources.json",
+  "quizzes": "courses/study-vacuum-tube-transportation/quizzes.json",
+  "guideId": "discipline-frontier"
+}

@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-australia",
+  "title": "Australia · Country profile",
+  "description": "How can demand in East Asia affect a household in Perth? An increase in steel demand can lift iron ore receipts, mining investment, wages and state royalties.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-australia"
+  ],
+  "cover": "shared-assets/atlas-49.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5724,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-australia-001",
+      "title": "How can demand in East Asia affect a household in Perth?",
+      "lessonIds": [
+        "lesson-atlas-australia-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-australia-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-australia-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-australia-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-australia-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-australia-004",
+      "title": "How Australia earns income",
+      "lessonIds": [
+        "lesson-atlas-australia-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-australia-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-australia-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-australia-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-australia-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-australia-001",
+      "title": "How can demand in East Asia affect a household in Perth?",
+      "markdown": "courses/atlas-australia/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-australia-001-1",
+        "source-atlas-australia-001-2",
+        "source-atlas-australia-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-australia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-australia-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-australia/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-australia-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-australia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-australia-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-australia/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-australia-003-1",
+        "source-atlas-australia-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-australia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-australia-004",
+      "title": "How Australia earns income",
+      "markdown": "courses/atlas-australia/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-australia-004-1",
+        "source-atlas-australia-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-australia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-australia-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-australia/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-australia-005-1",
+        "source-atlas-australia-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-australia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-australia-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-australia/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-australia-006-1",
+        "source-atlas-australia-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-australia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-49.png"
+  ],
+  "sources": "courses/atlas-australia/sources.json",
+  "quizzes": "courses/atlas-australia/quizzes.json",
+  "guideId": "discipline-atlas"
+}

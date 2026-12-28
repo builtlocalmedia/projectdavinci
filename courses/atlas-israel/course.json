@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-israel",
+  "title": "Israel · Country profile",
+  "description": "How does replacing imported fuel change national security? Offshore gas development changes the balance between imports and local production.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-israel"
+  ],
+  "cover": "shared-assets/atlas-24.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5676,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-israel-001",
+      "title": "How does replacing imported fuel change national security?",
+      "lessonIds": [
+        "lesson-atlas-israel-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-israel-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-israel-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-israel-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-israel-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-israel-004",
+      "title": "How Israel earns income",
+      "lessonIds": [
+        "lesson-atlas-israel-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-israel-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-israel-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-israel-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-israel-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-israel-001",
+      "title": "How does replacing imported fuel change national security?",
+      "markdown": "courses/atlas-israel/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-israel-001-1",
+        "source-atlas-israel-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-israel",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-israel-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-israel/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-israel-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-israel",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-israel-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-israel/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-israel-003-1",
+        "source-atlas-israel-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-israel",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-israel-004",
+      "title": "How Israel earns income",
+      "markdown": "courses/atlas-israel/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-israel-004-1",
+        "source-atlas-israel-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-israel",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-israel-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-israel/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-israel-005-1",
+        "source-atlas-israel-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-israel",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-israel-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-israel/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-israel-006-1",
+        "source-atlas-israel-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-israel",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-24.png"
+  ],
+  "sources": "courses/atlas-israel/sources.json",
+  "quizzes": "courses/atlas-israel/quizzes.json",
+  "guideId": "discipline-atlas"
+}

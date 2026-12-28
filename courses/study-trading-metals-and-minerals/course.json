@@ -1,0 +1,190 @@
+{
+  "id": "course-study-trading-metals-and-minerals",
+  "title": "Trading metals and minerals",
+  "description": "Connect metal prices to ore grades, power costs, exchange delivery and industrial substitution.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-commodities"
+  ],
+  "subjectIds": [
+    "subject-study-trading-metals-and-minerals"
+  ],
+  "cover": null,
+  "chapterCount": 7,
+  "lessonCount": 7,
+  "estimatedMinutes": 35,
+  "wordCount": 6948,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Reconcile paper and physical exposure",
+    "method": "Specify grade, delivery point, unit and month. Reconcile the physical invoice, financial settlement and remaining basis exposure.",
+    "example": "A hedge can offset a falling benchmark while a local rail disruption still lowers the cash bid."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-trading-metals-and-minerals-001",
+      "title": "London Metal Exchange",
+      "lessonIds": [
+        "lesson-study-trading-metals-and-minerals-001"
+      ]
+    },
+    {
+      "id": "chapter-study-trading-metals-and-minerals-002",
+      "title": "Copper extraction",
+      "lessonIds": [
+        "lesson-study-trading-metals-and-minerals-002"
+      ]
+    },
+    {
+      "id": "chapter-study-trading-metals-and-minerals-003",
+      "title": "Gold as an investment",
+      "lessonIds": [
+        "lesson-study-trading-metals-and-minerals-003"
+      ]
+    },
+    {
+      "id": "chapter-study-trading-metals-and-minerals-004",
+      "title": "Silver as an investment",
+      "lessonIds": [
+        "lesson-study-trading-metals-and-minerals-004"
+      ]
+    },
+    {
+      "id": "chapter-study-trading-metals-and-minerals-005",
+      "title": "Uranium market",
+      "lessonIds": [
+        "lesson-study-trading-metals-and-minerals-005"
+      ]
+    },
+    {
+      "id": "chapter-study-trading-metals-and-minerals-006",
+      "title": "Aluminium smelting",
+      "lessonIds": [
+        "lesson-study-trading-metals-and-minerals-006"
+      ]
+    },
+    {
+      "id": "chapter-study-trading-metals-and-minerals-007",
+      "title": "Iron ore",
+      "lessonIds": [
+        "lesson-study-trading-metals-and-minerals-007"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-trading-metals-and-minerals-001",
+      "title": "London Metal Exchange",
+      "markdown": "courses/study-trading-metals-and-minerals/lessons/001.md",
+      "sourceIds": [
+        "source-study-trading-metals-and-minerals-001-1",
+        "source-study-trading-metals-and-minerals-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-trading-metals-and-minerals",
+      "related": [],
+      "sourceCategory": "Commodity markets & trading",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-trading-metals-and-minerals-002",
+      "title": "Copper extraction",
+      "markdown": "courses/study-trading-metals-and-minerals/lessons/002.md",
+      "sourceIds": [
+        "source-study-trading-metals-and-minerals-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-trading-metals-and-minerals",
+      "related": [],
+      "sourceCategory": "Commodity markets & trading",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-trading-metals-and-minerals-003",
+      "title": "Gold as an investment",
+      "markdown": "courses/study-trading-metals-and-minerals/lessons/003.md",
+      "sourceIds": [
+        "source-study-trading-metals-and-minerals-003-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-trading-metals-and-minerals",
+      "related": [],
+      "sourceCategory": "Commodity markets & trading",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-trading-metals-and-minerals-004",
+      "title": "Silver as an investment",
+      "markdown": "courses/study-trading-metals-and-minerals/lessons/004.md",
+      "sourceIds": [
+        "source-study-trading-metals-and-minerals-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-trading-metals-and-minerals",
+      "related": [],
+      "sourceCategory": "Commodity markets & trading",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-trading-metals-and-minerals-005",
+      "title": "Uranium market",
+      "markdown": "courses/study-trading-metals-and-minerals/lessons/005.md",
+      "sourceIds": [
+        "source-study-trading-metals-and-minerals-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-trading-metals-and-minerals",
+      "related": [],
+      "sourceCategory": "Commodity markets & trading",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-trading-metals-and-minerals-006",
+      "title": "Aluminium smelting",
+      "markdown": "courses/study-trading-metals-and-minerals/lessons/006.md",
+      "sourceIds": [
+        "source-study-trading-metals-and-minerals-006-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-trading-metals-and-minerals",
+      "related": [],
+      "sourceCategory": "Commodity markets & trading",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-trading-metals-and-minerals-007",
+      "title": "Iron ore",
+      "markdown": "courses/study-trading-metals-and-minerals/lessons/007.md",
+      "sourceIds": [
+        "source-study-trading-metals-and-minerals-007-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-trading-metals-and-minerals",
+      "related": [],
+      "sourceCategory": "Commodity markets & trading",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-crude-gas-and-the-price-of-distance",
+    "course-study-grain-storage-and-the-merchant-house"
+  ],
+  "assets": [
+    "shared-assets/desk-9-1.png",
+    "shared-assets/desk-9-5.png"
+  ],
+  "sources": "courses/study-trading-metals-and-minerals/sources.json",
+  "quizzes": "courses/study-trading-metals-and-minerals/quizzes.json",
+  "guideId": "discipline-commodities"
+}

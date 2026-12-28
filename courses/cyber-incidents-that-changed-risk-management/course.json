@@ -1,0 +1,221 @@
+{
+  "id": "course-cyber-incidents-that-changed-risk-management",
+  "title": "Incidents that changed risk management",
+  "description": "Estimate operating loss, privacy harm, recovery and correlated exposure in documented incidents.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-cyber"
+  ],
+  "subjectIds": [
+    "subject-cyber-incidents-that-changed-risk-management"
+  ],
+  "cover": null,
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 40,
+  "wordCount": 7945,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read an attribution carefully",
+    "method": "Separate observed impact, assessed responsibility and possible intent. Translate uncertainty into defensive priorities for the affected business.",
+    "example": "A public indictment records allegations. Technical reporting, admissions and court findings carry different evidentiary weight."
+  },
+  "chapters": [
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-001",
+      "title": "Stuxnet and industrial assurance",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-001"
+      ]
+    },
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-002",
+      "title": "Ukraine and the duration of a blackout",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-002"
+      ]
+    },
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-003",
+      "title": "WannaCry and correlated operational losses",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-003"
+      ]
+    },
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-004",
+      "title": "Colonial Pipeline and the business decision to pause",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-004"
+      ]
+    },
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-005",
+      "title": "OPM and long-lived personal information",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-005"
+      ]
+    },
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-006",
+      "title": "Equifax and responsibility for aggregated data",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-006"
+      ]
+    },
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-007",
+      "title": "Change Healthcare and the cost of delayed cash",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-007"
+      ]
+    },
+    {
+      "id": "chapter-cyber-incidents-that-changed-risk-management-008",
+      "title": "Ransomware, extortion and the insurance question",
+      "lessonIds": [
+        "lesson-cyber-incidents-that-changed-risk-management-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-001",
+      "title": "Stuxnet and industrial assurance",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/001.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-001-1",
+        "source-cyber-incidents-that-changed-risk-management-001-2",
+        "source-cyber-incidents-that-changed-risk-management-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-002",
+      "title": "Ukraine and the duration of a blackout",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/002.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-002-1",
+        "source-cyber-incidents-that-changed-risk-management-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-003",
+      "title": "WannaCry and correlated operational losses",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/003.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-003-1",
+        "source-cyber-incidents-that-changed-risk-management-003-2",
+        "source-cyber-incidents-that-changed-risk-management-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-004",
+      "title": "Colonial Pipeline and the business decision to pause",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/004.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-004-1",
+        "source-cyber-incidents-that-changed-risk-management-004-2",
+        "source-cyber-incidents-that-changed-risk-management-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-005",
+      "title": "OPM and long-lived personal information",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/005.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-005-1",
+        "source-cyber-incidents-that-changed-risk-management-005-2",
+        "source-cyber-incidents-that-changed-risk-management-005-3",
+        "source-cyber-incidents-that-changed-risk-management-005-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-006",
+      "title": "Equifax and responsibility for aggregated data",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/006.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-006-1",
+        "source-cyber-incidents-that-changed-risk-management-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-007",
+      "title": "Change Healthcare and the cost of delayed cash",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/007.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-007-1",
+        "source-cyber-incidents-that-changed-risk-management-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-incidents-that-changed-risk-management-008",
+      "title": "Ransomware, extortion and the insurance question",
+      "markdown": "courses/cyber-incidents-that-changed-risk-management/lessons/008.md",
+      "sourceIds": [
+        "source-cyber-incidents-that-changed-risk-management-008-1",
+        "source-cyber-incidents-that-changed-risk-management-008-2",
+        "source-cyber-incidents-that-changed-risk-management-008-3",
+        "source-cyber-incidents-that-changed-risk-management-008-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-incidents-that-changed-risk-management",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cyber-threat-intelligence-and-defensive-decisions"
+  ],
+  "assets": [],
+  "sources": "courses/cyber-incidents-that-changed-risk-management/sources.json",
+  "quizzes": "courses/cyber-incidents-that-changed-risk-management/quizzes.json",
+  "guideId": "discipline-cyber"
+}

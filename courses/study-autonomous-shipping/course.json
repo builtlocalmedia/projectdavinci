@@ -1,0 +1,197 @@
+{
+  "id": "course-study-autonomous-shipping",
+  "title": "Autonomous shipping",
+  "description": "Follow one voyage from remote supervision to harbor pilot and ask who makes each decision.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-study-autonomous-shipping"
+  ],
+  "cover": null,
+  "chapterCount": 7,
+  "lessonCount": 7,
+  "estimatedMinutes": 36,
+  "wordCount": 7044,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-autonomous-shipping-001",
+      "title": "Autonomous cargo ship",
+      "lessonIds": [
+        "lesson-study-autonomous-shipping-001"
+      ]
+    },
+    {
+      "id": "chapter-study-autonomous-shipping-002",
+      "title": "From remote control to autonomy",
+      "lessonIds": [
+        "lesson-study-autonomous-shipping-002"
+      ]
+    },
+    {
+      "id": "chapter-study-autonomous-shipping-003",
+      "title": "Automatic identification system",
+      "lessonIds": [
+        "lesson-study-autonomous-shipping-003"
+      ]
+    },
+    {
+      "id": "chapter-study-autonomous-shipping-004",
+      "title": "International Regulations for Preventing Collisions at Sea",
+      "lessonIds": [
+        "lesson-study-autonomous-shipping-004"
+      ]
+    },
+    {
+      "id": "chapter-study-autonomous-shipping-005",
+      "title": "Electronic chart display and information system",
+      "lessonIds": [
+        "lesson-study-autonomous-shipping-005"
+      ]
+    },
+    {
+      "id": "chapter-study-autonomous-shipping-006",
+      "title": "Shore control and shared supervision",
+      "lessonIds": [
+        "lesson-study-autonomous-shipping-006"
+      ]
+    },
+    {
+      "id": "chapter-study-autonomous-shipping-007",
+      "title": "The harbor handoff",
+      "lessonIds": [
+        "lesson-study-autonomous-shipping-007"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-autonomous-shipping-001",
+      "title": "Autonomous cargo ship",
+      "markdown": "courses/study-autonomous-shipping/lessons/001.md",
+      "sourceIds": [
+        "source-study-autonomous-shipping-001-1",
+        "source-study-autonomous-shipping-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-autonomous-shipping",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-autonomous-shipping-002",
+      "title": "From remote control to autonomy",
+      "markdown": "courses/study-autonomous-shipping/lessons/002.md",
+      "sourceIds": [
+        "source-study-autonomous-shipping-002-1",
+        "source-study-autonomous-shipping-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-autonomous-shipping",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-autonomous-shipping-003",
+      "title": "Automatic identification system",
+      "markdown": "courses/study-autonomous-shipping/lessons/003.md",
+      "sourceIds": [
+        "source-study-autonomous-shipping-003-1",
+        "source-study-autonomous-shipping-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-autonomous-shipping",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-autonomous-shipping-004",
+      "title": "International Regulations for Preventing Collisions at Sea",
+      "markdown": "courses/study-autonomous-shipping/lessons/004.md",
+      "sourceIds": [
+        "source-study-autonomous-shipping-004-1",
+        "source-study-autonomous-shipping-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-autonomous-shipping",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-autonomous-shipping-005",
+      "title": "Electronic chart display and information system",
+      "markdown": "courses/study-autonomous-shipping/lessons/005.md",
+      "sourceIds": [
+        "source-study-autonomous-shipping-005-1",
+        "source-study-autonomous-shipping-005-2",
+        "source-study-autonomous-shipping-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-autonomous-shipping",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-autonomous-shipping-006",
+      "title": "Shore control and shared supervision",
+      "markdown": "courses/study-autonomous-shipping/lessons/006.md",
+      "sourceIds": [
+        "source-study-autonomous-shipping-006-1",
+        "source-study-autonomous-shipping-006-2",
+        "source-study-autonomous-shipping-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-autonomous-shipping",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-autonomous-shipping-007",
+      "title": "The harbor handoff",
+      "markdown": "courses/study-autonomous-shipping/lessons/007.md",
+      "sourceIds": [
+        "source-study-autonomous-shipping-007-1",
+        "source-study-autonomous-shipping-007-2",
+        "source-study-autonomous-shipping-007-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-autonomous-shipping",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-transatlantic-tunnels"
+  ],
+  "assets": [
+    "shared-assets/desk-3-5.png"
+  ],
+  "sources": "courses/study-autonomous-shipping/sources.json",
+  "quizzes": "courses/study-autonomous-shipping/quizzes.json",
+  "guideId": "discipline-frontier"
+}

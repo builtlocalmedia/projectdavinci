@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-singapore",
+  "title": "Singapore · Country profile",
+  "description": "How does a port make money on goods that never enter its shops? Transshipment transfers cargo between ships.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-singapore"
+  ],
+  "cover": "shared-assets/atlas-35.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5688,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-singapore-001",
+      "title": "How does a port make money on goods that never enter its shops?",
+      "lessonIds": [
+        "lesson-atlas-singapore-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-singapore-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-singapore-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-singapore-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-singapore-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-singapore-004",
+      "title": "How Singapore earns income",
+      "lessonIds": [
+        "lesson-atlas-singapore-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-singapore-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-singapore-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-singapore-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-singapore-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-singapore-001",
+      "title": "How does a port make money on goods that never enter its shops?",
+      "markdown": "courses/atlas-singapore/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-singapore-001-1",
+        "source-atlas-singapore-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-singapore",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-singapore-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-singapore/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-singapore-002-1",
+        "source-atlas-singapore-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-singapore",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-singapore-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-singapore/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-singapore-003-1",
+        "source-atlas-singapore-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-singapore",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-singapore-004",
+      "title": "How Singapore earns income",
+      "markdown": "courses/atlas-singapore/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-singapore-004-1",
+        "source-atlas-singapore-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-singapore",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-singapore-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-singapore/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-singapore-005-1",
+        "source-atlas-singapore-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-singapore",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-singapore-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-singapore/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-singapore-006-1",
+        "source-atlas-singapore-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-singapore",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-35.png"
+  ],
+  "sources": "courses/atlas-singapore/sources.json",
+  "quizzes": "courses/atlas-singapore/quizzes.json",
+  "guideId": "discipline-atlas"
+}

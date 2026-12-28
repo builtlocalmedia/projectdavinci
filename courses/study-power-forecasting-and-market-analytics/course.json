@@ -1,0 +1,241 @@
+{
+  "id": "course-study-power-forecasting-and-market-analytics",
+  "title": "Power forecasting and market analytics",
+  "description": "Build and test a forecast with weather, calendar information and historical operating data.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-study-power-forecasting-and-market-analytics"
+  ],
+  "cover": null,
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 45,
+  "wordCount": 8843,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-001",
+      "title": "Load forecasting from hourly profiles",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-001"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-002",
+      "title": "Electricity price forecasting",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-002"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-003",
+      "title": "Heating degree day",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-003"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-004",
+      "title": "Wind power forecasting",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-004"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-005",
+      "title": "Time series",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-005"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-006",
+      "title": "Linear regression",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-006"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-007",
+      "title": "Monte Carlo method",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-007"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-008",
+      "title": "Backtesting",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-008"
+      ]
+    },
+    {
+      "id": "chapter-study-power-forecasting-and-market-analytics-009",
+      "title": "2021 Texas power crisis",
+      "lessonIds": [
+        "lesson-study-power-forecasting-and-market-analytics-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-001",
+      "title": "Load forecasting from hourly profiles",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/001.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-001-1",
+        "source-study-power-forecasting-and-market-analytics-001-2",
+        "source-study-power-forecasting-and-market-analytics-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-002",
+      "title": "Electricity price forecasting",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/002.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-002-1",
+        "source-study-power-forecasting-and-market-analytics-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-003",
+      "title": "Heating degree day",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/003.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-003-1",
+        "source-study-power-forecasting-and-market-analytics-003-2",
+        "source-study-power-forecasting-and-market-analytics-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-004",
+      "title": "Wind power forecasting",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/004.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-004-1",
+        "source-study-power-forecasting-and-market-analytics-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-005",
+      "title": "Time series",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/005.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-005-1",
+        "source-study-power-forecasting-and-market-analytics-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-006",
+      "title": "Linear regression",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/006.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-006-1",
+        "source-study-power-forecasting-and-market-analytics-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-007",
+      "title": "Monte Carlo method",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/007.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-007-1",
+        "source-study-power-forecasting-and-market-analytics-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-008",
+      "title": "Backtesting",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/008.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-008-1",
+        "source-study-power-forecasting-and-market-analytics-008-2",
+        "source-study-power-forecasting-and-market-analytics-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-forecasting-and-market-analytics-009",
+      "title": "2021 Texas power crisis",
+      "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/009.md",
+      "sourceIds": [
+        "source-study-power-forecasting-and-market-analytics-009-1",
+        "source-study-power-forecasting-and-market-analytics-009-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-forecasting-and-market-analytics",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-hedging-on-the-power-desk"
+  ],
+  "assets": [
+    "shared-assets/desk-31-2.png"
+  ],
+  "sources": "courses/study-power-forecasting-and-market-analytics/sources.json",
+  "quizzes": "courses/study-power-forecasting-and-market-analytics/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

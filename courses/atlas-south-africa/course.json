@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-south-africa",
+  "title": "South Africa · Country profile",
+  "description": "Why can a mine have buyers and still lose sales? An export chain needs electricity to process ore, rail capacity to move it and terminal capacity to load ships.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-south-africa"
+  ],
+  "cover": "shared-assets/atlas-45.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5669,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-south-africa-001",
+      "title": "Why can a mine have buyers and still lose sales?",
+      "lessonIds": [
+        "lesson-atlas-south-africa-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-south-africa-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-south-africa-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-south-africa-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-south-africa-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-south-africa-004",
+      "title": "How South Africa earns income",
+      "lessonIds": [
+        "lesson-atlas-south-africa-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-south-africa-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-south-africa-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-south-africa-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-south-africa-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-south-africa-001",
+      "title": "Why can a mine have buyers and still lose sales?",
+      "markdown": "courses/atlas-south-africa/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-south-africa-001-1",
+        "source-atlas-south-africa-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-south-africa",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-south-africa-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-south-africa/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-south-africa-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-south-africa",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-south-africa-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-south-africa/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-south-africa-003-1",
+        "source-atlas-south-africa-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-south-africa",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-south-africa-004",
+      "title": "How South Africa earns income",
+      "markdown": "courses/atlas-south-africa/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-south-africa-004-1",
+        "source-atlas-south-africa-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-south-africa",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-south-africa-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-south-africa/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-south-africa-005-1",
+        "source-atlas-south-africa-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-south-africa",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-south-africa-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-south-africa/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-south-africa-006-1",
+        "source-atlas-south-africa-006-2",
+        "source-atlas-south-africa-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-south-africa",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-45.png"
+  ],
+  "sources": "courses/atlas-south-africa/sources.json",
+  "quizzes": "courses/atlas-south-africa/quizzes.json",
+  "guideId": "discipline-atlas"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-ukraine",
+  "title": "Ukraine · Country profile",
+  "description": "Why can a port closure cut farm income far inland? A trader works backward from a destination price, subtracting insurance, freight and handling.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-ukraine"
+  ],
+  "cover": "shared-assets/atlas-19.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5608,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-ukraine-001",
+      "title": "Why can a port closure cut farm income far inland?",
+      "lessonIds": [
+        "lesson-atlas-ukraine-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ukraine-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-ukraine-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ukraine-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-ukraine-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ukraine-004",
+      "title": "How Ukraine earns income",
+      "lessonIds": [
+        "lesson-atlas-ukraine-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ukraine-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-ukraine-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ukraine-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-ukraine-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-ukraine-001",
+      "title": "Why can a port closure cut farm income far inland?",
+      "markdown": "courses/atlas-ukraine/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-ukraine-001-1",
+        "source-atlas-ukraine-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ukraine",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ukraine-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-ukraine/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-ukraine-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ukraine",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ukraine-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-ukraine/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-ukraine-003-1",
+        "source-atlas-ukraine-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ukraine",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ukraine-004",
+      "title": "How Ukraine earns income",
+      "markdown": "courses/atlas-ukraine/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-ukraine-004-1",
+        "source-atlas-ukraine-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ukraine",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ukraine-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-ukraine/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-ukraine-005-1",
+        "source-atlas-ukraine-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ukraine",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ukraine-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-ukraine/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-ukraine-006-1",
+        "source-atlas-ukraine-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ukraine",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-19.png"
+  ],
+  "sources": "courses/atlas-ukraine/sources.json",
+  "quizzes": "courses/atlas-ukraine/quizzes.json",
+  "guideId": "discipline-atlas"
+}

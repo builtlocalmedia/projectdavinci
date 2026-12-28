@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-greece",
+  "title": "Greece · Country profile",
+  "description": "How can a fleet be national while its ships sail elsewhere? A ship can be owned, managed, financed, registered and crewed in different jurisdictions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-greece"
+  ],
+  "cover": "shared-assets/atlas-57.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5687,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-greece-001",
+      "title": "How can a fleet be national while its ships sail elsewhere?",
+      "lessonIds": [
+        "lesson-atlas-greece-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-greece-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-greece-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-greece-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-greece-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-greece-004",
+      "title": "How Greece earns income",
+      "lessonIds": [
+        "lesson-atlas-greece-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-greece-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-greece-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-greece-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-greece-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-greece-001",
+      "title": "How can a fleet be national while its ships sail elsewhere?",
+      "markdown": "courses/atlas-greece/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-greece-001-1",
+        "source-atlas-greece-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-greece",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-greece-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-greece/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-greece-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-greece",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-greece-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-greece/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-greece-003-1",
+        "source-atlas-greece-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-greece",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-greece-004",
+      "title": "How Greece earns income",
+      "markdown": "courses/atlas-greece/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-greece-004-1",
+        "source-atlas-greece-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-greece",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-greece-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-greece/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-greece-005-1",
+        "source-atlas-greece-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-greece",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-greece-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-greece/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-greece-006-1",
+        "source-atlas-greece-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-greece",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-57.png"
+  ],
+  "sources": "courses/atlas-greece/sources.json",
+  "quizzes": "courses/atlas-greece/quizzes.json",
+  "guideId": "discipline-atlas"
+}

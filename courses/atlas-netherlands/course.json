@@ -1,0 +1,174 @@
+{
+  "id": "course-atlas-netherlands",
+  "title": "Netherlands · Country profile",
+  "description": "How can exports exceed what local farms and factories produce? Rotterdam receives goods that travel onward to continental buyers.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-netherlands"
+  ],
+  "cover": "shared-assets/atlas-52.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5787,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-netherlands-001",
+      "title": "How can exports exceed what local farms and factories produce?",
+      "lessonIds": [
+        "lesson-atlas-netherlands-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-netherlands-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-netherlands-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-netherlands-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-netherlands-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-netherlands-004",
+      "title": "How Netherlands earns income",
+      "lessonIds": [
+        "lesson-atlas-netherlands-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-netherlands-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-netherlands-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-netherlands-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-netherlands-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-netherlands-001",
+      "title": "How can exports exceed what local farms and factories produce?",
+      "markdown": "courses/atlas-netherlands/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-netherlands-001-1",
+        "source-atlas-netherlands-001-2",
+        "source-atlas-netherlands-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-netherlands",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-netherlands-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-netherlands/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-netherlands-002-1",
+        "source-atlas-netherlands-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-netherlands",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-netherlands-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-netherlands/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-netherlands-003-1",
+        "source-atlas-netherlands-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-netherlands",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-netherlands-004",
+      "title": "How Netherlands earns income",
+      "markdown": "courses/atlas-netherlands/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-netherlands-004-1",
+        "source-atlas-netherlands-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-netherlands",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-netherlands-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-netherlands/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-netherlands-005-1",
+        "source-atlas-netherlands-005-2",
+        "source-atlas-netherlands-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-netherlands",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-netherlands-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-netherlands/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-netherlands-006-1",
+        "source-atlas-netherlands-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-netherlands",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-52.png"
+  ],
+  "sources": "courses/atlas-netherlands/sources.json",
+  "quizzes": "courses/atlas-netherlands/quizzes.json",
+  "guideId": "discipline-atlas"
+}

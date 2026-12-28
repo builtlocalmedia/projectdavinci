@@ -1,0 +1,225 @@
+{
+  "id": "course-study-reading-a-company-from-its-accounts",
+  "title": "Reading a company from its accounts",
+  "description": "Trace individual transactions across income, cash flow and the balance sheet.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-study-reading-a-company-from-its-accounts"
+  ],
+  "cover": null,
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 40,
+  "wordCount": 7802,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-001",
+      "title": "Financial statement",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-001"
+      ]
+    },
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-002",
+      "title": "Income statement",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-002"
+      ]
+    },
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-003",
+      "title": "Balance sheet",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-003"
+      ]
+    },
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-004",
+      "title": "Cash flow statement",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-004"
+      ]
+    },
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-005",
+      "title": "Working capital",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-005"
+      ]
+    },
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-006",
+      "title": "Depreciation",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-006"
+      ]
+    },
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-007",
+      "title": "Goodwill (accounting)",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-007"
+      ]
+    },
+    {
+      "id": "chapter-study-reading-a-company-from-its-accounts-008",
+      "title": "Capital expenditure",
+      "lessonIds": [
+        "lesson-study-reading-a-company-from-its-accounts-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-001",
+      "title": "Financial statement",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/001.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-001-1",
+        "source-study-reading-a-company-from-its-accounts-001-2",
+        "source-study-reading-a-company-from-its-accounts-001-3",
+        "source-study-reading-a-company-from-its-accounts-001-4",
+        "source-study-reading-a-company-from-its-accounts-001-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-002",
+      "title": "Income statement",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/002.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-002-1",
+        "source-study-reading-a-company-from-its-accounts-002-2",
+        "source-study-reading-a-company-from-its-accounts-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-003",
+      "title": "Balance sheet",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/003.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-003-1",
+        "source-study-reading-a-company-from-its-accounts-003-2",
+        "source-study-reading-a-company-from-its-accounts-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-004",
+      "title": "Cash flow statement",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/004.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-004-1",
+        "source-study-reading-a-company-from-its-accounts-004-2",
+        "source-study-reading-a-company-from-its-accounts-004-3",
+        "source-study-reading-a-company-from-its-accounts-004-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-005",
+      "title": "Working capital",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/005.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-005-1",
+        "source-study-reading-a-company-from-its-accounts-005-2",
+        "source-study-reading-a-company-from-its-accounts-005-3",
+        "source-study-reading-a-company-from-its-accounts-005-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-006",
+      "title": "Depreciation",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/006.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-006-1",
+        "source-study-reading-a-company-from-its-accounts-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-007",
+      "title": "Goodwill (accounting)",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/007.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-007-1",
+        "source-study-reading-a-company-from-its-accounts-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-reading-a-company-from-its-accounts-008",
+      "title": "Capital expenditure",
+      "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/008.md",
+      "sourceIds": [
+        "source-study-reading-a-company-from-its-accounts-008-1",
+        "source-study-reading-a-company-from-its-accounts-008-2",
+        "source-study-reading-a-company-from-its-accounts-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-reading-a-company-from-its-accounts",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-personal-capital-allocation",
+    "course-study-earnings-quality-and-the-annual-report"
+  ],
+  "assets": [],
+  "sources": "courses/study-reading-a-company-from-its-accounts/sources.json",
+  "quizzes": "courses/study-reading-a-company-from-its-accounts/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

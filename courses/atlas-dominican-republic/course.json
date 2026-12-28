@@ -1,0 +1,173 @@
+{
+  "id": "course-atlas-dominican-republic",
+  "title": "Dominican Republic · Country profile",
+  "description": "Who keeps the proceeds from a resort stay? A room sold overseas can pay local wages, imported food suppliers, international booking platforms and foreign owners.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-dominican-republic"
+  ],
+  "cover": "shared-assets/atlas-5.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 30,
+  "wordCount": 5949,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-dominican-republic-001",
+      "title": "Who keeps the proceeds from a resort stay?",
+      "lessonIds": [
+        "lesson-atlas-dominican-republic-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-dominican-republic-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-dominican-republic-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-dominican-republic-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-dominican-republic-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-dominican-republic-004",
+      "title": "How Dominican Republic earns income",
+      "lessonIds": [
+        "lesson-atlas-dominican-republic-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-dominican-republic-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-dominican-republic-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-dominican-republic-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-dominican-republic-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-dominican-republic-001",
+      "title": "Who keeps the proceeds from a resort stay?",
+      "markdown": "courses/atlas-dominican-republic/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-dominican-republic-001-1",
+        "source-atlas-dominican-republic-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-dominican-republic",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-dominican-republic-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-dominican-republic/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-dominican-republic-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-dominican-republic",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-dominican-republic-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-dominican-republic/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-dominican-republic-003-1",
+        "source-atlas-dominican-republic-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-dominican-republic",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-dominican-republic-004",
+      "title": "How Dominican Republic earns income",
+      "markdown": "courses/atlas-dominican-republic/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-dominican-republic-004-1",
+        "source-atlas-dominican-republic-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-dominican-republic",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-dominican-republic-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-dominican-republic/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-dominican-republic-005-1",
+        "source-atlas-dominican-republic-005-2",
+        "source-atlas-dominican-republic-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-dominican-republic",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-dominican-republic-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-dominican-republic/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-dominican-republic-006-1",
+        "source-atlas-dominican-republic-006-2",
+        "source-atlas-dominican-republic-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-dominican-republic",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-5.png"
+  ],
+  "sources": "courses/atlas-dominican-republic/sources.json",
+  "quizzes": "courses/atlas-dominican-republic/quizzes.json",
+  "guideId": "discipline-atlas"
+}

@@ -1,0 +1,177 @@
+{
+  "id": "course-cyber-russia-and-the-business-of-espionage",
+  "title": "Russia and the business of espionage",
+  "description": "Distinguish intelligence mandates, public attributions and the business decisions prompted by a suspected compromise.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-cyber"
+  ],
+  "subjectIds": [
+    "subject-cyber-russia-and-the-business-of-espionage"
+  ],
+  "cover": null,
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 30,
+  "wordCount": 5950,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read an attribution carefully",
+    "method": "Separate observed impact, assessed responsibility and possible intent. Translate uncertainty into defensive priorities for the affected business.",
+    "example": "A public indictment records allegations. Technical reporting, admissions and court findings carry different evidentiary weight."
+  },
+  "chapters": [
+    {
+      "id": "chapter-cyber-russia-and-the-business-of-espionage-001",
+      "title": "APT29 and the Russian foreign intelligence mission",
+      "lessonIds": [
+        "lesson-cyber-russia-and-the-business-of-espionage-001"
+      ]
+    },
+    {
+      "id": "chapter-cyber-russia-and-the-business-of-espionage-002",
+      "title": "APT28 and the GRU",
+      "lessonIds": [
+        "lesson-cyber-russia-and-the-business-of-espionage-002"
+      ]
+    },
+    {
+      "id": "chapter-cyber-russia-and-the-business-of-espionage-003",
+      "title": "Sandworm and the difference between disruption and collection",
+      "lessonIds": [
+        "lesson-cyber-russia-and-the-business-of-espionage-003"
+      ]
+    },
+    {
+      "id": "chapter-cyber-russia-and-the-business-of-espionage-004",
+      "title": "Turla and the FSB",
+      "lessonIds": [
+        "lesson-cyber-russia-and-the-business-of-espionage-004"
+      ]
+    },
+    {
+      "id": "chapter-cyber-russia-and-the-business-of-espionage-005",
+      "title": "SolarWinds and delegated trust",
+      "lessonIds": [
+        "lesson-cyber-russia-and-the-business-of-espionage-005"
+      ]
+    },
+    {
+      "id": "chapter-cyber-russia-and-the-business-of-espionage-006",
+      "title": "NotPetya and losses across borders",
+      "lessonIds": [
+        "lesson-cyber-russia-and-the-business-of-espionage-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-cyber-russia-and-the-business-of-espionage-001",
+      "title": "APT29 and the Russian foreign intelligence mission",
+      "markdown": "courses/cyber-russia-and-the-business-of-espionage/lessons/001.md",
+      "sourceIds": [
+        "source-cyber-russia-and-the-business-of-espionage-001-1",
+        "source-cyber-russia-and-the-business-of-espionage-001-2",
+        "source-cyber-russia-and-the-business-of-espionage-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-russia-and-the-business-of-espionage",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-russia-and-the-business-of-espionage-002",
+      "title": "APT28 and the GRU",
+      "markdown": "courses/cyber-russia-and-the-business-of-espionage/lessons/002.md",
+      "sourceIds": [
+        "source-cyber-russia-and-the-business-of-espionage-002-1",
+        "source-cyber-russia-and-the-business-of-espionage-002-2",
+        "source-cyber-russia-and-the-business-of-espionage-002-3",
+        "source-cyber-russia-and-the-business-of-espionage-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-russia-and-the-business-of-espionage",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-russia-and-the-business-of-espionage-003",
+      "title": "Sandworm and the difference between disruption and collection",
+      "markdown": "courses/cyber-russia-and-the-business-of-espionage/lessons/003.md",
+      "sourceIds": [
+        "source-cyber-russia-and-the-business-of-espionage-003-1",
+        "source-cyber-russia-and-the-business-of-espionage-003-2",
+        "source-cyber-russia-and-the-business-of-espionage-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-russia-and-the-business-of-espionage",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-russia-and-the-business-of-espionage-004",
+      "title": "Turla and the FSB",
+      "markdown": "courses/cyber-russia-and-the-business-of-espionage/lessons/004.md",
+      "sourceIds": [
+        "source-cyber-russia-and-the-business-of-espionage-004-1",
+        "source-cyber-russia-and-the-business-of-espionage-004-2",
+        "source-cyber-russia-and-the-business-of-espionage-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-russia-and-the-business-of-espionage",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-russia-and-the-business-of-espionage-005",
+      "title": "SolarWinds and delegated trust",
+      "markdown": "courses/cyber-russia-and-the-business-of-espionage/lessons/005.md",
+      "sourceIds": [
+        "source-cyber-russia-and-the-business-of-espionage-005-1",
+        "source-cyber-russia-and-the-business-of-espionage-005-2",
+        "source-cyber-russia-and-the-business-of-espionage-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-russia-and-the-business-of-espionage",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-russia-and-the-business-of-espionage-006",
+      "title": "NotPetya and losses across borders",
+      "markdown": "courses/cyber-russia-and-the-business-of-espionage/lessons/006.md",
+      "sourceIds": [
+        "source-cyber-russia-and-the-business-of-espionage-006-1",
+        "source-cyber-russia-and-the-business-of-espionage-006-2",
+        "source-cyber-russia-and-the-business-of-espionage-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-russia-and-the-business-of-espionage",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cyber-china-telecommunications-and-critical-services"
+  ],
+  "assets": [],
+  "sources": "courses/cyber-russia-and-the-business-of-espionage/sources.json",
+  "quizzes": "courses/cyber-russia-and-the-business-of-espionage/quizzes.json",
+  "guideId": "discipline-cyber"
+}

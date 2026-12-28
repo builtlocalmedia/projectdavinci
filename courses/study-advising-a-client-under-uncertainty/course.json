@@ -1,0 +1,220 @@
+{
+  "id": "course-study-advising-a-client-under-uncertainty",
+  "title": "Advising a client under uncertainty",
+  "description": "Compare continuity plans, supplier dependencies and strategic options in a client briefing.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-consulting"
+  ],
+  "subjectIds": [
+    "subject-study-advising-a-client-under-uncertainty"
+  ],
+  "cover": null,
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 40,
+  "wordCount": 7994,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Write a defensible judgment",
+    "method": "Name the client decision. Compare competing explanations, expose assumptions and identify evidence that would change the recommendation.",
+    "example": "A supplier reporting a delay could face a temporary queue or a persistent capacity limit. Each calls for a different response."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-001",
+      "title": "Country risk",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-001"
+      ]
+    },
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-002",
+      "title": "Supply chain risk management",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-002"
+      ]
+    },
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-003",
+      "title": "Business continuity planning",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-003"
+      ]
+    },
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-004",
+      "title": "Risk matrix",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-004"
+      ]
+    },
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-005",
+      "title": "Sensitivity analysis",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-005"
+      ]
+    },
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-006",
+      "title": "Delphi method",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-006"
+      ]
+    },
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-007",
+      "title": "Decision analysis",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-007"
+      ]
+    },
+    {
+      "id": "chapter-study-advising-a-client-under-uncertainty-008",
+      "title": "Strategic foresight",
+      "lessonIds": [
+        "lesson-study-advising-a-client-under-uncertainty-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-001",
+      "title": "Country risk",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/001.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-001-1",
+        "source-study-advising-a-client-under-uncertainty-001-2",
+        "source-study-advising-a-client-under-uncertainty-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-002",
+      "title": "Supply chain risk management",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/002.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-002-1",
+        "source-study-advising-a-client-under-uncertainty-002-2",
+        "source-study-advising-a-client-under-uncertainty-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-003",
+      "title": "Business continuity planning",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/003.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-003-1",
+        "source-study-advising-a-client-under-uncertainty-003-2",
+        "source-study-advising-a-client-under-uncertainty-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-004",
+      "title": "Risk matrix",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/004.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-004-1",
+        "source-study-advising-a-client-under-uncertainty-004-2",
+        "source-study-advising-a-client-under-uncertainty-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-005",
+      "title": "Sensitivity analysis",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/005.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-005-1",
+        "source-study-advising-a-client-under-uncertainty-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-006",
+      "title": "Delphi method",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/006.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-006-1",
+        "source-study-advising-a-client-under-uncertainty-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-007",
+      "title": "Decision analysis",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/007.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-007-1",
+        "source-study-advising-a-client-under-uncertainty-007-2",
+        "source-study-advising-a-client-under-uncertainty-007-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-advising-a-client-under-uncertainty-008",
+      "title": "Strategic foresight",
+      "markdown": "courses/study-advising-a-client-under-uncertainty/lessons/008.md",
+      "sourceIds": [
+        "source-study-advising-a-client-under-uncertainty-008-1",
+        "source-study-advising-a-client-under-uncertainty-008-2",
+        "source-study-advising-a-client-under-uncertainty-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-advising-a-client-under-uncertainty",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-intelligence-analysis-for-consultants"
+  ],
+  "assets": [],
+  "sources": "courses/study-advising-a-client-under-uncertainty/sources.json",
+  "quizzes": "courses/study-advising-a-client-under-uncertainty/quizzes.json",
+  "guideId": "discipline-consulting"
+}

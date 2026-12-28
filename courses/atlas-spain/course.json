@@ -1,0 +1,173 @@
+{
+  "id": "course-atlas-spain",
+  "title": "Spain · Country profile",
+  "description": "How does sunshine enter two different export markets? Tourists consume services locally while solar plants sell power when sunlight is abundant.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-spain"
+  ],
+  "cover": "shared-assets/atlas-53.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5651,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-spain-001",
+      "title": "How does sunshine enter two different export markets?",
+      "lessonIds": [
+        "lesson-atlas-spain-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-spain-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-spain-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-spain-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-spain-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-spain-004",
+      "title": "How Spain earns income",
+      "lessonIds": [
+        "lesson-atlas-spain-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-spain-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-spain-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-spain-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-spain-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-spain-001",
+      "title": "How does sunshine enter two different export markets?",
+      "markdown": "courses/atlas-spain/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-spain-001-1",
+        "source-atlas-spain-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-spain",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-spain-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-spain/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-spain-002-1",
+        "source-atlas-spain-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-spain",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-spain-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-spain/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-spain-003-1",
+        "source-atlas-spain-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-spain",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-spain-004",
+      "title": "How Spain earns income",
+      "markdown": "courses/atlas-spain/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-spain-004-1",
+        "source-atlas-spain-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-spain",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-spain-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-spain/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-spain-005-1",
+        "source-atlas-spain-005-2",
+        "source-atlas-spain-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-spain",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-spain-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-spain/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-spain-006-1",
+        "source-atlas-spain-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-spain",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-53.png"
+  ],
+  "sources": "courses/atlas-spain/sources.json",
+  "quizzes": "courses/atlas-spain/quizzes.json",
+  "guideId": "discipline-atlas"
+}

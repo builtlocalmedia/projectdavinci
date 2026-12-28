@@ -1,0 +1,187 @@
+{
+  "id": "course-study-heat-fields-and-matter",
+  "title": "Heat, fields and matter",
+  "description": "Follow energy through heat engines, electromagnetic fields, superconductors and atomic nuclei.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-study-heat-fields-and-matter"
+  ],
+  "cover": null,
+  "chapterCount": 7,
+  "lessonCount": 7,
+  "estimatedMinutes": 34,
+  "wordCount": 6678,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-heat-fields-and-matter-001",
+      "title": "Thermodynamics",
+      "lessonIds": [
+        "lesson-study-heat-fields-and-matter-001"
+      ]
+    },
+    {
+      "id": "chapter-study-heat-fields-and-matter-002",
+      "title": "Heat transfer",
+      "lessonIds": [
+        "lesson-study-heat-fields-and-matter-002"
+      ]
+    },
+    {
+      "id": "chapter-study-heat-fields-and-matter-003",
+      "title": "Electromagnetic induction",
+      "lessonIds": [
+        "lesson-study-heat-fields-and-matter-003"
+      ]
+    },
+    {
+      "id": "chapter-study-heat-fields-and-matter-004",
+      "title": "Resonance",
+      "lessonIds": [
+        "lesson-study-heat-fields-and-matter-004"
+      ]
+    },
+    {
+      "id": "chapter-study-heat-fields-and-matter-005",
+      "title": "Superconductivity",
+      "lessonIds": [
+        "lesson-study-heat-fields-and-matter-005"
+      ]
+    },
+    {
+      "id": "chapter-study-heat-fields-and-matter-006",
+      "title": "Plasma (physics)",
+      "lessonIds": [
+        "lesson-study-heat-fields-and-matter-006"
+      ]
+    },
+    {
+      "id": "chapter-study-heat-fields-and-matter-007",
+      "title": "Nuclear physics",
+      "lessonIds": [
+        "lesson-study-heat-fields-and-matter-007"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-heat-fields-and-matter-001",
+      "title": "Thermodynamics",
+      "markdown": "courses/study-heat-fields-and-matter/lessons/001.md",
+      "sourceIds": [
+        "source-study-heat-fields-and-matter-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-heat-fields-and-matter",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-heat-fields-and-matter-002",
+      "title": "Heat transfer",
+      "markdown": "courses/study-heat-fields-and-matter/lessons/002.md",
+      "sourceIds": [
+        "source-study-heat-fields-and-matter-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-heat-fields-and-matter",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-heat-fields-and-matter-003",
+      "title": "Electromagnetic induction",
+      "markdown": "courses/study-heat-fields-and-matter/lessons/003.md",
+      "sourceIds": [
+        "source-study-heat-fields-and-matter-003-1",
+        "source-study-heat-fields-and-matter-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-heat-fields-and-matter",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-heat-fields-and-matter-004",
+      "title": "Resonance",
+      "markdown": "courses/study-heat-fields-and-matter/lessons/004.md",
+      "sourceIds": [
+        "source-study-heat-fields-and-matter-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-heat-fields-and-matter",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-heat-fields-and-matter-005",
+      "title": "Superconductivity",
+      "markdown": "courses/study-heat-fields-and-matter/lessons/005.md",
+      "sourceIds": [
+        "source-study-heat-fields-and-matter-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-heat-fields-and-matter",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-heat-fields-and-matter-006",
+      "title": "Plasma (physics)",
+      "markdown": "courses/study-heat-fields-and-matter/lessons/006.md",
+      "sourceIds": [
+        "source-study-heat-fields-and-matter-006-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-heat-fields-and-matter",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-heat-fields-and-matter-007",
+      "title": "Nuclear physics",
+      "markdown": "courses/study-heat-fields-and-matter/lessons/007.md",
+      "sourceIds": [
+        "source-study-heat-fields-and-matter-007-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-heat-fields-and-matter",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-motion-and-the-forces-in-a-fluid",
+    "course-study-from-atoms-to-structures"
+  ],
+  "assets": [],
+  "sources": "courses/study-heat-fields-and-matter/sources.json",
+  "quizzes": "courses/study-heat-fields-and-matter/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

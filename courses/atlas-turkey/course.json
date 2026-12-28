@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-turkey",
+  "title": "Turkey · Country profile",
+  "description": "What does control of a strait actually buy? Trace a voyage from the Black Sea through two narrow passages into the Mediterranean.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-turkey"
+  ],
+  "cover": "shared-assets/atlas-21.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 28,
+  "wordCount": 5550,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-turkey-001",
+      "title": "What does control of a strait actually buy?",
+      "lessonIds": [
+        "lesson-atlas-turkey-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-turkey-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-turkey-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-turkey-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-turkey-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-turkey-004",
+      "title": "How Turkey earns income",
+      "lessonIds": [
+        "lesson-atlas-turkey-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-turkey-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-turkey-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-turkey-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-turkey-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-turkey-001",
+      "title": "What does control of a strait actually buy?",
+      "markdown": "courses/atlas-turkey/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-turkey-001-1",
+        "source-atlas-turkey-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-turkey",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-turkey-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-turkey/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-turkey-002-1",
+        "source-atlas-turkey-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-turkey",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-turkey-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-turkey/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-turkey-003-1",
+        "source-atlas-turkey-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-turkey",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-turkey-004",
+      "title": "How Turkey earns income",
+      "markdown": "courses/atlas-turkey/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-turkey-004-1",
+        "source-atlas-turkey-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-turkey",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-turkey-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-turkey/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-turkey-005-1",
+        "source-atlas-turkey-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-turkey",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-turkey-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-turkey/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-turkey-006-1",
+        "source-atlas-turkey-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-turkey",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-21.png"
+  ],
+  "sources": "courses/atlas-turkey/sources.json",
+  "quizzes": "courses/atlas-turkey/quizzes.json",
+  "guideId": "discipline-atlas"
+}

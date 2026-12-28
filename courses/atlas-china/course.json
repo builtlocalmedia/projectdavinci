@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-china",
+  "title": "China · Country profile",
+  "description": "Where does the value in an exported device originate? Separate imported components, local labor, tooling, supplier coordination and intellectual property.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-china"
+  ],
+  "cover": "shared-assets/atlas-30.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5770,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-china-001",
+      "title": "Where does the value in an exported device originate?",
+      "lessonIds": [
+        "lesson-atlas-china-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-china-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-china-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-china-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-china-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-china-004",
+      "title": "How China earns income",
+      "lessonIds": [
+        "lesson-atlas-china-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-china-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-china-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-china-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-china-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-china-001",
+      "title": "Where does the value in an exported device originate?",
+      "markdown": "courses/atlas-china/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-china-001-1",
+        "source-atlas-china-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-china",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-china-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-china/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-china-002-1",
+        "source-atlas-china-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-china",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-china-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-china/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-china-003-1",
+        "source-atlas-china-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-china",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-china-004",
+      "title": "How China earns income",
+      "markdown": "courses/atlas-china/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-china-004-1",
+        "source-atlas-china-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-china",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-china-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-china/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-china-005-1",
+        "source-atlas-china-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-china",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-china-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-china/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-china-006-1",
+        "source-atlas-china-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-china",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china"
+  ],
+  "assets": [
+    "shared-assets/atlas-30.png"
+  ],
+  "sources": "courses/atlas-china/sources.json",
+  "quizzes": "courses/atlas-china/quizzes.json",
+  "guideId": "discipline-atlas"
+}

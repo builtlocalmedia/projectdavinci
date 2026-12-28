@@ -1,0 +1,173 @@
+{
+  "id": "course-atlas-japan",
+  "title": "Japan · Country profile",
+  "description": "Why is a resource importer a major industrial power? Ports receive bulk inputs, coastal plants transform them and manufacturers sell higher-value goods.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-japan"
+  ],
+  "cover": "shared-assets/atlas-32.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5777,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-japan-001",
+      "title": "Why is a resource importer a major industrial power?",
+      "lessonIds": [
+        "lesson-atlas-japan-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-japan-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-japan-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-japan-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-japan-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-japan-004",
+      "title": "How Japan earns income",
+      "lessonIds": [
+        "lesson-atlas-japan-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-japan-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-japan-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-japan-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-japan-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-japan-001",
+      "title": "Why is a resource importer a major industrial power?",
+      "markdown": "courses/atlas-japan/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-japan-001-1",
+        "source-atlas-japan-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-japan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-japan-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-japan/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-japan-002-1",
+        "source-atlas-japan-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-japan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-japan-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-japan/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-japan-003-1",
+        "source-atlas-japan-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-japan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-japan-004",
+      "title": "How Japan earns income",
+      "markdown": "courses/atlas-japan/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-japan-004-1",
+        "source-atlas-japan-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-japan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-japan-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-japan/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-japan-005-1",
+        "source-atlas-japan-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-japan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-japan-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-japan/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-japan-006-1",
+        "source-atlas-japan-006-2",
+        "source-atlas-japan-006-context"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-japan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-32.png"
+  ],
+  "sources": "courses/atlas-japan/sources.json",
+  "quizzes": "courses/atlas-japan/quizzes.json",
+  "guideId": "discipline-atlas"
+}

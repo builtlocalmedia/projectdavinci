@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-taiwan",
+  "title": "Taiwan · Country profile",
+  "description": "What does a semiconductor cluster need from the rest of the world? Fabrication depends on imported equipment, specialized chemicals, electricity, water and engineers.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-taiwan"
+  ],
+  "cover": "shared-assets/atlas-31.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 28,
+  "wordCount": 5539,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-taiwan-001",
+      "title": "What does a semiconductor cluster need from the rest of the world?",
+      "lessonIds": [
+        "lesson-atlas-taiwan-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-taiwan-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-taiwan-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-taiwan-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-taiwan-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-taiwan-004",
+      "title": "How Taiwan earns income",
+      "lessonIds": [
+        "lesson-atlas-taiwan-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-taiwan-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-taiwan-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-taiwan-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-taiwan-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-taiwan-001",
+      "title": "What does a semiconductor cluster need from the rest of the world?",
+      "markdown": "courses/atlas-taiwan/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-taiwan-001-1",
+        "source-atlas-taiwan-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-taiwan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-taiwan-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-taiwan/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-taiwan-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-taiwan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-taiwan-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-taiwan/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-taiwan-003-1",
+        "source-atlas-taiwan-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-taiwan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-taiwan-004",
+      "title": "How Taiwan earns income",
+      "markdown": "courses/atlas-taiwan/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-taiwan-004-1",
+        "source-atlas-taiwan-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-taiwan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-taiwan-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-taiwan/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-taiwan-005-1",
+        "source-atlas-taiwan-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-taiwan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-taiwan-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-taiwan/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-taiwan-006-1",
+        "source-atlas-taiwan-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-taiwan",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-taiwan"
+  ],
+  "assets": [
+    "shared-assets/atlas-31.png"
+  ],
+  "sources": "courses/atlas-taiwan/sources.json",
+  "quizzes": "courses/atlas-taiwan/quizzes.json",
+  "guideId": "discipline-atlas"
+}

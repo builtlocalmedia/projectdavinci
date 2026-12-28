@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-finland",
+  "title": "Finland · Country profile",
+  "description": "How does a long border change the value of alternative routes? A railway toward an eastern customer and a sea route toward a western one serve different markets.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-finland"
+  ],
+  "cover": "shared-assets/atlas-56.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5737,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-finland-001",
+      "title": "How does a long border change the value of alternative routes?",
+      "lessonIds": [
+        "lesson-atlas-finland-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-finland-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-finland-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-finland-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-finland-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-finland-004",
+      "title": "How Finland earns income",
+      "lessonIds": [
+        "lesson-atlas-finland-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-finland-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-finland-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-finland-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-finland-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-finland-001",
+      "title": "How does a long border change the value of alternative routes?",
+      "markdown": "courses/atlas-finland/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-finland-001-1",
+        "source-atlas-finland-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-finland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-finland-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-finland/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-finland-002-1",
+        "source-atlas-finland-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-finland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-finland-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-finland/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-finland-003-1",
+        "source-atlas-finland-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-finland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-finland-004",
+      "title": "How Finland earns income",
+      "markdown": "courses/atlas-finland/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-finland-004-1",
+        "source-atlas-finland-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-finland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-finland-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-finland/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-finland-005-1",
+        "source-atlas-finland-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-finland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-finland-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-finland/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-finland-006-1",
+        "source-atlas-finland-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-finland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-56.png"
+  ],
+  "sources": "courses/atlas-finland/sources.json",
+  "quizzes": "courses/atlas-finland/quizzes.json",
+  "guideId": "discipline-atlas"
+}

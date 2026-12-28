@@ -1,0 +1,209 @@
+{
+  "id": "course-study-motion-and-the-forces-in-a-fluid",
+  "title": "Motion and the forces in a fluid",
+  "description": "Move from momentum and force balances to boundary layers, changes in density and shocks.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-study-motion-and-the-forces-in-a-fluid"
+  ],
+  "cover": null,
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 39,
+  "wordCount": 7737,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-001",
+      "title": "Newton's laws of motion",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-001"
+      ]
+    },
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-002",
+      "title": "Momentum",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-002"
+      ]
+    },
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-003",
+      "title": "Impulse (physics)",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-003"
+      ]
+    },
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-004",
+      "title": "Fluid dynamics",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-004"
+      ]
+    },
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-005",
+      "title": "Bernoulli's principle",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-005"
+      ]
+    },
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-006",
+      "title": "Reynolds number",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-006"
+      ]
+    },
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-007",
+      "title": "Compressible flow",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-007"
+      ]
+    },
+    {
+      "id": "chapter-study-motion-and-the-forces-in-a-fluid-008",
+      "title": "Shock wave",
+      "lessonIds": [
+        "lesson-study-motion-and-the-forces-in-a-fluid-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-001",
+      "title": "Newton's laws of motion",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/001.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-002",
+      "title": "Momentum",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/002.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-003",
+      "title": "Impulse (physics)",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/003.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-003-1",
+        "source-study-motion-and-the-forces-in-a-fluid-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-004",
+      "title": "Fluid dynamics",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/004.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-005",
+      "title": "Bernoulli's principle",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/005.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-005-1",
+        "source-study-motion-and-the-forces-in-a-fluid-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-006",
+      "title": "Reynolds number",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/006.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-006-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-007",
+      "title": "Compressible flow",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/007.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-007-1",
+        "source-study-motion-and-the-forces-in-a-fluid-007-context"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-motion-and-the-forces-in-a-fluid-008",
+      "title": "Shock wave",
+      "markdown": "courses/study-motion-and-the-forces-in-a-fluid/lessons/008.md",
+      "sourceIds": [
+        "source-study-motion-and-the-forces-in-a-fluid-008-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-motion-and-the-forces-in-a-fluid",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-heat-fields-and-matter"
+  ],
+  "assets": [],
+  "sources": "courses/study-motion-and-the-forces-in-a-fluid/sources.json",
+  "quizzes": "courses/study-motion-and-the-forces-in-a-fluid/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

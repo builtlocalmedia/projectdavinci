@@ -1,0 +1,175 @@
+{
+  "id": "course-study-hyperloop",
+  "title": "Hyperloop",
+  "description": "Compare acceleration distance, choking, thermal expansion and station throughput with conventional rail.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-study-hyperloop"
+  ],
+  "cover": null,
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 30,
+  "wordCount": 5940,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-hyperloop-001",
+      "title": "Hyperloop",
+      "lessonIds": [
+        "lesson-study-hyperloop-001"
+      ]
+    },
+    {
+      "id": "chapter-study-hyperloop-002",
+      "title": "Maglev",
+      "lessonIds": [
+        "lesson-study-hyperloop-002"
+      ]
+    },
+    {
+      "id": "chapter-study-hyperloop-003",
+      "title": "Linear motor",
+      "lessonIds": [
+        "lesson-study-hyperloop-003"
+      ]
+    },
+    {
+      "id": "chapter-study-hyperloop-004",
+      "title": "Choked flow",
+      "lessonIds": [
+        "lesson-study-hyperloop-004"
+      ]
+    },
+    {
+      "id": "chapter-study-hyperloop-005",
+      "title": "Thermal expansion",
+      "lessonIds": [
+        "lesson-study-hyperloop-005"
+      ]
+    },
+    {
+      "id": "chapter-study-hyperloop-006",
+      "title": "High-speed rail",
+      "lessonIds": [
+        "lesson-study-hyperloop-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-hyperloop-001",
+      "title": "Hyperloop",
+      "markdown": "courses/study-hyperloop/lessons/001.md",
+      "sourceIds": [
+        "source-study-hyperloop-001-1",
+        "source-study-hyperloop-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hyperloop",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hyperloop-002",
+      "title": "Maglev",
+      "markdown": "courses/study-hyperloop/lessons/002.md",
+      "sourceIds": [
+        "source-study-hyperloop-002-1",
+        "source-study-hyperloop-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hyperloop",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hyperloop-003",
+      "title": "Linear motor",
+      "markdown": "courses/study-hyperloop/lessons/003.md",
+      "sourceIds": [
+        "source-study-hyperloop-003-1",
+        "source-study-hyperloop-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hyperloop",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hyperloop-004",
+      "title": "Choked flow",
+      "markdown": "courses/study-hyperloop/lessons/004.md",
+      "sourceIds": [
+        "source-study-hyperloop-004-1",
+        "source-study-hyperloop-004-2",
+        "source-study-hyperloop-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hyperloop",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hyperloop-005",
+      "title": "Thermal expansion",
+      "markdown": "courses/study-hyperloop/lessons/005.md",
+      "sourceIds": [
+        "source-study-hyperloop-005-1",
+        "source-study-hyperloop-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hyperloop",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hyperloop-006",
+      "title": "High-speed rail",
+      "markdown": "courses/study-hyperloop/lessons/006.md",
+      "sourceIds": [
+        "source-study-hyperloop-006-1",
+        "source-study-hyperloop-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hyperloop",
+      "related": [],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-vacuum-tube-transportation",
+    "course-study-transatlantic-tunnels"
+  ],
+  "assets": [
+    "shared-assets/desk-1-3.png",
+    "shared-assets/desk-1-5.png"
+  ],
+  "sources": "courses/study-hyperloop/sources.json",
+  "quizzes": "courses/study-hyperloop/quizzes.json",
+  "guideId": "discipline-frontier"
+}

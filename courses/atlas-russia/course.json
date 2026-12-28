@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-russia",
+  "title": "Russia · Country profile",
+  "description": "Can a gas producer change customers as quickly as an oil exporter? A ship can often change its destination.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-russia"
+  ],
+  "cover": "shared-assets/atlas-20.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5777,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-russia-001",
+      "title": "Can a gas producer change customers as quickly as an oil exporter?",
+      "lessonIds": [
+        "lesson-atlas-russia-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-russia-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-russia-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-russia-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-russia-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-russia-004",
+      "title": "How Russia earns income",
+      "lessonIds": [
+        "lesson-atlas-russia-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-russia-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-russia-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-russia-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-russia-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-russia-001",
+      "title": "Can a gas producer change customers as quickly as an oil exporter?",
+      "markdown": "courses/atlas-russia/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-russia-001-1",
+        "source-atlas-russia-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-russia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-russia-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-russia/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-russia-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-russia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-russia-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-russia/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-russia-003-1",
+        "source-atlas-russia-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-russia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-russia-004",
+      "title": "How Russia earns income",
+      "markdown": "courses/atlas-russia/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-russia-004-1",
+        "source-atlas-russia-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-russia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-russia-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-russia/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-russia-005-1",
+        "source-atlas-russia-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-russia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-russia-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-russia/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-russia-006-1",
+        "source-atlas-russia-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-russia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-russia"
+  ],
+  "assets": [
+    "shared-assets/atlas-20.png"
+  ],
+  "sources": "courses/atlas-russia/sources.json",
+  "quizzes": "courses/atlas-russia/quizzes.json",
+  "guideId": "discipline-atlas"
+}

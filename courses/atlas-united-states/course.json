@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-united-states",
+  "title": "United States · Country profile",
+  "description": "What makes the Mississippi a foreign-trade asset? Follow grain from an Iowa elevator to a Gulf terminal.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-united-states"
+  ],
+  "cover": "shared-assets/atlas-0.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5703,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-united-states-001",
+      "title": "What makes the Mississippi a foreign-trade asset?",
+      "lessonIds": [
+        "lesson-atlas-united-states-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-states-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-united-states-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-states-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-united-states-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-states-004",
+      "title": "How United States earns income",
+      "lessonIds": [
+        "lesson-atlas-united-states-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-states-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-united-states-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-states-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-united-states-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-united-states-001",
+      "title": "What makes the Mississippi a foreign-trade asset?",
+      "markdown": "courses/atlas-united-states/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-united-states-001-1",
+        "source-atlas-united-states-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-states",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-states-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-united-states/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-united-states-002-1",
+        "source-atlas-united-states-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-states",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-states-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-united-states/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-united-states-003-1",
+        "source-atlas-united-states-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-states",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-states-004",
+      "title": "How United States earns income",
+      "markdown": "courses/atlas-united-states/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-united-states-004-1",
+        "source-atlas-united-states-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-states",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-states-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-united-states/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-united-states-005-1",
+        "source-atlas-united-states-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-states",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-states-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-united-states/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-united-states-006-1",
+        "source-atlas-united-states-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-states",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-united-states"
+  ],
+  "assets": [
+    "shared-assets/atlas-0.png"
+  ],
+  "sources": "courses/atlas-united-states/sources.json",
+  "quizzes": "courses/atlas-united-states/quizzes.json",
+  "guideId": "discipline-atlas"
+}

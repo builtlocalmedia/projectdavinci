@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-philippines",
+  "title": "Philippines · Country profile",
+  "description": "What does a worker overseas contribute to the home economy? Remittances fund consumption, education and housing while offshore services bring work to domestic cities.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-philippines"
+  ],
+  "cover": "shared-assets/atlas-38.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5609,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-philippines-001",
+      "title": "What does a worker overseas contribute to the home economy?",
+      "lessonIds": [
+        "lesson-atlas-philippines-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-philippines-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-philippines-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-philippines-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-philippines-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-philippines-004",
+      "title": "How Philippines earns income",
+      "lessonIds": [
+        "lesson-atlas-philippines-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-philippines-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-philippines-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-philippines-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-philippines-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-philippines-001",
+      "title": "What does a worker overseas contribute to the home economy?",
+      "markdown": "courses/atlas-philippines/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-philippines-001-1",
+        "source-atlas-philippines-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-philippines",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-philippines-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-philippines/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-philippines-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-philippines",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-philippines-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-philippines/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-philippines-003-1",
+        "source-atlas-philippines-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-philippines",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-philippines-004",
+      "title": "How Philippines earns income",
+      "markdown": "courses/atlas-philippines/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-philippines-004-1",
+        "source-atlas-philippines-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-philippines",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-philippines-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-philippines/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-philippines-005-1",
+        "source-atlas-philippines-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-philippines",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-philippines-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-philippines/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-philippines-006-1",
+        "source-atlas-philippines-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-philippines",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-38.png"
+  ],
+  "sources": "courses/atlas-philippines/sources.json",
+  "quizzes": "courses/atlas-philippines/quizzes.json",
+  "guideId": "discipline-atlas"
+}

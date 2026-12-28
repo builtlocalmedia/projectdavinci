@@ -1,0 +1,165 @@
+{
+  "id": "course-study-from-atoms-to-structures",
+  "title": "From atoms to structures",
+  "description": "Connect observations of particles, clocks and materials to decisions about full-scale structures.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-physics-engineering"
+  ],
+  "subjectIds": [
+    "subject-study-from-atoms-to-structures"
+  ],
+  "cover": null,
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5784,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Choose the boundary",
+    "method": "Identify what crosses a system boundary and what is conserved. Write units next to every variable. Start with a simple limiting case before adding loss, friction or uncertainty.",
+    "example": "An ideal machine can trade force for distance. Multiplying force by distance reveals why a mechanical advantage need not produce extra energy."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-from-atoms-to-structures-001",
+      "title": "Quantum mechanics",
+      "lessonIds": [
+        "lesson-study-from-atoms-to-structures-001"
+      ]
+    },
+    {
+      "id": "chapter-study-from-atoms-to-structures-002",
+      "title": "Special relativity",
+      "lessonIds": [
+        "lesson-study-from-atoms-to-structures-002"
+      ]
+    },
+    {
+      "id": "chapter-study-from-atoms-to-structures-003",
+      "title": "General relativity",
+      "lessonIds": [
+        "lesson-study-from-atoms-to-structures-003"
+      ]
+    },
+    {
+      "id": "chapter-study-from-atoms-to-structures-004",
+      "title": "Materials science",
+      "lessonIds": [
+        "lesson-study-from-atoms-to-structures-004"
+      ]
+    },
+    {
+      "id": "chapter-study-from-atoms-to-structures-005",
+      "title": "Structural mechanics",
+      "lessonIds": [
+        "lesson-study-from-atoms-to-structures-005"
+      ]
+    },
+    {
+      "id": "chapter-study-from-atoms-to-structures-006",
+      "title": "Chaos theory",
+      "lessonIds": [
+        "lesson-study-from-atoms-to-structures-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-from-atoms-to-structures-001",
+      "title": "Quantum mechanics",
+      "markdown": "courses/study-from-atoms-to-structures/lessons/001.md",
+      "sourceIds": [
+        "source-study-from-atoms-to-structures-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-from-atoms-to-structures",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-from-atoms-to-structures-002",
+      "title": "Special relativity",
+      "markdown": "courses/study-from-atoms-to-structures/lessons/002.md",
+      "sourceIds": [
+        "source-study-from-atoms-to-structures-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-from-atoms-to-structures",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-from-atoms-to-structures-003",
+      "title": "General relativity",
+      "markdown": "courses/study-from-atoms-to-structures/lessons/003.md",
+      "sourceIds": [
+        "source-study-from-atoms-to-structures-003-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-from-atoms-to-structures",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-from-atoms-to-structures-004",
+      "title": "Materials science",
+      "markdown": "courses/study-from-atoms-to-structures/lessons/004.md",
+      "sourceIds": [
+        "source-study-from-atoms-to-structures-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-from-atoms-to-structures",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-from-atoms-to-structures-005",
+      "title": "Structural mechanics",
+      "markdown": "courses/study-from-atoms-to-structures/lessons/005.md",
+      "sourceIds": [
+        "source-study-from-atoms-to-structures-005-1",
+        "source-study-from-atoms-to-structures-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-from-atoms-to-structures",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-from-atoms-to-structures-006",
+      "title": "Chaos theory",
+      "markdown": "courses/study-from-atoms-to-structures/lessons/006.md",
+      "sourceIds": [
+        "source-study-from-atoms-to-structures-006-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-from-atoms-to-structures",
+      "related": [],
+      "sourceCategory": "Physics & engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-heat-fields-and-matter"
+  ],
+  "assets": [],
+  "sources": "courses/study-from-atoms-to-structures/sources.json",
+  "quizzes": "courses/study-from-atoms-to-structures/quizzes.json",
+  "guideId": "discipline-physics-engineering"
+}

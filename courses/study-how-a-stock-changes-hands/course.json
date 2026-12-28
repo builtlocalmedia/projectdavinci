@@ -1,0 +1,211 @@
+{
+  "id": "course-study-how-a-stock-changes-hands",
+  "title": "How a stock changes hands",
+  "description": "Follow orders through the book and measure the cost of execution.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-study-how-a-stock-changes-hands"
+  ],
+  "cover": null,
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 39,
+  "wordCount": 7734,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-001",
+      "title": "Stock exchange",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-001"
+      ]
+    },
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-002",
+      "title": "Market maker",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-002"
+      ]
+    },
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-003",
+      "title": "Bid–ask spread",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-003"
+      ]
+    },
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-004",
+      "title": "Order book",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-004"
+      ]
+    },
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-005",
+      "title": "Order (exchange)",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-005"
+      ]
+    },
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-006",
+      "title": "Market liquidity",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-006"
+      ]
+    },
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-007",
+      "title": "Dark pool",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-007"
+      ]
+    },
+    {
+      "id": "chapter-study-how-a-stock-changes-hands-008",
+      "title": "Algorithmic trading",
+      "lessonIds": [
+        "lesson-study-how-a-stock-changes-hands-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-001",
+      "title": "Stock exchange",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/001.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-002",
+      "title": "Market maker",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/002.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-002-1",
+        "source-study-how-a-stock-changes-hands-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-003",
+      "title": "Bid–ask spread",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/003.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-003-1",
+        "source-study-how-a-stock-changes-hands-003-2",
+        "source-study-how-a-stock-changes-hands-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-004",
+      "title": "Order book",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/004.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-004-1",
+        "source-study-how-a-stock-changes-hands-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-005",
+      "title": "Order (exchange)",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/005.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-006",
+      "title": "Market liquidity",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/006.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-006-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-007",
+      "title": "Dark pool",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/007.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-007-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-how-a-stock-changes-hands-008",
+      "title": "Algorithmic trading",
+      "markdown": "courses/study-how-a-stock-changes-hands/lessons/008.md",
+      "sourceIds": [
+        "source-study-how-a-stock-changes-hands-008-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-how-a-stock-changes-hands",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-earnings-quality-and-the-annual-report",
+    "course-study-who-owns-the-market"
+  ],
+  "assets": [],
+  "sources": "courses/study-how-a-stock-changes-hands/sources.json",
+  "quizzes": "courses/study-how-a-stock-changes-hands/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

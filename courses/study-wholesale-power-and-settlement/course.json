@@ -1,0 +1,226 @@
+{
+  "id": "course-study-wholesale-power-and-settlement",
+  "title": "Wholesale power and settlement",
+  "description": "Reconcile a two-settlement bill, explain congestion and separate energy from other grid products.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-study-wholesale-power-and-settlement"
+  ],
+  "cover": "shared-assets/desk-29-0.png",
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 42,
+  "wordCount": 8305,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-001",
+      "title": "Electricity market",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-001"
+      ]
+    },
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-002",
+      "title": "Electricity pricing",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-002"
+      ]
+    },
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-003",
+      "title": "Marginal cost",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-003"
+      ]
+    },
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-004",
+      "title": "Ancillary services (electric power)",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-004"
+      ]
+    },
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-005",
+      "title": "Negative pricing",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-005"
+      ]
+    },
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-006",
+      "title": "Capacity market",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-006"
+      ]
+    },
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-007",
+      "title": "Power purchase agreement",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-007"
+      ]
+    },
+    {
+      "id": "chapter-study-wholesale-power-and-settlement-008",
+      "title": "Electricity generation",
+      "lessonIds": [
+        "lesson-study-wholesale-power-and-settlement-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-001",
+      "title": "Electricity market",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/001.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-001-1",
+        "source-study-wholesale-power-and-settlement-001-2",
+        "source-study-wholesale-power-and-settlement-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-002",
+      "title": "Electricity pricing",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/002.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-002-1",
+        "source-study-wholesale-power-and-settlement-002-2",
+        "source-study-wholesale-power-and-settlement-002-3",
+        "source-study-wholesale-power-and-settlement-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-003",
+      "title": "Marginal cost",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/003.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-003-1",
+        "source-study-wholesale-power-and-settlement-003-2",
+        "source-study-wholesale-power-and-settlement-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-004",
+      "title": "Ancillary services (electric power)",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/004.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-004-1",
+        "source-study-wholesale-power-and-settlement-004-2",
+        "source-study-wholesale-power-and-settlement-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-005",
+      "title": "Negative pricing",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/005.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-005-1",
+        "source-study-wholesale-power-and-settlement-005-2",
+        "source-study-wholesale-power-and-settlement-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-006",
+      "title": "Capacity market",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/006.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-006-1",
+        "source-study-wholesale-power-and-settlement-006-2",
+        "source-study-wholesale-power-and-settlement-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-007",
+      "title": "Power purchase agreement",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/007.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-007-1",
+        "source-study-wholesale-power-and-settlement-007-2",
+        "source-study-wholesale-power-and-settlement-007-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-wholesale-power-and-settlement-008",
+      "title": "Electricity generation",
+      "markdown": "courses/study-wholesale-power-and-settlement/lessons/008.md",
+      "sourceIds": [
+        "source-study-wholesale-power-and-settlement-008-1",
+        "source-study-wholesale-power-and-settlement-008-2",
+        "source-study-wholesale-power-and-settlement-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-wholesale-power-and-settlement",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-who-runs-the-us-grid",
+    "course-study-hedging-on-the-power-desk"
+  ],
+  "assets": [
+    "shared-assets/desk-29-0.png"
+  ],
+  "sources": "courses/study-wholesale-power-and-settlement/sources.json",
+  "quizzes": "courses/study-wholesale-power-and-settlement/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

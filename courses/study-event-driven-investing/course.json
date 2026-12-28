@@ -1,0 +1,220 @@
+{
+  "id": "course-study-event-driven-investing",
+  "title": "Event-driven investing",
+  "description": "Estimate abnormal returns around policy announcements, fuel shocks, tariffs and transport disruptions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-study-event-driven-investing"
+  ],
+  "cover": "shared-assets/desk-22-0.png",
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 42,
+  "wordCount": 8343,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-event-driven-investing-001",
+      "title": "How much of a stock move came from the news?",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-001"
+      ]
+    },
+    {
+      "id": "chapter-study-event-driven-investing-002",
+      "title": "Efficient-market hypothesis",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-002"
+      ]
+    },
+    {
+      "id": "chapter-study-event-driven-investing-003",
+      "title": "Demand shocks and supply shocks",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-003"
+      ]
+    },
+    {
+      "id": "chapter-study-event-driven-investing-004",
+      "title": "1973 oil crisis",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-004"
+      ]
+    },
+    {
+      "id": "chapter-study-event-driven-investing-005",
+      "title": "2020–2023 global chip shortage",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-005"
+      ]
+    },
+    {
+      "id": "chapter-study-event-driven-investing-006",
+      "title": "2021 Suez Canal obstruction",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-006"
+      ]
+    },
+    {
+      "id": "chapter-study-event-driven-investing-007",
+      "title": "Tariff",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-007"
+      ]
+    },
+    {
+      "id": "chapter-study-event-driven-investing-008",
+      "title": "Foreign exchange risk",
+      "lessonIds": [
+        "lesson-study-event-driven-investing-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-event-driven-investing-001",
+      "title": "How much of a stock move came from the news?",
+      "markdown": "courses/study-event-driven-investing/lessons/001.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-001-1",
+        "source-study-event-driven-investing-001-2",
+        "source-study-event-driven-investing-001-3",
+        "source-study-event-driven-investing-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-event-driven-investing-002",
+      "title": "Efficient-market hypothesis",
+      "markdown": "courses/study-event-driven-investing/lessons/002.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-002-1",
+        "source-study-event-driven-investing-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-event-driven-investing-003",
+      "title": "Demand shocks and supply shocks",
+      "markdown": "courses/study-event-driven-investing/lessons/003.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-003-1",
+        "source-study-event-driven-investing-003-2",
+        "source-study-event-driven-investing-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-event-driven-investing-004",
+      "title": "1973 oil crisis",
+      "markdown": "courses/study-event-driven-investing/lessons/004.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-004-1",
+        "source-study-event-driven-investing-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-event-driven-investing-005",
+      "title": "2020–2023 global chip shortage",
+      "markdown": "courses/study-event-driven-investing/lessons/005.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-005-1",
+        "source-study-event-driven-investing-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-event-driven-investing-006",
+      "title": "2021 Suez Canal obstruction",
+      "markdown": "courses/study-event-driven-investing/lessons/006.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-006-1",
+        "source-study-event-driven-investing-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-event-driven-investing-007",
+      "title": "Tariff",
+      "markdown": "courses/study-event-driven-investing/lessons/007.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-007-1",
+        "source-study-event-driven-investing-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-event-driven-investing-008",
+      "title": "Foreign exchange risk",
+      "markdown": "courses/study-event-driven-investing/lessons/008.md",
+      "sourceIds": [
+        "source-study-event-driven-investing-008-1",
+        "source-study-event-driven-investing-008-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-event-driven-investing",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-rates-and-the-global-cycle",
+    "course-study-from-world-events-to-earnings"
+  ],
+  "assets": [
+    "shared-assets/desk-22-0.png"
+  ],
+  "sources": "courses/study-event-driven-investing/sources.json",
+  "quizzes": "courses/study-event-driven-investing/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

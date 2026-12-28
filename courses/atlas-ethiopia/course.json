@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-ethiopia",
+  "title": "Ethiopia · Country profile",
+  "description": "What does access to the sea cost a highland economy? Follow coffee from an inland collection point through a border crossing to Djibouti.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-ethiopia"
+  ],
+  "cover": "shared-assets/atlas-44.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5650,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-ethiopia-001",
+      "title": "What does access to the sea cost a highland economy?",
+      "lessonIds": [
+        "lesson-atlas-ethiopia-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ethiopia-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-ethiopia-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ethiopia-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-ethiopia-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ethiopia-004",
+      "title": "How Ethiopia earns income",
+      "lessonIds": [
+        "lesson-atlas-ethiopia-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ethiopia-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-ethiopia-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-ethiopia-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-ethiopia-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-ethiopia-001",
+      "title": "What does access to the sea cost a highland economy?",
+      "markdown": "courses/atlas-ethiopia/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-ethiopia-001-1",
+        "source-atlas-ethiopia-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ethiopia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ethiopia-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-ethiopia/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-ethiopia-002-1",
+        "source-atlas-ethiopia-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ethiopia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ethiopia-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-ethiopia/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-ethiopia-003-1",
+        "source-atlas-ethiopia-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ethiopia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ethiopia-004",
+      "title": "How Ethiopia earns income",
+      "markdown": "courses/atlas-ethiopia/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-ethiopia-004-1",
+        "source-atlas-ethiopia-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ethiopia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ethiopia-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-ethiopia/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-ethiopia-005-1",
+        "source-atlas-ethiopia-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ethiopia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-ethiopia-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-ethiopia/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-ethiopia-006-1",
+        "source-atlas-ethiopia-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-ethiopia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-44.png"
+  ],
+  "sources": "courses/atlas-ethiopia/sources.json",
+  "quizzes": "courses/atlas-ethiopia/quizzes.json",
+  "guideId": "discipline-atlas"
+}

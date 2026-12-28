@@ -1,0 +1,246 @@
+{
+  "id": "course-study-borrowing-against-a-home",
+  "title": "Borrowing against a home",
+  "description": "Read a loan payment, price discount points and follow the mortgage into the bond market.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-study-borrowing-against-a-home"
+  ],
+  "cover": "shared-assets/desk-11-0.png",
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 46,
+  "wordCount": 9121,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-borrowing-against-a-home-001",
+      "title": "Mortgage loan",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-001"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-002",
+      "title": "Amortizing loan",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-002"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-003",
+      "title": "Fixed-rate mortgage",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-003"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-004",
+      "title": "Adjustable-rate mortgage",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-004"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-005",
+      "title": "Discount points",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-005"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-006",
+      "title": "Refinancing",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-006"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-007",
+      "title": "Mortgage-backed security",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-007"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-008",
+      "title": "Mortgage underwriting",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-008"
+      ]
+    },
+    {
+      "id": "chapter-study-borrowing-against-a-home-009",
+      "title": "Loan-to-value ratio",
+      "lessonIds": [
+        "lesson-study-borrowing-against-a-home-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-borrowing-against-a-home-001",
+      "title": "Mortgage loan",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/001.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-001-1",
+        "source-study-borrowing-against-a-home-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-002",
+      "title": "Amortizing loan",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/002.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-002-1",
+        "source-study-borrowing-against-a-home-002-2",
+        "source-study-borrowing-against-a-home-002-3",
+        "source-study-borrowing-against-a-home-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-003",
+      "title": "Fixed-rate mortgage",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/003.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-003-1",
+        "source-study-borrowing-against-a-home-003-2",
+        "source-study-borrowing-against-a-home-003-3",
+        "source-study-borrowing-against-a-home-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-004",
+      "title": "Adjustable-rate mortgage",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/004.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-004-1",
+        "source-study-borrowing-against-a-home-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-005",
+      "title": "Discount points",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/005.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-005-1",
+        "source-study-borrowing-against-a-home-005-2",
+        "source-study-borrowing-against-a-home-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-006",
+      "title": "Refinancing",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/006.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-006-1",
+        "source-study-borrowing-against-a-home-006-2",
+        "source-study-borrowing-against-a-home-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-007",
+      "title": "Mortgage-backed security",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/007.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-007-1",
+        "source-study-borrowing-against-a-home-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-008",
+      "title": "Mortgage underwriting",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/008.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-008-1",
+        "source-study-borrowing-against-a-home-008-2",
+        "source-study-borrowing-against-a-home-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-borrowing-against-a-home-009",
+      "title": "Loan-to-value ratio",
+      "markdown": "courses/study-borrowing-against-a-home/lessons/009.md",
+      "sourceIds": [
+        "source-study-borrowing-against-a-home-009-1",
+        "source-study-borrowing-against-a-home-009-2",
+        "source-study-borrowing-against-a-home-009-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-borrowing-against-a-home",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-real-estate-credit-and-leverage"
+  ],
+  "assets": [
+    "shared-assets/desk-11-0.png"
+  ],
+  "sources": "courses/study-borrowing-against-a-home/sources.json",
+  "quizzes": "courses/study-borrowing-against-a-home/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

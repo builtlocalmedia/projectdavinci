@@ -1,0 +1,247 @@
+{
+  "id": "course-study-what-a-business-is-worth",
+  "title": "What a business is worth",
+  "description": "Translate operating assumptions into equity value and infer what a quoted price requires.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-study-what-a-business-is-worth"
+  ],
+  "cover": null,
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 46,
+  "wordCount": 9159,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-what-a-business-is-worth-001",
+      "title": "Price–earnings ratio",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-001"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-002",
+      "title": "Earnings per share",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-002"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-003",
+      "title": "Enterprise value",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-003"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-004",
+      "title": "Comparing enterprise multiples",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-004"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-005",
+      "title": "Discounted cash flow",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-005"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-006",
+      "title": "Weighted average cost of capital",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-006"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-007",
+      "title": "Terminal value (finance)",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-007"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-008",
+      "title": "Valuation using multiples",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-008"
+      ]
+    },
+    {
+      "id": "chapter-study-what-a-business-is-worth-009",
+      "title": "Sensitivity analysis",
+      "lessonIds": [
+        "lesson-study-what-a-business-is-worth-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-what-a-business-is-worth-001",
+      "title": "Price–earnings ratio",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/001.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-001-1",
+        "source-study-what-a-business-is-worth-001-2",
+        "source-study-what-a-business-is-worth-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-002",
+      "title": "Earnings per share",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/002.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-002-1",
+        "source-study-what-a-business-is-worth-002-2",
+        "source-study-what-a-business-is-worth-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-003",
+      "title": "Enterprise value",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/003.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-003-1",
+        "source-study-what-a-business-is-worth-003-2",
+        "source-study-what-a-business-is-worth-003-3",
+        "source-study-what-a-business-is-worth-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-004",
+      "title": "Comparing enterprise multiples",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/004.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-004-1",
+        "source-study-what-a-business-is-worth-004-2",
+        "source-study-what-a-business-is-worth-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-005",
+      "title": "Discounted cash flow",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/005.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-005-1",
+        "source-study-what-a-business-is-worth-005-2",
+        "source-study-what-a-business-is-worth-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-006",
+      "title": "Weighted average cost of capital",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/006.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-006-1",
+        "source-study-what-a-business-is-worth-006-2",
+        "source-study-what-a-business-is-worth-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-007",
+      "title": "Terminal value (finance)",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/007.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-007-1",
+        "source-study-what-a-business-is-worth-007-2",
+        "source-study-what-a-business-is-worth-007-3",
+        "source-study-what-a-business-is-worth-007-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-008",
+      "title": "Valuation using multiples",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/008.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-008-1",
+        "source-study-what-a-business-is-worth-008-2",
+        "source-study-what-a-business-is-worth-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-what-a-business-is-worth-009",
+      "title": "Sensitivity analysis",
+      "markdown": "courses/study-what-a-business-is-worth/lessons/009.md",
+      "sourceIds": [
+        "source-study-what-a-business-is-worth-009-1",
+        "source-study-what-a-business-is-worth-009-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-what-a-business-is-worth",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-derivatives-and-portfolio-risk",
+    "course-study-valuation-across-industries"
+  ],
+  "assets": [],
+  "sources": "courses/study-what-a-business-is-worth/sources.json",
+  "quizzes": "courses/study-what-a-business-is-worth/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

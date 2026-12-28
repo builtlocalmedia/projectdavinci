@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-iraq",
+  "title": "Iraq · Country profile",
+  "description": "Why does an oil-rich country import energy? Crude exports generate revenue while electricity requires available generators, suitable fuels and functioning networks.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-iraq"
+  ],
+  "cover": "shared-assets/atlas-28.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5674,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-iraq-001",
+      "title": "Why does an oil-rich country import energy?",
+      "lessonIds": [
+        "lesson-atlas-iraq-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iraq-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-iraq-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iraq-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-iraq-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iraq-004",
+      "title": "How Iraq earns income",
+      "lessonIds": [
+        "lesson-atlas-iraq-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iraq-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-iraq-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iraq-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-iraq-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-iraq-001",
+      "title": "Why does an oil-rich country import energy?",
+      "markdown": "courses/atlas-iraq/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-iraq-001-1",
+        "source-atlas-iraq-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iraq",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iraq-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-iraq/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-iraq-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iraq",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iraq-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-iraq/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-iraq-003-1",
+        "source-atlas-iraq-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iraq",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iraq-004",
+      "title": "How Iraq earns income",
+      "markdown": "courses/atlas-iraq/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-iraq-004-1",
+        "source-atlas-iraq-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iraq",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iraq-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-iraq/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-iraq-005-1",
+        "source-atlas-iraq-005-2",
+        "source-atlas-iraq-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iraq",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iraq-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-iraq/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-iraq-006-1",
+        "source-atlas-iraq-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iraq",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-28.png"
+  ],
+  "sources": "courses/atlas-iraq/sources.json",
+  "quizzes": "courses/atlas-iraq/quizzes.json",
+  "guideId": "discipline-atlas"
+}

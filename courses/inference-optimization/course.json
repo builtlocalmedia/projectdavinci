@@ -3,7 +3,7 @@
   "title": "Inference optimization",
   "description": "Prompt processing handles many tokens together. Decoding generates successive tokens and reads cached state.",
   "kind": "short-course",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4296,
+  "wordCount": 4288,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",

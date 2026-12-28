@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-argentina",
+  "title": "Argentina · Country profile",
+  "description": "Why can a food exporter face a shortage of dollars? A harvest earns foreign currency at particular times of year.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-argentina"
+  ],
+  "cover": "shared-assets/atlas-8.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5675,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-argentina-001",
+      "title": "Why can a food exporter face a shortage of dollars?",
+      "lessonIds": [
+        "lesson-atlas-argentina-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-argentina-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-argentina-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-argentina-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-argentina-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-argentina-004",
+      "title": "How Argentina earns income",
+      "lessonIds": [
+        "lesson-atlas-argentina-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-argentina-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-argentina-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-argentina-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-argentina-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-argentina-001",
+      "title": "Why can a food exporter face a shortage of dollars?",
+      "markdown": "courses/atlas-argentina/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-argentina-001-1",
+        "source-atlas-argentina-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-argentina",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-argentina-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-argentina/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-argentina-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-argentina",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-argentina-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-argentina/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-argentina-003-1",
+        "source-atlas-argentina-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-argentina",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-argentina-004",
+      "title": "How Argentina earns income",
+      "markdown": "courses/atlas-argentina/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-argentina-004-1",
+        "source-atlas-argentina-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-argentina",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-argentina-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-argentina/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-argentina-005-1",
+        "source-atlas-argentina-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-argentina",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-argentina-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-argentina/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-argentina-006-1",
+        "source-atlas-argentina-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-argentina",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-8.png"
+  ],
+  "sources": "courses/atlas-argentina/sources.json",
+  "quizzes": "courses/atlas-argentina/quizzes.json",
+  "guideId": "discipline-atlas"
+}

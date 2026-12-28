@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-cuba",
+  "title": "Cuba · Country profile",
+  "description": "How does a fuel shortage reach the tourism industry? A hotel needs reliable power, refrigeration, transport and water.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-cuba"
+  ],
+  "cover": "shared-assets/atlas-3.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5731,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-cuba-001",
+      "title": "How does a fuel shortage reach the tourism industry?",
+      "lessonIds": [
+        "lesson-atlas-cuba-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-cuba-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-cuba-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-cuba-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-cuba-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-cuba-004",
+      "title": "How Cuba earns income",
+      "lessonIds": [
+        "lesson-atlas-cuba-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-cuba-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-cuba-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-cuba-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-cuba-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-cuba-001",
+      "title": "How does a fuel shortage reach the tourism industry?",
+      "markdown": "courses/atlas-cuba/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-cuba-001-1",
+        "source-atlas-cuba-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-cuba",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-cuba-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-cuba/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-cuba-002-1",
+        "source-atlas-cuba-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-cuba",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-cuba-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-cuba/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-cuba-003-1",
+        "source-atlas-cuba-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-cuba",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-cuba-004",
+      "title": "How Cuba earns income",
+      "markdown": "courses/atlas-cuba/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-cuba-004-1",
+        "source-atlas-cuba-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-cuba",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-cuba-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-cuba/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-cuba-005-1",
+        "source-atlas-cuba-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-cuba",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-cuba-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-cuba/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-cuba-006-1",
+        "source-atlas-cuba-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-cuba",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cuba"
+  ],
+  "assets": [
+    "shared-assets/atlas-3.png"
+  ],
+  "sources": "courses/atlas-cuba/sources.json",
+  "quizzes": "courses/atlas-cuba/quizzes.json",
+  "guideId": "discipline-atlas"
+}

@@ -2,7 +2,7 @@
 
 A portable reading library based on published site version 3. Put the contents of this directory at the repository root. Start with [catalog.json](catalog.json), [the export report](EXPORT_REPORT.md) and [the SwiftUI integration notes](IOS_INTEGRATION.md). No website, account, analytics, progress or secrets are required to read these files.
 
-The catalog contains 334 courses and two standalone briefings. A published entry describes availability only. The introductory readings include worked examples and attributed background texts. See [credits and licensing](CONTENT_CREDITS.md). Preserve the kind and completeness labels in client interfaces.
+The catalog contains 439 courses and two standalone briefings in 24 disciplines. A published entry describes availability only. The introductory readings include worked examples and attributed background texts. See [credits and licensing](CONTENT_CREDITS.md). Preserve the kind and completeness labels in client interfaces.
 
 Use Python 3.10+ in a clean virtual environment.
 
@@ -12,3 +12,23 @@ python scripts/validate.py
 ```
 
 See [authoring](CONTENT_AUTHORING.md) before editing. Git should preserve LF and binary bytes. Preserve the license notices and revision links in all distributed copies.
+
+## Edition 1.3.0
+
+The 105 new course packages contain 725 readings. Topics are grouped into chapters within courses. Nine additional paths in [paths.json](paths.json) link courses into longer sequences. The 60 country studies each have six chapters and a locator map. The maps show regional context and may omit outlying territory.
+
+- [How much of a stock move came from the news?](courses/study-event-driven-investing/lessons/001.md)
+- [The physical commodity desk](courses/study-the-physical-commodity-desk/lessons/001.md)
+- [APT29 and the Russian foreign intelligence mission](courses/cyber-russia-and-the-business-of-espionage/lessons/001.md)
+- [What does a country earn from a port?](courses/atlas-singapore/lessons/001.md)
+- [Airflow around a Hyperloop capsule](courses/study-hyperloop/lessons/004.md)
+- [Six hours on a power desk](courses/power-desk-six-hours/lessons/001.md) and the [reproducible Python case](examples/power-desk/README.md)
+
+The catalog remains introductory. Some lessons combine a new worked explanation with substantial background selections. These are attributed at the end of each article. The publication date of an edition does not make historical figures or threat reports current. Consult the source dates and distinguish documented incidents from allegations and forecasts.
+
+For editorial and settlement checks, run the following from the repository root in addition to the standard validator.
+
+```sh
+python scripts/check_reading_layout.py
+python examples/power-desk/settle.py
+```

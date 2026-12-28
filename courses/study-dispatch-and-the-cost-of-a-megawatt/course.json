@@ -1,0 +1,223 @@
+{
+  "id": "course-study-dispatch-and-the-cost-of-a-megawatt",
+  "title": "Dispatch and the cost of a megawatt",
+  "description": "Estimate which generating unit can serve the next increment of demand and what committing it costs.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-study-dispatch-and-the-cost-of-a-megawatt"
+  ],
+  "cover": null,
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 42,
+  "wordCount": 8214,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-001",
+      "title": "Thermal efficiency",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-001"
+      ]
+    },
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-002",
+      "title": "Capacity factor",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-002"
+      ]
+    },
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-003",
+      "title": "Peak load",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-003"
+      ]
+    },
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-004",
+      "title": "Peaking power plant",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-004"
+      ]
+    },
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-005",
+      "title": "Economic dispatch",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-005"
+      ]
+    },
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-006",
+      "title": "Unit commitment problem in electrical power production",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-006"
+      ]
+    },
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-007",
+      "title": "Load balancing (electrical power)",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-007"
+      ]
+    },
+    {
+      "id": "chapter-study-dispatch-and-the-cost-of-a-megawatt-008",
+      "title": "Operating reserve",
+      "lessonIds": [
+        "lesson-study-dispatch-and-the-cost-of-a-megawatt-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-001",
+      "title": "Thermal efficiency",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/001.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-2",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-002",
+      "title": "Capacity factor",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/002.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-002-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-003",
+      "title": "Peak load",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/003.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-003-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-003-2",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-004",
+      "title": "Peaking power plant",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/004.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-004-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-005",
+      "title": "Economic dispatch",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/005.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-005-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-005-2",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-006",
+      "title": "Unit commitment problem in electrical power production",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/006.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-006-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-006-2",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-007",
+      "title": "Load balancing (electrical power)",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/007.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-007-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-007-2",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-007-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-dispatch-and-the-cost-of-a-megawatt-008",
+      "title": "Operating reserve",
+      "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/008.md",
+      "sourceIds": [
+        "source-study-dispatch-and-the-cost-of-a-megawatt-008-1",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-008-2",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-power-from-fuel-to-busbar",
+    "course-study-operating-a-synchronized-system"
+  ],
+  "assets": [
+    "shared-assets/desk-26-2.png"
+  ],
+  "sources": "courses/study-dispatch-and-the-cost-of-a-megawatt/sources.json",
+  "quizzes": "courses/study-dispatch-and-the-cost-of-a-megawatt/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

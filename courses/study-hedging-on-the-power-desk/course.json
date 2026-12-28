@@ -1,0 +1,246 @@
+{
+  "id": "course-study-hedging-on-the-power-desk",
+  "title": "Hedging on the power desk",
+  "description": "Work through spark spreads, contracts, collateral and losses under stress.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-study-hedging-on-the-power-desk"
+  ],
+  "cover": "shared-assets/desk-30-0.png",
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 46,
+  "wordCount": 9052,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-001",
+      "title": "Spark spread",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-001"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-002",
+      "title": "Electricity derivatives and settlement",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-002"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-003",
+      "title": "Forward price",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-003"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-004",
+      "title": "Swap (finance)",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-004"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-005",
+      "title": "Weather derivative",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-005"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-006",
+      "title": "Value at risk",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-006"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-007",
+      "title": "Counterparty risk",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-007"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-008",
+      "title": "Market manipulation",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-008"
+      ]
+    },
+    {
+      "id": "chapter-study-hedging-on-the-power-desk-009",
+      "title": "Collateral (finance)",
+      "lessonIds": [
+        "lesson-study-hedging-on-the-power-desk-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-001",
+      "title": "Spark spread",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/001.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-001-1",
+        "source-study-hedging-on-the-power-desk-001-2",
+        "source-study-hedging-on-the-power-desk-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-002",
+      "title": "Electricity derivatives and settlement",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/002.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-002-1",
+        "source-study-hedging-on-the-power-desk-002-2",
+        "source-study-hedging-on-the-power-desk-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-003",
+      "title": "Forward price",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/003.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-003-1",
+        "source-study-hedging-on-the-power-desk-003-2",
+        "source-study-hedging-on-the-power-desk-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-004",
+      "title": "Swap (finance)",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/004.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-004-1",
+        "source-study-hedging-on-the-power-desk-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-005",
+      "title": "Weather derivative",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/005.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-005-1",
+        "source-study-hedging-on-the-power-desk-005-2",
+        "source-study-hedging-on-the-power-desk-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-006",
+      "title": "Value at risk",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/006.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-006-1",
+        "source-study-hedging-on-the-power-desk-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-007",
+      "title": "Counterparty risk",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/007.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-007-1",
+        "source-study-hedging-on-the-power-desk-007-2",
+        "source-study-hedging-on-the-power-desk-007-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-008",
+      "title": "Market manipulation",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/008.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-008-1",
+        "source-study-hedging-on-the-power-desk-008-2",
+        "source-study-hedging-on-the-power-desk-008-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-hedging-on-the-power-desk-009",
+      "title": "Collateral (finance)",
+      "markdown": "courses/study-hedging-on-the-power-desk/lessons/009.md",
+      "sourceIds": [
+        "source-study-hedging-on-the-power-desk-009-1",
+        "source-study-hedging-on-the-power-desk-009-2",
+        "source-study-hedging-on-the-power-desk-009-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-hedging-on-the-power-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-wholesale-power-and-settlement",
+    "course-study-power-forecasting-and-market-analytics"
+  ],
+  "assets": [
+    "shared-assets/desk-30-0.png"
+  ],
+  "sources": "courses/study-hedging-on-the-power-desk/sources.json",
+  "quizzes": "courses/study-hedging-on-the-power-desk/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

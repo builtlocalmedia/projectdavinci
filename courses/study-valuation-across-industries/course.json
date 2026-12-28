@@ -1,0 +1,200 @@
+{
+  "id": "course-study-valuation-across-industries",
+  "title": "Valuation across industries",
+  "description": "Investigate growth, retention, capacity, property values and distressed claims.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-study-valuation-across-industries"
+  ],
+  "cover": null,
+  "chapterCount": 7,
+  "lessonCount": 7,
+  "estimatedMinutes": 35,
+  "wordCount": 6876,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-valuation-across-industries-001",
+      "title": "Growth investing",
+      "lessonIds": [
+        "lesson-study-valuation-across-industries-001"
+      ]
+    },
+    {
+      "id": "chapter-study-valuation-across-industries-002",
+      "title": "Semiconductor industry",
+      "lessonIds": [
+        "lesson-study-valuation-across-industries-002"
+      ]
+    },
+    {
+      "id": "chapter-study-valuation-across-industries-003",
+      "title": "Software as a service",
+      "lessonIds": [
+        "lesson-study-valuation-across-industries-003"
+      ]
+    },
+    {
+      "id": "chapter-study-valuation-across-industries-004",
+      "title": "Distressed securities",
+      "lessonIds": [
+        "lesson-study-valuation-across-industries-004"
+      ]
+    },
+    {
+      "id": "chapter-study-valuation-across-industries-005",
+      "title": "Real estate investment trust",
+      "lessonIds": [
+        "lesson-study-valuation-across-industries-005"
+      ]
+    },
+    {
+      "id": "chapter-study-valuation-across-industries-006",
+      "title": "Fundamental analysis",
+      "lessonIds": [
+        "lesson-study-valuation-across-industries-006"
+      ]
+    },
+    {
+      "id": "chapter-study-valuation-across-industries-007",
+      "title": "Sum-of-the-parts analysis",
+      "lessonIds": [
+        "lesson-study-valuation-across-industries-007"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-valuation-across-industries-001",
+      "title": "Growth investing",
+      "markdown": "courses/study-valuation-across-industries/lessons/001.md",
+      "sourceIds": [
+        "source-study-valuation-across-industries-001-1",
+        "source-study-valuation-across-industries-001-2",
+        "source-study-valuation-across-industries-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-valuation-across-industries",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-valuation-across-industries-002",
+      "title": "Semiconductor industry",
+      "markdown": "courses/study-valuation-across-industries/lessons/002.md",
+      "sourceIds": [
+        "source-study-valuation-across-industries-002-1",
+        "source-study-valuation-across-industries-002-2",
+        "source-study-valuation-across-industries-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-valuation-across-industries",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-valuation-across-industries-003",
+      "title": "Software as a service",
+      "markdown": "courses/study-valuation-across-industries/lessons/003.md",
+      "sourceIds": [
+        "source-study-valuation-across-industries-003-1",
+        "source-study-valuation-across-industries-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-valuation-across-industries",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-valuation-across-industries-004",
+      "title": "Distressed securities",
+      "markdown": "courses/study-valuation-across-industries/lessons/004.md",
+      "sourceIds": [
+        "source-study-valuation-across-industries-004-1",
+        "source-study-valuation-across-industries-004-2",
+        "source-study-valuation-across-industries-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-valuation-across-industries",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-valuation-across-industries-005",
+      "title": "Real estate investment trust",
+      "markdown": "courses/study-valuation-across-industries/lessons/005.md",
+      "sourceIds": [
+        "source-study-valuation-across-industries-005-1",
+        "source-study-valuation-across-industries-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-valuation-across-industries",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-valuation-across-industries-006",
+      "title": "Fundamental analysis",
+      "markdown": "courses/study-valuation-across-industries/lessons/006.md",
+      "sourceIds": [
+        "source-study-valuation-across-industries-006-1",
+        "source-study-valuation-across-industries-006-2",
+        "source-study-valuation-across-industries-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-valuation-across-industries",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-valuation-across-industries-007",
+      "title": "Sum-of-the-parts analysis",
+      "markdown": "courses/study-valuation-across-industries/lessons/007.md",
+      "sourceIds": [
+        "source-study-valuation-across-industries-007-1",
+        "source-study-valuation-across-industries-007-2",
+        "source-study-valuation-across-industries-007-3",
+        "source-study-valuation-across-industries-007-4",
+        "source-study-valuation-across-industries-007-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-valuation-across-industries",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-what-a-business-is-worth",
+    "course-study-rates-and-the-global-cycle"
+  ],
+  "assets": [],
+  "sources": "courses/study-valuation-across-industries/sources.json",
+  "quizzes": "courses/study-valuation-across-industries/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

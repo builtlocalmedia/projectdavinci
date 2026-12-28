@@ -1,0 +1,174 @@
+{
+  "id": "course-atlas-guyana",
+  "title": "Guyana · Country profile",
+  "description": "What changes first when a small economy discovers offshore oil? A global production project can transform measured output before schools, roads or household incomes change much.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-guyana"
+  ],
+  "cover": "shared-assets/atlas-12.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5721,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-guyana-001",
+      "title": "What changes first when a small economy discovers offshore oil?",
+      "lessonIds": [
+        "lesson-atlas-guyana-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-guyana-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-guyana-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-guyana-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-guyana-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-guyana-004",
+      "title": "How Guyana earns income",
+      "lessonIds": [
+        "lesson-atlas-guyana-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-guyana-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-guyana-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-guyana-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-guyana-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-guyana-001",
+      "title": "What changes first when a small economy discovers offshore oil?",
+      "markdown": "courses/atlas-guyana/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-guyana-001-1",
+        "source-atlas-guyana-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-guyana",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-guyana-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-guyana/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-guyana-002-1",
+        "source-atlas-guyana-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-guyana",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-guyana-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-guyana/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-guyana-003-1",
+        "source-atlas-guyana-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-guyana",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-guyana-004",
+      "title": "How Guyana earns income",
+      "markdown": "courses/atlas-guyana/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-guyana-004-1",
+        "source-atlas-guyana-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-guyana",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-guyana-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-guyana/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-guyana-005-1",
+        "source-atlas-guyana-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-guyana",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-guyana-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-guyana/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-guyana-006-1",
+        "source-atlas-guyana-006-2",
+        "source-atlas-guyana-006-3",
+        "source-atlas-guyana-006-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-guyana",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-12.png"
+  ],
+  "sources": "courses/atlas-guyana/sources.json",
+  "quizzes": "courses/atlas-guyana/quizzes.json",
+  "guideId": "discipline-atlas"
+}

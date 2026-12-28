@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-haiti",
+  "title": "Haiti · Country profile",
+  "description": "Why do two halves of an island have different economic histories? Start with the mountain barriers, then compare the colonial economies and paths to independence on either side of Hispaniola.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-haiti"
+  ],
+  "cover": "shared-assets/atlas-4.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5694,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-haiti-001",
+      "title": "Why do two halves of an island have different economic histories?",
+      "lessonIds": [
+        "lesson-atlas-haiti-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-haiti-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-haiti-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-haiti-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-haiti-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-haiti-004",
+      "title": "How Haiti earns income",
+      "lessonIds": [
+        "lesson-atlas-haiti-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-haiti-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-haiti-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-haiti-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-haiti-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-haiti-001",
+      "title": "Why do two halves of an island have different economic histories?",
+      "markdown": "courses/atlas-haiti/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-haiti-001-1",
+        "source-atlas-haiti-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-haiti",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-haiti-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-haiti/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-haiti-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-haiti",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-haiti-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-haiti/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-haiti-003-1",
+        "source-atlas-haiti-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-haiti",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-haiti-004",
+      "title": "How Haiti earns income",
+      "markdown": "courses/atlas-haiti/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-haiti-004-1",
+        "source-atlas-haiti-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-haiti",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-haiti-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-haiti/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-haiti-005-1",
+        "source-atlas-haiti-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-haiti",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-haiti-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-haiti/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-haiti-006-1",
+        "source-atlas-haiti-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-haiti",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-4.png"
+  ],
+  "sources": "courses/atlas-haiti/sources.json",
+  "quizzes": "courses/atlas-haiti/quizzes.json",
+  "guideId": "discipline-atlas"
+}

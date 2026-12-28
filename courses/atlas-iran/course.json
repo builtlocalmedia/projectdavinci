@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-iran",
+  "title": "Iran · Country profile",
+  "description": "Why can abundant gas coexist with domestic energy constraints? Reserves describe geology.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-iran"
+  ],
+  "cover": "shared-assets/atlas-23.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5650,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-iran-001",
+      "title": "Why can abundant gas coexist with domestic energy constraints?",
+      "lessonIds": [
+        "lesson-atlas-iran-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iran-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-iran-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iran-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-iran-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iran-004",
+      "title": "How Iran earns income",
+      "lessonIds": [
+        "lesson-atlas-iran-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iran-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-iran-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-iran-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-iran-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-iran-001",
+      "title": "Why can abundant gas coexist with domestic energy constraints?",
+      "markdown": "courses/atlas-iran/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-iran-001-1",
+        "source-atlas-iran-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iran",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iran-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-iran/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-iran-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iran",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iran-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-iran/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-iran-003-1",
+        "source-atlas-iran-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iran",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iran-004",
+      "title": "How Iran earns income",
+      "markdown": "courses/atlas-iran/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-iran-004-1",
+        "source-atlas-iran-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iran",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iran-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-iran/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-iran-005-1",
+        "source-atlas-iran-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iran",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-iran-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-iran/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-iran-006-1",
+        "source-atlas-iran-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-iran",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-23.png"
+  ],
+  "sources": "courses/atlas-iran/sources.json",
+  "quizzes": "courses/atlas-iran/quizzes.json",
+  "guideId": "discipline-atlas"
+}

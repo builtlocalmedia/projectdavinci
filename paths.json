@@ -449,6 +449,219 @@
           "courseId": "course-gas-pipelines"
         }
       ]
+    },
+    {
+      "id": "path-pdv-power",
+      "title": "From Ohm’s law to the power desk",
+      "description": "Study circuits and generators before dispatch, wholesale markets, risk and a six-hour settlement case.",
+      "steps": [
+        {
+          "courseId": "course-study-circuit-theory-for-the-trading-desk"
+        },
+        {
+          "courseId": "course-study-power-from-fuel-to-busbar"
+        },
+        {
+          "courseId": "course-study-dispatch-and-the-cost-of-a-megawatt"
+        },
+        {
+          "courseId": "course-study-operating-a-synchronized-system"
+        },
+        {
+          "courseId": "course-study-who-runs-the-us-grid"
+        },
+        {
+          "courseId": "course-study-wholesale-power-and-settlement"
+        },
+        {
+          "courseId": "course-study-hedging-on-the-power-desk"
+        },
+        {
+          "courseId": "course-study-power-forecasting-and-market-analytics"
+        },
+        {
+          "courseId": "course-power-desk-six-hours"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-events",
+      "title": "From headline to earnings",
+      "description": "Read the accounts, reconstruct expectations and compare plausible causes of a price move.",
+      "steps": [
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts"
+        },
+        {
+          "courseId": "course-study-earnings-quality-and-the-annual-report"
+        },
+        {
+          "courseId": "course-study-what-a-business-is-worth"
+        },
+        {
+          "courseId": "course-study-rates-and-the-global-cycle"
+        },
+        {
+          "courseId": "course-study-event-driven-investing"
+        },
+        {
+          "courseId": "course-study-from-world-events-to-earnings"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-cargo",
+      "title": "Follow a cargo and its hedge",
+      "description": "Compare physical supply, benchmark risk, freight, metals and grain.",
+      "steps": [
+        {
+          "courseId": "course-study-the-physical-commodity-desk"
+        },
+        {
+          "courseId": "course-study-crude-gas-and-the-price-of-distance"
+        },
+        {
+          "courseId": "course-study-trading-metals-and-minerals"
+        },
+        {
+          "courseId": "course-study-grain-storage-and-the-merchant-house"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-credit",
+      "title": "Financing a home and a portfolio",
+      "description": "Connect mortgage payments, leverage and equity compensation to household liquidity.",
+      "steps": [
+        {
+          "courseId": "course-study-borrowing-against-a-home"
+        },
+        {
+          "courseId": "course-study-real-estate-credit-and-leverage"
+        },
+        {
+          "courseId": "course-study-personal-capital-allocation"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-frontier",
+      "title": "Can it work at scale?",
+      "description": "Compare physical limits and operating models across vacuum tubes, tunnels and autonomous shipping.",
+      "steps": [
+        {
+          "courseId": "course-study-motion-and-the-forces-in-a-fluid"
+        },
+        {
+          "courseId": "course-study-heat-fields-and-matter"
+        },
+        {
+          "courseId": "course-study-from-atoms-to-structures"
+        },
+        {
+          "courseId": "course-study-vacuum-tube-transportation"
+        },
+        {
+          "courseId": "course-study-hyperloop"
+        },
+        {
+          "courseId": "course-study-transatlantic-tunnels"
+        },
+        {
+          "courseId": "course-study-autonomous-shipping"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-location",
+      "title": "Why industries locate where they do",
+      "description": "Combine economic geography, raw materials and strategic manufacturing with country profiles.",
+      "steps": [
+        {
+          "courseId": "course-study-how-a-city-earns-its-location"
+        },
+        {
+          "courseId": "course-study-location-decisions-and-regional-wealth"
+        },
+        {
+          "courseId": "course-study-the-industrial-foundations-of-civilization"
+        },
+        {
+          "courseId": "course-study-who-makes-the-machines"
+        },
+        {
+          "courseId": "course-atlas-japan"
+        },
+        {
+          "courseId": "course-atlas-singapore"
+        },
+        {
+          "courseId": "course-atlas-chile"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-intel",
+      "title": "Brief a consulting client",
+      "description": "Evaluate conflicting evidence, assess exposure and make a recommendation.",
+      "steps": [
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants"
+        },
+        {
+          "courseId": "course-study-advising-a-client-under-uncertainty"
+        },
+        {
+          "courseId": "course-cyber-cyber-exposure-in-a-consulting-engagement"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-threats",
+      "title": "Read a cyber intelligence assessment",
+      "description": "Compare institutions and public cases, then interpret claims of responsibility and impact.",
+      "steps": [
+        {
+          "courseId": "course-cyber-russia-and-the-business-of-espionage"
+        },
+        {
+          "courseId": "course-cyber-china-telecommunications-and-critical-services"
+        },
+        {
+          "courseId": "course-cyber-north-korea-iran-and-western-intelligence"
+        },
+        {
+          "courseId": "course-cyber-incidents-that-changed-risk-management"
+        },
+        {
+          "courseId": "course-cyber-threat-intelligence-and-defensive-decisions"
+        },
+        {
+          "courseId": "course-cyber-cyber-exposure-in-a-consulting-engagement"
+        }
+      ]
+    },
+    {
+      "id": "path-pdv-countries",
+      "title": "Five ways to earn foreign exchange",
+      "description": "Compare services, oil, manufacturing, transit and agricultural processing.",
+      "steps": [
+        {
+          "courseId": "course-atlas-united-kingdom"
+        },
+        {
+          "courseId": "course-atlas-norway"
+        },
+        {
+          "courseId": "course-atlas-mexico"
+        },
+        {
+          "courseId": "course-atlas-panama"
+        },
+        {
+          "courseId": "course-atlas-new-zealand"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-nigeria",
+  "title": "Nigeria · Country profile",
+  "description": "Why might a major oil producer buy fuel from overseas? A barrel of crude is useful to a motorist only after refining and distribution.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-nigeria"
+  ],
+  "cover": "shared-assets/atlas-43.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5764,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-nigeria-001",
+      "title": "Why might a major oil producer buy fuel from overseas?",
+      "lessonIds": [
+        "lesson-atlas-nigeria-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-nigeria-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-nigeria-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-nigeria-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-nigeria-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-nigeria-004",
+      "title": "How Nigeria earns income",
+      "lessonIds": [
+        "lesson-atlas-nigeria-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-nigeria-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-nigeria-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-nigeria-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-nigeria-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-nigeria-001",
+      "title": "Why might a major oil producer buy fuel from overseas?",
+      "markdown": "courses/atlas-nigeria/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-nigeria-001-1",
+        "source-atlas-nigeria-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-nigeria",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-nigeria-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-nigeria/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-nigeria-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-nigeria",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-nigeria-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-nigeria/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-nigeria-003-1",
+        "source-atlas-nigeria-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-nigeria",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-nigeria-004",
+      "title": "How Nigeria earns income",
+      "markdown": "courses/atlas-nigeria/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-nigeria-004-1",
+        "source-atlas-nigeria-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-nigeria",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-nigeria-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-nigeria/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-nigeria-005-1",
+        "source-atlas-nigeria-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-nigeria",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-nigeria-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-nigeria/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-nigeria-006-1",
+        "source-atlas-nigeria-006-2",
+        "source-atlas-nigeria-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-nigeria",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-43.png"
+  ],
+  "sources": "courses/atlas-nigeria/sources.json",
+  "quizzes": "courses/atlas-nigeria/quizzes.json",
+  "guideId": "discipline-atlas"
+}

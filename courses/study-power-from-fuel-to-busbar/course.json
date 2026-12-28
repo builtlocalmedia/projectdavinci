@@ -1,0 +1,228 @@
+{
+  "id": "course-study-power-from-fuel-to-busbar",
+  "title": "Power from fuel to busbar",
+  "description": "Compare the machinery, input risks and operating constraints of generating plants.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-study-power-from-fuel-to-busbar"
+  ],
+  "cover": null,
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 45,
+  "wordCount": 8833,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-001",
+      "title": "Coal-fired power station",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-001"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-002",
+      "title": "Gas turbine",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-002"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-003",
+      "title": "Combined cycle power plant",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-003"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-004",
+      "title": "Nuclear power plant",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-004"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-005",
+      "title": "Hydroelectricity",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-005"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-006",
+      "title": "Photovoltaic power station",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-006"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-007",
+      "title": "Wind farm",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-007"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-008",
+      "title": "Geothermal power",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-008"
+      ]
+    },
+    {
+      "id": "chapter-study-power-from-fuel-to-busbar-009",
+      "title": "Pumped-storage hydroelectricity",
+      "lessonIds": [
+        "lesson-study-power-from-fuel-to-busbar-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-001",
+      "title": "Coal-fired power station",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/001.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-002",
+      "title": "Gas turbine",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/002.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-003",
+      "title": "Combined cycle power plant",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/003.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-003-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-004",
+      "title": "Nuclear power plant",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/004.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-005",
+      "title": "Hydroelectricity",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/005.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-006",
+      "title": "Photovoltaic power station",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/006.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-006-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-007",
+      "title": "Wind farm",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/007.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-007-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-008",
+      "title": "Geothermal power",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/008.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-008-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-power-from-fuel-to-busbar-009",
+      "title": "Pumped-storage hydroelectricity",
+      "markdown": "courses/study-power-from-fuel-to-busbar/lessons/009.md",
+      "sourceIds": [
+        "source-study-power-from-fuel-to-busbar-009-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-power-from-fuel-to-busbar",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-circuit-theory-for-the-trading-desk",
+    "course-study-dispatch-and-the-cost-of-a-megawatt"
+  ],
+  "assets": [],
+  "sources": "courses/study-power-from-fuel-to-busbar/sources.json",
+  "quizzes": "courses/study-power-from-fuel-to-busbar/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

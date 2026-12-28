@@ -1,0 +1,221 @@
+{
+  "id": "course-power-desk-six-hours",
+  "title": "Six hours on a power desk",
+  "description": "Reconcile a $31,958 bill, isolate two kinds of exposure and reproduce each interval in Python. A fictional case in eight parts.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-power-desk-six-hours"
+  ],
+  "cover": "shared-assets/desk-load.png",
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 36,
+  "wordCount": 7048,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-power-desk-six-hours-001",
+      "title": "Read the position before the price",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-001"
+      ]
+    },
+    {
+      "id": "chapter-power-desk-six-hours-002",
+      "title": "Reconcile day-ahead and real-time cash",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-002"
+      ]
+    },
+    {
+      "id": "chapter-power-desk-six-hours-003",
+      "title": "A fair comparison for the forecaster",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-003"
+      ]
+    },
+    {
+      "id": "chapter-power-desk-six-hours-004",
+      "title": "An error measured in megawatts and dollars",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-004"
+      ]
+    },
+    {
+      "id": "chapter-power-desk-six-hours-005",
+      "title": "When the hub and the customer disagree",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-005"
+      ]
+    },
+    {
+      "id": "chapter-power-desk-six-hours-006",
+      "title": "What a transmission right actually pays",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-006"
+      ]
+    },
+    {
+      "id": "chapter-power-desk-six-hours-007",
+      "title": "Reproduce the ledger in Python",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-007"
+      ]
+    },
+    {
+      "id": "chapter-power-desk-six-hours-008",
+      "title": "The evening market note",
+      "lessonIds": [
+        "lesson-power-desk-six-hours-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-power-desk-six-hours-001",
+      "title": "Read the position before the price",
+      "markdown": "courses/power-desk-six-hours/lessons/001.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-001-1",
+        "source-power-desk-six-hours-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-desk-six-hours-002",
+      "title": "Reconcile day-ahead and real-time cash",
+      "markdown": "courses/power-desk-six-hours/lessons/002.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-002-1",
+        "source-power-desk-six-hours-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-desk-six-hours-003",
+      "title": "A fair comparison for the forecaster",
+      "markdown": "courses/power-desk-six-hours/lessons/003.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-003-1",
+        "source-power-desk-six-hours-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-desk-six-hours-004",
+      "title": "An error measured in megawatts and dollars",
+      "markdown": "courses/power-desk-six-hours/lessons/004.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-004-1",
+        "source-power-desk-six-hours-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-desk-six-hours-005",
+      "title": "When the hub and the customer disagree",
+      "markdown": "courses/power-desk-six-hours/lessons/005.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-005-1",
+        "source-power-desk-six-hours-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-desk-six-hours-006",
+      "title": "What a transmission right actually pays",
+      "markdown": "courses/power-desk-six-hours/lessons/006.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-006-1",
+        "source-power-desk-six-hours-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-desk-six-hours-007",
+      "title": "Reproduce the ledger in Python",
+      "markdown": "courses/power-desk-six-hours/lessons/007.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-007-1",
+        "source-power-desk-six-hours-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-power-desk-six-hours-008",
+      "title": "The evening market note",
+      "markdown": "courses/power-desk-six-hours/lessons/008.md",
+      "sourceIds": [
+        "source-power-desk-six-hours-008-1",
+        "source-power-desk-six-hours-008-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-power-desk-six-hours",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-wholesale-power-and-settlement",
+    "course-study-hedging-on-the-power-desk",
+    "course-study-power-forecasting-and-market-analytics"
+  ],
+  "assets": [
+    "shared-assets/desk-load.png",
+    "shared-assets/desk-cash.png",
+    "shared-assets/desk-timing.png",
+    "shared-assets/desk-location.png"
+  ],
+  "sources": "courses/power-desk-six-hours/sources.json",
+  "quizzes": "courses/power-desk-six-hours/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

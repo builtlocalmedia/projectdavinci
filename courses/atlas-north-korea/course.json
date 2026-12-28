@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-north-korea",
+  "title": "North Korea · Country profile",
+  "description": "How much can outsiders infer from a trading partner’s records? When domestic data are limited, researchers compare exports reported by neighboring countries with estimates of local production and consumption.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-north-korea"
+  ],
+  "cover": "shared-assets/atlas-33.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5788,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-north-korea-001",
+      "title": "How much can outsiders infer from a trading partner’s records?",
+      "lessonIds": [
+        "lesson-atlas-north-korea-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-north-korea-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-north-korea-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-north-korea-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-north-korea-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-north-korea-004",
+      "title": "How North Korea earns income",
+      "lessonIds": [
+        "lesson-atlas-north-korea-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-north-korea-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-north-korea-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-north-korea-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-north-korea-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-north-korea-001",
+      "title": "How much can outsiders infer from a trading partner’s records?",
+      "markdown": "courses/atlas-north-korea/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-north-korea-001-1",
+        "source-atlas-north-korea-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-north-korea",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-north-korea-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-north-korea/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-north-korea-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-north-korea",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-north-korea-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-north-korea/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-north-korea-003-1",
+        "source-atlas-north-korea-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-north-korea",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-north-korea-004",
+      "title": "How North Korea earns income",
+      "markdown": "courses/atlas-north-korea/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-north-korea-004-1",
+        "source-atlas-north-korea-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-north-korea",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-north-korea-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-north-korea/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-north-korea-005-1",
+        "source-atlas-north-korea-005-2",
+        "source-atlas-north-korea-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-north-korea",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-north-korea-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-north-korea/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-north-korea-006-1",
+        "source-atlas-north-korea-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-north-korea",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-north-korea"
+  ],
+  "assets": [
+    "shared-assets/atlas-33.png"
+  ],
+  "sources": "courses/atlas-north-korea/sources.json",
+  "quizzes": "courses/atlas-north-korea/quizzes.json",
+  "guideId": "discipline-atlas"
+}

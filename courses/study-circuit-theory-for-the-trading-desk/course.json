@@ -1,0 +1,232 @@
+{
+  "id": "course-study-circuit-theory-for-the-trading-desk",
+  "title": "Circuit theory for the trading desk",
+  "description": "Use circuit quantities to separate energy delivered from equipment loading.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-power-grids"
+  ],
+  "subjectIds": [
+    "subject-study-circuit-theory-for-the-trading-desk"
+  ],
+  "cover": null,
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 44,
+  "wordCount": 8615,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Separate power from energy",
+    "method": "Draw the path from generation through conversion and transmission to load. Check capacity in MW at every interface and available energy in MWh over the interval.",
+    "example": "A 50 MW line cannot fully serve an 80 MW load. A local battery must supply at least 30 MW and deliver 60 MWh to bridge two hours."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-001",
+      "title": "Electric potential",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-001"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-002",
+      "title": "Electric current",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-002"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-003",
+      "title": "Ohm's law",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-003"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-004",
+      "title": "Kirchhoff's circuit laws",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-004"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-005",
+      "title": "Electrical impedance",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-005"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-006",
+      "title": "Inductance",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-006"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-007",
+      "title": "Capacitance",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-007"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-008",
+      "title": "Power factor",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-008"
+      ]
+    },
+    {
+      "id": "chapter-study-circuit-theory-for-the-trading-desk-009",
+      "title": "AC power",
+      "lessonIds": [
+        "lesson-study-circuit-theory-for-the-trading-desk-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-001",
+      "title": "Electric potential",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/001.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-001-1",
+        "source-study-circuit-theory-for-the-trading-desk-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-002",
+      "title": "Electric current",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/002.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-003",
+      "title": "Ohm's law",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/003.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-003-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-004",
+      "title": "Kirchhoff's circuit laws",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/004.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-004-1",
+        "source-study-circuit-theory-for-the-trading-desk-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-005",
+      "title": "Electrical impedance",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/005.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-006",
+      "title": "Inductance",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/006.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-006-1",
+        "source-study-circuit-theory-for-the-trading-desk-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-007",
+      "title": "Capacitance",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/007.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-007-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-008",
+      "title": "Power factor",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/008.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-008-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-circuit-theory-for-the-trading-desk-009",
+      "title": "AC power",
+      "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/009.md",
+      "sourceIds": [
+        "source-study-circuit-theory-for-the-trading-desk-009-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
+      "related": [],
+      "sourceCategory": "Power grids",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-power-from-fuel-to-busbar"
+  ],
+  "assets": [
+    "shared-assets/desk-24-7.png"
+  ],
+  "sources": "courses/study-circuit-theory-for-the-trading-desk/sources.json",
+  "quizzes": "courses/study-circuit-theory-for-the-trading-desk/quizzes.json",
+  "guideId": "discipline-power-grids"
+}

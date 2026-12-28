@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-bangladesh",
+  "title": "Bangladesh · Country profile",
+  "description": "Why do delivery dates matter to the economy of a river delta? Garment factories sell against seasonal retail calendars.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-bangladesh"
+  ],
+  "cover": "shared-assets/atlas-42.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5722,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-bangladesh-001",
+      "title": "Why do delivery dates matter to the economy of a river delta?",
+      "lessonIds": [
+        "lesson-atlas-bangladesh-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-bangladesh-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-bangladesh-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-bangladesh-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-bangladesh-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-bangladesh-004",
+      "title": "How Bangladesh earns income",
+      "lessonIds": [
+        "lesson-atlas-bangladesh-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-bangladesh-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-bangladesh-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-bangladesh-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-bangladesh-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-bangladesh-001",
+      "title": "Why do delivery dates matter to the economy of a river delta?",
+      "markdown": "courses/atlas-bangladesh/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-bangladesh-001-1",
+        "source-atlas-bangladesh-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-bangladesh",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-bangladesh-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-bangladesh/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-bangladesh-002-1",
+        "source-atlas-bangladesh-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-bangladesh",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-bangladesh-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-bangladesh/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-bangladesh-003-1",
+        "source-atlas-bangladesh-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-bangladesh",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-bangladesh-004",
+      "title": "How Bangladesh earns income",
+      "markdown": "courses/atlas-bangladesh/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-bangladesh-004-1",
+        "source-atlas-bangladesh-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-bangladesh",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-bangladesh-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-bangladesh/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-bangladesh-005-1",
+        "source-atlas-bangladesh-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-bangladesh",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-bangladesh-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-bangladesh/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-bangladesh-006-1",
+        "source-atlas-bangladesh-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-bangladesh",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-42.png"
+  ],
+  "sources": "courses/atlas-bangladesh/sources.json",
+  "quizzes": "courses/atlas-bangladesh/quizzes.json",
+  "guideId": "discipline-atlas"
+}

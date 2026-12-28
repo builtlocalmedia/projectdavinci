@@ -1,0 +1,180 @@
+{
+  "id": "course-cyber-threat-intelligence-and-defensive-decisions",
+  "title": "Threat intelligence and defensive decisions",
+  "description": "A dated intelligence briefing followed by attribution, insurance, oversight and international policy.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-cyber"
+  ],
+  "subjectIds": [
+    "subject-cyber-threat-intelligence-and-defensive-decisions"
+  ],
+  "cover": null,
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 31,
+  "wordCount": 6055,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read an attribution carefully",
+    "method": "Separate observed impact, assessed responsibility and possible intent. Translate uncertainty into defensive priorities for the affected business.",
+    "example": "A public indictment records allegations. Technical reporting, admissions and court findings carry different evidentiary weight."
+  },
+  "chapters": [
+    {
+      "id": "chapter-cyber-threat-intelligence-and-defensive-decisions-001",
+      "title": "Threat briefing • December 2026",
+      "lessonIds": [
+        "lesson-cyber-threat-intelligence-and-defensive-decisions-001"
+      ]
+    },
+    {
+      "id": "chapter-cyber-threat-intelligence-and-defensive-decisions-002",
+      "title": "Attribution and the confidence of a judgment",
+      "lessonIds": [
+        "lesson-cyber-threat-intelligence-and-defensive-decisions-002"
+      ]
+    },
+    {
+      "id": "chapter-cyber-threat-intelligence-and-defensive-decisions-003",
+      "title": "Who pays for an unknown software flaw?",
+      "lessonIds": [
+        "lesson-cyber-threat-intelligence-and-defensive-decisions-003"
+      ]
+    },
+    {
+      "id": "chapter-cyber-threat-intelligence-and-defensive-decisions-004",
+      "title": "Cloud and supplier concentration",
+      "lessonIds": [
+        "lesson-cyber-threat-intelligence-and-defensive-decisions-004"
+      ]
+    },
+    {
+      "id": "chapter-cyber-threat-intelligence-and-defensive-decisions-005",
+      "title": "Deterrence and international law",
+      "lessonIds": [
+        "lesson-cyber-threat-intelligence-and-defensive-decisions-005"
+      ]
+    },
+    {
+      "id": "chapter-cyber-threat-intelligence-and-defensive-decisions-006",
+      "title": "AI in defensive triage",
+      "lessonIds": [
+        "lesson-cyber-threat-intelligence-and-defensive-decisions-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-cyber-threat-intelligence-and-defensive-decisions-001",
+      "title": "Threat briefing • December 2026",
+      "markdown": "courses/cyber-threat-intelligence-and-defensive-decisions/lessons/001.md",
+      "sourceIds": [
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-1",
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-2",
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-3",
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-4",
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-5",
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-6",
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-7",
+        "source-cyber-threat-intelligence-and-defensive-decisions-001-8"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-threat-intelligence-and-defensive-decisions",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-threat-intelligence-and-defensive-decisions-002",
+      "title": "Attribution and the confidence of a judgment",
+      "markdown": "courses/cyber-threat-intelligence-and-defensive-decisions/lessons/002.md",
+      "sourceIds": [
+        "source-cyber-threat-intelligence-and-defensive-decisions-002-1",
+        "source-cyber-threat-intelligence-and-defensive-decisions-002-2",
+        "source-cyber-threat-intelligence-and-defensive-decisions-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-threat-intelligence-and-defensive-decisions",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-threat-intelligence-and-defensive-decisions-003",
+      "title": "Who pays for an unknown software flaw?",
+      "markdown": "courses/cyber-threat-intelligence-and-defensive-decisions/lessons/003.md",
+      "sourceIds": [
+        "source-cyber-threat-intelligence-and-defensive-decisions-003-1",
+        "source-cyber-threat-intelligence-and-defensive-decisions-003-2",
+        "source-cyber-threat-intelligence-and-defensive-decisions-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-threat-intelligence-and-defensive-decisions",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-threat-intelligence-and-defensive-decisions-004",
+      "title": "Cloud and supplier concentration",
+      "markdown": "courses/cyber-threat-intelligence-and-defensive-decisions/lessons/004.md",
+      "sourceIds": [
+        "source-cyber-threat-intelligence-and-defensive-decisions-004-1",
+        "source-cyber-threat-intelligence-and-defensive-decisions-004-2",
+        "source-cyber-threat-intelligence-and-defensive-decisions-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-threat-intelligence-and-defensive-decisions",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-threat-intelligence-and-defensive-decisions-005",
+      "title": "Deterrence and international law",
+      "markdown": "courses/cyber-threat-intelligence-and-defensive-decisions/lessons/005.md",
+      "sourceIds": [
+        "source-cyber-threat-intelligence-and-defensive-decisions-005-1",
+        "source-cyber-threat-intelligence-and-defensive-decisions-005-2",
+        "source-cyber-threat-intelligence-and-defensive-decisions-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-threat-intelligence-and-defensive-decisions",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-cyber-threat-intelligence-and-defensive-decisions-006",
+      "title": "AI in defensive triage",
+      "markdown": "courses/cyber-threat-intelligence-and-defensive-decisions/lessons/006.md",
+      "sourceIds": [
+        "source-cyber-threat-intelligence-and-defensive-decisions-006-1",
+        "source-cyber-threat-intelligence-and-defensive-decisions-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-cyber-threat-intelligence-and-defensive-decisions",
+      "related": [],
+      "sourceCategory": "Cybersecurity & cyber intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-cyber-cyber-exposure-in-a-consulting-engagement"
+  ],
+  "assets": [],
+  "sources": "courses/cyber-threat-intelligence-and-defensive-decisions/sources.json",
+  "quizzes": "courses/cyber-threat-intelligence-and-defensive-decisions/quizzes.json",
+  "guideId": "discipline-cyber"
+}

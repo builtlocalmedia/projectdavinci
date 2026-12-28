@@ -1,0 +1,173 @@
+{
+  "id": "course-atlas-saudi-arabia",
+  "title": "Saudi Arabia · Country profile",
+  "description": "What does it cost a state to produce a barrel, and to balance its budget? The expense of pumping an additional barrel and the export price needed to finance a year of public expenditure answer different questions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-saudi-arabia"
+  ],
+  "cover": "shared-assets/atlas-25.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5664,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-saudi-arabia-001",
+      "title": "What does it cost a state to produce a barrel, and to balance its budget?",
+      "lessonIds": [
+        "lesson-atlas-saudi-arabia-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-saudi-arabia-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-saudi-arabia-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-saudi-arabia-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-saudi-arabia-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-saudi-arabia-004",
+      "title": "How Saudi Arabia earns income",
+      "lessonIds": [
+        "lesson-atlas-saudi-arabia-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-saudi-arabia-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-saudi-arabia-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-saudi-arabia-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-saudi-arabia-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-saudi-arabia-001",
+      "title": "What does it cost a state to produce a barrel, and to balance its budget?",
+      "markdown": "courses/atlas-saudi-arabia/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-saudi-arabia-001-1",
+        "source-atlas-saudi-arabia-001-2",
+        "source-atlas-saudi-arabia-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-saudi-arabia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-saudi-arabia-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-saudi-arabia/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-saudi-arabia-002-1",
+        "source-atlas-saudi-arabia-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-saudi-arabia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-saudi-arabia-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-saudi-arabia/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-saudi-arabia-003-1",
+        "source-atlas-saudi-arabia-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-saudi-arabia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-saudi-arabia-004",
+      "title": "How Saudi Arabia earns income",
+      "markdown": "courses/atlas-saudi-arabia/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-saudi-arabia-004-1",
+        "source-atlas-saudi-arabia-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-saudi-arabia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-saudi-arabia-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-saudi-arabia/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-saudi-arabia-005-1",
+        "source-atlas-saudi-arabia-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-saudi-arabia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-saudi-arabia-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-saudi-arabia/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-saudi-arabia-006-1",
+        "source-atlas-saudi-arabia-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-saudi-arabia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-25.png"
+  ],
+  "sources": "courses/atlas-saudi-arabia/sources.json",
+  "quizzes": "courses/atlas-saudi-arabia/quizzes.json",
+  "guideId": "discipline-atlas"
+}

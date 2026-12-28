@@ -152,6 +152,69 @@
         "method": "Name the mechanism, identify its assumptions and compare a competing explanation. A useful model should tell you what evidence would change your interpretation.",
         "example": "High market share could reflect network effects, low production costs or regulation. Look for changes after interoperability, cost shocks or deregulation."
       }
+    },
+    {
+      "id": "discipline-atlas",
+      "title": "World geography & country intelligence",
+      "guide": {
+        "title": "Read a country in layers",
+        "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+        "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+      }
+    },
+    {
+      "id": "discipline-frontier",
+      "title": "Frontier engineering",
+      "guide": {
+        "title": "Test a proposal at scale",
+        "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+        "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+      }
+    },
+    {
+      "id": "discipline-commodities",
+      "title": "Commodity markets & trading",
+      "guide": {
+        "title": "Reconcile paper and physical exposure",
+        "method": "Specify grade, delivery point, unit and month. Reconcile the physical invoice, financial settlement and remaining basis exposure.",
+        "example": "A hedge can offset a falling benchmark while a local rail disruption still lowers the cash bid."
+      }
+    },
+    {
+      "id": "discipline-economic-geography",
+      "title": "Economic geography",
+      "guide": {
+        "title": "Explain the location",
+        "method": "Compare travel time, labor markets, infrastructure and access to buyers. Look for the historical investment that made one location cheaper.",
+        "example": "A short ferry crossing may offer less market access than a longer road open around the clock."
+      }
+    },
+    {
+      "id": "discipline-industry",
+      "title": "Strategic resources & industrial civilization",
+      "guide": {
+        "title": "Trace the production chain",
+        "method": "Sketch inputs, conversion, quality testing and delivery. Identify which input takes longest to replace.",
+        "example": "A machine tool costing little relative to the factory can set the pace for the entire production line."
+      }
+    },
+    {
+      "id": "discipline-consulting",
+      "title": "Intelligence for consulting",
+      "guide": {
+        "title": "Write a defensible judgment",
+        "method": "Name the client decision. Compare competing explanations, expose assumptions and identify evidence that would change the recommendation.",
+        "example": "A supplier reporting a delay could face a temporary queue or a persistent capacity limit. Each calls for a different response."
+      }
+    },
+    {
+      "id": "discipline-cyber",
+      "title": "Cybersecurity & cyber intelligence",
+      "guide": {
+        "title": "Read an attribution carefully",
+        "method": "Separate observed impact, assessed responsibility and possible intent. Translate uncertainty into defensive priorities for the affected business.",
+        "example": "A public indictment records allegations. Technical reporting, admissions and court findings carry different evidentiary weight."
+      }
     }
   ],
   "subjects": [
@@ -1819,6 +1882,531 @@
       "id": "subject-path-dependence",
       "disciplineId": "discipline-mental-models",
       "title": "Path dependence"
+    },
+    {
+      "id": "subject-atlas-united-states",
+      "disciplineId": "discipline-atlas",
+      "title": "United States · Country profile"
+    },
+    {
+      "id": "subject-atlas-canada",
+      "disciplineId": "discipline-atlas",
+      "title": "Canada · Country profile"
+    },
+    {
+      "id": "subject-atlas-mexico",
+      "disciplineId": "discipline-atlas",
+      "title": "Mexico · Country profile"
+    },
+    {
+      "id": "subject-atlas-cuba",
+      "disciplineId": "discipline-atlas",
+      "title": "Cuba · Country profile"
+    },
+    {
+      "id": "subject-atlas-haiti",
+      "disciplineId": "discipline-atlas",
+      "title": "Haiti · Country profile"
+    },
+    {
+      "id": "subject-atlas-dominican-republic",
+      "disciplineId": "discipline-atlas",
+      "title": "Dominican Republic · Country profile"
+    },
+    {
+      "id": "subject-atlas-jamaica",
+      "disciplineId": "discipline-atlas",
+      "title": "Jamaica · Country profile"
+    },
+    {
+      "id": "subject-atlas-brazil",
+      "disciplineId": "discipline-atlas",
+      "title": "Brazil · Country profile"
+    },
+    {
+      "id": "subject-atlas-argentina",
+      "disciplineId": "discipline-atlas",
+      "title": "Argentina · Country profile"
+    },
+    {
+      "id": "subject-atlas-venezuela",
+      "disciplineId": "discipline-atlas",
+      "title": "Venezuela · Country profile"
+    },
+    {
+      "id": "subject-atlas-chile",
+      "disciplineId": "discipline-atlas",
+      "title": "Chile · Country profile"
+    },
+    {
+      "id": "subject-atlas-colombia",
+      "disciplineId": "discipline-atlas",
+      "title": "Colombia · Country profile"
+    },
+    {
+      "id": "subject-atlas-guyana",
+      "disciplineId": "discipline-atlas",
+      "title": "Guyana · Country profile"
+    },
+    {
+      "id": "subject-atlas-germany",
+      "disciplineId": "discipline-atlas",
+      "title": "Germany · Country profile"
+    },
+    {
+      "id": "subject-atlas-france",
+      "disciplineId": "discipline-atlas",
+      "title": "France · Country profile"
+    },
+    {
+      "id": "subject-atlas-united-kingdom",
+      "disciplineId": "discipline-atlas",
+      "title": "United Kingdom · Country profile"
+    },
+    {
+      "id": "subject-atlas-poland",
+      "disciplineId": "discipline-atlas",
+      "title": "Poland · Country profile"
+    },
+    {
+      "id": "subject-atlas-norway",
+      "disciplineId": "discipline-atlas",
+      "title": "Norway · Country profile"
+    },
+    {
+      "id": "subject-atlas-switzerland",
+      "disciplineId": "discipline-atlas",
+      "title": "Switzerland · Country profile"
+    },
+    {
+      "id": "subject-atlas-ukraine",
+      "disciplineId": "discipline-atlas",
+      "title": "Ukraine · Country profile"
+    },
+    {
+      "id": "subject-atlas-russia",
+      "disciplineId": "discipline-atlas",
+      "title": "Russia · Country profile"
+    },
+    {
+      "id": "subject-atlas-turkey",
+      "disciplineId": "discipline-atlas",
+      "title": "Turkey · Country profile"
+    },
+    {
+      "id": "subject-atlas-kazakhstan",
+      "disciplineId": "discipline-atlas",
+      "title": "Kazakhstan · Country profile"
+    },
+    {
+      "id": "subject-atlas-iran",
+      "disciplineId": "discipline-atlas",
+      "title": "Iran · Country profile"
+    },
+    {
+      "id": "subject-atlas-israel",
+      "disciplineId": "discipline-atlas",
+      "title": "Israel · Country profile"
+    },
+    {
+      "id": "subject-atlas-saudi-arabia",
+      "disciplineId": "discipline-atlas",
+      "title": "Saudi Arabia · Country profile"
+    },
+    {
+      "id": "subject-atlas-united-arab-emirates",
+      "disciplineId": "discipline-atlas",
+      "title": "United Arab Emirates · Country profile"
+    },
+    {
+      "id": "subject-atlas-qatar",
+      "disciplineId": "discipline-atlas",
+      "title": "Qatar · Country profile"
+    },
+    {
+      "id": "subject-atlas-iraq",
+      "disciplineId": "discipline-atlas",
+      "title": "Iraq · Country profile"
+    },
+    {
+      "id": "subject-atlas-egypt",
+      "disciplineId": "discipline-atlas",
+      "title": "Egypt · Country profile"
+    },
+    {
+      "id": "subject-atlas-china",
+      "disciplineId": "discipline-atlas",
+      "title": "China · Country profile"
+    },
+    {
+      "id": "subject-atlas-taiwan",
+      "disciplineId": "discipline-atlas",
+      "title": "Taiwan · Country profile"
+    },
+    {
+      "id": "subject-atlas-japan",
+      "disciplineId": "discipline-atlas",
+      "title": "Japan · Country profile"
+    },
+    {
+      "id": "subject-atlas-north-korea",
+      "disciplineId": "discipline-atlas",
+      "title": "North Korea · Country profile"
+    },
+    {
+      "id": "subject-atlas-south-korea",
+      "disciplineId": "discipline-atlas",
+      "title": "South Korea · Country profile"
+    },
+    {
+      "id": "subject-atlas-singapore",
+      "disciplineId": "discipline-atlas",
+      "title": "Singapore · Country profile"
+    },
+    {
+      "id": "subject-atlas-vietnam",
+      "disciplineId": "discipline-atlas",
+      "title": "Vietnam · Country profile"
+    },
+    {
+      "id": "subject-atlas-indonesia",
+      "disciplineId": "discipline-atlas",
+      "title": "Indonesia · Country profile"
+    },
+    {
+      "id": "subject-atlas-philippines",
+      "disciplineId": "discipline-atlas",
+      "title": "Philippines · Country profile"
+    },
+    {
+      "id": "subject-atlas-malaysia",
+      "disciplineId": "discipline-atlas",
+      "title": "Malaysia · Country profile"
+    },
+    {
+      "id": "subject-atlas-india",
+      "disciplineId": "discipline-atlas",
+      "title": "India · Country profile"
+    },
+    {
+      "id": "subject-atlas-pakistan",
+      "disciplineId": "discipline-atlas",
+      "title": "Pakistan · Country profile"
+    },
+    {
+      "id": "subject-atlas-bangladesh",
+      "disciplineId": "discipline-atlas",
+      "title": "Bangladesh · Country profile"
+    },
+    {
+      "id": "subject-atlas-nigeria",
+      "disciplineId": "discipline-atlas",
+      "title": "Nigeria · Country profile"
+    },
+    {
+      "id": "subject-atlas-ethiopia",
+      "disciplineId": "discipline-atlas",
+      "title": "Ethiopia · Country profile"
+    },
+    {
+      "id": "subject-atlas-south-africa",
+      "disciplineId": "discipline-atlas",
+      "title": "South Africa · Country profile"
+    },
+    {
+      "id": "subject-atlas-kenya",
+      "disciplineId": "discipline-atlas",
+      "title": "Kenya · Country profile"
+    },
+    {
+      "id": "subject-atlas-democratic-republic-of-the-congo",
+      "disciplineId": "discipline-atlas",
+      "title": "Democratic Republic of the Congo · Country profile"
+    },
+    {
+      "id": "subject-atlas-morocco",
+      "disciplineId": "discipline-atlas",
+      "title": "Morocco · Country profile"
+    },
+    {
+      "id": "subject-atlas-australia",
+      "disciplineId": "discipline-atlas",
+      "title": "Australia · Country profile"
+    },
+    {
+      "id": "subject-atlas-new-zealand",
+      "disciplineId": "discipline-atlas",
+      "title": "New Zealand · Country profile"
+    },
+    {
+      "id": "subject-atlas-panama",
+      "disciplineId": "discipline-atlas",
+      "title": "Panama · Country profile"
+    },
+    {
+      "id": "subject-atlas-netherlands",
+      "disciplineId": "discipline-atlas",
+      "title": "Netherlands · Country profile"
+    },
+    {
+      "id": "subject-atlas-spain",
+      "disciplineId": "discipline-atlas",
+      "title": "Spain · Country profile"
+    },
+    {
+      "id": "subject-atlas-italy",
+      "disciplineId": "discipline-atlas",
+      "title": "Italy · Country profile"
+    },
+    {
+      "id": "subject-atlas-sweden",
+      "disciplineId": "discipline-atlas",
+      "title": "Sweden · Country profile"
+    },
+    {
+      "id": "subject-atlas-finland",
+      "disciplineId": "discipline-atlas",
+      "title": "Finland · Country profile"
+    },
+    {
+      "id": "subject-atlas-greece",
+      "disciplineId": "discipline-atlas",
+      "title": "Greece · Country profile"
+    },
+    {
+      "id": "subject-atlas-thailand",
+      "disciplineId": "discipline-atlas",
+      "title": "Thailand · Country profile"
+    },
+    {
+      "id": "subject-atlas-oman",
+      "disciplineId": "discipline-atlas",
+      "title": "Oman · Country profile"
+    },
+    {
+      "id": "subject-study-vacuum-tube-transportation",
+      "disciplineId": "discipline-frontier",
+      "title": "Vacuum tube transportation"
+    },
+    {
+      "id": "subject-study-hyperloop",
+      "disciplineId": "discipline-frontier",
+      "title": "Hyperloop"
+    },
+    {
+      "id": "subject-study-transatlantic-tunnels",
+      "disciplineId": "discipline-frontier",
+      "title": "Transatlantic tunnels"
+    },
+    {
+      "id": "subject-study-autonomous-shipping",
+      "disciplineId": "discipline-frontier",
+      "title": "Autonomous shipping"
+    },
+    {
+      "id": "subject-study-motion-and-the-forces-in-a-fluid",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Motion and the forces in a fluid"
+    },
+    {
+      "id": "subject-study-heat-fields-and-matter",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "Heat, fields and matter"
+    },
+    {
+      "id": "subject-study-from-atoms-to-structures",
+      "disciplineId": "discipline-physics-engineering",
+      "title": "From atoms to structures"
+    },
+    {
+      "id": "subject-study-the-physical-commodity-desk",
+      "disciplineId": "discipline-commodities",
+      "title": "The physical commodity desk"
+    },
+    {
+      "id": "subject-study-crude-gas-and-the-price-of-distance",
+      "disciplineId": "discipline-commodities",
+      "title": "Crude, gas and the price of distance"
+    },
+    {
+      "id": "subject-study-trading-metals-and-minerals",
+      "disciplineId": "discipline-commodities",
+      "title": "Trading metals and minerals"
+    },
+    {
+      "id": "subject-study-grain-storage-and-the-merchant-house",
+      "disciplineId": "discipline-commodities",
+      "title": "Grain, storage and the merchant house"
+    },
+    {
+      "id": "subject-study-borrowing-against-a-home",
+      "disciplineId": "discipline-global-finance",
+      "title": "Borrowing against a home"
+    },
+    {
+      "id": "subject-study-real-estate-credit-and-leverage",
+      "disciplineId": "discipline-global-finance",
+      "title": "Real estate credit and leverage"
+    },
+    {
+      "id": "subject-study-personal-capital-allocation",
+      "disciplineId": "discipline-global-finance",
+      "title": "Personal capital allocation"
+    },
+    {
+      "id": "subject-study-reading-a-company-from-its-accounts",
+      "disciplineId": "discipline-global-finance",
+      "title": "Reading a company from its accounts"
+    },
+    {
+      "id": "subject-study-earnings-quality-and-the-annual-report",
+      "disciplineId": "discipline-global-finance",
+      "title": "Earnings quality and the annual report"
+    },
+    {
+      "id": "subject-study-how-a-stock-changes-hands",
+      "disciplineId": "discipline-global-finance",
+      "title": "How a stock changes hands"
+    },
+    {
+      "id": "subject-study-who-owns-the-market",
+      "disciplineId": "discipline-global-finance",
+      "title": "Who owns the market"
+    },
+    {
+      "id": "subject-study-derivatives-and-portfolio-risk",
+      "disciplineId": "discipline-global-finance",
+      "title": "Derivatives and portfolio risk"
+    },
+    {
+      "id": "subject-study-what-a-business-is-worth",
+      "disciplineId": "discipline-global-finance",
+      "title": "What a business is worth"
+    },
+    {
+      "id": "subject-study-valuation-across-industries",
+      "disciplineId": "discipline-global-finance",
+      "title": "Valuation across industries"
+    },
+    {
+      "id": "subject-study-rates-and-the-global-cycle",
+      "disciplineId": "discipline-global-finance",
+      "title": "Rates and the global cycle"
+    },
+    {
+      "id": "subject-study-event-driven-investing",
+      "disciplineId": "discipline-global-finance",
+      "title": "Event-driven investing"
+    },
+    {
+      "id": "subject-study-from-world-events-to-earnings",
+      "disciplineId": "discipline-global-finance",
+      "title": "From world events to earnings"
+    },
+    {
+      "id": "subject-study-circuit-theory-for-the-trading-desk",
+      "disciplineId": "discipline-power-grids",
+      "title": "Circuit theory for the trading desk"
+    },
+    {
+      "id": "subject-study-power-from-fuel-to-busbar",
+      "disciplineId": "discipline-power-grids",
+      "title": "Power from fuel to busbar"
+    },
+    {
+      "id": "subject-study-dispatch-and-the-cost-of-a-megawatt",
+      "disciplineId": "discipline-power-grids",
+      "title": "Dispatch and the cost of a megawatt"
+    },
+    {
+      "id": "subject-study-operating-a-synchronized-system",
+      "disciplineId": "discipline-power-grids",
+      "title": "Operating a synchronized system"
+    },
+    {
+      "id": "subject-study-who-runs-the-us-grid",
+      "disciplineId": "discipline-power-grids",
+      "title": "Who runs the US grid"
+    },
+    {
+      "id": "subject-study-wholesale-power-and-settlement",
+      "disciplineId": "discipline-power-grids",
+      "title": "Wholesale power and settlement"
+    },
+    {
+      "id": "subject-study-hedging-on-the-power-desk",
+      "disciplineId": "discipline-power-grids",
+      "title": "Hedging on the power desk"
+    },
+    {
+      "id": "subject-study-power-forecasting-and-market-analytics",
+      "disciplineId": "discipline-power-grids",
+      "title": "Power forecasting and market analytics"
+    },
+    {
+      "id": "subject-study-how-a-city-earns-its-location",
+      "disciplineId": "discipline-economic-geography",
+      "title": "How a city earns its location"
+    },
+    {
+      "id": "subject-study-location-decisions-and-regional-wealth",
+      "disciplineId": "discipline-economic-geography",
+      "title": "Location decisions and regional wealth"
+    },
+    {
+      "id": "subject-study-the-industrial-foundations-of-civilization",
+      "disciplineId": "discipline-industry",
+      "title": "The industrial foundations of civilization"
+    },
+    {
+      "id": "subject-study-who-makes-the-machines",
+      "disciplineId": "discipline-industry",
+      "title": "Who makes the machines"
+    },
+    {
+      "id": "subject-study-intelligence-analysis-for-consultants",
+      "disciplineId": "discipline-consulting",
+      "title": "Intelligence analysis for consultants"
+    },
+    {
+      "id": "subject-study-advising-a-client-under-uncertainty",
+      "disciplineId": "discipline-consulting",
+      "title": "Advising a client under uncertainty"
+    },
+    {
+      "id": "subject-cyber-russia-and-the-business-of-espionage",
+      "disciplineId": "discipline-cyber",
+      "title": "Russia and the business of espionage"
+    },
+    {
+      "id": "subject-cyber-china-telecommunications-and-critical-services",
+      "disciplineId": "discipline-cyber",
+      "title": "China, telecommunications and critical services"
+    },
+    {
+      "id": "subject-cyber-north-korea-iran-and-western-intelligence",
+      "disciplineId": "discipline-cyber",
+      "title": "North Korea, Iran and Western intelligence"
+    },
+    {
+      "id": "subject-cyber-incidents-that-changed-risk-management",
+      "disciplineId": "discipline-cyber",
+      "title": "Incidents that changed risk management"
+    },
+    {
+      "id": "subject-cyber-threat-intelligence-and-defensive-decisions",
+      "disciplineId": "discipline-cyber",
+      "title": "Threat intelligence and defensive decisions"
+    },
+    {
+      "id": "subject-cyber-cyber-exposure-in-a-consulting-engagement",
+      "disciplineId": "discipline-cyber",
+      "title": "Cyber exposure in a consulting engagement"
+    },
+    {
+      "id": "subject-power-desk-six-hours",
+      "disciplineId": "discipline-power-grids",
+      "title": "Six hours on a power desk"
     }
   ]
 }

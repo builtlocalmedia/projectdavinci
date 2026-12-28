@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-colombia",
+  "title": "Colombia · Country profile",
+  "description": "Why is a country with two oceans expensive to cross? Mountain ranges divide the main population centers and separate inland producers from ports.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-colombia"
+  ],
+  "cover": "shared-assets/atlas-11.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5662,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-colombia-001",
+      "title": "Why is a country with two oceans expensive to cross?",
+      "lessonIds": [
+        "lesson-atlas-colombia-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-colombia-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-colombia-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-colombia-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-colombia-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-colombia-004",
+      "title": "How Colombia earns income",
+      "lessonIds": [
+        "lesson-atlas-colombia-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-colombia-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-colombia-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-colombia-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-colombia-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-colombia-001",
+      "title": "Why is a country with two oceans expensive to cross?",
+      "markdown": "courses/atlas-colombia/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-colombia-001-1",
+        "source-atlas-colombia-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-colombia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-colombia-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-colombia/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-colombia-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-colombia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-colombia-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-colombia/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-colombia-003-1",
+        "source-atlas-colombia-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-colombia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-colombia-004",
+      "title": "How Colombia earns income",
+      "markdown": "courses/atlas-colombia/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-colombia-004-1",
+        "source-atlas-colombia-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-colombia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-colombia-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-colombia/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-colombia-005-1",
+        "source-atlas-colombia-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-colombia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-colombia-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-colombia/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-colombia-006-1",
+        "source-atlas-colombia-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-colombia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-11.png"
+  ],
+  "sources": "courses/atlas-colombia/sources.json",
+  "quizzes": "courses/atlas-colombia/quizzes.json",
+  "guideId": "discipline-atlas"
+}

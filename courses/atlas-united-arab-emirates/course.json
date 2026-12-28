@@ -1,0 +1,172 @@
+{
+  "id": "course-atlas-united-arab-emirates",
+  "title": "United Arab Emirates · Country profile",
+  "description": "Why can neighboring emirates build different economic models? Compare Abu Dhabi’s hydrocarbon base with Dubai’s concentration in aviation, ports, tourism and services.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-united-arab-emirates"
+  ],
+  "cover": "shared-assets/atlas-26.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5702,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-united-arab-emirates-001",
+      "title": "Why can neighboring emirates build different economic models?",
+      "lessonIds": [
+        "lesson-atlas-united-arab-emirates-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-arab-emirates-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-united-arab-emirates-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-arab-emirates-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-united-arab-emirates-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-arab-emirates-004",
+      "title": "How United Arab Emirates earns income",
+      "lessonIds": [
+        "lesson-atlas-united-arab-emirates-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-arab-emirates-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-united-arab-emirates-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-united-arab-emirates-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-united-arab-emirates-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-united-arab-emirates-001",
+      "title": "Why can neighboring emirates build different economic models?",
+      "markdown": "courses/atlas-united-arab-emirates/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-united-arab-emirates-001-1",
+        "source-atlas-united-arab-emirates-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-arab-emirates",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-arab-emirates-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-united-arab-emirates/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-united-arab-emirates-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-arab-emirates",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-arab-emirates-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-united-arab-emirates/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-united-arab-emirates-003-1",
+        "source-atlas-united-arab-emirates-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-arab-emirates",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-arab-emirates-004",
+      "title": "How United Arab Emirates earns income",
+      "markdown": "courses/atlas-united-arab-emirates/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-united-arab-emirates-004-1",
+        "source-atlas-united-arab-emirates-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-arab-emirates",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-arab-emirates-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-united-arab-emirates/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-united-arab-emirates-005-1",
+        "source-atlas-united-arab-emirates-005-2",
+        "source-atlas-united-arab-emirates-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-arab-emirates",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-united-arab-emirates-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-united-arab-emirates/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-united-arab-emirates-006-1",
+        "source-atlas-united-arab-emirates-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-united-arab-emirates",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-26.png"
+  ],
+  "sources": "courses/atlas-united-arab-emirates/sources.json",
+  "quizzes": "courses/atlas-united-arab-emirates/quizzes.json",
+  "guideId": "discipline-atlas"
+}

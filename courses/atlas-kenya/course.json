@@ -1,0 +1,174 @@
+{
+  "id": "course-atlas-kenya",
+  "title": "Kenya · Country profile",
+  "description": "Who benefits from a port serving several countries? A shipment entering Mombasa may be destined for an inland neighbor.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-kenya"
+  ],
+  "cover": "shared-assets/atlas-46.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 30,
+  "wordCount": 5836,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-kenya-001",
+      "title": "Who benefits from a port serving several countries?",
+      "lessonIds": [
+        "lesson-atlas-kenya-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-kenya-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-kenya-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-kenya-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-kenya-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-kenya-004",
+      "title": "How Kenya earns income",
+      "lessonIds": [
+        "lesson-atlas-kenya-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-kenya-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-kenya-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-kenya-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-kenya-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-kenya-001",
+      "title": "Who benefits from a port serving several countries?",
+      "markdown": "courses/atlas-kenya/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-kenya-001-1",
+        "source-atlas-kenya-001-2",
+        "source-atlas-kenya-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-kenya",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-kenya-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-kenya/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-kenya-002-1",
+        "source-atlas-kenya-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-kenya",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-kenya-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-kenya/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-kenya-003-1",
+        "source-atlas-kenya-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-kenya",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-kenya-004",
+      "title": "How Kenya earns income",
+      "markdown": "courses/atlas-kenya/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-kenya-004-1",
+        "source-atlas-kenya-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-kenya",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-kenya-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-kenya/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-kenya-005-1",
+        "source-atlas-kenya-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-kenya",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-kenya-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-kenya/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-kenya-006-1",
+        "source-atlas-kenya-006-2",
+        "source-atlas-kenya-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-kenya",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-46.png"
+  ],
+  "sources": "courses/atlas-kenya/sources.json",
+  "quizzes": "courses/atlas-kenya/quizzes.json",
+  "guideId": "discipline-atlas"
+}

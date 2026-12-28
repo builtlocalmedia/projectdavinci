@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-india",
+  "title": "India · Country profile",
+  "description": "Why can foreign services earnings matter at the fuel pump? Imported crude requires foreign currency.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-india"
+  ],
+  "cover": "shared-assets/atlas-40.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5800,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-india-001",
+      "title": "Why can foreign services earnings matter at the fuel pump?",
+      "lessonIds": [
+        "lesson-atlas-india-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-india-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-india-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-india-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-india-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-india-004",
+      "title": "How India earns income",
+      "lessonIds": [
+        "lesson-atlas-india-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-india-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-india-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-india-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-india-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-india-001",
+      "title": "Why can foreign services earnings matter at the fuel pump?",
+      "markdown": "courses/atlas-india/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-india-001-1",
+        "source-atlas-india-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-india",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-india-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-india/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-india-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-india",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-india-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-india/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-india-003-1",
+        "source-atlas-india-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-india",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-india-004",
+      "title": "How India earns income",
+      "markdown": "courses/atlas-india/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-india-004-1",
+        "source-atlas-india-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-india",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-india-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-india/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-india-005-1",
+        "source-atlas-india-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-india",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-india-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-india/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-india-006-1",
+        "source-atlas-india-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-india",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-india"
+  ],
+  "assets": [
+    "shared-assets/atlas-40.png"
+  ],
+  "sources": "courses/atlas-india/sources.json",
+  "quizzes": "courses/atlas-india/quizzes.json",
+  "guideId": "discipline-atlas"
+}

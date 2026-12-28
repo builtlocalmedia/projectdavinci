@@ -1,0 +1,217 @@
+{
+  "id": "course-study-intelligence-analysis-for-consultants",
+  "title": "Intelligence analysis for consultants",
+  "description": "Turn conflicting evidence into a client decision with explicit confidence and alternative explanations.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-consulting"
+  ],
+  "subjectIds": [
+    "subject-study-intelligence-analysis-for-consultants"
+  ],
+  "cover": "shared-assets/desk-36-0.png",
+  "chapterCount": 8,
+  "lessonCount": 8,
+  "estimatedMinutes": 39,
+  "wordCount": 7713,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Write a defensible judgment",
+    "method": "Name the client decision. Compare competing explanations, expose assumptions and identify evidence that would change the recommendation.",
+    "example": "A supplier reporting a delay could face a temporary queue or a persistent capacity limit. Each calls for a different response."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-001",
+      "title": "Intelligence analysis",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-001"
+      ]
+    },
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-002",
+      "title": "Analysis of competing hypotheses",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-002"
+      ]
+    },
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-003",
+      "title": "Cognitive bias",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-003"
+      ]
+    },
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-004",
+      "title": "Confirmation bias",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-004"
+      ]
+    },
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-005",
+      "title": "Scenario planning",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-005"
+      ]
+    },
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-006",
+      "title": "Political risk",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-006"
+      ]
+    },
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-007",
+      "title": "Competitive intelligence",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-007"
+      ]
+    },
+    {
+      "id": "chapter-study-intelligence-analysis-for-consultants-008",
+      "title": "Due diligence",
+      "lessonIds": [
+        "lesson-study-intelligence-analysis-for-consultants-008"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-001",
+      "title": "Intelligence analysis",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/001.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-001-1",
+        "source-study-intelligence-analysis-for-consultants-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-002",
+      "title": "Analysis of competing hypotheses",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/002.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-002-1",
+        "source-study-intelligence-analysis-for-consultants-002-2",
+        "source-study-intelligence-analysis-for-consultants-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-003",
+      "title": "Cognitive bias",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/003.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-003-1",
+        "source-study-intelligence-analysis-for-consultants-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-004",
+      "title": "Confirmation bias",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/004.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-004-1",
+        "source-study-intelligence-analysis-for-consultants-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-005",
+      "title": "Scenario planning",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/005.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-005-1",
+        "source-study-intelligence-analysis-for-consultants-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-006",
+      "title": "Political risk",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/006.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-006-1",
+        "source-study-intelligence-analysis-for-consultants-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-007",
+      "title": "Competitive intelligence",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/007.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-007-1",
+        "source-study-intelligence-analysis-for-consultants-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-intelligence-analysis-for-consultants-008",
+      "title": "Due diligence",
+      "markdown": "courses/study-intelligence-analysis-for-consultants/lessons/008.md",
+      "sourceIds": [
+        "source-study-intelligence-analysis-for-consultants-008-1",
+        "source-study-intelligence-analysis-for-consultants-008-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-intelligence-analysis-for-consultants",
+      "related": [],
+      "sourceCategory": "Intelligence for consulting",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-advising-a-client-under-uncertainty"
+  ],
+  "assets": [
+    "shared-assets/desk-36-0.png"
+  ],
+  "sources": "courses/study-intelligence-analysis-for-consultants/sources.json",
+  "quizzes": "courses/study-intelligence-analysis-for-consultants/quizzes.json",
+  "guideId": "discipline-consulting"
+}

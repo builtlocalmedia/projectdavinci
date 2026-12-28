@@ -1,0 +1,173 @@
+{
+  "id": "course-atlas-poland",
+  "title": "Poland · Country profile",
+  "description": "What makes a crossroads valuable and difficult to defend? The plains between Germany and the eastern frontier reduce the cost of moving goods.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-poland"
+  ],
+  "cover": "shared-assets/atlas-16.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5745,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-poland-001",
+      "title": "What makes a crossroads valuable and difficult to defend?",
+      "lessonIds": [
+        "lesson-atlas-poland-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-poland-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-poland-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-poland-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-poland-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-poland-004",
+      "title": "How Poland earns income",
+      "lessonIds": [
+        "lesson-atlas-poland-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-poland-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-poland-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-poland-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-poland-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-poland-001",
+      "title": "What makes a crossroads valuable and difficult to defend?",
+      "markdown": "courses/atlas-poland/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-poland-001-1",
+        "source-atlas-poland-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-poland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-poland-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-poland/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-poland-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-poland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-poland-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-poland/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-poland-003-1",
+        "source-atlas-poland-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-poland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-poland-004",
+      "title": "How Poland earns income",
+      "markdown": "courses/atlas-poland/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-poland-004-1",
+        "source-atlas-poland-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-poland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-poland-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-poland/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-poland-005-1",
+        "source-atlas-poland-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-poland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-poland-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-poland/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-poland-006-1",
+        "source-atlas-poland-006-2",
+        "source-atlas-poland-006-3",
+        "source-atlas-poland-006-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-poland",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-16.png"
+  ],
+  "sources": "courses/atlas-poland/sources.json",
+  "quizzes": "courses/atlas-poland/quizzes.json",
+  "guideId": "discipline-atlas"
+}

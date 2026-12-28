@@ -1,0 +1,229 @@
+{
+  "id": "course-study-who-owns-the-market",
+  "title": "Who owns the market",
+  "description": "Separate portfolio mandates, short positions, capital raising and shareholder distributions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-global-finance"
+  ],
+  "subjectIds": [
+    "subject-study-who-owns-the-market"
+  ],
+  "cover": null,
+  "chapterCount": 9,
+  "lessonCount": 9,
+  "estimatedMinutes": 43,
+  "wordCount": 8521,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow both balance sheets",
+    "method": "Identify a payer, recipient and intermediary. Record the asset each gains and the obligation each assumes. Then change one interest rate or exchange rate.",
+    "example": "A firm earning pesos and owing dollars faces a currency mismatch. A 10% rise in pesos per dollar raises the peso cost of a fixed dollar payment by 10% before hedging."
+  },
+  "chapters": [
+    {
+      "id": "chapter-study-who-owns-the-market-001",
+      "title": "Institutional investor",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-001"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-002",
+      "title": "Hedge fund",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-002"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-003",
+      "title": "Short (finance)",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-003"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-004",
+      "title": "Short squeeze",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-004"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-005",
+      "title": "Initial public offering",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-005"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-006",
+      "title": "Share repurchase",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-006"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-007",
+      "title": "Dividend",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-007"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-008",
+      "title": "Index fund",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-008"
+      ]
+    },
+    {
+      "id": "chapter-study-who-owns-the-market-009",
+      "title": "Exchange-traded fund",
+      "lessonIds": [
+        "lesson-study-who-owns-the-market-009"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-study-who-owns-the-market-001",
+      "title": "Institutional investor",
+      "markdown": "courses/study-who-owns-the-market/lessons/001.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-002",
+      "title": "Hedge fund",
+      "markdown": "courses/study-who-owns-the-market/lessons/002.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-003",
+      "title": "Short (finance)",
+      "markdown": "courses/study-who-owns-the-market/lessons/003.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-003-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-004",
+      "title": "Short squeeze",
+      "markdown": "courses/study-who-owns-the-market/lessons/004.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-004-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-005",
+      "title": "Initial public offering",
+      "markdown": "courses/study-who-owns-the-market/lessons/005.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-005-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-006",
+      "title": "Share repurchase",
+      "markdown": "courses/study-who-owns-the-market/lessons/006.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-006-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-007",
+      "title": "Dividend",
+      "markdown": "courses/study-who-owns-the-market/lessons/007.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-007-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-008",
+      "title": "Index fund",
+      "markdown": "courses/study-who-owns-the-market/lessons/008.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-008-1",
+        "source-study-who-owns-the-market-008-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-study-who-owns-the-market-009",
+      "title": "Exchange-traded fund",
+      "markdown": "courses/study-who-owns-the-market/lessons/009.md",
+      "sourceIds": [
+        "source-study-who-owns-the-market-009-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-study-who-owns-the-market",
+      "related": [],
+      "sourceCategory": "Global finance",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-how-a-stock-changes-hands",
+    "course-study-derivatives-and-portfolio-risk"
+  ],
+  "assets": [],
+  "sources": "courses/study-who-owns-the-market/sources.json",
+  "quizzes": "courses/study-who-owns-the-market/quizzes.json",
+  "guideId": "discipline-global-finance"
+}

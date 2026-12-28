@@ -20,3 +20,7 @@ Use kind to distinguish course, short-course and briefing. Display completeness 
 Render Markdown with a CommonMark-capable reader. Resolve Markdown images relative to the lesson. Use sources.json by lessonId. Chapter six includes a weekly-fleet widget. Bind a day slider to minDays through maxDays, initialize defaultDays and calculate (days + 6) / 7 with positive integer arithmetic. Treat formula as documentation only. Do not evaluate arbitrary code. Empty quiz arrays mean no quiz UI.
 
 Keep bookmarks, notes and completion in a separate local or user-specific store keyed by permanent IDs. Course progress for the original eight chapters is distinct from the 333 short topics. Original routes are optional provenance, never primary keys. Count a connected reading as a separate completion only if the user explicitly marks that course read.
+
+## Catalog 1.3.0
+
+Each Markdown lesson ends with a Resources heading. Preserve its attribution, license and revision links, including when reading offline. Render related-course navigation after the reading. If also rendering sources.json, deduplicate by URL so a reference already visible in Markdown appears once. Resolve PNG images relative to the lesson file using the verified course inventory. Course and discipline counts are variable. The new packages have no original site route. Use the catalog manifest paths and stable IDs. Reading paths remain optional and the Python example is a repository companion outside the iOS download.

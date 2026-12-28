@@ -1,0 +1,171 @@
+{
+  "id": "course-atlas-malaysia",
+  "title": "Malaysia · Country profile",
+  "description": "What does an electronics cluster gain from a nearby sea lane? Frequent shipping services shorten replenishment cycles, while engineering skills and testing facilities make it possible to specialize.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-atlas"
+  ],
+  "subjectIds": [
+    "subject-atlas-malaysia"
+  ],
+  "cover": "shared-assets/atlas-39.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 29,
+  "wordCount": 5712,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read a country in layers",
+    "method": "Locate its settlements and outlets. Follow an export from origin to buyer, then trace the imports it finances. Compare domestic institutions and security commitments with the physical map.",
+    "example": "A second port is useful only when a producer can reach it, afford the freight and meet a delivery date."
+  },
+  "chapters": [
+    {
+      "id": "chapter-atlas-malaysia-001",
+      "title": "What does an electronics cluster gain from a nearby sea lane?",
+      "lessonIds": [
+        "lesson-atlas-malaysia-001"
+      ]
+    },
+    {
+      "id": "chapter-atlas-malaysia-002",
+      "title": "How the modern state took shape",
+      "lessonIds": [
+        "lesson-atlas-malaysia-002"
+      ]
+    },
+    {
+      "id": "chapter-atlas-malaysia-003",
+      "title": "People, institutions and political power",
+      "lessonIds": [
+        "lesson-atlas-malaysia-003"
+      ]
+    },
+    {
+      "id": "chapter-atlas-malaysia-004",
+      "title": "How Malaysia earns income",
+      "lessonIds": [
+        "lesson-atlas-malaysia-004"
+      ]
+    },
+    {
+      "id": "chapter-atlas-malaysia-005",
+      "title": "Energy, resources and transport",
+      "lessonIds": [
+        "lesson-atlas-malaysia-005"
+      ]
+    },
+    {
+      "id": "chapter-atlas-malaysia-006",
+      "title": "Alliances, security and external interests",
+      "lessonIds": [
+        "lesson-atlas-malaysia-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-atlas-malaysia-001",
+      "title": "What does an electronics cluster gain from a nearby sea lane?",
+      "markdown": "courses/atlas-malaysia/lessons/001.md",
+      "sourceIds": [
+        "source-atlas-malaysia-001-1",
+        "source-atlas-malaysia-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-malaysia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-malaysia-002",
+      "title": "How the modern state took shape",
+      "markdown": "courses/atlas-malaysia/lessons/002.md",
+      "sourceIds": [
+        "source-atlas-malaysia-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-malaysia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-malaysia-003",
+      "title": "People, institutions and political power",
+      "markdown": "courses/atlas-malaysia/lessons/003.md",
+      "sourceIds": [
+        "source-atlas-malaysia-003-1",
+        "source-atlas-malaysia-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-malaysia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-malaysia-004",
+      "title": "How Malaysia earns income",
+      "markdown": "courses/atlas-malaysia/lessons/004.md",
+      "sourceIds": [
+        "source-atlas-malaysia-004-1",
+        "source-atlas-malaysia-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-malaysia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-malaysia-005",
+      "title": "Energy, resources and transport",
+      "markdown": "courses/atlas-malaysia/lessons/005.md",
+      "sourceIds": [
+        "source-atlas-malaysia-005-1",
+        "source-atlas-malaysia-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-malaysia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-atlas-malaysia-006",
+      "title": "Alliances, security and external interests",
+      "markdown": "courses/atlas-malaysia/lessons/006.md",
+      "sourceIds": [
+        "source-atlas-malaysia-006-1",
+        "source-atlas-malaysia-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-atlas-malaysia",
+      "related": [],
+      "sourceCategory": "World geography & country intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power"
+  ],
+  "assets": [
+    "shared-assets/atlas-39.png"
+  ],
+  "sources": "courses/atlas-malaysia/sources.json",
+  "quizzes": "courses/atlas-malaysia/quizzes.json",
+  "guideId": "discipline-atlas"
+}
