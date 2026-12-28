@@ -1,4 +1,4 @@
-# Reading and illustration credits for 1.2.0 and 1.3.0
+# Reading and illustration credits for 1.2.0 through 1.4.0
 
 The original course text, new teaching examples and illustrations are distinct from the attributed further reading. Numerical scenarios illustrate relationships under stated assumptions. They are not estimates of current prices, operating limits or forecasts.
 
@@ -25,3 +25,7 @@ New selections are attributed in the Resources footer with article names and per
 The 60 atlas PNGs were rendered using [Natural Earth 1:50m Admin 0 Countries](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson), [public domain](https://www.naturalearthdata.com/about/terms-of-use/). Outlines follow that dataset and have been cropped and simplified. They are regional orientation aids and do not adjudicate sovereign claims. The 29 desk PNGs are original diagrams and plots of teaching examples. No stock photography or remote images are required.
 
 The six-hour power case, CSV and Python example use invented data. The figures do not represent a named market, a particular market participant or predictions. The example does not implement a full tariff.
+
+## Edition 1.4.0
+
+The five courses listed in [the edition guide](EDITION_1_4.md) contain original PDV prose and illustrations. All 24 pdv14 PNG files were drawn for this library and can travel with the readings. The Georgia comparison and CSV use US Census Bureau Vintage 2024 county estimates. The Hawaiʻi lesson uses published statistics from DBEDT Table 1. Resources link to external publications. No third-party images or articles were copied into these packages.

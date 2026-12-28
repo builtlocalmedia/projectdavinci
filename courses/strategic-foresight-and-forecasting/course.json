@@ -1,0 +1,205 @@
+{
+  "id": "course-strategic-foresight-and-forecasting",
+  "title": "Strategic Foresight & Forecasting",
+  "description": "Forecast a port opening, score competing probabilities, read market prices and stress-test a five-year shipping contract.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-foresight"
+  ],
+  "subjectIds": [
+    "subject-strategic-foresight-and-forecasting"
+  ],
+  "cover": "shared-assets/pdv14-F1.png",
+  "chapterCount": 7,
+  "lessonCount": 7,
+  "estimatedMinutes": 32,
+  "wordCount": 6217,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Make a forecast measurable",
+    "method": "Define the event, choose a reference class and record a dated probability. Compare it with a benchmark and decide which outcome justifies acting.",
+    "example": "Emergency freight can be worth reserving even when a closure is unlikely."
+  },
+  "chapters": [
+    {
+      "id": "chapter-strategic-foresight-and-forecasting-001",
+      "title": "The forecast that can actually be wrong",
+      "lessonIds": [
+        "lesson-strategic-foresight-and-forecasting-001"
+      ]
+    },
+    {
+      "id": "chapter-strategic-foresight-and-forecasting-002",
+      "title": "How to estimate a delay before the project starts",
+      "lessonIds": [
+        "lesson-strategic-foresight-and-forecasting-002"
+      ]
+    },
+    {
+      "id": "chapter-strategic-foresight-and-forecasting-003",
+      "title": "The difference between confidence and skill",
+      "lessonIds": [
+        "lesson-strategic-foresight-and-forecasting-003"
+      ]
+    },
+    {
+      "id": "chapter-strategic-foresight-and-forecasting-004",
+      "title": "What the market knows at sixty-eight cents",
+      "lessonIds": [
+        "lesson-strategic-foresight-and-forecasting-004"
+      ]
+    },
+    {
+      "id": "chapter-strategic-foresight-and-forecasting-005",
+      "title": "The recession forecast that knew the future",
+      "lessonIds": [
+        "lesson-strategic-foresight-and-forecasting-005"
+      ]
+    },
+    {
+      "id": "chapter-strategic-foresight-and-forecasting-006",
+      "title": "When to act on a 20% warning",
+      "lessonIds": [
+        "lesson-strategic-foresight-and-forecasting-006"
+      ]
+    },
+    {
+      "id": "chapter-strategic-foresight-and-forecasting-007",
+      "title": "A five-year port decision across four futures",
+      "lessonIds": [
+        "lesson-strategic-foresight-and-forecasting-007"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-strategic-foresight-and-forecasting-001",
+      "title": "The forecast that can actually be wrong",
+      "markdown": "courses/strategic-foresight-and-forecasting/lessons/001.md",
+      "sourceIds": [
+        "source-strategic-foresight-and-forecasting-001-1",
+        "source-strategic-foresight-and-forecasting-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-foresight-and-forecasting",
+      "related": [],
+      "sourceCategory": "Strategic foresight & forecasting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-foresight-and-forecasting-002",
+      "title": "How to estimate a delay before the project starts",
+      "markdown": "courses/strategic-foresight-and-forecasting/lessons/002.md",
+      "sourceIds": [
+        "source-strategic-foresight-and-forecasting-002-1",
+        "source-strategic-foresight-and-forecasting-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-foresight-and-forecasting",
+      "related": [],
+      "sourceCategory": "Strategic foresight & forecasting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-foresight-and-forecasting-003",
+      "title": "The difference between confidence and skill",
+      "markdown": "courses/strategic-foresight-and-forecasting/lessons/003.md",
+      "sourceIds": [
+        "source-strategic-foresight-and-forecasting-003-1",
+        "source-strategic-foresight-and-forecasting-003-2",
+        "source-strategic-foresight-and-forecasting-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-foresight-and-forecasting",
+      "related": [],
+      "sourceCategory": "Strategic foresight & forecasting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-foresight-and-forecasting-004",
+      "title": "What the market knows at sixty-eight cents",
+      "markdown": "courses/strategic-foresight-and-forecasting/lessons/004.md",
+      "sourceIds": [
+        "source-strategic-foresight-and-forecasting-004-1",
+        "source-strategic-foresight-and-forecasting-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-foresight-and-forecasting",
+      "related": [],
+      "sourceCategory": "Strategic foresight & forecasting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-foresight-and-forecasting-005",
+      "title": "The recession forecast that knew the future",
+      "markdown": "courses/strategic-foresight-and-forecasting/lessons/005.md",
+      "sourceIds": [
+        "source-strategic-foresight-and-forecasting-005-1",
+        "source-strategic-foresight-and-forecasting-005-2",
+        "source-strategic-foresight-and-forecasting-005-3",
+        "source-strategic-foresight-and-forecasting-005-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-foresight-and-forecasting",
+      "related": [],
+      "sourceCategory": "Strategic foresight & forecasting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-foresight-and-forecasting-006",
+      "title": "When to act on a 20% warning",
+      "markdown": "courses/strategic-foresight-and-forecasting/lessons/006.md",
+      "sourceIds": [
+        "source-strategic-foresight-and-forecasting-006-1",
+        "source-strategic-foresight-and-forecasting-006-2",
+        "source-strategic-foresight-and-forecasting-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-foresight-and-forecasting",
+      "related": [],
+      "sourceCategory": "Strategic foresight & forecasting",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-strategic-foresight-and-forecasting-007",
+      "title": "A five-year port decision across four futures",
+      "markdown": "courses/strategic-foresight-and-forecasting/lessons/007.md",
+      "sourceIds": [
+        "source-strategic-foresight-and-forecasting-007-1",
+        "source-strategic-foresight-and-forecasting-007-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-strategic-foresight-and-forecasting",
+      "related": [],
+      "sourceCategory": "Strategic foresight & forecasting",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-human-decision-making-and-behavioral-economics",
+    "course-bayesian-reasoning",
+    "course-study-advising-a-client-under-uncertainty",
+    "course-study-power-forecasting-and-market-analytics"
+  ],
+  "assets": [
+    "shared-assets/pdv14-F1.png",
+    "shared-assets/pdv14-F2.png",
+    "shared-assets/pdv14-F3.png",
+    "shared-assets/pdv14-F6.png",
+    "shared-assets/pdv14-F7.png"
+  ],
+  "sources": "courses/strategic-foresight-and-forecasting/sources.json",
+  "quizzes": "courses/strategic-foresight-and-forecasting/quizzes.json",
+  "guideId": "discipline-foresight"
+}

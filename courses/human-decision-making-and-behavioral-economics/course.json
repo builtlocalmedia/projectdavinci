@@ -1,0 +1,181 @@
+{
+  "id": "course-human-decision-making-and-behavioral-economics",
+  "title": "Human Decision-Making & Behavioral Economics",
+  "description": "Investigate framing, anchors, defaults, sunk costs, information cascades and pay incentives through real research and worked decisions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-behavior"
+  ],
+  "subjectIds": [
+    "subject-human-decision-making-and-behavioral-economics"
+  ],
+  "cover": "shared-assets/pdv14-B1.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 27,
+  "wordCount": 5259,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the choice",
+    "method": "Hold the payoffs constant while changing the way a decision is presented. Look for information, incentives and constraints that could explain the observed behavior.",
+    "example": "A sale price below the asking price can still exceed a defensible estimate of value."
+  },
+  "chapters": [
+    {
+      "id": "chapter-human-decision-making-and-behavioral-economics-001",
+      "title": "Why the same outcome feels like a loss",
+      "lessonIds": [
+        "lesson-human-decision-making-and-behavioral-economics-001"
+      ]
+    },
+    {
+      "id": "chapter-human-decision-making-and-behavioral-economics-002",
+      "title": "How the first number takes over a negotiation",
+      "lessonIds": [
+        "lesson-human-decision-making-and-behavioral-economics-002"
+      ]
+    },
+    {
+      "id": "chapter-human-decision-making-and-behavioral-economics-003",
+      "title": "The decision hiding inside a default",
+      "lessonIds": [
+        "lesson-human-decision-making-and-behavioral-economics-003"
+      ]
+    },
+    {
+      "id": "chapter-human-decision-making-and-behavioral-economics-004",
+      "title": "When to abandon a project you still believe in",
+      "lessonIds": [
+        "lesson-human-decision-making-and-behavioral-economics-004"
+      ]
+    },
+    {
+      "id": "chapter-human-decision-making-and-behavioral-economics-005",
+      "title": "How a crowd can stop learning",
+      "lessonIds": [
+        "lesson-human-decision-making-and-behavioral-economics-005"
+      ]
+    },
+    {
+      "id": "chapter-human-decision-making-and-behavioral-economics-006",
+      "title": "When the bonus changes the business",
+      "lessonIds": [
+        "lesson-human-decision-making-and-behavioral-economics-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-human-decision-making-and-behavioral-economics-001",
+      "title": "Why the same outcome feels like a loss",
+      "markdown": "courses/human-decision-making-and-behavioral-economics/lessons/001.md",
+      "sourceIds": [
+        "source-human-decision-making-and-behavioral-economics-001-1",
+        "source-human-decision-making-and-behavioral-economics-001-2",
+        "source-human-decision-making-and-behavioral-economics-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-human-decision-making-and-behavioral-economics",
+      "related": [],
+      "sourceCategory": "Human decision-making & behavioral economics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-human-decision-making-and-behavioral-economics-002",
+      "title": "How the first number takes over a negotiation",
+      "markdown": "courses/human-decision-making-and-behavioral-economics/lessons/002.md",
+      "sourceIds": [
+        "source-human-decision-making-and-behavioral-economics-002-1",
+        "source-human-decision-making-and-behavioral-economics-002-2",
+        "source-human-decision-making-and-behavioral-economics-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-human-decision-making-and-behavioral-economics",
+      "related": [],
+      "sourceCategory": "Human decision-making & behavioral economics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-human-decision-making-and-behavioral-economics-003",
+      "title": "The decision hiding inside a default",
+      "markdown": "courses/human-decision-making-and-behavioral-economics/lessons/003.md",
+      "sourceIds": [
+        "source-human-decision-making-and-behavioral-economics-003-1",
+        "source-human-decision-making-and-behavioral-economics-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-human-decision-making-and-behavioral-economics",
+      "related": [],
+      "sourceCategory": "Human decision-making & behavioral economics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-human-decision-making-and-behavioral-economics-004",
+      "title": "When to abandon a project you still believe in",
+      "markdown": "courses/human-decision-making-and-behavioral-economics/lessons/004.md",
+      "sourceIds": [
+        "source-human-decision-making-and-behavioral-economics-004-1",
+        "source-human-decision-making-and-behavioral-economics-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-human-decision-making-and-behavioral-economics",
+      "related": [],
+      "sourceCategory": "Human decision-making & behavioral economics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-human-decision-making-and-behavioral-economics-005",
+      "title": "How a crowd can stop learning",
+      "markdown": "courses/human-decision-making-and-behavioral-economics/lessons/005.md",
+      "sourceIds": [
+        "source-human-decision-making-and-behavioral-economics-005-1",
+        "source-human-decision-making-and-behavioral-economics-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-human-decision-making-and-behavioral-economics",
+      "related": [],
+      "sourceCategory": "Human decision-making & behavioral economics",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-human-decision-making-and-behavioral-economics-006",
+      "title": "When the bonus changes the business",
+      "markdown": "courses/human-decision-making-and-behavioral-economics/lessons/006.md",
+      "sourceIds": [
+        "source-human-decision-making-and-behavioral-economics-006-1",
+        "source-human-decision-making-and-behavioral-economics-006-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-human-decision-making-and-behavioral-economics",
+      "related": [],
+      "sourceCategory": "Human decision-making & behavioral economics",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strategic-foresight-and-forecasting",
+    "course-study-intelligence-analysis-for-consultants",
+    "course-information-asymmetry",
+    "course-game-theory"
+  ],
+  "assets": [
+    "shared-assets/pdv14-B1.png",
+    "shared-assets/pdv14-B2.png",
+    "shared-assets/pdv14-B3.png",
+    "shared-assets/pdv14-B4.png",
+    "shared-assets/pdv14-B5.png"
+  ],
+  "sources": "courses/human-decision-making-and-behavioral-economics/sources.json",
+  "quizzes": "courses/human-decision-making-and-behavioral-economics/quizzes.json",
+  "guideId": "discipline-behavior"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "course-history-of-knowledge-and-technology",
+  "title": "The History of Knowledge and Technology",
+  "description": "Trace the institutions and machines that carried knowledge and power from medieval Bologna to AI-assisted workplaces.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-history-of-knowledge-and-technology"
+  ],
+  "cover": "shared-assets/pdv14-K1.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 23,
+  "wordCount": 4546,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [
+    {
+      "id": "chapter-history-of-knowledge-and-technology-001",
+      "title": "The history of universities — When students organized Bologna",
+      "lessonIds": [
+        "lesson-history-of-knowledge-and-technology-001"
+      ]
+    },
+    {
+      "id": "chapter-history-of-knowledge-and-technology-002",
+      "title": "The history of printing and publication — Who gets credit for an idea?",
+      "lessonIds": [
+        "lesson-history-of-knowledge-and-technology-002"
+      ]
+    },
+    {
+      "id": "chapter-history-of-knowledge-and-technology-003",
+      "title": "The history of industrial power — The cylinder that had to stay hot",
+      "lessonIds": [
+        "lesson-history-of-knowledge-and-technology-003"
+      ]
+    },
+    {
+      "id": "chapter-history-of-knowledge-and-technology-004",
+      "title": "The history of fast communication — When the message outran the train",
+      "lessonIds": [
+        "lesson-history-of-knowledge-and-technology-004"
+      ]
+    },
+    {
+      "id": "chapter-history-of-knowledge-and-technology-005",
+      "title": "The history of AI at work — Whose expertise travels?",
+      "lessonIds": [
+        "lesson-history-of-knowledge-and-technology-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-history-of-knowledge-and-technology-001",
+      "title": "The history of universities — When students organized Bologna",
+      "markdown": "courses/history-of-knowledge-and-technology/lessons/001.md",
+      "sourceIds": [
+        "source-history-of-knowledge-and-technology-001-1",
+        "source-history-of-knowledge-and-technology-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-knowledge-and-technology",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-knowledge-and-technology-002",
+      "title": "The history of printing and publication — Who gets credit for an idea?",
+      "markdown": "courses/history-of-knowledge-and-technology/lessons/002.md",
+      "sourceIds": [
+        "source-history-of-knowledge-and-technology-002-1",
+        "source-history-of-knowledge-and-technology-002-2",
+        "source-history-of-knowledge-and-technology-002-3",
+        "source-history-of-knowledge-and-technology-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-knowledge-and-technology",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-knowledge-and-technology-003",
+      "title": "The history of industrial power — The cylinder that had to stay hot",
+      "markdown": "courses/history-of-knowledge-and-technology/lessons/003.md",
+      "sourceIds": [
+        "source-history-of-knowledge-and-technology-003-1",
+        "source-history-of-knowledge-and-technology-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-knowledge-and-technology",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-knowledge-and-technology-004",
+      "title": "The history of fast communication — When the message outran the train",
+      "markdown": "courses/history-of-knowledge-and-technology/lessons/004.md",
+      "sourceIds": [
+        "source-history-of-knowledge-and-technology-004-1",
+        "source-history-of-knowledge-and-technology-004-2",
+        "source-history-of-knowledge-and-technology-004-3",
+        "source-history-of-knowledge-and-technology-004-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-knowledge-and-technology",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-knowledge-and-technology-005",
+      "title": "The history of AI at work — Whose expertise travels?",
+      "markdown": "courses/history-of-knowledge-and-technology/lessons/005.md",
+      "sourceIds": [
+        "source-history-of-knowledge-and-technology-005-1",
+        "source-history-of-knowledge-and-technology-005-2",
+        "source-history-of-knowledge-and-technology-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-knowledge-and-technology",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-history-of-commerce-and-credit",
+    "course-renaissance",
+    "course-industrial-revolution",
+    "course-ai-history"
+  ],
+  "assets": [
+    "shared-assets/pdv14-K1.png",
+    "shared-assets/pdv14-K2.png",
+    "shared-assets/pdv14-K3.png",
+    "shared-assets/pdv14-K5.png"
+  ],
+  "sources": "courses/history-of-knowledge-and-technology/sources.json",
+  "quizzes": "courses/history-of-knowledge-and-technology/quizzes.json",
+  "guideId": "discipline-world-history"
+}

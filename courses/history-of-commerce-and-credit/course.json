@@ -1,0 +1,160 @@
+{
+  "id": "course-history-of-commerce-and-credit",
+  "title": "The History of Commerce and Credit",
+  "description": "Follow a silver loan, a cloth sale, a war loan and a ship at sea to discover how societies recorded obligations and shared risks.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-world-history"
+  ],
+  "subjectIds": [
+    "subject-history-of-commerce-and-credit"
+  ],
+  "cover": "shared-assets/pdv14-H1.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 23,
+  "wordCount": 4536,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read the historical record",
+    "method": "Place the event on a timeline. Separate long-run pressures, immediate triggers and choices that could plausibly have gone differently. Compare records from participants with different incentives.",
+    "example": "A tax ledger may reveal what a government demanded. Receipts, petitions or court records can reveal what people actually paid."
+  },
+  "chapters": [
+    {
+      "id": "chapter-history-of-commerce-and-credit-001",
+      "title": "The history of writing and debt — The last tablet in the file",
+      "lessonIds": [
+        "lesson-history-of-commerce-and-credit-001"
+      ]
+    },
+    {
+      "id": "chapter-history-of-commerce-and-credit-002",
+      "title": "The history of accounting — A profitable merchant runs out of cash",
+      "lessonIds": [
+        "lesson-history-of-commerce-and-credit-002"
+      ]
+    },
+    {
+      "id": "chapter-history-of-commerce-and-credit-003",
+      "title": "The history of taxes and public debt — How England paid for time",
+      "lessonIds": [
+        "lesson-history-of-commerce-and-credit-003"
+      ]
+    },
+    {
+      "id": "chapter-history-of-commerce-and-credit-004",
+      "title": "The history of stock exchanges — How to leave a voyage at sea",
+      "lessonIds": [
+        "lesson-history-of-commerce-and-credit-004"
+      ]
+    },
+    {
+      "id": "chapter-history-of-commerce-and-credit-005",
+      "title": "The history of insurance — A fleet in a coffee house",
+      "lessonIds": [
+        "lesson-history-of-commerce-and-credit-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-history-of-commerce-and-credit-001",
+      "title": "The history of writing and debt — The last tablet in the file",
+      "markdown": "courses/history-of-commerce-and-credit/lessons/001.md",
+      "sourceIds": [
+        "source-history-of-commerce-and-credit-001-1",
+        "source-history-of-commerce-and-credit-001-2",
+        "source-history-of-commerce-and-credit-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-commerce-and-credit",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-commerce-and-credit-002",
+      "title": "The history of accounting — A profitable merchant runs out of cash",
+      "markdown": "courses/history-of-commerce-and-credit/lessons/002.md",
+      "sourceIds": [
+        "source-history-of-commerce-and-credit-002-1",
+        "source-history-of-commerce-and-credit-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-commerce-and-credit",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-commerce-and-credit-003",
+      "title": "The history of taxes and public debt — How England paid for time",
+      "markdown": "courses/history-of-commerce-and-credit/lessons/003.md",
+      "sourceIds": [
+        "source-history-of-commerce-and-credit-003-1",
+        "source-history-of-commerce-and-credit-003-2",
+        "source-history-of-commerce-and-credit-003-3",
+        "source-history-of-commerce-and-credit-003-4",
+        "source-history-of-commerce-and-credit-003-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-commerce-and-credit",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-commerce-and-credit-004",
+      "title": "The history of stock exchanges — How to leave a voyage at sea",
+      "markdown": "courses/history-of-commerce-and-credit/lessons/004.md",
+      "sourceIds": [
+        "source-history-of-commerce-and-credit-004-1",
+        "source-history-of-commerce-and-credit-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-commerce-and-credit",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-history-of-commerce-and-credit-005",
+      "title": "The history of insurance — A fleet in a coffee house",
+      "markdown": "courses/history-of-commerce-and-credit/lessons/005.md",
+      "sourceIds": [
+        "source-history-of-commerce-and-credit-005-1",
+        "source-history-of-commerce-and-credit-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-history-of-commerce-and-credit",
+      "related": [],
+      "sourceCategory": "World history",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-history-of-knowledge-and-technology",
+    "course-history-of-money",
+    "course-bank-money-creation",
+    "course-marine-insurance-and-freight"
+  ],
+  "assets": [
+    "shared-assets/pdv14-H1.png",
+    "shared-assets/pdv14-H2.png",
+    "shared-assets/pdv14-H4.png",
+    "shared-assets/pdv14-H5.png"
+  ],
+  "sources": "courses/history-of-commerce-and-credit/sources.json",
+  "quizzes": "courses/history-of-commerce-and-credit/quizzes.json",
+  "guideId": "discipline-world-history"
+}

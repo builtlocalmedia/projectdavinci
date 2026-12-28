@@ -662,6 +662,119 @@
           "courseId": "course-atlas-new-zealand"
         }
       ]
+    },
+    {
+      "id": "path-strategic-foresight-and-forecasting",
+      "title": "Strategic Foresight & Forecasting",
+      "description": "Build scenarios, assign probabilities and choose when to act.",
+      "steps": [
+        {
+          "courseId": "course-study-advising-a-client-under-uncertainty",
+          "lessonId": "lesson-study-advising-a-client-under-uncertainty-008"
+        },
+        {
+          "courseId": "course-study-advising-a-client-under-uncertainty",
+          "lessonId": "lesson-study-advising-a-client-under-uncertainty-006"
+        },
+        {
+          "courseId": "course-bayesian-reasoning",
+          "lessonId": "lesson-bayesian-reasoning-001"
+        },
+        {
+          "courseId": "course-probability-and-prediction",
+          "lessonId": "lesson-probability-and-prediction-001"
+        },
+        {
+          "courseId": "course-strategic-foresight-and-forecasting"
+        },
+        {
+          "courseId": "course-study-power-forecasting-and-market-analytics",
+          "lessonId": "lesson-study-power-forecasting-and-market-analytics-008"
+        }
+      ]
+    },
+    {
+      "id": "path-human-decision-making-and-behavioral-economics",
+      "title": "Human Decision-Making & Behavioral Economics",
+      "description": "Move from bias in intelligence analysis to behavior in markets and organizations.",
+      "steps": [
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-003"
+        },
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-004"
+        },
+        {
+          "courseId": "course-human-decision-making-and-behavioral-economics"
+        },
+        {
+          "courseId": "course-information-asymmetry"
+        },
+        {
+          "courseId": "course-game-theory"
+        }
+      ]
+    },
+    {
+      "id": "path-history-of-civilization",
+      "title": "The History of Civilization",
+      "description": "Explore civilization through commerce, institutions, technology and the circulation of knowledge.",
+      "steps": [
+        {
+          "courseId": "course-first-civilizations",
+          "lessonId": "lesson-first-civilizations-001"
+        },
+        {
+          "courseId": "course-history-of-money",
+          "lessonId": "lesson-history-of-money-001"
+        },
+        {
+          "courseId": "course-history-of-commerce-and-credit"
+        },
+        {
+          "courseId": "course-renaissance",
+          "lessonId": "lesson-renaissance-001"
+        },
+        {
+          "courseId": "course-industrial-revolution",
+          "lessonId": "lesson-industrial-revolution-001"
+        },
+        {
+          "courseId": "course-history-of-knowledge-and-technology"
+        },
+        {
+          "courseId": "course-ai-history",
+          "lessonId": "lesson-ai-history-001"
+        }
+      ]
+    },
+    {
+      "id": "path-geography-of-opportunity",
+      "title": "The Geography of Opportunity",
+      "description": "Move from the economics of cities to evaluating an individual site.",
+      "steps": [
+        {
+          "courseId": "course-study-how-a-city-earns-its-location",
+          "lessonId": "lesson-study-how-a-city-earns-its-location-002"
+        },
+        {
+          "courseId": "course-study-how-a-city-earns-its-location",
+          "lessonId": "lesson-study-how-a-city-earns-its-location-008"
+        },
+        {
+          "courseId": "course-study-location-decisions-and-regional-wealth",
+          "lessonId": "lesson-study-location-decisions-and-regional-wealth-005"
+        },
+        {
+          "courseId": "course-geography-of-opportunity"
+        },
+        {
+          "courseId": "course-study-location-decisions-and-regional-wealth",
+          "lessonId": "lesson-study-location-decisions-and-regional-wealth-008"
+        }
+      ]
     }
   ]
 }

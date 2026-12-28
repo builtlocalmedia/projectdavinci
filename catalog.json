@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.3.0",
-  "lastUpdated": "2026-12-28T05:37:35+00:00",
+  "catalogVersion": "1.4.0",
+  "lastUpdated": "2026-12-28T14:49:22+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -11471,6 +11471,136 @@
       "fileIndex": "courses/power-desk-six-hours/files.json",
       "sha256": "b5dc4c71c550dcd15f9ae4e0040b8211803ce91587d1c12ee2eee9ed404f9ff4",
       "downloadBytes": 162110
+    },
+    {
+      "id": "course-strategic-foresight-and-forecasting",
+      "title": "Strategic Foresight & Forecasting",
+      "description": "Forecast a port opening, score competing probabilities, read market prices and stress-test a five-year shipping contract.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-foresight"
+      ],
+      "subjectIds": [
+        "subject-strategic-foresight-and-forecasting"
+      ],
+      "cover": "shared-assets/pdv14-F1.png",
+      "chapterCount": 7,
+      "lessonCount": 7,
+      "estimatedMinutes": 32,
+      "wordCount": 6217,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/strategic-foresight-and-forecasting/course.json",
+      "fileIndex": "courses/strategic-foresight-and-forecasting/files.json",
+      "sha256": "b2236c534ca7ce27ab19560cf7f6e059e8fec4c275147b15b540416fb91d720c",
+      "downloadBytes": 138646
+    },
+    {
+      "id": "course-human-decision-making-and-behavioral-economics",
+      "title": "Human Decision-Making & Behavioral Economics",
+      "description": "Investigate framing, anchors, defaults, sunk costs, information cascades and pay incentives through real research and worked decisions.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-behavior"
+      ],
+      "subjectIds": [
+        "subject-human-decision-making-and-behavioral-economics"
+      ],
+      "cover": "shared-assets/pdv14-B1.png",
+      "chapterCount": 6,
+      "lessonCount": 6,
+      "estimatedMinutes": 27,
+      "wordCount": 5259,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/human-decision-making-and-behavioral-economics/course.json",
+      "fileIndex": "courses/human-decision-making-and-behavioral-economics/files.json",
+      "sha256": "60b4aa98292f8038f7415853367b888a629063c8fd19f8bc35e8de6915fc4dae",
+      "downloadBytes": 137200
+    },
+    {
+      "id": "course-history-of-commerce-and-credit",
+      "title": "The History of Commerce and Credit",
+      "description": "Follow a silver loan, a cloth sale, a war loan and a ship at sea to discover how societies recorded obligations and shared risks.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-world-history"
+      ],
+      "subjectIds": [
+        "subject-history-of-commerce-and-credit"
+      ],
+      "cover": "shared-assets/pdv14-H1.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 23,
+      "wordCount": 4536,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/history-of-commerce-and-credit/course.json",
+      "fileIndex": "courses/history-of-commerce-and-credit/files.json",
+      "sha256": "accde1ef9431e7a644cdae144fcbd481c02584e6c0a8024de45a4d3f6f878637",
+      "downloadBytes": 110848
+    },
+    {
+      "id": "course-history-of-knowledge-and-technology",
+      "title": "The History of Knowledge and Technology",
+      "description": "Trace the institutions and machines that carried knowledge and power from medieval Bologna to AI-assisted workplaces.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-world-history"
+      ],
+      "subjectIds": [
+        "subject-history-of-knowledge-and-technology"
+      ],
+      "cover": "shared-assets/pdv14-K1.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 23,
+      "wordCount": 4546,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/history-of-knowledge-and-technology/course.json",
+      "fileIndex": "courses/history-of-knowledge-and-technology/files.json",
+      "sha256": "a00c43f4783d0138771c67c6dc1eb333ae6474827110905baff4051178318236",
+      "downloadBytes": 108349
+    },
+    {
+      "id": "course-geography-of-opportunity",
+      "title": "The Geography of Opportunity",
+      "description": "Evaluate Georgia growth, housing supply, missing services, utility limits, Hawaiʻi tourism and a downtown hotel conversion.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-economic-geography"
+      ],
+      "subjectIds": [
+        "subject-geography-of-opportunity"
+      ],
+      "cover": "shared-assets/pdv14-G1.png",
+      "chapterCount": 6,
+      "lessonCount": 6,
+      "estimatedMinutes": 28,
+      "wordCount": 5511,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geography-of-opportunity/course.json",
+      "fileIndex": "courses/geography-of-opportunity/files.json",
+      "sha256": "c6d1b106cb76a7732e3f15daa850093205bdda9ad7dd60cbc16fed8863db821c",
+      "downloadBytes": 148435
     }
   ]
 }

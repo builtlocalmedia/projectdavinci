@@ -215,6 +215,24 @@
         "method": "Separate observed impact, assessed responsibility and possible intent. Translate uncertainty into defensive priorities for the affected business.",
         "example": "A public indictment records allegations. Technical reporting, admissions and court findings carry different evidentiary weight."
       }
+    },
+    {
+      "id": "discipline-foresight",
+      "title": "Strategic foresight & forecasting",
+      "guide": {
+        "title": "Make a forecast measurable",
+        "method": "Define the event, choose a reference class and record a dated probability. Compare it with a benchmark and decide which outcome justifies acting.",
+        "example": "Emergency freight can be worth reserving even when a closure is unlikely."
+      }
+    },
+    {
+      "id": "discipline-behavior",
+      "title": "Human decision-making & behavioral economics",
+      "guide": {
+        "title": "Explain the choice",
+        "method": "Hold the payoffs constant while changing the way a decision is presented. Look for information, incentives and constraints that could explain the observed behavior.",
+        "example": "A sale price below the asking price can still exceed a defensible estimate of value."
+      }
     }
   ],
   "subjects": [
@@ -2407,6 +2425,31 @@
       "id": "subject-power-desk-six-hours",
       "disciplineId": "discipline-power-grids",
       "title": "Six hours on a power desk"
+    },
+    {
+      "id": "subject-strategic-foresight-and-forecasting",
+      "disciplineId": "discipline-foresight",
+      "title": "Strategic Foresight & Forecasting"
+    },
+    {
+      "id": "subject-human-decision-making-and-behavioral-economics",
+      "disciplineId": "discipline-behavior",
+      "title": "Human Decision-Making & Behavioral Economics"
+    },
+    {
+      "id": "subject-history-of-commerce-and-credit",
+      "disciplineId": "discipline-world-history",
+      "title": "The History of Commerce and Credit"
+    },
+    {
+      "id": "subject-history-of-knowledge-and-technology",
+      "disciplineId": "discipline-world-history",
+      "title": "The History of Knowledge and Technology"
+    },
+    {
+      "id": "subject-geography-of-opportunity",
+      "disciplineId": "discipline-economic-geography",
+      "title": "The Geography of Opportunity"
     }
   ]
 }

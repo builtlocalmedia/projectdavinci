@@ -1,0 +1,185 @@
+{
+  "id": "course-geography-of-opportunity",
+  "title": "The Geography of Opportunity",
+  "description": "Evaluate Georgia growth, housing supply, missing services, utility limits, Hawaiʻi tourism and a downtown hotel conversion.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-economic-geography"
+  ],
+  "subjectIds": [
+    "subject-geography-of-opportunity"
+  ],
+  "cover": "shared-assets/pdv14-G1.png",
+  "chapterCount": 6,
+  "lessonCount": 6,
+  "estimatedMinutes": 28,
+  "wordCount": 5511,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the location",
+    "method": "Compare travel time, labor markets, infrastructure and access to buyers. Look for the historical investment that made one location cheaper.",
+    "example": "A short ferry crossing may offer less market access than a longer road open around the clock."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geography-of-opportunity-001",
+      "title": "Which Georgia county is growing fastest?",
+      "lessonIds": [
+        "lesson-geography-of-opportunity-001"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-opportunity-002",
+      "title": "The permit pipeline — How many homes will compete with yours?",
+      "lessonIds": [
+        "lesson-geography-of-opportunity-002"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-opportunity-003",
+      "title": "The missing business — Reading jobs, commuters and local demand",
+      "lessonIds": [
+        "lesson-geography-of-opportunity-003"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-opportunity-004",
+      "title": "The last mile of growth — When a utility map overstates capacity",
+      "lessonIds": [
+        "lesson-geography-of-opportunity-004"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-opportunity-005",
+      "title": "Hawaiʻi and the economics of a visitor day",
+      "lessonIds": [
+        "lesson-geography-of-opportunity-005"
+      ]
+    },
+    {
+      "id": "chapter-geography-of-opportunity-006",
+      "title": "The downtown hotel — What would make an old building worth saving?",
+      "lessonIds": [
+        "lesson-geography-of-opportunity-006"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geography-of-opportunity-001",
+      "title": "Which Georgia county is growing fastest?",
+      "markdown": "courses/geography-of-opportunity/lessons/001.md",
+      "sourceIds": [
+        "source-geography-of-opportunity-001-1",
+        "source-geography-of-opportunity-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-opportunity",
+      "related": [],
+      "sourceCategory": "Economic geography",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-opportunity-002",
+      "title": "The permit pipeline — How many homes will compete with yours?",
+      "markdown": "courses/geography-of-opportunity/lessons/002.md",
+      "sourceIds": [
+        "source-geography-of-opportunity-002-1",
+        "source-geography-of-opportunity-002-2",
+        "source-geography-of-opportunity-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-opportunity",
+      "related": [],
+      "sourceCategory": "Economic geography",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-opportunity-003",
+      "title": "The missing business — Reading jobs, commuters and local demand",
+      "markdown": "courses/geography-of-opportunity/lessons/003.md",
+      "sourceIds": [
+        "source-geography-of-opportunity-003-1",
+        "source-geography-of-opportunity-003-2",
+        "source-geography-of-opportunity-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-opportunity",
+      "related": [],
+      "sourceCategory": "Economic geography",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-opportunity-004",
+      "title": "The last mile of growth — When a utility map overstates capacity",
+      "markdown": "courses/geography-of-opportunity/lessons/004.md",
+      "sourceIds": [
+        "source-geography-of-opportunity-004-1",
+        "source-geography-of-opportunity-004-2",
+        "source-geography-of-opportunity-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-opportunity",
+      "related": [],
+      "sourceCategory": "Economic geography",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-opportunity-005",
+      "title": "Hawaiʻi and the economics of a visitor day",
+      "markdown": "courses/geography-of-opportunity/lessons/005.md",
+      "sourceIds": [
+        "source-geography-of-opportunity-005-1",
+        "source-geography-of-opportunity-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-opportunity",
+      "related": [],
+      "sourceCategory": "Economic geography",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geography-of-opportunity-006",
+      "title": "The downtown hotel — What would make an old building worth saving?",
+      "markdown": "courses/geography-of-opportunity/lessons/006.md",
+      "sourceIds": [
+        "source-geography-of-opportunity-006-1",
+        "source-geography-of-opportunity-006-2",
+        "source-geography-of-opportunity-006-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geography-of-opportunity",
+      "related": [],
+      "sourceCategory": "Economic geography",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-strategic-foresight-and-forecasting",
+    "course-human-decision-making-and-behavioral-economics",
+    "course-study-how-a-city-earns-its-location",
+    "course-study-location-decisions-and-regional-wealth",
+    "course-housing-affordability"
+  ],
+  "assets": [
+    "shared-assets/pdv14-G1.png",
+    "shared-assets/pdv14-G2.png",
+    "shared-assets/pdv14-G3.png",
+    "shared-assets/pdv14-G4.png",
+    "shared-assets/pdv14-G5.png",
+    "shared-assets/pdv14-G6.png"
+  ],
+  "sources": "courses/geography-of-opportunity/sources.json",
+  "quizzes": "courses/geography-of-opportunity/quizzes.json",
+  "guideId": "discipline-economic-geography"
+}
