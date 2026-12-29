@@ -46,4 +46,4 @@ Passed locally:
 - Power Grids Wave 1–4 and final audit regression checks, original Power Desk settlement and Edition 1.4 companion calculations. The final-audit checker accepts subsequent semantic catalog versions; its prior immutable pilot evidence is otherwise unchanged.
 - Native SwiftUI and local web cache behavior remain outside verified scope.
 
-Publication verification pending remote Git tree verification.
+**Publication verified:** GitHub main resolved to [05d70ab](https://github.com/builtlocalmedia/projectdavinci/commit/05d70ab2004831aa9772b27b2ce42cff01a911f1) after publication. The Git data API returned tree `4cda5cd84036c79b0dd7353803f16f841225cb44`, exactly matching the locally validated staged release tree; all 120 binary blob SHAs matched their local Git hashes before tree creation. Direct local Git fetch was unavailable due to a certificate-chain error; verification used the authorized GitHub API. The current reading experience in Mike’s client still needs review.

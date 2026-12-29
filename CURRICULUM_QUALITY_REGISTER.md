@@ -16,7 +16,7 @@ This editorial ledger tracks packages against the new instructional standard, in
 
 ## Pilot sequence
 
-Power Grids is the nominated first discipline. The [Phase 2 pilot audit and modernization plan](POWER_GRIDS_MODERNIZATION_PLAN.md) inventories all 29 packages and 160 lesson entries at the pinned catalog 1.4.5 snapshot. Scope work is underway (W), with targeted factual/technical verification begun on selected packages. Wave 1 production is recorded in the [release review](POWER_GRIDS_WAVE_1.md). 17 canonical original lessons replace 41 reading entries in 17 packages; 23 new original graphics. P on mixed-package validation means the complete package technically validates, not that its unchanged lessons pass instructional gates. Pub verified on remote main at [942b5da](https://github.com/builtlocalmedia/projectdavinci/commit/942b5da249e104e419c0d5ac7764d48e6994faec); remote tree matched the validated release snapshot. Wave 2 production is recorded in the [Wave 2 release review](POWER_GRIDS_WAVE_2.md): 32 canonical readings, 51 reading entries in 17 packages. Pub verified on remote main at [518f373](https://github.com/builtlocalmedia/projectdavinci/commit/518f373d40525d1989721e05c7820d7d471d88a3); remote tree matched the validated snapshot. The country-related Cuba package was entirely excluded, leaving its existing copy unchanged. Wave 3 production is recorded in the [Wave 3 release review](POWER_GRIDS_WAVE_3.md): 47 canonical readings, 55 entries across 14 packages, 90 new figures. Pub verified on remote main at [97c3367](https://github.com/builtlocalmedia/projectdavinci/commit/97c33670a5cf79d87e7f1d5956b166a1b34d7b04); remote tree matched the validated snapshot. Wave 4 production is recorded in the [Wave 4 release review](POWER_GRIDS_WAVE_4.md): 4 canonical readings, 18 entries across 14 packages, 17 new figures. Pub verified on remote main at [7c02389](https://github.com/builtlocalmedia/projectdavinci/commit/7c02389dca17a08d9f78b35244aa39b9e3a6fafb); remote tree matched the validated snapshot. The [final editorial and integration audit](POWER_GRIDS_FINAL_AUDIT.md) reconciles all 160 pilot entries, modernizes the 16 remaining connections via 11 canonical readings and preserves ID compatibility. Pub verified on remote main at [6319ad7](https://github.com/builtlocalmedia/projectdavinci/commit/6319ad781e5166d5aded012594378acc043d31b6); remote tree matched the validated snapshot. Scope and release-validation gates pass; other gates retain their evidence-bound status, not blanket independent fact certification. The [Priority 1 review](PRIORITY1_MODERNIZATION.md) covers Energy, Critical Materials and Commodity Markets & Trading; six previously rewritten canonical lessons are preserved. The evidence ledger distinguishes all rewritten entries, retained connections, and excluded Cuba copy. Publication follows release validation. Unchanged packages remain at their previously reviewed baseline. Do not mark reference examples as reviewed just because they are linked in the standard.
+Power Grids is the nominated first discipline. The [Phase 2 pilot audit and modernization plan](POWER_GRIDS_MODERNIZATION_PLAN.md) inventories all 29 packages and 160 lesson entries at the pinned catalog 1.4.5 snapshot. Scope work is underway (W), with targeted factual/technical verification begun on selected packages. Wave 1 production is recorded in the [release review](POWER_GRIDS_WAVE_1.md). 17 canonical original lessons replace 41 reading entries in 17 packages; 23 new original graphics. P on mixed-package validation means the complete package technically validates, not that its unchanged lessons pass instructional gates. Pub verified on remote main at [942b5da](https://github.com/builtlocalmedia/projectdavinci/commit/942b5da249e104e419c0d5ac7764d48e6994faec); remote tree matched the validated release snapshot. Wave 2 production is recorded in the [Wave 2 release review](POWER_GRIDS_WAVE_2.md): 32 canonical readings, 51 reading entries in 17 packages. Pub verified on remote main at [518f373](https://github.com/builtlocalmedia/projectdavinci/commit/518f373d40525d1989721e05c7820d7d471d88a3); remote tree matched the validated snapshot. The country-related Cuba package was entirely excluded, leaving its existing copy unchanged. Wave 3 production is recorded in the [Wave 3 release review](POWER_GRIDS_WAVE_3.md): 47 canonical readings, 55 entries across 14 packages, 90 new figures. Pub verified on remote main at [97c3367](https://github.com/builtlocalmedia/projectdavinci/commit/97c33670a5cf79d87e7f1d5956b166a1b34d7b04); remote tree matched the validated snapshot. Wave 4 production is recorded in the [Wave 4 release review](POWER_GRIDS_WAVE_4.md): 4 canonical readings, 18 entries across 14 packages, 17 new figures. Pub verified on remote main at [7c02389](https://github.com/builtlocalmedia/projectdavinci/commit/7c02389dca17a08d9f78b35244aa39b9e3a6fafb); remote tree matched the validated snapshot. The [final editorial and integration audit](POWER_GRIDS_FINAL_AUDIT.md) reconciles all 160 pilot entries, modernizes the 16 remaining connections via 11 canonical readings and preserves ID compatibility. Pub verified on remote main at [6319ad7](https://github.com/builtlocalmedia/projectdavinci/commit/6319ad781e5166d5aded012594378acc043d31b6); remote tree matched the validated snapshot. Scope and release-validation gates pass; other gates retain their evidence-bound status, not blanket independent fact certification. The [Priority 1 review](PRIORITY1_MODERNIZATION.md) covers Energy, Critical Materials and Commodity Markets & Trading; six previously rewritten canonical lessons are preserved. The evidence ledger distinguishes all rewritten entries, retained connections, and excluded Cuba copy. Pub verified on remote main at [05d70ab](https://github.com/builtlocalmedia/projectdavinci/commit/05d70ab2004831aa9772b27b2ce42cff01a911f1); remote tree exactly matched the validated content snapshot. Unchanged packages remain at their previously reviewed baseline. Do not mark reference examples as reviewed just because they are linked in the standard.
 
 ## Baseline register
 
@@ -30,18 +30,18 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-geography-of-power-short](courses/geography-of-power-short/course.json) | Geography of power | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-united-states](courses/united-states/course.json) | United States | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-china](courses/china/course.json) | China | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-russia](courses/russia/course.json) | Russia | 1.5.0 | U | W | W | W | W | W | P | W | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-russia](courses/russia/course.json) | Russia | 1.5.0 | U | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-cuba](courses/cuba/course.json) | Cuba | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-north-korea](courses/north-korea/course.json) | North Korea | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-mexico](courses/mexico/course.json) | Mexico | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-south-america](courses/south-america/course.json) | South America | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-europe](courses/europe/course.json) | Europe | 1.5.0 | W | W | W | W | W | W | P | P | [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed) |
-| [course-middle-east](courses/middle-east/course.json) | Middle East | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-india](courses/india/course.json) | India | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-middle-east](courses/middle-east/course.json) | Middle East | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-india](courses/india/course.json) | India | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-africa](courses/africa/course.json) | Africa | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-arctic](courses/arctic/course.json) | Arctic | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-taiwan](courses/taiwan/course.json) | Taiwan | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-greenland](courses/greenland/course.json) | Greenland | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-greenland](courses/greenland/course.json) | Greenland | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 
 ### Trade & logistics (18)
 
@@ -52,8 +52,8 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-container-ship-economics](courses/container-ship-economics/course.json) | Container ship economics | 1.4.0 | U | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed) |
 | [course-marine-insurance-and-freight](courses/marine-insurance-and-freight/course.json) | Marine insurance and freight | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-shipping-lanes](courses/shipping-lanes/course.json) | Shipping lanes | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-strait-of-hormuz](courses/strait-of-hormuz/course.json) | Strait of Hormuz | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-strait-of-malacca](courses/strait-of-malacca/course.json) | Strait of Malacca | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-strait-of-hormuz](courses/strait-of-hormuz/course.json) | Strait of Hormuz | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-strait-of-malacca](courses/strait-of-malacca/course.json) | Strait of Malacca | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-suez-canal](courses/suez-canal/course.json) | Suez Canal | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-panama-canal](courses/panama-canal/course.json) | Panama Canal | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-turkish-straits](courses/turkish-straits/course.json) | Turkish Straits | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -70,43 +70,43 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [course-oil-markets](courses/oil-markets/course.json) | Oil markets | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-oil-extraction](courses/oil-extraction/course.json) | Oil extraction | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-oil-refining](courses/oil-refining/course.json) | Oil refining | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-brent-and-wti](courses/brent-and-wti/course.json) | Brent and WTI | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-opec-plus](courses/opec-plus/course.json) | OPEC plus | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-strategic-petroleum-reserves](courses/strategic-petroleum-reserves/course.json) | Strategic petroleum reserves | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-us-shale](courses/us-shale/course.json) | US shale | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (4 rewritten entries; 0 preserved) |
-| [course-natural-gas-production](courses/natural-gas-production/course.json) | Natural gas production | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-liquefied-natural-gas](courses/liquefied-natural-gas/course.json) | Liquefied natural gas | 1.5.0 | P | W | W | W | W | W | P | W | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-gas-pipelines](courses/gas-pipelines/course.json) | Gas pipelines | 1.5.0 | P | W | W | W | W | W | P | W | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-european-energy-security](courses/european-energy-security/course.json) | European energy security | 1.6.0 | P | W | W | W | W | W | P | W | [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-oil-markets](courses/oil-markets/course.json) | Oil markets | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-oil-extraction](courses/oil-extraction/course.json) | Oil extraction | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-oil-refining](courses/oil-refining/course.json) | Oil refining | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-brent-and-wti](courses/brent-and-wti/course.json) | Brent and WTI | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-opec-plus](courses/opec-plus/course.json) | OPEC plus | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-strategic-petroleum-reserves](courses/strategic-petroleum-reserves/course.json) | Strategic petroleum reserves | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-us-shale](courses/us-shale/course.json) | US shale | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (4 rewritten entries; 0 preserved) |
+| [course-natural-gas-production](courses/natural-gas-production/course.json) | Natural gas production | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-liquefied-natural-gas](courses/liquefied-natural-gas/course.json) | Liquefied natural gas | 1.5.0 | P | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-gas-pipelines](courses/gas-pipelines/course.json) | Gas pipelines | 1.5.0 | P | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-european-energy-security](courses/european-energy-security/course.json) | European energy security | 1.6.0 | P | W | W | W | W | W | P | P | [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
 | [course-nuclear-fuel-cycle](courses/nuclear-fuel-cycle/course.json) | Nuclear fuel cycle | 1.5.0 | P | W | W | W | W | W | P | P | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (2 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (0 rewritten entries; 4 preserved) |
-| [course-coal-and-industry](courses/coal-and-industry/course.json) | Coal and industry | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-coal-and-industry](courses/coal-and-industry/course.json) | Coal and industry | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-solar-and-wind-economics](courses/solar-and-wind-economics/course.json) | Solar and wind economics | 1.6.0 | P | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries); [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (2 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (0 rewritten entries; 4 preserved) |
-| [course-battery-storage](courses/battery-storage/course.json) | Battery storage | 1.6.0 | P | W | W | W | W | W | P | W | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-hydrogen-economics](courses/hydrogen-economics/course.json) | Hydrogen economics | 1.5.0 | P | W | W | W | W | W | P | W | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-freshwater-geopolitics](courses/freshwater-geopolitics/course.json) | Freshwater geopolitics | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-battery-storage](courses/battery-storage/course.json) | Battery storage | 1.6.0 | P | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-hydrogen-economics](courses/hydrogen-economics/course.json) | Hydrogen economics | 1.5.0 | P | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-freshwater-geopolitics](courses/freshwater-geopolitics/course.json) | Freshwater geopolitics | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 
 ### Critical materials (15)
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [course-copper](courses/copper/course.json) | Copper | 1.6.0 | P | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries); [Wave 4](./POWER_GRIDS_WAVE_4.md) (2/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (0 rewritten entries; 4 preserved) |
-| [course-lithium](courses/lithium/course.json) | Lithium | 1.5.0 | P | W | W | W | W | W | P | W | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-cobalt](courses/cobalt/course.json) | Cobalt | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-nickel](courses/nickel/course.json) | Nickel | 1.5.0 | P | W | W | W | W | W | P | W | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
-| [course-rare-earths](courses/rare-earths/course.json) | Rare earths | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-gallium](courses/gallium/course.json) | Gallium | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-germanium](courses/germanium/course.json) | Germanium | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-helium](courses/helium/course.json) | Helium | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-lithium](courses/lithium/course.json) | Lithium | 1.5.0 | P | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-cobalt](courses/cobalt/course.json) | Cobalt | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-nickel](courses/nickel/course.json) | Nickel | 1.5.0 | P | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (3 rewritten entries; 1 preserved) |
+| [course-rare-earths](courses/rare-earths/course.json) | Rare earths | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-gallium](courses/gallium/course.json) | Gallium | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-germanium](courses/germanium/course.json) | Germanium | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-helium](courses/helium/course.json) | Helium | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
 | [course-uranium](courses/uranium/course.json) | Uranium | 1.5.0 | P | W | W | W | W | W | P | P | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries); [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (2 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (0 rewritten entries; 4 preserved) |
-| [course-graphite](courses/graphite/course.json) | Graphite | 1.5.0 | P | W | W | W | W | W | P | W | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-potash](courses/potash/course.json) | Potash | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-phosphate-rock](courses/phosphate-rock/course.json) | Phosphate rock | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-neon-gas](courses/neon-gas/course.json) | Neon gas | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-titanium](courses/titanium/course.json) | Titanium | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-high-purity-quartz](courses/high-purity-quartz/course.json) | High purity quartz | 1.4.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-graphite](courses/graphite/course.json) | Graphite | 1.5.0 | P | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed); [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-potash](courses/potash/course.json) | Potash | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-phosphate-rock](courses/phosphate-rock/course.json) | Phosphate rock | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-neon-gas](courses/neon-gas/course.json) | Neon gas | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-titanium](courses/titanium/course.json) | Titanium | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-high-purity-quartz](courses/high-purity-quartz/course.json) | High purity quartz | 1.4.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 
 ### Power grids (29)
 
@@ -198,9 +198,9 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [course-transistor-history](courses/transistor-history/course.json) | Transistor history | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-semiconductor-physics](courses/semiconductor-physics/course.json) | Semiconductor physics | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-silicon-wafers](courses/silicon-wafers/course.json) | Silicon wafers | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
-| [course-photolithography](courses/photolithography/course.json) | Photolithography | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-semiconductor-physics](courses/semiconductor-physics/course.json) | Semiconductor physics | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-silicon-wafers](courses/silicon-wafers/course.json) | Silicon wafers | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-photolithography](courses/photolithography/course.json) | Photolithography | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-asml-euv](courses/asml-euv/course.json) | ASML EUV | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-chip-fabrication](courses/chip-fabrication/course.json) | Chip fabrication | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-process-nodes](courses/process-nodes/course.json) | Process nodes | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -213,7 +213,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-broadcom](courses/broadcom/course.json) | Broadcom | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-chipmaking-equipment](courses/chipmaking-equipment/course.json) | Chipmaking equipment | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-china-semiconductor-industry](courses/china-semiconductor-industry/course.json) | China semiconductor industry | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-chip-export-controls](courses/chip-export-controls/course.json) | Chip export controls | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-chip-export-controls](courses/chip-export-controls/course.json) | Chip export controls | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-moores-law](courses/moores-law/course.json) | Moore’s law | 1.3.0 | U | U | U | U | U | U | U | U | — |
 
 ### Global finance (35)
@@ -225,11 +225,11 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-central-banking](courses/central-banking/course.json) | Central banking | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-federal-reserve](courses/federal-reserve/course.json) | Federal Reserve | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-monetary-policy](courses/monetary-policy/course.json) | Monetary policy | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-inflation-and-deflation](courses/inflation-and-deflation/course.json) | Inflation and deflation | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-inflation-and-deflation](courses/inflation-and-deflation/course.json) | Inflation and deflation | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-treasury-bonds](courses/treasury-bonds/course.json) | Treasury bonds | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-sovereign-debt](courses/sovereign-debt/course.json) | Sovereign debt | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-reserve-currencies](courses/reserve-currencies/course.json) | Reserve currencies | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-petrodollar](courses/petrodollar/course.json) | Petrodollar | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-petrodollar](courses/petrodollar/course.json) | Petrodollar | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-foreign-exchange](courses/foreign-exchange/course.json) | Foreign exchange | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-trade-deficits](courses/trade-deficits/course.json) | Trade deficits | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-balance-of-payments](courses/balance-of-payments/course.json) | Balance of payments | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -237,7 +237,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-economic-sanctions](courses/economic-sanctions/course.json) | Economic sanctions | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-swift-settlement](courses/swift-settlement/course.json) | SWIFT settlement | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-de-dollarization](courses/de-dollarization/course.json) | De-dollarization | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-sovereign-wealth-funds](courses/sovereign-wealth-funds/course.json) | Sovereign wealth funds | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-sovereign-wealth-funds](courses/sovereign-wealth-funds/course.json) | Sovereign wealth funds | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-private-equity](courses/private-equity/course.json) | Private equity | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-banking-crises](courses/banking-crises/course.json) | Banking crises | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-tariffs](courses/tariffs/course.json) | Tariffs | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -321,7 +321,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-renaissance-short](courses/renaissance-short/course.json) | Renaissance | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-age-of-exploration](courses/age-of-exploration/course.json) | Age of exploration | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-enlightenment](courses/enlightenment/course.json) | Enlightenment | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-industrial-revolution](courses/industrial-revolution/course.json) | Industrial Revolution | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-industrial-revolution](courses/industrial-revolution/course.json) | Industrial Revolution | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-british-empire](courses/british-empire/course.json) | British Empire | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-american-revolution](courses/american-revolution/course.json) | American Revolution | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-napoleonic-wars](courses/napoleonic-wars/course.json) | Napoleonic Wars | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -354,7 +354,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-fiber-optics](courses/fiber-optics/course.json) | Fiber optics | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-structural-engineering](courses/structural-engineering/course.json) | Structural engineering | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-megaprojects](courses/megaprojects/course.json) | Megaprojects | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-materials-science](courses/materials-science/course.json) | Materials science | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-materials-science](courses/materials-science/course.json) | Materials science | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-robotics-and-automation](courses/robotics-and-automation/course.json) | Robotics and automation | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-study-motion-and-the-forces-in-a-fluid](courses/study-motion-and-the-forces-in-a-fluid/course.json) | Motion and the forces in a fluid | 1.0.0 | U | U | U | U | U | U | U | U | — |
 | [course-study-heat-fields-and-matter](courses/study-heat-fields-and-matter/course.json) | Heat, fields and matter | 1.0.0 | U | U | U | U | U | U | U | U | — |
@@ -374,7 +374,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-spacex-commercial-spaceflight](courses/spacex-commercial-spaceflight/course.json) | SpaceX commercial spaceflight | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-china-space-program](courses/china-space-program/course.json) | China space program | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-lunar-economics](courses/lunar-economics/course.json) | Lunar economics | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-asteroid-mining](courses/asteroid-mining/course.json) | Asteroid mining | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-asteroid-mining](courses/asteroid-mining/course.json) | Asteroid mining | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-space-debris](courses/space-debris/course.json) | Space debris | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-planetary-defense](courses/planetary-defense/course.json) | Planetary defense | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-space-solar-power](courses/space-solar-power/course.json) | Space solar power | 1.4.0 | U | W | W | W | W | W | P | P | [Final audit](./POWER_GRIDS_FINAL_AUDIT.md) (1 rewritten entries; 0 unused downloads removed) |
@@ -388,16 +388,16 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-global-food-production](courses/global-food-production/course.json) | Global food production | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-agricultural-economics](courses/agricultural-economics/course.json) | Agricultural economics | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-grain-and-soybean-markets](courses/grain-and-soybean-markets/course.json) | Grain and soybean markets | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-fertilizer-production](courses/fertilizer-production/course.json) | Fertilizer production | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-haber-bosch-process](courses/haber-bosch-process/course.json) | Haber Bosch process | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
-| [course-natural-gas-and-food-security](courses/natural-gas-and-food-security/course.json) | Natural gas and food security | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-fertilizer-production](courses/fertilizer-production/course.json) | Fertilizer production | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-haber-bosch-process](courses/haber-bosch-process/course.json) | Haber Bosch process | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (2 rewritten entries; 2 preserved) |
+| [course-natural-gas-and-food-security](courses/natural-gas-and-food-security/course.json) | Natural gas and food security | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-agricultural-supply-chains](courses/agricultural-supply-chains/course.json) | Agricultural supply chains | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-grain-exporters](courses/grain-exporters/course.json) | Grain exporters | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-ukrainian-agriculture](courses/ukrainian-agriculture/course.json) | Ukrainian agriculture | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-water-scarcity](courses/water-scarcity/course.json) | Water scarcity | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-water-scarcity](courses/water-scarcity/course.json) | Water scarcity | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-aquifer-depletion](courses/aquifer-depletion/course.json) | Aquifer depletion | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-desalination](courses/desalination/course.json) | Desalination | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries) |
-| [course-transboundary-river-disputes](courses/transboundary-river-disputes/course.json) | Transboundary river disputes | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-transboundary-river-disputes](courses/transboundary-river-disputes/course.json) | Transboundary river disputes | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-nile-water-politics](courses/nile-water-politics/course.json) | Nile water politics | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
 | [course-agricultural-automation](courses/agricultural-automation/course.json) | Agricultural automation | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-fisheries](courses/fisheries/course.json) | Fisheries | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -449,13 +449,13 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [course-game-theory](courses/game-theory/course.json) | Game theory | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-game-theory](courses/game-theory/course.json) | Game theory | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-complex-systems](courses/complex-systems/course.json) | Complex systems | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries) |
 | [course-butterfly-effect](courses/butterfly-effect/course.json) | Butterfly effect | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-network-effects](courses/network-effects/course.json) | Network effects | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-tragedy-of-the-commons](courses/tragedy-of-the-commons/course.json) | Tragedy of the commons | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-security-dilemma](courses/security-dilemma/course.json) | Security dilemma | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-resource-curse](courses/resource-curse/course.json) | Resource curse | 1.4.0 | U | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
+| [course-resource-curse](courses/resource-curse/course.json) | Resource curse | 1.4.0 | U | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (1 rewritten entries; 3 preserved) |
 | [course-dutch-disease](courses/dutch-disease/course.json) | Dutch disease | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-creative-destruction](courses/creative-destruction/course.json) | Creative destruction | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-middle-income-trap](courses/middle-income-trap/course.json) | Middle income trap | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -483,10 +483,10 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [course-study-the-physical-commodity-desk](courses/study-the-physical-commodity-desk/course.json) | The physical commodity desk | 1.1.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (10 rewritten entries; 0 preserved) |
-| [course-study-crude-gas-and-the-price-of-distance](courses/study-crude-gas-and-the-price-of-distance/course.json) | Crude, gas and the price of distance | 1.1.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (9 rewritten entries; 0 preserved) |
-| [course-study-trading-metals-and-minerals](courses/study-trading-metals-and-minerals/course.json) | Trading metals and minerals | 1.1.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (7 rewritten entries; 0 preserved) |
-| [course-study-grain-storage-and-the-merchant-house](courses/study-grain-storage-and-the-merchant-house/course.json) | Grain, storage and the merchant house | 1.1.0 | P | W | W | W | W | W | P | W | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (8 rewritten entries; 0 preserved) |
+| [course-study-the-physical-commodity-desk](courses/study-the-physical-commodity-desk/course.json) | The physical commodity desk | 1.1.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (10 rewritten entries; 0 preserved) |
+| [course-study-crude-gas-and-the-price-of-distance](courses/study-crude-gas-and-the-price-of-distance/course.json) | Crude, gas and the price of distance | 1.1.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (9 rewritten entries; 0 preserved) |
+| [course-study-trading-metals-and-minerals](courses/study-trading-metals-and-minerals/course.json) | Trading metals and minerals | 1.1.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (7 rewritten entries; 0 preserved) |
+| [course-study-grain-storage-and-the-merchant-house](courses/study-grain-storage-and-the-merchant-house/course.json) | Grain, storage and the merchant house | 1.1.0 | P | W | W | W | W | W | P | P | [Priority 1 review](./PRIORITY1_MODERNIZATION.md) (8 rewritten entries; 0 preserved) |
 
 ### Economic geography (3)
 
