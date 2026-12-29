@@ -13,6 +13,10 @@ python scripts/validate.py
 
 See [authoring](CONTENT_AUTHORING.md) before editing. For country profiles, follow the [country profile authoring standard](COUNTRY_PROFILE_STANDARD.md), based on the approved Canada and Japan profiles. Git should preserve LF and binary bytes. Preserve the license notices and revision links in all distributed copies.
 
+## Curriculum modernization
+
+The [PDV lesson standard](PDV_LESSON_STANDARD.md) defines the instructional, research, visual and verification requirements for future content and revisions. The [curriculum quality register](CURRICULUM_QUALITY_REGISTER.md) tracks compliance independently of publication status. Power Grids & Electricity is the recommended first pilot; this documentation alone does not certify or change any lesson.
+
 ## Edition 1.4.0
 
 [Four reading paths and five new courses](EDITION_1_4.md) add 29 original readings, 24 teaching graphics and reproducible examples.

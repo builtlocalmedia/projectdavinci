@@ -1,5 +1,7 @@
 # Content authoring policy
 
+For all new courses, substantive revisions and curriculum modernization, follow [PDV_LESSON_STANDARD.md](PDV_LESSON_STANDARD.md) for instructional quality and [CURRICULUM_QUALITY_REGISTER.md](CURRICULUM_QUALITY_REGISTER.md) for review evidence and gate status. These supplement the technical policy below; specialized standards retain their additional requirements. Editorial documentation alone does not change the content catalog version.
+
 1. Preserve IDs across releases, renames, translations of display titles, reordered arrays and folder moves. Use a globally unique lowercase ASCII slug with an entity prefix. Never recycle retired IDs. Prefer archived entries to removal. Never derive an existing ID from an updated title.
 2. Register disciplines and subjects in disciplines.json. Each subject points to its owning discipline. Store reading paths separately in paths.json. A step can address a course or a particular lesson within it.
 3. Use a folder per package. Copy the structure of an existing package of the same kind. Use UTF-8, LF, root-relative POSIX paths in JSON and relative image paths from each Markdown file. Keep lesson numbers padded and IDs immutable. Array order controls reading order. Use CommonMark headings, paragraphs and accessible image descriptions. Avoid embedded HTML, scripts and remote media. Store licensed images under assets within a course or shared-assets for reuse. Record provenance and permissions.
