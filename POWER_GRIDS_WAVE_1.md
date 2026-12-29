@@ -70,6 +70,8 @@ No country profile is changed. Schema version and native app contract stay at 1.
 
 ## Release verification
 
+Published to main at [942b5da](https://github.com/builtlocalmedia/projectdavinci/commit/942b5da249e104e419c0d5ac7764d48e6994faec). Fetched remote catalog confirms 1.5.0; remote tree SHA `95e9afcf1f6bf61fd94387944b6343be01cd27c6` equals the exact validated local tree. The publication-evidence follow-up is documentation only.
+
 - PASS: `python scripts/validate.py`: 26 disciplines, 443 subjects, 446 packages, 2,096 lessons, 182 shared assets.
 - PASS: `python scripts/check_reading_layout.py`: 2,096 reading layouts.
 - PASS: `python examples/power-wave-1/check.py`: representative numerical anchors, canonical byte-for-byte parity across 41 updated entries in 17 packages, active-source parity and unique archived IDs.

@@ -16,7 +16,7 @@ This editorial ledger tracks packages against the new instructional standard, in
 
 ## Pilot sequence
 
-Power Grids is the nominated first discipline. The [Phase 2 pilot audit and modernization plan](POWER_GRIDS_MODERNIZATION_PLAN.md) inventories all 29 packages and 160 lesson entries at the pinned catalog 1.4.5 snapshot. Scope work is underway (W), with targeted factual/technical verification begun on selected packages. Wave 1 production is recorded in the [release review](POWER_GRIDS_WAVE_1.md). 17 canonical original lessons replace 41 reading entries in 17 packages; 23 new original graphics. P on mixed-package validation means the complete package technically validates, not that its unchanged lessons pass instructional gates. Pub is confirmed separately after the remote commit. Unchanged packages remain at their previously reviewed baseline. Do not mark reference examples as reviewed just because they are linked in the standard.
+Power Grids is the nominated first discipline. The [Phase 2 pilot audit and modernization plan](POWER_GRIDS_MODERNIZATION_PLAN.md) inventories all 29 packages and 160 lesson entries at the pinned catalog 1.4.5 snapshot. Scope work is underway (W), with targeted factual/technical verification begun on selected packages. Wave 1 production is recorded in the [release review](POWER_GRIDS_WAVE_1.md). 17 canonical original lessons replace 41 reading entries in 17 packages; 23 new original graphics. P on mixed-package validation means the complete package technically validates, not that its unchanged lessons pass instructional gates. Pub verified on remote main at [942b5da](https://github.com/builtlocalmedia/projectdavinci/commit/942b5da249e104e419c0d5ac7764d48e6994faec); remote tree matched the validated release snapshot. Unchanged packages remain at their previously reviewed baseline. Do not mark reference examples as reviewed just because they are linked in the standard.
 
 ## Baseline register
 
@@ -92,7 +92,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [course-copper](courses/copper/course.json) | Copper | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
+| [course-copper](courses/copper/course.json) | Copper | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
 | [course-lithium](courses/lithium/course.json) | Lithium | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-cobalt](courses/cobalt/course.json) | Cobalt | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-nickel](courses/nickel/course.json) | Nickel | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -112,27 +112,27 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [course-electricity-basics](courses/electricity-basics/course.json) | Electricity basics | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
-| [course-generators](courses/generators/course.json) | Generators | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
-| [course-ac-and-dc](courses/ac-and-dc/course.json) | AC and DC | 1.4.0 | P | P | P | P | P | P | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (4/4 entries) |
-| [course-three-phase-power](courses/three-phase-power/course.json) | Three phase power | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
-| [course-transformers-and-substations](courses/transformers-and-substations/course.json) | Transformers and substations | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
-| [course-high-voltage-transmission](courses/high-voltage-transmission/course.json) | High voltage transmission | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
-| [course-hvdc](courses/hvdc/course.json) | HVDC | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
-| [course-us-electric-grid](courses/us-electric-grid/course.json) | US electric grid | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
-| [course-eastern-western-and-texas-interconnections](courses/eastern-western-and-texas-interconnections/course.json) | Eastern Western and Texas interconnections | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
-| [course-frequency-synchronization](courses/frequency-synchronization/course.json) | Frequency synchronization | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
+| [course-electricity-basics](courses/electricity-basics/course.json) | Electricity basics | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
+| [course-generators](courses/generators/course.json) | Generators | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
+| [course-ac-and-dc](courses/ac-and-dc/course.json) | AC and DC | 1.4.0 | P | P | P | P | P | P | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (4/4 entries) |
+| [course-three-phase-power](courses/three-phase-power/course.json) | Three phase power | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
+| [course-transformers-and-substations](courses/transformers-and-substations/course.json) | Transformers and substations | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
+| [course-high-voltage-transmission](courses/high-voltage-transmission/course.json) | High voltage transmission | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
+| [course-hvdc](courses/hvdc/course.json) | HVDC | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
+| [course-us-electric-grid](courses/us-electric-grid/course.json) | US electric grid | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
+| [course-eastern-western-and-texas-interconnections](courses/eastern-western-and-texas-interconnections/course.json) | Eastern Western and Texas interconnections | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
+| [course-frequency-synchronization](courses/frequency-synchronization/course.json) | Frequency synchronization | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
 | [course-baseload-and-peak-demand](courses/baseload-and-peak-demand/course.json) | Baseload and peak demand | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
-| [course-power-markets](courses/power-markets/course.json) | Power markets | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
+| [course-power-markets](courses/power-markets/course.json) | Power markets | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
 | [course-grid-inertia](courses/grid-inertia/course.json) | Grid inertia | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
 | [course-cascading-blackouts](courses/cascading-blackouts/course.json) | Cascading blackouts | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
-| [course-black-start](courses/black-start/course.json) | Black start | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
-| [course-transformer-shortages](courses/transformer-shortages/course.json) | Transformer shortages | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
+| [course-black-start](courses/black-start/course.json) | Black start | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
+| [course-transformer-shortages](courses/transformer-shortages/course.json) | Transformer shortages | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
 | [course-data-center-power-distribution](courses/data-center-power-distribution/course.json) | Data center power distribution | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
 | [course-ai-electricity-demand](courses/ai-electricity-demand/course.json) | AI electricity demand | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
 | [course-small-modular-reactors](courses/small-modular-reactors/course.json) | Small modular reactors | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
 | [course-microgrids](courses/microgrids/course.json) | Microgrids | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
-| [course-study-circuit-theory-for-the-trading-desk](courses/study-circuit-theory-for-the-trading-desk/course.json) | Circuit theory for the trading desk | 1.1.0 | P | P | P | P | P | P | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (9/9 entries) |
+| [course-study-circuit-theory-for-the-trading-desk](courses/study-circuit-theory-for-the-trading-desk/course.json) | Circuit theory for the trading desk | 1.1.0 | P | P | P | P | P | P | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (9/9 entries) |
 | [course-study-power-from-fuel-to-busbar](courses/study-power-from-fuel-to-busbar/course.json) | Power from fuel to busbar | 1.0.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
 | [course-study-dispatch-and-the-cost-of-a-megawatt](courses/study-dispatch-and-the-cost-of-a-megawatt/course.json) | Dispatch and the cost of a megawatt | 1.0.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
 | [course-study-operating-a-synchronized-system](courses/study-operating-a-synchronized-system/course.json) | Operating a synchronized system | 1.0.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
@@ -340,7 +340,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-classical-mechanics](courses/classical-mechanics/course.json) | Classical mechanics | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-thermodynamics](courses/thermodynamics/course.json) | Thermodynamics | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-entropy](courses/entropy/course.json) | Entropy | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-electromagnetism](courses/electromagnetism/course.json) | Electromagnetism | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
+| [course-electromagnetism](courses/electromagnetism/course.json) | Electromagnetism | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
 | [course-nuclear-fission-and-fusion](courses/nuclear-fission-and-fusion/course.json) | Nuclear fission and fusion | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-quantum-mechanics](courses/quantum-mechanics/course.json) | Quantum mechanics | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-general-and-special-relativity](courses/general-and-special-relativity/course.json) | General and special relativity | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -398,7 +398,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-aquifer-depletion](courses/aquifer-depletion/course.json) | Aquifer depletion | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-desalination](courses/desalination/course.json) | Desalination | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-transboundary-river-disputes](courses/transboundary-river-disputes/course.json) | Transboundary river disputes | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-nile-water-politics](courses/nile-water-politics/course.json) | Nile water politics | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
+| [course-nile-water-politics](courses/nile-water-politics/course.json) | Nile water politics | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
 | [course-agricultural-automation](courses/agricultural-automation/course.json) | Agricultural automation | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-fisheries](courses/fisheries/course.json) | Fisheries | 1.3.0 | U | U | U | U | U | U | U | U | — |
 
