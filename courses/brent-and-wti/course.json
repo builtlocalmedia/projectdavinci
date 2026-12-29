@@ -3,7 +3,7 @@
   "title": "Brent and WTI",
   "description": "Brent reflects seaborne pricing. WTI futures connect to delivery at Cushing, Oklahoma.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4115,
+  "wordCount": 4088,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -81,8 +81,9 @@
       "title": "Foreign exchange",
       "markdown": "courses/brent-and-wti/lessons/004.md",
       "sourceIds": [
-        "source-brent-and-wti-004",
-        "source-brent-and-wti-004-reading-1"
+        "source-brent-and-wti-004-p1final-1",
+        "source-brent-and-wti-004-p1final-2",
+        "source-brent-and-wti-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-foreign-exchange",
@@ -103,7 +104,9 @@
     "shared-assets/p1-energy-oil-market-chain.png",
     "shared-assets/p1-energy-oil-market-balance.png",
     "shared-assets/p1-energy-pipeline-network.png",
-    "shared-assets/p1-energy-pipeline-balance.png"
+    "shared-assets/p1-energy-pipeline-balance.png",
+    "shared-assets/p1final-root-fx-chain.png",
+    "shared-assets/p1final-root-fx-margin.png"
   ],
   "sources": "courses/brent-and-wti/sources.json",
   "quizzes": "courses/brent-and-wti/quizzes.json",

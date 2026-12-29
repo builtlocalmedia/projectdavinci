@@ -3,7 +3,7 @@
   "title": "Container ship economics",
   "description": "A ship spreads voyage costs across paying containers. Empty return slots raise cost per loaded box.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4216,
+  "wordCount": 4345,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,12 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/container-ship-economics/lessons/003.md",
       "sourceIds": [
-        "source-container-ship-economics-003",
-        "source-container-ship-economics-003-reading-1"
+        "source-container-ship-economics-003-p1final-1",
+        "source-container-ship-economics-003-p1final-2",
+        "source-container-ship-economics-003-p1final-3",
+        "source-container-ship-economics-003-p1final-4",
+        "source-container-ship-economics-003-p1final-5",
+        "source-container-ship-economics-003-p1final-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -94,7 +98,9 @@
   ],
   "assets": [
     "shared-assets/audit-scale-cost.png",
-    "shared-assets/audit-scale-step.png"
+    "shared-assets/audit-scale-step.png",
+    "shared-assets/p1final-eng-marine-incoterms.png",
+    "shared-assets/p1final-eng-marine-premium.png"
   ],
   "sources": "courses/container-ship-economics/sources.json",
   "quizzes": "courses/container-ship-economics/quizzes.json",

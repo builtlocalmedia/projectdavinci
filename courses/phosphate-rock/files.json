@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/phosphate-rock/course.json",
-    "bytes": 3315,
-    "sha256": "843b8381b406e27819b5f48f5b8a3adb8b13973c4520b5ab3885eeed8de950da"
+    "bytes": 3832,
+    "sha256": "fd2fbbacf72500be10f70fc3828fbf8e8ec7080b0f5e0fcc1c7db24d850f0f6f"
   },
   {
     "path": "courses/phosphate-rock/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/phosphate-rock/lessons/002.md",
-    "bytes": 7264,
-    "sha256": "7fa37f04a3d73fbee43aaa99384ec91eddb1201e04a55726cde758a7f84553ca"
+    "bytes": 8389,
+    "sha256": "e048610d37d1d25f6e45de9887fd0d57679cd1bd73d115f6fbfb124d5bc19864"
   },
   {
     "path": "courses/phosphate-rock/lessons/003.md",
-    "bytes": 7290,
-    "sha256": "ee1c999a2dd61cf3ceba7291d28f097055d55df6b0b0cf725313e36c4e79c61a"
+    "bytes": 8171,
+    "sha256": "f6b1ad026eb6cd30fbb1c48a86785a36e191dc722a9e20b6880e078ecfed9a2f"
   },
   {
     "path": "courses/phosphate-rock/lessons/004.md",
-    "bytes": 6487,
-    "sha256": "a5e4ce4c510d30025302e7efebd9379652a217411d1aa083a9a11540b2190667"
+    "bytes": 7591,
+    "sha256": "a451fbafdb74f6ddd377a396956b9aa79ddb07ca01be57e5ddf56d1498cdfb7f"
   },
   {
     "path": "courses/phosphate-rock/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/phosphate-rock/sources.json",
-    "bytes": 2039,
-    "sha256": "9b6f7338c41a1c3d7e0a0ab1b3799f9c4805afcda32f6fb17f07387ba9016b03"
+    "bytes": 3771,
+    "sha256": "0826dda3cad44fe1d32bd9d52cc7f8d3977bdebf6ddd503160df98cbac8687c8"
   },
   {
     "path": "shared-assets/p1-materials-phosphate-rock-chain.png",
@@ -45,8 +45,33 @@
     "sha256": "8116b98f6238fbf78b3350f29119c921c28a1b3279355e46f1f2d2723ba642f4"
   },
   {
-    "path": "shared-assets/pdv-264.png",
-    "bytes": 28330,
-    "sha256": "86d864b995a191c949acb39a766e3363cc80a79fd02ba1d7a3c445938ff621b7"
+    "path": "shared-assets/p1final-food-econ-budget.png",
+    "bytes": 70441,
+    "sha256": "6fd5ab0fea3adde70e2c2412c37bdba6238d5ca7233ea448548a76550db84341"
+  },
+  {
+    "path": "shared-assets/p1final-food-econ-productivity.png",
+    "bytes": 59543,
+    "sha256": "85b3ddaf8b057f0fbddaf4fb2d900a3cfb378f994e5e47faf741582f9ee02706"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-content.png",
+    "bytes": 69893,
+    "sha256": "b12a66d938b8ee9471773f6de7e41e582271ccfe95352c82804653aaa22dc847"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-routes.png",
+    "bytes": 87832,
+    "sha256": "c909fbb0e95010a620465fd9758ee16513d405ad7d8315ec55731b9987edc633"
+  },
+  {
+    "path": "shared-assets/p1final-food-production-balance.png",
+    "bytes": 98167,
+    "sha256": "596cd081e358d3a35b53d353d707fb003906fe83b8029ea30734eaec59ff5427"
+  },
+  {
+    "path": "shared-assets/p1final-food-production-volume.png",
+    "bytes": 74612,
+    "sha256": "c525f59299d00035e8be8f6c78d3effe7fd27f19dbf63b632bcad7f6f659f51b"
   }
 ]

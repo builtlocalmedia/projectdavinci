@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/agricultural-economics/course.json",
-    "bytes": 3294,
-    "sha256": "e4bb6a0cba762d3c39f8449dc5a55f789c680f8660335146edf8a7ffaf9479a4"
+    "bytes": 3865,
+    "sha256": "f8a7164ce936c7fccf492c4e489523390a76d4661b0635a700316babc651ca03"
   },
   {
     "path": "courses/agricultural-economics/lessons/001.md",
-    "bytes": 7290,
-    "sha256": "ee1c999a2dd61cf3ceba7291d28f097055d55df6b0b0cf725313e36c4e79c61a"
+    "bytes": 8171,
+    "sha256": "f6b1ad026eb6cd30fbb1c48a86785a36e191dc722a9e20b6880e078ecfed9a2f"
   },
   {
     "path": "courses/agricultural-economics/lessons/002.md",
-    "bytes": 6708,
-    "sha256": "ba05d17591cd47e47443d9b0a785920ef9ea3dc4567e8f157c5a6954f87bcbb2"
+    "bytes": 7434,
+    "sha256": "ed814a4e75a06494fe96e714ee80a204797421ff0426f314298dfc09ac142e87"
   },
   {
     "path": "courses/agricultural-economics/lessons/003.md",
-    "bytes": 7264,
-    "sha256": "7fa37f04a3d73fbee43aaa99384ec91eddb1201e04a55726cde758a7f84553ca"
+    "bytes": 8389,
+    "sha256": "e048610d37d1d25f6e45de9887fd0d57679cd1bd73d115f6fbfb124d5bc19864"
   },
   {
     "path": "courses/agricultural-economics/lessons/004.md",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/agricultural-economics/sources.json",
-    "bytes": 1958,
-    "sha256": "108993229da48b70e6939a395d2844a04c311096c6038f11f250ca08a9c3f7ce"
+    "bytes": 3960,
+    "sha256": "86329cf7d27d795964f09e7aa548de2efc51569a1d5d410e36b05ae1aa570b63"
+  },
+  {
+    "path": "shared-assets/p1final-food-econ-budget.png",
+    "bytes": 70441,
+    "sha256": "6fd5ab0fea3adde70e2c2412c37bdba6238d5ca7233ea448548a76550db84341"
+  },
+  {
+    "path": "shared-assets/p1final-food-econ-productivity.png",
+    "bytes": 59543,
+    "sha256": "85b3ddaf8b057f0fbddaf4fb2d900a3cfb378f994e5e47faf741582f9ee02706"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-content.png",
+    "bytes": 69893,
+    "sha256": "b12a66d938b8ee9471773f6de7e41e582271ccfe95352c82804653aaa22dc847"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-routes.png",
+    "bytes": 87832,
+    "sha256": "c909fbb0e95010a620465fd9758ee16513d405ad7d8315ec55731b9987edc633"
+  },
+  {
+    "path": "shared-assets/p1final-food-grain-crush.png",
+    "bytes": 84276,
+    "sha256": "cecf8c9bd2d2eea85c5888ce4bb6502c6841a07563e96d032f0e740b0a8cbc20"
+  },
+  {
+    "path": "shared-assets/p1final-food-grain-stock.png",
+    "bytes": 75645,
+    "sha256": "003fffd3fce43d100c3019a51a6c5f8f53a36b1df797827bebe9bd50c9decd67"
   }
 ]

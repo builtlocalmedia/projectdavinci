@@ -3,7 +3,7 @@
   "title": "Graphite",
   "description": "Graphite stores lithium in many battery anodes. Both natural and synthetic routes require processing.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4012,
+  "wordCount": 4174,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -80,8 +80,9 @@
       "title": "Supply chain resilience",
       "markdown": "courses/graphite/lessons/004.md",
       "sourceIds": [
-        "source-graphite-004",
-        "source-graphite-004-reading-1"
+        "source-graphite-004-p1final-1",
+        "source-graphite-004-p1final-2",
+        "source-graphite-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -102,7 +103,9 @@
     "shared-assets/p1-materials-graphite-chain.png",
     "shared-assets/p1-materials-graphite-data.png",
     "shared-assets/p1-materials-lithium-chain.png",
-    "shared-assets/p1-materials-lithium-data.png"
+    "shared-assets/p1-materials-lithium-data.png",
+    "shared-assets/p1final-eng-chain-network.png",
+    "shared-assets/p1final-eng-chain-buffer.png"
   ],
   "sources": "courses/graphite/sources.json",
   "quizzes": "courses/graphite/quizzes.json",

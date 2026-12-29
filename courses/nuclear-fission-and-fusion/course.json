@@ -3,7 +3,7 @@
   "title": "Nuclear fission and fusion",
   "description": "Splitting heavy nuclei or combining suitable light nuclei can release binding energy.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 28,
-  "wordCount": 5584,
+  "estimatedMinutes": 29,
+  "wordCount": 5696,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "Nuclear fission and fusion",
       "markdown": "courses/nuclear-fission-and-fusion/lessons/001.md",
       "sourceIds": [
-        "source-nuclear-fission-and-fusion-001",
-        "source-nuclear-fission-and-fusion-001-reading-1"
+        "source-nuclear-fission-and-fusion-001-p1final-1",
+        "source-nuclear-fission-and-fusion-001-p1final-2",
+        "source-nuclear-fission-and-fusion-001-p1final-3",
+        "source-nuclear-fission-and-fusion-001-p1final-4",
+        "source-nuclear-fission-and-fusion-001-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fission-and-fusion",
@@ -110,7 +113,9 @@
     "shared-assets/wave4-smr-series-cost.png",
     "shared-assets/wave4-smr-milestones.png",
     "shared-assets/audit-fuel-chain.png",
-    "shared-assets/audit-fuel-capacity.png"
+    "shared-assets/audit-fuel-capacity.png",
+    "shared-assets/p1final-eng-nuclear-chain.png",
+    "shared-assets/p1final-eng-nuclear-nif.png"
   ],
   "sources": "courses/nuclear-fission-and-fusion/sources.json",
   "quizzes": "courses/nuclear-fission-and-fusion/quizzes.json",

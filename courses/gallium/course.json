@@ -3,7 +3,7 @@
   "title": "Gallium",
   "description": "Gallium is largely recovered during processing of other ores. Gallium nitride supports high-power electronics.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3812,
+  "estimatedMinutes": 22,
+  "wordCount": 4332,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Semiconductor physics",
       "markdown": "courses/gallium/lessons/002.md",
       "sourceIds": [
-        "source-gallium-002",
-        "source-gallium-002-reading-1"
+        "source-gallium-002-p1final-1",
+        "source-gallium-002-p1final-2",
+        "source-gallium-002-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -61,9 +62,10 @@
       "title": "Chipmaking equipment",
       "markdown": "courses/gallium/lessons/003.md",
       "sourceIds": [
-        "source-gallium-003",
-        "source-gallium-003-reading-1",
-        "source-gallium-003-reading-2"
+        "source-gallium-003-p1final-1",
+        "source-gallium-003-p1final-2",
+        "source-gallium-003-p1final-3",
+        "source-gallium-003-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chipmaking-equipment",
@@ -77,9 +79,9 @@
       "title": "Chip export controls",
       "markdown": "courses/gallium/lessons/004.md",
       "sourceIds": [
-        "source-gallium-004",
-        "source-gallium-004-reading-1",
-        "source-gallium-004-reading-2"
+        "source-gallium-004-p1final-1",
+        "source-gallium-004-p1final-2",
+        "source-gallium-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-export-controls",
@@ -96,7 +98,13 @@
   ],
   "assets": [
     "shared-assets/p1-materials-gallium-chain.png",
-    "shared-assets/p1-materials-gallium-data.png"
+    "shared-assets/p1-materials-gallium-data.png",
+    "shared-assets/p1final-semi-physics-bands.png",
+    "shared-assets/p1final-semi-physics-gate.png",
+    "shared-assets/p1final-semi-tools-ecosystem.png",
+    "shared-assets/p1final-semi-tools-capacity.png",
+    "shared-assets/p1final-semi-controls-channels.png",
+    "shared-assets/p1final-semi-controls-stock.png"
   ],
   "sources": "courses/gallium/sources.json",
   "quizzes": "courses/gallium/quizzes.json",

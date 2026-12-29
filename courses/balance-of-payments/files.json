@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/balance-of-payments/course.json",
-    "bytes": 3268,
-    "sha256": "d89f866edf4edff7d4bef8b253b57d7f842b5ec42c7ff4fc13833c5b1393ffcb"
+    "bytes": 3427,
+    "sha256": "a1d931daa2c146927d1946ddb526e86759db8691c7a01d60980e61e1ac7f7010"
   },
   {
     "path": "courses/balance-of-payments/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/balance-of-payments/lessons/003.md",
-    "bytes": 6749,
-    "sha256": "411d472b12e31848ece63a43961d6edfb7718fdccd700a0dc61c4dd685f73706"
+    "bytes": 7092,
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904"
   },
   {
     "path": "courses/balance-of-payments/lessons/004.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/balance-of-payments/sources.json",
-    "bytes": 2008,
-    "sha256": "a94232d1d0b544741edadddcc2242e969baecef14f4886620d99d45413fd3fd1"
+    "bytes": 2490,
+    "sha256": "071d5f14398720e7bcd9f97fd090b8fecaf7cf48b1fd8470dbbae6ebb06abe31"
+  },
+  {
+    "path": "shared-assets/p1final-root-fx-chain.png",
+    "bytes": 110225,
+    "sha256": "fc4fc8d609b227c62dfbcc9e156e61fa131ff7fc72dfcb1c5df937e612d2b99d"
+  },
+  {
+    "path": "shared-assets/p1final-root-fx-margin.png",
+    "bytes": 64969,
+    "sha256": "10dae758b5c3fc535145622264dc42c161a61dd65daff65b9a7ca6a4c8bab9ac"
   }
 ]

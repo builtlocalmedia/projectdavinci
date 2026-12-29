@@ -3,7 +3,7 @@
   "title": "TSMC Samsung Intel",
   "description": "TSMC focuses on foundry services. Samsung and Intel also design products.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4254,
+  "wordCount": 4313,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,10 @@
       "title": "Chip fabrication",
       "markdown": "courses/tsmc-samsung-intel/lessons/003.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-003",
-        "source-tsmc-samsung-intel-003-reading-1"
+        "source-tsmc-samsung-intel-003-p1final-1",
+        "source-tsmc-samsung-intel-003-p1final-2",
+        "source-tsmc-samsung-intel-003-p1final-3",
+        "source-tsmc-samsung-intel-003-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -94,7 +96,9 @@
     "course-chipmaking-equipment"
   ],
   "assets": [
-    "shared-assets/pdv-13.png"
+    "shared-assets/pdv-13.png",
+    "shared-assets/p1final-semi-fab-flow.png",
+    "shared-assets/p1final-semi-fab-stack.png"
   ],
   "sources": "courses/tsmc-samsung-intel/sources.json",
   "quizzes": "courses/tsmc-samsung-intel/quizzes.json",

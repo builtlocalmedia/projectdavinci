@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/thermodynamics/course.json",
-    "bytes": 3269,
-    "sha256": "13282518449247e9d9a6e83690e403a417a7faf73fdc3f760a04a024374cf527"
+    "bytes": 3717,
+    "sha256": "f0ee003abb9b798bdabdad8e30423a1868bfe36d3734fcee0a479aa43482d654"
   },
   {
     "path": "courses/thermodynamics/lessons/001.md",
-    "bytes": 6511,
-    "sha256": "63ffe4587dce0729aed014fd009034f8c75fab8fe42efb83cf47faed5f3328da"
+    "bytes": 7930,
+    "sha256": "80150548646a52d0de5edfa13b87ea09c6f6e0ba92fdc1a8582a42290239a854"
   },
   {
     "path": "courses/thermodynamics/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/thermodynamics/lessons/003.md",
-    "bytes": 6438,
-    "sha256": "d8f25947af0efeabb3b6c19bee76de4b0af25e12b3a7122559080df940ce74f4"
+    "bytes": 7817,
+    "sha256": "c4b4ef280e72fcc54b634832f3f31554e2eb07845d557f175052c008f00c9eea"
   },
   {
     "path": "courses/thermodynamics/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/thermodynamics/sources.json",
-    "bytes": 2216,
-    "sha256": "af7407bed9845dda4d056042add1e4218830aae6ffc13ebfd2c84697c44387d2"
+    "bytes": 3792,
+    "sha256": "ecefb2eceee91826acb7d9315a1c37d689f5c96c84534ca7a309b54802b57060"
   },
   {
     "path": "shared-assets/audit-cooling-flow.png",
@@ -43,5 +43,25 @@
     "path": "shared-assets/audit-cooling-loop.png",
     "bytes": 97357,
     "sha256": "68df146d0024a4d2d615ed241141fdfb439090416601e267a6be6905e1687a85"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-flow.png",
+    "bytes": 89871,
+    "sha256": "6e4101e0ab986188ef0e21b9627e90e5189e89f7d4236e025e3d7fe3398b1ae8"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-power.png",
+    "bytes": 62893,
+    "sha256": "9529132b371d032d81f2773a4763b9acd4cbd127b8977a9b316eceb0beb2df01"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-carnot.png",
+    "bytes": 90886,
+    "sha256": "3c0540da6a72ade65128f2661f736e312acfa6df9c0611573ec074b3e80c4264"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-flow.png",
+    "bytes": 74863,
+    "sha256": "4fc12fa0a1c5fafe52e06bb744eed8d149c1cddac76011c0a610be9b03c2e153"
   }
 ]

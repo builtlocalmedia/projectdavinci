@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/brent-and-wti/course.json",
-    "bytes": 3527,
-    "sha256": "3214ee1ede1ebc9bf373956877d5d5d2d3ad25a9b137873aa5738b6ba116e6a5"
+    "bytes": 3678,
+    "sha256": "5881ae4bb792e00a1e641c765e61cd835fae9f23af57aa9016b7dd65694d8730"
   },
   {
     "path": "courses/brent-and-wti/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/brent-and-wti/lessons/004.md",
-    "bytes": 6749,
-    "sha256": "411d472b12e31848ece63a43961d6edfb7718fdccd700a0dc61c4dd685f73706"
+    "bytes": 7092,
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904"
   },
   {
     "path": "courses/brent-and-wti/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/brent-and-wti/sources.json",
-    "bytes": 3130,
-    "sha256": "c79a05eb6836a8f7b75b37a094baed22a6727df2f90ac7ae3c64f3825e49e090"
+    "bytes": 3600,
+    "sha256": "3cf42de1287c0ab40944d0c80365fa64990baed213f31aba545fe54407d8064b"
   },
   {
     "path": "shared-assets/p1-energy-benchmark-cost.png",
@@ -63,5 +63,15 @@
     "path": "shared-assets/p1-energy-pipeline-network.png",
     "bytes": 43593,
     "sha256": "88b3f999c0729ed26f4e3676eeb006d31c9c3a4b4af0d43d1498dc5f2456b415"
+  },
+  {
+    "path": "shared-assets/p1final-root-fx-chain.png",
+    "bytes": 110225,
+    "sha256": "fc4fc8d609b227c62dfbcc9e156e61fa131ff7fc72dfcb1c5df937e612d2b99d"
+  },
+  {
+    "path": "shared-assets/p1final-root-fx-margin.png",
+    "bytes": 64969,
+    "sha256": "10dae758b5c3fc535145622264dc42c161a61dd65daff65b9a7ca6a4c8bab9ac"
   }
 ]

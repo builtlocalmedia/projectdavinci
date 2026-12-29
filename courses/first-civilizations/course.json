@@ -3,7 +3,7 @@
   "title": "First civilizations",
   "description": "Early cities concentrated labor and surplus. Administration helped provision people outside farming.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3970,
+  "estimatedMinutes": 21,
+  "wordCount": 4086,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,9 @@
       "title": "Global food production",
       "markdown": "courses/first-civilizations/lessons/004.md",
       "sourceIds": [
-        "source-first-civilizations-004",
-        "source-first-civilizations-004-reading-1"
+        "source-first-civilizations-004-p1final-1",
+        "source-first-civilizations-004-p1final-2",
+        "source-first-civilizations-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-food-production",
@@ -93,7 +94,8 @@
     "course-assyrian-empire"
   ],
   "assets": [
-    "shared-assets/pdv-264.png"
+    "shared-assets/p1final-food-production-volume.png",
+    "shared-assets/p1final-food-production-balance.png"
   ],
   "sources": "courses/first-civilizations/sources.json",
   "quizzes": "courses/first-civilizations/quizzes.json",

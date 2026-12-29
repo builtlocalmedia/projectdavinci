@@ -3,7 +3,7 @@
   "title": "Nuclear fuel cycle",
   "description": "Mining, conversion, fuel preparation and reactor operation are distinct industrial stages.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 28,
-  "wordCount": 5575,
+  "estimatedMinutes": 29,
+  "wordCount": 5687,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -65,8 +65,11 @@
       "title": "Nuclear fission and fusion",
       "markdown": "courses/nuclear-fuel-cycle/lessons/003.md",
       "sourceIds": [
-        "source-nuclear-fuel-cycle-003",
-        "source-nuclear-fuel-cycle-003-reading-1"
+        "source-nuclear-fuel-cycle-003-p1final-1",
+        "source-nuclear-fuel-cycle-003-p1final-2",
+        "source-nuclear-fuel-cycle-003-p1final-3",
+        "source-nuclear-fuel-cycle-003-p1final-4",
+        "source-nuclear-fuel-cycle-003-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fission-and-fusion",
@@ -114,7 +117,9 @@
     "shared-assets/audit-fuel-chain.png",
     "shared-assets/audit-fuel-capacity.png",
     "shared-assets/audit-uranium-origin.png",
-    "shared-assets/audit-uranium-contract.png"
+    "shared-assets/audit-uranium-contract.png",
+    "shared-assets/p1final-eng-nuclear-chain.png",
+    "shared-assets/p1final-eng-nuclear-nif.png"
   ],
   "sources": "courses/nuclear-fuel-cycle/sources.json",
   "quizzes": "courses/nuclear-fuel-cycle/quizzes.json",

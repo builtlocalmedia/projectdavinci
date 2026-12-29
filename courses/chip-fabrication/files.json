@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/chip-fabrication/course.json",
-    "bytes": 3227,
-    "sha256": "e0745664a5634905449727d52c384c69d85d7a18ba0a3d0df95de2e2fe73f9ed"
+    "bytes": 3794,
+    "sha256": "22afa2c720b70b5aa24ec5b45d2e0ab36ff1721f4ab26bd50c31eb2e985ab00e"
   },
   {
     "path": "courses/chip-fabrication/lessons/001.md",
-    "bytes": 7110,
-    "sha256": "b55479cf67954a31abb60ad260db1f71a58bb7d4b4dee596014f6f82b8912169"
+    "bytes": 8002,
+    "sha256": "35a62b94f944bd36bb039e01be4634ec2a3d19a142b93d46e1d7080ae0e4649c"
   },
   {
     "path": "courses/chip-fabrication/lessons/002.md",
-    "bytes": 6520,
-    "sha256": "039c9238fe97a54351b2a0f16a203de2621237d4b9e584763afab1398d232d65"
+    "bytes": 7693,
+    "sha256": "f0233f9a11cdc5f5264044f6b62a1a5389670fc84e112207a4222e4d39e185fe"
   },
   {
     "path": "courses/chip-fabrication/lessons/003.md",
-    "bytes": 6685,
-    "sha256": "0a79436f7ed5fd3171eb65959dd9097241ce40fd039c79f826a4563430b79263"
+    "bytes": 7118,
+    "sha256": "9326ed3cd5e415dc93df26a69e65055adfaf83a96ee33e98343533f0e735375a"
   },
   {
     "path": "courses/chip-fabrication/lessons/004.md",
-    "bytes": 7200,
-    "sha256": "5ebca0c9a743abdda2490a31fa04bcbfa6e60db9ab20d434b176e7869bb9f314"
+    "bytes": 7402,
+    "sha256": "eb13c474789346de794899d54fd7b916ac78db47a410a3c85e21e0cebc4f45ec"
   },
   {
     "path": "courses/chip-fabrication/quizzes.json",
@@ -31,17 +31,47 @@
   },
   {
     "path": "courses/chip-fabrication/sources.json",
-    "bytes": 2234,
-    "sha256": "48defea357bfa25dbc3b8b5c2c0cea167db9294ff9550099eb1e61db40661ee1"
+    "bytes": 3589,
+    "sha256": "94dc2fb4a0ac7c91a1fe662880159ec6c139ea0373d045906f44ce8ef263dc7e"
   },
   {
-    "path": "shared-assets/pdv-133.png",
-    "bytes": 26252,
-    "sha256": "c087f7d007e18e5c83647524869926eac08e00d5bd92c520a3f7065f424a8810"
+    "path": "shared-assets/p1final-semi-fab-flow.png",
+    "bytes": 84090,
+    "sha256": "18588a8b10591ffe56f598a8d785c58f1d969329197e6682e636bb98507ff0a8"
   },
   {
-    "path": "shared-assets/pdv-138.png",
-    "bytes": 32253,
-    "sha256": "bf36f1a8678131192703dff77aabed27da7104d06db1b6378851566526578faa"
+    "path": "shared-assets/p1final-semi-fab-stack.png",
+    "bytes": 72467,
+    "sha256": "209de8a52e4b36f3de7ce94a576395fbd55aeda4693afd5cd569716e33cb6356"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-flow.png",
+    "bytes": 67059,
+    "sha256": "df58e7c16ab855d42502938592c095bd742b4b8f8b57ebcd94f96623c483fe93"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-overlay.png",
+    "bytes": 59819,
+    "sha256": "c47bde770cd1fea08a3fc66175e39831f8138a8f6cbd1e298763bc871df0128b"
+  },
+  {
+    "path": "shared-assets/p1final-semi-wafers-area.png",
+    "bytes": 88945,
+    "sha256": "2b7478e62e4ad042275aa44ec077cda6969b35dea7ed056dfe5bdf54ef1b9afb"
+  },
+  {
+    "path": "shared-assets/p1final-semi-wafers-flow.png",
+    "bytes": 89325,
+    "sha256": "1eced4e1f7a14169f8163c9b179df8b0b5a6c6ba25719d43aecfb00758b24fb0"
+  },
+  {
+    "path": "shared-assets/p1final-semi-yield-cost.png",
+    "bytes": 100520,
+    "sha256": "7d3e45c2c8958207989e8cc3ca99a95fd8f552a8c057544057704f175151a7ff"
+  },
+  {
+    "path": "shared-assets/p1final-semi-yield-poisson.png",
+    "bytes": 129548,
+    "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
   }
 ]

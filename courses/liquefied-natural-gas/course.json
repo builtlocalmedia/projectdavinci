@@ -3,7 +3,7 @@
   "title": "Liquefied natural gas",
   "description": "Cooling natural gas to about −162°C makes ocean transport practical. Terminals return it to gas.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3870,
+  "wordCount": 3818,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -63,8 +63,7 @@
       "title": "Strait of Hormuz",
       "markdown": "courses/liquefied-natural-gas/lessons/003.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-003",
-        "source-liquefied-natural-gas-003-reading-1"
+        "source-liquefied-natural-gas-003-p1final-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-hormuz",
@@ -96,14 +95,14 @@
     "course-marine-insurance-and-freight"
   ],
   "assets": [
-    "shared-assets/pdv-20.png",
-    "shared-assets/pdv-2000.png",
     "shared-assets/audit-europe-flow.png",
     "shared-assets/audit-europe-refill.png",
     "shared-assets/p1-energy-lng-chain.png",
     "shared-assets/p1-energy-lng-energy.png",
     "shared-assets/p1-energy-gas-production.png",
-    "shared-assets/p1-energy-gas-heating.png"
+    "shared-assets/p1-energy-gas-heating.png",
+    "shared-assets/p1final-root-hormuz-trade.png",
+    "shared-assets/p1final-root-hormuz-balance.png"
   ],
   "sources": "courses/liquefied-natural-gas/sources.json",
   "quizzes": "courses/liquefied-natural-gas/quizzes.json",

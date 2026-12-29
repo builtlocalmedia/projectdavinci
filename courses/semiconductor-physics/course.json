@@ -3,7 +3,7 @@
   "title": "Semiconductor physics",
   "description": "Doping changes populations of mobile carriers. Electric fields can control conduction.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3937,
+  "estimatedMinutes": 22,
+  "wordCount": 4239,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Semiconductor physics",
       "markdown": "courses/semiconductor-physics/lessons/001.md",
       "sourceIds": [
-        "source-semiconductor-physics-001",
-        "source-semiconductor-physics-001-reading-1"
+        "source-semiconductor-physics-001-p1final-1",
+        "source-semiconductor-physics-001-p1final-2",
+        "source-semiconductor-physics-001-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -61,8 +62,9 @@
       "title": "Silicon wafers",
       "markdown": "courses/semiconductor-physics/lessons/003.md",
       "sourceIds": [
-        "source-semiconductor-physics-003",
-        "source-semiconductor-physics-003-reading-1"
+        "source-semiconductor-physics-003-p1final-1",
+        "source-semiconductor-physics-003-p1final-2",
+        "source-semiconductor-physics-003-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-silicon-wafers",
@@ -93,9 +95,12 @@
     "course-asml-euv"
   ],
   "assets": [
-    "shared-assets/pdv-133.png",
     "shared-assets/p1-materials-gallium-chain.png",
-    "shared-assets/p1-materials-gallium-data.png"
+    "shared-assets/p1-materials-gallium-data.png",
+    "shared-assets/p1final-semi-physics-bands.png",
+    "shared-assets/p1final-semi-physics-gate.png",
+    "shared-assets/p1final-semi-wafers-flow.png",
+    "shared-assets/p1final-semi-wafers-area.png"
   ],
   "sources": "courses/semiconductor-physics/sources.json",
   "quizzes": "courses/semiconductor-physics/quizzes.json",

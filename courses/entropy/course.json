@@ -3,7 +3,7 @@
   "title": "Entropy",
   "description": "Entropy relates to how many microscopic configurations realize a macroscopic state.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3984,
+  "estimatedMinutes": 23,
+  "wordCount": 4467,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,10 @@
       "title": "Thermodynamics",
       "markdown": "courses/entropy/lessons/002.md",
       "sourceIds": [
-        "source-entropy-002",
-        "source-entropy-002-reading-1"
+        "source-entropy-002-p1final-1",
+        "source-entropy-002-p1final-2",
+        "source-entropy-002-p1final-3",
+        "source-entropy-002-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -76,8 +78,11 @@
       "title": "Materials science",
       "markdown": "courses/entropy/lessons/004.md",
       "sourceIds": [
-        "source-entropy-004",
-        "source-entropy-004-reading-1"
+        "source-entropy-004-p1final-1",
+        "source-entropy-004-p1final-2",
+        "source-entropy-004-p1final-3",
+        "source-entropy-004-p1final-4",
+        "source-entropy-004-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-materials-science",
@@ -92,7 +97,12 @@
     "course-nuclear-fission-and-fusion",
     "course-quantum-mechanics"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1final-eng-thermo-flow.png",
+    "shared-assets/p1final-eng-thermo-carnot.png",
+    "shared-assets/p1final-eng-materials-chain.png",
+    "shared-assets/p1final-eng-materials-stress.png"
+  ],
   "sources": "courses/entropy/sources.json",
   "quizzes": "courses/entropy/quizzes.json",
   "guideId": "discipline-physics-engineering"

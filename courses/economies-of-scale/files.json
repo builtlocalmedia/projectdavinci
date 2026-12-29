@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/economies-of-scale/course.json",
-    "bytes": 3390,
-    "sha256": "8ae1a82cda4388be37a3cee3bd261a7b68c0666c8294cf1e07ec63244a558fcb"
+    "bytes": 3468,
+    "sha256": "ce86a5723852a379b074ec0e414b496b3df7509cacb598485231cd141659219f"
   },
   {
     "path": "courses/economies-of-scale/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/economies-of-scale/lessons/003.md",
-    "bytes": 7200,
-    "sha256": "5ebca0c9a743abdda2490a31fa04bcbfa6e60db9ab20d434b176e7869bb9f314"
+    "bytes": 7402,
+    "sha256": "eb13c474789346de794899d54fd7b916ac78db47a410a3c85e21e0cebc4f45ec"
   },
   {
     "path": "courses/economies-of-scale/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/economies-of-scale/sources.json",
-    "bytes": 2357,
-    "sha256": "3205edb35ca3680d30254d1cb084f3ecbd521b9817444568053cddb5b7c99de7"
+    "bytes": 2490,
+    "sha256": "e159782a97e63bbee99a2ccaa3937ead83a3a2cc9e6237f335a1b86e0fb12201"
   },
   {
     "path": "shared-assets/audit-scale-cost.png",
@@ -45,8 +45,13 @@
     "sha256": "afa1a5c6c6b6c4a12c982ed60fefdd926642ae8d5efe57e599e2ad68b6ca09d1"
   },
   {
-    "path": "shared-assets/pdv-138.png",
-    "bytes": 32253,
-    "sha256": "bf36f1a8678131192703dff77aabed27da7104d06db1b6378851566526578faa"
+    "path": "shared-assets/p1final-semi-yield-cost.png",
+    "bytes": 100520,
+    "sha256": "7d3e45c2c8958207989e8cc3ca99a95fd8f552a8c057544057704f175151a7ff"
+  },
+  {
+    "path": "shared-assets/p1final-semi-yield-poisson.png",
+    "bytes": 129548,
+    "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
   }
 ]

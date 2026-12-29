@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/agricultural-automation/course.json",
-    "bytes": 3349,
-    "sha256": "c8c54e27ba734b46a358391502e437bfce240ad5d140fd20a968af4ac97d502f"
+    "bytes": 3803,
+    "sha256": "4f711d6f633efced8d6f180569653643191f1134efb9e667dd4a989b31d6b9c0"
   },
   {
     "path": "courses/agricultural-automation/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/agricultural-automation/lessons/002.md",
-    "bytes": 6084,
-    "sha256": "82211762aceaef6fd9dff4c361b3b9402697fd06c497dd2c8418622b8f9b2b98"
+    "bytes": 7887,
+    "sha256": "67f8c65dd8ff262b91ff0eb0a296288ec1f66478a219938b7b38d762d7fac6df"
   },
   {
     "path": "courses/agricultural-automation/lessons/003.md",
-    "bytes": 7290,
-    "sha256": "ee1c999a2dd61cf3ceba7291d28f097055d55df6b0b0cf725313e36c4e79c61a"
+    "bytes": 8171,
+    "sha256": "f6b1ad026eb6cd30fbb1c48a86785a36e191dc722a9e20b6880e078ecfed9a2f"
   },
   {
     "path": "courses/agricultural-automation/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/agricultural-automation/sources.json",
-    "bytes": 1963,
-    "sha256": "2f8dc5e24ccc1b04df951a7ae372148d613a2ada630aaf18b1b3c54639014ea1"
+    "bytes": 3551,
+    "sha256": "2c8679730fcf34cb7a527633e895eb6bbba73293474a61b1463e9312546c8006"
+  },
+  {
+    "path": "shared-assets/p1final-eng-robot-bottleneck.png",
+    "bytes": 71706,
+    "sha256": "b946937b5b6ae0b434b644b2a66487c055f9dd0ca612708695d9dda21eeaaed1"
+  },
+  {
+    "path": "shared-assets/p1final-eng-robot-loop.png",
+    "bytes": 83967,
+    "sha256": "2221f8d9b7f1bde7122cc7ff8906c2cb753c28f42a6ab6ebc77644d4c19ff798"
+  },
+  {
+    "path": "shared-assets/p1final-food-econ-budget.png",
+    "bytes": 70441,
+    "sha256": "6fd5ab0fea3adde70e2c2412c37bdba6238d5ca7233ea448548a76550db84341"
+  },
+  {
+    "path": "shared-assets/p1final-food-econ-productivity.png",
+    "bytes": 59543,
+    "sha256": "85b3ddaf8b057f0fbddaf4fb2d900a3cfb378f994e5e47faf741582f9ee02706"
   }
 ]

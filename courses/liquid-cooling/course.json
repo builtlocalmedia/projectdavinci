@@ -3,7 +3,7 @@
   "title": "Liquid cooling",
   "description": "Coolant carries heat from cold plates to a separate rejection system.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 28,
-  "wordCount": 5512,
+  "estimatedMinutes": 29,
+  "wordCount": 5732,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -63,8 +63,10 @@
       "title": "Thermodynamics",
       "markdown": "courses/liquid-cooling/lessons/003.md",
       "sourceIds": [
-        "source-liquid-cooling-003",
-        "source-liquid-cooling-003-reading-1"
+        "source-liquid-cooling-003-p1final-1",
+        "source-liquid-cooling-003-p1final-2",
+        "source-liquid-cooling-003-p1final-3",
+        "source-liquid-cooling-003-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -104,7 +106,9 @@
     "shared-assets/audit-cooling-loop.png",
     "shared-assets/audit-cooling-flow.png",
     "shared-assets/audit-ai-system.png",
-    "shared-assets/audit-ai-bottleneck.png"
+    "shared-assets/audit-ai-bottleneck.png",
+    "shared-assets/p1final-eng-thermo-flow.png",
+    "shared-assets/p1final-eng-thermo-carnot.png"
   ],
   "sources": "courses/liquid-cooling/sources.json",
   "quizzes": "courses/liquid-cooling/quizzes.json",

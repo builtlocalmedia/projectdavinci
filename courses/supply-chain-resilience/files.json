@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/supply-chain-resilience/course.json",
-    "bytes": 3297,
-    "sha256": "f6a53598b4f603c59ada1cc864d30574d17f2860ee0dd2f201e25761e102b74a"
+    "bytes": 3466,
+    "sha256": "a955b769a798e01d4dbc17bbdcd0572935c7c5dc28a8955ca4390560d6e47480"
   },
   {
     "path": "courses/supply-chain-resilience/lessons/001.md",
-    "bytes": 6693,
-    "sha256": "e8f2cb3714226ae599dea1713db4de2507334beaa983991ec2cfd9040ae3a2a9"
+    "bytes": 8038,
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827"
   },
   {
     "path": "courses/supply-chain-resilience/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/supply-chain-resilience/sources.json",
-    "bytes": 2115,
-    "sha256": "2e8efee01243407af40ac2d0491d0734ae7b8d7eb1c6f149eb301149aac6ca7f"
+    "bytes": 2630,
+    "sha256": "c08bbd764049530b9630957476c86256d8565f794d716391a449b0fd9d241cb4"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-buffer.png",
+    "bytes": 96547,
+    "sha256": "5be4d84bf248f5ac039c209f743d81a471553b8c782d299dc173a2a660adbe25"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-network.png",
+    "bytes": 84757,
+    "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
   }
 ]

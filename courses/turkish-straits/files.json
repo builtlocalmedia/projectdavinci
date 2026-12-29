@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/turkish-straits/course.json",
-    "bytes": 3250,
-    "sha256": "1c38babf9eda3880ba7ab1c0df30f78f42688e144bc971a367857bc33a998237"
+    "bytes": 3375,
+    "sha256": "c8195e53369dc230e129b58e5aa06bd08e7f1a2f79f4ae21eb1bede383e751e9"
   },
   {
     "path": "courses/turkish-straits/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/turkish-straits/lessons/004.md",
-    "bytes": 7420,
-    "sha256": "b61122da7d30b5e5b5bd20b4dc0d1e4310cf1ac1d67b14c5be4d30405d148d00"
+    "bytes": 6892,
+    "sha256": "12bbe3f5ae926ebc82e4638466f92c92d04ffb123c4391b89a66e8421b72d715"
   },
   {
     "path": "courses/turkish-straits/quizzes.json",
@@ -31,17 +31,22 @@
   },
   {
     "path": "courses/turkish-straits/sources.json",
-    "bytes": 2474,
-    "sha256": "c8b86576a970e2f3b15d5639c891941bfd551a5440b54534a3519052c5d8ee36"
+    "bytes": 2738,
+    "sha256": "94eca2c0dd5243beb2f897def2002f3bf597654c32063ad687e946de754ded66"
+  },
+  {
+    "path": "shared-assets/p1final-root-russia-gas.png",
+    "bytes": 64170,
+    "sha256": "df78a305fbfca24a06004262e7d8cb057bc282043550b1f83a128617d1fe12d7"
+  },
+  {
+    "path": "shared-assets/p1final-root-russia-net.png",
+    "bytes": 59592,
+    "sha256": "ff2bfab450d44a3fca83c13524f68226b55e16edf5a9a89f45ddaeddd2a7ccae"
   },
   {
     "path": "shared-assets/pdv-24.png",
     "bytes": 58748,
     "sha256": "14d5e292842f02c359cb36dc2de87a75c50c30bddae27fc0f9bd17fd72e9ffaa"
-  },
-  {
-    "path": "shared-assets/pdv-3.png",
-    "bytes": 60006,
-    "sha256": "7389fbdac41f65d5c983d3cd11544abcd5f817bb1b3ba39b2202c20bb53e73b1"
   }
 ]

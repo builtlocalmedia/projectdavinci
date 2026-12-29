@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/industrial-revolution/course.json",
-    "bytes": 3401,
-    "sha256": "9ed6a975724d41b6fd2f4ddfb35863e6e5abc809088fe0af82b1faff85af7eee"
+    "bytes": 3627,
+    "sha256": "7c706113cb684c2df600a0c228a4ab2e197a763f56cfe56cae23684abc0c6a86"
   },
   {
     "path": "courses/industrial-revolution/lessons/001.md",
-    "bytes": 6867,
-    "sha256": "197c6dfa9cb643d7c9d71fe30bdac6716adbeaee5de3146102996d174fe82de7"
+    "bytes": 8306,
+    "sha256": "eecd92d246282dcbcf57e4ae1156262a3ecaa3602aaa5c71eb7eab52643510d0"
   },
   {
     "path": "courses/industrial-revolution/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/industrial-revolution/sources.json",
-    "bytes": 1989,
-    "sha256": "290147a3efb55d71121ec6f764ffb326688c6a5147b9760556bdb79aa233c987"
+    "bytes": 2742,
+    "sha256": "6e302b4abf38d56030e5c516e282f1441dacc7a60834cad509428333776e54dd"
   },
   {
     "path": "shared-assets/p1-energy-coal-mass.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/p1-energy-coal-routes.png",
     "bytes": 54496,
     "sha256": "9b29e1f85f7d6eaffbe2e13431fa3d30340d7314b1598f10e8a8cf4f44bb629b"
+  },
+  {
+    "path": "shared-assets/p1final-eng-industry-capacity.png",
+    "bytes": 74351,
+    "sha256": "7e28aa58bc86a31ef60853d265ee3407b42468c255b0285e59ff21529361df00"
+  },
+  {
+    "path": "shared-assets/p1final-eng-industry-system.png",
+    "bytes": 79595,
+    "sha256": "ac53f0de902c3847bb5251aea4acb2deb0af76437ddcfa35ed0d8996047853ae"
   }
 ]

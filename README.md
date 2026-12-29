@@ -17,7 +17,7 @@ See [authoring](CONTENT_AUTHORING.md) before editing. For country profiles, foll
 
 The [PDV lesson standard](PDV_LESSON_STANDARD.md) defines the instructional, research, visual and verification requirements for future content and revisions. The [curriculum quality register](CURRICULUM_QUALITY_REGISTER.md) tracks compliance independently of publication status. Power Grids & Electricity is the completed modernization production pilot. The [final editorial and integration audit](POWER_GRIDS_FINAL_AUDIT.md) records the 160-entry reconciliation, canonical-copy parity, optional reading path, and remaining verification limitations.
 
-The [Priority 1 modernization](PRIORITY1_MODERNIZATION.md) covers all 66 canonical readings in Energy, Critical Materials and Commodity Markets & Trading (60 newly rewritten and six preserved), including 120 new original explanatory graphics. The release review records the remaining external-origin legacy connections separately.
+The [Priority 1 modernization](PRIORITY1_MODERNIZATION.md) covers all 66 canonical readings in Energy, Critical Materials and Commodity Markets & Trading (60 newly rewritten and six preserved), including 120 new original explanatory graphics. The [final connection audit](PRIORITY1_FINAL_AUDIT.md) completes the 48 remaining external-origin readings, bringing all 162 Priority 1 entries onto modernized bodies, and records the 66 additional original graphics and source checks.
 
 ## Edition 1.4.0
 

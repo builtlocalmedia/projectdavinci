@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/quantum-mechanics/course.json",
-    "bytes": 3385,
-    "sha256": "b87cc5104baccc65a5933a2951a4234a5bc7f9c33c224e307c32fcac97a6c499"
+    "bytes": 3548,
+    "sha256": "9c6ef09c54e340abde194abc5fe8fd5180c64874e3c9421bcb02ea7ce6d7f558"
   },
   {
     "path": "courses/quantum-mechanics/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/quantum-mechanics/lessons/003.md",
-    "bytes": 6383,
-    "sha256": "acead4f274dc4529ebebaa02deb3fffcdc1711759c3622310e4717576cd2e5c7"
+    "bytes": 8283,
+    "sha256": "a7cc18e9d550123f0db6d34168c330cd6cf988a99e2d09fb13acfecf46e236aa"
   },
   {
     "path": "courses/quantum-mechanics/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/quantum-mechanics/sources.json",
-    "bytes": 2166,
-    "sha256": "35fd6db9b91256f1ec5d3a5bc10a8b56dc07619e00c1e34af813c6865ca394f8"
+    "bytes": 2661,
+    "sha256": "76d2235dc5fdf7506575c4fab9ff4562abe3c8f9e72e712c287c94c2e03f9445"
   },
   {
     "path": "shared-assets/audit-em-energy.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/audit-em-flux.png",
     "bytes": 87742,
     "sha256": "e3cfc3eebd3b6d4ce53e359140460da509dd6da7d28da66f0f99afcef14bc5ff"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-bands.png",
+    "bytes": 83166,
+    "sha256": "54cd40904902ceb96e9c6326f2eeb76e39c51acc31bd6c617ec2c6f6a1f8a654"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-gate.png",
+    "bytes": 70717,
+    "sha256": "e7992f9a1c062cc76988441fb90ff1c3e1a6a10f1c3814fa6f79bd7bf51d56bd"
   }
 ]

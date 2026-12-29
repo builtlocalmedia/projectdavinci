@@ -3,7 +3,7 @@
   "title": "Materials science",
   "description": "Composition and processing shape microstructure, which affects bulk properties.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 19,
-  "wordCount": 3737,
+  "estimatedMinutes": 22,
+  "wordCount": 4252,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "Materials science",
       "markdown": "courses/materials-science/lessons/001.md",
       "sourceIds": [
-        "source-materials-science-001",
-        "source-materials-science-001-reading-1"
+        "source-materials-science-001-p1final-1",
+        "source-materials-science-001-p1final-2",
+        "source-materials-science-001-p1final-3",
+        "source-materials-science-001-p1final-4",
+        "source-materials-science-001-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-materials-science",
@@ -46,8 +49,9 @@
       "title": "Semiconductor physics",
       "markdown": "courses/materials-science/lessons/002.md",
       "sourceIds": [
-        "source-materials-science-002",
-        "source-materials-science-002-reading-1"
+        "source-materials-science-002-p1final-1",
+        "source-materials-science-002-p1final-2",
+        "source-materials-science-002-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -94,7 +98,11 @@
   ],
   "assets": [
     "shared-assets/p1-materials-titanium-chain.png",
-    "shared-assets/p1-materials-titanium-data.png"
+    "shared-assets/p1-materials-titanium-data.png",
+    "shared-assets/p1final-eng-materials-chain.png",
+    "shared-assets/p1final-eng-materials-stress.png",
+    "shared-assets/p1final-semi-physics-bands.png",
+    "shared-assets/p1final-semi-physics-gate.png"
   ],
   "sources": "courses/materials-science/sources.json",
   "quizzes": "courses/materials-science/quizzes.json",

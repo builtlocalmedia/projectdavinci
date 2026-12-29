@@ -3,7 +3,7 @@
   "title": "Middle East",
   "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3977,
+  "wordCount": 3925,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,7 @@
       "title": "Strait of Hormuz",
       "markdown": "courses/middle-east/lessons/002.md",
       "sourceIds": [
-        "source-middle-east-002",
-        "source-middle-east-002-reading-1"
+        "source-middle-east-002-p1final-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-hormuz",
@@ -94,10 +93,10 @@
   ],
   "assets": [
     "shared-assets/pdv-9.png",
-    "shared-assets/pdv-20.png",
-    "shared-assets/pdv-2000.png",
     "shared-assets/p1-energy-lng-chain.png",
-    "shared-assets/p1-energy-lng-energy.png"
+    "shared-assets/p1-energy-lng-energy.png",
+    "shared-assets/p1final-root-hormuz-trade.png",
+    "shared-assets/p1final-root-hormuz-balance.png"
   ],
   "sources": "courses/middle-east/sources.json",
   "quizzes": "courses/middle-east/quizzes.json",

@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/strait-of-hormuz/course.json",
-    "bytes": 3364,
-    "sha256": "81ebfb833bf3088da879c7c1696056949c367ae413100300107056af5b343b7b"
+    "bytes": 3845,
+    "sha256": "1b09ddea1e27ecac0adfb392999bfe0ac5e82cbd749205a8beda25870bf62114"
   },
   {
     "path": "courses/strait-of-hormuz/lessons/001.md",
-    "bytes": 6006,
-    "sha256": "43ac3ad3b7fcb4a052fb71176efe606d1e7986fbf5ff3d314e5a9a819dadd140"
+    "bytes": 6352,
+    "sha256": "aa445e8ac791043f87eae4ebb485bbc9bbadc290e10122450e5ac7c45f0a8907"
   },
   {
     "path": "courses/strait-of-hormuz/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/strait-of-hormuz/lessons/003.md",
-    "bytes": 6850,
-    "sha256": "b0be229116b469e3012033de1c7fb99c94c0a88b28ebe96e795f9724d63a205a"
+    "bytes": 8509,
+    "sha256": "30c7d5fcd4cf55318ced6a10ce6cfe161498ff3407103aee785b2dd9e4241d33"
   },
   {
     "path": "courses/strait-of-hormuz/lessons/004.md",
-    "bytes": 6272,
-    "sha256": "e7e8f707eca427cc073d2f36eafc5be8c3a652a8e0ffb7bbcb0b8130b07c0fae"
+    "bytes": 6648,
+    "sha256": "fee4e376f79ada113877df315cd2791f9add590cea6e4a7ddd9edb54f45ef4db"
   },
   {
     "path": "courses/strait-of-hormuz/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/strait-of-hormuz/sources.json",
-    "bytes": 1944,
-    "sha256": "dbf0e9a3c9912477e2f819bdad3970e0a3f8badbe6ac2d718be6d79ca2d51a3c"
+    "bytes": 3266,
+    "sha256": "dd7fadaccb0f4b3f46de026fa5e6ad6e83d6685478661a185c344289151b3085"
   },
   {
     "path": "shared-assets/p1-energy-lng-chain.png",
@@ -45,13 +45,33 @@
     "sha256": "12e642567dfe93a3f909119af1f3aee4d1777be6d47d04a4cd40027c8f4c77e3"
   },
   {
-    "path": "shared-assets/pdv-20.png",
-    "bytes": 36166,
-    "sha256": "637138e4ad468b07c7532937b78f317a4a1a825829eabd6f3334a35a4af93b2d"
+    "path": "shared-assets/p1final-eng-marine-incoterms.png",
+    "bytes": 82279,
+    "sha256": "8d8ea3ae35ce65c97360ecc021b15c6fdfd94ce4b7e266f589ffd756a1c99547"
   },
   {
-    "path": "shared-assets/pdv-2000.png",
-    "bytes": 48582,
-    "sha256": "56826cfec2747733534a2fe88e3bf5c12844f7b48b2814cff0428c2632889634"
+    "path": "shared-assets/p1final-eng-marine-premium.png",
+    "bytes": 77594,
+    "sha256": "f50761a5e0cc9d04f6b4057de333d19ec8a1c7297e39260bb2af2befeb24648a"
+  },
+  {
+    "path": "shared-assets/p1final-root-hormuz-balance.png",
+    "bytes": 100322,
+    "sha256": "edcb5a19f823f54be5105775bbf31481b73fb077f09b3d9f0207a85063ec07e3"
+  },
+  {
+    "path": "shared-assets/p1final-root-hormuz-trade.png",
+    "bytes": 67574,
+    "sha256": "052a483be9e84535541d3f91d915ba055faa4d53c0b19f16554463ad7951f021"
+  },
+  {
+    "path": "shared-assets/p1final-root-inflation-basket.png",
+    "bytes": 68390,
+    "sha256": "1c06cb02b6851169045145bff02ef309373864ba927516e108823ecae29a193c"
+  },
+  {
+    "path": "shared-assets/p1final-root-inflation-history.png",
+    "bytes": 57155,
+    "sha256": "5e1f33620c392cd61018fcc5cc9914e0d60bea9995fd747a7eb9b418976d2807"
   }
 ]

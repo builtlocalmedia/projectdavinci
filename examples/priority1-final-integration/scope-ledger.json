@@ -1,0 +1,1298 @@
+[
+  {
+    "courseId": "course-oil-markets",
+    "lessonId": "lesson-oil-markets-001",
+    "origin": "course-oil-markets",
+    "role": "primary",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-markets",
+    "lessonId": "lesson-oil-markets-002",
+    "origin": "course-oil-extraction",
+    "role": "connection",
+    "sha256": "a3e707b207963a7d742914accb0fe67fc40c9dc8b96c96e727869c5d6f41b111",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-markets",
+    "lessonId": "lesson-oil-markets-003",
+    "origin": "course-brent-and-wti",
+    "role": "connection",
+    "sha256": "1e8f1fd19d7decf7d56278ee4f57d257f57dac19eab4f5397735450cf2e7c7ea",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-markets",
+    "lessonId": "lesson-oil-markets-004",
+    "origin": "course-inflation-and-deflation",
+    "role": "connection",
+    "sha256": "fee4e376f79ada113877df315cd2791f9add590cea6e4a7ddd9edb54f45ef4db",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-oil-extraction",
+    "lessonId": "lesson-oil-extraction-001",
+    "origin": "course-oil-extraction",
+    "role": "primary",
+    "sha256": "a3e707b207963a7d742914accb0fe67fc40c9dc8b96c96e727869c5d6f41b111",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-extraction",
+    "lessonId": "lesson-oil-extraction-002",
+    "origin": "course-us-shale",
+    "role": "connection",
+    "sha256": "7b7358d93e67a0551be5d7207bb3c729934343034c1a2f135d233fb4662175e0",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-extraction",
+    "lessonId": "lesson-oil-extraction-003",
+    "origin": "course-opec-plus",
+    "role": "connection",
+    "sha256": "2a1f82f234b45818fdcb3cc6e089af4d0de99de9b3d3776f750aed85b89fdf79",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-extraction",
+    "lessonId": "lesson-oil-extraction-004",
+    "origin": "course-resource-curse",
+    "role": "connection",
+    "sha256": "fdafd404460829646f8f536ce72bcf7097400f9b144b2bd2d3f07e8f031e5226",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-oil-refining",
+    "lessonId": "lesson-oil-refining-001",
+    "origin": "course-oil-refining",
+    "role": "primary",
+    "sha256": "394dad143f45b1f4baf155145020da55ca18a8455a910cfe83e0d1f4c88b221c",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-refining",
+    "lessonId": "lesson-oil-refining-002",
+    "origin": "course-brent-and-wti",
+    "role": "connection",
+    "sha256": "1e8f1fd19d7decf7d56278ee4f57d257f57dac19eab4f5397735450cf2e7c7ea",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-refining",
+    "lessonId": "lesson-oil-refining-003",
+    "origin": "course-oil-markets",
+    "role": "connection",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-oil-refining",
+    "lessonId": "lesson-oil-refining-004",
+    "origin": "course-cuba",
+    "role": "connection",
+    "sha256": "022be9f90d051578e1264ff2684a802d8941c6eb836305ae74e0b2aa41aa26f4",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-brent-and-wti",
+    "lessonId": "lesson-brent-and-wti-001",
+    "origin": "course-brent-and-wti",
+    "role": "primary",
+    "sha256": "1e8f1fd19d7decf7d56278ee4f57d257f57dac19eab4f5397735450cf2e7c7ea",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-brent-and-wti",
+    "lessonId": "lesson-brent-and-wti-002",
+    "origin": "course-oil-markets",
+    "role": "connection",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-brent-and-wti",
+    "lessonId": "lesson-brent-and-wti-003",
+    "origin": "course-gas-pipelines",
+    "role": "connection",
+    "sha256": "d6f0f6f48dcc73b46e0179048fbef8a883b6b178f60f1f6f2cb5f3abebde697f",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-brent-and-wti",
+    "lessonId": "lesson-brent-and-wti-004",
+    "origin": "course-foreign-exchange",
+    "role": "connection",
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-opec-plus",
+    "lessonId": "lesson-opec-plus-001",
+    "origin": "course-opec-plus",
+    "role": "primary",
+    "sha256": "2a1f82f234b45818fdcb3cc6e089af4d0de99de9b3d3776f750aed85b89fdf79",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-opec-plus",
+    "lessonId": "lesson-opec-plus-002",
+    "origin": "course-oil-markets",
+    "role": "connection",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-opec-plus",
+    "lessonId": "lesson-opec-plus-003",
+    "origin": "course-strategic-petroleum-reserves",
+    "role": "connection",
+    "sha256": "254878f435e2dd1cb69da862141bbb1b3525d0d8802e0e4a4ed839d84f7575c2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-opec-plus",
+    "lessonId": "lesson-opec-plus-004",
+    "origin": "course-game-theory",
+    "role": "connection",
+    "sha256": "ccdc7adabaea2cc4aa319b47692d823b54dd66da9b0f3059597305f74f027497",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-strategic-petroleum-reserves",
+    "lessonId": "lesson-strategic-petroleum-reserves-001",
+    "origin": "course-strategic-petroleum-reserves",
+    "role": "primary",
+    "sha256": "254878f435e2dd1cb69da862141bbb1b3525d0d8802e0e4a4ed839d84f7575c2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-strategic-petroleum-reserves",
+    "lessonId": "lesson-strategic-petroleum-reserves-002",
+    "origin": "course-oil-markets",
+    "role": "connection",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-strategic-petroleum-reserves",
+    "lessonId": "lesson-strategic-petroleum-reserves-003",
+    "origin": "course-strait-of-hormuz",
+    "role": "connection",
+    "sha256": "aa445e8ac791043f87eae4ebb485bbc9bbadc290e10122450e5ac7c45f0a8907",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-strategic-petroleum-reserves",
+    "lessonId": "lesson-strategic-petroleum-reserves-004",
+    "origin": "course-marine-insurance-and-freight",
+    "role": "connection",
+    "sha256": "30c7d5fcd4cf55318ced6a10ce6cfe161498ff3407103aee785b2dd9e4241d33",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-us-shale",
+    "lessonId": "lesson-us-shale-001",
+    "origin": "course-us-shale",
+    "role": "primary",
+    "sha256": "7b7358d93e67a0551be5d7207bb3c729934343034c1a2f135d233fb4662175e0",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-us-shale",
+    "lessonId": "lesson-us-shale-002",
+    "origin": "course-oil-extraction",
+    "role": "connection",
+    "sha256": "a3e707b207963a7d742914accb0fe67fc40c9dc8b96c96e727869c5d6f41b111",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-us-shale",
+    "lessonId": "lesson-us-shale-003",
+    "origin": "course-natural-gas-production",
+    "role": "connection",
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-us-shale",
+    "lessonId": "lesson-us-shale-004",
+    "origin": "course-opec-plus",
+    "role": "connection",
+    "sha256": "2a1f82f234b45818fdcb3cc6e089af4d0de99de9b3d3776f750aed85b89fdf79",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-natural-gas-production",
+    "lessonId": "lesson-natural-gas-production-001",
+    "origin": "course-natural-gas-production",
+    "role": "primary",
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-natural-gas-production",
+    "lessonId": "lesson-natural-gas-production-002",
+    "origin": "course-gas-pipelines",
+    "role": "connection",
+    "sha256": "d6f0f6f48dcc73b46e0179048fbef8a883b6b178f60f1f6f2cb5f3abebde697f",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-natural-gas-production",
+    "lessonId": "lesson-natural-gas-production-003",
+    "origin": "course-liquefied-natural-gas",
+    "role": "connection",
+    "sha256": "f7ef462f74d15e99e43ac08f299beeda6eab6719ee97b82647511990d1aef6a2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-natural-gas-production",
+    "lessonId": "lesson-natural-gas-production-004",
+    "origin": "course-natural-gas-and-food-security",
+    "role": "connection",
+    "sha256": "70152ababf1bf4bdbaa1ad0f4d5adc9aeffea5aa20dd39c3bce29f4f0a2ab63c",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-liquefied-natural-gas",
+    "lessonId": "lesson-liquefied-natural-gas-001",
+    "origin": "course-liquefied-natural-gas",
+    "role": "primary",
+    "sha256": "f7ef462f74d15e99e43ac08f299beeda6eab6719ee97b82647511990d1aef6a2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-liquefied-natural-gas",
+    "lessonId": "lesson-liquefied-natural-gas-002",
+    "origin": "course-natural-gas-production",
+    "role": "connection",
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-liquefied-natural-gas",
+    "lessonId": "lesson-liquefied-natural-gas-003",
+    "origin": "course-strait-of-hormuz",
+    "role": "connection",
+    "sha256": "aa445e8ac791043f87eae4ebb485bbc9bbadc290e10122450e5ac7c45f0a8907",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-liquefied-natural-gas",
+    "lessonId": "lesson-liquefied-natural-gas-004",
+    "origin": "course-european-energy-security",
+    "role": "connection",
+    "sha256": "40728ea5f0f8bd05e53f4b541d7ae5ed0f17080f289a3a923f7d92b3b64d0aab",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-gas-pipelines",
+    "lessonId": "lesson-gas-pipelines-001",
+    "origin": "course-gas-pipelines",
+    "role": "primary",
+    "sha256": "d6f0f6f48dcc73b46e0179048fbef8a883b6b178f60f1f6f2cb5f3abebde697f",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-gas-pipelines",
+    "lessonId": "lesson-gas-pipelines-002",
+    "origin": "course-russia",
+    "role": "connection",
+    "sha256": "12bbe3f5ae926ebc82e4638466f92c92d04ffb123c4391b89a66e8421b72d715",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-gas-pipelines",
+    "lessonId": "lesson-gas-pipelines-003",
+    "origin": "course-european-energy-security",
+    "role": "connection",
+    "sha256": "40728ea5f0f8bd05e53f4b541d7ae5ed0f17080f289a3a923f7d92b3b64d0aab",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-gas-pipelines",
+    "lessonId": "lesson-gas-pipelines-004",
+    "origin": "course-liquefied-natural-gas",
+    "role": "connection",
+    "sha256": "f7ef462f74d15e99e43ac08f299beeda6eab6719ee97b82647511990d1aef6a2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-european-energy-security",
+    "lessonId": "lesson-european-energy-security-001",
+    "origin": "course-european-energy-security",
+    "role": "primary",
+    "sha256": "40728ea5f0f8bd05e53f4b541d7ae5ed0f17080f289a3a923f7d92b3b64d0aab",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-european-energy-security",
+    "lessonId": "lesson-european-energy-security-002",
+    "origin": "course-gas-pipelines",
+    "role": "connection",
+    "sha256": "d6f0f6f48dcc73b46e0179048fbef8a883b6b178f60f1f6f2cb5f3abebde697f",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-european-energy-security",
+    "lessonId": "lesson-european-energy-security-003",
+    "origin": "course-liquefied-natural-gas",
+    "role": "connection",
+    "sha256": "f7ef462f74d15e99e43ac08f299beeda6eab6719ee97b82647511990d1aef6a2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-european-energy-security",
+    "lessonId": "lesson-european-energy-security-004",
+    "origin": "course-power-markets",
+    "role": "connection",
+    "sha256": "015ed5af3b57d52c57678831f5e84ebd67e58f5314531a50b73d5985a74e9305",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-nuclear-fuel-cycle",
+    "lessonId": "lesson-nuclear-fuel-cycle-001",
+    "origin": "course-nuclear-fuel-cycle",
+    "role": "primary",
+    "sha256": "bfba3fec44e0f6f4c0e073179a52757fa5e563e278a0d129d61d35ba76c7adec",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-nuclear-fuel-cycle",
+    "lessonId": "lesson-nuclear-fuel-cycle-002",
+    "origin": "course-uranium",
+    "role": "connection",
+    "sha256": "a15179ce1439d0f5a259cc8ababdde56f2c6de5dbdac89141d7af7e1cf3b4944",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-nuclear-fuel-cycle",
+    "lessonId": "lesson-nuclear-fuel-cycle-003",
+    "origin": "course-nuclear-fission-and-fusion",
+    "role": "connection",
+    "sha256": "c3563c77ba0e147780518b907157a0c5fd80b21eef6bf0b77d772285cc0f49dd",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-nuclear-fuel-cycle",
+    "lessonId": "lesson-nuclear-fuel-cycle-004",
+    "origin": "course-small-modular-reactors",
+    "role": "connection",
+    "sha256": "af1abb9c1ac1445e2be5be9a4328eb727ec5094aea153aa9332346022a7814ea",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-coal-and-industry",
+    "lessonId": "lesson-coal-and-industry-001",
+    "origin": "course-coal-and-industry",
+    "role": "primary",
+    "sha256": "52d355c0f326b67ca1d5ca34ca638917df4ecc911c01864faf575c257424a6ed",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-coal-and-industry",
+    "lessonId": "lesson-coal-and-industry-002",
+    "origin": "course-industrial-revolution",
+    "role": "connection",
+    "sha256": "eecd92d246282dcbcf57e4ae1156262a3ecaa3602aaa5c71eb7eab52643510d0",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-coal-and-industry",
+    "lessonId": "lesson-coal-and-industry-003",
+    "origin": "course-thermodynamics",
+    "role": "connection",
+    "sha256": "80150548646a52d0de5edfa13b87ea09c6f6e0ba92fdc1a8582a42290239a854",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-coal-and-industry",
+    "lessonId": "lesson-coal-and-industry-004",
+    "origin": "course-inflation-and-deflation",
+    "role": "connection",
+    "sha256": "fee4e376f79ada113877df315cd2791f9add590cea6e4a7ddd9edb54f45ef4db",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-solar-and-wind-economics",
+    "lessonId": "lesson-solar-and-wind-economics-001",
+    "origin": "course-solar-and-wind-economics",
+    "role": "primary",
+    "sha256": "d902c58173e5b2aa2a3f056f2028093c6704419f5385fb407cb90494d3882e20",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-solar-and-wind-economics",
+    "lessonId": "lesson-solar-and-wind-economics-002",
+    "origin": "course-baseload-and-peak-demand",
+    "role": "connection",
+    "sha256": "f5123c22a483502328d7a8ddeeb444fd27d8321e76720f71c8eaa7a2d77897e1",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-solar-and-wind-economics",
+    "lessonId": "lesson-solar-and-wind-economics-003",
+    "origin": "course-battery-storage",
+    "role": "connection",
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-solar-and-wind-economics",
+    "lessonId": "lesson-solar-and-wind-economics-004",
+    "origin": "course-power-markets",
+    "role": "connection",
+    "sha256": "015ed5af3b57d52c57678831f5e84ebd67e58f5314531a50b73d5985a74e9305",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-battery-storage",
+    "lessonId": "lesson-battery-storage-001",
+    "origin": "course-battery-storage",
+    "role": "primary",
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-battery-storage",
+    "lessonId": "lesson-battery-storage-002",
+    "origin": "course-baseload-and-peak-demand",
+    "role": "connection",
+    "sha256": "f5123c22a483502328d7a8ddeeb444fd27d8321e76720f71c8eaa7a2d77897e1",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-battery-storage",
+    "lessonId": "lesson-battery-storage-003",
+    "origin": "course-lithium",
+    "role": "connection",
+    "sha256": "7c42853c4677e2f6747b8335de3bd26144d7c0103aa700e4694ac0c71df5ed79",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-battery-storage",
+    "lessonId": "lesson-battery-storage-004",
+    "origin": "course-graphite",
+    "role": "connection",
+    "sha256": "fcc38ba391da69825eebbce8b0ca1d07c9c1b11cc1e52b702cb4104915490a8a",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-hydrogen-economics",
+    "lessonId": "lesson-hydrogen-economics-001",
+    "origin": "course-hydrogen-economics",
+    "role": "primary",
+    "sha256": "dbcfa94a8f708967f7340685427675c9198754e4ef36a1860479c17593ad441f",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-hydrogen-economics",
+    "lessonId": "lesson-hydrogen-economics-002",
+    "origin": "course-natural-gas-production",
+    "role": "connection",
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-hydrogen-economics",
+    "lessonId": "lesson-hydrogen-economics-003",
+    "origin": "course-solar-and-wind-economics",
+    "role": "connection",
+    "sha256": "d902c58173e5b2aa2a3f056f2028093c6704419f5385fb407cb90494d3882e20",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-hydrogen-economics",
+    "lessonId": "lesson-hydrogen-economics-004",
+    "origin": "course-haber-bosch-process",
+    "role": "connection",
+    "sha256": "72b4ca51c55b365d297ffe487c6de35e5c2ef0bbafabbe653e852c408607d8ee",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-freshwater-geopolitics",
+    "lessonId": "lesson-freshwater-geopolitics-001",
+    "origin": "course-freshwater-geopolitics",
+    "role": "primary",
+    "sha256": "b26e3f22115b2a99d31c708e3ddaf1b160a10635f7384b94ab0e24628d6d86bf",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-freshwater-geopolitics",
+    "lessonId": "lesson-freshwater-geopolitics-002",
+    "origin": "course-transboundary-river-disputes",
+    "role": "connection",
+    "sha256": "98d26b9b073c6a5ffd7d0d1503157add93ab71aa7940a4c43f12674e196ba0b9",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-freshwater-geopolitics",
+    "lessonId": "lesson-freshwater-geopolitics-003",
+    "origin": "course-nile-water-politics",
+    "role": "connection",
+    "sha256": "251b15208f7bd2288e87715ae31ed2cc1e836d68a1f8bc7a4502d8cc42dc4abb",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-freshwater-geopolitics",
+    "lessonId": "lesson-freshwater-geopolitics-004",
+    "origin": "course-europe",
+    "role": "connection",
+    "sha256": "d049e6840da91f72080e459955ea8277b3b93772f68706ccc051644614c8423e",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-copper",
+    "lessonId": "lesson-copper-001",
+    "origin": "course-copper",
+    "role": "primary",
+    "sha256": "6cb866f9e4b9dc6a4c2fb7841757ff1905b68c9cc12da5110b1d498cdd8650cf",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-copper",
+    "lessonId": "lesson-copper-002",
+    "origin": "course-high-voltage-transmission",
+    "role": "connection",
+    "sha256": "f7255eedd3a8c797c4e43945320666d4a0e8622cf44a6445f8ac71feec045536",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-copper",
+    "lessonId": "lesson-copper-003",
+    "origin": "course-transformer-shortages",
+    "role": "connection",
+    "sha256": "dc4fe6cf8f1e7aa0516dbd637e73546a508765db4ce37cc6ed5cd945ed937e59",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-copper",
+    "lessonId": "lesson-copper-004",
+    "origin": "course-ai-electricity-demand",
+    "role": "connection",
+    "sha256": "6264c781addfd8bd5bacf26b64b6564b1bd82b14c50c2dc28ec26be741128a28",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-lithium",
+    "lessonId": "lesson-lithium-001",
+    "origin": "course-lithium",
+    "role": "primary",
+    "sha256": "7c42853c4677e2f6747b8335de3bd26144d7c0103aa700e4694ac0c71df5ed79",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-lithium",
+    "lessonId": "lesson-lithium-002",
+    "origin": "course-battery-storage",
+    "role": "connection",
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-lithium",
+    "lessonId": "lesson-lithium-003",
+    "origin": "course-graphite",
+    "role": "connection",
+    "sha256": "fcc38ba391da69825eebbce8b0ca1d07c9c1b11cc1e52b702cb4104915490a8a",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-lithium",
+    "lessonId": "lesson-lithium-004",
+    "origin": "course-resource-curse",
+    "role": "connection",
+    "sha256": "fdafd404460829646f8f536ce72bcf7097400f9b144b2bd2d3f07e8f031e5226",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-cobalt",
+    "lessonId": "lesson-cobalt-001",
+    "origin": "course-cobalt",
+    "role": "primary",
+    "sha256": "29811449ade85e2ef7c145de3c65aec57d16a5467e5eaed380f778e2b6e7f66b",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-cobalt",
+    "lessonId": "lesson-cobalt-002",
+    "origin": "course-lithium",
+    "role": "connection",
+    "sha256": "7c42853c4677e2f6747b8335de3bd26144d7c0103aa700e4694ac0c71df5ed79",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-cobalt",
+    "lessonId": "lesson-cobalt-003",
+    "origin": "course-nickel",
+    "role": "connection",
+    "sha256": "f9c80152ffac5a09a947f8fe68d48b555152d85ab1c0283a76b43af97259d055",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-cobalt",
+    "lessonId": "lesson-cobalt-004",
+    "origin": "course-resource-curse",
+    "role": "connection",
+    "sha256": "fdafd404460829646f8f536ce72bcf7097400f9b144b2bd2d3f07e8f031e5226",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-nickel",
+    "lessonId": "lesson-nickel-001",
+    "origin": "course-nickel",
+    "role": "primary",
+    "sha256": "f9c80152ffac5a09a947f8fe68d48b555152d85ab1c0283a76b43af97259d055",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-nickel",
+    "lessonId": "lesson-nickel-002",
+    "origin": "course-cobalt",
+    "role": "connection",
+    "sha256": "29811449ade85e2ef7c145de3c65aec57d16a5467e5eaed380f778e2b6e7f66b",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-nickel",
+    "lessonId": "lesson-nickel-003",
+    "origin": "course-battery-storage",
+    "role": "connection",
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-nickel",
+    "lessonId": "lesson-nickel-004",
+    "origin": "course-coal-and-industry",
+    "role": "connection",
+    "sha256": "52d355c0f326b67ca1d5ca34ca638917df4ecc911c01864faf575c257424a6ed",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-rare-earths",
+    "lessonId": "lesson-rare-earths-001",
+    "origin": "course-rare-earths",
+    "role": "primary",
+    "sha256": "8255dc4b71cb7d5e6caac8b60b1c3eadbb6cb760594f571bd8eb0661fb4bad15",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-rare-earths",
+    "lessonId": "lesson-rare-earths-002",
+    "origin": "course-supply-chain-resilience",
+    "role": "connection",
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-rare-earths",
+    "lessonId": "lesson-rare-earths-003",
+    "origin": "course-chip-export-controls",
+    "role": "connection",
+    "sha256": "5c300227ebde06f8b9a4ac3c42ac3e7939000e5a8c31af005299d18e7a6f096e",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-rare-earths",
+    "lessonId": "lesson-rare-earths-004",
+    "origin": "course-robotics-and-automation",
+    "role": "connection",
+    "sha256": "67f8c65dd8ff262b91ff0eb0a296288ec1f66478a219938b7b38d762d7fac6df",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-gallium",
+    "lessonId": "lesson-gallium-001",
+    "origin": "course-gallium",
+    "role": "primary",
+    "sha256": "b2aca3d75da564487a80639fef356825dac64961bdee9c93f6ed976ce410341c",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-gallium",
+    "lessonId": "lesson-gallium-002",
+    "origin": "course-semiconductor-physics",
+    "role": "connection",
+    "sha256": "a7cc18e9d550123f0db6d34168c330cd6cf988a99e2d09fb13acfecf46e236aa",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-gallium",
+    "lessonId": "lesson-gallium-003",
+    "origin": "course-chipmaking-equipment",
+    "role": "connection",
+    "sha256": "1317d75768e90bfa8615afe02d6e8538d54ec1186a4ff574ff78a297ac14a1a5",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-gallium",
+    "lessonId": "lesson-gallium-004",
+    "origin": "course-chip-export-controls",
+    "role": "connection",
+    "sha256": "5c300227ebde06f8b9a4ac3c42ac3e7939000e5a8c31af005299d18e7a6f096e",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-germanium",
+    "lessonId": "lesson-germanium-001",
+    "origin": "course-germanium",
+    "role": "primary",
+    "sha256": "801d3be39b6752018d9fed842f4dfb4b2bb2d68bc1f97bbe3989d19f43c804d5",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-germanium",
+    "lessonId": "lesson-germanium-002",
+    "origin": "course-fiber-optics",
+    "role": "connection",
+    "sha256": "c9f739f2d8ebf5ce43fca7d50bbcc7a998e14ba1cb4a048efc50d3c66672492e",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-germanium",
+    "lessonId": "lesson-germanium-003",
+    "origin": "course-submarine-cables",
+    "role": "connection",
+    "sha256": "953c887e2d1f0e4bbd59c72c814d70588ec7c2ecfc81a50f53274ac574aab2e7",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-germanium",
+    "lessonId": "lesson-germanium-004",
+    "origin": "course-chip-export-controls",
+    "role": "connection",
+    "sha256": "5c300227ebde06f8b9a4ac3c42ac3e7939000e5a8c31af005299d18e7a6f096e",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-helium",
+    "lessonId": "lesson-helium-001",
+    "origin": "course-helium",
+    "role": "primary",
+    "sha256": "5b524101e1f832c7d37242ee9163c744f33ddd9081fbd0c52e7e916f61b465ac",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-helium",
+    "lessonId": "lesson-helium-002",
+    "origin": "course-chip-fabrication",
+    "role": "connection",
+    "sha256": "35a62b94f944bd36bb039e01be4634ec2a3d19a142b93d46e1d7080ae0e4649c",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-helium",
+    "lessonId": "lesson-helium-003",
+    "origin": "course-supply-chain-resilience",
+    "role": "connection",
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-helium",
+    "lessonId": "lesson-helium-004",
+    "origin": "course-natural-gas-production",
+    "role": "connection",
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-uranium",
+    "lessonId": "lesson-uranium-001",
+    "origin": "course-uranium",
+    "role": "primary",
+    "sha256": "a15179ce1439d0f5a259cc8ababdde56f2c6de5dbdac89141d7af7e1cf3b4944",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-uranium",
+    "lessonId": "lesson-uranium-002",
+    "origin": "course-nuclear-fuel-cycle",
+    "role": "connection",
+    "sha256": "bfba3fec44e0f6f4c0e073179a52757fa5e563e278a0d129d61d35ba76c7adec",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-uranium",
+    "lessonId": "lesson-uranium-003",
+    "origin": "course-small-modular-reactors",
+    "role": "connection",
+    "sha256": "af1abb9c1ac1445e2be5be9a4328eb727ec5094aea153aa9332346022a7814ea",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-uranium",
+    "lessonId": "lesson-uranium-004",
+    "origin": "course-nuclear-fission-and-fusion",
+    "role": "connection",
+    "sha256": "c3563c77ba0e147780518b907157a0c5fd80b21eef6bf0b77d772285cc0f49dd",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-graphite",
+    "lessonId": "lesson-graphite-001",
+    "origin": "course-graphite",
+    "role": "primary",
+    "sha256": "fcc38ba391da69825eebbce8b0ca1d07c9c1b11cc1e52b702cb4104915490a8a",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-graphite",
+    "lessonId": "lesson-graphite-002",
+    "origin": "course-lithium",
+    "role": "connection",
+    "sha256": "7c42853c4677e2f6747b8335de3bd26144d7c0103aa700e4694ac0c71df5ed79",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-graphite",
+    "lessonId": "lesson-graphite-003",
+    "origin": "course-battery-storage",
+    "role": "connection",
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-graphite",
+    "lessonId": "lesson-graphite-004",
+    "origin": "course-supply-chain-resilience",
+    "role": "connection",
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-potash",
+    "lessonId": "lesson-potash-001",
+    "origin": "course-potash",
+    "role": "primary",
+    "sha256": "88eb124a8c46f553130b48b2aad56b502579727dc4b32774d39f4d541b88266c",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-potash",
+    "lessonId": "lesson-potash-002",
+    "origin": "course-fertilizer-production",
+    "role": "connection",
+    "sha256": "e048610d37d1d25f6e45de9887fd0d57679cd1bd73d115f6fbfb124d5bc19864",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-potash",
+    "lessonId": "lesson-potash-003",
+    "origin": "course-grain-and-soybean-markets",
+    "role": "connection",
+    "sha256": "ed814a4e75a06494fe96e714ee80a204797421ff0426f314298dfc09ac142e87",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-potash",
+    "lessonId": "lesson-potash-004",
+    "origin": "course-marine-insurance-and-freight",
+    "role": "connection",
+    "sha256": "30c7d5fcd4cf55318ced6a10ce6cfe161498ff3407103aee785b2dd9e4241d33",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-phosphate-rock",
+    "lessonId": "lesson-phosphate-rock-001",
+    "origin": "course-phosphate-rock",
+    "role": "primary",
+    "sha256": "70d3f1e14f741c39a5044c5258fa302d4ba41af0cc889bcba34f486028999782",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-phosphate-rock",
+    "lessonId": "lesson-phosphate-rock-002",
+    "origin": "course-fertilizer-production",
+    "role": "connection",
+    "sha256": "e048610d37d1d25f6e45de9887fd0d57679cd1bd73d115f6fbfb124d5bc19864",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-phosphate-rock",
+    "lessonId": "lesson-phosphate-rock-003",
+    "origin": "course-agricultural-economics",
+    "role": "connection",
+    "sha256": "f6b1ad026eb6cd30fbb1c48a86785a36e191dc722a9e20b6880e078ecfed9a2f",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-phosphate-rock",
+    "lessonId": "lesson-phosphate-rock-004",
+    "origin": "course-global-food-production",
+    "role": "connection",
+    "sha256": "a451fbafdb74f6ddd377a396956b9aa79ddb07ca01be57e5ddf56d1498cdfb7f",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-neon-gas",
+    "lessonId": "lesson-neon-gas-001",
+    "origin": "course-neon-gas",
+    "role": "primary",
+    "sha256": "ac85fdb42bcc2342c917720a47a226b9e0176f5b259f383d0ce337a2b42dcc01",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-neon-gas",
+    "lessonId": "lesson-neon-gas-002",
+    "origin": "course-photolithography",
+    "role": "connection",
+    "sha256": "9326ed3cd5e415dc93df26a69e65055adfaf83a96ee33e98343533f0e735375a",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-neon-gas",
+    "lessonId": "lesson-neon-gas-003",
+    "origin": "course-chipmaking-equipment",
+    "role": "connection",
+    "sha256": "1317d75768e90bfa8615afe02d6e8538d54ec1186a4ff574ff78a297ac14a1a5",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-neon-gas",
+    "lessonId": "lesson-neon-gas-004",
+    "origin": "course-supply-chain-resilience",
+    "role": "connection",
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-titanium",
+    "lessonId": "lesson-titanium-001",
+    "origin": "course-titanium",
+    "role": "primary",
+    "sha256": "63c0f4fffe33196a56d79e39caee2d27003442187eb3d7cd88bae4a41c06ffd5",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-titanium",
+    "lessonId": "lesson-titanium-002",
+    "origin": "course-materials-science",
+    "role": "connection",
+    "sha256": "4f4cc964f8d3c65bf8e2ac3be9a93a53dd8ec1cca3fea2134a7db1d35460ca22",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-titanium",
+    "lessonId": "lesson-titanium-003",
+    "origin": "course-jet-engines",
+    "role": "connection",
+    "sha256": "c4b4ef280e72fcc54b634832f3f31554e2eb07845d557f175052c008f00c9eea",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-titanium",
+    "lessonId": "lesson-titanium-004",
+    "origin": "course-supply-chain-resilience",
+    "role": "connection",
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-high-purity-quartz",
+    "lessonId": "lesson-high-purity-quartz-001",
+    "origin": "course-high-purity-quartz",
+    "role": "primary",
+    "sha256": "f29e781348c231a80821dadae2ef1e75c6bb46383f3a7a46a10c30ce97c2af0d",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-high-purity-quartz",
+    "lessonId": "lesson-high-purity-quartz-002",
+    "origin": "course-silicon-wafers",
+    "role": "connection",
+    "sha256": "f0233f9a11cdc5f5264044f6b62a1a5389670fc84e112207a4222e4d39e185fe",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-high-purity-quartz",
+    "lessonId": "lesson-high-purity-quartz-003",
+    "origin": "course-chip-fabrication",
+    "role": "connection",
+    "sha256": "35a62b94f944bd36bb039e01be4634ec2a3d19a142b93d46e1d7080ae0e4649c",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-high-purity-quartz",
+    "lessonId": "lesson-high-purity-quartz-004",
+    "origin": "course-manufacturing-yield",
+    "role": "connection",
+    "sha256": "eb13c474789346de794899d54fd7b916ac78db47a410a3c85e21e0cebc4f45ec",
+    "status": "rewritten-in-final-audit"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-001",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "b3ec41404bed6553cc61adb3cecd73c459391b636ba0512e6efc5d92c4954042",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-002",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "64d3e8966a81ae8edb6dee9aa9af77436f8e5ef9393da4d3a167e783ada85db6",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-003",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "b29bbc8d425826395a15916399888364ea6b29641e80604d1787983dc2b95204",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-004",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "39369747400f866b4407bef801226c69c66d89869dfb20e411038a92ba033003",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-005",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "573b7cb3e13204b88a969a07f4376c2f957ab0e283869f6b6cfb31ed52763b46",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-006",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "98b94c0b003b5bfbdda8da71393f32809d5cdf962e5b568dc9e87806e59d0747",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-007",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "b21f32b873ca52d456e0d2c5f5c5946fd6ac22647871a5e1ad504721d439c85f",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-008",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "ad145949d0247acaad7830684c31931d6298bc90c3795b749645d96960747c2d",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-009",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "6bca21d0099afc531070f5f48878524cdee7c41ad92c49eacfd7b5f8a00575c2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-the-physical-commodity-desk",
+    "lessonId": "lesson-study-the-physical-commodity-desk-010",
+    "origin": "course-study-the-physical-commodity-desk",
+    "role": "chapter",
+    "sha256": "94b2a51966d36f4f54b69cb82b4f6b7122cc0bb7b11af95e826880ac31fbdd32",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-001",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "515fbda6d75a3319ce9701345b0376943901b01fd0b3d374ee4acf427fc1c2be",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-002",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "5c6782168e703848c7ef984f2ed53ba30b8e0376b9c9fef5be471d12b0e29f45",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-003",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "53b402b4c88e7137886017a7d22b88bafc6c6511fddf1f5549136144eb14655e",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-004",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "9b9fca6494eb85dd48ccc4ff514071a9ed248312e9c597875406bd3800e9d986",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-005",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "754ac038906907b6e37e6973a55ec828b64200925785d7ef252d39e95270383b",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-006",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "f0bd691b2f8e98c158a3692b1751bf03cd358669fe30502c10751b7cec8a8bcd",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-007",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "1faad8bf815158c2128f7a7a8f4f80770e8bea18d96e9ae6827cc2216ef13d70",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-008",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "bca478b66f42606f4707d39f9284b01034d5d46cb1e791618cd844191e93f9bb",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-crude-gas-and-the-price-of-distance",
+    "lessonId": "lesson-study-crude-gas-and-the-price-of-distance-009",
+    "origin": "course-study-crude-gas-and-the-price-of-distance",
+    "role": "chapter",
+    "sha256": "ba9df26fae2622dbf9c7a7225a6828a8c1408750e35c8f0c307f4974e6824cb2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-trading-metals-and-minerals",
+    "lessonId": "lesson-study-trading-metals-and-minerals-001",
+    "origin": "course-study-trading-metals-and-minerals",
+    "role": "chapter",
+    "sha256": "812ee22e1c2b0927b82ef135b0852229a9365facd0110ea905a4cd52452f0a56",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-trading-metals-and-minerals",
+    "lessonId": "lesson-study-trading-metals-and-minerals-002",
+    "origin": "course-study-trading-metals-and-minerals",
+    "role": "chapter",
+    "sha256": "bb95c37fba3dc962d70dc34155d1e826da293989dea1fccbf8b45b2e51f7f590",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-trading-metals-and-minerals",
+    "lessonId": "lesson-study-trading-metals-and-minerals-003",
+    "origin": "course-study-trading-metals-and-minerals",
+    "role": "chapter",
+    "sha256": "15c9fe98bf2066142cdcb76b4e9aecb7baced67beef49987de7e575ceb67e9cf",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-trading-metals-and-minerals",
+    "lessonId": "lesson-study-trading-metals-and-minerals-004",
+    "origin": "course-study-trading-metals-and-minerals",
+    "role": "chapter",
+    "sha256": "fb8e8e7f244edc34308e2b178a5cc3fe9be136b995b06042b54aafb761d30ecf",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-trading-metals-and-minerals",
+    "lessonId": "lesson-study-trading-metals-and-minerals-005",
+    "origin": "course-study-trading-metals-and-minerals",
+    "role": "chapter",
+    "sha256": "1a924c2c6d9367c44d68ce548c51e44d58b602229f387c5f993a9d878725a673",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-trading-metals-and-minerals",
+    "lessonId": "lesson-study-trading-metals-and-minerals-006",
+    "origin": "course-study-trading-metals-and-minerals",
+    "role": "chapter",
+    "sha256": "16ede376253e591d030265b75aae3cbb80b8e5dd7b45c387c3f7e7416e8adb68",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-trading-metals-and-minerals",
+    "lessonId": "lesson-study-trading-metals-and-minerals-007",
+    "origin": "course-study-trading-metals-and-minerals",
+    "role": "chapter",
+    "sha256": "f0d7e4656f37283bffd37869396110c6a98a2ee84a85b37f00c7c111effc3c61",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-001",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "80518bf2c3e2e6aed27db2d797022159ef559aa2133dbfd453a60748d6560796",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-002",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "08a3b87f3dae27bcfa7e42b7923f99eafe8f377920eb722deeffc5f637d37f24",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-003",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "eff1d4aa3a7e761bd8089a07e43b7df16bf80bb8115a21a092562443d5f29b7b",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-004",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "17344ef10c870a103c0f49c76986e9149e51d5b27851a4321464296be4123d64",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-005",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "6e6601c097ac8818709f1eb93e6a7342cff29e2dff32b34eee6ceb6fe68ad828",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-006",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "45194c79f0e38390d83aebca1c6958e68b7d70b99f6df8eeff76e9bc89c083d7",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-007",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "c2cf65fe850d82503930b939cb2b5e521122b4e2ac2bedcb5dd4b54c2d141c01",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-study-grain-storage-and-the-merchant-house",
+    "lessonId": "lesson-study-grain-storage-and-the-merchant-house-008",
+    "origin": "course-study-grain-storage-and-the-merchant-house",
+    "role": "chapter",
+    "sha256": "32121280bb0a5b421fe30498aadf7a5cf0a22bd2ec05580bb641d7d5e1b37de8",
+    "status": "preserved-modernized"
+  }
+]

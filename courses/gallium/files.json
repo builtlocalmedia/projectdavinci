@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/gallium/course.json",
-    "bytes": 3197,
-    "sha256": "ec60c07f26bb99db5dd53a09b35ec1b67570570a7758e0a5bbdcf8120ed251b4"
+    "bytes": 3626,
+    "sha256": "f038b2721dc63582b0ac0a5d0ecd88fb846481f8d66b94dafc2a9f34206652ef"
   },
   {
     "path": "courses/gallium/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/gallium/lessons/002.md",
-    "bytes": 6383,
-    "sha256": "acead4f274dc4529ebebaa02deb3fffcdc1711759c3622310e4717576cd2e5c7"
+    "bytes": 8283,
+    "sha256": "a7cc18e9d550123f0db6d34168c330cd6cf988a99e2d09fb13acfecf46e236aa"
   },
   {
     "path": "courses/gallium/lessons/003.md",
-    "bytes": 5618,
-    "sha256": "efbbcabdc7e7b70ee8623be28dd4e54723ed3d372382107ed6a7a677ea019251"
+    "bytes": 7806,
+    "sha256": "1317d75768e90bfa8615afe02d6e8538d54ec1186a4ff574ff78a297ac14a1a5"
   },
   {
     "path": "courses/gallium/lessons/004.md",
-    "bytes": 7530,
-    "sha256": "0867e6cd8046b7e759b173e6c5baa1285db5e037f9e14502c445fb384a8b3098"
+    "bytes": 8360,
+    "sha256": "5c300227ebde06f8b9a4ac3c42ac3e7939000e5a8c31af005299d18e7a6f096e"
   },
   {
     "path": "courses/gallium/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/gallium/sources.json",
-    "bytes": 2430,
-    "sha256": "3690d0b9dde63753cdfdaf21b13c588cee11c80df95c9448dc866b03e60a7177"
+    "bytes": 3341,
+    "sha256": "1735441cdbb0c53c321ac1c743bb4a595a8bb9d44e6eded5f6f8513b15b10db2"
   },
   {
     "path": "shared-assets/p1-materials-gallium-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1-materials-gallium-data.png",
     "bytes": 70143,
     "sha256": "00babf0bc95e470f659aaaf9113179a094473b6bc811f5324b87cbd246977a47"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-channels.png",
+    "bytes": 109597,
+    "sha256": "7ec9a9d9ef38fff288d6087ab8348743c3d86fd519f82f4201abb120ead73509"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-stock.png",
+    "bytes": 101473,
+    "sha256": "a82e77cc76599fa1704af01bed9894e1828052b1c93e2306255d58a3b38bb045"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-bands.png",
+    "bytes": 83166,
+    "sha256": "54cd40904902ceb96e9c6326f2eeb76e39c51acc31bd6c617ec2c6f6a1f8a654"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-gate.png",
+    "bytes": 70717,
+    "sha256": "e7992f9a1c062cc76988441fb90ff1c3e1a6a10f1c3814fa6f79bd7bf51d56bd"
+  },
+  {
+    "path": "shared-assets/p1final-semi-tools-capacity.png",
+    "bytes": 76121,
+    "sha256": "473ce3ba8e8d1a2b37c34638b9dc579ac87cbf98128c5c4e56c679b59920b07e"
+  },
+  {
+    "path": "shared-assets/p1final-semi-tools-ecosystem.png",
+    "bytes": 95516,
+    "sha256": "55de4c67555ad01df512fb9f8c2f71d6d731f0f52e69dd20fd65e0f77f65a22b"
   }
 ]

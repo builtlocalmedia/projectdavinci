@@ -3,7 +3,7 @@
   "title": "High purity quartz",
   "description": "Very pure quartz supports crucibles used in silicon crystal growth.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4159,
+  "estimatedMinutes": 22,
+  "wordCount": 4231,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Silicon wafers",
       "markdown": "courses/high-purity-quartz/lessons/002.md",
       "sourceIds": [
-        "source-high-purity-quartz-002",
-        "source-high-purity-quartz-002-reading-1"
+        "source-high-purity-quartz-002-p1final-1",
+        "source-high-purity-quartz-002-p1final-2",
+        "source-high-purity-quartz-002-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-silicon-wafers",
@@ -61,8 +62,10 @@
       "title": "Chip fabrication",
       "markdown": "courses/high-purity-quartz/lessons/003.md",
       "sourceIds": [
-        "source-high-purity-quartz-003",
-        "source-high-purity-quartz-003-reading-1"
+        "source-high-purity-quartz-003-p1final-1",
+        "source-high-purity-quartz-003-p1final-2",
+        "source-high-purity-quartz-003-p1final-3",
+        "source-high-purity-quartz-003-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chip-fabrication",
@@ -76,9 +79,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/high-purity-quartz/lessons/004.md",
       "sourceIds": [
-        "source-high-purity-quartz-004",
-        "source-high-purity-quartz-004-reading-1",
-        "source-high-purity-quartz-004-reading-2"
+        "source-high-purity-quartz-004-p1final-1",
+        "source-high-purity-quartz-004-p1final-2",
+        "source-high-purity-quartz-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -94,10 +97,14 @@
     "course-cobalt"
   ],
   "assets": [
-    "shared-assets/pdv-133.png",
-    "shared-assets/pdv-138.png",
     "shared-assets/p1-materials-high-purity-quartz-chain.png",
-    "shared-assets/p1-materials-high-purity-quartz-data.png"
+    "shared-assets/p1-materials-high-purity-quartz-data.png",
+    "shared-assets/p1final-semi-wafers-flow.png",
+    "shared-assets/p1final-semi-wafers-area.png",
+    "shared-assets/p1final-semi-fab-flow.png",
+    "shared-assets/p1final-semi-fab-stack.png",
+    "shared-assets/p1final-semi-yield-cost.png",
+    "shared-assets/p1final-semi-yield-poisson.png"
   ],
   "sources": "courses/high-purity-quartz/sources.json",
   "quizzes": "courses/high-purity-quartz/quizzes.json",

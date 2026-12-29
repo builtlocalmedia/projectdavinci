@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/hbm-manufacturing/course.json",
-    "bytes": 3268,
-    "sha256": "e436e884fa691b70fdb24497ea0b547ae7bdb5978d5d55da7ee3fbd512df1e49"
+    "bytes": 3346,
+    "sha256": "4d6ca48da03bff2c82f6fcac39cdeccdb17b13d40a510e43ff7df86c8bbb99a9"
   },
   {
     "path": "courses/hbm-manufacturing/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/hbm-manufacturing/lessons/004.md",
-    "bytes": 7200,
-    "sha256": "5ebca0c9a743abdda2490a31fa04bcbfa6e60db9ab20d434b176e7869bb9f314"
+    "bytes": 7402,
+    "sha256": "eb13c474789346de794899d54fd7b916ac78db47a410a3c85e21e0cebc4f45ec"
   },
   {
     "path": "courses/hbm-manufacturing/quizzes.json",
@@ -31,12 +31,17 @@
   },
   {
     "path": "courses/hbm-manufacturing/sources.json",
-    "bytes": 2449,
-    "sha256": "8f6c5a99cff12358a1a8c3de43123f2b9d80d13d8a4957d51d187d79af395a22"
+    "bytes": 2582,
+    "sha256": "111047bd4a4dc5996c78e4d8071e23dde3c76ed729431c52344e4c2560d43279"
   },
   {
-    "path": "shared-assets/pdv-138.png",
-    "bytes": 32253,
-    "sha256": "bf36f1a8678131192703dff77aabed27da7104d06db1b6378851566526578faa"
+    "path": "shared-assets/p1final-semi-yield-cost.png",
+    "bytes": 100520,
+    "sha256": "7d3e45c2c8958207989e8cc3ca99a95fd8f552a8c057544057704f175151a7ff"
+  },
+  {
+    "path": "shared-assets/p1final-semi-yield-poisson.png",
+    "bytes": 129548,
+    "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
   }
 ]

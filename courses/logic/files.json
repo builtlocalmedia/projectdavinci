@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/logic/course.json",
-    "bytes": 2948,
-    "sha256": "fb618260e839e7c7a7ce79a5c8dc6b976b2b83a853cf577f1f001f703fc81417"
+    "bytes": 3098,
+    "sha256": "d49c5f232032e6a38f41cbf1cfd7cb8ac645eb5a5e3416ababee461af495fe6a"
   },
   {
     "path": "courses/logic/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/logic/lessons/004.md",
-    "bytes": 7061,
-    "sha256": "746ae45749f82dbddf13702f1868d45022a3e6faf103d7451b81f3234f60ed60"
+    "bytes": 7064,
+    "sha256": "ccdc7adabaea2cc4aa319b47692d823b54dd66da9b0f3059597305f74f027497"
   },
   {
     "path": "courses/logic/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/logic/sources.json",
-    "bytes": 1528,
-    "sha256": "478dfc89addc26406bd8b6f1364f6bb291f162d7276de28c5d4541030eb070c8"
+    "bytes": 1860,
+    "sha256": "fc29cd9e6459ba5ac60e4ea18eef586d97bc1692af464cbfd3bcdc1875466084"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-matrix.png",
+    "bytes": 61898,
+    "sha256": "893f7b2c48689c25d8945c458719c07a44c8bb8b2dfae40d8f5bbcd348c90673"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-repeat.png",
+    "bytes": 63271,
+    "sha256": "9142bf9501b2e8c3e3e2b15e7fe45d06de92e312f54a87b1bf75e949b01527fd"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/fisheries/course.json",
-    "bytes": 3064,
-    "sha256": "ad56b1bd30f5ce6b39541360b1c4119b4cbd37348e92ecf46e97280f2c6be25d"
+    "bytes": 3410,
+    "sha256": "21c6941e169a0d953fd991b4088250b1007877d32b6b4717608b5b5a1edc2963"
   },
   {
     "path": "courses/fisheries/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/fisheries/lessons/003.md",
-    "bytes": 6487,
-    "sha256": "a5e4ce4c510d30025302e7efebd9379652a217411d1aa083a9a11540b2190667"
+    "bytes": 7591,
+    "sha256": "a451fbafdb74f6ddd377a396956b9aa79ddb07ca01be57e5ddf56d1498cdfb7f"
   },
   {
     "path": "courses/fisheries/lessons/004.md",
-    "bytes": 7137,
-    "sha256": "b77c3e4f6d3c9d176f982fd0990ec4dcb76bf1b0dfd5a40ac5b74590c49b7962"
+    "bytes": 8933,
+    "sha256": "98d26b9b073c6a5ffd7d0d1503157add93ab71aa7940a4c43f12674e196ba0b9"
   },
   {
     "path": "courses/fisheries/quizzes.json",
@@ -31,12 +31,27 @@
   },
   {
     "path": "courses/fisheries/sources.json",
-    "bytes": 1763,
-    "sha256": "8e27db5c927e6bac341f1b233cf62fb174534c5c1bc66b3a256ab6ec675f2dfc"
+    "bytes": 2876,
+    "sha256": "5206f3912ae9ce42a91e12e7e459a0e264415501bdb02e5250fa58731d81e98b"
   },
   {
-    "path": "shared-assets/pdv-264.png",
-    "bytes": 28330,
-    "sha256": "86d864b995a191c949acb39a766e3363cc80a79fd02ba1d7a3c445938ff621b7"
+    "path": "shared-assets/p1final-food-production-balance.png",
+    "bytes": 98167,
+    "sha256": "596cd081e358d3a35b53d353d707fb003906fe83b8029ea30734eaec59ff5427"
+  },
+  {
+    "path": "shared-assets/p1final-food-production-volume.png",
+    "bytes": 74612,
+    "sha256": "c525f59299d00035e8be8f6c78d3effe7fd27f19dbf63b632bcad7f6f659f51b"
+  },
+  {
+    "path": "shared-assets/p1final-food-transboundary-account.png",
+    "bytes": 73903,
+    "sha256": "8fb3755eb7e881c0fa161a5a97bcf07de2b186ff2081361198ae6448e20d02df"
+  },
+  {
+    "path": "shared-assets/p1final-food-transboundary-benefit.png",
+    "bytes": 67710,
+    "sha256": "4b89473412619dee474a9d5ee9a2e93fac575d8fefab608f9c7e2866061516b9"
   }
 ]

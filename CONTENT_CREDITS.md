@@ -62,3 +62,7 @@ Eleven canonical cross-disciplinary readings are original PDV prose. All 22 `aud
 ## Edition 1.10.0 — Priority 1
 
 The 120 shared `p1-*.png` files are original conceptual teaching charts and diagrams produced for Project Da Vinci. Data-based figures cite their sources and observation periods; worked examples are explicitly hypothetical. All visual material is local and reproducible using the renderers in `examples/priority1-energy`, `examples/priority1-materials`, `examples/priority1-desk` and `examples/priority1-metals-grain`. Source record history is retained in `examples/priority1-integration/retired-sources.json`. Refer to [Priority 1 modernization](PRIORITY1_MODERNIZATION.md) for scope and verification limits.
+
+## Edition 1.11.0 — Priority 1 final connection audit
+
+The 66 shared `p1final-*.png` instructional figures are original PDV graphics. Observation periods and source attributions are identified in the lessons and evidence notes, and conceptual models are not presented as measured data. The four reproducible renderers are linked in the [final audit](PRIORITY1_FINAL_AUDIT.md); superseded attribution records are retained in its linked source archive. No Atlas assets or underlying previously registered shared assets were deleted.

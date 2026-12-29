@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/neon-gas/course.json",
-    "bytes": 3150,
-    "sha256": "fc7bf19d0ff8fbdd4deb04646e0ef55c4de38891038adf2feb508cceb36a5de1"
+    "bytes": 3612,
+    "sha256": "43e93cc667160a8da703c650131727eae5e95bb8f06c6d85f9e92b123de3be7c"
   },
   {
     "path": "courses/neon-gas/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/neon-gas/lessons/002.md",
-    "bytes": 6685,
-    "sha256": "0a79436f7ed5fd3171eb65959dd9097241ce40fd039c79f826a4563430b79263"
+    "bytes": 7118,
+    "sha256": "9326ed3cd5e415dc93df26a69e65055adfaf83a96ee33e98343533f0e735375a"
   },
   {
     "path": "courses/neon-gas/lessons/003.md",
-    "bytes": 5618,
-    "sha256": "efbbcabdc7e7b70ee8623be28dd4e54723ed3d372382107ed6a7a677ea019251"
+    "bytes": 7806,
+    "sha256": "1317d75768e90bfa8615afe02d6e8538d54ec1186a4ff574ff78a297ac14a1a5"
   },
   {
     "path": "courses/neon-gas/lessons/004.md",
-    "bytes": 6693,
-    "sha256": "e8f2cb3714226ae599dea1713db4de2507334beaa983991ec2cfd9040ae3a2a9"
+    "bytes": 8038,
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827"
   },
   {
     "path": "courses/neon-gas/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/neon-gas/sources.json",
-    "bytes": 2330,
-    "sha256": "789a2245fc00c09c38245f1d4a201f60e71a11f89432fd24b0d16299979d65d3"
+    "bytes": 3478,
+    "sha256": "7a82896a71ac3fcc272ffe78122d062c26b9f721b6f01a7e90088dad47989cda"
   },
   {
     "path": "shared-assets/p1-materials-neon-gas-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1-materials-neon-gas-data.png",
     "bytes": 60956,
     "sha256": "6d861991e78e53948152a3f6d58721dbdc0d95f9dc66ffbf04339c6a86cb4efd"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-buffer.png",
+    "bytes": 96547,
+    "sha256": "5be4d84bf248f5ac039c209f743d81a471553b8c782d299dc173a2a660adbe25"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-network.png",
+    "bytes": 84757,
+    "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-flow.png",
+    "bytes": 67059,
+    "sha256": "df58e7c16ab855d42502938592c095bd742b4b8f8b57ebcd94f96623c483fe93"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-overlay.png",
+    "bytes": 59819,
+    "sha256": "c47bde770cd1fea08a3fc66175e39831f8138a8f6cbd1e298763bc871df0128b"
+  },
+  {
+    "path": "shared-assets/p1final-semi-tools-capacity.png",
+    "bytes": 76121,
+    "sha256": "473ce3ba8e8d1a2b37c34638b9dc579ac87cbf98128c5c4e56c679b59920b07e"
+  },
+  {
+    "path": "shared-assets/p1final-semi-tools-ecosystem.png",
+    "bytes": 95516,
+    "sha256": "55de4c67555ad01df512fb9f8c2f71d6d731f0f52e69dd20fd65e0f77f65a22b"
   }
 ]

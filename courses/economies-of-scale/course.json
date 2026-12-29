@@ -3,7 +3,7 @@
   "title": "Economies of scale",
   "description": "Average cost can decline as output spreads fixed costs or supports specialization.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4289,
+  "wordCount": 4252,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,9 +61,9 @@
       "title": "Manufacturing yield",
       "markdown": "courses/economies-of-scale/lessons/003.md",
       "sourceIds": [
-        "source-economies-of-scale-003",
-        "source-economies-of-scale-003-reading-1",
-        "source-economies-of-scale-003-reading-2"
+        "source-economies-of-scale-003-p1final-1",
+        "source-economies-of-scale-003-p1final-2",
+        "source-economies-of-scale-003-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-manufacturing-yield",
@@ -94,9 +94,10 @@
     "course-complex-systems"
   ],
   "assets": [
-    "shared-assets/pdv-138.png",
     "shared-assets/audit-scale-cost.png",
-    "shared-assets/audit-scale-step.png"
+    "shared-assets/audit-scale-step.png",
+    "shared-assets/p1final-semi-yield-cost.png",
+    "shared-assets/p1final-semi-yield-poisson.png"
   ],
   "sources": "courses/economies-of-scale/sources.json",
   "quizzes": "courses/economies-of-scale/quizzes.json",

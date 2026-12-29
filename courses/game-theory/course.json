@@ -3,7 +3,7 @@
   "title": "Game theory",
   "description": "A player’s best choice depends on others’ choices. A Nash equilibrium leaves no unilateral improvement.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3912,
+  "wordCount": 3941,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Game theory",
       "markdown": "courses/game-theory/lessons/001.md",
       "sourceIds": [
-        "source-game-theory-001",
-        "source-game-theory-001-reading-1"
+        "source-game-theory-001-p1final-1",
+        "source-game-theory-001-p1final-2",
+        "source-game-theory-001-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-game-theory",
@@ -95,7 +96,9 @@
   ],
   "assets": [
     "shared-assets/p1-energy-opec-mechanism.png",
-    "shared-assets/p1-energy-opec-cuts.png"
+    "shared-assets/p1-energy-opec-cuts.png",
+    "shared-assets/p1final-root-game-matrix.png",
+    "shared-assets/p1final-root-game-repeat.png"
   ],
   "sources": "courses/game-theory/sources.json",
   "quizzes": "courses/game-theory/quizzes.json",

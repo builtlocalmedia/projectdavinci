@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/helium/course.json",
-    "bytes": 3256,
-    "sha256": "a48218dfceffd32c79899ee11319b9ac65d60a26dd030da301cc30355ddd4b06"
+    "bytes": 3589,
+    "sha256": "832a6abf60246502354b5227a6407105d9ec3671a2faef67d3f4d06b289dba0d"
   },
   {
     "path": "courses/helium/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/helium/lessons/002.md",
-    "bytes": 7110,
-    "sha256": "b55479cf67954a31abb60ad260db1f71a58bb7d4b4dee596014f6f82b8912169"
+    "bytes": 8002,
+    "sha256": "35a62b94f944bd36bb039e01be4634ec2a3d19a142b93d46e1d7080ae0e4649c"
   },
   {
     "path": "courses/helium/lessons/003.md",
-    "bytes": 6693,
-    "sha256": "e8f2cb3714226ae599dea1713db4de2507334beaa983991ec2cfd9040ae3a2a9"
+    "bytes": 8038,
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827"
   },
   {
     "path": "courses/helium/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/helium/sources.json",
-    "bytes": 2346,
-    "sha256": "552d99e4cb5a554a874ff606012fba56ba1911e9e8ec5b097b35f95b818b422f"
+    "bytes": 3410,
+    "sha256": "cc2b9621494fae369eff54597236fcbe08f28586337164cc9888153e49570ff3"
   },
   {
     "path": "shared-assets/p1-energy-gas-heating.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1-materials-helium-data.png",
     "bytes": 72420,
     "sha256": "ced65342560aa9be7a60bfe1c495cc9716fb34f5ac9a9958a4ca925178d5fdc5"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-buffer.png",
+    "bytes": 96547,
+    "sha256": "5be4d84bf248f5ac039c209f743d81a471553b8c782d299dc173a2a660adbe25"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-network.png",
+    "bytes": 84757,
+    "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p1final-semi-fab-flow.png",
+    "bytes": 84090,
+    "sha256": "18588a8b10591ffe56f598a8d785c58f1d969329197e6682e636bb98507ff0a8"
+  },
+  {
+    "path": "shared-assets/p1final-semi-fab-stack.png",
+    "bytes": 72467,
+    "sha256": "209de8a52e4b36f3de7ce94a576395fbd55aeda4693afd5cd569716e33cb6356"
   }
 ]

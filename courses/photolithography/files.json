@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/photolithography/course.json",
-    "bytes": 3182,
-    "sha256": "2f4a14878abd35b5f2951cc7b2707b2c446defa697197cc4d1ce330462f8ca7e"
+    "bytes": 3545,
+    "sha256": "9d65b6b3f1f3251d2a24ddfaf4f649267b3fd16f860f558dcd06acad94e531ee"
   },
   {
     "path": "courses/photolithography/lessons/001.md",
-    "bytes": 6685,
-    "sha256": "0a79436f7ed5fd3171eb65959dd9097241ce40fd039c79f826a4563430b79263"
+    "bytes": 7118,
+    "sha256": "9326ed3cd5e415dc93df26a69e65055adfaf83a96ee33e98343533f0e735375a"
   },
   {
     "path": "courses/photolithography/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/photolithography/lessons/003.md",
-    "bytes": 7110,
-    "sha256": "b55479cf67954a31abb60ad260db1f71a58bb7d4b4dee596014f6f82b8912169"
+    "bytes": 8002,
+    "sha256": "35a62b94f944bd36bb039e01be4634ec2a3d19a142b93d46e1d7080ae0e4649c"
   },
   {
     "path": "courses/photolithography/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/photolithography/sources.json",
-    "bytes": 2036,
-    "sha256": "7256747f11a1bfc77e211cf3266ba536a22e30138a4692f71e8b39dc0e63f6d1"
+    "bytes": 3022,
+    "sha256": "b4b05b8d2d09ae64ebe21e1fa34d6ef1434d603c46deee94d0ddcc7578e92578"
   },
   {
     "path": "shared-assets/p1-materials-neon-gas-chain.png",
@@ -43,5 +43,25 @@
     "path": "shared-assets/p1-materials-neon-gas-data.png",
     "bytes": 60956,
     "sha256": "6d861991e78e53948152a3f6d58721dbdc0d95f9dc66ffbf04339c6a86cb4efd"
+  },
+  {
+    "path": "shared-assets/p1final-semi-fab-flow.png",
+    "bytes": 84090,
+    "sha256": "18588a8b10591ffe56f598a8d785c58f1d969329197e6682e636bb98507ff0a8"
+  },
+  {
+    "path": "shared-assets/p1final-semi-fab-stack.png",
+    "bytes": 72467,
+    "sha256": "209de8a52e4b36f3de7ce94a576395fbd55aeda4693afd5cd569716e33cb6356"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-flow.png",
+    "bytes": 67059,
+    "sha256": "df58e7c16ab855d42502938592c095bd742b4b8f8b57ebcd94f96623c483fe93"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-overlay.png",
+    "bytes": 59819,
+    "sha256": "c47bde770cd1fea08a3fc66175e39831f8138a8f6cbd1e298763bc871df0128b"
   }
 ]

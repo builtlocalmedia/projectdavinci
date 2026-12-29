@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/space-solar-power/course.json",
-    "bytes": 3262,
-    "sha256": "88a85c2dcd30cef58ce92698f2d610a9b411e6983761273abb8fb25b8c890e8f"
+    "bytes": 3472,
+    "sha256": "20f3dbb2304953e25392d945b4c600c2ab8645fb22c2eb97d80962561ad70d09"
   },
   {
     "path": "courses/space-solar-power/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/space-solar-power/lessons/004.md",
-    "bytes": 6511,
-    "sha256": "63ffe4587dce0729aed014fd009034f8c75fab8fe42efb83cf47faed5f3328da"
+    "bytes": 7930,
+    "sha256": "80150548646a52d0de5edfa13b87ea09c6f6e0ba92fdc1a8582a42290239a854"
   },
   {
     "path": "courses/space-solar-power/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/space-solar-power/sources.json",
-    "bytes": 1987,
-    "sha256": "c43faf35f2f3a55d9d43c5207328b59b99c3b1906c5e02dd4bc7148b6a6f34ff"
+    "bytes": 2690,
+    "sha256": "12e761a3520fef6d85a16559ff57f552dd431ba6596ce7d5ee969f894c9a9250"
   },
   {
     "path": "shared-assets/audit-renewable-cost.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/audit-renewable-value.png",
     "bytes": 64548,
     "sha256": "3651de4ed3d4abd8a87c194a952779d1771a92a1ae193560a7492353c427690a"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-carnot.png",
+    "bytes": 90886,
+    "sha256": "3c0540da6a72ade65128f2661f736e312acfa6df9c0611573ec074b3e80c4264"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-flow.png",
+    "bytes": 74863,
+    "sha256": "4fc12fa0a1c5fafe52e06bb744eed8d149c1cddac76011c0a610be9b03c2e153"
   }
 ]

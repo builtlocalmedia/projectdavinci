@@ -3,7 +3,7 @@
   "title": "Gas pipelines",
   "description": "Compression sustains flow along pipelines. Connections and direction constrain destinations.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4066,
+  "estimatedMinutes": 20,
+  "wordCount": 3893,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -48,8 +48,9 @@
       "title": "Russia",
       "markdown": "courses/gas-pipelines/lessons/002.md",
       "sourceIds": [
-        "source-gas-pipelines-002",
-        "source-gas-pipelines-002-reading-1"
+        "source-gas-pipelines-002-p1final-1",
+        "source-gas-pipelines-002-p1final-2",
+        "source-gas-pipelines-002-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-russia",
@@ -96,13 +97,14 @@
     "course-liquefied-natural-gas"
   ],
   "assets": [
-    "shared-assets/pdv-3.png",
     "shared-assets/audit-europe-flow.png",
     "shared-assets/audit-europe-refill.png",
     "shared-assets/p1-energy-pipeline-network.png",
     "shared-assets/p1-energy-pipeline-balance.png",
     "shared-assets/p1-energy-lng-chain.png",
-    "shared-assets/p1-energy-lng-energy.png"
+    "shared-assets/p1-energy-lng-energy.png",
+    "shared-assets/p1final-root-russia-gas.png",
+    "shared-assets/p1final-root-russia-net.png"
   ],
   "sources": "courses/gas-pipelines/sources.json",
   "quizzes": "courses/gas-pipelines/quizzes.json",

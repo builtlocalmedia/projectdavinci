@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/asml-euv/course.json",
-    "bytes": 2945,
-    "sha256": "dcd1f6e1ab9d8b44bed2c76716c77e073b08dd9fff3761ed3d2fe446d512e7da"
+    "bytes": 3218,
+    "sha256": "e71b3043b890df53cf25003a79693cd55aae4f6c39bbc21403ddf2037ddac169"
   },
   {
     "path": "courses/asml-euv/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/asml-euv/lessons/002.md",
-    "bytes": 6685,
-    "sha256": "0a79436f7ed5fd3171eb65959dd9097241ce40fd039c79f826a4563430b79263"
+    "bytes": 7118,
+    "sha256": "9326ed3cd5e415dc93df26a69e65055adfaf83a96ee33e98343533f0e735375a"
   },
   {
     "path": "courses/asml-euv/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/asml-euv/lessons/004.md",
-    "bytes": 7530,
-    "sha256": "0867e6cd8046b7e759b173e6c5baa1285db5e037f9e14502c445fb384a8b3098"
+    "bytes": 8360,
+    "sha256": "5c300227ebde06f8b9a4ac3c42ac3e7939000e5a8c31af005299d18e7a6f096e"
   },
   {
     "path": "courses/asml-euv/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/asml-euv/sources.json",
-    "bytes": 2035,
-    "sha256": "fbc2d29c97101b2041041e8e8b4fc4e166dc34a6c0a13c04ee52aac4233326c0"
+    "bytes": 2504,
+    "sha256": "dcafabf61d160119abb95ee6cc2c0ec938fbbc50b88c25792322580d4b993788"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-channels.png",
+    "bytes": 109597,
+    "sha256": "7ec9a9d9ef38fff288d6087ab8348743c3d86fd519f82f4201abb120ead73509"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-stock.png",
+    "bytes": 101473,
+    "sha256": "a82e77cc76599fa1704af01bed9894e1828052b1c93e2306255d58a3b38bb045"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-flow.png",
+    "bytes": 67059,
+    "sha256": "df58e7c16ab855d42502938592c095bd742b4b8f8b57ebcd94f96623c483fe93"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-overlay.png",
+    "bytes": 59819,
+    "sha256": "c47bde770cd1fea08a3fc66175e39831f8138a8f6cbd1e298763bc871df0128b"
   }
 ]

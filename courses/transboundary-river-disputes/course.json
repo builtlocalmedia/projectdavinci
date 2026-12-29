@@ -3,7 +3,7 @@
   "title": "Transboundary river disputes",
   "description": "Shared basins link upstream choices with downstream farms and cities.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4225,
+  "estimatedMinutes": 23,
+  "wordCount": 4524,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Transboundary river disputes",
       "markdown": "courses/transboundary-river-disputes/lessons/001.md",
       "sourceIds": [
-        "source-transboundary-river-disputes-001",
-        "source-transboundary-river-disputes-001-reading-1"
+        "source-transboundary-river-disputes-001-p1final-1",
+        "source-transboundary-river-disputes-001-p1final-2",
+        "source-transboundary-river-disputes-001-p1final-3",
+        "source-transboundary-river-disputes-001-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transboundary-river-disputes",
@@ -64,8 +66,11 @@
       "title": "Nile water politics",
       "markdown": "courses/transboundary-river-disputes/lessons/003.md",
       "sourceIds": [
-        "source-transboundary-river-disputes-003",
-        "source-transboundary-river-disputes-003-reading-1"
+        "source-transboundary-river-disputes-003-p1final-1",
+        "source-transboundary-river-disputes-003-p1final-2",
+        "source-transboundary-river-disputes-003-p1final-3",
+        "source-transboundary-river-disputes-003-p1final-4",
+        "source-transboundary-river-disputes-003-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nile-water-politics",
@@ -79,8 +84,9 @@
       "title": "Game theory",
       "markdown": "courses/transboundary-river-disputes/lessons/004.md",
       "sourceIds": [
-        "source-transboundary-river-disputes-004",
-        "source-transboundary-river-disputes-004-reading-1"
+        "source-transboundary-river-disputes-004-p1final-1",
+        "source-transboundary-river-disputes-004-p1final-2",
+        "source-transboundary-river-disputes-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-game-theory",
@@ -96,9 +102,14 @@
     "course-fisheries"
   ],
   "assets": [
-    "shared-assets/pdv-277.png",
     "shared-assets/p1-energy-water-cycle.png",
-    "shared-assets/p1-energy-water-timing.png"
+    "shared-assets/p1-energy-water-timing.png",
+    "shared-assets/p1final-food-transboundary-account.png",
+    "shared-assets/p1final-food-transboundary-benefit.png",
+    "shared-assets/p1final-food-nile-basin.png",
+    "shared-assets/p1final-food-nile-timing.png",
+    "shared-assets/p1final-root-game-matrix.png",
+    "shared-assets/p1final-root-game-repeat.png"
   ],
   "sources": "courses/transboundary-river-disputes/sources.json",
   "quizzes": "courses/transboundary-river-disputes/quizzes.json",

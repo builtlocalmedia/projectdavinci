@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/air-cargo/course.json",
-    "bytes": 3054,
-    "sha256": "79acc24bb752816ef5107c1ade2972a397d489034ffa677e5da00093f9054976"
+    "bytes": 3209,
+    "sha256": "d688d1b2494058f670e1848dc15aded59f4bbe5f07bffd3dee6acfc2e7e01030"
   },
   {
     "path": "courses/air-cargo/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/air-cargo/lessons/003.md",
-    "bytes": 6693,
-    "sha256": "e8f2cb3714226ae599dea1713db4de2507334beaa983991ec2cfd9040ae3a2a9"
+    "bytes": 8038,
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827"
   },
   {
     "path": "courses/air-cargo/lessons/004.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/air-cargo/sources.json",
-    "bytes": 2156,
-    "sha256": "d4507989040c602da77bb8d1d74afe33bdc89331d40febacd17d28c0439ae2b7"
+    "bytes": 2643,
+    "sha256": "ecd4863c74c06b952c388ca29d5a05b5c611a588962108795df81cb51f9119ac"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-buffer.png",
+    "bytes": 96547,
+    "sha256": "5be4d84bf248f5ac039c209f743d81a471553b8c782d299dc173a2a660adbe25"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-network.png",
+    "bytes": 84757,
+    "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
   }
 ]

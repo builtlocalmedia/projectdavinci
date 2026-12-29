@@ -3,7 +3,7 @@
   "title": "Aerodynamics",
   "description": "A wing changes airflow momentum through a pressure distribution across its surfaces.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3999,
+  "estimatedMinutes": 21,
+  "wordCount": 4144,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,11 @@
       "title": "Jet engines",
       "markdown": "courses/aerodynamics/lessons/003.md",
       "sourceIds": [
-        "source-aerodynamics-003",
-        "source-aerodynamics-003-reading-1"
+        "source-aerodynamics-003-p1final-1",
+        "source-aerodynamics-003-p1final-2",
+        "source-aerodynamics-003-p1final-3",
+        "source-aerodynamics-003-p1final-4",
+        "source-aerodynamics-003-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jet-engines",
@@ -92,7 +95,10 @@
     "course-sonar",
     "course-lasers"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1final-eng-jet-flow.png",
+    "shared-assets/p1final-eng-jet-power.png"
+  ],
   "sources": "courses/aerodynamics/sources.json",
   "quizzes": "courses/aerodynamics/quizzes.json",
   "guideId": "discipline-physics-engineering"

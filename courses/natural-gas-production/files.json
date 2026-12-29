@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/natural-gas-production/course.json",
-    "bytes": 3786,
-    "sha256": "60328d4c635f192164ed5d87a7873c2858b06cfcd1056a7869cc353809c6890d"
+    "bytes": 3960,
+    "sha256": "d397cebbf254032f5af96f58815fcda7bd0ee5d36ab905817a59767730b7d200"
   },
   {
     "path": "courses/natural-gas-production/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/natural-gas-production/lessons/004.md",
-    "bytes": 5940,
-    "sha256": "10ae0e6358fc9dbde52a342ad31bd5ffa6eaf08ea6c18e8c82ef90c107d894fd"
+    "bytes": 7854,
+    "sha256": "70152ababf1bf4bdbaa1ad0f4d5adc9aeffea5aa20dd39c3bce29f4f0a2ab63c"
   },
   {
     "path": "courses/natural-gas-production/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/natural-gas-production/sources.json",
-    "bytes": 3117,
-    "sha256": "829b247c54fb2ea280acc81752296b7938d828ae352eebf5eb8abbfc4e879962"
+    "bytes": 3526,
+    "sha256": "228aa89057c3e0cb030089f93c9579485b98c7929766c3953c37850ac82a0c15"
   },
   {
     "path": "shared-assets/p1-energy-gas-heating.png",
@@ -63,5 +63,15 @@
     "path": "shared-assets/p1-energy-pipeline-network.png",
     "bytes": 43593,
     "sha256": "88b3f999c0729ed26f4e3676eeb006d31c9c3a4b4af0d43d1498dc5f2456b415"
+  },
+  {
+    "path": "shared-assets/p1final-food-gas-sensitivity.png",
+    "bytes": 64703,
+    "sha256": "37f0172534176f745887c1ced0aac92faa31784fe64bce367a9aac1d091789d6"
+  },
+  {
+    "path": "shared-assets/p1final-food-gas-transmission.png",
+    "bytes": 108261,
+    "sha256": "2000c8d862e4952a870e2fbaa764bb2100fc1cb6d3a484b0d9e023979c24aa46"
   }
 ]

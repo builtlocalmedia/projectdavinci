@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/chipmaking-equipment/course.json",
-    "bytes": 3280,
-    "sha256": "6eb5615cab935f9b9678a0849423f661c10d98dd5d184acc5cd520cd11613e03"
+    "bytes": 3616,
+    "sha256": "719a68ed965956cf28933070539009bd2f4b1220fd0f8dc1eff44c96c8b0ef97"
   },
   {
     "path": "courses/chipmaking-equipment/lessons/001.md",
-    "bytes": 5618,
-    "sha256": "efbbcabdc7e7b70ee8623be28dd4e54723ed3d372382107ed6a7a677ea019251"
+    "bytes": 7806,
+    "sha256": "1317d75768e90bfa8615afe02d6e8538d54ec1186a4ff574ff78a297ac14a1a5"
   },
   {
     "path": "courses/chipmaking-equipment/lessons/002.md",
-    "bytes": 6685,
-    "sha256": "0a79436f7ed5fd3171eb65959dd9097241ce40fd039c79f826a4563430b79263"
+    "bytes": 7118,
+    "sha256": "9326ed3cd5e415dc93df26a69e65055adfaf83a96ee33e98343533f0e735375a"
   },
   {
     "path": "courses/chipmaking-equipment/lessons/003.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/chipmaking-equipment/sources.json",
-    "bytes": 2301,
-    "sha256": "67f31367b919a5bb2d651796d12bffeb716b55285e4065ffe63ee4e9af097d0d"
+    "bytes": 3012,
+    "sha256": "7b5c4c349b7089eda9e603ee725210c7a5a7eb6cc68a25622bad7d7670645ac5"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-flow.png",
+    "bytes": 67059,
+    "sha256": "df58e7c16ab855d42502938592c095bd742b4b8f8b57ebcd94f96623c483fe93"
+  },
+  {
+    "path": "shared-assets/p1final-semi-litho-overlay.png",
+    "bytes": 59819,
+    "sha256": "c47bde770cd1fea08a3fc66175e39831f8138a8f6cbd1e298763bc871df0128b"
+  },
+  {
+    "path": "shared-assets/p1final-semi-tools-capacity.png",
+    "bytes": 76121,
+    "sha256": "473ce3ba8e8d1a2b37c34638b9dc579ac87cbf98128c5c4e56c679b59920b07e"
+  },
+  {
+    "path": "shared-assets/p1final-semi-tools-ecosystem.png",
+    "bytes": 95516,
+    "sha256": "55de4c67555ad01df512fb9f8c2f71d6d731f0f52e69dd20fd65e0f77f65a22b"
   }
 ]

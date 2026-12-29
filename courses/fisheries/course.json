@@ -3,7 +3,7 @@
   "title": "Fisheries",
   "description": "Fish stocks replenish biologically while harvest incentives operate vessel by vessel.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4110,
+  "estimatedMinutes": 22,
+  "wordCount": 4380,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,9 @@
       "title": "Global food production",
       "markdown": "courses/fisheries/lessons/003.md",
       "sourceIds": [
-        "source-fisheries-003",
-        "source-fisheries-003-reading-1"
+        "source-fisheries-003-p1final-1",
+        "source-fisheries-003-p1final-2",
+        "source-fisheries-003-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-food-production",
@@ -76,8 +77,10 @@
       "title": "Transboundary river disputes",
       "markdown": "courses/fisheries/lessons/004.md",
       "sourceIds": [
-        "source-fisheries-004",
-        "source-fisheries-004-reading-1"
+        "source-fisheries-004-p1final-1",
+        "source-fisheries-004-p1final-2",
+        "source-fisheries-004-p1final-3",
+        "source-fisheries-004-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transboundary-river-disputes",
@@ -93,7 +96,10 @@
     "course-grain-and-soybean-markets"
   ],
   "assets": [
-    "shared-assets/pdv-264.png"
+    "shared-assets/p1final-food-production-volume.png",
+    "shared-assets/p1final-food-production-balance.png",
+    "shared-assets/p1final-food-transboundary-account.png",
+    "shared-assets/p1final-food-transboundary-benefit.png"
   ],
   "sources": "courses/fisheries/sources.json",
   "quizzes": "courses/fisheries/quizzes.json",

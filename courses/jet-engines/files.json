@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/jet-engines/course.json",
-    "bytes": 3035,
-    "sha256": "4ce9e2747d13a8b83d772c150ed35d3ce1cd50ed1ee201be0708f53abb72f932"
+    "bytes": 3470,
+    "sha256": "a976684ba3b2a35d3b525f2601525918d0def071d3724299cb00b9a3ef39fac4"
   },
   {
     "path": "courses/jet-engines/lessons/001.md",
-    "bytes": 6438,
-    "sha256": "d8f25947af0efeabb3b6c19bee76de4b0af25e12b3a7122559080df940ce74f4"
+    "bytes": 7817,
+    "sha256": "c4b4ef280e72fcc54b634832f3f31554e2eb07845d557f175052c008f00c9eea"
   },
   {
     "path": "courses/jet-engines/lessons/002.md",
-    "bytes": 6511,
-    "sha256": "63ffe4587dce0729aed014fd009034f8c75fab8fe42efb83cf47faed5f3328da"
+    "bytes": 7930,
+    "sha256": "80150548646a52d0de5edfa13b87ea09c6f6e0ba92fdc1a8582a42290239a854"
   },
   {
     "path": "courses/jet-engines/lessons/003.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/jet-engines/sources.json",
-    "bytes": 1791,
-    "sha256": "d03c9f45c6565bece50893d6865732cb38da661be0d4e9de59bf66543ebe2872"
+    "bytes": 3337,
+    "sha256": "30b5bb1c2a2029e9566ba45de855243056d0bede708673e5b682ec3bb95f6121"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-flow.png",
+    "bytes": 89871,
+    "sha256": "6e4101e0ab986188ef0e21b9627e90e5189e89f7d4236e025e3d7fe3398b1ae8"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-power.png",
+    "bytes": 62893,
+    "sha256": "9529132b371d032d81f2773a4763b9acd4cbd127b8977a9b316eceb0beb2df01"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-carnot.png",
+    "bytes": 90886,
+    "sha256": "3c0540da6a72ade65128f2661f736e312acfa6df9c0611573ec074b3e80c4264"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-flow.png",
+    "bytes": 74863,
+    "sha256": "4fc12fa0a1c5fafe52e06bb744eed8d149c1cddac76011c0a610be9b03c2e153"
   }
 ]

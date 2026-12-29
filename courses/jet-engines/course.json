@@ -3,7 +3,7 @@
   "title": "Jet engines",
   "description": "A compressor raises air pressure, combustion adds energy and a turbine powers the compressor.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4071,
+  "estimatedMinutes": 23,
+  "wordCount": 4436,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "Jet engines",
       "markdown": "courses/jet-engines/lessons/001.md",
       "sourceIds": [
-        "source-jet-engines-001",
-        "source-jet-engines-001-reading-1"
+        "source-jet-engines-001-p1final-1",
+        "source-jet-engines-001-p1final-2",
+        "source-jet-engines-001-p1final-3",
+        "source-jet-engines-001-p1final-4",
+        "source-jet-engines-001-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jet-engines",
@@ -46,8 +49,10 @@
       "title": "Thermodynamics",
       "markdown": "courses/jet-engines/lessons/002.md",
       "sourceIds": [
-        "source-jet-engines-002",
-        "source-jet-engines-002-reading-1"
+        "source-jet-engines-002-p1final-1",
+        "source-jet-engines-002-p1final-2",
+        "source-jet-engines-002-p1final-3",
+        "source-jet-engines-002-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -92,7 +97,12 @@
     "course-radar",
     "course-sonar"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1final-eng-jet-flow.png",
+    "shared-assets/p1final-eng-jet-power.png",
+    "shared-assets/p1final-eng-thermo-flow.png",
+    "shared-assets/p1final-eng-thermo-carnot.png"
+  ],
   "sources": "courses/jet-engines/sources.json",
   "quizzes": "courses/jet-engines/quizzes.json",
   "guideId": "discipline-physics-engineering"

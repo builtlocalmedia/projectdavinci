@@ -3,7 +3,7 @@
   "title": "Neon gas",
   "description": "Neon from air separation serves some lithography laser gas mixtures.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 19,
-  "wordCount": 3767,
+  "estimatedMinutes": 21,
+  "wordCount": 4184,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Photolithography",
       "markdown": "courses/neon-gas/lessons/002.md",
       "sourceIds": [
-        "source-neon-gas-002",
-        "source-neon-gas-002-reading-1"
+        "source-neon-gas-002-p1final-1",
+        "source-neon-gas-002-p1final-2",
+        "source-neon-gas-002-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-photolithography",
@@ -61,9 +62,10 @@
       "title": "Chipmaking equipment",
       "markdown": "courses/neon-gas/lessons/003.md",
       "sourceIds": [
-        "source-neon-gas-003",
-        "source-neon-gas-003-reading-1",
-        "source-neon-gas-003-reading-2"
+        "source-neon-gas-003-p1final-1",
+        "source-neon-gas-003-p1final-2",
+        "source-neon-gas-003-p1final-3",
+        "source-neon-gas-003-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chipmaking-equipment",
@@ -77,8 +79,9 @@
       "title": "Supply chain resilience",
       "markdown": "courses/neon-gas/lessons/004.md",
       "sourceIds": [
-        "source-neon-gas-004",
-        "source-neon-gas-004-reading-1"
+        "source-neon-gas-004-p1final-1",
+        "source-neon-gas-004-p1final-2",
+        "source-neon-gas-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -95,7 +98,13 @@
   ],
   "assets": [
     "shared-assets/p1-materials-neon-gas-chain.png",
-    "shared-assets/p1-materials-neon-gas-data.png"
+    "shared-assets/p1-materials-neon-gas-data.png",
+    "shared-assets/p1final-semi-litho-flow.png",
+    "shared-assets/p1final-semi-litho-overlay.png",
+    "shared-assets/p1final-semi-tools-ecosystem.png",
+    "shared-assets/p1final-semi-tools-capacity.png",
+    "shared-assets/p1final-eng-chain-network.png",
+    "shared-assets/p1final-eng-chain-buffer.png"
   ],
   "sources": "courses/neon-gas/sources.json",
   "quizzes": "courses/neon-gas/quizzes.json",

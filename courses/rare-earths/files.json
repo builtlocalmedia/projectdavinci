@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/rare-earths/course.json",
-    "bytes": 3358,
-    "sha256": "12d8e906b857e92e390b5ac3ac0522bc07f640481ca750260b4d15cabd22395b"
+    "bytes": 3876,
+    "sha256": "36da7925da818c95f6f76ef5be1b7ba3bc3b1188d1a11ba701d200a7e5446ac2"
   },
   {
     "path": "courses/rare-earths/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/rare-earths/lessons/002.md",
-    "bytes": 6693,
-    "sha256": "e8f2cb3714226ae599dea1713db4de2507334beaa983991ec2cfd9040ae3a2a9"
+    "bytes": 8038,
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827"
   },
   {
     "path": "courses/rare-earths/lessons/003.md",
-    "bytes": 7530,
-    "sha256": "0867e6cd8046b7e759b173e6c5baa1285db5e037f9e14502c445fb384a8b3098"
+    "bytes": 8360,
+    "sha256": "5c300227ebde06f8b9a4ac3c42ac3e7939000e5a8c31af005299d18e7a6f096e"
   },
   {
     "path": "courses/rare-earths/lessons/004.md",
-    "bytes": 6084,
-    "sha256": "82211762aceaef6fd9dff4c361b3b9402697fd06c497dd2c8418622b8f9b2b98"
+    "bytes": 7887,
+    "sha256": "67f8c65dd8ff262b91ff0eb0a296288ec1f66478a219938b7b38d762d7fac6df"
   },
   {
     "path": "courses/rare-earths/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/rare-earths/sources.json",
-    "bytes": 2673,
-    "sha256": "379e3057a65be70890be0bfadb282d1df5f8e678165fc8fa686e497b367fcc0e"
+    "bytes": 4155,
+    "sha256": "5dd2260e041419dcacb2e9fc28cd794ec1f522e7af895e41ab9faedeaabba78c"
   },
   {
     "path": "shared-assets/p1-materials-rare-earths-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1-materials-rare-earths-data.png",
     "bytes": 71700,
     "sha256": "514cb267b9b9cc3d9870f38a1fb11a5b17e39ab9fd107d93fe1a25671c211df7"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-buffer.png",
+    "bytes": 96547,
+    "sha256": "5be4d84bf248f5ac039c209f743d81a471553b8c782d299dc173a2a660adbe25"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-network.png",
+    "bytes": 84757,
+    "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p1final-eng-robot-bottleneck.png",
+    "bytes": 71706,
+    "sha256": "b946937b5b6ae0b434b644b2a66487c055f9dd0ca612708695d9dda21eeaaed1"
+  },
+  {
+    "path": "shared-assets/p1final-eng-robot-loop.png",
+    "bytes": 83967,
+    "sha256": "2221f8d9b7f1bde7122cc7ff8906c2cb753c28f42a6ab6ebc77644d4c19ff798"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-channels.png",
+    "bytes": 109597,
+    "sha256": "7ec9a9d9ef38fff288d6087ab8348743c3d86fd519f82f4201abb120ead73509"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-stock.png",
+    "bytes": 101473,
+    "sha256": "a82e77cc76599fa1704af01bed9894e1828052b1c93e2306255d58a3b38bb045"
   }
 ]

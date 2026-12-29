@@ -3,7 +3,7 @@
   "title": "Natural gas and food security",
   "description": "Natural gas commonly provides both energy and hydrogen feedstock for ammonia production.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3855,
+  "estimatedMinutes": 22,
+  "wordCount": 4268,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Natural gas and food security",
       "markdown": "courses/natural-gas-and-food-security/lessons/001.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-001",
-        "source-natural-gas-and-food-security-001-reading-1"
+        "source-natural-gas-and-food-security-001-p1final-1",
+        "source-natural-gas-and-food-security-001-p1final-2",
+        "source-natural-gas-and-food-security-001-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-and-food-security",
@@ -63,8 +64,10 @@
       "title": "Haber Bosch process",
       "markdown": "courses/natural-gas-and-food-security/lessons/003.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-003",
-        "source-natural-gas-and-food-security-003-reading-1"
+        "source-natural-gas-and-food-security-003-p1final-1",
+        "source-natural-gas-and-food-security-003-p1final-2",
+        "source-natural-gas-and-food-security-003-p1final-3",
+        "source-natural-gas-and-food-security-003-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-haber-bosch-process",
@@ -78,8 +81,9 @@
       "title": "Inflation and deflation",
       "markdown": "courses/natural-gas-and-food-security/lessons/004.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-004",
-        "source-natural-gas-and-food-security-004-reading-1"
+        "source-natural-gas-and-food-security-004-p1final-1",
+        "source-natural-gas-and-food-security-004-p1final-2",
+        "source-natural-gas-and-food-security-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",
@@ -96,7 +100,13 @@
   ],
   "assets": [
     "shared-assets/p1-energy-gas-production.png",
-    "shared-assets/p1-energy-gas-heating.png"
+    "shared-assets/p1-energy-gas-heating.png",
+    "shared-assets/p1final-food-gas-sensitivity.png",
+    "shared-assets/p1final-food-gas-transmission.png",
+    "shared-assets/p1final-food-haber-mass.png",
+    "shared-assets/p1final-food-haber-history.png",
+    "shared-assets/p1final-root-inflation-basket.png",
+    "shared-assets/p1final-root-inflation-history.png"
   ],
   "sources": "courses/natural-gas-and-food-security/sources.json",
   "quizzes": "courses/natural-gas-and-food-security/quizzes.json",

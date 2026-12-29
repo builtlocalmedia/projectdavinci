@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/coal-and-industry/course.json",
-    "bytes": 3261,
-    "sha256": "cc5be9b1387478fb5c137fed7ee9fc442e0d3f49173ba99b6830f336a450b94d"
+    "bytes": 3860,
+    "sha256": "6816259d026651b4a2bd521103ad015ef9a9ec502f11e2b61d3e4b6762e31946"
   },
   {
     "path": "courses/coal-and-industry/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/coal-and-industry/lessons/002.md",
-    "bytes": 6867,
-    "sha256": "197c6dfa9cb643d7c9d71fe30bdac6716adbeaee5de3146102996d174fe82de7"
+    "bytes": 8306,
+    "sha256": "eecd92d246282dcbcf57e4ae1156262a3ecaa3602aaa5c71eb7eab52643510d0"
   },
   {
     "path": "courses/coal-and-industry/lessons/003.md",
-    "bytes": 6511,
-    "sha256": "63ffe4587dce0729aed014fd009034f8c75fab8fe42efb83cf47faed5f3328da"
+    "bytes": 7930,
+    "sha256": "80150548646a52d0de5edfa13b87ea09c6f6e0ba92fdc1a8582a42290239a854"
   },
   {
     "path": "courses/coal-and-industry/lessons/004.md",
-    "bytes": 6272,
-    "sha256": "e7e8f707eca427cc073d2f36eafc5be8c3a652a8e0ffb7bbcb0b8130b07c0fae"
+    "bytes": 6648,
+    "sha256": "fee4e376f79ada113877df315cd2791f9add590cea6e4a7ddd9edb54f45ef4db"
   },
   {
     "path": "courses/coal-and-industry/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/coal-and-industry/sources.json",
-    "bytes": 1988,
-    "sha256": "1595765c968d15dae9373b79ee216253e8a94af751e3198a751c8d4be3db515a"
+    "bytes": 3606,
+    "sha256": "fd80fbb3f7ed674c77bbdffc7529c63e2ab99d4fd715d3022cdedf76e037febe"
   },
   {
     "path": "shared-assets/p1-energy-coal-mass.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1-energy-coal-routes.png",
     "bytes": 54496,
     "sha256": "9b29e1f85f7d6eaffbe2e13431fa3d30340d7314b1598f10e8a8cf4f44bb629b"
+  },
+  {
+    "path": "shared-assets/p1final-eng-industry-capacity.png",
+    "bytes": 74351,
+    "sha256": "7e28aa58bc86a31ef60853d265ee3407b42468c255b0285e59ff21529361df00"
+  },
+  {
+    "path": "shared-assets/p1final-eng-industry-system.png",
+    "bytes": 79595,
+    "sha256": "ac53f0de902c3847bb5251aea4acb2deb0af76437ddcfa35ed0d8996047853ae"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-carnot.png",
+    "bytes": 90886,
+    "sha256": "3c0540da6a72ade65128f2661f736e312acfa6df9c0611573ec074b3e80c4264"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-flow.png",
+    "bytes": 74863,
+    "sha256": "4fc12fa0a1c5fafe52e06bb744eed8d149c1cddac76011c0a610be9b03c2e153"
+  },
+  {
+    "path": "shared-assets/p1final-root-inflation-basket.png",
+    "bytes": 68390,
+    "sha256": "1c06cb02b6851169045145bff02ef309373864ba927516e108823ecae29a193c"
+  },
+  {
+    "path": "shared-assets/p1final-root-inflation-history.png",
+    "bytes": 57155,
+    "sha256": "5e1f33620c392cd61018fcc5cc9914e0d60bea9995fd747a7eb9b418976d2807"
   }
 ]

@@ -32,6 +32,8 @@ scope={'discipline-energy','discipline-critical-materials','discipline-commoditi
 scopeids={c['id'] for c in cat['courses'] if scope.intersection(c['disciplineIds'])};assert len(scopeids)==36
 led=j('examples/priority1-integration/lesson-ledger.json')
 pres=j('examples/priority1-integration/preserved-scope-entries.json');ex=j('examples/priority1-integration/excluded-copy.json')
+final_path=ROOT/'examples/priority1-final-integration/lesson-ledger.json'
+final_updates={x['lessonId']:x for x in json.loads(final_path.read_text())} if final_path.is_file() else {}
 byid={x['lessonId']:x for x in led};presby={x['lessonId']:x for x in pres};exby={x['lessonId']:x for x in ex}
 assert len(byid)==len(led) and len(ex)==1
 assert collections.Counter(x['classification'] for x in pres)['external-legacy']==48
@@ -45,9 +47,15 @@ for c in cat['courses']:
   i=l['id'];assert i not in allids;allids.add(i)
   if i not in byid and i not in presby and i not in exby:continue
   p=ROOT/l['markdown'];b=p.read_bytes();body=b.decode()
-  if i in presby:assert sha(b)==presby[i]['sha256'];pseen.add(i);continue
+  if i in presby:
+   if i in final_updates:
+    assert presby[i]['classification']=='external-legacy' and final_updates[i]['priorSha256']==presby[i]['sha256'] and sha(b)==final_updates[i]['sha256']
+   else:assert sha(b)==presby[i]['sha256']
+   pseen.add(i);continue
   if i in exby:
-   assert c['id']=='course-cuba';continue
+   assert c['id']=='course-cuba'
+   if i in final_updates:assert sha(b)==final_updates[i]['sha256']
+   continue
   x=byid[i];assert sha(b)==x['sha256'];seen.add(i)
   assert body.count('\n## Resources\n')==1 and 'oldid=' not in body,i
   links=re.findall(r'^- \[([^\]]+)\]\((https?://[^\s]+)\)\s*$',body.split('\n## Resources\n')[1],re.M)

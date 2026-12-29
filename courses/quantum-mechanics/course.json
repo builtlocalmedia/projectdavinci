@@ -3,7 +3,7 @@
   "title": "Quantum mechanics",
   "description": "Quantum states assign amplitudes to outcomes. Amplitudes can reinforce or cancel before probabilities are calculated.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4011,
+  "estimatedMinutes": 22,
+  "wordCount": 4263,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,9 @@
       "title": "Semiconductor physics",
       "markdown": "courses/quantum-mechanics/lessons/003.md",
       "sourceIds": [
-        "source-quantum-mechanics-003",
-        "source-quantum-mechanics-003-reading-1"
+        "source-quantum-mechanics-003-p1final-1",
+        "source-quantum-mechanics-003-p1final-2",
+        "source-quantum-mechanics-003-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-semiconductor-physics",
@@ -95,7 +96,9 @@
   ],
   "assets": [
     "shared-assets/audit-em-flux.png",
-    "shared-assets/audit-em-energy.png"
+    "shared-assets/audit-em-energy.png",
+    "shared-assets/p1final-semi-physics-bands.png",
+    "shared-assets/p1final-semi-physics-gate.png"
   ],
   "sources": "courses/quantum-mechanics/sources.json",
   "quizzes": "courses/quantum-mechanics/quizzes.json",

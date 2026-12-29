@@ -3,7 +3,7 @@
   "title": "Potash",
   "description": "Potash supplies potassium for crops. Bulk shipments rely on economical rail and port access.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4105,
+  "estimatedMinutes": 22,
+  "wordCount": 4372,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,10 @@
       "title": "Fertilizer production",
       "markdown": "courses/potash/lessons/002.md",
       "sourceIds": [
-        "source-potash-002",
-        "source-potash-002-reading-1"
+        "source-potash-002-p1final-1",
+        "source-potash-002-p1final-2",
+        "source-potash-002-p1final-3",
+        "source-potash-002-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fertilizer-production",
@@ -61,8 +63,9 @@
       "title": "Grain and soybean markets",
       "markdown": "courses/potash/lessons/003.md",
       "sourceIds": [
-        "source-potash-003",
-        "source-potash-003-reading-1"
+        "source-potash-003-p1final-1",
+        "source-potash-003-p1final-2",
+        "source-potash-003-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-and-soybean-markets",
@@ -76,8 +79,12 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/potash/lessons/004.md",
       "sourceIds": [
-        "source-potash-004",
-        "source-potash-004-reading-1"
+        "source-potash-004-p1final-1",
+        "source-potash-004-p1final-2",
+        "source-potash-004-p1final-3",
+        "source-potash-004-p1final-4",
+        "source-potash-004-p1final-5",
+        "source-potash-004-p1final-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -94,7 +101,13 @@
   ],
   "assets": [
     "shared-assets/p1-materials-potash-chain.png",
-    "shared-assets/p1-materials-potash-data.png"
+    "shared-assets/p1-materials-potash-data.png",
+    "shared-assets/p1final-food-fertilizer-routes.png",
+    "shared-assets/p1final-food-fertilizer-content.png",
+    "shared-assets/p1final-food-grain-crush.png",
+    "shared-assets/p1final-food-grain-stock.png",
+    "shared-assets/p1final-eng-marine-incoterms.png",
+    "shared-assets/p1final-eng-marine-premium.png"
   ],
   "sources": "courses/potash/sources.json",
   "quizzes": "courses/potash/quizzes.json",

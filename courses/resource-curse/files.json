@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/resource-curse/course.json",
-    "bytes": 3303,
-    "sha256": "d6542792e871651176125051b711f2159a4e5142e6a34917c8e0bd02eabddaae"
+    "bytes": 3508,
+    "sha256": "0f5cc556c3c7cf79466a008a39f6b2b872c652691c3f10a3a69c32a9e9337c9b"
   },
   {
     "path": "courses/resource-curse/lessons/001.md",
-    "bytes": 7039,
-    "sha256": "373401e812c407af01e29a6cc8530f700ec587f37599c1ce6ca898d6ef04296d"
+    "bytes": 7447,
+    "sha256": "fdafd404460829646f8f536ce72bcf7097400f9b144b2bd2d3f07e8f031e5226"
   },
   {
     "path": "courses/resource-curse/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/resource-curse/sources.json",
-    "bytes": 2423,
-    "sha256": "48be90e4c98531b85264cb9c1500327d00a5bc07cff27cea035b7a7461ef4c07"
+    "bytes": 3184,
+    "sha256": "856baa01a0461319b8373f86a7f20df8de83f8eb5ddd1f9f48ca60f59d80e874"
   },
   {
     "path": "shared-assets/p1-energy-extraction-recovery.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/p1-energy-extraction-reservoir.png",
     "bytes": 39078,
     "sha256": "b458fa557c682858763624c349e6298bf95c08523203e4e5b090fc8c5f8f1f5c"
+  },
+  {
+    "path": "shared-assets/p1final-root-curse-budget.png",
+    "bytes": 62990,
+    "sha256": "e18bd114267029baf62b978d4aa7d976594bb8640c9d353a55fc22596536620a"
+  },
+  {
+    "path": "shared-assets/p1final-root-curse-chain.png",
+    "bytes": 110638,
+    "sha256": "b67b79f85fbfff452869b299a910613b74a0d4395c1e29b79f37d9853703382c"
   }
 ]

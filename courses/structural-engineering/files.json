@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/structural-engineering/course.json",
-    "bytes": 3367,
-    "sha256": "a2eff9fe61051b61fa6638b0100fae7f2f3a5d5191e807551f1af21a6ead7902"
+    "bytes": 3651,
+    "sha256": "83d268da359ea98ae04d75953f3e6c823d6db2edcc7c9ccb05f8a2523f621381"
   },
   {
     "path": "courses/structural-engineering/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/structural-engineering/lessons/003.md",
-    "bytes": 6806,
-    "sha256": "231a2d6238c98650cb78f0b877a41e1a100bf31b952babb86f1d71c5a58efc6e"
+    "bytes": 8647,
+    "sha256": "4f4cc964f8d3c65bf8e2ac3be9a93a53dd8ec1cca3fea2134a7db1d35460ca22"
   },
   {
     "path": "courses/structural-engineering/lessons/004.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/structural-engineering/sources.json",
-    "bytes": 2219,
-    "sha256": "9fe0275421315c89a0866efd1e519696a6bc5303846adce7297d9ffc7ee2ea7b"
+    "bytes": 3275,
+    "sha256": "339bb8727b086e1586fab772403ec4ac1a654c549cd287ce89be04270e2cfc07"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-chain.png",
+    "bytes": 101945,
+    "sha256": "4b65eb27d2e5608ca628d12c515e19ca8086cc780a63c94bc275216063bc3652"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-stress.png",
+    "bytes": 98926,
+    "sha256": "df298174d1c30870e7e8cf9334990732f66addf638c65f058ac8821d9be72905"
   }
 ]

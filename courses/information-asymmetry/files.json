@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/information-asymmetry/course.json",
-    "bytes": 3303,
-    "sha256": "79f458ba11a7764fc44cd9439682bb317cc8d90b4fdfd6dfebae6d7a480f4d8e"
+    "bytes": 3801,
+    "sha256": "4bb262a6ffbe0335b4881058a7c48d820af3012e7cd366449ac7495d398b1417"
   },
   {
     "path": "courses/information-asymmetry/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/information-asymmetry/lessons/003.md",
-    "bytes": 6850,
-    "sha256": "b0be229116b469e3012033de1c7fb99c94c0a88b28ebe96e795f9724d63a205a"
+    "bytes": 8509,
+    "sha256": "30c7d5fcd4cf55318ced6a10ce6cfe161498ff3407103aee785b2dd9e4241d33"
   },
   {
     "path": "courses/information-asymmetry/lessons/004.md",
-    "bytes": 7061,
-    "sha256": "746ae45749f82dbddf13702f1868d45022a3e6faf103d7451b81f3234f60ed60"
+    "bytes": 7064,
+    "sha256": "ccdc7adabaea2cc4aa319b47692d823b54dd66da9b0f3059597305f74f027497"
   },
   {
     "path": "courses/information-asymmetry/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/information-asymmetry/sources.json",
-    "bytes": 1992,
-    "sha256": "6a371a532ce4fed25e9d8396cc96f5d46e8c163fe8bdcf6fa935c3e4ffaa9cab"
+    "bytes": 3676,
+    "sha256": "87809c937dda92efccae9147789ada9e2a68d62cf50c8136b2f974133a6c0b0b"
+  },
+  {
+    "path": "shared-assets/p1final-eng-marine-incoterms.png",
+    "bytes": 82279,
+    "sha256": "8d8ea3ae35ce65c97360ecc021b15c6fdfd94ce4b7e266f589ffd756a1c99547"
+  },
+  {
+    "path": "shared-assets/p1final-eng-marine-premium.png",
+    "bytes": 77594,
+    "sha256": "f50761a5e0cc9d04f6b4057de333d19ec8a1c7297e39260bb2af2befeb24648a"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-matrix.png",
+    "bytes": 61898,
+    "sha256": "893f7b2c48689c25d8945c458719c07a44c8bb8b2dfae40d8f5bbcd348c90673"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-repeat.png",
+    "bytes": 63271,
+    "sha256": "9142bf9501b2e8c3e3e2b15e7fe45d06de92e312f54a87b1bf75e949b01527fd"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/titanium/course.json",
-    "bytes": 3127,
-    "sha256": "b198d9ecb25b8cefe36813ca72457d27decb135353b20534d1987b9d1ba2c301"
+    "bytes": 3745,
+    "sha256": "94d1159f4f0ea4d57dece2bc1a66ba5fbc07e72e436f0767dc6e759bd1b2c0e4"
   },
   {
     "path": "courses/titanium/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/titanium/lessons/002.md",
-    "bytes": 6806,
-    "sha256": "231a2d6238c98650cb78f0b877a41e1a100bf31b952babb86f1d71c5a58efc6e"
+    "bytes": 8647,
+    "sha256": "4f4cc964f8d3c65bf8e2ac3be9a93a53dd8ec1cca3fea2134a7db1d35460ca22"
   },
   {
     "path": "courses/titanium/lessons/003.md",
-    "bytes": 6438,
-    "sha256": "d8f25947af0efeabb3b6c19bee76de4b0af25e12b3a7122559080df940ce74f4"
+    "bytes": 7817,
+    "sha256": "c4b4ef280e72fcc54b634832f3f31554e2eb07845d557f175052c008f00c9eea"
   },
   {
     "path": "courses/titanium/lessons/004.md",
-    "bytes": 6693,
-    "sha256": "e8f2cb3714226ae599dea1713db4de2507334beaa983991ec2cfd9040ae3a2a9"
+    "bytes": 8038,
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827"
   },
   {
     "path": "courses/titanium/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/titanium/sources.json",
-    "bytes": 1880,
-    "sha256": "111c25440c1eb6806bbf69ae2d278f7a33b10139df44a8895261a9b861df24ac"
+    "bytes": 4186,
+    "sha256": "d3b150c23781f608b8f2f35af4e3cded3bee27902a627a8a4c680ba08208c0b0"
   },
   {
     "path": "shared-assets/p1-materials-titanium-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1-materials-titanium-data.png",
     "bytes": 70900,
     "sha256": "6ae80c1fbcc5364bef694821caeb820b287963f56e7f45eec42ce7adcaf64b0b"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-buffer.png",
+    "bytes": 96547,
+    "sha256": "5be4d84bf248f5ac039c209f743d81a471553b8c782d299dc173a2a660adbe25"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-network.png",
+    "bytes": 84757,
+    "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-flow.png",
+    "bytes": 89871,
+    "sha256": "6e4101e0ab986188ef0e21b9627e90e5189e89f7d4236e025e3d7fe3398b1ae8"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-power.png",
+    "bytes": 62893,
+    "sha256": "9529132b371d032d81f2773a4763b9acd4cbd127b8977a9b316eceb0beb2df01"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-chain.png",
+    "bytes": 101945,
+    "sha256": "4b65eb27d2e5608ca628d12c515e19ca8086cc780a63c94bc275216063bc3652"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-stress.png",
+    "bytes": 98926,
+    "sha256": "df298174d1c30870e7e8cf9334990732f66addf638c65f058ac8821d9be72905"
   }
 ]

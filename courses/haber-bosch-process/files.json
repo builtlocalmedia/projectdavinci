@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/haber-bosch-process/course.json",
-    "bytes": 3648,
-    "sha256": "83f785dd96fbf65666b71b202369a8d88c305d5dba45046200a5522150a5edf7"
+    "bytes": 4034,
+    "sha256": "5f73cb80ae70230dd21003cdb68b6aba5d439a4b7aad6d94835600427c8d1d19"
   },
   {
     "path": "courses/haber-bosch-process/lessons/001.md",
-    "bytes": 6533,
-    "sha256": "85b2896ee2067ca77ba2d3c3019205ce6578fb94a1865d4411197267df7173a4"
+    "bytes": 8237,
+    "sha256": "72b4ca51c55b365d297ffe487c6de35e5c2ef0bbafabbe653e852c408607d8ee"
   },
   {
     "path": "courses/haber-bosch-process/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/haber-bosch-process/lessons/004.md",
-    "bytes": 5940,
-    "sha256": "10ae0e6358fc9dbde52a342ad31bd5ffa6eaf08ea6c18e8c82ef90c107d894fd"
+    "bytes": 7854,
+    "sha256": "70152ababf1bf4bdbaa1ad0f4d5adc9aeffea5aa20dd39c3bce29f4f0a2ab63c"
   },
   {
     "path": "courses/haber-bosch-process/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/haber-bosch-process/sources.json",
-    "bytes": 3102,
-    "sha256": "5ef7b484cb8a261344f650fde1a11bbebc943f33432901b5c17085f9a902b765"
+    "bytes": 4164,
+    "sha256": "f2f7f1e6c1caa25b59518359570af3ec723f5289336dc5531a5cf3d608cb66bd"
   },
   {
     "path": "shared-assets/p1-energy-gas-heating.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1-energy-hydrogen-pathways.png",
     "bytes": 43593,
     "sha256": "7d58a76b8036104dd0c4bc46002e22a144dd942bfb5012aa7b4ed5687c5e518f"
+  },
+  {
+    "path": "shared-assets/p1final-food-gas-sensitivity.png",
+    "bytes": 64703,
+    "sha256": "37f0172534176f745887c1ced0aac92faa31784fe64bce367a9aac1d091789d6"
+  },
+  {
+    "path": "shared-assets/p1final-food-gas-transmission.png",
+    "bytes": 108261,
+    "sha256": "2000c8d862e4952a870e2fbaa764bb2100fc1cb6d3a484b0d9e023979c24aa46"
+  },
+  {
+    "path": "shared-assets/p1final-food-haber-history.png",
+    "bytes": 101272,
+    "sha256": "07b122137fc08795e599abfbf08524fb3da06ebbf9e21307d85fc4e316633955"
+  },
+  {
+    "path": "shared-assets/p1final-food-haber-mass.png",
+    "bytes": 69893,
+    "sha256": "efb91e3db3d21fc00858fe9e68106dc5892d74e28b0de2b7ed6f6395c3120799"
   }
 ]

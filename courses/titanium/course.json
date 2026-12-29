@@ -3,7 +3,7 @@
   "title": "Titanium",
   "description": "Titanium ore has pigment and metal pathways. Aerospace requires qualified metal products.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3871,
+  "estimatedMinutes": 23,
+  "wordCount": 4441,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,11 @@
       "title": "Materials science",
       "markdown": "courses/titanium/lessons/002.md",
       "sourceIds": [
-        "source-titanium-002",
-        "source-titanium-002-reading-1"
+        "source-titanium-002-p1final-1",
+        "source-titanium-002-p1final-2",
+        "source-titanium-002-p1final-3",
+        "source-titanium-002-p1final-4",
+        "source-titanium-002-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-materials-science",
@@ -61,8 +64,11 @@
       "title": "Jet engines",
       "markdown": "courses/titanium/lessons/003.md",
       "sourceIds": [
-        "source-titanium-003",
-        "source-titanium-003-reading-1"
+        "source-titanium-003-p1final-1",
+        "source-titanium-003-p1final-2",
+        "source-titanium-003-p1final-3",
+        "source-titanium-003-p1final-4",
+        "source-titanium-003-p1final-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jet-engines",
@@ -76,8 +82,9 @@
       "title": "Supply chain resilience",
       "markdown": "courses/titanium/lessons/004.md",
       "sourceIds": [
-        "source-titanium-004",
-        "source-titanium-004-reading-1"
+        "source-titanium-004-p1final-1",
+        "source-titanium-004-p1final-2",
+        "source-titanium-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -94,7 +101,13 @@
   ],
   "assets": [
     "shared-assets/p1-materials-titanium-chain.png",
-    "shared-assets/p1-materials-titanium-data.png"
+    "shared-assets/p1-materials-titanium-data.png",
+    "shared-assets/p1final-eng-materials-chain.png",
+    "shared-assets/p1final-eng-materials-stress.png",
+    "shared-assets/p1final-eng-jet-flow.png",
+    "shared-assets/p1final-eng-jet-power.png",
+    "shared-assets/p1final-eng-chain-network.png",
+    "shared-assets/p1final-eng-chain-buffer.png"
   ],
   "sources": "courses/titanium/sources.json",
   "quizzes": "courses/titanium/quizzes.json",

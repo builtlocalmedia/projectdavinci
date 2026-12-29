@@ -3,7 +3,7 @@
   "title": "Phosphate rock",
   "description": "Phosphate rock supplies phosphorus for fertilizer. Soil nutrient reserves vary widely.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3940,
+  "estimatedMinutes": 22,
+  "wordCount": 4354,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,10 @@
       "title": "Fertilizer production",
       "markdown": "courses/phosphate-rock/lessons/002.md",
       "sourceIds": [
-        "source-phosphate-rock-002",
-        "source-phosphate-rock-002-reading-1"
+        "source-phosphate-rock-002-p1final-1",
+        "source-phosphate-rock-002-p1final-2",
+        "source-phosphate-rock-002-p1final-3",
+        "source-phosphate-rock-002-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fertilizer-production",
@@ -61,8 +63,9 @@
       "title": "Agricultural economics",
       "markdown": "courses/phosphate-rock/lessons/003.md",
       "sourceIds": [
-        "source-phosphate-rock-003",
-        "source-phosphate-rock-003-reading-1"
+        "source-phosphate-rock-003-p1final-1",
+        "source-phosphate-rock-003-p1final-2",
+        "source-phosphate-rock-003-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-agricultural-economics",
@@ -76,8 +79,9 @@
       "title": "Global food production",
       "markdown": "courses/phosphate-rock/lessons/004.md",
       "sourceIds": [
-        "source-phosphate-rock-004",
-        "source-phosphate-rock-004-reading-1"
+        "source-phosphate-rock-004-p1final-1",
+        "source-phosphate-rock-004-p1final-2",
+        "source-phosphate-rock-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-food-production",
@@ -93,9 +97,14 @@
     "course-high-purity-quartz"
   ],
   "assets": [
-    "shared-assets/pdv-264.png",
     "shared-assets/p1-materials-phosphate-rock-chain.png",
-    "shared-assets/p1-materials-phosphate-rock-data.png"
+    "shared-assets/p1-materials-phosphate-rock-data.png",
+    "shared-assets/p1final-food-fertilizer-routes.png",
+    "shared-assets/p1final-food-fertilizer-content.png",
+    "shared-assets/p1final-food-econ-budget.png",
+    "shared-assets/p1final-food-econ-productivity.png",
+    "shared-assets/p1final-food-production-volume.png",
+    "shared-assets/p1final-food-production-balance.png"
   ],
   "sources": "courses/phosphate-rock/sources.json",
   "quizzes": "courses/phosphate-rock/quizzes.json",

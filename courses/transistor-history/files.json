@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/transistor-history/course.json",
-    "bytes": 3190,
-    "sha256": "2bd57747fc0617637a3999b121150c5704be6f871ec1015344fbea9776b4977d"
+    "bytes": 3356,
+    "sha256": "1f0e5ab55d955056dee3ededc1cd2ba6074a69523a0ec17063282e2eb8e902ab"
   },
   {
     "path": "courses/transistor-history/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/transistor-history/lessons/002.md",
-    "bytes": 6383,
-    "sha256": "acead4f274dc4529ebebaa02deb3fffcdc1711759c3622310e4717576cd2e5c7"
+    "bytes": 8283,
+    "sha256": "a7cc18e9d550123f0db6d34168c330cd6cf988a99e2d09fb13acfecf46e236aa"
   },
   {
     "path": "courses/transistor-history/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/transistor-history/sources.json",
-    "bytes": 1818,
-    "sha256": "2a362a300661fdddd3df951c3c637717527a5cac34a86ffd4e9d943c2dd3ca0c"
+    "bytes": 2315,
+    "sha256": "48cc45ae27178f7cabcea91dc55e72adf755d25096c3d6330e750ecd6004c550"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-bands.png",
+    "bytes": 83166,
+    "sha256": "54cd40904902ceb96e9c6326f2eeb76e39c51acc31bd6c617ec2c6f6a1f8a654"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-gate.png",
+    "bytes": 70717,
+    "sha256": "e7992f9a1c062cc76988441fb90ff1c3e1a6a10f1c3814fa6f79bd7bf51d56bd"
   }
 ]

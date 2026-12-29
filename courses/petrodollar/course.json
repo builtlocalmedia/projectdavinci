@@ -3,7 +3,7 @@
   "title": "Petrodollar",
   "description": "Dollar-priced oil generates dollar receipts. Exporters can spend them or invest across currencies.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4176,
+  "wordCount": 4149,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,8 +78,9 @@
       "title": "Foreign exchange",
       "markdown": "courses/petrodollar/lessons/004.md",
       "sourceIds": [
-        "source-petrodollar-004",
-        "source-petrodollar-004-reading-1"
+        "source-petrodollar-004-p1final-1",
+        "source-petrodollar-004-p1final-2",
+        "source-petrodollar-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-foreign-exchange",
@@ -96,7 +97,9 @@
   ],
   "assets": [
     "shared-assets/p1-energy-oil-market-chain.png",
-    "shared-assets/p1-energy-oil-market-balance.png"
+    "shared-assets/p1-energy-oil-market-balance.png",
+    "shared-assets/p1final-root-fx-chain.png",
+    "shared-assets/p1final-root-fx-margin.png"
   ],
   "sources": "courses/petrodollar/sources.json",
   "quizzes": "courses/petrodollar/quizzes.json",

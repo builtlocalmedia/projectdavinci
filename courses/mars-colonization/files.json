@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/mars-colonization/course.json",
-    "bytes": 3153,
-    "sha256": "4f2e789fcaac9fa4518dabf6fa2052457dc2df78b7b35817e984fd2d5f562493"
+    "bytes": 3316,
+    "sha256": "2b1f12fd2dc61b84aa1fa3c0f22353f293ff89c81a87fffc1567c652d49b03df"
   },
   {
     "path": "courses/mars-colonization/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/mars-colonization/lessons/004.md",
-    "bytes": 6693,
-    "sha256": "e8f2cb3714226ae599dea1713db4de2507334beaa983991ec2cfd9040ae3a2a9"
+    "bytes": 8038,
+    "sha256": "fa2bad222424631e26f55fe02a7b04909a5895effef574c5ccd8018dd92e6827"
   },
   {
     "path": "courses/mars-colonization/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/mars-colonization/sources.json",
-    "bytes": 1952,
-    "sha256": "8bba2a94399689a3199d01aab07d3743c9ec960eedb48792a29a7609aafb95d4"
+    "bytes": 2455,
+    "sha256": "65ce3525e0b9589721152db851bc2b33214df786d022f4debf5081c3cc133197"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-buffer.png",
+    "bytes": 96547,
+    "sha256": "5be4d84bf248f5ac039c209f743d81a471553b8c782d299dc173a2a660adbe25"
+  },
+  {
+    "path": "shared-assets/p1final-eng-chain-network.png",
+    "bytes": 84757,
+    "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
   }
 ]

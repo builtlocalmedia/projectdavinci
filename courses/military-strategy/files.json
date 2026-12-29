@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/military-strategy/course.json",
-    "bytes": 3229,
-    "sha256": "4b1d6c81a760c3af765e983a179ea1673a91988c0d1dbd8a958d63233cec4f98"
+    "bytes": 3391,
+    "sha256": "114f148a2c8be37d4d7d210bc06ed5f839d611c2747ca14ed8d75edca27e35c9"
   },
   {
     "path": "courses/military-strategy/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/military-strategy/lessons/004.md",
-    "bytes": 7061,
-    "sha256": "746ae45749f82dbddf13702f1868d45022a3e6faf103d7451b81f3234f60ed60"
+    "bytes": 7064,
+    "sha256": "ccdc7adabaea2cc4aa319b47692d823b54dd66da9b0f3059597305f74f027497"
   },
   {
     "path": "courses/military-strategy/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/military-strategy/sources.json",
-    "bytes": 2358,
-    "sha256": "6544030be2957d445984f4b8d93e06cdca7cd6f1ab8d3e6bf28c30473ba3eb6f"
+    "bytes": 2714,
+    "sha256": "a071b3a13d02173c0843311cc5e9e28a055a116bed4140b1fb73af59ff2be7b1"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-matrix.png",
+    "bytes": 61898,
+    "sha256": "893f7b2c48689c25d8945c458719c07a44c8bb8b2dfae40d8f5bbcd348c90673"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-repeat.png",
+    "bytes": 63271,
+    "sha256": "9142bf9501b2e8c3e3e2b15e7fe45d06de92e312f54a87b1bf75e949b01527fd"
   }
 ]

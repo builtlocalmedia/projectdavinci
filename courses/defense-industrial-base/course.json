@@ -3,7 +3,7 @@
   "title": "Defense industrial base",
   "description": "Defense production depends on qualified suppliers, skilled labor and predictable orders.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4113,
+  "estimatedMinutes": 22,
+  "wordCount": 4275,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,9 @@
       "title": "Supply chain resilience",
       "markdown": "courses/defense-industrial-base/lessons/003.md",
       "sourceIds": [
-        "source-defense-industrial-base-003",
-        "source-defense-industrial-base-003-reading-1"
+        "source-defense-industrial-base-003-p1final-1",
+        "source-defense-industrial-base-003-p1final-2",
+        "source-defense-industrial-base-003-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supply-chain-resilience",
@@ -95,7 +96,10 @@
     "course-space-security",
     "course-defense-procurement"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1final-eng-chain-network.png",
+    "shared-assets/p1final-eng-chain-buffer.png"
+  ],
   "sources": "courses/defense-industrial-base/sources.json",
   "quizzes": "courses/defense-industrial-base/quizzes.json",
   "guideId": "discipline-strategy"

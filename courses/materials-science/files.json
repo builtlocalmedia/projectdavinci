@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/materials-science/course.json",
-    "bytes": 3326,
-    "sha256": "47fdd82ff37f3c801de054c8a2f6b214c783eea9fe9068f7d00470cb218eb302"
+    "bytes": 3756,
+    "sha256": "345c9a6c8e3fad4c014ee4087755ee1fbb741c6fe4562d5ef339912d65aa1090"
   },
   {
     "path": "courses/materials-science/lessons/001.md",
-    "bytes": 6806,
-    "sha256": "231a2d6238c98650cb78f0b877a41e1a100bf31b952babb86f1d71c5a58efc6e"
+    "bytes": 8647,
+    "sha256": "4f4cc964f8d3c65bf8e2ac3be9a93a53dd8ec1cca3fea2134a7db1d35460ca22"
   },
   {
     "path": "courses/materials-science/lessons/002.md",
-    "bytes": 6383,
-    "sha256": "acead4f274dc4529ebebaa02deb3fffcdc1711759c3622310e4717576cd2e5c7"
+    "bytes": 8283,
+    "sha256": "a7cc18e9d550123f0db6d34168c330cd6cf988a99e2d09fb13acfecf46e236aa"
   },
   {
     "path": "courses/materials-science/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/materials-science/sources.json",
-    "bytes": 1885,
-    "sha256": "36f78e8f12fffc2456161631a33d4e09ea28b0331abd3cbd3117758a18b6d0ae"
+    "bytes": 3406,
+    "sha256": "4601d801f0f10282071eea61ea96d2a97bc7909b33c51ad5471e84510ed9d030"
   },
   {
     "path": "shared-assets/p1-materials-titanium-chain.png",
@@ -43,5 +43,25 @@
     "path": "shared-assets/p1-materials-titanium-data.png",
     "bytes": 70900,
     "sha256": "6ae80c1fbcc5364bef694821caeb820b287963f56e7f45eec42ce7adcaf64b0b"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-chain.png",
+    "bytes": 101945,
+    "sha256": "4b65eb27d2e5608ca628d12c515e19ca8086cc780a63c94bc275216063bc3652"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-stress.png",
+    "bytes": 98926,
+    "sha256": "df298174d1c30870e7e8cf9334990732f66addf638c65f058ac8821d9be72905"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-bands.png",
+    "bytes": 83166,
+    "sha256": "54cd40904902ceb96e9c6326f2eeb76e39c51acc31bd6c617ec2c6f6a1f8a654"
+  },
+  {
+    "path": "shared-assets/p1final-semi-physics-gate.png",
+    "bytes": 70717,
+    "sha256": "e7992f9a1c062cc76988441fb90ff1c3e1a6a10f1c3814fa6f79bd7bf51d56bd"
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/foreign-exchange/course.json",
-    "bytes": 3169,
-    "sha256": "545ad64553097664bb43e1ec7ef2a647d42d9bdcf894dc207686be98e302c9d2"
+    "bytes": 3325,
+    "sha256": "73a6b6a5ef2bb373afcc12014136016a0fab4612797a7aae87d917e9f8d3039a"
   },
   {
     "path": "courses/foreign-exchange/lessons/001.md",
-    "bytes": 6749,
-    "sha256": "411d472b12e31848ece63a43961d6edfb7718fdccd700a0dc61c4dd685f73706"
+    "bytes": 7092,
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904"
   },
   {
     "path": "courses/foreign-exchange/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/foreign-exchange/sources.json",
-    "bytes": 1936,
-    "sha256": "e068cd4d3d21c23f46408723879118da5a9286da6d5b8faab67e1adedceab591"
+    "bytes": 2412,
+    "sha256": "0c1f7f7690ea8ee140c2bfdcd90d761455ebb74fa58a3fd6d1f492cd8ab8e209"
+  },
+  {
+    "path": "shared-assets/p1final-root-fx-chain.png",
+    "bytes": 110225,
+    "sha256": "fc4fc8d609b227c62dfbcc9e156e61fa131ff7fc72dfcb1c5df937e612d2b99d"
+  },
+  {
+    "path": "shared-assets/p1final-root-fx-margin.png",
+    "bytes": 64969,
+    "sha256": "10dae758b5c3fc535145622264dc42c161a61dd65daff65b9a7ca6a4c8bab9ac"
   }
 ]

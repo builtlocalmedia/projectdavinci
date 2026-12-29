@@ -2,6 +2,8 @@
 
 Catalog 1.10.0 · 29 December 2026 · Editorial standard [1.1.0](PDV_LESSON_STANDARD.md) · Starting revision [28554e4](https://github.com/builtlocalmedia/projectdavinci/commit/28554e401d973770b7c9bf0488ead72911f615ad).
 
+**Subsequent release:** the [1.11.0 final connection audit](PRIORITY1_FINAL_AUDIT.md) resolves the 48 legacy connections and the previously excluded Cuba Oil markets copy. The remainder of this document records the historical 1.10.0 release.
+
 ## Scope and delivery
 
 | Discipline | Packages | Canonical lessons | Rewritten in this release | Preserved from Power Grids |

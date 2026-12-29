@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/fertilizer-production/course.json",
-    "bytes": 3479,
-    "sha256": "9f4061122510fe18b7caa015efc2841af072c8acd7a616275cc83121b7eb35ee"
+    "bytes": 3929,
+    "sha256": "3b26565c3358df32aa5c41ab61601610971a3846a616316f8f2dca2722178796"
   },
   {
     "path": "courses/fertilizer-production/lessons/001.md",
-    "bytes": 7264,
-    "sha256": "7fa37f04a3d73fbee43aaa99384ec91eddb1201e04a55726cde758a7f84553ca"
+    "bytes": 8389,
+    "sha256": "e048610d37d1d25f6e45de9887fd0d57679cd1bd73d115f6fbfb124d5bc19864"
   },
   {
     "path": "courses/fertilizer-production/lessons/002.md",
-    "bytes": 6533,
-    "sha256": "85b2896ee2067ca77ba2d3c3019205ce6578fb94a1865d4411197267df7173a4"
+    "bytes": 8237,
+    "sha256": "72b4ca51c55b365d297ffe487c6de35e5c2ef0bbafabbe653e852c408607d8ee"
   },
   {
     "path": "courses/fertilizer-production/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/fertilizer-production/sources.json",
-    "bytes": 2329,
-    "sha256": "444fba1b076b1e7233fc9f5ba49379f7a14cccf1af56b26a4a21dab87d5c8e4a"
+    "bytes": 3749,
+    "sha256": "4f20da616cfc6dc0db611e09325637397ed58e6d419ea71c652f2ae9c2e976fc"
   },
   {
     "path": "shared-assets/p1-materials-phosphate-rock-chain.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1-materials-potash-data.png",
     "bytes": 67386,
     "sha256": "94bce813b594bdf13cf9949fd36aca9f4d8d5d64348b38caf9c27ac0ef79e38b"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-content.png",
+    "bytes": 69893,
+    "sha256": "b12a66d938b8ee9471773f6de7e41e582271ccfe95352c82804653aaa22dc847"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-routes.png",
+    "bytes": 87832,
+    "sha256": "c909fbb0e95010a620465fd9758ee16513d405ad7d8315ec55731b9987edc633"
+  },
+  {
+    "path": "shared-assets/p1final-food-haber-history.png",
+    "bytes": 101272,
+    "sha256": "07b122137fc08795e599abfbf08524fb3da06ebbf9e21307d85fc4e316633955"
+  },
+  {
+    "path": "shared-assets/p1final-food-haber-mass.png",
+    "bytes": 69893,
+    "sha256": "efb91e3db3d21fc00858fe9e68106dc5892d74e28b0de2b7ed6f6395c3120799"
   }
 ]

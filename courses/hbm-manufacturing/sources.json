@@ -6,24 +6,6 @@
     "lessonId": "lesson-hbm-manufacturing-001"
   },
   {
-    "id": "source-hbm-manufacturing-002",
-    "label": "newsroom.lamresearch.com",
-    "url": "https://newsroom.lamresearch.com/what-is-advanced-packaging-semi-101/?blog=true",
-    "lessonId": "lesson-hbm-manufacturing-002"
-  },
-  {
-    "id": "source-hbm-manufacturing-003",
-    "label": "www.micron.com",
-    "url": "https://www.micron.com/products/memory/hbm",
-    "lessonId": "lesson-hbm-manufacturing-003"
-  },
-  {
-    "id": "source-hbm-manufacturing-004",
-    "label": "www.semiconductors.org",
-    "url": "https://www.semiconductors.org/semiconductors-101/how-are-semiconductors-made/stage-3-front-end-manufacturing/",
-    "lessonId": "lesson-hbm-manufacturing-004"
-  },
-  {
     "id": "source-hbm-manufacturing-001-reading-1",
     "label": "Wikipedia contributors · Through-silicon via (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1377710775",
@@ -36,10 +18,22 @@
     "lessonId": "lesson-hbm-manufacturing-001"
   },
   {
+    "id": "source-hbm-manufacturing-002",
+    "label": "newsroom.lamresearch.com",
+    "url": "https://newsroom.lamresearch.com/what-is-advanced-packaging-semi-101/?blog=true",
+    "lessonId": "lesson-hbm-manufacturing-002"
+  },
+  {
     "id": "source-hbm-manufacturing-002-reading-1",
     "label": "Wikipedia contributors · Integrated circuit packaging (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390121817",
     "lessonId": "lesson-hbm-manufacturing-002"
+  },
+  {
+    "id": "source-hbm-manufacturing-003",
+    "label": "www.micron.com",
+    "url": "https://www.micron.com/products/memory/hbm",
+    "lessonId": "lesson-hbm-manufacturing-003"
   },
   {
     "id": "source-hbm-manufacturing-003-reading-1",
@@ -48,15 +42,21 @@
     "lessonId": "lesson-hbm-manufacturing-003"
   },
   {
-    "id": "source-hbm-manufacturing-004-reading-1",
-    "label": "Wikipedia contributors · Die (integrated circuit) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392292081",
+    "id": "source-hbm-manufacturing-004-p1final-1",
+    "label": "Intel Technology Journal, Q4 1997 — Poisson yield model and memory redundancy",
+    "url": "https://www.intel.com/content/dam/www/public/us/en/documents/research/1997-vol01-iss-4-intel-technology-journal.pdf#page=25",
     "lessonId": "lesson-hbm-manufacturing-004"
   },
   {
-    "id": "source-hbm-manufacturing-004-reading-2",
-    "label": "Wikipedia contributors · Wafer (electronics) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1379419211",
+    "id": "source-hbm-manufacturing-004-p1final-2",
+    "label": "NIST — semiconductor metrology challenges, production yield and cost",
+    "url": "https://www.nist.gov/chips/research-development-programs/metrology-program",
+    "lessonId": "lesson-hbm-manufacturing-004"
+  },
+  {
+    "id": "source-hbm-manufacturing-004-p1final-3",
+    "label": "ASML — chip processing sequence, inspection and measurement",
+    "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
     "lessonId": "lesson-hbm-manufacturing-004"
   }
 ]

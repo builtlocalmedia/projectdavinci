@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/silicon-wafers/course.json",
-    "bytes": 3301,
-    "sha256": "480da6fe1050111a6476552deb30d32410f83204628f73e3a0326e978a5ebbf7"
+    "bytes": 3702,
+    "sha256": "a291b451cf9fe77c2fc139b29230fde5469faef1fa089155c73faf2d3fbaeb65"
   },
   {
     "path": "courses/silicon-wafers/lessons/001.md",
-    "bytes": 6520,
-    "sha256": "039c9238fe97a54351b2a0f16a203de2621237d4b9e584763afab1398d232d65"
+    "bytes": 7693,
+    "sha256": "f0233f9a11cdc5f5264044f6b62a1a5389670fc84e112207a4222e4d39e185fe"
   },
   {
     "path": "courses/silicon-wafers/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/silicon-wafers/lessons/003.md",
-    "bytes": 7110,
-    "sha256": "b55479cf67954a31abb60ad260db1f71a58bb7d4b4dee596014f6f82b8912169"
+    "bytes": 8002,
+    "sha256": "35a62b94f944bd36bb039e01be4634ec2a3d19a142b93d46e1d7080ae0e4649c"
   },
   {
     "path": "courses/silicon-wafers/lessons/004.md",
-    "bytes": 7200,
-    "sha256": "5ebca0c9a743abdda2490a31fa04bcbfa6e60db9ab20d434b176e7869bb9f314"
+    "bytes": 7402,
+    "sha256": "eb13c474789346de794899d54fd7b916ac78db47a410a3c85e21e0cebc4f45ec"
   },
   {
     "path": "courses/silicon-wafers/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/silicon-wafers/sources.json",
-    "bytes": 2307,
-    "sha256": "f5c74a14164abbfed953020b12ac1fa0a37b400f34e2613132ef6899941b5a20"
+    "bytes": 3287,
+    "sha256": "661ac62c2392a8fcbaeb33abb83320f092906a4a11bb0dc576300926017e483d"
   },
   {
     "path": "shared-assets/p1-materials-high-purity-quartz-chain.png",
@@ -45,13 +45,33 @@
     "sha256": "89e8481449ab3fe81ee3a21fdbaf6ea631517c8b8d5e71ae1945817d63e4cbdf"
   },
   {
-    "path": "shared-assets/pdv-133.png",
-    "bytes": 26252,
-    "sha256": "c087f7d007e18e5c83647524869926eac08e00d5bd92c520a3f7065f424a8810"
+    "path": "shared-assets/p1final-semi-fab-flow.png",
+    "bytes": 84090,
+    "sha256": "18588a8b10591ffe56f598a8d785c58f1d969329197e6682e636bb98507ff0a8"
   },
   {
-    "path": "shared-assets/pdv-138.png",
-    "bytes": 32253,
-    "sha256": "bf36f1a8678131192703dff77aabed27da7104d06db1b6378851566526578faa"
+    "path": "shared-assets/p1final-semi-fab-stack.png",
+    "bytes": 72467,
+    "sha256": "209de8a52e4b36f3de7ce94a576395fbd55aeda4693afd5cd569716e33cb6356"
+  },
+  {
+    "path": "shared-assets/p1final-semi-wafers-area.png",
+    "bytes": 88945,
+    "sha256": "2b7478e62e4ad042275aa44ec077cda6969b35dea7ed056dfe5bdf54ef1b9afb"
+  },
+  {
+    "path": "shared-assets/p1final-semi-wafers-flow.png",
+    "bytes": 89325,
+    "sha256": "1eced4e1f7a14169f8163c9b179df8b0b5a6c6ba25719d43aecfb00758b24fb0"
+  },
+  {
+    "path": "shared-assets/p1final-semi-yield-cost.png",
+    "bytes": 100520,
+    "sha256": "7d3e45c2c8958207989e8cc3ca99a95fd8f552a8c057544057704f175151a7ff"
+  },
+  {
+    "path": "shared-assets/p1final-semi-yield-poisson.png",
+    "bytes": 129548,
+    "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
   }
 ]

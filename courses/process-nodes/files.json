@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/process-nodes/course.json",
-    "bytes": 3215,
-    "sha256": "e303bdad918b700bab7293019d4f0f94d76f32e5a7044cad75277c0313c1f6d9"
+    "bytes": 3293,
+    "sha256": "5dc17975e55c83063b10acaa8656a7763e00f90fe5e5a2493d674fb42752b607"
   },
   {
     "path": "courses/process-nodes/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/process-nodes/lessons/003.md",
-    "bytes": 7200,
-    "sha256": "5ebca0c9a743abdda2490a31fa04bcbfa6e60db9ab20d434b176e7869bb9f314"
+    "bytes": 7402,
+    "sha256": "eb13c474789346de794899d54fd7b916ac78db47a410a3c85e21e0cebc4f45ec"
   },
   {
     "path": "courses/process-nodes/lessons/004.md",
@@ -31,12 +31,17 @@
   },
   {
     "path": "courses/process-nodes/sources.json",
-    "bytes": 2547,
-    "sha256": "812092c1ae3229059c32f7df20bbe6ffb1f44da4a4e1743f650f6fde66c71037"
+    "bytes": 2680,
+    "sha256": "f98bc7dc3ea84f4b430bab4300217e93f3eef2cbe0cd44be84b9a5b8450fbfa8"
   },
   {
-    "path": "shared-assets/pdv-138.png",
-    "bytes": 32253,
-    "sha256": "bf36f1a8678131192703dff77aabed27da7104d06db1b6378851566526578faa"
+    "path": "shared-assets/p1final-semi-yield-cost.png",
+    "bytes": 100520,
+    "sha256": "7d3e45c2c8958207989e8cc3ca99a95fd8f552a8c057544057704f175151a7ff"
+  },
+  {
+    "path": "shared-assets/p1final-semi-yield-poisson.png",
+    "bytes": 129548,
+    "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
   }
 ]

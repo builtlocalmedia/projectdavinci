@@ -3,7 +3,7 @@
   "title": "Russia",
   "description": "Russian oil can travel by tanker to new buyers more readily than pipeline gas confined to existing connections.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4216,
+  "estimatedMinutes": 21,
+  "wordCount": 4043,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Russia",
       "markdown": "courses/russia/lessons/001.md",
       "sourceIds": [
-        "source-russia-001",
-        "source-russia-001-reading-1"
+        "source-russia-001-p1final-1",
+        "source-russia-001-p1final-2",
+        "source-russia-001-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-russia",
@@ -96,11 +97,12 @@
     "course-liquefied-natural-gas"
   ],
   "assets": [
-    "shared-assets/pdv-3.png",
     "shared-assets/audit-europe-flow.png",
     "shared-assets/audit-europe-refill.png",
     "shared-assets/p1-energy-pipeline-network.png",
-    "shared-assets/p1-energy-pipeline-balance.png"
+    "shared-assets/p1-energy-pipeline-balance.png",
+    "shared-assets/p1final-root-russia-gas.png",
+    "shared-assets/p1final-root-russia-net.png"
   ],
   "sources": "courses/russia/sources.json",
   "quizzes": "courses/russia/quizzes.json",

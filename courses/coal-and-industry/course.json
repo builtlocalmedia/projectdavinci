@@ -3,7 +3,7 @@
   "title": "Coal and industry",
   "description": "Coking coal supplies carbon and structural support in conventional blast furnaces.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3930,
+  "estimatedMinutes": 22,
+  "wordCount": 4305,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,10 @@
       "title": "Industrial Revolution",
       "markdown": "courses/coal-and-industry/lessons/002.md",
       "sourceIds": [
-        "source-coal-and-industry-002",
-        "source-coal-and-industry-002-reading-1"
+        "source-coal-and-industry-002-p1final-1",
+        "source-coal-and-industry-002-p1final-2",
+        "source-coal-and-industry-002-p1final-3",
+        "source-coal-and-industry-002-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-industrial-revolution",
@@ -61,8 +63,10 @@
       "title": "Thermodynamics",
       "markdown": "courses/coal-and-industry/lessons/003.md",
       "sourceIds": [
-        "source-coal-and-industry-003",
-        "source-coal-and-industry-003-reading-1"
+        "source-coal-and-industry-003-p1final-1",
+        "source-coal-and-industry-003-p1final-2",
+        "source-coal-and-industry-003-p1final-3",
+        "source-coal-and-industry-003-p1final-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-thermodynamics",
@@ -76,8 +80,9 @@
       "title": "Inflation and deflation",
       "markdown": "courses/coal-and-industry/lessons/004.md",
       "sourceIds": [
-        "source-coal-and-industry-004",
-        "source-coal-and-industry-004-reading-1"
+        "source-coal-and-industry-004-p1final-1",
+        "source-coal-and-industry-004-p1final-2",
+        "source-coal-and-industry-004-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",
@@ -94,7 +99,13 @@
   ],
   "assets": [
     "shared-assets/p1-energy-coal-routes.png",
-    "shared-assets/p1-energy-coal-mass.png"
+    "shared-assets/p1-energy-coal-mass.png",
+    "shared-assets/p1final-eng-industry-capacity.png",
+    "shared-assets/p1final-eng-industry-system.png",
+    "shared-assets/p1final-eng-thermo-flow.png",
+    "shared-assets/p1final-eng-thermo-carnot.png",
+    "shared-assets/p1final-root-inflation-basket.png",
+    "shared-assets/p1final-root-inflation-history.png"
   ],
   "sources": "courses/coal-and-industry/sources.json",
   "quizzes": "courses/coal-and-industry/quizzes.json",

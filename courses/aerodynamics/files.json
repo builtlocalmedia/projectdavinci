@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/aerodynamics/course.json",
-    "bytes": 3058,
-    "sha256": "216f87beb43aab9cf06014db70445693a6bab5c913e27e361ba7883c672f3c29"
+    "bytes": 3298,
+    "sha256": "8792986c3cde07fa0889ba37af046158fe886357759c2c5f0c2e9f369f9f4a17"
   },
   {
     "path": "courses/aerodynamics/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/aerodynamics/lessons/003.md",
-    "bytes": 6438,
-    "sha256": "d8f25947af0efeabb3b6c19bee76de4b0af25e12b3a7122559080df940ce74f4"
+    "bytes": 7817,
+    "sha256": "c4b4ef280e72fcc54b634832f3f31554e2eb07845d557f175052c008f00c9eea"
   },
   {
     "path": "courses/aerodynamics/lessons/004.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/aerodynamics/sources.json",
-    "bytes": 1780,
-    "sha256": "479ff21e259597812fb772788f6bea27cee3b68eddffc97f6b115377f6cc9193"
+    "bytes": 2653,
+    "sha256": "e793960f266aff8fda95ef0e4a77eae82378c4ab8929570dd575836332a4c714"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-flow.png",
+    "bytes": 89871,
+    "sha256": "6e4101e0ab986188ef0e21b9627e90e5189e89f7d4236e025e3d7fe3398b1ae8"
+  },
+  {
+    "path": "shared-assets/p1final-eng-jet-power.png",
+    "bytes": 62893,
+    "sha256": "9529132b371d032d81f2773a4763b9acd4cbd127b8977a9b316eceb0beb2df01"
   }
 ]

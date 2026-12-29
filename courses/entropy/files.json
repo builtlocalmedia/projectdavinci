@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/entropy/course.json",
-    "bytes": 3000,
-    "sha256": "83df851823aba0b3193fa6af7323681e6bbb31795ab39f047a5a19d2c6247f53"
+    "bytes": 3429,
+    "sha256": "8be2c615d1a2429e9eac4a5fe3e60f7fba3fcccc21fd66693190df5b35815ce6"
   },
   {
     "path": "courses/entropy/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/entropy/lessons/002.md",
-    "bytes": 6511,
-    "sha256": "63ffe4587dce0729aed014fd009034f8c75fab8fe42efb83cf47faed5f3328da"
+    "bytes": 7930,
+    "sha256": "80150548646a52d0de5edfa13b87ea09c6f6e0ba92fdc1a8582a42290239a854"
   },
   {
     "path": "courses/entropy/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/entropy/lessons/004.md",
-    "bytes": 6806,
-    "sha256": "231a2d6238c98650cb78f0b877a41e1a100bf31b952babb86f1d71c5a58efc6e"
+    "bytes": 8647,
+    "sha256": "4f4cc964f8d3c65bf8e2ac3be9a93a53dd8ec1cca3fea2134a7db1d35460ca22"
   },
   {
     "path": "courses/entropy/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/entropy/sources.json",
-    "bytes": 1634,
-    "sha256": "a782e96237650a1137c134505c89226c2d3e859249abc15276290b71e6c15564"
+    "bytes": 3263,
+    "sha256": "ae491ec60aa59400d371f9c8c56c57269184377e107223739373f1cc6bce27aa"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-chain.png",
+    "bytes": 101945,
+    "sha256": "4b65eb27d2e5608ca628d12c515e19ca8086cc780a63c94bc275216063bc3652"
+  },
+  {
+    "path": "shared-assets/p1final-eng-materials-stress.png",
+    "bytes": 98926,
+    "sha256": "df298174d1c30870e7e8cf9334990732f66addf638c65f058ac8821d9be72905"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-carnot.png",
+    "bytes": 90886,
+    "sha256": "3c0540da6a72ade65128f2661f736e312acfa6df9c0611573ec074b3e80c4264"
+  },
+  {
+    "path": "shared-assets/p1final-eng-thermo-flow.png",
+    "bytes": 74863,
+    "sha256": "4fc12fa0a1c5fafe52e06bb744eed8d149c1cddac76011c0a610be9b03c2e153"
   }
 ]

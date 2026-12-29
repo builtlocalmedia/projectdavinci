@@ -3,7 +3,7 @@
   "title": "Strategic petroleum reserves",
   "description": "Public crude stocks bridge temporary disruptions through releases to refiners.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4141,
+  "estimatedMinutes": 22,
+  "wordCount": 4218,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -64,8 +64,7 @@
       "title": "Strait of Hormuz",
       "markdown": "courses/strategic-petroleum-reserves/lessons/003.md",
       "sourceIds": [
-        "source-strategic-petroleum-reserves-003",
-        "source-strategic-petroleum-reserves-003-reading-1"
+        "source-strategic-petroleum-reserves-003-p1final-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-hormuz",
@@ -79,8 +78,12 @@
       "title": "Marine insurance and freight",
       "markdown": "courses/strategic-petroleum-reserves/lessons/004.md",
       "sourceIds": [
-        "source-strategic-petroleum-reserves-004",
-        "source-strategic-petroleum-reserves-004-reading-1"
+        "source-strategic-petroleum-reserves-004-p1final-1",
+        "source-strategic-petroleum-reserves-004-p1final-2",
+        "source-strategic-petroleum-reserves-004-p1final-3",
+        "source-strategic-petroleum-reserves-004-p1final-4",
+        "source-strategic-petroleum-reserves-004-p1final-5",
+        "source-strategic-petroleum-reserves-004-p1final-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-marine-insurance-and-freight",
@@ -96,12 +99,14 @@
     "course-marine-insurance-and-freight"
   ],
   "assets": [
-    "shared-assets/pdv-20.png",
-    "shared-assets/pdv-2000.png",
     "shared-assets/p1-energy-spr-duration.png",
     "shared-assets/p1-energy-spr-delivery.png",
     "shared-assets/p1-energy-oil-market-chain.png",
-    "shared-assets/p1-energy-oil-market-balance.png"
+    "shared-assets/p1-energy-oil-market-balance.png",
+    "shared-assets/p1final-root-hormuz-trade.png",
+    "shared-assets/p1final-root-hormuz-balance.png",
+    "shared-assets/p1final-eng-marine-incoterms.png",
+    "shared-assets/p1final-eng-marine-premium.png"
   ],
   "sources": "courses/strategic-petroleum-reserves/sources.json",
   "quizzes": "courses/strategic-petroleum-reserves/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Monetary policy",
   "description": "Policy rates affect financing, asset prices and expectations with uneven delays.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4020,
+  "wordCount": 4065,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Inflation and deflation",
       "markdown": "courses/monetary-policy/lessons/002.md",
       "sourceIds": [
-        "source-monetary-policy-002",
-        "source-monetary-policy-002-reading-1"
+        "source-monetary-policy-002-p1final-1",
+        "source-monetary-policy-002-p1final-2",
+        "source-monetary-policy-002-p1final-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inflation-and-deflation",
@@ -93,7 +94,9 @@
     "course-liquefied-natural-gas"
   ],
   "assets": [
-    "shared-assets/pdv-155.png"
+    "shared-assets/pdv-155.png",
+    "shared-assets/p1final-root-inflation-basket.png",
+    "shared-assets/p1final-root-inflation-history.png"
   ],
   "sources": "courses/monetary-policy/sources.json",
   "quizzes": "courses/monetary-policy/quizzes.json",

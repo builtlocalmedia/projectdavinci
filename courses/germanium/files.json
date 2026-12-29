@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/germanium/course.json",
-    "bytes": 3170,
-    "sha256": "b717e077fb0c6d7378d970dc7b676f0b827e002425b81638ef26e0e2492c5dbb"
+    "bytes": 3684,
+    "sha256": "10ddb28ebeec9575ef5e5e805e3c166e6b65f4ea39d121b291fa3fe3f5507785"
   },
   {
     "path": "courses/germanium/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/germanium/lessons/002.md",
-    "bytes": 6391,
-    "sha256": "d3231bd9d767484aa87e673a0ce0aadf3cefdda5f7296aa719f2efd58bdaa0a2"
+    "bytes": 7599,
+    "sha256": "c9f739f2d8ebf5ce43fca7d50bbcc7a998e14ba1cb4a048efc50d3c66672492e"
   },
   {
     "path": "courses/germanium/lessons/003.md",
-    "bytes": 6817,
-    "sha256": "9bc8a8da9edd2dd8d50e56fcbae797f5abf5417210b9718938fe91800db98ab7"
+    "bytes": 8902,
+    "sha256": "953c887e2d1f0e4bbd59c72c814d70588ec7c2ecfc81a50f53274ac574aab2e7"
   },
   {
     "path": "courses/germanium/lessons/004.md",
-    "bytes": 7530,
-    "sha256": "0867e6cd8046b7e759b173e6c5baa1285db5e037f9e14502c445fb384a8b3098"
+    "bytes": 8360,
+    "sha256": "5c300227ebde06f8b9a4ac3c42ac3e7939000e5a8c31af005299d18e7a6f096e"
   },
   {
     "path": "courses/germanium/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/germanium/sources.json",
-    "bytes": 2209,
-    "sha256": "300d1300e1bb0ad12068b4f55278fd003b9731a3a3a6c0afd4eecb22119bf6b4"
+    "bytes": 3794,
+    "sha256": "ca8c47575f915f9ec722558bb3a4c05db0af32e9ebe3df150c8e629ad7aa80f5"
   },
   {
     "path": "shared-assets/p1-materials-germanium-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1-materials-germanium-data.png",
     "bytes": 90249,
     "sha256": "87c3bd7314bf6aa2e322e191cbc96f164cce65aa71fc8e505f2f6661f3628fe7"
+  },
+  {
+    "path": "shared-assets/p1final-semi-cables-capacity.png",
+    "bytes": 75805,
+    "sha256": "87de0788b67068bcc1d3467cf91f958c8e17cc36cd5a491d9a367d8a60f4d9be"
+  },
+  {
+    "path": "shared-assets/p1final-semi-cables-system.png",
+    "bytes": 74107,
+    "sha256": "072d5c90002a4f0c65b4a0e52bed6f363a8d015d98d821793ec6c942f4082228"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-channels.png",
+    "bytes": 109597,
+    "sha256": "7ec9a9d9ef38fff288d6087ab8348743c3d86fd519f82f4201abb120ead73509"
+  },
+  {
+    "path": "shared-assets/p1final-semi-controls-stock.png",
+    "bytes": 101473,
+    "sha256": "a82e77cc76599fa1704af01bed9894e1828052b1c93e2306255d58a3b38bb045"
+  },
+  {
+    "path": "shared-assets/p1final-semi-fiber-guide.png",
+    "bytes": 89578,
+    "sha256": "e18a81387d42052cee2ab1c844b6819b9c2061f684eb1a3510e101eb5ca7950d"
+  },
+  {
+    "path": "shared-assets/p1final-semi-fiber-pulses.png",
+    "bytes": 97955,
+    "sha256": "3a3f914533f41a2c9283399821e66ee2503f4d0687fcd526f3ca1fdcf2a730c0"
   }
 ]

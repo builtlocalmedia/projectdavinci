@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/potash/course.json",
-    "bytes": 3107,
-    "sha256": "b2df3032aa2cd65fd95baeb2ec9098b305db9e35395618f01ce49a2ce720e7ca"
+    "bytes": 3729,
+    "sha256": "a60c33f09ee4e9a4636c1f664f1485597273e3e06c59ef2a29735f6a47ff3202"
   },
   {
     "path": "courses/potash/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/potash/lessons/002.md",
-    "bytes": 7264,
-    "sha256": "7fa37f04a3d73fbee43aaa99384ec91eddb1201e04a55726cde758a7f84553ca"
+    "bytes": 8389,
+    "sha256": "e048610d37d1d25f6e45de9887fd0d57679cd1bd73d115f6fbfb124d5bc19864"
   },
   {
     "path": "courses/potash/lessons/003.md",
-    "bytes": 6708,
-    "sha256": "ba05d17591cd47e47443d9b0a785920ef9ea3dc4567e8f157c5a6954f87bcbb2"
+    "bytes": 7434,
+    "sha256": "ed814a4e75a06494fe96e714ee80a204797421ff0426f314298dfc09ac142e87"
   },
   {
     "path": "courses/potash/lessons/004.md",
-    "bytes": 6850,
-    "sha256": "b0be229116b469e3012033de1c7fb99c94c0a88b28ebe96e795f9724d63a205a"
+    "bytes": 8509,
+    "sha256": "30c7d5fcd4cf55318ced6a10ce6cfe161498ff3407103aee785b2dd9e4241d33"
   },
   {
     "path": "courses/potash/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/potash/sources.json",
-    "bytes": 1866,
-    "sha256": "23296c7f5b4ad7015d63ebd7463a7e3f3c963635a1768ef0cee6fefc7fa9d505"
+    "bytes": 4327,
+    "sha256": "fb1860aa83cb0ae0daf242a544427c47c0203680f54dd25ec6b1aa7dd56fba11"
   },
   {
     "path": "shared-assets/p1-materials-potash-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1-materials-potash-data.png",
     "bytes": 67386,
     "sha256": "94bce813b594bdf13cf9949fd36aca9f4d8d5d64348b38caf9c27ac0ef79e38b"
+  },
+  {
+    "path": "shared-assets/p1final-eng-marine-incoterms.png",
+    "bytes": 82279,
+    "sha256": "8d8ea3ae35ce65c97360ecc021b15c6fdfd94ce4b7e266f589ffd756a1c99547"
+  },
+  {
+    "path": "shared-assets/p1final-eng-marine-premium.png",
+    "bytes": 77594,
+    "sha256": "f50761a5e0cc9d04f6b4057de333d19ec8a1c7297e39260bb2af2befeb24648a"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-content.png",
+    "bytes": 69893,
+    "sha256": "b12a66d938b8ee9471773f6de7e41e582271ccfe95352c82804653aaa22dc847"
+  },
+  {
+    "path": "shared-assets/p1final-food-fertilizer-routes.png",
+    "bytes": 87832,
+    "sha256": "c909fbb0e95010a620465fd9758ee16513d405ad7d8315ec55731b9987edc633"
+  },
+  {
+    "path": "shared-assets/p1final-food-grain-crush.png",
+    "bytes": 84276,
+    "sha256": "cecf8c9bd2d2eea85c5888ce4bb6502c6841a07563e96d032f0e740b0a8cbc20"
+  },
+  {
+    "path": "shared-assets/p1final-food-grain-stock.png",
+    "bytes": 75645,
+    "sha256": "003fffd3fce43d100c3019a51a6c5f8f53a36b1df797827bebe9bd50c9decd67"
   }
 ]

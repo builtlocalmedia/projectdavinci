@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/opec-plus/course.json",
-    "bytes": 3360,
-    "sha256": "70dfeb236a5db86561c1c796707cae1005894efb18d753888175ab421c40399f"
+    "bytes": 3512,
+    "sha256": "fce0c15d59a76880ed63f6ed1de19bea049b59090c5599d07c82721cab4e5953"
   },
   {
     "path": "courses/opec-plus/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/opec-plus/lessons/004.md",
-    "bytes": 7061,
-    "sha256": "746ae45749f82dbddf13702f1868d45022a3e6faf103d7451b81f3234f60ed60"
+    "bytes": 7064,
+    "sha256": "ccdc7adabaea2cc4aa319b47692d823b54dd66da9b0f3059597305f74f027497"
   },
   {
     "path": "courses/opec-plus/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/opec-plus/sources.json",
-    "bytes": 2784,
-    "sha256": "3fa0e0d902800603f927b2dd2e5d4840746cf771c74a4593c44e045a0310d161"
+    "bytes": 3124,
+    "sha256": "2b04a30492b5cdd7ef17efce2d80393407cabcd7ff55fa856f95c14f3b2fbb10"
   },
   {
     "path": "shared-assets/p1-energy-oil-market-balance.png",
@@ -63,5 +63,15 @@
     "path": "shared-assets/p1-energy-spr-duration.png",
     "bytes": 40628,
     "sha256": "43ac2e22ced9615e44d2b5b4caecc1538df6c821215a04a8ce55584d6235fcba"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-matrix.png",
+    "bytes": 61898,
+    "sha256": "893f7b2c48689c25d8945c458719c07a44c8bb8b2dfae40d8f5bbcd348c90673"
+  },
+  {
+    "path": "shared-assets/p1final-root-game-repeat.png",
+    "bytes": 63271,
+    "sha256": "9142bf9501b2e8c3e3e2b15e7fe45d06de92e312f54a87b1bf75e949b01527fd"
   }
 ]
