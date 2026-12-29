@@ -3,7 +3,7 @@
   "title": "Canada · Country profile",
   "description": "Why does a country that stretches thousands of miles from east to west trade so heavily north and south? Canada is the second-largest country on Earth by total area.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-1.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 39,
-  "wordCount": 7649,
+  "estimatedMinutes": 49,
+  "wordCount": 9650,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,9 @@
         "source-atlas-canada-003-2",
         "source-atlas-canada-003-reference",
         "source-atlas-canada-003-sp-pop-65up-to-zs",
-        "source-atlas-canada-003-sp-urb-totl-in-zs"
+        "source-atlas-canada-003-sp-urb-totl-in-zs",
+        "source-atlas-canada-003-pilot-31",
+        "source-atlas-canada-003-pilot-32"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-canada",
@@ -125,7 +127,16 @@
         "source-atlas-canada-004-1",
         "source-atlas-canada-004-2",
         "source-atlas-canada-004-reference",
-        "source-atlas-canada-004-nv-ind-manf-zs"
+        "source-atlas-canada-004-nv-ind-manf-zs",
+        "source-atlas-canada-004-pilot-33",
+        "source-atlas-canada-004-pilot-34",
+        "source-atlas-canada-004-pilot-35",
+        "source-atlas-canada-004-pilot-36",
+        "source-atlas-canada-004-pilot-37",
+        "source-atlas-canada-004-pilot-38",
+        "source-atlas-canada-004-pilot-39",
+        "source-atlas-canada-004-pilot-40",
+        "source-atlas-canada-004-pilot-41"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-canada",
@@ -143,7 +154,12 @@
         "source-atlas-canada-005-2",
         "source-atlas-canada-005-market",
         "source-atlas-canada-005-reference",
-        "source-atlas-canada-005-ag-lnd-arbl-zs"
+        "source-atlas-canada-005-ag-lnd-arbl-zs",
+        "source-atlas-canada-005-pilot-42",
+        "source-atlas-canada-005-pilot-43",
+        "source-atlas-canada-005-pilot-44",
+        "source-atlas-canada-005-pilot-45",
+        "source-atlas-canada-005-pilot-46"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-canada",
@@ -183,7 +199,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-1.png"
+    "shared-assets/atlas-1.png",
+    "courses/atlas-canada/assets/corridors.png",
+    "courses/atlas-canada/assets/metros.png",
+    "courses/atlas-canada/assets/output.png",
+    "courses/atlas-canada/assets/partners.png",
+    "courses/atlas-canada/assets/prices.png"
   ],
   "sources": "courses/atlas-canada/sources.json",
   "quizzes": "courses/atlas-canada/quizzes.json",
