@@ -3,7 +3,7 @@
   "title": "Malaysia · Country profile",
   "description": "How did a trading island off Malaysia become part of the global chip industry? Malaysia has two main regions separated by the South China Sea.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-39.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7156,
+  "estimatedMinutes": 43,
+  "wordCount": 8597,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-malaysia-003-2",
         "source-atlas-malaysia-003-reference",
         "source-atlas-malaysia-003-sp-pop-65up-to-zs",
-        "source-atlas-malaysia-003-sp-urb-totl-in-zs"
+        "source-atlas-malaysia-003-sp-urb-totl-in-zs",
+        "source-atlas-malaysia-003-standard-1",
+        "source-atlas-malaysia-003-standard-2",
+        "source-atlas-malaysia-003-standard-3",
+        "source-atlas-malaysia-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
@@ -124,7 +128,13 @@
         "source-atlas-malaysia-004-1",
         "source-atlas-malaysia-004-2",
         "source-atlas-malaysia-004-reference",
-        "source-atlas-malaysia-004-nv-ind-manf-zs"
+        "source-atlas-malaysia-004-nv-ind-manf-zs",
+        "source-atlas-malaysia-004-standard-1",
+        "source-atlas-malaysia-004-standard-2",
+        "source-atlas-malaysia-004-standard-3",
+        "source-atlas-malaysia-004-standard-4",
+        "source-atlas-malaysia-004-standard-5",
+        "source-atlas-malaysia-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
@@ -142,7 +152,11 @@
         "source-atlas-malaysia-005-2",
         "source-atlas-malaysia-005-market",
         "source-atlas-malaysia-005-reference",
-        "source-atlas-malaysia-005-ag-lnd-arbl-zs"
+        "source-atlas-malaysia-005-ag-lnd-arbl-zs",
+        "source-atlas-malaysia-005-standard-1",
+        "source-atlas-malaysia-005-standard-2",
+        "source-atlas-malaysia-005-standard-3",
+        "source-atlas-malaysia-005-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
@@ -178,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-39.png"
+    "shared-assets/atlas-39.png",
+    "courses/atlas-malaysia/assets/corridors.png",
+    "courses/atlas-malaysia/assets/output.png",
+    "courses/atlas-malaysia/assets/partners.png",
+    "courses/atlas-malaysia/assets/population.png",
+    "courses/atlas-malaysia/assets/prices.png"
   ],
   "sources": "courses/atlas-malaysia/sources.json",
   "quizzes": "courses/atlas-malaysia/quizzes.json",

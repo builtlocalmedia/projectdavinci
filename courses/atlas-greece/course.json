@@ -3,7 +3,7 @@
   "title": "Greece · Country profile",
   "description": "How did a mountainous country of islands and peninsulas become a global shipping power? Greece lies at the southern end of the Balkan Peninsula, where mountain ridges give way to sheltered bays and islands spread across the Aegean.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-57.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7091,
+  "estimatedMinutes": 42,
+  "wordCount": 8294,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-greece-003-2",
         "source-atlas-greece-003-reference",
         "source-atlas-greece-003-sp-pop-65up-to-zs",
-        "source-atlas-greece-003-sp-urb-totl-in-zs"
+        "source-atlas-greece-003-sp-urb-totl-in-zs",
+        "source-atlas-greece-003-standard-1",
+        "source-atlas-greece-003-standard-2",
+        "source-atlas-greece-003-standard-3",
+        "source-atlas-greece-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",
@@ -124,7 +128,14 @@
         "source-atlas-greece-004-1",
         "source-atlas-greece-004-2",
         "source-atlas-greece-004-reference",
-        "source-atlas-greece-004-nv-ind-manf-zs"
+        "source-atlas-greece-004-nv-ind-manf-zs",
+        "source-atlas-greece-004-standard-1",
+        "source-atlas-greece-004-standard-2",
+        "source-atlas-greece-004-standard-3",
+        "source-atlas-greece-004-standard-4",
+        "source-atlas-greece-004-standard-5",
+        "source-atlas-greece-004-standard-6",
+        "source-atlas-greece-004-standard-7"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",
@@ -142,7 +153,9 @@
         "source-atlas-greece-005-2",
         "source-atlas-greece-005-market",
         "source-atlas-greece-005-reference",
-        "source-atlas-greece-005-ag-lnd-arbl-zs"
+        "source-atlas-greece-005-ag-lnd-arbl-zs",
+        "source-atlas-greece-005-standard-1",
+        "source-atlas-greece-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",
@@ -178,7 +191,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-57.png"
+    "shared-assets/atlas-57.png",
+    "courses/atlas-greece/assets/corridors.png",
+    "courses/atlas-greece/assets/output.png",
+    "courses/atlas-greece/assets/partners.png",
+    "courses/atlas-greece/assets/population.png",
+    "courses/atlas-greece/assets/prices.png"
   ],
   "sources": "courses/atlas-greece/sources.json",
   "quizzes": "courses/atlas-greece/quizzes.json",

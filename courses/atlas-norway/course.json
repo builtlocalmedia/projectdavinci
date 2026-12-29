@@ -3,7 +3,7 @@
   "title": "Norway · Country profile",
   "description": "How can wealth from oil outlast the wells that produced it? Norway follows the mountainous Atlantic edge of Scandinavia.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-17.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 35,
-  "wordCount": 6911,
+  "estimatedMinutes": 41,
+  "wordCount": 8152,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-norway-003-2",
         "source-atlas-norway-003-reference",
         "source-atlas-norway-003-sp-pop-65up-to-zs",
-        "source-atlas-norway-003-sp-urb-totl-in-zs"
+        "source-atlas-norway-003-sp-urb-totl-in-zs",
+        "source-atlas-norway-003-standard-1",
+        "source-atlas-norway-003-standard-2",
+        "source-atlas-norway-003-standard-3",
+        "source-atlas-norway-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-norway",
@@ -124,7 +128,15 @@
         "source-atlas-norway-004-1",
         "source-atlas-norway-004-2",
         "source-atlas-norway-004-reference",
-        "source-atlas-norway-004-nv-ind-manf-zs"
+        "source-atlas-norway-004-nv-ind-manf-zs",
+        "source-atlas-norway-004-standard-1",
+        "source-atlas-norway-004-standard-2",
+        "source-atlas-norway-004-standard-3",
+        "source-atlas-norway-004-standard-4",
+        "source-atlas-norway-004-standard-5",
+        "source-atlas-norway-004-standard-6",
+        "source-atlas-norway-004-standard-7",
+        "source-atlas-norway-004-standard-8"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-norway",
@@ -142,7 +154,9 @@
         "source-atlas-norway-005-2",
         "source-atlas-norway-005-market",
         "source-atlas-norway-005-reference",
-        "source-atlas-norway-005-ag-lnd-arbl-zs"
+        "source-atlas-norway-005-ag-lnd-arbl-zs",
+        "source-atlas-norway-005-standard-1",
+        "source-atlas-norway-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-norway",
@@ -178,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-17.png"
+    "shared-assets/atlas-17.png",
+    "courses/atlas-norway/assets/corridors.png",
+    "courses/atlas-norway/assets/output.png",
+    "courses/atlas-norway/assets/partners.png",
+    "courses/atlas-norway/assets/population.png",
+    "courses/atlas-norway/assets/prices.png"
   ],
   "sources": "courses/atlas-norway/sources.json",
   "quizzes": "courses/atlas-norway/quizzes.json",

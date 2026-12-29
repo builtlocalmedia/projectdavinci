@@ -3,7 +3,7 @@
   "title": "France · Country profile",
   "description": "How did France’s search for energy security reshape its place in Europe? France opens onto the Atlantic, the English Channel and the Mediterranean.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-14.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 37,
-  "wordCount": 7211,
+  "estimatedMinutes": 43,
+  "wordCount": 8532,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-france-003-2",
         "source-atlas-france-003-reference",
         "source-atlas-france-003-sp-pop-65up-to-zs",
-        "source-atlas-france-003-sp-urb-totl-in-zs"
+        "source-atlas-france-003-sp-urb-totl-in-zs",
+        "source-atlas-france-003-standard-1",
+        "source-atlas-france-003-standard-2",
+        "source-atlas-france-003-standard-3",
+        "source-atlas-france-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-france",
@@ -125,7 +129,13 @@
         "source-atlas-france-004-1",
         "source-atlas-france-004-2",
         "source-atlas-france-004-reference",
-        "source-atlas-france-004-nv-ind-manf-zs"
+        "source-atlas-france-004-nv-ind-manf-zs",
+        "source-atlas-france-004-standard-1",
+        "source-atlas-france-004-standard-2",
+        "source-atlas-france-004-standard-3",
+        "source-atlas-france-004-standard-4",
+        "source-atlas-france-004-standard-5",
+        "source-atlas-france-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-france",
@@ -143,7 +153,9 @@
         "source-atlas-france-005-2",
         "source-atlas-france-005-market",
         "source-atlas-france-005-reference",
-        "source-atlas-france-005-ag-lnd-arbl-zs"
+        "source-atlas-france-005-ag-lnd-arbl-zs",
+        "source-atlas-france-005-standard-1",
+        "source-atlas-france-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-france",
@@ -180,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-14.png"
+    "shared-assets/atlas-14.png",
+    "courses/atlas-france/assets/corridors.png",
+    "courses/atlas-france/assets/output.png",
+    "courses/atlas-france/assets/partners.png",
+    "courses/atlas-france/assets/population.png",
+    "courses/atlas-france/assets/prices.png"
   ],
   "sources": "courses/atlas-france/sources.json",
   "quizzes": "courses/atlas-france/quizzes.json",

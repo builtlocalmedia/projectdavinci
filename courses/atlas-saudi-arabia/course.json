@@ -3,7 +3,7 @@
   "title": "Saudi Arabia · Country profile",
   "description": "How did oil change what Saudi Arabia could afford to build? Saudi Arabia occupies much of the Arabian Peninsula.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-25.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7057,
+  "estimatedMinutes": 42,
+  "wordCount": 8225,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -109,7 +109,11 @@
         "source-atlas-saudi-arabia-003-2",
         "source-atlas-saudi-arabia-003-reference",
         "source-atlas-saudi-arabia-003-sp-pop-65up-to-zs",
-        "source-atlas-saudi-arabia-003-sp-urb-totl-in-zs"
+        "source-atlas-saudi-arabia-003-sp-urb-totl-in-zs",
+        "source-atlas-saudi-arabia-003-standard-1",
+        "source-atlas-saudi-arabia-003-standard-2",
+        "source-atlas-saudi-arabia-003-standard-3",
+        "source-atlas-saudi-arabia-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",
@@ -126,7 +130,13 @@
         "source-atlas-saudi-arabia-004-1",
         "source-atlas-saudi-arabia-004-2",
         "source-atlas-saudi-arabia-004-reference",
-        "source-atlas-saudi-arabia-004-nv-ind-manf-zs"
+        "source-atlas-saudi-arabia-004-nv-ind-manf-zs",
+        "source-atlas-saudi-arabia-004-standard-1",
+        "source-atlas-saudi-arabia-004-standard-2",
+        "source-atlas-saudi-arabia-004-standard-3",
+        "source-atlas-saudi-arabia-004-standard-4",
+        "source-atlas-saudi-arabia-004-standard-5",
+        "source-atlas-saudi-arabia-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",
@@ -144,7 +154,9 @@
         "source-atlas-saudi-arabia-005-2",
         "source-atlas-saudi-arabia-005-market",
         "source-atlas-saudi-arabia-005-reference",
-        "source-atlas-saudi-arabia-005-ag-lnd-arbl-zs"
+        "source-atlas-saudi-arabia-005-ag-lnd-arbl-zs",
+        "source-atlas-saudi-arabia-005-standard-1",
+        "source-atlas-saudi-arabia-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",
@@ -180,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-25.png"
+    "shared-assets/atlas-25.png",
+    "courses/atlas-saudi-arabia/assets/corridors.png",
+    "courses/atlas-saudi-arabia/assets/output.png",
+    "courses/atlas-saudi-arabia/assets/partners.png",
+    "courses/atlas-saudi-arabia/assets/population.png",
+    "courses/atlas-saudi-arabia/assets/prices.png"
   ],
   "sources": "courses/atlas-saudi-arabia/sources.json",
   "quizzes": "courses/atlas-saudi-arabia/quizzes.json",

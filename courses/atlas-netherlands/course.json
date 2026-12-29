@@ -3,7 +3,7 @@
   "title": "Netherlands · Country profile",
   "description": "How did a small country at the mouths of Europe’s rivers become a giant of trade? The Netherlands lies at the mouths of great rivers flowing into the North Sea.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-52.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7166,
+  "estimatedMinutes": 43,
+  "wordCount": 8408,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -109,7 +109,11 @@
         "source-atlas-netherlands-003-2",
         "source-atlas-netherlands-003-reference",
         "source-atlas-netherlands-003-sp-pop-65up-to-zs",
-        "source-atlas-netherlands-003-sp-urb-totl-in-zs"
+        "source-atlas-netherlands-003-sp-urb-totl-in-zs",
+        "source-atlas-netherlands-003-standard-1",
+        "source-atlas-netherlands-003-standard-2",
+        "source-atlas-netherlands-003-standard-3",
+        "source-atlas-netherlands-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-netherlands",
@@ -126,7 +130,14 @@
         "source-atlas-netherlands-004-1",
         "source-atlas-netherlands-004-2",
         "source-atlas-netherlands-004-reference",
-        "source-atlas-netherlands-004-nv-ind-manf-zs"
+        "source-atlas-netherlands-004-nv-ind-manf-zs",
+        "source-atlas-netherlands-004-standard-1",
+        "source-atlas-netherlands-004-standard-2",
+        "source-atlas-netherlands-004-standard-3",
+        "source-atlas-netherlands-004-standard-4",
+        "source-atlas-netherlands-004-standard-5",
+        "source-atlas-netherlands-004-standard-6",
+        "source-atlas-netherlands-004-standard-7"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-netherlands",
@@ -145,7 +156,9 @@
         "source-atlas-netherlands-005-3",
         "source-atlas-netherlands-005-market",
         "source-atlas-netherlands-005-reference",
-        "source-atlas-netherlands-005-ag-lnd-arbl-zs"
+        "source-atlas-netherlands-005-ag-lnd-arbl-zs",
+        "source-atlas-netherlands-005-standard-1",
+        "source-atlas-netherlands-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-netherlands",
@@ -181,7 +194,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-52.png"
+    "shared-assets/atlas-52.png",
+    "courses/atlas-netherlands/assets/corridors.png",
+    "courses/atlas-netherlands/assets/output.png",
+    "courses/atlas-netherlands/assets/partners.png",
+    "courses/atlas-netherlands/assets/population.png",
+    "courses/atlas-netherlands/assets/prices.png"
   ],
   "sources": "courses/atlas-netherlands/sources.json",
   "quizzes": "courses/atlas-netherlands/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Oman · Country profile",
   "description": "How did Oman’s position on the Arabian Sea shape its fortunes? Oman faces the Arabian Sea and the Gulf of Oman, with mountains separating coastal communities from a dry interior.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-59.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7060,
+  "estimatedMinutes": 41,
+  "wordCount": 8197,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-oman-003-2",
         "source-atlas-oman-003-reference",
         "source-atlas-oman-003-sp-pop-65up-to-zs",
-        "source-atlas-oman-003-sp-urb-totl-in-zs"
+        "source-atlas-oman-003-sp-urb-totl-in-zs",
+        "source-atlas-oman-003-standard-1",
+        "source-atlas-oman-003-standard-2",
+        "source-atlas-oman-003-standard-3",
+        "source-atlas-oman-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-oman",
@@ -125,7 +129,13 @@
         "source-atlas-oman-004-1",
         "source-atlas-oman-004-2",
         "source-atlas-oman-004-reference",
-        "source-atlas-oman-004-nv-ind-manf-zs"
+        "source-atlas-oman-004-nv-ind-manf-zs",
+        "source-atlas-oman-004-standard-1",
+        "source-atlas-oman-004-standard-2",
+        "source-atlas-oman-004-standard-3",
+        "source-atlas-oman-004-standard-4",
+        "source-atlas-oman-004-standard-5",
+        "source-atlas-oman-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-oman",
@@ -143,7 +153,9 @@
         "source-atlas-oman-005-2",
         "source-atlas-oman-005-market",
         "source-atlas-oman-005-reference",
-        "source-atlas-oman-005-ag-lnd-arbl-zs"
+        "source-atlas-oman-005-ag-lnd-arbl-zs",
+        "source-atlas-oman-005-standard-1",
+        "source-atlas-oman-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-oman",
@@ -181,7 +193,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-59.png"
+    "shared-assets/atlas-59.png",
+    "courses/atlas-oman/assets/corridors.png",
+    "courses/atlas-oman/assets/output.png",
+    "courses/atlas-oman/assets/partners.png",
+    "courses/atlas-oman/assets/population.png",
+    "courses/atlas-oman/assets/prices.png"
   ],
   "sources": "courses/atlas-oman/sources.json",
   "quizzes": "courses/atlas-oman/quizzes.json",

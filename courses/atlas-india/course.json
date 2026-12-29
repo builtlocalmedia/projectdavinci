@@ -3,7 +3,7 @@
   "title": "India · Country profile",
   "description": "How did India become a major exporter of work that can travel without a ship? The Himalayas rise along India’s north, the Ganges plain stretches eastward, and a broad peninsula reaches into the Indian Ocean.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-40.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 37,
-  "wordCount": 7222,
+  "estimatedMinutes": 42,
+  "wordCount": 8392,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-india-003-2",
         "source-atlas-india-003-reference",
         "source-atlas-india-003-sp-pop-65up-to-zs",
-        "source-atlas-india-003-sp-urb-totl-in-zs"
+        "source-atlas-india-003-sp-urb-totl-in-zs",
+        "source-atlas-india-003-standard-1",
+        "source-atlas-india-003-standard-2",
+        "source-atlas-india-003-standard-3",
+        "source-atlas-india-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-india",
@@ -124,7 +128,13 @@
         "source-atlas-india-004-1",
         "source-atlas-india-004-2",
         "source-atlas-india-004-reference",
-        "source-atlas-india-004-nv-ind-manf-zs"
+        "source-atlas-india-004-nv-ind-manf-zs",
+        "source-atlas-india-004-standard-1",
+        "source-atlas-india-004-standard-2",
+        "source-atlas-india-004-standard-3",
+        "source-atlas-india-004-standard-4",
+        "source-atlas-india-004-standard-5",
+        "source-atlas-india-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-india",
@@ -142,7 +152,10 @@
         "source-atlas-india-005-2",
         "source-atlas-india-005-market",
         "source-atlas-india-005-reference",
-        "source-atlas-india-005-ag-lnd-arbl-zs"
+        "source-atlas-india-005-ag-lnd-arbl-zs",
+        "source-atlas-india-005-standard-1",
+        "source-atlas-india-005-standard-2",
+        "source-atlas-india-005-standard-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-india",
@@ -164,7 +177,8 @@
         "source-atlas-india-006-event-2",
         "source-atlas-india-006-ny-gdp-mktp-kd-zg",
         "source-atlas-india-006-fp-cpi-totl-zg",
-        "source-atlas-india-006-exposure"
+        "source-atlas-india-006-exposure",
+        "source-atlas-india-006-standard-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-india",
@@ -178,7 +192,12 @@
     "course-india"
   ],
   "assets": [
-    "shared-assets/atlas-40.png"
+    "shared-assets/atlas-40.png",
+    "courses/atlas-india/assets/corridors.png",
+    "courses/atlas-india/assets/output.png",
+    "courses/atlas-india/assets/partners.png",
+    "courses/atlas-india/assets/population.png",
+    "courses/atlas-india/assets/prices.png"
   ],
   "sources": "courses/atlas-india/sources.json",
   "quizzes": "courses/atlas-india/quizzes.json",

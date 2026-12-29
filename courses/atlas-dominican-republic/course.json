@@ -3,7 +3,7 @@
   "title": "Dominican Republic · Country profile",
   "description": "How did a Caribbean sugar economy become a destination for millions of travelers? The Dominican Republic occupies the eastern portion of Hispaniola, sharing the island with Haiti.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-5.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 37,
-  "wordCount": 7333,
+  "estimatedMinutes": 43,
+  "wordCount": 8455,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-dominican-republic-003-2",
         "source-atlas-dominican-republic-003-reference",
         "source-atlas-dominican-republic-003-sp-pop-65up-to-zs",
-        "source-atlas-dominican-republic-003-sp-urb-totl-in-zs"
+        "source-atlas-dominican-republic-003-sp-urb-totl-in-zs",
+        "source-atlas-dominican-republic-003-standard-1",
+        "source-atlas-dominican-republic-003-standard-2",
+        "source-atlas-dominican-republic-003-standard-3",
+        "source-atlas-dominican-republic-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-dominican-republic",
@@ -124,7 +128,13 @@
         "source-atlas-dominican-republic-004-1",
         "source-atlas-dominican-republic-004-2",
         "source-atlas-dominican-republic-004-reference",
-        "source-atlas-dominican-republic-004-nv-ind-manf-zs"
+        "source-atlas-dominican-republic-004-nv-ind-manf-zs",
+        "source-atlas-dominican-republic-004-standard-1",
+        "source-atlas-dominican-republic-004-standard-2",
+        "source-atlas-dominican-republic-004-standard-3",
+        "source-atlas-dominican-republic-004-standard-4",
+        "source-atlas-dominican-republic-004-standard-5",
+        "source-atlas-dominican-republic-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-dominican-republic",
@@ -143,7 +153,11 @@
         "source-atlas-dominican-republic-005-3",
         "source-atlas-dominican-republic-005-market",
         "source-atlas-dominican-republic-005-reference",
-        "source-atlas-dominican-republic-005-ag-lnd-arbl-zs"
+        "source-atlas-dominican-republic-005-ag-lnd-arbl-zs",
+        "source-atlas-dominican-republic-005-standard-1",
+        "source-atlas-dominican-republic-005-standard-2",
+        "source-atlas-dominican-republic-005-standard-3",
+        "source-atlas-dominican-republic-005-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-dominican-republic",
@@ -180,7 +194,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-5.png"
+    "shared-assets/atlas-5.png",
+    "courses/atlas-dominican-republic/assets/corridors.png",
+    "courses/atlas-dominican-republic/assets/output.png",
+    "courses/atlas-dominican-republic/assets/partners.png",
+    "courses/atlas-dominican-republic/assets/population.png",
+    "courses/atlas-dominican-republic/assets/prices.png"
   ],
   "sources": "courses/atlas-dominican-republic/sources.json",
   "quizzes": "courses/atlas-dominican-republic/quizzes.json",

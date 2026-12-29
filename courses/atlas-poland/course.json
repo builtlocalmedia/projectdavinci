@@ -3,7 +3,7 @@
   "title": "Poland · Country profile",
   "description": "How has Poland’s position between powerful neighbors shaped its opportunities and its security? Poland lies on the broad plain between Germany and the lands farther east, with the Baltic Sea to its north and mountains along its southern edge.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-16.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7134,
+  "estimatedMinutes": 42,
+  "wordCount": 8376,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-poland-003-2",
         "source-atlas-poland-003-reference",
         "source-atlas-poland-003-sp-pop-65up-to-zs",
-        "source-atlas-poland-003-sp-urb-totl-in-zs"
+        "source-atlas-poland-003-sp-urb-totl-in-zs",
+        "source-atlas-poland-003-standard-1",
+        "source-atlas-poland-003-standard-2",
+        "source-atlas-poland-003-standard-3",
+        "source-atlas-poland-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-poland",
@@ -124,7 +128,14 @@
         "source-atlas-poland-004-1",
         "source-atlas-poland-004-2",
         "source-atlas-poland-004-reference",
-        "source-atlas-poland-004-nv-ind-manf-zs"
+        "source-atlas-poland-004-nv-ind-manf-zs",
+        "source-atlas-poland-004-standard-1",
+        "source-atlas-poland-004-standard-2",
+        "source-atlas-poland-004-standard-3",
+        "source-atlas-poland-004-standard-4",
+        "source-atlas-poland-004-standard-5",
+        "source-atlas-poland-004-standard-6",
+        "source-atlas-poland-004-standard-7"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-poland",
@@ -142,7 +153,9 @@
         "source-atlas-poland-005-2",
         "source-atlas-poland-005-market",
         "source-atlas-poland-005-reference",
-        "source-atlas-poland-005-ag-lnd-arbl-zs"
+        "source-atlas-poland-005-ag-lnd-arbl-zs",
+        "source-atlas-poland-005-standard-1",
+        "source-atlas-poland-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-poland",
@@ -180,7 +193,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-16.png"
+    "shared-assets/atlas-16.png",
+    "courses/atlas-poland/assets/corridors.png",
+    "courses/atlas-poland/assets/output.png",
+    "courses/atlas-poland/assets/partners.png",
+    "courses/atlas-poland/assets/population.png",
+    "courses/atlas-poland/assets/prices.png"
   ],
   "sources": "courses/atlas-poland/sources.json",
   "quizzes": "courses/atlas-poland/quizzes.json",

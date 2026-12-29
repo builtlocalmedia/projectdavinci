@@ -3,7 +3,7 @@
   "title": "South Africa · Country profile",
   "description": "How did mineral discoveries reshape South Africa, and what still stands between its mines and the world? South Africa wraps around the southern tip of the continent.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-45.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7076,
+  "estimatedMinutes": 42,
+  "wordCount": 8224,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-south-africa-003-2",
         "source-atlas-south-africa-003-reference",
         "source-atlas-south-africa-003-sp-pop-65up-to-zs",
-        "source-atlas-south-africa-003-sp-urb-totl-in-zs"
+        "source-atlas-south-africa-003-sp-urb-totl-in-zs",
+        "source-atlas-south-africa-003-standard-1",
+        "source-atlas-south-africa-003-standard-2",
+        "source-atlas-south-africa-003-standard-3",
+        "source-atlas-south-africa-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-south-africa",
@@ -124,7 +128,13 @@
         "source-atlas-south-africa-004-1",
         "source-atlas-south-africa-004-2",
         "source-atlas-south-africa-004-reference",
-        "source-atlas-south-africa-004-nv-ind-manf-zs"
+        "source-atlas-south-africa-004-nv-ind-manf-zs",
+        "source-atlas-south-africa-004-standard-1",
+        "source-atlas-south-africa-004-standard-2",
+        "source-atlas-south-africa-004-standard-3",
+        "source-atlas-south-africa-004-standard-4",
+        "source-atlas-south-africa-004-standard-5",
+        "source-atlas-south-africa-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-south-africa",
@@ -142,7 +152,9 @@
         "source-atlas-south-africa-005-2",
         "source-atlas-south-africa-005-market",
         "source-atlas-south-africa-005-reference",
-        "source-atlas-south-africa-005-ag-lnd-arbl-zs"
+        "source-atlas-south-africa-005-ag-lnd-arbl-zs",
+        "source-atlas-south-africa-005-standard-1",
+        "source-atlas-south-africa-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-south-africa",
@@ -180,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-45.png"
+    "shared-assets/atlas-45.png",
+    "courses/atlas-south-africa/assets/corridors.png",
+    "courses/atlas-south-africa/assets/output.png",
+    "courses/atlas-south-africa/assets/partners.png",
+    "courses/atlas-south-africa/assets/population.png",
+    "courses/atlas-south-africa/assets/prices.png"
   ],
   "sources": "courses/atlas-south-africa/sources.json",
   "quizzes": "courses/atlas-south-africa/quizzes.json",

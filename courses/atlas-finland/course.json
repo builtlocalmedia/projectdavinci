@@ -3,7 +3,7 @@
   "title": "Finland · Country profile",
   "description": "How has Finland made a living between forests, a long land border and a winter sea? Finland lies between Sweden and Russia, with forests and lakes stretching north from the Baltic coast.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-56.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7143,
+  "estimatedMinutes": 42,
+  "wordCount": 8314,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-finland-003-2",
         "source-atlas-finland-003-reference",
         "source-atlas-finland-003-sp-pop-65up-to-zs",
-        "source-atlas-finland-003-sp-urb-totl-in-zs"
+        "source-atlas-finland-003-sp-urb-totl-in-zs",
+        "source-atlas-finland-003-standard-1",
+        "source-atlas-finland-003-standard-2",
+        "source-atlas-finland-003-standard-3",
+        "source-atlas-finland-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-finland",
@@ -125,7 +129,13 @@
         "source-atlas-finland-004-1",
         "source-atlas-finland-004-2",
         "source-atlas-finland-004-reference",
-        "source-atlas-finland-004-nv-ind-manf-zs"
+        "source-atlas-finland-004-nv-ind-manf-zs",
+        "source-atlas-finland-004-standard-1",
+        "source-atlas-finland-004-standard-2",
+        "source-atlas-finland-004-standard-3",
+        "source-atlas-finland-004-standard-4",
+        "source-atlas-finland-004-standard-5",
+        "source-atlas-finland-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-finland",
@@ -143,7 +153,9 @@
         "source-atlas-finland-005-2",
         "source-atlas-finland-005-market",
         "source-atlas-finland-005-reference",
-        "source-atlas-finland-005-ag-lnd-arbl-zs"
+        "source-atlas-finland-005-ag-lnd-arbl-zs",
+        "source-atlas-finland-005-standard-1",
+        "source-atlas-finland-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-finland",
@@ -179,7 +191,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-56.png"
+    "shared-assets/atlas-56.png",
+    "courses/atlas-finland/assets/corridors.png",
+    "courses/atlas-finland/assets/output.png",
+    "courses/atlas-finland/assets/partners.png",
+    "courses/atlas-finland/assets/population.png",
+    "courses/atlas-finland/assets/prices.png"
   ],
   "sources": "courses/atlas-finland/sources.json",
   "quizzes": "courses/atlas-finland/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Mexico · Country profile",
   "description": "How did Mexico’s factories become so closely connected to those of the United States? Mexico lies between the United States and Central America, with a high central plateau and coastlines on two oceans.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-2.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7081,
+  "estimatedMinutes": 42,
+  "wordCount": 8243,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-mexico-003-2",
         "source-atlas-mexico-003-reference",
         "source-atlas-mexico-003-sp-pop-65up-to-zs",
-        "source-atlas-mexico-003-sp-urb-totl-in-zs"
+        "source-atlas-mexico-003-sp-urb-totl-in-zs",
+        "source-atlas-mexico-003-standard-1",
+        "source-atlas-mexico-003-standard-2",
+        "source-atlas-mexico-003-standard-3",
+        "source-atlas-mexico-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-mexico",
@@ -124,7 +128,13 @@
         "source-atlas-mexico-004-1",
         "source-atlas-mexico-004-2",
         "source-atlas-mexico-004-reference",
-        "source-atlas-mexico-004-nv-ind-manf-zs"
+        "source-atlas-mexico-004-nv-ind-manf-zs",
+        "source-atlas-mexico-004-standard-1",
+        "source-atlas-mexico-004-standard-2",
+        "source-atlas-mexico-004-standard-3",
+        "source-atlas-mexico-004-standard-4",
+        "source-atlas-mexico-004-standard-5",
+        "source-atlas-mexico-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-mexico",
@@ -143,7 +153,11 @@
         "source-atlas-mexico-005-3",
         "source-atlas-mexico-005-market",
         "source-atlas-mexico-005-reference",
-        "source-atlas-mexico-005-ag-lnd-arbl-zs"
+        "source-atlas-mexico-005-ag-lnd-arbl-zs",
+        "source-atlas-mexico-005-standard-1",
+        "source-atlas-mexico-005-standard-2",
+        "source-atlas-mexico-005-standard-3",
+        "source-atlas-mexico-005-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-mexico",
@@ -179,7 +193,12 @@
     "course-mexico"
   ],
   "assets": [
-    "shared-assets/atlas-2.png"
+    "shared-assets/atlas-2.png",
+    "courses/atlas-mexico/assets/corridors.png",
+    "courses/atlas-mexico/assets/output.png",
+    "courses/atlas-mexico/assets/partners.png",
+    "courses/atlas-mexico/assets/population.png",
+    "courses/atlas-mexico/assets/prices.png"
   ],
   "sources": "courses/atlas-mexico/sources.json",
   "quizzes": "courses/atlas-mexico/quizzes.json",

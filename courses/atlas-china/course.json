@@ -3,7 +3,7 @@
   "title": "China · Country profile",
   "description": "How did China become the workshop of the world, and how much of each sale stays there? China’s eastern plains face the Pacific, while mountains and deserts separate much of the interior from the coast.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-30.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 37,
-  "wordCount": 7332,
+  "estimatedMinutes": 46,
+  "wordCount": 9060,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-china-003-2",
         "source-atlas-china-003-reference",
         "source-atlas-china-003-sp-pop-65up-to-zs",
-        "source-atlas-china-003-sp-urb-totl-in-zs"
+        "source-atlas-china-003-sp-urb-totl-in-zs",
+        "source-atlas-china-003-standard-1",
+        "source-atlas-china-003-standard-2",
+        "source-atlas-china-003-standard-3",
+        "source-atlas-china-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-china",
@@ -125,7 +129,13 @@
         "source-atlas-china-004-1",
         "source-atlas-china-004-2",
         "source-atlas-china-004-reference",
-        "source-atlas-china-004-nv-ind-manf-zs"
+        "source-atlas-china-004-nv-ind-manf-zs",
+        "source-atlas-china-004-standard-1",
+        "source-atlas-china-004-standard-2",
+        "source-atlas-china-004-standard-3",
+        "source-atlas-china-004-standard-4",
+        "source-atlas-china-004-standard-5",
+        "source-atlas-china-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-china",
@@ -143,7 +153,9 @@
         "source-atlas-china-005-2",
         "source-atlas-china-005-market",
         "source-atlas-china-005-reference",
-        "source-atlas-china-005-ag-lnd-arbl-zs"
+        "source-atlas-china-005-ag-lnd-arbl-zs",
+        "source-atlas-china-005-standard-1",
+        "source-atlas-china-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-china",
@@ -166,7 +178,8 @@
         "source-atlas-china-006-ny-gdp-mktp-kd-zg",
         "source-atlas-china-006-fp-cpi-totl-zg",
         "source-atlas-china-006-exposure",
-        "source-atlas-china-006-risk-13"
+        "source-atlas-china-006-risk-13",
+        "source-atlas-china-006-standard-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-china",
@@ -180,7 +193,12 @@
     "course-china"
   ],
   "assets": [
-    "shared-assets/atlas-30.png"
+    "shared-assets/atlas-30.png",
+    "courses/atlas-china/assets/corridors.png",
+    "courses/atlas-china/assets/output.png",
+    "courses/atlas-china/assets/partners.png",
+    "courses/atlas-china/assets/population.png",
+    "courses/atlas-china/assets/prices.png"
   ],
   "sources": "courses/atlas-china/sources.json",
   "quizzes": "courses/atlas-china/quizzes.json",

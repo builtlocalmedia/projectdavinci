@@ -3,7 +3,7 @@
   "title": "Egypt · Country profile",
   "description": "How did two waterways come to play such different roles in Egypt’s fortunes? Most of Egypt is desert.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-29.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7158,
+  "estimatedMinutes": 42,
+  "wordCount": 8338,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-egypt-003-2",
         "source-atlas-egypt-003-reference",
         "source-atlas-egypt-003-sp-pop-65up-to-zs",
-        "source-atlas-egypt-003-sp-urb-totl-in-zs"
+        "source-atlas-egypt-003-sp-urb-totl-in-zs",
+        "source-atlas-egypt-003-standard-1",
+        "source-atlas-egypt-003-standard-2",
+        "source-atlas-egypt-003-standard-3",
+        "source-atlas-egypt-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-egypt",
@@ -125,7 +129,13 @@
         "source-atlas-egypt-004-1",
         "source-atlas-egypt-004-2",
         "source-atlas-egypt-004-reference",
-        "source-atlas-egypt-004-nv-ind-manf-zs"
+        "source-atlas-egypt-004-nv-ind-manf-zs",
+        "source-atlas-egypt-004-standard-1",
+        "source-atlas-egypt-004-standard-2",
+        "source-atlas-egypt-004-standard-3",
+        "source-atlas-egypt-004-standard-4",
+        "source-atlas-egypt-004-standard-5",
+        "source-atlas-egypt-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-egypt",
@@ -143,7 +153,9 @@
         "source-atlas-egypt-005-2",
         "source-atlas-egypt-005-market",
         "source-atlas-egypt-005-reference",
-        "source-atlas-egypt-005-ag-lnd-arbl-zs"
+        "source-atlas-egypt-005-ag-lnd-arbl-zs",
+        "source-atlas-egypt-005-standard-1",
+        "source-atlas-egypt-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-egypt",
@@ -180,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-29.png"
+    "shared-assets/atlas-29.png",
+    "courses/atlas-egypt/assets/corridors.png",
+    "courses/atlas-egypt/assets/output.png",
+    "courses/atlas-egypt/assets/partners.png",
+    "courses/atlas-egypt/assets/population.png",
+    "courses/atlas-egypt/assets/prices.png"
   ],
   "sources": "courses/atlas-egypt/sources.json",
   "quizzes": "courses/atlas-egypt/quizzes.json",

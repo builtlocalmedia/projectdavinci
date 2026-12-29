@@ -3,7 +3,7 @@
   "title": "Kenya · Country profile",
   "description": "How did a port on Kenya’s coast become a gateway for inland Africa? Kenya rises from the Indian Ocean coast to a highland interior crossed by the Great Rift Valley.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-46.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7200,
+  "estimatedMinutes": 42,
+  "wordCount": 8355,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -109,7 +109,11 @@
         "source-atlas-kenya-003-2",
         "source-atlas-kenya-003-reference",
         "source-atlas-kenya-003-sp-pop-65up-to-zs",
-        "source-atlas-kenya-003-sp-urb-totl-in-zs"
+        "source-atlas-kenya-003-sp-urb-totl-in-zs",
+        "source-atlas-kenya-003-standard-1",
+        "source-atlas-kenya-003-standard-2",
+        "source-atlas-kenya-003-standard-3",
+        "source-atlas-kenya-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kenya",
@@ -126,7 +130,13 @@
         "source-atlas-kenya-004-1",
         "source-atlas-kenya-004-2",
         "source-atlas-kenya-004-reference",
-        "source-atlas-kenya-004-nv-ind-manf-zs"
+        "source-atlas-kenya-004-nv-ind-manf-zs",
+        "source-atlas-kenya-004-standard-1",
+        "source-atlas-kenya-004-standard-2",
+        "source-atlas-kenya-004-standard-3",
+        "source-atlas-kenya-004-standard-4",
+        "source-atlas-kenya-004-standard-5",
+        "source-atlas-kenya-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kenya",
@@ -144,7 +154,9 @@
         "source-atlas-kenya-005-2",
         "source-atlas-kenya-005-market",
         "source-atlas-kenya-005-reference",
-        "source-atlas-kenya-005-ag-lnd-arbl-zs"
+        "source-atlas-kenya-005-ag-lnd-arbl-zs",
+        "source-atlas-kenya-005-standard-1",
+        "source-atlas-kenya-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kenya",
@@ -181,7 +193,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-46.png"
+    "shared-assets/atlas-46.png",
+    "courses/atlas-kenya/assets/corridors.png",
+    "courses/atlas-kenya/assets/output.png",
+    "courses/atlas-kenya/assets/partners.png",
+    "courses/atlas-kenya/assets/population.png",
+    "courses/atlas-kenya/assets/prices.png"
   ],
   "sources": "courses/atlas-kenya/sources.json",
   "quizzes": "courses/atlas-kenya/quizzes.json",

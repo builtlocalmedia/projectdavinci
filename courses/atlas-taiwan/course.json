@@ -3,7 +3,7 @@
   "title": "Taiwan · Country profile",
   "description": "How did an island off the coast of China become central to the world’s electronics? Taiwan lies off the southeastern coast of mainland China.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-31.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 34,
-  "wordCount": 6620,
+  "estimatedMinutes": 42,
+  "wordCount": 8325,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -105,7 +105,11 @@
       "sourceIds": [
         "source-atlas-taiwan-003-1",
         "source-atlas-taiwan-003-2",
-        "source-atlas-taiwan-003-reference"
+        "source-atlas-taiwan-003-reference",
+        "source-atlas-taiwan-003-standard-1",
+        "source-atlas-taiwan-003-standard-2",
+        "source-atlas-taiwan-003-standard-3",
+        "source-atlas-taiwan-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",
@@ -121,7 +125,14 @@
       "sourceIds": [
         "source-atlas-taiwan-004-1",
         "source-atlas-taiwan-004-2",
-        "source-atlas-taiwan-004-reference"
+        "source-atlas-taiwan-004-reference",
+        "source-atlas-taiwan-004-standard-1",
+        "source-atlas-taiwan-004-standard-2",
+        "source-atlas-taiwan-004-standard-3",
+        "source-atlas-taiwan-004-standard-4",
+        "source-atlas-taiwan-004-standard-5",
+        "source-atlas-taiwan-004-standard-6",
+        "source-atlas-taiwan-004-standard-7"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",
@@ -138,7 +149,10 @@
         "source-atlas-taiwan-005-1",
         "source-atlas-taiwan-005-2",
         "source-atlas-taiwan-005-market",
-        "source-atlas-taiwan-005-reference"
+        "source-atlas-taiwan-005-reference",
+        "source-atlas-taiwan-005-standard-1",
+        "source-atlas-taiwan-005-standard-2",
+        "source-atlas-taiwan-005-standard-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",
@@ -171,7 +185,12 @@
     "course-taiwan"
   ],
   "assets": [
-    "shared-assets/atlas-31.png"
+    "shared-assets/atlas-31.png",
+    "courses/atlas-taiwan/assets/corridors.png",
+    "courses/atlas-taiwan/assets/output.png",
+    "courses/atlas-taiwan/assets/partners.png",
+    "courses/atlas-taiwan/assets/population.png",
+    "courses/atlas-taiwan/assets/prices.png"
   ],
   "sources": "courses/atlas-taiwan/sources.json",
   "quizzes": "courses/atlas-taiwan/quizzes.json",

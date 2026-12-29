@@ -3,7 +3,7 @@
   "title": "Qatar · Country profile",
   "description": "How did a small peninsula become a major supplier of energy to distant countries? Qatar is a small peninsula extending from Arabia into the Persian Gulf.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-27.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7121,
+  "estimatedMinutes": 42,
+  "wordCount": 8299,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -109,7 +109,11 @@
         "source-atlas-qatar-003-2",
         "source-atlas-qatar-003-reference",
         "source-atlas-qatar-003-sp-pop-65up-to-zs",
-        "source-atlas-qatar-003-sp-urb-totl-in-zs"
+        "source-atlas-qatar-003-sp-urb-totl-in-zs",
+        "source-atlas-qatar-003-standard-1",
+        "source-atlas-qatar-003-standard-2",
+        "source-atlas-qatar-003-standard-3",
+        "source-atlas-qatar-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",
@@ -126,7 +130,13 @@
         "source-atlas-qatar-004-1",
         "source-atlas-qatar-004-2",
         "source-atlas-qatar-004-reference",
-        "source-atlas-qatar-004-nv-ind-manf-zs"
+        "source-atlas-qatar-004-nv-ind-manf-zs",
+        "source-atlas-qatar-004-standard-1",
+        "source-atlas-qatar-004-standard-2",
+        "source-atlas-qatar-004-standard-3",
+        "source-atlas-qatar-004-standard-4",
+        "source-atlas-qatar-004-standard-5",
+        "source-atlas-qatar-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",
@@ -144,7 +154,9 @@
         "source-atlas-qatar-005-2",
         "source-atlas-qatar-005-market",
         "source-atlas-qatar-005-reference",
-        "source-atlas-qatar-005-ag-lnd-arbl-zs"
+        "source-atlas-qatar-005-ag-lnd-arbl-zs",
+        "source-atlas-qatar-005-standard-1",
+        "source-atlas-qatar-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",
@@ -180,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-27.png"
+    "shared-assets/atlas-27.png",
+    "courses/atlas-qatar/assets/corridors.png",
+    "courses/atlas-qatar/assets/output.png",
+    "courses/atlas-qatar/assets/partners.png",
+    "courses/atlas-qatar/assets/population.png",
+    "courses/atlas-qatar/assets/prices.png"
   ],
   "sources": "courses/atlas-qatar/sources.json",
   "quizzes": "courses/atlas-qatar/quizzes.json",

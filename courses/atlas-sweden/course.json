@@ -3,7 +3,7 @@
   "title": "Sweden · Country profile",
   "description": "How did Sweden connect the power of northern rivers to cities in the south? Sweden stretches from farmland close to Denmark to forests and rivers above the Arctic Circle.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-55.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7134,
+  "estimatedMinutes": 42,
+  "wordCount": 8336,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-sweden-003-2",
         "source-atlas-sweden-003-reference",
         "source-atlas-sweden-003-sp-pop-65up-to-zs",
-        "source-atlas-sweden-003-sp-urb-totl-in-zs"
+        "source-atlas-sweden-003-sp-urb-totl-in-zs",
+        "source-atlas-sweden-003-standard-1",
+        "source-atlas-sweden-003-standard-2",
+        "source-atlas-sweden-003-standard-3",
+        "source-atlas-sweden-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-sweden",
@@ -125,7 +129,13 @@
         "source-atlas-sweden-004-1",
         "source-atlas-sweden-004-2",
         "source-atlas-sweden-004-reference",
-        "source-atlas-sweden-004-nv-ind-manf-zs"
+        "source-atlas-sweden-004-nv-ind-manf-zs",
+        "source-atlas-sweden-004-standard-1",
+        "source-atlas-sweden-004-standard-2",
+        "source-atlas-sweden-004-standard-3",
+        "source-atlas-sweden-004-standard-4",
+        "source-atlas-sweden-004-standard-5",
+        "source-atlas-sweden-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-sweden",
@@ -144,7 +154,9 @@
         "source-atlas-sweden-005-3",
         "source-atlas-sweden-005-market",
         "source-atlas-sweden-005-reference",
-        "source-atlas-sweden-005-ag-lnd-arbl-zs"
+        "source-atlas-sweden-005-ag-lnd-arbl-zs",
+        "source-atlas-sweden-005-standard-1",
+        "source-atlas-sweden-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-sweden",
@@ -180,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-55.png"
+    "shared-assets/atlas-55.png",
+    "courses/atlas-sweden/assets/corridors.png",
+    "courses/atlas-sweden/assets/output.png",
+    "courses/atlas-sweden/assets/partners.png",
+    "courses/atlas-sweden/assets/population.png",
+    "courses/atlas-sweden/assets/prices.png"
   ],
   "sources": "courses/atlas-sweden/sources.json",
   "quizzes": "courses/atlas-sweden/quizzes.json",

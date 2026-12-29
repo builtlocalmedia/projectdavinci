@@ -3,7 +3,7 @@
   "title": "Kazakhstan · Country profile",
   "description": "How does a country at the heart of Eurasia sell oil across an ocean it cannot reach? Kazakhstan stretches across the Eurasian steppe between Russia and China.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-22.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 35,
-  "wordCount": 6979,
+  "estimatedMinutes": 41,
+  "wordCount": 8182,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-kazakhstan-003-2",
         "source-atlas-kazakhstan-003-reference",
         "source-atlas-kazakhstan-003-sp-pop-65up-to-zs",
-        "source-atlas-kazakhstan-003-sp-urb-totl-in-zs"
+        "source-atlas-kazakhstan-003-sp-urb-totl-in-zs",
+        "source-atlas-kazakhstan-003-standard-1",
+        "source-atlas-kazakhstan-003-standard-2",
+        "source-atlas-kazakhstan-003-standard-3",
+        "source-atlas-kazakhstan-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",
@@ -125,7 +129,13 @@
         "source-atlas-kazakhstan-004-1",
         "source-atlas-kazakhstan-004-2",
         "source-atlas-kazakhstan-004-reference",
-        "source-atlas-kazakhstan-004-nv-ind-manf-zs"
+        "source-atlas-kazakhstan-004-nv-ind-manf-zs",
+        "source-atlas-kazakhstan-004-standard-1",
+        "source-atlas-kazakhstan-004-standard-2",
+        "source-atlas-kazakhstan-004-standard-3",
+        "source-atlas-kazakhstan-004-standard-4",
+        "source-atlas-kazakhstan-004-standard-5",
+        "source-atlas-kazakhstan-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",
@@ -143,7 +153,10 @@
         "source-atlas-kazakhstan-005-2",
         "source-atlas-kazakhstan-005-market",
         "source-atlas-kazakhstan-005-reference",
-        "source-atlas-kazakhstan-005-ag-lnd-arbl-zs"
+        "source-atlas-kazakhstan-005-ag-lnd-arbl-zs",
+        "source-atlas-kazakhstan-005-standard-1",
+        "source-atlas-kazakhstan-005-standard-2",
+        "source-atlas-kazakhstan-005-standard-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",
@@ -179,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-22.png"
+    "shared-assets/atlas-22.png",
+    "courses/atlas-kazakhstan/assets/corridors.png",
+    "courses/atlas-kazakhstan/assets/output.png",
+    "courses/atlas-kazakhstan/assets/partners.png",
+    "courses/atlas-kazakhstan/assets/population.png",
+    "courses/atlas-kazakhstan/assets/prices.png"
   ],
   "sources": "courses/atlas-kazakhstan/sources.json",
   "quizzes": "courses/atlas-kazakhstan/quizzes.json",

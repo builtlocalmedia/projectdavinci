@@ -3,7 +3,7 @@
   "title": "Jamaica · Country profile",
   "description": "How did one Caribbean island build livelihoods around beaches and an aluminum ore? Jamaica rises steeply from the Caribbean south of Cuba.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-6.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7007,
+  "estimatedMinutes": 41,
+  "wordCount": 8141,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-jamaica-003-2",
         "source-atlas-jamaica-003-reference",
         "source-atlas-jamaica-003-sp-pop-65up-to-zs",
-        "source-atlas-jamaica-003-sp-urb-totl-in-zs"
+        "source-atlas-jamaica-003-sp-urb-totl-in-zs",
+        "source-atlas-jamaica-003-standard-1",
+        "source-atlas-jamaica-003-standard-2",
+        "source-atlas-jamaica-003-standard-3",
+        "source-atlas-jamaica-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",
@@ -125,7 +129,14 @@
         "source-atlas-jamaica-004-1",
         "source-atlas-jamaica-004-2",
         "source-atlas-jamaica-004-reference",
-        "source-atlas-jamaica-004-nv-ind-manf-zs"
+        "source-atlas-jamaica-004-nv-ind-manf-zs",
+        "source-atlas-jamaica-004-standard-1",
+        "source-atlas-jamaica-004-standard-2",
+        "source-atlas-jamaica-004-standard-3",
+        "source-atlas-jamaica-004-standard-4",
+        "source-atlas-jamaica-004-standard-5",
+        "source-atlas-jamaica-004-standard-6",
+        "source-atlas-jamaica-004-standard-7"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",
@@ -143,7 +154,10 @@
         "source-atlas-jamaica-005-2",
         "source-atlas-jamaica-005-market",
         "source-atlas-jamaica-005-reference",
-        "source-atlas-jamaica-005-ag-lnd-arbl-zs"
+        "source-atlas-jamaica-005-ag-lnd-arbl-zs",
+        "source-atlas-jamaica-005-standard-1",
+        "source-atlas-jamaica-005-standard-2",
+        "source-atlas-jamaica-005-standard-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",
@@ -181,7 +195,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-6.png"
+    "shared-assets/atlas-6.png",
+    "courses/atlas-jamaica/assets/corridors.png",
+    "courses/atlas-jamaica/assets/output.png",
+    "courses/atlas-jamaica/assets/partners.png",
+    "courses/atlas-jamaica/assets/population.png",
+    "courses/atlas-jamaica/assets/prices.png"
   ],
   "sources": "courses/atlas-jamaica/sources.json",
   "quizzes": "courses/atlas-jamaica/quizzes.json",

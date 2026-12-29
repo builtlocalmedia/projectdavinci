@@ -3,7 +3,7 @@
   "title": "Nigeria · Country profile",
   "description": "How can an oil-producing country still depend on imported fuel? Nigeria stretches from the Gulf of Guinea through the valleys of the Niger and Benue into the drier north.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-43.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7154,
+  "estimatedMinutes": 42,
+  "wordCount": 8332,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-nigeria-003-2",
         "source-atlas-nigeria-003-reference",
         "source-atlas-nigeria-003-sp-pop-65up-to-zs",
-        "source-atlas-nigeria-003-sp-urb-totl-in-zs"
+        "source-atlas-nigeria-003-sp-urb-totl-in-zs",
+        "source-atlas-nigeria-003-standard-1",
+        "source-atlas-nigeria-003-standard-2",
+        "source-atlas-nigeria-003-standard-3",
+        "source-atlas-nigeria-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-nigeria",
@@ -124,7 +128,13 @@
         "source-atlas-nigeria-004-1",
         "source-atlas-nigeria-004-2",
         "source-atlas-nigeria-004-reference",
-        "source-atlas-nigeria-004-nv-ind-manf-zs"
+        "source-atlas-nigeria-004-nv-ind-manf-zs",
+        "source-atlas-nigeria-004-standard-1",
+        "source-atlas-nigeria-004-standard-2",
+        "source-atlas-nigeria-004-standard-3",
+        "source-atlas-nigeria-004-standard-4",
+        "source-atlas-nigeria-004-standard-5",
+        "source-atlas-nigeria-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-nigeria",
@@ -142,7 +152,9 @@
         "source-atlas-nigeria-005-2",
         "source-atlas-nigeria-005-market",
         "source-atlas-nigeria-005-reference",
-        "source-atlas-nigeria-005-ag-lnd-arbl-zs"
+        "source-atlas-nigeria-005-ag-lnd-arbl-zs",
+        "source-atlas-nigeria-005-standard-1",
+        "source-atlas-nigeria-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-nigeria",
@@ -179,7 +191,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-43.png"
+    "shared-assets/atlas-43.png",
+    "courses/atlas-nigeria/assets/corridors.png",
+    "courses/atlas-nigeria/assets/output.png",
+    "courses/atlas-nigeria/assets/partners.png",
+    "courses/atlas-nigeria/assets/population.png",
+    "courses/atlas-nigeria/assets/prices.png"
   ],
   "sources": "courses/atlas-nigeria/sources.json",
   "quizzes": "courses/atlas-nigeria/quizzes.json",

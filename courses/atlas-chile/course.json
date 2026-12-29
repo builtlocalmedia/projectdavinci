@@ -3,7 +3,7 @@
   "title": "Chile · Country profile",
   "description": "How did one of Earth’s driest deserts become central to the electrical age? Chile follows the Pacific coast of South America in a long strip between the ocean and the Andes.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-10.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7008,
+  "estimatedMinutes": 41,
+  "wordCount": 8137,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-chile-003-2",
         "source-atlas-chile-003-reference",
         "source-atlas-chile-003-sp-pop-65up-to-zs",
-        "source-atlas-chile-003-sp-urb-totl-in-zs"
+        "source-atlas-chile-003-sp-urb-totl-in-zs",
+        "source-atlas-chile-003-standard-1",
+        "source-atlas-chile-003-standard-2",
+        "source-atlas-chile-003-standard-3",
+        "source-atlas-chile-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-chile",
@@ -124,7 +128,13 @@
         "source-atlas-chile-004-1",
         "source-atlas-chile-004-2",
         "source-atlas-chile-004-reference",
-        "source-atlas-chile-004-nv-ind-manf-zs"
+        "source-atlas-chile-004-nv-ind-manf-zs",
+        "source-atlas-chile-004-standard-1",
+        "source-atlas-chile-004-standard-2",
+        "source-atlas-chile-004-standard-3",
+        "source-atlas-chile-004-standard-4",
+        "source-atlas-chile-004-standard-5",
+        "source-atlas-chile-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-chile",
@@ -143,7 +153,11 @@
         "source-atlas-chile-005-3",
         "source-atlas-chile-005-market",
         "source-atlas-chile-005-reference",
-        "source-atlas-chile-005-ag-lnd-arbl-zs"
+        "source-atlas-chile-005-ag-lnd-arbl-zs",
+        "source-atlas-chile-005-standard-1",
+        "source-atlas-chile-005-standard-2",
+        "source-atlas-chile-005-standard-3",
+        "source-atlas-chile-005-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-chile",
@@ -180,7 +194,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-10.png"
+    "shared-assets/atlas-10.png",
+    "courses/atlas-chile/assets/corridors.png",
+    "courses/atlas-chile/assets/output.png",
+    "courses/atlas-chile/assets/partners.png",
+    "courses/atlas-chile/assets/population.png",
+    "courses/atlas-chile/assets/prices.png"
   ],
   "sources": "courses/atlas-chile/sources.json",
   "quizzes": "courses/atlas-chile/quizzes.json",

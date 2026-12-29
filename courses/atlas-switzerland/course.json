@@ -3,7 +3,7 @@
   "title": "Switzerland · Country profile",
   "description": "How did landlocked Switzerland gain a route to the North Sea? Switzerland occupies part of the Alps and the plateau between the mountains and the Jura.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-18.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7005,
+  "estimatedMinutes": 42,
+  "wordCount": 8236,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-switzerland-003-2",
         "source-atlas-switzerland-003-reference",
         "source-atlas-switzerland-003-sp-pop-65up-to-zs",
-        "source-atlas-switzerland-003-sp-urb-totl-in-zs"
+        "source-atlas-switzerland-003-sp-urb-totl-in-zs",
+        "source-atlas-switzerland-003-standard-1",
+        "source-atlas-switzerland-003-standard-2",
+        "source-atlas-switzerland-003-standard-3",
+        "source-atlas-switzerland-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-switzerland",
@@ -125,7 +129,13 @@
         "source-atlas-switzerland-004-1",
         "source-atlas-switzerland-004-2",
         "source-atlas-switzerland-004-reference",
-        "source-atlas-switzerland-004-nv-ind-manf-zs"
+        "source-atlas-switzerland-004-nv-ind-manf-zs",
+        "source-atlas-switzerland-004-standard-1",
+        "source-atlas-switzerland-004-standard-2",
+        "source-atlas-switzerland-004-standard-3",
+        "source-atlas-switzerland-004-standard-4",
+        "source-atlas-switzerland-004-standard-5",
+        "source-atlas-switzerland-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-switzerland",
@@ -143,7 +153,9 @@
         "source-atlas-switzerland-005-2",
         "source-atlas-switzerland-005-market",
         "source-atlas-switzerland-005-reference",
-        "source-atlas-switzerland-005-ag-lnd-arbl-zs"
+        "source-atlas-switzerland-005-ag-lnd-arbl-zs",
+        "source-atlas-switzerland-005-standard-1",
+        "source-atlas-switzerland-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-switzerland",
@@ -180,7 +192,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-18.png"
+    "shared-assets/atlas-18.png",
+    "courses/atlas-switzerland/assets/corridors.png",
+    "courses/atlas-switzerland/assets/output.png",
+    "courses/atlas-switzerland/assets/partners.png",
+    "courses/atlas-switzerland/assets/population.png",
+    "courses/atlas-switzerland/assets/prices.png"
   ],
   "sources": "courses/atlas-switzerland/sources.json",
   "quizzes": "courses/atlas-switzerland/quizzes.json",

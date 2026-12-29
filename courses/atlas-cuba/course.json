@@ -3,7 +3,7 @@
   "title": "Cuba · Country profile",
   "description": "How has an island at the heart of Caribbean trade adapted to repeated economic upheavals? Cuba is a long Caribbean island between Florida, Mexico and the approaches to the Atlantic.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-3.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7107,
+  "estimatedMinutes": 42,
+  "wordCount": 8311,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -108,7 +108,11 @@
         "source-atlas-cuba-003-2",
         "source-atlas-cuba-003-reference",
         "source-atlas-cuba-003-sp-pop-65up-to-zs",
-        "source-atlas-cuba-003-sp-urb-totl-in-zs"
+        "source-atlas-cuba-003-sp-urb-totl-in-zs",
+        "source-atlas-cuba-003-standard-1",
+        "source-atlas-cuba-003-standard-2",
+        "source-atlas-cuba-003-standard-3",
+        "source-atlas-cuba-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-cuba",
@@ -125,7 +129,15 @@
         "source-atlas-cuba-004-1",
         "source-atlas-cuba-004-2",
         "source-atlas-cuba-004-reference",
-        "source-atlas-cuba-004-nv-ind-manf-zs"
+        "source-atlas-cuba-004-nv-ind-manf-zs",
+        "source-atlas-cuba-004-standard-1",
+        "source-atlas-cuba-004-standard-2",
+        "source-atlas-cuba-004-standard-3",
+        "source-atlas-cuba-004-standard-4",
+        "source-atlas-cuba-004-standard-5",
+        "source-atlas-cuba-004-standard-6",
+        "source-atlas-cuba-004-standard-7",
+        "source-atlas-cuba-004-standard-8"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-cuba",
@@ -143,7 +155,11 @@
         "source-atlas-cuba-005-2",
         "source-atlas-cuba-005-market",
         "source-atlas-cuba-005-reference",
-        "source-atlas-cuba-005-ag-lnd-arbl-zs"
+        "source-atlas-cuba-005-ag-lnd-arbl-zs",
+        "source-atlas-cuba-005-standard-1",
+        "source-atlas-cuba-005-standard-2",
+        "source-atlas-cuba-005-standard-3",
+        "source-atlas-cuba-005-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-cuba",
@@ -178,7 +194,12 @@
     "course-cuba"
   ],
   "assets": [
-    "shared-assets/atlas-3.png"
+    "shared-assets/atlas-3.png",
+    "courses/atlas-cuba/assets/corridors.png",
+    "courses/atlas-cuba/assets/output.png",
+    "courses/atlas-cuba/assets/partners.png",
+    "courses/atlas-cuba/assets/population.png",
+    "courses/atlas-cuba/assets/prices.png"
   ],
   "sources": "courses/atlas-cuba/sources.json",
   "quizzes": "courses/atlas-cuba/quizzes.json",

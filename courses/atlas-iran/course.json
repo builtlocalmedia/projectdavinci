@@ -3,7 +3,7 @@
   "title": "Iran · Country profile",
   "description": "How can a country with enormous natural gas fields struggle to keep homes and factories supplied? Iran occupies a high plateau between the Caspian Sea and the Persian Gulf.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-23.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7012,
+  "estimatedMinutes": 41,
+  "wordCount": 8180,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -107,7 +107,11 @@
         "source-atlas-iran-003-2",
         "source-atlas-iran-003-reference",
         "source-atlas-iran-003-sp-pop-65up-to-zs",
-        "source-atlas-iran-003-sp-urb-totl-in-zs"
+        "source-atlas-iran-003-sp-urb-totl-in-zs",
+        "source-atlas-iran-003-standard-1",
+        "source-atlas-iran-003-standard-2",
+        "source-atlas-iran-003-standard-3",
+        "source-atlas-iran-003-standard-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-iran",
@@ -124,7 +128,13 @@
         "source-atlas-iran-004-1",
         "source-atlas-iran-004-2",
         "source-atlas-iran-004-reference",
-        "source-atlas-iran-004-nv-ind-manf-zs"
+        "source-atlas-iran-004-nv-ind-manf-zs",
+        "source-atlas-iran-004-standard-1",
+        "source-atlas-iran-004-standard-2",
+        "source-atlas-iran-004-standard-3",
+        "source-atlas-iran-004-standard-4",
+        "source-atlas-iran-004-standard-5",
+        "source-atlas-iran-004-standard-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-iran",
@@ -142,7 +152,9 @@
         "source-atlas-iran-005-2",
         "source-atlas-iran-005-market",
         "source-atlas-iran-005-reference",
-        "source-atlas-iran-005-ag-lnd-arbl-zs"
+        "source-atlas-iran-005-ag-lnd-arbl-zs",
+        "source-atlas-iran-005-standard-1",
+        "source-atlas-iran-005-standard-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-iran",
@@ -178,7 +190,12 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-23.png"
+    "shared-assets/atlas-23.png",
+    "courses/atlas-iran/assets/corridors.png",
+    "courses/atlas-iran/assets/output.png",
+    "courses/atlas-iran/assets/partners.png",
+    "courses/atlas-iran/assets/population.png",
+    "courses/atlas-iran/assets/prices.png"
   ],
   "sources": "courses/atlas-iran/sources.json",
   "quizzes": "courses/atlas-iran/quizzes.json",
