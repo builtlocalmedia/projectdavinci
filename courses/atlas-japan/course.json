@@ -3,7 +3,7 @@
   "title": "Japan · Country profile",
   "description": "How did a mountainous island nation become an industrial power with so little domestic fuel? Japan is a mountainous island chain off the eastern coast of Asia.",
   "kind": "course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-32.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 36,
-  "wordCount": 7163,
+  "estimatedMinutes": 38,
+  "wordCount": 7525,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -75,7 +75,10 @@
       "markdown": "courses/atlas-japan/lessons/001.md",
       "sourceIds": [
         "source-atlas-japan-001-1",
-        "source-atlas-japan-001-2"
+        "source-atlas-japan-001-2",
+        "source-atlas-japan-001-review-1",
+        "source-atlas-japan-001-review-2",
+        "source-atlas-japan-001-review-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-japan",
@@ -90,7 +93,14 @@
       "markdown": "courses/atlas-japan/lessons/002.md",
       "sourceIds": [
         "source-atlas-japan-002-1",
-        "source-atlas-japan-002-2"
+        "source-atlas-japan-002-2",
+        "source-atlas-japan-002-review-1",
+        "source-atlas-japan-002-review-2",
+        "source-atlas-japan-002-review-3",
+        "source-atlas-japan-002-review-4",
+        "source-atlas-japan-002-review-5",
+        "source-atlas-japan-002-review-6",
+        "source-atlas-japan-002-review-7"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-japan",
@@ -108,7 +118,12 @@
         "source-atlas-japan-003-2",
         "source-atlas-japan-003-reference",
         "source-atlas-japan-003-sp-pop-65up-to-zs",
-        "source-atlas-japan-003-sp-urb-totl-in-zs"
+        "source-atlas-japan-003-sp-urb-totl-in-zs",
+        "source-atlas-japan-003-review-1",
+        "source-atlas-japan-003-review-2",
+        "source-atlas-japan-003-review-3",
+        "source-atlas-japan-003-review-4",
+        "source-atlas-japan-003-review-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-japan",
@@ -125,7 +140,23 @@
         "source-atlas-japan-004-1",
         "source-atlas-japan-004-2",
         "source-atlas-japan-004-reference",
-        "source-atlas-japan-004-nv-ind-manf-zs"
+        "source-atlas-japan-004-nv-ind-manf-zs",
+        "source-atlas-japan-004-review-1",
+        "source-atlas-japan-004-review-2",
+        "source-atlas-japan-004-review-3",
+        "source-atlas-japan-004-review-4",
+        "source-atlas-japan-004-review-5",
+        "source-atlas-japan-004-review-6",
+        "source-atlas-japan-004-review-7",
+        "source-atlas-japan-004-review-8",
+        "source-atlas-japan-004-review-9",
+        "source-atlas-japan-004-review-10",
+        "source-atlas-japan-004-review-11",
+        "source-atlas-japan-004-review-12",
+        "source-atlas-japan-004-review-13",
+        "source-atlas-japan-004-review-14",
+        "source-atlas-japan-004-review-15",
+        "source-atlas-japan-004-review-16"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-japan",
@@ -143,7 +174,15 @@
         "source-atlas-japan-005-2",
         "source-atlas-japan-005-market",
         "source-atlas-japan-005-reference",
-        "source-atlas-japan-005-ag-lnd-arbl-zs"
+        "source-atlas-japan-005-ag-lnd-arbl-zs",
+        "source-atlas-japan-005-review-1",
+        "source-atlas-japan-005-review-2",
+        "source-atlas-japan-005-review-3",
+        "source-atlas-japan-005-review-4",
+        "source-atlas-japan-005-review-5",
+        "source-atlas-japan-005-review-6",
+        "source-atlas-japan-005-review-7",
+        "source-atlas-japan-005-review-8"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-japan",
@@ -167,7 +206,14 @@
         "source-atlas-japan-006-ny-gdp-mktp-kd-zg",
         "source-atlas-japan-006-fp-cpi-totl-zg",
         "source-atlas-japan-006-exposure",
-        "source-atlas-japan-006-risk-6"
+        "source-atlas-japan-006-risk-6",
+        "source-atlas-japan-006-review-1",
+        "source-atlas-japan-006-review-2",
+        "source-atlas-japan-006-review-3",
+        "source-atlas-japan-006-review-4",
+        "source-atlas-japan-006-review-5",
+        "source-atlas-japan-006-review-6",
+        "source-atlas-japan-006-review-7"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-japan",
@@ -181,7 +227,14 @@
     "course-geography-of-power"
   ],
   "assets": [
-    "shared-assets/atlas-32.png"
+    "shared-assets/atlas-32.png",
+    "courses/atlas-japan/assets/age.png",
+    "courses/atlas-japan/assets/corridors.png",
+    "courses/atlas-japan/assets/energy.png",
+    "courses/atlas-japan/assets/output.png",
+    "courses/atlas-japan/assets/partners.png",
+    "courses/atlas-japan/assets/population.png",
+    "courses/atlas-japan/assets/prices.png"
   ],
   "sources": "courses/atlas-japan/sources.json",
   "quizzes": "courses/atlas-japan/quizzes.json",
