@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/transformers/course.json",
-    "bytes": 3253,
-    "sha256": "f35d78e48a1ce37f344bd1fc40deaee893beeded22bdb5eb3d7e82d238e25526"
+    "bytes": 3752,
+    "sha256": "f7da7e5a1fa5cb0384e461a61a41a62a9b4a20bff6a252a71d604e301f43bd4b"
   },
   {
     "path": "courses/transformers/lessons/001.md",
-    "bytes": 6418,
-    "sha256": "406025b64bda1a162b8041dd9a84d923f942ea46a72de5801543eac0a915f370"
+    "bytes": 7415,
+    "sha256": "b24c6f0bb3110498f303803774f7fa88587f83c46d0f41139b77988d01e052cc"
   },
   {
     "path": "courses/transformers/lessons/002.md",
-    "bytes": 7717,
-    "sha256": "38ce61efdcf4f29067c837437bb8c7a974bd18550ad38e899169884215e5ea7d"
+    "bytes": 6454,
+    "sha256": "e4c895775419497fbeac483d62b2b976dd755bdbe589a3782b9fcffdeef84ce7"
   },
   {
     "path": "courses/transformers/lessons/003.md",
-    "bytes": 6544,
-    "sha256": "8f6d118ac256f0b79cb0a47f6ed1703218281e974f1b0fdd9450a377248a4ad3"
+    "bytes": 6744,
+    "sha256": "bc9e9f0f0f8a519b34d7b725c1e47a0d0c774b11171b46cec9b5e74e9eec1ce1"
   },
   {
     "path": "courses/transformers/lessons/004.md",
-    "bytes": 6664,
-    "sha256": "e44a1fc1e2b957538fea130186c961dd446df2d90a52e7afa70927f47dc52c77"
+    "bytes": 6840,
+    "sha256": "437640578ef5947da6125d2b36239b514867f1392d46b009434cfc40b6a5a80b"
   },
   {
     "path": "courses/transformers/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/transformers/sources.json",
-    "bytes": 2010,
-    "sha256": "74d1a06a3bafd3ff3bcf89008a8f13233cbba9a1d7d0f0e8cfb0d4b737010cc9"
+    "bytes": 2494,
+    "sha256": "e59464fcac1692f5c2ab86c3dfa2647952e712aeaf3fa08478780f5d251672b8"
+  },
+  {
+    "path": "shared-assets/p2-found-attention-mechanisms-a.png",
+    "bytes": 76982,
+    "sha256": "246e9a8b18591ab32c1d8e31f8524811dcffdcedff337a421368d1ffb1bdeb27"
+  },
+  {
+    "path": "shared-assets/p2-found-attention-mechanisms-b.png",
+    "bytes": 54395,
+    "sha256": "3d56af52fecba91c97c5fa40456d929c3ff71d0b71310ffcf704e46e09a648da"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-a.png",
+    "bytes": 72553,
+    "sha256": "7c9577af14ad1e6ffb5f1e13f2c5892e9f9329a47306ae79a7ed501389e47047"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-b.png",
+    "bytes": 81168,
+    "sha256": "e65d6eb2bf83d81207394e70c527083ba44de1f97501b5f959bb387c303c6847"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-a.png",
+    "bytes": 74162,
+    "sha256": "99719d1a2e9f96634e171ed8c72d98b19820d2a6770f79f378294690b07a59b3"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-b.png",
+    "bytes": 71839,
+    "sha256": "07478a87b63d6c851b7538e16b6f685e2d8a3a4d7d838a367972e0b2a5f6246b"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-a.png",
+    "bytes": 92110,
+    "sha256": "7bbd6ee1944b091382c1ddf56d6d566294ed6ce718c37668aaf11999a1971ac7"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-b.png",
+    "bytes": 85315,
+    "sha256": "4e04fed9848f69c3f55884628dea3815246441cea687466ddf6dcba2a953fa06"
   }
 ]

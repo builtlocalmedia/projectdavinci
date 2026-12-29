@@ -1,62 +1,68 @@
 [
   {
-    "id": "source-machine-learning-001",
-    "label": "mitsloan.mit.edu",
-    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained",
+    "id": "source-machine-learning-001-p2-1",
+    "label": "Google — Machine Learning Crash Course: linear regression",
+    "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
     "lessonId": "lesson-machine-learning-001"
   },
   {
-    "id": "source-machine-learning-002",
-    "label": "www.cl.cam.ac.uk",
-    "url": "https://www.cl.cam.ac.uk/teaching/2021/DataSciII/lecture10.pdf#page=49",
+    "id": "source-machine-learning-001-p2-2",
+    "label": "Google — Datasets, generalization and overfitting",
+    "url": "https://developers.google.com/machine-learning/crash-course/overfitting",
+    "lessonId": "lesson-machine-learning-001"
+  },
+  {
+    "id": "source-machine-learning-001-p2-3",
+    "label": "Google — Machine Learning Crash Course: classification",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification",
+    "lessonId": "lesson-machine-learning-001"
+  },
+  {
+    "id": "source-machine-learning-002-p2-1",
+    "label": "Google — Machine Learning Crash Course: classification",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification",
     "lessonId": "lesson-machine-learning-002"
   },
   {
-    "id": "source-machine-learning-003",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/gradient-descent",
+    "id": "source-machine-learning-002-p2-2",
+    "label": "Google — What is clustering?",
+    "url": "https://developers.google.com/machine-learning/clustering/overview",
+    "lessonId": "lesson-machine-learning-002"
+  },
+  {
+    "id": "source-machine-learning-002-p2-3",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "lessonId": "lesson-machine-learning-002"
+  },
+  {
+    "id": "source-machine-learning-003-p2-1",
+    "label": "Google — Linear regression, loss and gradient descent",
+    "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
     "lessonId": "lesson-machine-learning-003"
   },
   {
-    "id": "source-machine-learning-004",
-    "label": "people.cs.umass.edu",
-    "url": "https://people.cs.umass.edu/~akshay/courses/cs690m/files/lec1.pdf#page=1",
+    "id": "source-machine-learning-003-p2-2",
+    "label": "PyTorch — Automatic differentiation with torch.autograd",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+    "lessonId": "lesson-machine-learning-003"
+  },
+  {
+    "id": "source-machine-learning-004-p2-1",
+    "label": "Google — Logistic regression",
+    "url": "https://developers.google.com/machine-learning/crash-course/logistic-regression",
     "lessonId": "lesson-machine-learning-004"
   },
   {
-    "id": "source-machine-learning-001-reading-1",
-    "label": "Wikipedia contributors · Machine learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392544201",
-    "lessonId": "lesson-machine-learning-001"
+    "id": "source-machine-learning-004-p2-2",
+    "label": "Google — Classification and thresholds",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification",
+    "lessonId": "lesson-machine-learning-004"
   },
   {
-    "id": "source-machine-learning-002-reading-1",
-    "label": "Wikipedia contributors · Supervised learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384517798",
-    "lessonId": "lesson-machine-learning-002"
-  },
-  {
-    "id": "source-machine-learning-002-reading-2",
-    "label": "Wikipedia contributors · Training, validation, and test data sets (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1383340372",
-    "lessonId": "lesson-machine-learning-002"
-  },
-  {
-    "id": "source-machine-learning-003-reading-1",
-    "label": "Wikipedia contributors · Gradient descent (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390170783",
-    "lessonId": "lesson-machine-learning-003"
-  },
-  {
-    "id": "source-machine-learning-003-reading-2",
-    "label": "Wikipedia contributors · Machine learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392544201",
-    "lessonId": "lesson-machine-learning-003"
-  },
-  {
-    "id": "source-machine-learning-004-reading-1",
-    "label": "Wikipedia contributors · Probability distribution (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389480834",
+    "id": "source-machine-learning-004-p2-3",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
     "lessonId": "lesson-machine-learning-004"
   }
 ]

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/process-nodes/course.json",
-    "bytes": 3293,
-    "sha256": "5dc17975e55c83063b10acaa8656a7763e00f90fe5e5a2493d674fb42752b607"
+    "bytes": 3731,
+    "sha256": "0298db16ab0d4072f0301ce76bd102a510b3266ebff44af3ff03939edace50b0"
   },
   {
     "path": "courses/process-nodes/lessons/001.md",
-    "bytes": 6759,
-    "sha256": "3ece197b120e1e21dcdcf971eed76ff075535b1c48b91e4cedc41fa5b26d1b1e"
+    "bytes": 7835,
+    "sha256": "f1e66e993817f2c229426e6ed2fe57fa0bb581db7ed29dc2061a74b6244aaaa2"
   },
   {
     "path": "courses/process-nodes/lessons/002.md",
-    "bytes": 6914,
-    "sha256": "07b534ca3881a2bf0ec949f8b90c779841c200b7c3a8ef42423bfb6c83fd1627"
+    "bytes": 7883,
+    "sha256": "2e214c2366196f1b84786f4b83fa05a402cfcdf6f8971f7d21cb30f864888e26"
   },
   {
     "path": "courses/process-nodes/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/process-nodes/lessons/004.md",
-    "bytes": 7013,
-    "sha256": "4309f4124a6fe06e764871313a42b36307ddd31bae1c65c33af4bbb07c857f25"
+    "bytes": 7679,
+    "sha256": "4744048e0ac87e2b59b693da2add0eede1432e016b113d533727a4fb84660706"
   },
   {
     "path": "courses/process-nodes/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/process-nodes/sources.json",
-    "bytes": 2680,
-    "sha256": "f98bc7dc3ea84f4b430bab4300217e93f3eef2cbe0cd44be84b9a5b8450fbfa8"
+    "bytes": 4385,
+    "sha256": "e6d22f473b7758910c4e5c0a12feb1183daf76521f048ade209af65ec5a90a1f"
   },
   {
     "path": "shared-assets/p1final-semi-yield-cost.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-semi-yield-poisson.png",
     "bytes": 129548,
     "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
+  },
+  {
+    "path": "shared-assets/p2-chip-chiplets-partition.png",
+    "bytes": 84632,
+    "sha256": "5f2808d9bebdd96119941da082b1a86b0e936d3f81500bfe57225542a54168b4"
+  },
+  {
+    "path": "shared-assets/p2-chip-chiplets-yield.png",
+    "bytes": 91132,
+    "sha256": "b00c200a4ec67912db09a3bb2e2ae72f918d61aa8c82e6b9057e902b2ae2e881"
+  },
+  {
+    "path": "shared-assets/p2-chip-moore-doubling.png",
+    "bytes": 118238,
+    "sha256": "14f44bc9ee08aaad7611848e45015dc62e2c92bce0b14929d05418fde673227c"
+  },
+  {
+    "path": "shared-assets/p2-chip-moore-power.png",
+    "bytes": 102499,
+    "sha256": "97e50c8e6098896f90b6721a1e207457d0006034e897c5e7e7e2a97273da1fdc"
+  },
+  {
+    "path": "shared-assets/p2-chip-nodes-gates.png",
+    "bytes": 78020,
+    "sha256": "b4720d30635c27f93322e1505a57cf90f4e5d2f8c9e4b1861b260239b8ab3eda"
+  },
+  {
+    "path": "shared-assets/p2-chip-nodes-layout.png",
+    "bytes": 101712,
+    "sha256": "96eea20da60420df88fdd48eaf1dfa80acaacd5e9a4cc518b982c15ebed8ba8b"
   }
 ]

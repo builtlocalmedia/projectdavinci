@@ -3,7 +3,7 @@
   "title": "Robotics and physical AI",
   "description": "Robots close a loop from perception through planning to action and new sensor readings.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4300,
+  "estimatedMinutes": 21,
+  "wordCount": 4095,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Robotics and physical AI",
       "markdown": "courses/robotics-and-physical-ai/lessons/001.md",
       "sourceIds": [
-        "source-robotics-and-physical-ai-001",
-        "source-robotics-and-physical-ai-001-reading-1"
+        "source-robotics-and-physical-ai-001-p2-1",
+        "source-robotics-and-physical-ai-001-p2-2",
+        "source-robotics-and-physical-ai-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-robotics-and-physical-ai",
@@ -46,8 +47,9 @@
       "title": "World models",
       "markdown": "courses/robotics-and-physical-ai/lessons/002.md",
       "sourceIds": [
-        "source-robotics-and-physical-ai-002",
-        "source-robotics-and-physical-ai-002-reading-1"
+        "source-robotics-and-physical-ai-002-p2-1",
+        "source-robotics-and-physical-ai-002-p2-2",
+        "source-robotics-and-physical-ai-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-models",
@@ -79,8 +81,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/robotics-and-physical-ai/lessons/004.md",
       "sourceIds": [
-        "source-robotics-and-physical-ai-004",
-        "source-robotics-and-physical-ai-004-reading-1"
+        "source-robotics-and-physical-ai-004-p2-1",
+        "source-robotics-and-physical-ai-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -97,7 +99,13 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-robot-loop.png",
-    "shared-assets/p1final-eng-robot-bottleneck.png"
+    "shared-assets/p1final-eng-robot-bottleneck.png",
+    "shared-assets/p2-found-robotics-and-physical-ai-a.png",
+    "shared-assets/p2-found-robotics-and-physical-ai-b.png",
+    "shared-assets/p2-found-world-models-a.png",
+    "shared-assets/p2-found-world-models-b.png",
+    "shared-assets/p2-ext-labor-productivity.png",
+    "shared-assets/p2-ext-labor-effects.png"
   ],
   "sources": "courses/robotics-and-physical-ai/sources.json",
   "quizzes": "courses/robotics-and-physical-ai/quizzes.json",

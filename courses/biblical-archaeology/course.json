@@ -3,7 +3,7 @@
   "title": "Biblical archaeology",
   "description": "Archaeology compares settlements, inscriptions and physical remains with textual traditions.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4112,
+  "wordCount": 4056,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,8 @@
       "title": "Epistemology",
       "markdown": "courses/biblical-archaeology/lessons/004.md",
       "sourceIds": [
-        "source-biblical-archaeology-004",
-        "source-biblical-archaeology-004-reading-1"
+        "source-biblical-archaeology-004-p2-1",
+        "source-biblical-archaeology-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -93,7 +93,10 @@
     "course-islam-origins",
     "course-judaism-history"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-epistemology-clock.png",
+    "shared-assets/p2-ext-epistemology-evidence.png"
+  ],
   "sources": "courses/biblical-archaeology/sources.json",
   "quizzes": "courses/biblical-archaeology/quizzes.json",
   "guideId": "discipline-ideas-religion"

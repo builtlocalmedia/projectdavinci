@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/defense-industrial-base/course.json",
-    "bytes": 3634,
-    "sha256": "e37bf50114f5ed4c0a172080a5e62ed857e92047d7b2e181925e0bb6f0aa8b86"
+    "bytes": 3724,
+    "sha256": "d46088899dd9da9f49ebfa510d09ebfa0d7b7d3480d4c1f85c4a69c43bef37ba"
   },
   {
     "path": "courses/defense-industrial-base/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/defense-industrial-base/lessons/004.md",
-    "bytes": 7013,
-    "sha256": "4309f4124a6fe06e764871313a42b36307ddd31bae1c65c33af4bbb07c857f25"
+    "bytes": 7679,
+    "sha256": "4744048e0ac87e2b59b693da2add0eede1432e016b113d533727a4fb84660706"
   },
   {
     "path": "courses/defense-industrial-base/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/defense-industrial-base/sources.json",
-    "bytes": 3425,
-    "sha256": "44eadd8276ede92d0e96e3f66951112967825c56d98f22a48eaf712b9890c739"
+    "bytes": 3611,
+    "sha256": "3c2211179ef11369cbf6bb9006225a4db6cfd24fdcc726fd66333dab7f244a2c"
   },
   {
     "path": "shared-assets/p1final-eng-chain-buffer.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/p1final-eng-chain-network.png",
     "bytes": 84757,
     "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p2-chip-chiplets-partition.png",
+    "bytes": 84632,
+    "sha256": "5f2808d9bebdd96119941da082b1a86b0e936d3f81500bfe57225542a54168b4"
+  },
+  {
+    "path": "shared-assets/p2-chip-chiplets-yield.png",
+    "bytes": 91132,
+    "sha256": "b00c200a4ec67912db09a3bb2e2ae72f918d61aa8c82e6b9057e902b2ae2e881"
   }
 ]

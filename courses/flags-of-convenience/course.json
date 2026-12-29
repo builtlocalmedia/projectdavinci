@@ -3,7 +3,7 @@
   "title": "Flags of convenience",
   "description": "A vessel’s flag identifies its registration state, which may differ from ownership and operation.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4378,
+  "wordCount": 4266,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -81,8 +81,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/flags-of-convenience/lessons/004.md",
       "sourceIds": [
-        "source-flags-of-convenience-004",
-        "source-flags-of-convenience-004-reading-1"
+        "source-flags-of-convenience-004-p2-1",
+        "source-flags-of-convenience-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -99,7 +99,9 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-marine-incoterms.png",
-    "shared-assets/p1final-eng-marine-premium.png"
+    "shared-assets/p1final-eng-marine-premium.png",
+    "shared-assets/p2-ext-sanctions-channels.png",
+    "shared-assets/p2-ext-sanctions-revenue.png"
   ],
   "sources": "courses/flags-of-convenience/sources.json",
   "quizzes": "courses/flags-of-convenience/quizzes.json",

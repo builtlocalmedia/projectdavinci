@@ -3,7 +3,7 @@
   "title": "Broadcom",
   "description": "Broadcom supplies switching silicon and custom accelerators among other products.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4320,
+  "estimatedMinutes": 21,
+  "wordCount": 4056,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Broadcom",
       "markdown": "courses/broadcom/lessons/001.md",
       "sourceIds": [
-        "source-broadcom-001",
-        "source-broadcom-001-reading-1"
+        "source-broadcom-001-p2-1",
+        "source-broadcom-001-p2-2",
+        "source-broadcom-001-p2-3",
+        "source-broadcom-001-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-broadcom",
@@ -46,9 +48,9 @@
       "title": "Fabless business model",
       "markdown": "courses/broadcom/lessons/002.md",
       "sourceIds": [
-        "source-broadcom-002",
-        "source-broadcom-002-reading-1",
-        "source-broadcom-002-reading-2"
+        "source-broadcom-002-p2-1",
+        "source-broadcom-002-p2-2",
+        "source-broadcom-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fabless-business-model",
@@ -62,8 +64,9 @@
       "title": "AI accelerators",
       "markdown": "courses/broadcom/lessons/003.md",
       "sourceIds": [
-        "source-broadcom-003",
-        "source-broadcom-003-reading-1"
+        "source-broadcom-003-p2-1",
+        "source-broadcom-003-p2-2",
+        "source-broadcom-003-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-accelerators",
@@ -77,9 +80,9 @@
       "title": "AI networking",
       "markdown": "courses/broadcom/lessons/004.md",
       "sourceIds": [
-        "source-broadcom-004",
-        "source-broadcom-004-reading-1",
-        "source-broadcom-004-reading-2"
+        "source-broadcom-004-p2-1",
+        "source-broadcom-004-p2-2",
+        "source-broadcom-004-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-networking",
@@ -95,7 +98,14 @@
     "course-chip-export-controls"
   ],
   "assets": [
-    "shared-assets/pdv-114.png"
+    "shared-assets/p2-chip-broadcom-timeline.png",
+    "shared-assets/p2-chip-broadcom-segments.png",
+    "shared-assets/p2-chip-fabless-chain.png",
+    "shared-assets/p2-chip-fabless-utilization.png",
+    "shared-assets/p2-infra-ai-accelerators-1.png",
+    "shared-assets/p2-infra-ai-accelerators-2.png",
+    "shared-assets/p2-infra-ai-networking-1.png",
+    "shared-assets/p2-infra-ai-networking-2.png"
   ],
   "sources": "courses/broadcom/sources.json",
   "quizzes": "courses/broadcom/quizzes.json",

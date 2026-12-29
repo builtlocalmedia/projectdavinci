@@ -1,62 +1,80 @@
 [
   {
-    "id": "source-high-bandwidth-memory-001",
-    "label": "www.micron.com",
-    "url": "https://www.micron.com/products/memory/hbm",
+    "id": "source-high-bandwidth-memory-001-p2-1",
+    "label": "AMD — MI300X accelerator specifications: HBM3 capacity, interface and peak memory bandwidth",
+    "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
     "lessonId": "lesson-high-bandwidth-memory-001"
   },
   {
-    "id": "source-high-bandwidth-memory-002",
-    "label": "www.csis.org",
-    "url": "https://www.csis.org/analysis/beyond-memory-cycle-ai-hbm-and-new-semiconductor-shortage",
-    "lessonId": "lesson-high-bandwidth-memory-002"
-  },
-  {
-    "id": "source-high-bandwidth-memory-003",
-    "label": "docs.nvidia.com",
-    "url": "https://docs.nvidia.com/deeplearning/performance/pdf/GPU-Performance-Background-User-Guide.pdf#page=6",
-    "lessonId": "lesson-high-bandwidth-memory-003"
-  },
-  {
-    "id": "source-high-bandwidth-memory-004",
-    "label": "cloud.google.com",
-    "url": "https://cloud.google.com/discover/inference-optimization",
-    "lessonId": "lesson-high-bandwidth-memory-004"
-  },
-  {
-    "id": "source-high-bandwidth-memory-001-reading-1",
-    "label": "Wikipedia contributors · High Bandwidth Memory (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388150425",
+    "id": "source-high-bandwidth-memory-001-p2-2",
+    "label": "NVIDIA CUDA C++ Best Practices Guide — device memory traffic and effective bandwidth",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
     "lessonId": "lesson-high-bandwidth-memory-001"
   },
   {
-    "id": "source-high-bandwidth-memory-002-reading-1",
-    "label": "Wikipedia contributors · Through-silicon via (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1377710775",
+    "id": "source-high-bandwidth-memory-001-p2-3",
+    "label": "Kwon and colleagues — Efficient Memory Management for Large Language Model Serving with PagedAttention, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "lessonId": "lesson-high-bandwidth-memory-001"
+  },
+  {
+    "id": "source-high-bandwidth-memory-002-p2-1",
+    "label": "SK hynix: September 2024 commencement of 36 GB twelve-layer HBM3E production",
+    "url": "https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/",
     "lessonId": "lesson-high-bandwidth-memory-002"
   },
   {
-    "id": "source-high-bandwidth-memory-002-reading-2",
-    "label": "Wikipedia contributors · High Bandwidth Memory (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388150425",
+    "id": "source-high-bandwidth-memory-002-p2-2",
+    "label": "Micron: HBM3E interface width, capacities and product bandwidth",
+    "url": "https://www.micron.com/products/memory/hbm/hbm3e",
     "lessonId": "lesson-high-bandwidth-memory-002"
   },
   {
-    "id": "source-high-bandwidth-memory-003-reading-1",
-    "label": "Wikipedia contributors · Graphics processing unit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392068834",
+    "id": "source-high-bandwidth-memory-002-p2-3",
+    "label": "TSMC: HPC packaging ecosystem and HBM integration",
+    "url": "https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_WLSI",
+    "lessonId": "lesson-high-bandwidth-memory-002"
+  },
+  {
+    "id": "source-high-bandwidth-memory-002-p2-4",
+    "label": "TSMC: thin interposer and through-silicon via research",
+    "url": "https://research.tsmc.com/page/off-chip-interconnect/10.html",
+    "lessonId": "lesson-high-bandwidth-memory-002"
+  },
+  {
+    "id": "source-high-bandwidth-memory-003-p2-1",
+    "label": "NVIDIA CUDA Programming Guide — grids, thread blocks, warps and execution model",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html",
     "lessonId": "lesson-high-bandwidth-memory-003"
   },
   {
-    "id": "source-high-bandwidth-memory-004-reading-1",
-    "label": "Wikipedia contributors · Model compression (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1352523580",
+    "id": "source-high-bandwidth-memory-003-p2-2",
+    "label": "NVIDIA CUDA C++ Best Practices Guide — memory optimization and coalescing",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "lessonId": "lesson-high-bandwidth-memory-003"
+  },
+  {
+    "id": "source-high-bandwidth-memory-003-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-high-bandwidth-memory-003"
+  },
+  {
+    "id": "source-high-bandwidth-memory-004-p2-1",
+    "label": "Yu and colleagues — Orca: A Distributed Serving System for Transformer-Based Generative Models, 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
     "lessonId": "lesson-high-bandwidth-memory-004"
   },
   {
-    "id": "source-high-bandwidth-memory-004-reading-2",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
+    "id": "source-high-bandwidth-memory-004-p2-2",
+    "label": "Kwon and colleagues — PagedAttention and vLLM memory management, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "lessonId": "lesson-high-bandwidth-memory-004"
+  },
+  {
+    "id": "source-high-bandwidth-memory-004-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
     "lessonId": "lesson-high-bandwidth-memory-004"
   }
 ]

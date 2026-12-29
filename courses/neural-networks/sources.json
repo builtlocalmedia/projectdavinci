@@ -1,50 +1,68 @@
 [
   {
-    "id": "source-neural-networks-001",
-    "label": "uomustansiriyah.edu.iq",
-    "url": "https://uomustansiriyah.edu.iq/media/lectures/5/5_2026_10_15%2111_00_33_PM.pdf#page=1",
+    "id": "source-neural-networks-001-p2-1",
+    "label": "Google — Neural networks",
+    "url": "https://developers.google.com/machine-learning/crash-course/neural-networks",
     "lessonId": "lesson-neural-networks-001"
   },
   {
-    "id": "source-neural-networks-002",
-    "label": "developers.google.com",
-    "url": "https://developers.google.com/machine-learning/glossary/",
+    "id": "source-neural-networks-001-p2-2",
+    "label": "Rumelhart, Hinton and Williams — Learning representations by back-propagating errors (1986)",
+    "url": "https://www.nature.com/articles/323533a0",
+    "lessonId": "lesson-neural-networks-001"
+  },
+  {
+    "id": "source-neural-networks-001-p2-3",
+    "label": "Krizhevsky, Sutskever and Hinton — ImageNet classification with deep convolutional neural networks (2012)",
+    "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+    "lessonId": "lesson-neural-networks-001"
+  },
+  {
+    "id": "source-neural-networks-002-p2-1",
+    "label": "Google — Linear regression",
+    "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
     "lessonId": "lesson-neural-networks-002"
   },
   {
-    "id": "source-neural-networks-003",
-    "label": "www.niser.ac.in",
-    "url": "https://www.niser.ac.in/~smishra/teach/cs460/2020/lectures/lec19_1/",
+    "id": "source-neural-networks-002-p2-2",
+    "label": "Google — Neural networks",
+    "url": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+    "lessonId": "lesson-neural-networks-002"
+  },
+  {
+    "id": "source-neural-networks-002-p2-3",
+    "label": "PyTorch — Automatic differentiation with torch.autograd",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+    "lessonId": "lesson-neural-networks-002"
+  },
+  {
+    "id": "source-neural-networks-003-p2-1",
+    "label": "Rumelhart, Hinton and Williams — Learning representations by back-propagating errors (1986)",
+    "url": "https://www.nature.com/articles/323533a0",
     "lessonId": "lesson-neural-networks-003"
   },
   {
-    "id": "source-neural-networks-004",
-    "label": "introml.mit.edu",
-    "url": "https://introml.mit.edu/notes/transformers.html",
+    "id": "source-neural-networks-003-p2-2",
+    "label": "PyTorch — Automatic differentiation with torch.autograd",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+    "lessonId": "lesson-neural-networks-003"
+  },
+  {
+    "id": "source-neural-networks-004-p2-1",
+    "label": "Vaswani et al. — Attention Is All You Need (2017), original model architecture",
+    "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-neural-networks-004"
   },
   {
-    "id": "source-neural-networks-001-reading-1",
-    "label": "Wikipedia contributors · Neural network (machine learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392998271",
-    "lessonId": "lesson-neural-networks-001"
+    "id": "source-neural-networks-004-p2-2",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "lessonId": "lesson-neural-networks-004"
   },
   {
-    "id": "source-neural-networks-002-reading-1",
-    "label": "Wikipedia contributors · Artificial neuron (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386955162",
-    "lessonId": "lesson-neural-networks-002"
-  },
-  {
-    "id": "source-neural-networks-003-reading-1",
-    "label": "Wikipedia contributors · Backpropagation (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386722640",
-    "lessonId": "lesson-neural-networks-003"
-  },
-  {
-    "id": "source-neural-networks-004-reading-1",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
+    "id": "source-neural-networks-004-p2-3",
+    "label": "Dosovitskiy et al. — An Image is Worth 16x16 Words (2020)",
+    "url": "https://arxiv.org/abs/2010.11929",
     "lessonId": "lesson-neural-networks-004"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "China semiconductor industry",
   "description": "China invests across design, fabrication and equipment supply.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4205,
+  "wordCount": 4360,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "China semiconductor industry",
       "markdown": "courses/china-semiconductor-industry/lessons/001.md",
       "sourceIds": [
-        "source-china-semiconductor-industry-001",
-        "source-china-semiconductor-industry-001-reading-1"
+        "source-china-semiconductor-industry-001-p2-1",
+        "source-china-semiconductor-industry-001-p2-2",
+        "source-china-semiconductor-industry-001-p2-3",
+        "source-china-semiconductor-industry-001-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china-semiconductor-industry",
@@ -46,8 +48,9 @@
       "title": "China",
       "markdown": "courses/china-semiconductor-industry/lessons/002.md",
       "sourceIds": [
-        "source-china-semiconductor-industry-002",
-        "source-china-semiconductor-industry-002-reading-1"
+        "source-china-semiconductor-industry-002-p2-1",
+        "source-china-semiconductor-industry-002-p2-2",
+        "source-china-semiconductor-industry-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china",
@@ -96,11 +99,14 @@
     "course-transistor-history"
   ],
   "assets": [
-    "shared-assets/pdv-2.png",
     "shared-assets/p1final-semi-tools-ecosystem.png",
     "shared-assets/p1final-semi-tools-capacity.png",
     "shared-assets/p1final-semi-controls-channels.png",
-    "shared-assets/p1final-semi-controls-stock.png"
+    "shared-assets/p1final-semi-controls-stock.png",
+    "shared-assets/p2-chip-china-chain.png",
+    "shared-assets/p2-chip-china-survey.png",
+    "shared-assets/p2-ext-china-timeline.png",
+    "shared-assets/p2-ext-china-value.png"
   ],
   "sources": "courses/china-semiconductor-industry/sources.json",
   "quizzes": "courses/china-semiconductor-industry/quizzes.json",

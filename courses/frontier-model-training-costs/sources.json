@@ -1,26 +1,38 @@
 [
   {
-    "id": "source-frontier-model-training-costs-001",
-    "label": "epoch.ai",
+    "id": "source-frontier-model-training-costs-001-p2-1",
+    "label": "Cottier and colleagues — The rising costs of training frontier AI models, 2024",
+    "url": "https://arxiv.org/abs/2405.21015",
+    "lessonId": "lesson-frontier-model-training-costs-001"
+  },
+  {
+    "id": "source-frontier-model-training-costs-001-p2-2",
+    "label": "Epoch AI — companion analysis of hardware, rental and R&D cost estimation, 2024",
     "url": "https://epoch.ai/publications/how-much-does-it-cost-to-train-frontier-ai-models",
     "lessonId": "lesson-frontier-model-training-costs-001"
   },
   {
-    "id": "source-frontier-model-training-costs-001-reading-1",
-    "label": "Wikipedia contributors · GPT-3 (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392585613",
+    "id": "source-frontier-model-training-costs-001-p2-3",
+    "label": "Hoffmann and colleagues — Training Compute-Optimal Large Language Models, 2022",
+    "url": "https://arxiv.org/abs/2203.15556",
     "lessonId": "lesson-frontier-model-training-costs-001"
   },
   {
-    "id": "source-frontier-model-training-costs-002",
-    "label": "lightning.ai",
-    "url": "https://lightning.ai/pages/community/tutorial/distributed-training-guide/",
+    "id": "source-frontier-model-training-costs-002-p2-1",
+    "label": "Narayanan and colleagues — Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
     "lessonId": "lesson-frontier-model-training-costs-002"
   },
   {
-    "id": "source-frontier-model-training-costs-002-reading-1",
-    "label": "Wikipedia contributors · Data parallelism (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392196844",
+    "id": "source-frontier-model-training-costs-002-p2-2",
+    "label": "Shoeybi and colleagues — Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism, 2019",
+    "url": "https://arxiv.org/abs/1909.08053",
+    "lessonId": "lesson-frontier-model-training-costs-002"
+  },
+  {
+    "id": "source-frontier-model-training-costs-002-p2-3",
+    "label": "NVIDIA NCCL — collective operations in distributed communication",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
     "lessonId": "lesson-frontier-model-training-costs-002"
   },
   {
@@ -42,21 +54,21 @@
     "lessonId": "lesson-frontier-model-training-costs-003"
   },
   {
-    "id": "source-frontier-model-training-costs-004",
-    "label": "ourworldindata.org",
-    "url": "https://ourworldindata.org/scaling-up-ai",
+    "id": "source-frontier-model-training-costs-004-p2-1",
+    "label": "Kaplan and colleagues — Scaling Laws for Neural Language Models, 2020",
+    "url": "https://arxiv.org/abs/2001.08361",
     "lessonId": "lesson-frontier-model-training-costs-004"
   },
   {
-    "id": "source-frontier-model-training-costs-004-reading-1",
-    "label": "Wikipedia contributors · Neural scaling law (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1385242056",
+    "id": "source-frontier-model-training-costs-004-p2-2",
+    "label": "Hoffmann and colleagues — Training Compute-Optimal Large Language Models, 2022",
+    "url": "https://arxiv.org/abs/2203.15556",
     "lessonId": "lesson-frontier-model-training-costs-004"
   },
   {
-    "id": "source-frontier-model-training-costs-004-reading-2",
-    "label": "Wikipedia contributors · Deep learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392845319",
+    "id": "source-frontier-model-training-costs-004-p2-3",
+    "label": "Jiang and colleagues — MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs, 2024",
+    "url": "https://arxiv.org/abs/2402.15627",
     "lessonId": "lesson-frontier-model-training-costs-004"
   }
 ]

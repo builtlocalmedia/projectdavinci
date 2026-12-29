@@ -3,7 +3,7 @@
   "title": "Photolithography",
   "description": "Patterned light changes resist chemistry so selected areas can be processed.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3902,
+  "estimatedMinutes": 21,
+  "wordCount": 4192,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,11 @@
       "title": "ASML EUV",
       "markdown": "courses/photolithography/lessons/002.md",
       "sourceIds": [
-        "source-photolithography-002",
-        "source-photolithography-002-reading-1"
+        "source-photolithography-002-p2-1",
+        "source-photolithography-002-p2-2",
+        "source-photolithography-002-p2-3",
+        "source-photolithography-002-p2-4",
+        "source-photolithography-002-p2-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-asml-euv",
@@ -101,7 +104,9 @@
     "shared-assets/p1final-semi-litho-flow.png",
     "shared-assets/p1final-semi-litho-overlay.png",
     "shared-assets/p1final-semi-fab-flow.png",
-    "shared-assets/p1final-semi-fab-stack.png"
+    "shared-assets/p1final-semi-fab-stack.png",
+    "shared-assets/p2-chip-euv-resolution.png",
+    "shared-assets/p2-chip-euv-path.png"
   ],
   "sources": "courses/photolithography/sources.json",
   "quizzes": "courses/photolithography/quizzes.json",

@@ -1,50 +1,56 @@
 [
   {
-    "id": "source-ai-ethics-001",
-    "label": "iep.utm.edu",
-    "url": "https://iep.utm.edu/ethics-of-artificial-intelligence/",
+    "id": "source-ai-ethics-001-p2-1",
+    "label": "NIST AI Risk Management Framework 1.0, 2023",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
     "lessonId": "lesson-ai-ethics-001"
   },
   {
-    "id": "source-ai-ethics-002",
-    "label": "stem.elearning.unipd.it",
-    "url": "https://stem.elearning.unipd.it/pluginfile.php/1364553/mod_resource/content/1/08_LLM_and_post-training.pdf#page=5",
+    "id": "source-ai-ethics-001-p2-2",
+    "label": "Chouldechova, 2017 — Fair prediction with disparate impact",
+    "url": "https://doi.org/10.1089/big.2016.0047",
+    "lessonId": "lesson-ai-ethics-001"
+  },
+  {
+    "id": "source-ai-ethics-002-p2-1",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
     "lessonId": "lesson-ai-ethics-002"
   },
   {
-    "id": "source-ai-ethics-003",
-    "label": "internationalaisafetyreport.org",
-    "url": "https://internationalaisafetyreport.org/sites/default/files/2025-10/international_ai_safety_report_2025_english.pdf#page=105",
+    "id": "source-ai-ethics-002-p2-2",
+    "label": "Rafailov et al. — Direct Preference Optimization (2023)",
+    "url": "https://arxiv.org/abs/2305.18290",
+    "lessonId": "lesson-ai-ethics-002"
+  },
+  {
+    "id": "source-ai-ethics-003-p2-1",
+    "label": "Ouyang and colleagues — Training Language Models to Follow Instructions with Human Feedback, 2022",
+    "url": "https://arxiv.org/abs/2203.02155",
     "lessonId": "lesson-ai-ethics-003"
   },
   {
-    "id": "source-ai-ethics-004",
-    "label": "iep.utm.edu",
-    "url": "https://iep.utm.edu/epistemo/",
+    "id": "source-ai-ethics-003-p2-2",
+    "label": "International AI Safety Report 2025 — synthesis of general-purpose AI risk evidence",
+    "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+    "lessonId": "lesson-ai-ethics-003"
+  },
+  {
+    "id": "source-ai-ethics-003-p2-3",
+    "label": "NIST — Artificial Intelligence Risk Management Framework: Generative AI Profile, 2024",
+    "url": "https://doi.org/10.6028/NIST.AI.600-1",
+    "lessonId": "lesson-ai-ethics-003"
+  },
+  {
+    "id": "source-ai-ethics-004-p2-1",
+    "label": "Stanford Encyclopedia of Philosophy — Epistemology",
+    "url": "https://plato.stanford.edu/entries/epistemology/",
     "lessonId": "lesson-ai-ethics-004"
   },
   {
-    "id": "source-ai-ethics-001-reading-1",
-    "label": "Wikipedia contributors · Ethics of artificial intelligence (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392914525",
-    "lessonId": "lesson-ai-ethics-001"
-  },
-  {
-    "id": "source-ai-ethics-002-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning from human feedback (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393273683",
-    "lessonId": "lesson-ai-ethics-002"
-  },
-  {
-    "id": "source-ai-ethics-003-reading-1",
-    "label": "Wikipedia contributors · AI alignment (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393476621",
-    "lessonId": "lesson-ai-ethics-003"
-  },
-  {
-    "id": "source-ai-ethics-004-reading-1",
-    "label": "Wikipedia contributors · Epistemology (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392215965",
+    "id": "source-ai-ethics-004-p2-2",
+    "label": "Edmund Gettier, 1963 — Is justified true belief knowledge?",
+    "url": "https://doi.org/10.1093/analys/23.6.121",
     "lessonId": "lesson-ai-ethics-004"
   }
 ]

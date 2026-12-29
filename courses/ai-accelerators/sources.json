@@ -1,62 +1,86 @@
 [
   {
-    "id": "source-ai-accelerators-001",
-    "label": "www.intel.com",
-    "url": "https://www.intel.com/content/www/us/en/learn/ai-accelerators.html",
+    "id": "source-ai-accelerators-001-p2-1",
+    "label": "Jouppi and colleagues — In-Datacenter Performance Analysis of a Tensor Processing Unit, 2017",
+    "url": "https://research.google/pubs/in-datacenter-performance-analysis-of-a-tensor-processing-unit/",
     "lessonId": "lesson-ai-accelerators-001"
   },
   {
-    "id": "source-ai-accelerators-002",
-    "label": "docs.nvidia.com",
-    "url": "https://docs.nvidia.com/deeplearning/performance/pdf/GPU-Performance-Background-User-Guide.pdf#page=6",
-    "lessonId": "lesson-ai-accelerators-002"
-  },
-  {
-    "id": "source-ai-accelerators-003",
-    "label": "www.sec.gov",
-    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm",
-    "lessonId": "lesson-ai-accelerators-003"
-  },
-  {
-    "id": "source-ai-accelerators-004",
-    "label": "nvlpubs.nist.gov",
-    "url": "https://nvlpubs.nist.gov/nistpubs/CHIPS/NIST.CHIPS.1400-2.pdf#page=14",
-    "lessonId": "lesson-ai-accelerators-004"
-  },
-  {
-    "id": "source-ai-accelerators-001-reading-1",
-    "label": "Wikipedia contributors · Neural processing unit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390339323",
+    "id": "source-ai-accelerators-001-p2-2",
+    "label": "NVIDIA — Programming Tensor Cores in CUDA 9, 2017",
+    "url": "https://developer.nvidia.com/blog/?p=8496",
     "lessonId": "lesson-ai-accelerators-001"
   },
   {
-    "id": "source-ai-accelerators-002-reading-1",
-    "label": "Wikipedia contributors · Graphics processing unit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392068834",
+    "id": "source-ai-accelerators-001-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-ai-accelerators-001"
+  },
+  {
+    "id": "source-ai-accelerators-002-p2-1",
+    "label": "NVIDIA CUDA Programming Guide — grids, thread blocks, warps and execution model",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html",
     "lessonId": "lesson-ai-accelerators-002"
   },
   {
-    "id": "source-ai-accelerators-003-reading-1",
-    "label": "Wikipedia contributors · Broadcom (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391981128",
+    "id": "source-ai-accelerators-002-p2-2",
+    "label": "NVIDIA CUDA C++ Best Practices Guide — memory optimization and coalescing",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "lessonId": "lesson-ai-accelerators-002"
+  },
+  {
+    "id": "source-ai-accelerators-002-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-ai-accelerators-002"
+  },
+  {
+    "id": "source-ai-accelerators-003-p2-1",
+    "label": "SEC filing: February 2016 Avago and Broadcom business combination announcement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1649345/000119312516446881/d114853dex991.htm",
     "lessonId": "lesson-ai-accelerators-003"
   },
   {
-    "id": "source-ai-accelerators-004-reading-1",
-    "label": "Wikipedia contributors · Chiplet (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1382246450",
+    "id": "source-ai-accelerators-003-p2-2",
+    "label": "Broadcom: Tomahawk 5 shipment announcement, August 2022",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-ships-tomahawk-5-industrys-highest-bandwidth-switch",
+    "lessonId": "lesson-ai-accelerators-003"
+  },
+  {
+    "id": "source-ai-accelerators-003-p2-3",
+    "label": "Broadcom: VMware acquisition completion, November 22, 2023",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware",
+    "lessonId": "lesson-ai-accelerators-003"
+  },
+  {
+    "id": "source-ai-accelerators-003-p2-4",
+    "label": "Broadcom: fiscal 2024 Form 10-K, business overview and segment revenue",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312525044131/d886393dars.pdf",
+    "lessonId": "lesson-ai-accelerators-003"
+  },
+  {
+    "id": "source-ai-accelerators-004-p2-1",
+    "label": "AMD: Ryzen 7 7700 technical specifications, two dies and process generations",
+    "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html",
     "lessonId": "lesson-ai-accelerators-004"
   },
   {
-    "id": "source-ai-accelerators-004-reading-2",
-    "label": "Wikipedia contributors · Multi-chip module (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386343287",
+    "id": "source-ai-accelerators-004-p2-2",
+    "label": "AMD: August 2022 Ryzen 7000 family introduction",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1089/amdlaunches-ryzen-7000-series-desktop-processors-with-zen-4-architecture-the-fastest-core-in-gaming",
     "lessonId": "lesson-ai-accelerators-004"
   },
   {
-    "id": "source-ai-accelerators-004-reading-3",
-    "label": "Wikipedia contributors · Integrated circuit packaging (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390121817",
+    "id": "source-ai-accelerators-004-p2-3",
+    "label": "UCIe Consortium: standardized package-level communications and compliance",
+    "url": "https://www.uciexpress.org/specifications",
+    "lessonId": "lesson-ai-accelerators-004"
+  },
+  {
+    "id": "source-ai-accelerators-004-p2-4",
+    "label": "TSMC: SoIC heterogeneous integration and tested die assembly",
+    "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/SoIC.htm",
     "lessonId": "lesson-ai-accelerators-004"
   }
 ]

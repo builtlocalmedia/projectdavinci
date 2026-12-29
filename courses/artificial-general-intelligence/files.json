@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/artificial-general-intelligence/course.json",
-    "bytes": 3752,
-    "sha256": "74cdf24be9a4b4d788bdf54933453afeb9a9e5e60630c85104adf1fc56acf04f"
+    "bytes": 4277,
+    "sha256": "2a77a6823819004e2895a01305c0b62c1a1e9c38245b5bc3781a912c4ba4adea"
   },
   {
     "path": "courses/artificial-general-intelligence/lessons/001.md",
-    "bytes": 7381,
-    "sha256": "bd6c5f446b5775df986d663cf0210519c18342766d5e4a52613719ee150bea49"
+    "bytes": 6578,
+    "sha256": "828fcea7b06c4fe7bdd4830e7e4a8f6f9c3e12e69ce7e15441469ce650e08110"
   },
   {
     "path": "courses/artificial-general-intelligence/lessons/002.md",
-    "bytes": 7122,
-    "sha256": "b40f6dd0435ca35b34b775871a44ba37b286e3ad2820283c7dc2c68f9f653e0e"
+    "bytes": 7251,
+    "sha256": "39712f59b99bb8718d4089a628ea6ad679f829127c7ea3c2466551cb46a9634d"
   },
   {
     "path": "courses/artificial-general-intelligence/lessons/003.md",
-    "bytes": 7540,
-    "sha256": "ba821a3d31421c311a48b0ac7b897ff8c91989ff42abb63edb507e98ceb2c0c2"
+    "bytes": 7002,
+    "sha256": "09c1caf31788b458687a5459b06c5b9ccaa349de29e66f4ba8bfa4a133d2aa3a"
   },
   {
     "path": "courses/artificial-general-intelligence/lessons/004.md",
-    "bytes": 6298,
-    "sha256": "7d8d476083eca90705ce96b33a6509c7fa248a08015405e2a83ddcad29e6ed74"
+    "bytes": 6611,
+    "sha256": "08d5df5b1ce250b67d3cbb298d99b15c46246d94563ed297db5c171e0ba609d0"
   },
   {
     "path": "courses/artificial-general-intelligence/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/artificial-general-intelligence/sources.json",
-    "bytes": 2648,
-    "sha256": "d9af5ff9745028c5f7f1fc0aefaf6d2040f5683a817375d6bf06c7f9c4894682"
+    "bytes": 3097,
+    "sha256": "bb2d56d0bdfbfd0e15ae68567c7f95b439dd1d8e99996159ea19eda1ac2b54c9"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-1.png",
+    "bytes": 63697,
+    "sha256": "9d9261749152169c193c0755b911c3a2f9eb6575c42909825793ecf874853b51"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-2.png",
+    "bytes": 82193,
+    "sha256": "9610916856c9180e7ad311bfb3cb2aaa0d66e6e7c84476a89d9976e702c63457"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-scaling-limits-1.png",
+    "bytes": 89252,
+    "sha256": "8641a26f36807b52e319783a5e4d0f5e6cf49ff9807ac9a9a8dd5df5b3a3db22"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-scaling-limits-2.png",
+    "bytes": 72690,
+    "sha256": "aea793d7f7458ace721b97cbc51bb97aaa3a21527620749acf5db6991e8dd2ef"
+  },
+  {
+    "path": "shared-assets/p2-infra-artificial-general-intelligence-1.png",
+    "bytes": 81209,
+    "sha256": "b5f79955ab38f508a1d63e03e4c07b3350b34a63ffb4cc7fed246b004e2acc3a"
+  },
+  {
+    "path": "shared-assets/p2-infra-artificial-general-intelligence-2.png",
+    "bytes": 107034,
+    "sha256": "7924c0771d9ed0375c9816f2c1bf4eb0fdc9816841f6c4eeaf9a1a148468d66c"
+  },
+  {
+    "path": "shared-assets/p2-infra-theories-of-intelligence-1.png",
+    "bytes": 70198,
+    "sha256": "7dfd4430535293a98b245e5c5ac328fa49cd7b25aea46583d0e10ec254c72ae4"
+  },
+  {
+    "path": "shared-assets/p2-infra-theories-of-intelligence-2.png",
+    "bytes": 68460,
+    "sha256": "8e4df3402d4ac3be9cb571594e08d99934b5a1b8f228a83133fbfdb08d23662d"
   }
 ]

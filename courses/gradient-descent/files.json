@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/gradient-descent/course.json",
-    "bytes": 3273,
-    "sha256": "250813b1399c0b397b5d072f801299418752b592faeef06a803addaf688b5815"
+    "bytes": 3740,
+    "sha256": "93bca5cd11c7fc49cb9f787d7cc262c6ec9e7a08d7df2e460dfb982b4f16f97f"
   },
   {
     "path": "courses/gradient-descent/lessons/001.md",
-    "bytes": 6918,
-    "sha256": "7b0de48dca30c102702ed502d6d42a63d8e914b4f9808576e22da6f497d1744b"
+    "bytes": 6496,
+    "sha256": "df81a7629215b426bc003cdc47db81d90de49cc56906f7458a8b62c4db536baf"
   },
   {
     "path": "courses/gradient-descent/lessons/002.md",
-    "bytes": 7066,
-    "sha256": "76dc3f9d50a6051d29e7041788fc47d1e29096c6f27e74b67993ac37250e8462"
+    "bytes": 6712,
+    "sha256": "8fbf9983716b807b8c523defeba7bd9c6ccd1bb3f252416d7f53e081c0e2e039"
   },
   {
     "path": "courses/gradient-descent/lessons/003.md",
-    "bytes": 6018,
-    "sha256": "88c20c08d06f811b66c4937543002e73a0b4cfd5d524bf5ffff80fd1d04683b8"
+    "bytes": 6478,
+    "sha256": "4af616314ae6aefbd15141c543600c52523af708c30310d1f02cb7af30788841"
   },
   {
     "path": "courses/gradient-descent/lessons/004.md",
-    "bytes": 6377,
-    "sha256": "c6435f4e9fa9171d5ae153418f4d1d49cc4b438366fcf897458657346e33c165"
+    "bytes": 7104,
+    "sha256": "77d68132ea4b9b2d5d8f5fa3360909c4cd021a12ca7117c9c92b92ace8f86ea2"
   },
   {
     "path": "courses/gradient-descent/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/gradient-descent/sources.json",
-    "bytes": 2062,
-    "sha256": "b413c81663c788c5b9eaa78d8e2c8a13635a0ac09405b2647303d45edda0cc5e"
+    "bytes": 2588,
+    "sha256": "0d11f8ebe1a473184f8abf9d301517fb93da3d71ad6719d38d59725970e87dda"
+  },
+  {
+    "path": "shared-assets/p2-found-backpropagation-a.png",
+    "bytes": 65495,
+    "sha256": "9a921d811f06dc64a66280337005ef57ec07388ea03b2ff998598c7120a3f524"
+  },
+  {
+    "path": "shared-assets/p2-found-backpropagation-b.png",
+    "bytes": 78345,
+    "sha256": "3e6c4f58d7c4320ad4f2bc52727df4351a2fa104218d099dcf7d97fec144678f"
+  },
+  {
+    "path": "shared-assets/p2-found-gradient-descent-a.png",
+    "bytes": 80172,
+    "sha256": "c4a72f52ba0b48b3f3fb6abc115d4cd163ebbafc85abeca01a7243e031befe67"
+  },
+  {
+    "path": "shared-assets/p2-found-gradient-descent-b.png",
+    "bytes": 99942,
+    "sha256": "4e591f29eb9559d5e5252ff557abd4ec694948d38e6edfa148fc34a47a7ad8e1"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-a.png",
+    "bytes": 100000,
+    "sha256": "ff87e2c397d65f8e674e2948f45f2a1ece290ca2dbebd86cb8b0c5628861d587"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-b.png",
+    "bytes": 85021,
+    "sha256": "c304b0ff1e6c91a5aeb62fd30d9b3e9307b4751204499ccc8c344b03a5e77f93"
+  },
+  {
+    "path": "shared-assets/p2-found-weights-and-biases-a.png",
+    "bytes": 105588,
+    "sha256": "121e0a261214f62a2d3bc2510f9911cc92efee6f460fe5283c27a604e1b65a24"
+  },
+  {
+    "path": "shared-assets/p2-found-weights-and-biases-b.png",
+    "bytes": 92767,
+    "sha256": "30d3d40ab9fcaab83d27a11c0bfc623f05d7f832ac182d1ada83d7a977713a6e"
   }
 ]

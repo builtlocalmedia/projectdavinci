@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/gpu-interconnects/course.json",
-    "bytes": 3421,
-    "sha256": "ff8fd49edaa8cccf09393fc497949681a31b72894ca1968a5d7b36da3ab1d2c4"
+    "bytes": 3840,
+    "sha256": "3096072c3492d9516fdd060d52baab658f563c6566b55974615675977c15bc8f"
   },
   {
     "path": "courses/gpu-interconnects/lessons/001.md",
-    "bytes": 6600,
-    "sha256": "3ae7fdcfe5295d324d0ce021c9ff2497a9d7a8992549315b6dd966daaa3bd77c"
+    "bytes": 7143,
+    "sha256": "7b684df0e7112c0895c21ff61da557b028f67a5be416d3592590cb8039e18379"
   },
   {
     "path": "courses/gpu-interconnects/lessons/002.md",
-    "bytes": 6825,
-    "sha256": "8ed3eaeba0b84b5865a384eedb882029a2ce564fab7e5c33a1a782ef2a7e061c"
+    "bytes": 7134,
+    "sha256": "1e192806c950cfb4e543824ad43611167c551decc296ac534deed8b77a91c44f"
   },
   {
     "path": "courses/gpu-interconnects/lessons/003.md",
-    "bytes": 7871,
-    "sha256": "9edb4eea76cd812edebf62c6b9fb92aa5399d87cbe34d22577e6c6b56230d8a3"
+    "bytes": 6394,
+    "sha256": "50cf358f1a7d2eb8747f6f23143ecef9d2e3d1803944aeaf7d9ecdbfceda919f"
   },
   {
     "path": "courses/gpu-interconnects/lessons/004.md",
-    "bytes": 8016,
-    "sha256": "9b0f6548b4394828594b3c626c9bfdf00a3b02cede07e9e3105f39bedf26cdb8"
+    "bytes": 6488,
+    "sha256": "a97ca7a60602b6930e1f5452d91d85b535efd36f5d67e405084d1bfade064d4a"
   },
   {
     "path": "courses/gpu-interconnects/quizzes.json",
@@ -31,17 +31,47 @@
   },
   {
     "path": "courses/gpu-interconnects/sources.json",
-    "bytes": 2337,
-    "sha256": "d892eaee796e0e4d2bc42c8c0f87c3955a6fb3f5064b9692dd322052680d397f"
+    "bytes": 3241,
+    "sha256": "e116b1702fe6be138b6fdcf0cb77fb3adb999c02ef1d2106f4060de5bc773fed"
   },
   {
-    "path": "shared-assets/pdv-114.png",
-    "bytes": 42460,
-    "sha256": "cf234a362843f538e3ee1dbda592f1a72d78b32d54f8570b34c2894392fd628d"
+    "path": "shared-assets/p2-infra-ai-networking-1.png",
+    "bytes": 66782,
+    "sha256": "0639f5726f94112fc4040d9cfb1c5e12d012c56f9a5aab9a5d11edd3d1f16ac0"
   },
   {
-    "path": "shared-assets/pdv-116.png",
-    "bytes": 37264,
-    "sha256": "71dc9b739dae35e5fd3dbc3183fa945fd5507638edf78cb504e7b06b24aa5673"
+    "path": "shared-assets/p2-infra-ai-networking-2.png",
+    "bytes": 71068,
+    "sha256": "4084d2ad222562064ff64df9a1c037b044b888525c79dc02fb4b1c97b7ba2305"
+  },
+  {
+    "path": "shared-assets/p2-infra-collective-communications-1.png",
+    "bytes": 98979,
+    "sha256": "4b524a7f5068e692f63a2a846f24ee901c0d94610a6779cc1e04d37d0264e0f3"
+  },
+  {
+    "path": "shared-assets/p2-infra-collective-communications-2.png",
+    "bytes": 80307,
+    "sha256": "35c8da346d906cd02acbcd19fea5cea4cc60fb19a71a22d4405c33e7cef6a884"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-interconnects-1.png",
+    "bytes": 87691,
+    "sha256": "084b355f248148ae2f331503e32b7403bbec729dc23af1c9b67a5b9055d79322"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-interconnects-2.png",
+    "bytes": 64061,
+    "sha256": "8eefd9f5f113b766a002e188fcb41f352670a843f2dbf5f5faab68f59a013078"
+  },
+  {
+    "path": "shared-assets/p2-infra-scale-up-and-scale-out-1.png",
+    "bytes": 76200,
+    "sha256": "1f76fa96046bcfce294ec5b9fe3a8de64e7fe2a95280e578de0b78003d7b7c71"
+  },
+  {
+    "path": "shared-assets/p2-infra-scale-up-and-scale-out-2.png",
+    "bytes": 71441,
+    "sha256": "c6a1f6a2b333e3cbd4506746a1198a9ab435c76e6cefc6b7ff81ae30e5c25224"
   }
 ]

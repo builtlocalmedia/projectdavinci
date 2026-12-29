@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.11.0",
-  "lastUpdated": "2026-12-29T20:08:13.605+00:00",
+  "catalogVersion": "1.12.0",
+  "lastUpdated": "2026-12-29T20:35:41.090+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -141,7 +141,7 @@
       "title": "China",
       "description": "China’s coastal industrial clusters pair deep supplier networks with access to container routes.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -151,23 +151,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4325,
+      "estimatedMinutes": 23,
+      "wordCount": 4480,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic12",
       "manifest": "courses/china/course.json",
       "fileIndex": "courses/china/files.json",
-      "downloadBytes": 184495,
-      "sha256": "af0a7288366048bc9207ebdd057fede12cfd7020bb76e557b1a941bf69f70227"
+      "downloadBytes": 516935,
+      "sha256": "46404a127f326663c3ac1c2fcaaf4e66a2921fc2d0b2fb248f4430b365b33952"
     },
     {
       "id": "course-russia",
       "title": "Russia",
       "description": "Russian oil can travel by tanker to new buyers more readily than pipeline gas confined to existing connections.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -177,23 +177,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4043,
+      "estimatedMinutes": 20,
+      "wordCount": 3931,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic13",
       "manifest": "courses/russia/course.json",
       "fileIndex": "courses/russia/files.json",
-      "downloadBytes": 398296,
-      "sha256": "9168e9646f8d4d4393214d8751489a354c795cf84122a66b77f96d77433e1cf3"
+      "downloadBytes": 586262,
+      "sha256": "b9933bbefffc5e0a46dddd38195b1749e5982c4cb6f2eaad58ef50112f4053b2"
     },
     {
       "id": "course-cuba",
       "title": "Cuba",
       "description": "Cuba sits near major Gulf shipping approaches but imports much of its fuel. Proximity alone confers little control over passing vessels.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -204,22 +204,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4113,
+      "wordCount": 4001,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic14",
       "manifest": "courses/cuba/course.json",
       "fileIndex": "courses/cuba/files.json",
-      "downloadBytes": 339523,
-      "sha256": "a22b7c4a78c1559c51c2ef4bab109aa8f5de2cd53e85d053be89a861134efd22"
+      "downloadBytes": 527489,
+      "sha256": "be72055abc31e3133acfc5c491c168bb60c440daffb7993bb753b2e3a0d9c331"
     },
     {
       "id": "course-north-korea",
       "title": "North Korea",
       "description": "North Korea’s external trade is concentrated on China. Border restrictions therefore affect both exports and access to inputs.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -229,16 +229,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4135,
+      "estimatedMinutes": 20,
+      "wordCount": 3996,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic15",
       "manifest": "courses/north-korea/course.json",
       "fileIndex": "courses/north-korea/files.json",
-      "downloadBytes": 129462,
-      "sha256": "104000e1d385e8ce24e234a818cb93c6d6207062dc3f151eb8123cb064c7df1e"
+      "downloadBytes": 669478,
+      "sha256": "dd92bd42101d4f4c50d49c5c3132a7002b29927069b53c9abb9bf02a374f2fcb"
     },
     {
       "id": "course-mexico",
@@ -427,7 +427,7 @@
       "title": "Taiwan",
       "description": "Taiwan combines advanced fabrication, specialized suppliers and imported energy.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -438,15 +438,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4238,
+      "wordCount": 4301,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic23",
       "manifest": "courses/taiwan/course.json",
       "fileIndex": "courses/taiwan/files.json",
-      "downloadBytes": 169501,
-      "sha256": "328f00cd8892fafee1061316eb60989344d612a727a9ca525e765a7fbbc13b3e"
+      "downloadBytes": 717139,
+      "sha256": "b173a7fe44ba732bf5ad240e24c070399d2757c76c2d0d20d1f27737b24a2672"
     },
     {
       "id": "course-greenland",
@@ -557,7 +557,7 @@
       "title": "Marine insurance and freight",
       "description": "Freight pays for movement. Insurance transfers defined losses, sometimes with separate war coverage.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -568,15 +568,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4358,
+      "wordCount": 4246,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic28",
       "manifest": "courses/marine-insurance-and-freight/course.json",
       "fileIndex": "courses/marine-insurance-and-freight/files.json",
-      "downloadBytes": 242151,
-      "sha256": "c5907fd01ea432dc699b0293caf0bbb633127b60f9eb71de902017bb6ce6781c"
+      "downloadBytes": 430117,
+      "sha256": "b9c762a0a9d5724cf4e1e65c96d312ddb2cb2fcce9762274104f31b775bff6fa"
     },
     {
       "id": "course-shipping-lanes",
@@ -635,7 +635,7 @@
       "title": "Strait of Malacca",
       "description": "Malacca links the Indian Ocean to East Asian markets via Singapore. Diversion adds sea days.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -646,15 +646,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4292,
+      "wordCount": 4327,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic31",
       "manifest": "courses/strait-of-malacca/course.json",
       "fileIndex": "courses/strait-of-malacca/files.json",
-      "downloadBytes": 271677,
-      "sha256": "11a0ecdd6a6d39dfdc88a0ae03a8ec9af23f5d6a33072e47b8f99cdda36584e2"
+      "downloadBytes": 409715,
+      "sha256": "cefc04f0bd11100d32e3c0d8c14d4021e225d8a9f416ddc27150b3610f64e717"
     },
     {
       "id": "course-suez-canal",
@@ -765,7 +765,7 @@
       "title": "Ports",
       "description": "A terminal links berth, cranes, storage and gates in series.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -775,16 +775,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4030,
+      "estimatedMinutes": 20,
+      "wordCount": 3991,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic36",
       "manifest": "courses/ports/course.json",
       "fileIndex": "courses/ports/files.json",
-      "downloadBytes": 31880,
-      "sha256": "a852f7867ed9b6aa99731eeb6b836e299e41ad45d8e554ad0bc3e7cb58451fa8"
+      "downloadBytes": 242839,
+      "sha256": "4c071ff7cc9b9aca84692b7ccec4fc496538f5264f3bdda48f409d37598f3888"
     },
     {
       "id": "course-us-freight-rail",
@@ -817,7 +817,7 @@
       "title": "Air cargo",
       "description": "High value relative to weight and costly delays favor aircraft.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -828,15 +828,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4076,
+      "wordCount": 4152,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic38",
       "manifest": "courses/air-cargo/course.json",
       "fileIndex": "courses/air-cargo/files.json",
-      "downloadBytes": 215690,
-      "sha256": "a16cb7f60f2ef06ab9cc5e4ae23daa5781ba567b3a74165886d41554fbf4fa0f"
+      "downloadBytes": 435707,
+      "sha256": "977ef55814acaa7048fda0d5cc308507564806d5b11d433b7413e39a36bb0729"
     },
     {
       "id": "course-just-in-time-manufacturing",
@@ -921,7 +921,7 @@
       "title": "Flags of convenience",
       "description": "A vessel’s flag identifies its registration state, which may differ from ownership and operation.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -932,15 +932,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4378,
+      "wordCount": 4266,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic42",
       "manifest": "courses/flags-of-convenience/course.json",
       "fileIndex": "courses/flags-of-convenience/files.json",
-      "downloadBytes": 197411,
-      "sha256": "578c2a454f2c97018b104cf2809a58c9d95d2b86eb75a5d045aedf0fd01ec42c"
+      "downloadBytes": 385377,
+      "sha256": "677e012d37abbc6ac5e697c3666bb977807d0ce0c7a62569ca9f87c4b8d427e3"
     },
     {
       "id": "course-oil-markets",
@@ -2299,7 +2299,7 @@
       "title": "AI history",
       "description": "Early symbolic AI encoded explicit rules. Statistical methods learn regularities from examples.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2310,22 +2310,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4039,
+      "wordCount": 4188,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic95",
       "manifest": "courses/ai-history/course.json",
       "fileIndex": "courses/ai-history/files.json",
-      "downloadBytes": 33839,
-      "sha256": "3e522e5d793444343b410c299ad97723bf303d27b4ec7e32539b4c5f0e598e10"
+      "downloadBytes": 676632,
+      "sha256": "50970807daa9cef6c54e127066017ba71f4ccab922d2f867ec26d223a8ab5195"
     },
     {
       "id": "course-machine-learning",
       "title": "Machine learning",
       "description": "A model adjusts parameters to reduce a training error called loss.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2335,23 +2335,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4040,
+      "estimatedMinutes": 20,
+      "wordCount": 4000,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic96",
       "manifest": "courses/machine-learning/course.json",
       "fileIndex": "courses/machine-learning/files.json",
-      "downloadBytes": 34124,
-      "sha256": "45aa6ced4d95bd89a6499e732d422cb9a6840bd896041704380b25f00f801ccc"
+      "downloadBytes": 750960,
+      "sha256": "0caee6c88ab679312106bb099d60c65cdb70edbcab79da8aa9c85eac20d163a8"
     },
     {
       "id": "course-supervised-and-unsupervised-learning",
       "title": "Supervised and unsupervised learning",
       "description": "Supervised learning uses targets. Unsupervised learning seeks structure without those labels.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2362,22 +2362,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3919,
+      "wordCount": 3937,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic97",
       "manifest": "courses/supervised-and-unsupervised-learning/course.json",
       "fileIndex": "courses/supervised-and-unsupervised-learning/files.json",
-      "downloadBytes": 33703,
-      "sha256": "f694a6dd4da25b07307ba672229ea14da17df31291354f308966ef78c2bb08cc"
+      "downloadBytes": 679275,
+      "sha256": "1167ce79d93e1a743600e28be4f4f7b539d8e7f38a6f103f1414d0e00abd0467"
     },
     {
       "id": "course-neural-networks",
       "title": "Neural networks",
       "description": "Layers transform inputs into intermediate representations. Nonlinear functions let stacked layers express curved boundaries.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2387,23 +2387,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3960,
+      "estimatedMinutes": 21,
+      "wordCount": 4037,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic98",
       "manifest": "courses/neural-networks/course.json",
       "fileIndex": "courses/neural-networks/files.json",
-      "downloadBytes": 33001,
-      "sha256": "c9b676204304be6bf6613ff62b15532fcc06525f857fae2a1e1e01d81463adfc"
+      "downloadBytes": 699406,
+      "sha256": "7cc4cc5109d33ffc067e2b9fd7c88c65601e92a4f5affca7e4f09a45e73c16b2"
     },
     {
       "id": "course-weights-and-biases",
       "title": "Weights and biases",
       "description": "Weights scale inputs and a bias shifts the sum before activation.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2413,23 +2413,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4089,
+      "estimatedMinutes": 20,
+      "wordCount": 3998,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic99",
       "manifest": "courses/weights-and-biases/course.json",
       "fileIndex": "courses/weights-and-biases/files.json",
-      "downloadBytes": 33864,
-      "sha256": "723385668b59c0c4a56ded162817d6c46fa13fd66084697f125f097cf42c9b26"
+      "downloadBytes": 701077,
+      "sha256": "95caf38ea573492d5892ed966a78464c988e8467f3b1f9af0cb630bc33d4ec91"
     },
     {
       "id": "course-gradient-descent",
       "title": "Gradient descent",
       "description": "A gradient points toward steepest local increase of loss in Euclidean coordinates.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2439,23 +2439,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3951,
+      "estimatedMinutes": 21,
+      "wordCount": 4011,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic100",
       "manifest": "courses/gradient-descent/course.json",
       "fileIndex": "courses/gradient-descent/files.json",
-      "downloadBytes": 32858,
-      "sha256": "15051e318b043106174dcf30eee2b1a0842be02e7333c7bfe0cf45c37526d5ce"
+      "downloadBytes": 742964,
+      "sha256": "a7723bdb2d4fb9eff6c887ef8d27cd4f5a1e174b20099f43622ea39620813cae"
     },
     {
       "id": "course-backpropagation",
       "title": "Backpropagation",
       "description": "Backpropagation applies the chain rule backward, reusing derivatives of shared operations.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2465,23 +2465,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4025,
+      "estimatedMinutes": 20,
+      "wordCount": 3973,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic101",
       "manifest": "courses/backpropagation/course.json",
       "fileIndex": "courses/backpropagation/files.json",
-      "downloadBytes": 33379,
-      "sha256": "6c261e010b950576bfab78f3aa39fc64f1adee08b18e9459986d80e1d3a2f31f"
+      "downloadBytes": 671232,
+      "sha256": "db4d4bc59395e3f69628b0458493af390e15a1826db0c30444d95b96824cec84"
     },
     {
       "id": "course-embeddings",
       "title": "Embeddings",
       "description": "An embedding maps an item to a vector whose geometry reflects training objectives.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2491,23 +2491,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4131,
+      "estimatedMinutes": 20,
+      "wordCount": 3969,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic102",
       "manifest": "courses/embeddings/course.json",
       "fileIndex": "courses/embeddings/files.json",
-      "downloadBytes": 34916,
-      "sha256": "4fddf071ee4b08788b51c39fd62a3f64523a60b1b7888712fb8f9937fd0604b7"
+      "downloadBytes": 620245,
+      "sha256": "c91efb22d217607b48baf743ff01b2b113e3f3b942c00cbc25d37fede10ff2b1"
     },
     {
       "id": "course-probability-and-prediction",
       "title": "Probability and prediction",
       "description": "A predictive distribution assigns probabilities across possible outcomes.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2518,22 +2518,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3922,
+      "wordCount": 3901,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic103",
       "manifest": "courses/probability-and-prediction/course.json",
       "fileIndex": "courses/probability-and-prediction/files.json",
-      "downloadBytes": 33995,
-      "sha256": "6be578222c3257e8ae5cae75fbef1201c3d7327882958398fba325c2cfce1fe6"
+      "downloadBytes": 763650,
+      "sha256": "924789577a8baa4b1c2e6764e1f2eefbd2571568fd57fdd9e7dd47bc22ad00fd"
     },
     {
       "id": "course-transformers",
       "title": "Transformers",
       "description": "A transformer block mixes information across positions with attention and transforms features within positions using feedforward layers.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2543,23 +2543,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4014,
+      "estimatedMinutes": 20,
+      "wordCount": 3925,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic104",
       "manifest": "courses/transformers/course.json",
       "fileIndex": "courses/transformers/files.json",
-      "downloadBytes": 33722,
-      "sha256": "20ad0c26ffca3a480741eccca9ed31d5d2cc1f113dc1e12c0267299df4d4feb4"
+      "downloadBytes": 644705,
+      "sha256": "721f3a4ce3c856a330dccfea32cdd974c029e67eaacd8b58e830c3b05266393a"
     },
     {
       "id": "course-attention-mechanisms",
       "title": "Attention mechanisms",
       "description": "A query scores keys. Softmax converts scores to weights used to combine values.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2569,23 +2569,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4049,
+      "estimatedMinutes": 20,
+      "wordCount": 3910,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic105",
       "manifest": "courses/attention-mechanisms/course.json",
       "fileIndex": "courses/attention-mechanisms/files.json",
-      "downloadBytes": 34722,
-      "sha256": "d218a15d04ad11204ddf1d56d1676cbbdff91124ab5037e272f34ae75238ebf4"
+      "downloadBytes": 673121,
+      "sha256": "2406c2979e836ff000745a8c45016eed460c0f908641ae370906ec71b616ea8f"
     },
     {
       "id": "course-tokenization",
       "title": "Tokenization",
       "description": "Tokenizers divide text into vocabulary units, often fragments of words.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2595,23 +2595,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4100,
+      "estimatedMinutes": 20,
+      "wordCount": 3972,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic106",
       "manifest": "courses/tokenization/course.json",
       "fileIndex": "courses/tokenization/files.json",
-      "downloadBytes": 34332,
-      "sha256": "f92df891f09eec14ef79f6c0858f9fe1f9a4fbf771526877979a7027d51e51af"
+      "downloadBytes": 627640,
+      "sha256": "1689895fab926e188574f8d408e6a289d3e3f2ed3a454ccf7f8725be944f6511"
     },
     {
       "id": "course-large-language-models",
       "title": "Large language models",
       "description": "Autoregressive models estimate the next token conditional on previous tokens.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2621,23 +2621,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4168,
+      "estimatedMinutes": 20,
+      "wordCount": 3993,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic107",
       "manifest": "courses/large-language-models/course.json",
       "fileIndex": "courses/large-language-models/files.json",
-      "downloadBytes": 34574,
-      "sha256": "d1d5d73e294b5bb4eb95948c05e61d4835540a502302c104fdc03426f62bdabd"
+      "downloadBytes": 671449,
+      "sha256": "87e05a20f85b9686c33072cdd1a4b1fd00e61803ddb0d957a5fc20557bda6aad"
     },
     {
       "id": "course-context-windows",
       "title": "Context windows",
       "description": "A context window bounds tokens available in a request, including room needed for generation.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2647,23 +2647,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4392,
+      "estimatedMinutes": 20,
+      "wordCount": 3903,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic108",
       "manifest": "courses/context-windows/course.json",
       "fileIndex": "courses/context-windows/files.json",
-      "downloadBytes": 37295,
-      "sha256": "48ade96705bf0628ee01d271114da2005c8f4920bf59f24a491886202f6ec4ef"
+      "downloadBytes": 622669,
+      "sha256": "f16553519b9c3ed81bd288ece21b7bfdb2f811cfdc5a208e177dc969b2af113a"
     },
     {
       "id": "course-training-vs-inference",
       "title": "Training vs inference",
       "description": "Training adjusts weights using feedback. Ordinary inference applies learned weights to inputs.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2673,23 +2673,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4419,
+      "estimatedMinutes": 20,
+      "wordCount": 3976,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic109",
       "manifest": "courses/training-vs-inference/course.json",
       "fileIndex": "courses/training-vs-inference/files.json",
-      "downloadBytes": 36035,
-      "sha256": "e79feb1a9750326d4a993c36416775bea6e131e7bc90d646fd479cfe9bd4b0fd"
+      "downloadBytes": 656902,
+      "sha256": "e151b70d5296e065b452edaa2428983cbeb7dbbe30dbe87d74713be82ca7a204"
     },
     {
       "id": "course-reinforcement-learning",
       "title": "Reinforcement learning",
       "description": "A policy selects actions to maximize expected cumulative reward.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2699,23 +2699,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4147,
+      "estimatedMinutes": 20,
+      "wordCount": 3931,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic110",
       "manifest": "courses/reinforcement-learning/course.json",
       "fileIndex": "courses/reinforcement-learning/files.json",
-      "downloadBytes": 35054,
-      "sha256": "56bce43a7fa5ea9fc0c0498de8d08fe7fe850ba0c17f90a23f519826777fe3e2"
+      "downloadBytes": 676531,
+      "sha256": "26e446163522ecccf1d1a57bd7ff2f97e3ee185da0773633bfa9ee50bc78251e"
     },
     {
       "id": "course-post-training-and-alignment",
       "title": "Post training and alignment",
       "description": "Demonstrations and preference feedback steer an already trained model toward desired behavior.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2726,22 +2726,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3966,
+      "wordCount": 3898,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic111",
       "manifest": "courses/post-training-and-alignment/course.json",
       "fileIndex": "courses/post-training-and-alignment/files.json",
-      "downloadBytes": 34181,
-      "sha256": "84524e700128456d701a24e9ce593617412d303a81fcc908855ca59202737034"
+      "downloadBytes": 704854,
+      "sha256": "d67cc6640e6d7695fc5a0ea9761bbcc637bdb3e7feb2493625032e2cefbe0758"
     },
     {
       "id": "course-reasoning-models",
       "title": "Reasoning models",
       "description": "Some systems spend extra computation exploring or checking intermediate solutions.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2751,23 +2751,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4192,
+      "estimatedMinutes": 20,
+      "wordCount": 3916,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic112",
       "manifest": "courses/reasoning-models/course.json",
       "fileIndex": "courses/reasoning-models/files.json",
-      "downloadBytes": 35177,
-      "sha256": "0c7f5cbe825764ab068a47aebcebfbd3a2004f8d4ac1ff36859e5a4681d5d0c4"
+      "downloadBytes": 710464,
+      "sha256": "9f9b11d8bfa2711111dc94fcf85e0786daf34772a98357a6135737b6aebf6dd6"
     },
     {
       "id": "course-mixture-of-experts",
       "title": "Mixture of experts",
       "description": "A router selects a subset of expert networks for each token.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2777,23 +2777,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4152,
+      "estimatedMinutes": 20,
+      "wordCount": 3930,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic113",
       "manifest": "courses/mixture-of-experts/course.json",
       "fileIndex": "courses/mixture-of-experts/files.json",
-      "downloadBytes": 76003,
-      "sha256": "b4b1d63a511246fd866702585e2a151109e89be0c7949ee71b7d07613eb3d9c8"
+      "downloadBytes": 656796,
+      "sha256": "f8d39a624312f500ed112e5e375c090c9de2be66a783250204f57df286083bb1"
     },
     {
       "id": "course-multimodal-models",
       "title": "Multimodal models",
       "description": "Multimodal models align representations across text, images or audio.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2804,22 +2804,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3949,
+      "wordCount": 3943,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic114",
       "manifest": "courses/multimodal-models/course.json",
       "fileIndex": "courses/multimodal-models/files.json",
-      "downloadBytes": 33173,
-      "sha256": "4ffad053b3d89ead5fe7f1a1d0d9b4ff22eca16afda8596b360ccec85c2a1e8d"
+      "downloadBytes": 651373,
+      "sha256": "03c0ab197178528faa2750d825df520fce555b077afbba2eb4e0d0896578e713"
     },
     {
       "id": "course-ai-agents",
       "title": "AI agents",
       "description": "An agent alternates model decisions, tool actions and observations.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2829,23 +2829,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4147,
+      "estimatedMinutes": 20,
+      "wordCount": 3965,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic115",
       "manifest": "courses/ai-agents/course.json",
       "fileIndex": "courses/ai-agents/files.json",
-      "downloadBytes": 34737,
-      "sha256": "8ea58abe805a037cc6a0f331e2a5473c613ab058adf31f25d086bd706afa7704"
+      "downloadBytes": 769037,
+      "sha256": "d1549bc8793e105af6314bbd8b4df78204c51edecfc148254a791c9ca85300bb"
     },
     {
       "id": "course-world-models",
       "title": "World models",
       "description": "A world model predicts how a state changes after an action.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2855,23 +2855,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4098,
+      "estimatedMinutes": 20,
+      "wordCount": 3948,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic116",
       "manifest": "courses/world-models/course.json",
       "fileIndex": "courses/world-models/files.json",
-      "downloadBytes": 33292,
-      "sha256": "03a9042d801a7d28be07e5373217095b95a3347cf17bca231e72683367871314"
+      "downloadBytes": 810783,
+      "sha256": "7ae05f35003f7192d9e439f9b25bb96cf5b51d7a82078463a43d628af37758ef"
     },
     {
       "id": "course-robotics-and-physical-ai",
       "title": "Robotics and physical AI",
       "description": "Robots close a loop from perception through planning to action and new sensor readings.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2881,23 +2881,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4300,
+      "estimatedMinutes": 21,
+      "wordCount": 4095,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic117",
       "manifest": "courses/robotics-and-physical-ai/course.json",
       "fileIndex": "courses/robotics-and-physical-ai/files.json",
-      "downloadBytes": 192991,
-      "sha256": "93baa53a108669c5cc93ee63f6c369d0110b1d480b162ae14c85875302f9a0f3"
+      "downloadBytes": 744451,
+      "sha256": "650aee4e3a2b1ba4318708e7b811cdf8769510fb2ec3e23769a63a1d7e344784"
     },
     {
       "id": "course-gpu-architecture",
       "title": "GPU architecture",
       "description": "GPUs hide memory latency by switching among many groups of threads.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2907,23 +2907,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4284,
+      "estimatedMinutes": 20,
+      "wordCount": 3969,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic118",
       "manifest": "courses/gpu-architecture/course.json",
       "fileIndex": "courses/gpu-architecture/files.json",
-      "downloadBytes": 34667,
-      "sha256": "087bb54fec9328bcd6a146d12231fd2310c3804c8d67adfd45993a2c550a3e9a"
+      "downloadBytes": 652888,
+      "sha256": "27017dc580f0aab05dca3c4989d9b8e2f4a1df41379031098faebe41b2241e65"
     },
     {
       "id": "course-tensor-cores",
       "title": "Tensor cores",
       "description": "Tensor cores accelerate supported matrix operations at selected precisions.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2933,23 +2933,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4403,
+      "estimatedMinutes": 20,
+      "wordCount": 3993,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic119",
       "manifest": "courses/tensor-cores/course.json",
       "fileIndex": "courses/tensor-cores/files.json",
-      "downloadBytes": 35773,
-      "sha256": "3225524fc6a12c1e16d993216e1010db7a59bb97944282c6bed5a1179199f6bc"
+      "downloadBytes": 638874,
+      "sha256": "1ae012da6728717db3d0d8851e52bb0daa6c675372b1dfe9ec3df7b77801bb68"
     },
     {
       "id": "course-high-bandwidth-memory",
       "title": "High bandwidth memory",
       "description": "HBM stacks memory dies and uses wide interfaces close to the processor.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2959,23 +2959,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4235,
+      "estimatedMinutes": 21,
+      "wordCount": 4094,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic120",
       "manifest": "courses/high-bandwidth-memory/course.json",
       "fileIndex": "courses/high-bandwidth-memory/files.json",
-      "downloadBytes": 34891,
-      "sha256": "3f7522520fd2dca28456127649a9adc541dd0afc3e37adbcc8f78e52d3920b12"
+      "downloadBytes": 725519,
+      "sha256": "93fc6d415e9967e06a2044250906bccddf777de56f1d1d53694e2f6546d4068b"
     },
     {
       "id": "course-gpu-interconnects",
       "title": "GPU interconnects",
       "description": "GPU links carry activations, gradients and other shared data.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -2985,23 +2985,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4399,
+      "estimatedMinutes": 20,
+      "wordCount": 3912,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic121",
       "manifest": "courses/gpu-interconnects/course.json",
       "fileIndex": "courses/gpu-interconnects/files.json",
-      "downloadBytes": 116247,
-      "sha256": "5d2a1d363b38beb9af217273f20e9a201c8db45caa8c8a98c62e3feb9e3b8ec7"
+      "downloadBytes": 653314,
+      "sha256": "c715c7412531855a3d7d61d73fc2bb5b845a6d312282c53034c3c6588442fc55"
     },
     {
       "id": "course-distributed-computing",
       "title": "Distributed computing",
       "description": "Partitioning work introduces coordination, synchronization and potential stragglers.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3011,23 +3011,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4265,
+      "estimatedMinutes": 20,
+      "wordCount": 3878,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic122",
       "manifest": "courses/distributed-computing/course.json",
       "fileIndex": "courses/distributed-computing/files.json",
-      "downloadBytes": 35543,
-      "sha256": "d0efe7c5f2debe7984e804b6bd4f7d8bce8179f2093924d7da895cbe5acca2d5"
+      "downloadBytes": 744751,
+      "sha256": "461f72af0f692ce892546162e82dbe4db20b3da58f7a4f6bd8c6fe6afd339b2e"
     },
     {
       "id": "course-distributed-model-training",
       "title": "Distributed model training",
       "description": "Data parallelism replicates a model across batches. Tensor parallelism divides individual operations. Pipeline parallelism separates layers.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3037,23 +3037,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4470,
+      "estimatedMinutes": 20,
+      "wordCount": 3857,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic123",
       "manifest": "courses/distributed-model-training/course.json",
       "fileIndex": "courses/distributed-model-training/files.json",
-      "downloadBytes": 79967,
-      "sha256": "84b0deb9752b9c394528c6d37be7c10a30dc7b920e9486abda9e06b37f10bed5"
+      "downloadBytes": 672433,
+      "sha256": "a615380efd019861c0537fa6867248ae5878ec566c1e6153fe19a1df761c170d"
     },
     {
       "id": "course-ai-networking",
       "title": "AI networking",
       "description": "Synchronized GPU jobs often generate bursts during collectives.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3063,23 +3063,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4399,
+      "estimatedMinutes": 20,
+      "wordCount": 3912,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic124",
       "manifest": "courses/ai-networking/course.json",
       "fileIndex": "courses/ai-networking/files.json",
-      "downloadBytes": 116049,
-      "sha256": "2ca7334f854de6577d8482cfc7cf9b11245931f74cd530d210b219a37c03288b"
+      "downloadBytes": 653104,
+      "sha256": "3cd8c50306df37f6fbce9e1a7096d29259c0288692d4273717d466f1d265f49d"
     },
     {
       "id": "course-collective-communications",
       "title": "Collective communications",
       "description": "All-reduce combines contributions and returns the combined result to every rank.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3089,23 +3089,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4470,
+      "estimatedMinutes": 20,
+      "wordCount": 3857,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic125",
       "manifest": "courses/collective-communications/course.json",
       "fileIndex": "courses/collective-communications/files.json",
-      "downloadBytes": 79858,
-      "sha256": "324722130159bdebf4342fe2cd4db6cba8b2d16ded3a1aa63da93bf27d839617"
+      "downloadBytes": 672321,
+      "sha256": "c60c3dc0693a8dff7d18371db23ddec6cc477990390b08d73d02c437e5439526"
     },
     {
       "id": "course-scale-up-and-scale-out",
       "title": "Scale up and scale out",
       "description": "Scale-up tightly couples accelerators within a domain. Scale-out connects domains through a wider network.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3115,16 +3115,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4274,
+      "estimatedMinutes": 21,
+      "wordCount": 4007,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic126",
       "manifest": "courses/scale-up-and-scale-out/course.json",
       "fileIndex": "courses/scale-up-and-scale-out/files.json",
-      "downloadBytes": 253784,
-      "sha256": "bc184960e0d962141578d732723960632204783c33134bf55cc77d7b7d6fc50b"
+      "downloadBytes": 612454,
+      "sha256": "c7bfe5309ffff3d04fbefdcef99f94135500a70bc3fd108a725a761569857a9c"
     },
     {
       "id": "course-ai-data-centers",
@@ -3183,7 +3183,7 @@
       "title": "Inference optimization",
       "description": "Prompt processing handles many tokens together. Decoding generates successive tokens and reads cached state.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3193,23 +3193,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4288,
+      "estimatedMinutes": 20,
+      "wordCount": 3948,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic129",
       "manifest": "courses/inference-optimization/course.json",
       "fileIndex": "courses/inference-optimization/files.json",
-      "downloadBytes": 35991,
-      "sha256": "b0b76ee3e6396b05e71d924bc7d7d5b8b14fd19dd9768b449154d2393ccbfe15"
+      "downloadBytes": 634126,
+      "sha256": "c82146e83a59608240308590431f2b7df5c7dc1d28cc8168e27ff28217d12bcc"
     },
     {
       "id": "course-ai-accelerators",
       "title": "AI accelerators",
       "description": "Specialized chips devote more silicon to frequent operations and local data movement.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3220,22 +3220,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4160,
+      "wordCount": 4149,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic130",
       "manifest": "courses/ai-accelerators/course.json",
       "fileIndex": "courses/ai-accelerators/files.json",
-      "downloadBytes": 34640,
-      "sha256": "9627c5ac14113ccdceeed97b5838f72f55154f7b9fa5aaa2ddd106335257978d"
+      "downloadBytes": 736631,
+      "sha256": "d8d6c66dd9ea59fe74451b0dbc2ef5d37fd7aed21b307aee92f53081a47b57c7"
     },
     {
       "id": "course-frontier-model-training-costs",
       "title": "Frontier model training costs",
       "description": "Accelerator count times hours times effective hourly cost gives a first estimate for a training run.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3246,22 +3246,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4187,
+      "wordCount": 4057,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic131",
       "manifest": "courses/frontier-model-training-costs/course.json",
       "fileIndex": "courses/frontier-model-training-costs/files.json",
-      "downloadBytes": 173647,
-      "sha256": "2ca7387991da40a8d56b1535510aefe5c91fc49b0aa58f36ca6c557679eaf982"
+      "downloadBytes": 656766,
+      "sha256": "2f50eaa9079645250d18ef10eff9995882222210001e550611161a53d55ca35f"
     },
     {
       "id": "course-inference-economics",
       "title": "Inference economics",
       "description": "Serving cost depends on utilization, context length, output length and hardware.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3271,23 +3271,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4203,
+      "estimatedMinutes": 20,
+      "wordCount": 3889,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic132",
       "manifest": "courses/inference-economics/course.json",
       "fileIndex": "courses/inference-economics/files.json",
-      "downloadBytes": 226402,
-      "sha256": "75c0eadd7b33e7860f84042c7271938ab89217be664213671238a504c047dcb2"
+      "downloadBytes": 644379,
+      "sha256": "affae151730a89f3068231342c357914d01813226958a15ac35bc5a1d047148e"
     },
     {
       "id": "course-open-weights-vs-proprietary-ai",
       "title": "Open weights vs proprietary AI",
       "description": "Open weights allow local inspection and deployment subject to license. Training code and data may remain unavailable.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3297,23 +3297,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4159,
+      "estimatedMinutes": 20,
+      "wordCount": 3825,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic133",
       "manifest": "courses/open-weights-vs-proprietary-ai/course.json",
       "fileIndex": "courses/open-weights-vs-proprietary-ai/files.json",
-      "downloadBytes": 34852,
-      "sha256": "fe52aa2013f1a319e80923aef29c870aac983b34b101579017528cbd75d8f99f"
+      "downloadBytes": 695157,
+      "sha256": "e1883449e196d4e4351a03dafe29c654bb4486658ef6ea9c9ce8a8d1b980c2f0"
     },
     {
       "id": "course-sovereign-ai",
       "title": "Sovereign AI",
       "description": "Sovereign AI can mean domestic compute, control over data or local model capability.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3323,23 +3323,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4319,
+      "estimatedMinutes": 21,
+      "wordCount": 4016,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic134",
       "manifest": "courses/sovereign-ai/course.json",
       "fileIndex": "courses/sovereign-ai/files.json",
-      "downloadBytes": 247776,
-      "sha256": "cf873fa75b71fc58f0650945c426ddf9a151a838423cbb9eb626cb3e276c01fa"
+      "downloadBytes": 760989,
+      "sha256": "32c95fb066729d6a9997a82c71f44c906750d0c0e60fc3e889585c83698bb40b"
     },
     {
       "id": "course-ai-and-employment",
       "title": "AI and employment",
       "description": "Jobs bundle tasks with different exposure to automation.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3350,22 +3350,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3874,
+      "wordCount": 3831,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic135",
       "manifest": "courses/ai-and-employment/course.json",
       "fileIndex": "courses/ai-and-employment/files.json",
-      "downloadBytes": 32386,
-      "sha256": "b0cbe822e6dd923b017a549c4889c36e8e60fdddbd518e20f22810562130e107"
+      "downloadBytes": 733760,
+      "sha256": "905b4073757dde83699f43ab4418b7d08d085bfa80e5b6310e9087af69e71bf9"
     },
     {
       "id": "course-ai-national-security",
       "title": "AI national security",
       "description": "National security uses depend on reliability, accountability and secure access to compute.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3375,23 +3375,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4264,
+      "estimatedMinutes": 20,
+      "wordCount": 3887,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic136",
       "manifest": "courses/ai-national-security/course.json",
       "fileIndex": "courses/ai-national-security/files.json",
-      "downloadBytes": 35102,
-      "sha256": "d5733ec9042b70b7a4f956573dd4c8a61ddba4a61cff1a013cdfd8cf2f67cd9d"
+      "downloadBytes": 704294,
+      "sha256": "ac0ef80ebbca40187a2d715f6891582265b3b21ea58ca33524f128a54c9b6027"
     },
     {
       "id": "course-artificial-general-intelligence",
       "title": "Artificial general intelligence",
       "description": "Definitions of artificial general intelligence differ on breadth, autonomy and learning ability.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3401,23 +3401,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4073,
+      "estimatedMinutes": 20,
+      "wordCount": 3892,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic137",
       "manifest": "courses/artificial-general-intelligence/course.json",
       "fileIndex": "courses/artificial-general-intelligence/files.json",
-      "downloadBytes": 35990,
-      "sha256": "4308bd45b4ff191e5da0c2e8437f1bb629075ab7e8f7295b4b3f66de72520cc2"
+      "downloadBytes": 672217,
+      "sha256": "7734a29c0e302fc7738c98934f1928950c46e1afa70f96f942e7472b0764de33"
     },
     {
       "id": "course-ai-alignment-and-existential-risk",
       "title": "AI alignment and existential risk",
       "description": "Alignment concerns whether behavior follows intended objectives. Existential-risk estimates depend on contested future capabilities and control assumptions.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3427,23 +3427,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4073,
+      "estimatedMinutes": 20,
+      "wordCount": 3978,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic138",
       "manifest": "courses/ai-alignment-and-existential-risk/course.json",
       "fileIndex": "courses/ai-alignment-and-existential-risk/files.json",
-      "downloadBytes": 35239,
-      "sha256": "1b5b419aa81720e6ffb2d35903c17ac41493a6080d70b287d62753d3f376d3ff"
+      "downloadBytes": 740003,
+      "sha256": "e728c6e9fe1a0067ccd80a84a85433b4eaef8e6d8564dcf47363e3af53407c78"
     },
     {
       "id": "course-theories-of-intelligence",
       "title": "Theories of intelligence",
       "description": "General-factor theories describe shared performance across tasks. Other approaches emphasize specialized skills or adaptation.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3453,23 +3453,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4049,
+      "estimatedMinutes": 20,
+      "wordCount": 3953,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic139",
       "manifest": "courses/theories-of-intelligence/course.json",
       "fileIndex": "courses/theories-of-intelligence/files.json",
-      "downloadBytes": 35084,
-      "sha256": "bc56e33392aef1e86ba78ba2f1c811e8ad3d0da16c0cb9de5aec374dcdcd4082"
+      "downloadBytes": 787148,
+      "sha256": "3c943f754abacb626dfae1e5d44e82079beab145628fb58ad8cd81b1d37ac824"
     },
     {
       "id": "course-ai-scaling-limits",
       "title": "AI scaling limits",
       "description": "Larger training runs require chips, energy, data and efficient communication.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3479,23 +3479,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 29,
-      "wordCount": 5619,
+      "estimatedMinutes": 28,
+      "wordCount": 5577,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic140",
       "manifest": "courses/ai-scaling-limits/course.json",
       "fileIndex": "courses/ai-scaling-limits/files.json",
-      "downloadBytes": 566503,
-      "sha256": "0504dc2cee788de1303d86f60dfd62821a70bec0ea682c924dfb124d05c7fa66"
+      "downloadBytes": 1103143,
+      "sha256": "5f2c82adfe7e9f017c07d644e1960ffc00f1b6919debce6bf219c5bd34fcf06c"
     },
     {
       "id": "course-transistor-history",
       "title": "Transistor history",
       "description": "Transistors replaced many vacuum-tube functions with solid-state switching and amplification.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3506,22 +3506,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4243,
+      "wordCount": 4372,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic141",
       "manifest": "courses/transistor-history/course.json",
       "fileIndex": "courses/transistor-history/files.json",
-      "downloadBytes": 189701,
-      "sha256": "83b1a1fb7478f907963dcbfa0b5f8b1f06beaf75e7eac543ea38ff3af21debda"
+      "downloadBytes": 788623,
+      "sha256": "2446d9f4802932bf23a948e5d595184064e919264f33efec4f36d3903c02a769"
     },
     {
       "id": "course-semiconductor-physics",
       "title": "Semiconductor physics",
       "description": "Doping changes populations of mobile carriers. Electric fields can control conduction.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3532,15 +3532,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4239,
+      "wordCount": 4319,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic142",
       "manifest": "courses/semiconductor-physics/course.json",
       "fileIndex": "courses/semiconductor-physics/files.json",
-      "downloadBytes": 565494,
-      "sha256": "e7ebc6a1b83ccc6ff686e260c7b7270bd8fcf444bc310582ad224b903b398b6b"
+      "downloadBytes": 752668,
+      "sha256": "9b9b2379c07c2d234fa871f5d4b9fe87dc9756c7b1c4038b6e1e29e600bceeeb"
     },
     {
       "id": "course-silicon-wafers",
@@ -3573,7 +3573,7 @@
       "title": "Photolithography",
       "description": "Patterned light changes resist chemistry so selected areas can be processed.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3583,23 +3583,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3902,
+      "estimatedMinutes": 21,
+      "wordCount": 4192,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic144",
       "manifest": "courses/photolithography/course.json",
       "fileIndex": "courses/photolithography/files.json",
-      "downloadBytes": 494623,
-      "sha256": "dcf5b5ad0eb5e675bb4817245362c0b42a37f7e8b081aa60abad83e41b43fb97"
+      "downloadBytes": 666290,
+      "sha256": "8b7ce0de19b369a5a87e07cd76c0f3eb9071fc10fff0eb2c4ad005bbc1834d36"
     },
     {
       "id": "course-asml-euv",
       "title": "ASML EUV",
       "description": "EUV uses 13.5 nm radiation and reflective optics in vacuum.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3609,16 +3609,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4081,
+      "estimatedMinutes": 22,
+      "wordCount": 4273,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic145",
       "manifest": "courses/asml-euv/course.json",
       "fileIndex": "courses/asml-euv/files.json",
-      "downloadBytes": 373200,
-      "sha256": "3d26adeed90b48300d6ca0e71458e703f9cb67386e419c84dfde6bb94e6c64dc"
+      "downloadBytes": 737531,
+      "sha256": "dee1af484f35c3d830dfcab31fb019fa9a1e25664856616819ab50d085959d29"
     },
     {
       "id": "course-chip-fabrication",
@@ -3651,7 +3651,7 @@
       "title": "Process nodes",
       "description": "Modern node labels describe manufacturing generations rather than a single universal dimension.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3661,23 +3661,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4245,
+      "estimatedMinutes": 23,
+      "wordCount": 4451,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic147",
       "manifest": "courses/process-nodes/course.json",
       "fileIndex": "courses/process-nodes/files.json",
-      "downloadBytes": 265591,
-      "sha256": "a486f5bcdf83522503ced9e1515f27cb0e4677a074c1d2471e21a1936603a85b"
+      "downloadBytes": 847673,
+      "sha256": "10b1d42b0e239c4be5aaf79895aa6497172b0c94ac0a7ee536fdaeaceff964fc"
     },
     {
       "id": "course-manufacturing-yield",
       "title": "Manufacturing yield",
       "description": "Yield is the fraction of usable dies. Larger dies expose more area to random defects.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3687,23 +3687,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4138,
+      "estimatedMinutes": 22,
+      "wordCount": 4288,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic148",
       "manifest": "courses/manufacturing-yield/course.json",
       "fileIndex": "courses/manufacturing-yield/files.json",
-      "downloadBytes": 596844,
-      "sha256": "947e121896f07bb9ec75cc9456d3af97bf169ba9cd0be73e7c76fa290982bbf8"
+      "downloadBytes": 787601,
+      "sha256": "0855d7de5ecf3e72b1d54e2653c8f222539a1a363f1883b16a49f7c5027e3a48"
     },
     {
       "id": "course-advanced-packaging",
       "title": "Advanced packaging",
       "description": "Advanced packages connect multiple dies through dense wiring or stacking.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3713,23 +3713,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4086,
+      "estimatedMinutes": 22,
+      "wordCount": 4334,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic149",
       "manifest": "courses/advanced-packaging/course.json",
       "fileIndex": "courses/advanced-packaging/files.json",
-      "downloadBytes": 33282,
-      "sha256": "321738d6cc77b166bcc855cf5d54e04bdc64a004f9dda42cefcad5ca8b6b5052"
+      "downloadBytes": 764187,
+      "sha256": "41f317e8d9fc158aa5aa229e89f649b9dfe0760dc205f1bc28f5e9a9cfd83554"
     },
     {
       "id": "course-chiplets",
       "title": "Chiplets",
       "description": "Chiplets partition a design across smaller dies, sometimes on different nodes.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3739,23 +3739,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4135,
+      "estimatedMinutes": 22,
+      "wordCount": 4267,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic150",
       "manifest": "courses/chiplets/course.json",
       "fileIndex": "courses/chiplets/files.json",
-      "downloadBytes": 264572,
-      "sha256": "c1dfad88a639c4699fc727185e42556c25f7ea3cae9eee25ef33fb258b6ed34d"
+      "downloadBytes": 786855,
+      "sha256": "954342e7bb831d0495c70af3f37143a2f351d4d05a4fae7e48fc203fcb29d777"
     },
     {
       "id": "course-hbm-manufacturing",
       "title": "HBM manufacturing",
       "description": "HBM stacks tested memory dies with vertical connections.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3765,23 +3765,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4116,
+      "estimatedMinutes": 22,
+      "wordCount": 4316,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic151",
       "manifest": "courses/hbm-manufacturing/course.json",
       "fileIndex": "courses/hbm-manufacturing/files.json",
-      "downloadBytes": 264022,
-      "sha256": "7f5142c1a6a16ea1d610c3aa104305ce4a81910b3d7d012e2c550407f8124558"
+      "downloadBytes": 817871,
+      "sha256": "f988e3b604a1f05cde177603fc4bec8d51b389f540dd8ffd4a616fc1cdd00b55"
     },
     {
       "id": "course-tsmc-samsung-intel",
       "title": "TSMC Samsung Intel",
       "description": "TSMC focuses on foundry services. Samsung and Intel also design products.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3792,22 +3792,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4313,
+      "wordCount": 4256,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic152",
       "manifest": "courses/tsmc-samsung-intel/course.json",
       "fileIndex": "courses/tsmc-samsung-intel/files.json",
-      "downloadBytes": 230867,
-      "sha256": "ccc4522e0acbfb76060fe1377c1c43a3a95be4b8ae0902ea0a86f4c07e0714e4"
+      "downloadBytes": 823712,
+      "sha256": "7ad9884b8d80fc50c47d09c5eebb4a464976f8c6c744ad4bdb8de3bcf27c72cc"
     },
     {
       "id": "course-fabless-business-model",
       "title": "Fabless business model",
       "description": "Fabless firms design chips and contract fabrication.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3817,23 +3817,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4154,
+      "estimatedMinutes": 22,
+      "wordCount": 4241,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic153",
       "manifest": "courses/fabless-business-model/course.json",
       "fileIndex": "courses/fabless-business-model/files.json",
-      "downloadBytes": 208689,
-      "sha256": "3a11ad4928f3ae3e8b7b0d105c934dca02841ad2a8a71f77a4f7beb0afe24b40"
+      "downloadBytes": 826718,
+      "sha256": "cc3253e6701d0702666744e802a74245a391381b8e4ab5e55087f6f18052fb63"
     },
     {
       "id": "course-broadcom",
       "title": "Broadcom",
       "description": "Broadcom supplies switching silicon and custom accelerators among other products.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3843,23 +3843,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4320,
+      "estimatedMinutes": 21,
+      "wordCount": 4056,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic154",
       "manifest": "courses/broadcom/course.json",
       "fileIndex": "courses/broadcom/files.json",
-      "downloadBytes": 78089,
-      "sha256": "96ba9009f2444a733372dc626d5e4092203ed6eefc20ef2567c54460efbd4c5a"
+      "downloadBytes": 744903,
+      "sha256": "457f00144bc6029b154dea430905890bd60e9d9a741073c5112e502cd1744774"
     },
     {
       "id": "course-chipmaking-equipment",
       "title": "Chipmaking equipment",
       "description": "Deposition adds films, etching removes material and metrology measures results.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3869,23 +3869,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3964,
+      "estimatedMinutes": 22,
+      "wordCount": 4374,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic155",
       "manifest": "courses/chipmaking-equipment/course.json",
       "fileIndex": "courses/chipmaking-equipment/files.json",
-      "downloadBytes": 334428,
-      "sha256": "df4ee7ccb3d7973320e3797bd8fe01905b44ad32bfd9f68484ca26aacf6543c6"
+      "downloadBytes": 700659,
+      "sha256": "31e169f043b718d44f9e444d237a6599fe1c70b0b1bd9eaac4fbb148a850286b"
     },
     {
       "id": "course-china-semiconductor-industry",
       "title": "China semiconductor industry",
       "description": "China invests across design, fabrication and equipment supply.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3896,22 +3896,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4205,
+      "wordCount": 4360,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic156",
       "manifest": "courses/china-semiconductor-industry/course.json",
       "fileIndex": "courses/china-semiconductor-industry/files.json",
-      "downloadBytes": 472761,
-      "sha256": "74758078e1559056a277ab85205d92fa67ffecf240568c6f7e2dd972a38c3c21"
+      "downloadBytes": 805408,
+      "sha256": "4950d8e35147c72b92504a553d9cff98c48309c2cc53c2622d52c0beb2769242"
     },
     {
       "id": "course-chip-export-controls",
       "title": "Chip export controls",
       "description": "Controls may target equipment, performance levels, destinations or end users.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3922,22 +3922,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4189,
+      "wordCount": 4197,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic157",
       "manifest": "courses/chip-export-controls/course.json",
       "fileIndex": "courses/chip-export-controls/files.json",
-      "downloadBytes": 430443,
-      "sha256": "75d0615785569519d9df8344d6e757a120c8cdbaf1c33c0abe1bb932fa90d837"
+      "downloadBytes": 812937,
+      "sha256": "646b49e3e15a27a12f1b22bc568e21ebc79b7267ddee2225fce9cd9c99ac3b2d"
     },
     {
       "id": "course-moores-law",
       "title": "Moore’s law",
       "description": "Moore observed rapid growth in economically integrated component counts.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3947,16 +3947,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4191,
+      "estimatedMinutes": 22,
+      "wordCount": 4351,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic158",
       "manifest": "courses/moores-law/course.json",
       "fileIndex": "courses/moores-law/files.json",
-      "downloadBytes": 34824,
-      "sha256": "21c4423a2d8c4307c88d472e9a33ecf9a61e94ffad3ec7a362c98bc319b4ae57"
+      "downloadBytes": 778792,
+      "sha256": "ed5fa6ec518347d145fedbf8f91936f66025d592ce99a14cfeb4ee3da168c390"
     },
     {
       "id": "course-history-of-money",
@@ -4093,7 +4093,7 @@
       "title": "Inflation and deflation",
       "description": "Inflation measures change in a broad price index. Disinflation means prices rise more slowly, while deflation means they fall.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4104,15 +4104,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4077,
+      "wordCount": 4066,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic164",
       "manifest": "courses/inflation-and-deflation/course.json",
       "fileIndex": "courses/inflation-and-deflation/files.json",
-      "downloadBytes": 243571,
-      "sha256": "6ded69a1df4cff839a9fc6dc8682469ea14672a6baf73884cdb54e2411cc6910"
+      "downloadBytes": 419982,
+      "sha256": "cad5c7fc1bed740e413aea997e23a263d49d39c002248da08f06874fdefe24f0"
     },
     {
       "id": "course-treasury-bonds",
@@ -4327,7 +4327,7 @@
       "title": "Economic sanctions",
       "description": "Sanctions restrict specified transactions or access to assets and markets.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4338,22 +4338,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4138,
+      "wordCount": 4026,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic173",
       "manifest": "courses/economic-sanctions/course.json",
       "fileIndex": "courses/economic-sanctions/files.json",
-      "downloadBytes": 33398,
-      "sha256": "ae3f3a73a37280d42ea8322cf1b6f26a918a8642c46fb2ad9601a8c7aea08482"
+      "downloadBytes": 221366,
+      "sha256": "e5320d5a8098f0333cb76c3e2f8ec07b1900fc1fd35a1484e6640a154e72750a"
     },
     {
       "id": "course-swift-settlement",
       "title": "SWIFT settlement",
       "description": "SWIFT carries standardized instructions. Banks and settlement systems perform the underlying transfers.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4363,16 +4363,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4110,
+      "estimatedMinutes": 20,
+      "wordCount": 3998,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic174",
       "manifest": "courses/swift-settlement/course.json",
       "fileIndex": "courses/swift-settlement/files.json",
-      "downloadBytes": 33487,
-      "sha256": "cfdfecf83e5db26ab8b7d173ff9d87fbf0cee28bc1e513eb2c730ba8923195a6"
+      "downloadBytes": 221455,
+      "sha256": "86fee95449634403bfa90c6b79965efdc1f1243f8bf614048abea13b0fd92839"
     },
     {
       "id": "course-de-dollarization",
@@ -4431,7 +4431,7 @@
       "title": "Private equity",
       "description": "Buyout funds combine equity with borrowed funds to acquire businesses.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4442,15 +4442,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4058,
+      "wordCount": 4047,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic177",
       "manifest": "courses/private-equity/course.json",
       "fileIndex": "courses/private-equity/files.json",
-      "downloadBytes": 92140,
-      "sha256": "2847e744fecdaf6c99f374428d79c64a9b73ca2762d1f62e69071d1c04caeb7e"
+      "downloadBytes": 268551,
+      "sha256": "4739374126fed2f734a38e6db98ffe37c6c851d4be66c4c4fb77bee99470db3b"
     },
     {
       "id": "course-banking-crises",
@@ -4509,7 +4509,7 @@
       "title": "Productivity and growth",
       "description": "Output per hour can rise through capital investment, skills or better organization.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4520,15 +4520,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3909,
+      "wordCount": 3883,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic180",
       "manifest": "courses/productivity-and-growth/course.json",
       "fileIndex": "courses/productivity-and-growth/files.json",
-      "downloadBytes": 32438,
-      "sha256": "c42e1fa4255ee2af7ad0d189443538319bcfef952243ea241dcbfc2c15e3023b"
+      "downloadBytes": 587035,
+      "sha256": "b09cdea03832554108309e09abad8822471510629fa709d8bebac4ba9bd58fc5"
     },
     {
       "id": "course-military-strategy",
@@ -4665,7 +4665,7 @@
       "title": "Air superiority",
       "description": "Air superiority describes sufficient freedom to operate in a particular area and period.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4676,15 +4676,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3932,
+      "wordCount": 3870,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic186",
       "manifest": "courses/air-superiority/course.json",
       "fileIndex": "courses/air-superiority/files.json",
-      "downloadBytes": 31771,
-      "sha256": "a3f2075e67ecb4b7f739a65a6630439f2b5a68180ae9acb198542d91010a841e"
+      "downloadBytes": 245803,
+      "sha256": "84d664b10156848e72402d0750909d9cec2d9e9d1106e4d4875fdd442ece7b75"
     },
     {
       "id": "course-nuclear-deterrence",
@@ -4821,7 +4821,7 @@
       "title": "Intelligence agencies",
       "description": "Collection acquires information. Analysis assesses competing interpretations for policymakers.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4832,22 +4832,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3881,
+      "wordCount": 3878,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic192",
       "manifest": "courses/intelligence-agencies/course.json",
       "fileIndex": "courses/intelligence-agencies/files.json",
-      "downloadBytes": 33521,
-      "sha256": "f8ef7326df7ee5d77825c0957fe58b9214ef092d95af1fab60d689d092419efa"
+      "downloadBytes": 480336,
+      "sha256": "c04aab8ea12b9b54226786a58ea56bc1ed70fbb201b47af5186b4f44df857b64"
     },
     {
       "id": "course-economic-warfare",
       "title": "Economic warfare",
       "description": "Economic pressure aims to change incentives by restricting access to markets or inputs.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4857,16 +4857,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4222,
+      "estimatedMinutes": 21,
+      "wordCount": 4110,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic193",
       "manifest": "courses/economic-warfare/course.json",
       "fileIndex": "courses/economic-warfare/files.json",
-      "downloadBytes": 246790,
-      "sha256": "9a33e08b57b9388c50ac0c4348bba252bc63bbb64436c22af50242ac714d605d"
+      "downloadBytes": 434756,
+      "sha256": "a62f05ef89f5715eddc6e2ada1a3931d17a710917747316d51c077ae6b4f3db6"
     },
     {
       "id": "course-hybrid-warfare",
@@ -4899,7 +4899,7 @@
       "title": "Defense industrial base",
       "description": "Defense production depends on qualified suppliers, skilled labor and predictable orders.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4910,22 +4910,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4275,
+      "wordCount": 4323,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic195",
       "manifest": "courses/defense-industrial-base/course.json",
       "fileIndex": "courses/defense-industrial-base/files.json",
-      "downloadBytes": 219025,
-      "sha256": "38ca9e28e2b99182c3370fe39107aa1d7da6ba29f36aaafcdf93389cee599426"
+      "downloadBytes": 396067,
+      "sha256": "65b31c7547d4b0efbcdbf64f634d556e0e1c786bc91b40323ee77dc1e169138a"
     },
     {
       "id": "course-drone-warfare-history",
       "title": "Drone warfare history",
       "description": "Uncrewed aviation evolved from reconnaissance and target aircraft into diverse systems.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4936,15 +4936,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4115,
+      "wordCount": 4021,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic196",
       "manifest": "courses/drone-warfare-history/course.json",
       "fileIndex": "courses/drone-warfare-history/files.json",
-      "downloadBytes": 33458,
-      "sha256": "64da4d537c38b0b71e7d54de1df51a15682bd7692066d6218303d62c2c106b37"
+      "downloadBytes": 414285,
+      "sha256": "e06349373b7a8893090638684c7daef571fbca32338e30c5ec5e2f76a7552a70"
     },
     {
       "id": "course-space-security",
@@ -5263,7 +5263,7 @@
       "title": "Telecommunications sovereignty",
       "description": "Governments may seek domestic control over equipment, operations or standards.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5273,16 +5273,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4188,
+      "estimatedMinutes": 20,
+      "wordCount": 3955,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic209",
       "manifest": "courses/telecommunications-sovereignty/course.json",
       "fileIndex": "courses/telecommunications-sovereignty/files.json",
-      "downloadBytes": 35972,
-      "sha256": "9cdf7797e2c0d7bbe28752d50324f858cd2b465762c6b4b011e23c5f022ab370"
+      "downloadBytes": 377470,
+      "sha256": "5a6e1d743ef2167d3c56fedd514db2c6a6478cce0c5f68bbb9c9bd046690e3e8"
     },
     {
       "id": "course-internet-fragmentation",
@@ -5315,7 +5315,7 @@
       "title": "Cloud infrastructure",
       "description": "Cloud infrastructure pools compute, networking and storage behind service interfaces.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5325,23 +5325,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4151,
+      "estimatedMinutes": 20,
+      "wordCount": 3968,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic211",
       "manifest": "courses/cloud-infrastructure/course.json",
       "fileIndex": "courses/cloud-infrastructure/files.json",
-      "downloadBytes": 173059,
-      "sha256": "38a8a2ff4a70845afaac4597a6412f5be5037f6edbe5e46f7c5e7d4292cee02b"
+      "downloadBytes": 514260,
+      "sha256": "8e9d2f85a7bcab6beb1fbbb509a78d418d6b3d37f60743b9dd838556dbef1784"
     },
     {
       "id": "course-data-sovereignty",
       "title": "Data sovereignty",
       "description": "Data location and legal control overlap imperfectly.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5351,16 +5351,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4120,
+      "estimatedMinutes": 20,
+      "wordCount": 3887,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic212",
       "manifest": "courses/data-sovereignty/course.json",
       "fileIndex": "courses/data-sovereignty/files.json",
-      "downloadBytes": 34916,
-      "sha256": "df510b4c34b5031f4689ae9d60027365f7fe74dc47750960975b0b93a8f7aa68"
+      "downloadBytes": 376372,
+      "sha256": "767173a0b5091d11f69f8b1b8e3c663eb3f8e82f20f9b13a9027e76c1036a3ec"
     },
     {
       "id": "course-financial-network-infrastructure",
@@ -5731,7 +5731,7 @@
       "title": "Renaissance",
       "description": "Humanists studied ancient texts through language and comparison. Patrons funded art for devotion, reputation and authority.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5742,15 +5742,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4045,
+      "wordCount": 4090,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic227",
       "manifest": "courses/renaissance-short/course.json",
       "fileIndex": "courses/renaissance-short/files.json",
-      "downloadBytes": 33518,
-      "sha256": "6700395663a68f7642f3c9e082ec83d1a65e5dcc219e091f806427299cd6622f"
+      "downloadBytes": 204802,
+      "sha256": "d5bdf01c04058b6a79eb3047e0ea1f9562a972ea062a135f1b19c9be130c36b1"
     },
     {
       "id": "course-age-of-exploration",
@@ -5809,7 +5809,7 @@
       "title": "Industrial Revolution",
       "description": "Fossil energy, mechanization and factory organization expanded output per worker in key sectors.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5819,16 +5819,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3999,
+      "estimatedMinutes": 21,
+      "wordCount": 4033,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic230",
       "manifest": "courses/industrial-revolution/course.json",
       "fileIndex": "courses/industrial-revolution/files.json",
-      "downloadBytes": 277551,
-      "sha256": "e26537e92b840900a2059246638930a48f2da766daae9702dba9f4f46c0adcca"
+      "downloadBytes": 625244,
+      "sha256": "74f0407670c269412d98e88c98f2c2607d62a2e1ff1a898eb75cb97afb32d4ea"
     },
     {
       "id": "course-british-empire",
@@ -6095,7 +6095,7 @@
       "title": "Entropy",
       "description": "Entropy relates to how many microscopic configurations realize a macroscopic state.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6106,15 +6106,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 23,
-      "wordCount": 4467,
+      "wordCount": 4423,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic241",
       "manifest": "courses/entropy/course.json",
       "fileIndex": "courses/entropy/files.json",
-      "downloadBytes": 405428,
-      "sha256": "0d0727dcca9ace8e8e278e0eb8f8b147fd7e0e05b890a5e484728494e1905452"
+      "downloadBytes": 594134,
+      "sha256": "5194b811d76e9a5282adbe93171e6c0a5e53675a3e059424dc4d47664540ae10"
     },
     {
       "id": "course-electromagnetism",
@@ -6147,7 +6147,7 @@
       "title": "Nuclear fission and fusion",
       "description": "Splitting heavy nuclei or combining suitable light nuclei can release binding energy.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6158,22 +6158,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 29,
-      "wordCount": 5696,
+      "wordCount": 5652,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic243",
       "manifest": "courses/nuclear-fission-and-fusion/course.json",
       "fileIndex": "courses/nuclear-fission-and-fusion/files.json",
-      "downloadBytes": 768809,
-      "sha256": "824cbfdd41550760d5ce858d5d4c8e88970a09e0276a048175deeed54df900f5"
+      "downloadBytes": 957572,
+      "sha256": "c6dbdfa8b8d153be08bbdefe2b173bb6d603011fd60a24d02234b6d8349d0ee7"
     },
     {
       "id": "course-quantum-mechanics",
       "title": "Quantum mechanics",
       "description": "Quantum states assign amplitudes to outcomes. Amplitudes can reinforce or cancel before probabilities are calculated.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6183,16 +6183,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4263,
+      "estimatedMinutes": 21,
+      "wordCount": 4121,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic244",
       "manifest": "courses/quantum-mechanics/course.json",
       "fileIndex": "courses/quantum-mechanics/files.json",
-      "downloadBytes": 379306,
-      "sha256": "7825722aca46d4b0e8e4a0fcb732e6ffadd6d413311a060391f49e6cde9a7624"
+      "downloadBytes": 760778,
+      "sha256": "d1d4acdc4dc129a22150e861e3037c98bab38a909018a2be80eb07390625cc40"
     },
     {
       "id": "course-general-and-special-relativity",
@@ -6381,7 +6381,7 @@
       "title": "Lasers",
       "description": "Stimulated emission amplifies matched light in a gain medium.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6391,23 +6391,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3992,
+      "estimatedMinutes": 21,
+      "wordCount": 4140,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic252",
       "manifest": "courses/lasers/course.json",
       "fileIndex": "courses/lasers/files.json",
-      "downloadBytes": 220511,
-      "sha256": "a6ba8ac21d9510f267f8f105dbd3664b6bc40d05e2bc78cf7eede53cbf69db53"
+      "downloadBytes": 773527,
+      "sha256": "4bf24a8a22ac5634ea9aa7a9fbed30e82f8cba4a54b22e50743868ed482be5b6"
     },
     {
       "id": "course-fiber-optics",
       "title": "Fiber optics",
       "description": "A higher-index core guides optical modes along a fiber.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6418,15 +6418,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4332,
+      "wordCount": 4234,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic253",
       "manifest": "courses/fiber-optics/course.json",
       "fileIndex": "courses/fiber-optics/files.json",
-      "downloadBytes": 376269,
-      "sha256": "736a6fcc8119e92935d214456c93693ed15dbc2bae498c3f06fbcb4b95ed32e5"
+      "downloadBytes": 569005,
+      "sha256": "3b56b39fb94b197366c29f998689f27bef009b7bc9c547ce79e8f787a8e8348e"
     },
     {
       "id": "course-structural-engineering",
@@ -6511,7 +6511,7 @@
       "title": "Robotics and automation",
       "description": "Feedback compares measured state with a target and corrects deviation.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6521,16 +6521,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4278,
+      "estimatedMinutes": 21,
+      "wordCount": 4133,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic257",
       "manifest": "courses/robotics-and-automation/course.json",
       "fileIndex": "courses/robotics-and-automation/files.json",
-      "downloadBytes": 192670,
-      "sha256": "ea9c4440c05006f296341ab5a9113c45da1269e378e46ff8223643e2e5742bb8"
+      "downloadBytes": 537222,
+      "sha256": "50ebbca0cb96936ddba05f28186e1d5075017a11d744451686c2e88f4eb81044"
     },
     {
       "id": "course-orbital-mechanics",
@@ -6849,7 +6849,7 @@
       "title": "Planetary defense",
       "description": "Early discovery extends the time available to refine an orbit and assess possible deflection.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6859,16 +6859,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3951,
+      "estimatedMinutes": 21,
+      "wordCount": 4004,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic270",
       "manifest": "courses/planetary-defense/course.json",
       "fileIndex": "courses/planetary-defense/files.json",
-      "downloadBytes": 32420,
-      "sha256": "266501119271a57562b0df983e3f1319e946d5722159b0e04fad8e945dff4d8d"
+      "downloadBytes": 241268,
+      "sha256": "b04613f8f483c54b579ab2d10a3551de4e66e760cd456203b13251af793c2ccc"
     },
     {
       "id": "course-space-solar-power",
@@ -6927,7 +6927,7 @@
       "title": "Extraterrestrial intelligence",
       "description": "Searches constrain signals within particular frequencies, distances and observing times.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6938,15 +6938,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4025,
+      "wordCount": 4022,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic273",
       "manifest": "courses/extraterrestrial-intelligence/course.json",
       "fileIndex": "courses/extraterrestrial-intelligence/files.json",
-      "downloadBytes": 33834,
-      "sha256": "9b21f03fabc304382678778bd0f7035e40019cd870b3076512c5f38dbfd7ef5f"
+      "downloadBytes": 480649,
+      "sha256": "ec4e04dbbd60912aceacc9ffe96d5b39e0043ada5a37268c7da6548875d97fff"
     },
     {
       "id": "course-global-food-production",
@@ -7317,7 +7317,7 @@
       "title": "Agricultural automation",
       "description": "Guidance systems, sensors and automated application can target inputs more precisely.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7328,15 +7328,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4353,
+      "wordCount": 4293,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic288",
       "manifest": "courses/agricultural-automation/course.json",
       "fileIndex": "courses/agricultural-automation/files.json",
-      "downloadBytes": 324593,
-      "sha256": "09a2565adb4e7e207c027496d27d4fdfefa65616f1b8b5f5b4a507c029dde8a6"
+      "downloadBytes": 531495,
+      "sha256": "44ed85a4e22b5f94e9f01ee34bba7fec0608d548a891cab0ab3a191b9f46c3ea"
     },
     {
       "id": "course-fisheries",
@@ -7447,7 +7447,7 @@
       "title": "China demographics",
       "description": "Smaller entering cohorts and longer lives change China’s worker age distribution.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7458,22 +7458,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4192,
+      "wordCount": 4167,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic293",
       "manifest": "courses/china-demographics/course.json",
       "fileIndex": "courses/china-demographics/files.json",
-      "downloadBytes": 85044,
-      "sha256": "0c3479c120f3adbfe681746dc92a1e1c0872c43eef57ba301aa1068ed2fb74b7"
+      "downloadBytes": 429987,
+      "sha256": "a79f05f2fa9019662b508a4c4d578b4e8f6a9b93478f8e699cb76d4022ace8df"
     },
     {
       "id": "course-japan-demographics",
       "title": "Japan demographics",
       "description": "Japan’s aging coincides with regional population decline and changing workforce participation.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7484,22 +7484,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3955,
+      "wordCount": 3944,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic294",
       "manifest": "courses/japan-demographics/course.json",
       "fileIndex": "courses/japan-demographics/files.json",
-      "downloadBytes": 31282,
-      "sha256": "9a703ac2acab93960bc8abd2c63b2449c89c74dfe704e583c177234a6a9e9a2a"
+      "downloadBytes": 207695,
+      "sha256": "c98b01e9fc7794025968864a17da55b958f71ea2efde3e7e2151ad291a6133f1"
     },
     {
       "id": "course-india-demographics",
       "title": "India demographics",
       "description": "A growing working-age share can raise income per person if productive employment expands.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7510,15 +7510,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4102,
+      "wordCount": 4091,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic295",
       "manifest": "courses/india-demographics/course.json",
       "fileIndex": "courses/india-demographics/files.json",
-      "downloadBytes": 86713,
-      "sha256": "da54b5112c4d5f5d6c42c9b8f9ef89515dac04f0c8f1734c02a31963dd12eaec"
+      "downloadBytes": 263124,
+      "sha256": "b52a5e0c56a64fe394cef51cbdf5dd67bb7faf5911877c71f4d06fc9a3ce4b6a"
     },
     {
       "id": "course-africa-population",
@@ -7603,7 +7603,7 @@
       "title": "Labor force participation",
       "description": "The labor force includes employed people and active job seekers under standard definitions.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7614,22 +7614,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3976,
+      "wordCount": 3905,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic299",
       "manifest": "courses/labor-force-participation/course.json",
       "fileIndex": "courses/labor-force-participation/files.json",
-      "downloadBytes": 32453,
-      "sha256": "3b5413559b3a0b68fefd5b2cdaa6ba9036cba0dbb371b2b950f2469c183a5389"
+      "downloadBytes": 415768,
+      "sha256": "fb21a9e5b7aa7b17acaa2daca1bccd745bf0d82da6b639bd90e84af38979a798"
     },
     {
       "id": "course-social-mobility",
       "title": "Social mobility",
       "description": "Absolute mobility compares living standards across generations. Relative mobility compares ranks.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7640,15 +7640,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4042,
+      "wordCount": 4031,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic300",
       "manifest": "courses/social-mobility/course.json",
       "fileIndex": "courses/social-mobility/files.json",
-      "downloadBytes": 32546,
-      "sha256": "0175f75e3bd9c972bea564898ab31af579d48060a111bbc534258b3a2bdcb0e5"
+      "downloadBytes": 208959,
+      "sha256": "ea26eb492516ec256eed46fa12d90a804df21aad19fca071a8e7df2c25ba70c6"
     },
     {
       "id": "course-housing-affordability",
@@ -7707,7 +7707,7 @@
       "title": "Automation and labor shortages",
       "description": "Automation replaces some tasks and complements others.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7717,16 +7717,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4071,
+      "estimatedMinutes": 20,
+      "wordCount": 3983,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic303",
       "manifest": "courses/automation-and-labor-shortages/course.json",
       "fileIndex": "courses/automation-and-labor-shortages/files.json",
-      "downloadBytes": 191601,
-      "sha256": "63edf799a1b26e665d2ecbebd9b379de390d7dcaf99ca798caf7e2f732e2cffa"
+      "downloadBytes": 721691,
+      "sha256": "9b38dfbb51fab1241322b650da4043e452bea4ce8cb14d41999cd4c8d2b04687"
     },
     {
       "id": "course-demographics-and-military-power",
@@ -7759,7 +7759,7 @@
       "title": "Western philosophy origins",
       "description": "Early Greek philosophers sought general explanations of change, substance and knowledge.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-ideas-religion"
       ],
@@ -7770,15 +7770,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3990,
+      "wordCount": 3934,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic305",
       "manifest": "courses/western-philosophy-origins/course.json",
       "fileIndex": "courses/western-philosophy-origins/files.json",
-      "downloadBytes": 33143,
-      "sha256": "95d4c8c9e3d1c12bb5762fac77fcf5b3e7c6e206f143e331bebe9fba9196d00c"
+      "downloadBytes": 271112,
+      "sha256": "b3ee65c7d5ba5f2f45556ad9d61b19d2205c20ce27fa06cdf7976e0a50eab69b"
     },
     {
       "id": "course-socrates-plato-aristotle",
@@ -7811,7 +7811,7 @@
       "title": "Stoicism",
       "description": "Stoics located human flourishing in virtuous judgment and action amid uncertain circumstances.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-ideas-religion"
       ],
@@ -7822,22 +7822,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3980,
+      "wordCount": 3924,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic307",
       "manifest": "courses/stoicism/course.json",
       "fileIndex": "courses/stoicism/files.json",
-      "downloadBytes": 32418,
-      "sha256": "4cb9cff9c222818151e2d5da527c864da6cc141778ab2b129234415fdb44213c"
+      "downloadBytes": 270387,
+      "sha256": "a41ea13066cc24e89da35ebe13eb029ea663ee87fd970870dc5e0f4d36101d08"
     },
     {
       "id": "course-epistemology",
       "title": "Epistemology",
       "description": "Epistemology studies knowledge and justification. A true belief may result from luck.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-ideas-religion"
       ],
@@ -7848,22 +7848,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4110,
+      "wordCount": 4107,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic308",
       "manifest": "courses/epistemology/course.json",
       "fileIndex": "courses/epistemology/files.json",
-      "downloadBytes": 34281,
-      "sha256": "3080922af9d996b7ec07f47019a8aed4aa4137f889e7d566c9b7c8baf328db17"
+      "downloadBytes": 481096,
+      "sha256": "5aa0ab5b339b3c3c239a40f491caeebe3418d2e4f545a7908bade6604ab2bb66"
     },
     {
       "id": "course-logic",
       "title": "Logic",
       "description": "Validity means true premises would guarantee the conclusion. Soundness also requires true premises.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-ideas-religion"
       ],
@@ -7874,15 +7874,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4102,
+      "wordCount": 4046,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic309",
       "manifest": "courses/logic/course.json",
       "fileIndex": "courses/logic/files.json",
-      "downloadBytes": 159064,
-      "sha256": "0e77be8460ed7b763011f46975286904ea7828fc41fc4bf153e8f27b6a7f59df"
+      "downloadBytes": 397031,
+      "sha256": "2edf1c0caae19364f79fed215852172f2050376fb239c805c95aa6ab6549cdd8"
     },
     {
       "id": "course-christianity-history",
@@ -7915,7 +7915,7 @@
       "title": "Biblical archaeology",
       "description": "Archaeology compares settlements, inscriptions and physical remains with textual traditions.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-ideas-religion"
       ],
@@ -7926,15 +7926,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4112,
+      "wordCount": 4056,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic311",
       "manifest": "courses/biblical-archaeology/course.json",
       "fileIndex": "courses/biblical-archaeology/files.json",
-      "downloadBytes": 33995,
-      "sha256": "b492708de678a2336ed4407a92896feecffc0ac3a88687c2d337707e7b7380b4"
+      "downloadBytes": 271964,
+      "sha256": "9daef094f64408bb128a67a30bf4d51de01ac9a01107d9e27aaa9f4c61af0d88"
     },
     {
       "id": "course-old-testament-historical-context",
@@ -8045,7 +8045,7 @@
       "title": "Capitalism",
       "description": "Capitalism combines private control of productive assets with market exchange and investment for returns.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-ideas-religion"
       ],
@@ -8056,15 +8056,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4153,
+      "wordCount": 4198,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic316",
       "manifest": "courses/capitalism/course.json",
       "fileIndex": "courses/capitalism/files.json",
-      "downloadBytes": 190343,
-      "sha256": "0d79c0551c1b6fe0a4173adb43ba9c1b95c354f1d4c02d94896e1b7cc5ab5342"
+      "downloadBytes": 361625,
+      "sha256": "846b53e452a89242e69a873c6f6e7f87754695c5f217161dfb90a1be1972f5ba"
     },
     {
       "id": "course-socialism-and-communism",
@@ -8201,7 +8201,7 @@
       "title": "AI ethics",
       "description": "AI ethics examines competing values in design and deployment.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-ideas-religion"
       ],
@@ -8211,16 +8211,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4054,
+      "estimatedMinutes": 20,
+      "wordCount": 3987,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic322",
       "manifest": "courses/ai-ethics/course.json",
       "fileIndex": "courses/ai-ethics/files.json",
-      "downloadBytes": 33882,
-      "sha256": "ced0a56024b63c47ac647deffca5ec7e357d7236b4038af989836481bffffeb0"
+      "downloadBytes": 789743,
+      "sha256": "0b3cdf437306cff9d182c50e4817776c3e88f1eea03471523ecd527b20d03cc3"
     },
     {
       "id": "course-game-theory",
@@ -8253,7 +8253,7 @@
       "title": "Complex systems",
       "description": "Local interactions and feedback generate system-level patterns.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8264,22 +8264,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4139,
+      "wordCount": 4115,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic324",
       "manifest": "courses/complex-systems/course.json",
       "fileIndex": "courses/complex-systems/files.json",
-      "downloadBytes": 172625,
-      "sha256": "f083a5cf91c583d6b613d8bc7e7d0b4c313cf326bf77bffa904cf431ef68aaed"
+      "downloadBytes": 682004,
+      "sha256": "3dff21b9b37c69d886057c2d9d5ee04bbbe053a607bf5b43ace74788920618c3"
     },
     {
       "id": "course-butterfly-effect",
       "title": "Butterfly effect",
       "description": "Sensitive dependence means nearby initial states can diverge rapidly under deterministic rules.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8289,16 +8289,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4074,
+      "estimatedMinutes": 20,
+      "wordCount": 3937,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic325",
       "manifest": "courses/butterfly-effect/course.json",
       "fileIndex": "courses/butterfly-effect/files.json",
-      "downloadBytes": 33250,
-      "sha256": "0498657c9def8dfe8c8da6a1de267c3fa98dd09241c16593ec4b2baf86f0c4b3"
+      "downloadBytes": 720361,
+      "sha256": "69ce561b0202a4e87e8d0826480bf002309fcf01ee6f5396594bb978133a9cbd"
     },
     {
       "id": "course-network-effects",
@@ -8435,7 +8435,7 @@
       "title": "Creative destruction",
       "description": "Innovation shifts demand and resources toward new producers while destroying existing business models.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8446,22 +8446,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4021,
+      "wordCount": 4038,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic331",
       "manifest": "courses/creative-destruction/course.json",
       "fileIndex": "courses/creative-destruction/files.json",
-      "downloadBytes": 189123,
-      "sha256": "f236436ecb3a8206a8ebcf155c7f1fe37b5e74aad1e6ed26e27e120ccbf1959f"
+      "downloadBytes": 683593,
+      "sha256": "c425f150c54e5ebac7b8b7357dd95559ecb28eadc36bca33c1cdd9b32ea543d2"
     },
     {
       "id": "course-middle-income-trap",
       "title": "Middle income trap",
       "description": "Early growth through labor shifts and imitation may slow as wages rise.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8472,22 +8472,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4150,
+      "wordCount": 4079,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic332",
       "manifest": "courses/middle-income-trap/course.json",
       "fileIndex": "courses/middle-income-trap/files.json",
-      "downloadBytes": 34613,
-      "sha256": "c7a18b4b47d7d03ba7a6e6c967d0ef5da85d1df3ed346fa84e2e0da0569dbfcc"
+      "downloadBytes": 417928,
+      "sha256": "528c2e9571e1ea7747ff9d46f49cab61cc5b7ad1496d468d493c5c7890c456a4"
     },
     {
       "id": "course-thucydides-trap",
       "title": "Thucydides trap",
       "description": "The thesis argues that a rising power can alarm an established one and increase conflict risk.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8498,22 +8498,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4093,
+      "wordCount": 4128,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic333",
       "manifest": "courses/thucydides-trap/course.json",
       "fileIndex": "courses/thucydides-trap/files.json",
-      "downloadBytes": 145682,
-      "sha256": "8e495743d21b333881a366eb80d31ddb392c187fd730142ca33463a1a877cc6e"
+      "downloadBytes": 283714,
+      "sha256": "8aa356e1b0e1c3154d18695653e9874cb934742778fb2640fe2202eb314fdab2"
     },
     {
       "id": "course-jevons-paradox",
       "title": "Jevons paradox",
       "description": "Efficiency lowers the effective price of a service. Demand can rise enough to increase total resource use.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8523,23 +8523,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 29,
-      "wordCount": 5636,
+      "estimatedMinutes": 28,
+      "wordCount": 5403,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic334",
       "manifest": "courses/jevons-paradox/course.json",
       "fileIndex": "courses/jevons-paradox/files.json",
-      "downloadBytes": 757125,
-      "sha256": "174f1b50086f2148e6a979d78ff05777a6fc3fbe4fb8c9da197c042cdb20a668"
+      "downloadBytes": 1000764,
+      "sha256": "6942176ceab98a91d3a792af78e4b29e7a405f699a8563bcc8751039e2cd6d4c"
     },
     {
       "id": "course-lindy-effect",
       "title": "Lindy effect",
       "description": "For some long-lived phenomena, survival to an older age predicts a longer remaining lifetime.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8550,22 +8550,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4095,
+      "wordCount": 4148,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic335",
       "manifest": "courses/lindy-effect/course.json",
       "fileIndex": "courses/lindy-effect/files.json",
-      "downloadBytes": 33206,
-      "sha256": "7a42289ecdb78e7053ac95c220a5a92494c2fffcbb6c7d2d6e3b99f2ac00465a"
+      "downloadBytes": 242054,
+      "sha256": "2c619b852cee61b2e5e4593e5ba86413fda04f2cdf8a437ba3aab583cefb8b2e"
     },
     {
       "id": "course-black-swans",
       "title": "Black swans",
       "description": "Rare, consequential surprises often acquire convincing explanations after the fact.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8576,22 +8576,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4089,
+      "wordCount": 4104,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic336",
       "manifest": "courses/black-swans/course.json",
       "fileIndex": "courses/black-swans/files.json",
-      "downloadBytes": 215194,
-      "sha256": "04a7b2f2c2c267eaa521de7180118e1c9b459dcf1b2f67c5cb4418e8be3936c9"
+      "downloadBytes": 513616,
+      "sha256": "6063e89237a8070e2f0ec4afb126b3f5e99f62f534188d6827229f7405fffb54"
     },
     {
       "id": "course-second-order-thinking",
       "title": "Second order thinking",
       "description": "A policy changes behavior, which then changes the outcome again.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8602,22 +8602,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4078,
+      "wordCount": 4039,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic337",
       "manifest": "courses/second-order-thinking/course.json",
       "fileIndex": "courses/second-order-thinking/files.json",
-      "downloadBytes": 224435,
-      "sha256": "a5fbe778834ed2de8126c027421b54528da10d5c5a2bed6a225dde2ae513b407"
+      "downloadBytes": 398314,
+      "sha256": "28a909c7db0c5002c3810b6fd283becd9f9529986f4676a43ae6bb9c5e42d53f"
     },
     {
       "id": "course-bayesian-reasoning",
       "title": "Bayesian reasoning",
       "description": "Bayesian updating multiplies prior odds by a likelihood ratio.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8628,15 +8628,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4012,
+      "wordCount": 4023,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic338",
       "manifest": "courses/bayesian-reasoning/course.json",
       "fileIndex": "courses/bayesian-reasoning/files.json",
-      "downloadBytes": 34760,
-      "sha256": "9a2d86ef26e62bb6a4f0f5669e0cdcef22669955409ae2b2e9549b465dcafd9e"
+      "downloadBytes": 674412,
+      "sha256": "bb5d9d371abb629d562513fdb4a72d42340e2ef027f95a05293236901163f2b3"
     },
     {
       "id": "course-information-asymmetry",

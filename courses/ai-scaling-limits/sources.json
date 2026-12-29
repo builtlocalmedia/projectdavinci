@@ -1,32 +1,38 @@
 [
   {
-    "id": "source-ai-scaling-limits-001",
-    "label": "ourworldindata.org",
-    "url": "https://ourworldindata.org/scaling-up-ai",
+    "id": "source-ai-scaling-limits-001-p2-1",
+    "label": "Kaplan and colleagues — Scaling Laws for Neural Language Models, 2020",
+    "url": "https://arxiv.org/abs/2001.08361",
     "lessonId": "lesson-ai-scaling-limits-001"
   },
   {
-    "id": "source-ai-scaling-limits-001-reading-1",
-    "label": "Wikipedia contributors · Neural scaling law (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1385242056",
+    "id": "source-ai-scaling-limits-001-p2-2",
+    "label": "Hoffmann and colleagues — Training Compute-Optimal Large Language Models, 2022",
+    "url": "https://arxiv.org/abs/2203.15556",
     "lessonId": "lesson-ai-scaling-limits-001"
   },
   {
-    "id": "source-ai-scaling-limits-001-reading-2",
-    "label": "Wikipedia contributors · Deep learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392845319",
+    "id": "source-ai-scaling-limits-001-p2-3",
+    "label": "Jiang and colleagues — MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs, 2024",
+    "url": "https://arxiv.org/abs/2402.15627",
     "lessonId": "lesson-ai-scaling-limits-001"
   },
   {
-    "id": "source-ai-scaling-limits-002",
-    "label": "epoch.ai",
+    "id": "source-ai-scaling-limits-002-p2-1",
+    "label": "Cottier and colleagues — The rising costs of training frontier AI models, 2024",
+    "url": "https://arxiv.org/abs/2405.21015",
+    "lessonId": "lesson-ai-scaling-limits-002"
+  },
+  {
+    "id": "source-ai-scaling-limits-002-p2-2",
+    "label": "Epoch AI — companion analysis of hardware, rental and R&D cost estimation, 2024",
     "url": "https://epoch.ai/publications/how-much-does-it-cost-to-train-frontier-ai-models",
     "lessonId": "lesson-ai-scaling-limits-002"
   },
   {
-    "id": "source-ai-scaling-limits-002-reading-1",
-    "label": "Wikipedia contributors · GPT-3 (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392585613",
+    "id": "source-ai-scaling-limits-002-p2-3",
+    "label": "Hoffmann and colleagues — Training Compute-Optimal Large Language Models, 2022",
+    "url": "https://arxiv.org/abs/2203.15556",
     "lessonId": "lesson-ai-scaling-limits-002"
   },
   {
@@ -66,15 +72,27 @@
     "lessonId": "lesson-ai-scaling-limits-003"
   },
   {
-    "id": "source-ai-scaling-limits-004",
-    "label": "online.hbs.edu",
-    "url": "https://online.hbs.edu/blog/post/moores-law",
+    "id": "source-ai-scaling-limits-004-p2-1",
+    "label": "Gordon Moore: Cramming More Components onto Integrated Circuits, 1965 original paper",
+    "url": "https://www.computerhistory.org/semiconductor/assets/media/classic-papers-pdfs/Moore_1965_Article.pdf",
     "lessonId": "lesson-ai-scaling-limits-004"
   },
   {
-    "id": "source-ai-scaling-limits-004-reading-1",
-    "label": "Wikipedia contributors · Moore's law (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391059035",
+    "id": "source-ai-scaling-limits-004-p2-2",
+    "label": "Computer History Museum: Fairchild history and Moore's 1975 revision",
+    "url": "https://computerhistory.org/blog/fairchild-semiconductor-the-60th-anniversary-of-a-silicon-valley-legend/",
+    "lessonId": "lesson-ai-scaling-limits-004"
+  },
+  {
+    "id": "source-ai-scaling-limits-004-p2-3",
+    "label": "IBM Research: Dennard and colleagues, 1974 paper on MOSFET scaling relationships",
+    "url": "https://research.ibm.com/publications/design-of-ion-implanted-mosfets-with-very-small-physical-dimensions",
+    "lessonId": "lesson-ai-scaling-limits-004"
+  },
+  {
+    "id": "source-ai-scaling-limits-004-p2-4",
+    "label": "Intel: 2017 process-node naming and density discussion",
+    "url": "https://download.intel.com/newsroom/2021/archive/2017-03-28-editorials-lets-clear-up-node-naming-mess.pdf",
     "lessonId": "lesson-ai-scaling-limits-004"
   }
 ]

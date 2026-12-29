@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/air-superiority/course.json",
-    "bytes": 3171,
-    "sha256": "5ecb5c73fc797a57236cfbc9d6f608e2423efd20210db68844ce863ec2162f53"
+    "bytes": 3265,
+    "sha256": "2bff9f0660e154a68ef573612bc91dbe22304d332613d7d9469c89223d4517d8"
   },
   {
     "path": "courses/air-superiority/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/air-superiority/lessons/002.md",
-    "bytes": 6303,
-    "sha256": "a59bfc66c544e95d508fe7d41088c3de9f3e6a57e9a37be8dd1be893a6b104e9"
+    "bytes": 7118,
+    "sha256": "87b955c436f3a1c460314ac75479ede2296f6507f9f7996ab9d590da91e146c4"
   },
   {
     "path": "courses/air-superiority/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/air-superiority/sources.json",
-    "bytes": 2137,
-    "sha256": "76e2d3303dccb608892fadacc03b2e058bb1d2cb2f2fbe9d97e7ee76d0d7921b"
+    "bytes": 2312,
+    "sha256": "1a6bc9342f5f8a7b1b8e89527caf7cf84921c7e7c19df188b118dae4c91cff0d"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-control.png",
+    "bytes": 112872,
+    "sha256": "8587eec29bc0c1de1b4e70a35f3ce52bc39eb3bd680129896993db40b7e9cd9f"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-history.png",
+    "bytes": 99747,
+    "sha256": "dc3a0ae076f9051e9fb5d0a9a244e1314f68b97d74fb284d6ebaf92ca2338120"
   }
 ]

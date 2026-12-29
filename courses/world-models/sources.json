@@ -1,50 +1,68 @@
 [
   {
-    "id": "source-world-models-001",
-    "label": "www.nvidia.com",
-    "url": "https://www.nvidia.com/en-gb/glossary/world-models/",
+    "id": "source-world-models-001-p2-1",
+    "label": "Ha and Schmidhuber — World Models (2018)",
+    "url": "https://arxiv.org/abs/1803.10122",
     "lessonId": "lesson-world-models-001"
   },
   {
-    "id": "source-world-models-002",
-    "label": "introml.mit.edu",
-    "url": "https://introml.mit.edu/_static/spring24/LectureNotes/chapter_Reinforcement_learning.pdf#page=2",
+    "id": "source-world-models-001-p2-2",
+    "label": "Schrittwieser et al. — Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model (2019)",
+    "url": "https://arxiv.org/abs/1911.08265",
+    "lessonId": "lesson-world-models-001"
+  },
+  {
+    "id": "source-world-models-001-p2-3",
+    "label": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+    "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
+    "lessonId": "lesson-world-models-001"
+  },
+  {
+    "id": "source-world-models-002-p2-1",
+    "label": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+    "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
     "lessonId": "lesson-world-models-002"
   },
   {
-    "id": "source-world-models-003",
-    "label": "hai.stanford.edu",
-    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf?v=1784232215#page=53",
+    "id": "source-world-models-002-p2-2",
+    "label": "Mnih et al. — Playing Atari with Deep Reinforcement Learning (2013)",
+    "url": "https://arxiv.org/abs/1312.5602",
+    "lessonId": "lesson-world-models-002"
+  },
+  {
+    "id": "source-world-models-002-p2-3",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "lessonId": "lesson-world-models-002"
+  },
+  {
+    "id": "source-world-models-003-p2-1",
+    "label": "Brohan et al. — RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (2023)",
+    "url": "https://arxiv.org/abs/2307.15818",
     "lessonId": "lesson-world-models-003"
   },
   {
-    "id": "source-world-models-004",
-    "label": "dictionary.cambridge.org",
-    "url": "https://dictionary.cambridge.org/dictionary/english/butterfly-effect",
+    "id": "source-world-models-003-p2-2",
+    "label": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+    "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
+    "lessonId": "lesson-world-models-003"
+  },
+  {
+    "id": "source-world-models-003-p2-3",
+    "label": "Ha and Schmidhuber — World Models (2018)",
+    "url": "https://arxiv.org/abs/1803.10122",
+    "lessonId": "lesson-world-models-003"
+  },
+  {
+    "id": "source-world-models-004-p2-1",
+    "label": "Edward Lorenz, 1963 — Deterministic nonperiodic flow",
+    "url": "https://doi.org/10.1175/1520-0469(1963)020%3C0130:DNF%3E2.0.CO;2",
     "lessonId": "lesson-world-models-004"
   },
   {
-    "id": "source-world-models-001-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393295564",
-    "lessonId": "lesson-world-models-001"
-  },
-  {
-    "id": "source-world-models-002-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393295564",
-    "lessonId": "lesson-world-models-002"
-  },
-  {
-    "id": "source-world-models-003-reading-1",
-    "label": "Wikipedia contributors · Robot (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392822971",
-    "lessonId": "lesson-world-models-003"
-  },
-  {
-    "id": "source-world-models-004-reading-1",
-    "label": "Wikipedia contributors · Butterfly effect (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386267789",
+    "id": "source-world-models-004-p2-2",
+    "label": "MIT copy of Lorenz's original paper",
+    "url": "https://wind.mit.edu/~emanuel/Lorenz/EdLorenz/Deterministic_63.pdf",
     "lessonId": "lesson-world-models-004"
   }
 ]

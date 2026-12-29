@@ -3,7 +3,7 @@
   "title": "Chiplets",
   "description": "Chiplets partition a design across smaller dies, sometimes on different nodes.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4135,
+  "estimatedMinutes": 22,
+  "wordCount": 4267,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,10 +31,10 @@
       "title": "Chiplets",
       "markdown": "courses/chiplets/lessons/001.md",
       "sourceIds": [
-        "source-chiplets-001",
-        "source-chiplets-001-reading-1",
-        "source-chiplets-001-reading-2",
-        "source-chiplets-001-reading-3"
+        "source-chiplets-001-p2-1",
+        "source-chiplets-001-p2-2",
+        "source-chiplets-001-p2-3",
+        "source-chiplets-001-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chiplets",
@@ -64,8 +64,10 @@
       "title": "Advanced packaging",
       "markdown": "courses/chiplets/lessons/003.md",
       "sourceIds": [
-        "source-chiplets-003",
-        "source-chiplets-003-reading-1"
+        "source-chiplets-003-p2-1",
+        "source-chiplets-003-p2-2",
+        "source-chiplets-003-p2-3",
+        "source-chiplets-003-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-advanced-packaging",
@@ -79,8 +81,9 @@
       "title": "AI accelerators",
       "markdown": "courses/chiplets/lessons/004.md",
       "sourceIds": [
-        "source-chiplets-004",
-        "source-chiplets-004-reading-1"
+        "source-chiplets-004-p2-1",
+        "source-chiplets-004-p2-2",
+        "source-chiplets-004-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-accelerators",
@@ -97,7 +100,13 @@
   ],
   "assets": [
     "shared-assets/p1final-semi-yield-cost.png",
-    "shared-assets/p1final-semi-yield-poisson.png"
+    "shared-assets/p1final-semi-yield-poisson.png",
+    "shared-assets/p2-chip-chiplets-yield.png",
+    "shared-assets/p2-chip-chiplets-partition.png",
+    "shared-assets/p2-chip-packaging-wire-flip.png",
+    "shared-assets/p2-chip-packaging-2d3d.png",
+    "shared-assets/p2-infra-ai-accelerators-1.png",
+    "shared-assets/p2-infra-ai-accelerators-2.png"
   ],
   "sources": "courses/chiplets/sources.json",
   "quizzes": "courses/chiplets/quizzes.json",

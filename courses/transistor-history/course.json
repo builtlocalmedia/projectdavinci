@@ -3,7 +3,7 @@
   "title": "Transistor history",
   "description": "Transistors replaced many vacuum-tube functions with solid-state switching and amplification.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4243,
+  "wordCount": 4372,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "Transistor history",
       "markdown": "courses/transistor-history/lessons/001.md",
       "sourceIds": [
-        "source-transistor-history-001",
-        "source-transistor-history-001-reading-1"
+        "source-transistor-history-001-p2-1",
+        "source-transistor-history-001-p2-2",
+        "source-transistor-history-001-p2-3",
+        "source-transistor-history-001-p2-4",
+        "source-transistor-history-001-p2-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transistor-history",
@@ -62,8 +65,9 @@
       "title": "Quantum mechanics",
       "markdown": "courses/transistor-history/lessons/003.md",
       "sourceIds": [
-        "source-transistor-history-003",
-        "source-transistor-history-003-reading-1"
+        "source-transistor-history-003-p2-1",
+        "source-transistor-history-003-p2-2",
+        "source-transistor-history-003-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -77,8 +81,10 @@
       "title": "Moore’s law",
       "markdown": "courses/transistor-history/lessons/004.md",
       "sourceIds": [
-        "source-transistor-history-004",
-        "source-transistor-history-004-reading-1"
+        "source-transistor-history-004-p2-1",
+        "source-transistor-history-004-p2-2",
+        "source-transistor-history-004-p2-3",
+        "source-transistor-history-004-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-moores-law",
@@ -95,7 +101,13 @@
   ],
   "assets": [
     "shared-assets/p1final-semi-physics-bands.png",
-    "shared-assets/p1final-semi-physics-gate.png"
+    "shared-assets/p1final-semi-physics-gate.png",
+    "shared-assets/p2-chip-history-timeline.png",
+    "shared-assets/p2-chip-history-integration.png",
+    "shared-assets/p2-ext-quantum-photons.png",
+    "shared-assets/p2-ext-quantum-interference.png",
+    "shared-assets/p2-chip-moore-doubling.png",
+    "shared-assets/p2-chip-moore-power.png"
   ],
   "sources": "courses/transistor-history/sources.json",
   "quizzes": "courses/transistor-history/quizzes.json",

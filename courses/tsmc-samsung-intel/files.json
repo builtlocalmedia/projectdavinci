@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/tsmc-samsung-intel/course.json",
-    "bytes": 3440,
-    "sha256": "1fa4de627dd30ba961438d1f4eebde466b504f8f12d6c173e145ae86af073399"
+    "bytes": 3887,
+    "sha256": "3e5d19355814d772a9a362f34a06688159c62420f96c6ea6db48a2e661f9ab03"
   },
   {
     "path": "courses/tsmc-samsung-intel/lessons/001.md",
-    "bytes": 7294,
-    "sha256": "649042619eec519de2af4bdb0b9f2405f7be4d070a78325ffe1473970dcba792"
+    "bytes": 7750,
+    "sha256": "ef39397f512aa7455259f76f2b8b9b70c38eb24cef96565e632ed1fa9ae2a5fb"
   },
   {
     "path": "courses/tsmc-samsung-intel/lessons/002.md",
-    "bytes": 7302,
-    "sha256": "c21af52b43b0c152106fab216caf73f7b9e8f74b1a32f5c973cdf46180b3e1f6"
+    "bytes": 7713,
+    "sha256": "4215e5d164d37ec2b35e08ca80b6627f740a74e2fa6c080572f5e1c760dedd13"
   },
   {
     "path": "courses/tsmc-samsung-intel/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/tsmc-samsung-intel/lessons/004.md",
-    "bytes": 7073,
-    "sha256": "73529d55f70e04b54aa4f2bdb24c2618f705711858c3b7c1faeec3306a6bf202"
+    "bytes": 7242,
+    "sha256": "ee129970fd99ac5d281324b6f4b60d8d4062badc709136a52096fd1b71beeff6"
   },
   {
     "path": "courses/tsmc-samsung-intel/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/tsmc-samsung-intel/sources.json",
-    "bytes": 2860,
-    "sha256": "a658a2f1d6ff60b79d6587316e41e263a22090d2759d1b1e80bd50191eb1a9c5"
+    "bytes": 4280,
+    "sha256": "106231aecd4ac11b04fa5f62acc84e51e2fc653d8b862107efe5686e9ecd3c9e"
   },
   {
     "path": "shared-assets/p1final-semi-fab-flow.png",
@@ -45,8 +45,33 @@
     "sha256": "209de8a52e4b36f3de7ce94a576395fbd55aeda4693afd5cd569716e33cb6356"
   },
   {
-    "path": "shared-assets/pdv-13.png",
-    "bytes": 36700,
-    "sha256": "5e6c3791b0756de10c201d5e61b12e0c5ebca13c8a83069822e54a484a061568"
+    "path": "shared-assets/p2-chip-fabless-chain.png",
+    "bytes": 119161,
+    "sha256": "6c51c9c12f1edd2152f67471a449fb83ed93280794633618d9ad36a7c1b814c7"
+  },
+  {
+    "path": "shared-assets/p2-chip-fabless-utilization.png",
+    "bytes": 115590,
+    "sha256": "fa17071113f2231afcc6ac89dd241889bcbbf52b61101c1a55ed118c1dcff624"
+  },
+  {
+    "path": "shared-assets/p2-chip-foundries-intel-revenue.png",
+    "bytes": 92037,
+    "sha256": "84b3a81faccc53737f27e6b6d734a85b64ff1dc18b956a5ae0c4ccc0d9827998"
+  },
+  {
+    "path": "shared-assets/p2-chip-foundries-models.png",
+    "bytes": 106151,
+    "sha256": "03544e10f7974d20b6b599922685c6d5b1ada85ae7a9f1f79d7daba8c7176fe3"
+  },
+  {
+    "path": "shared-assets/p2-ext-taiwan-timeline.png",
+    "bytes": 106941,
+    "sha256": "559792604bc94b37388a97956bb8cb821ec80d9d675ea5cd3831cec4c77f9ce8"
+  },
+  {
+    "path": "shared-assets/p2-ext-taiwan-wafer.png",
+    "bytes": 85900,
+    "sha256": "3060d21f53e6b27d40485b8403f065ec3cb027e805d2056541fa17c3f5f3d20a"
   }
 ]

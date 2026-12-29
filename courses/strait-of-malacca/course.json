@@ -3,7 +3,7 @@
   "title": "Strait of Malacca",
   "description": "Malacca links the Indian Ocean to East Asian markets via Singapore. Diversion adds sea days.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4292,
+  "wordCount": 4327,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "China",
       "markdown": "courses/strait-of-malacca/lessons/002.md",
       "sourceIds": [
-        "source-strait-of-malacca-002",
-        "source-strait-of-malacca-002-reading-1"
+        "source-strait-of-malacca-002-p2-1",
+        "source-strait-of-malacca-002-p2-2",
+        "source-strait-of-malacca-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china",
@@ -98,9 +99,10 @@
   "assets": [
     "shared-assets/pdv-21.png",
     "shared-assets/pdv-2100.png",
-    "shared-assets/pdv-2.png",
     "shared-assets/p1-energy-spr-duration.png",
-    "shared-assets/p1-energy-spr-delivery.png"
+    "shared-assets/p1-energy-spr-delivery.png",
+    "shared-assets/p2-ext-china-timeline.png",
+    "shared-assets/p2-ext-china-value.png"
   ],
   "sources": "courses/strait-of-malacca/sources.json",
   "quizzes": "courses/strait-of-malacca/quizzes.json",

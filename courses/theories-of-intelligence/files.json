@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/theories-of-intelligence/course.json",
-    "bytes": 3552,
-    "sha256": "2048a223dd45229b0c0e4b277092b1d000249e0b8151f8aab329f1f9b8b3cb8d"
+    "bytes": 4122,
+    "sha256": "2eff7c391a166c431fc0554ae0119b38488d206d605b959918de0555d8c5b6c6"
   },
   {
     "path": "courses/theories-of-intelligence/lessons/001.md",
-    "bytes": 7122,
-    "sha256": "b40f6dd0435ca35b34b775871a44ba37b286e3ad2820283c7dc2c68f9f653e0e"
+    "bytes": 7251,
+    "sha256": "39712f59b99bb8718d4089a628ea6ad679f829127c7ea3c2466551cb46a9634d"
   },
   {
     "path": "courses/theories-of-intelligence/lessons/002.md",
-    "bytes": 6377,
-    "sha256": "c6435f4e9fa9171d5ae153418f4d1d49cc4b438366fcf897458657346e33c165"
+    "bytes": 7104,
+    "sha256": "77d68132ea4b9b2d5d8f5fa3360909c4cd021a12ca7117c9c92b92ace8f86ea2"
   },
   {
     "path": "courses/theories-of-intelligence/lessons/003.md",
-    "bytes": 7381,
-    "sha256": "bd6c5f446b5775df986d663cf0210519c18342766d5e4a52613719ee150bea49"
+    "bytes": 6578,
+    "sha256": "828fcea7b06c4fe7bdd4830e7e4a8f6f9c3e12e69ce7e15441469ce650e08110"
   },
   {
     "path": "courses/theories-of-intelligence/lessons/004.md",
-    "bytes": 7254,
-    "sha256": "0af2edb1cfdf08593fcb833364113c24146a392827a69048308c14b4a2802ecf"
+    "bytes": 6784,
+    "sha256": "46b42c9c99086bd8752325867ef89f55afadb8bd6292aadca90be102a8e0e21d"
   },
   {
     "path": "courses/theories-of-intelligence/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/theories-of-intelligence/sources.json",
-    "bytes": 2198,
-    "sha256": "7ba5c4f80fef156102b7eed589ea960d4876280ac91834aac5e5b82515a04b8f"
+    "bytes": 2834,
+    "sha256": "51c54edae6487af5a5a06123d55fba2d06064c891c72477d159e9279ec11ae3c"
+  },
+  {
+    "path": "shared-assets/p2-ext-epistemology-clock.png",
+    "bytes": 110958,
+    "sha256": "c1b179eb38452f93c8831a289819c49221133f1609d9bf163e471f5ebd64518a"
+  },
+  {
+    "path": "shared-assets/p2-ext-epistemology-evidence.png",
+    "bytes": 126978,
+    "sha256": "6ad1198223fc16b35c23873346dee3413644113fe126e8dd35b49df9809c1bcd"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-a.png",
+    "bytes": 100000,
+    "sha256": "ff87e2c397d65f8e674e2948f45f2a1ece290ca2dbebd86cb8b0c5628861d587"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-b.png",
+    "bytes": 85021,
+    "sha256": "c304b0ff1e6c91a5aeb62fd30d9b3e9307b4751204499ccc8c344b03a5e77f93"
+  },
+  {
+    "path": "shared-assets/p2-infra-artificial-general-intelligence-1.png",
+    "bytes": 81209,
+    "sha256": "b5f79955ab38f508a1d63e03e4c07b3350b34a63ffb4cc7fed246b004e2acc3a"
+  },
+  {
+    "path": "shared-assets/p2-infra-artificial-general-intelligence-2.png",
+    "bytes": 107034,
+    "sha256": "7924c0771d9ed0375c9816f2c1bf4eb0fdc9816841f6c4eeaf9a1a148468d66c"
+  },
+  {
+    "path": "shared-assets/p2-infra-theories-of-intelligence-1.png",
+    "bytes": 70198,
+    "sha256": "7dfd4430535293a98b245e5c5ac328fa49cd7b25aea46583d0e10ec254c72ae4"
+  },
+  {
+    "path": "shared-assets/p2-infra-theories-of-intelligence-2.png",
+    "bytes": 68460,
+    "sha256": "8e4df3402d4ac3be9cb571594e08d99934b5a1b8f228a83133fbfdb08d23662d"
   }
 ]

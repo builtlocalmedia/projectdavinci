@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/creative-destruction/course.json",
-    "bytes": 3524,
-    "sha256": "eff0b48a6424d65874facba708b9353a1469651c71e011931a4629af01e6327f"
+    "bytes": 3837,
+    "sha256": "cde4531957e0467a92f0aca51a246498bc526dcd9aa038e97bdf4df290a7f080"
   },
   {
     "path": "courses/creative-destruction/lessons/001.md",
-    "bytes": 6463,
-    "sha256": "a8c7096d8b904f55df7d1a0261dc8666c852523377b82d7bc3b9a9b75b307e50"
+    "bytes": 7105,
+    "sha256": "43a81e0cb5cbd1abf9906b7fcafba0fa9f2a4af8c7998f09c83094e9ec84d3ef"
   },
   {
     "path": "courses/creative-destruction/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/creative-destruction/lessons/003.md",
-    "bytes": 6298,
-    "sha256": "7d8d476083eca90705ce96b33a6509c7fa248a08015405e2a83ddcad29e6ed74"
+    "bytes": 6611,
+    "sha256": "08d5df5b1ce250b67d3cbb298d99b15c46246d94563ed297db5c171e0ba609d0"
   },
   {
     "path": "courses/creative-destruction/lessons/004.md",
-    "bytes": 6337,
-    "sha256": "196a99a2b7c7ddcea8f7350d54d40232a2ae73795534b29424b49abceeff1c13"
+    "bytes": 6557,
+    "sha256": "7d2ea5c147215e571f584c205804c42cfdbb4a94f4d306362c5f7b54b69a3568"
   },
   {
     "path": "courses/creative-destruction/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/creative-destruction/sources.json",
-    "bytes": 2733,
-    "sha256": "b1121bbe1b944ab314b51f2ae071ac0b129ba8543e00afa92986db4b9372e10c"
+    "bytes": 2945,
+    "sha256": "9d4b15e16888127b5c083006c66ff4f787a28d7157bbdc8a15cd2aa0c3080af0"
   },
   {
     "path": "shared-assets/p1final-eng-industry-capacity.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-eng-industry-system.png",
     "bytes": 79595,
     "sha256": "ac53f0de902c3847bb5251aea4acb2deb0af76437ddcfa35ed0d8996047853ae"
+  },
+  {
+    "path": "shared-assets/p2-ext-destruction-cycle.png",
+    "bytes": 97056,
+    "sha256": "1867d77ab1dc16bff8a42b60767e5e6fa4d20a4f2c21c3eb529070bf12857fcd"
+  },
+  {
+    "path": "shared-assets/p2-ext-destruction-margin.png",
+    "bytes": 73059,
+    "sha256": "7fd5c99e19fc0ff4e95d865f9852065a94e9c511dc34f8400265599e15e44738"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-growth.png",
+    "bytes": 94778,
+    "sha256": "4d67d759502f788940587e53d96e53ac0ec42b5f9a52944478edeabe986e3715"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-loaves.png",
+    "bytes": 80966,
+    "sha256": "39110cbbff341262c5d51c80da6317d0d9b3d9eee71a9a33b2705f91bc5ce516"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-1.png",
+    "bytes": 63697,
+    "sha256": "9d9261749152169c193c0755b911c3a2f9eb6575c42909825793ecf874853b51"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-2.png",
+    "bytes": 82193,
+    "sha256": "9610916856c9180e7ad311bfb3cb2aaa0d66e6e7c84476a89d9976e702c63457"
   }
 ]

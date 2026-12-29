@@ -3,7 +3,7 @@
   "title": "Middle income trap",
   "description": "Early growth through labor shifts and imitation may slow as wages rise.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4150,
+  "wordCount": 4079,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/middle-income-trap/lessons/002.md",
       "sourceIds": [
-        "source-middle-income-trap-002",
-        "source-middle-income-trap-002-reading-1"
+        "source-middle-income-trap-002-p2-1",
+        "source-middle-income-trap-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -78,8 +78,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/middle-income-trap/lessons/004.md",
       "sourceIds": [
-        "source-middle-income-trap-004",
-        "source-middle-income-trap-004-reading-1"
+        "source-middle-income-trap-004-p2-1",
+        "source-middle-income-trap-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -94,7 +94,12 @@
     "course-jevons-paradox",
     "course-lindy-effect"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png",
+    "shared-assets/p2-ext-labor-productivity.png",
+    "shared-assets/p2-ext-labor-effects.png"
+  ],
   "sources": "courses/middle-income-trap/sources.json",
   "quizzes": "courses/middle-income-trap/quizzes.json",
   "guideId": "discipline-mental-models"

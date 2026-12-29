@@ -3,7 +3,7 @@
   "title": "Extraterrestrial intelligence",
   "description": "Searches constrain signals within particular frequencies, distances and observing times.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4025,
+  "wordCount": 4022,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Epistemology",
       "markdown": "courses/extraterrestrial-intelligence/lessons/003.md",
       "sourceIds": [
-        "source-extraterrestrial-intelligence-003",
-        "source-extraterrestrial-intelligence-003-reading-1"
+        "source-extraterrestrial-intelligence-003-p2-1",
+        "source-extraterrestrial-intelligence-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -76,8 +76,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/extraterrestrial-intelligence/lessons/004.md",
       "sourceIds": [
-        "source-extraterrestrial-intelligence-004",
-        "source-extraterrestrial-intelligence-004-reading-1"
+        "source-extraterrestrial-intelligence-004-p2-1",
+        "source-extraterrestrial-intelligence-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -92,7 +92,12 @@
     "course-satellites-in-orbit",
     "course-orbital-regimes"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-epistemology-clock.png",
+    "shared-assets/p2-ext-epistemology-evidence.png",
+    "shared-assets/p2-ext-bayes-tree.png",
+    "shared-assets/p2-ext-bayes-curve.png"
+  ],
   "sources": "courses/extraterrestrial-intelligence/sources.json",
   "quizzes": "courses/extraterrestrial-intelligence/quizzes.json",
   "guideId": "discipline-space"

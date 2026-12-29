@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/russia/course.json",
-    "bytes": 3424,
-    "sha256": "e6f97006e9ba83945164e107f278cb8aea44be03826ce44bf1597f963e5ff1d1"
+    "bytes": 3525,
+    "sha256": "1a9506fe6d3841abeaf7a040938cdef73daeee5e77e63715a515df6d4c724404"
   },
   {
     "path": "courses/russia/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/russia/lessons/004.md",
-    "bytes": 7084,
-    "sha256": "6d33d3ef554e5bfd1a2cd850a7b823d597e876f43bf80ce7da065bd210550341"
+    "bytes": 7076,
+    "sha256": "0b68c213e0ee688a880243fbf618474319c26d26dfac30acee8d4a538e1f4971"
   },
   {
     "path": "courses/russia/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/russia/sources.json",
-    "bytes": 2844,
-    "sha256": "948de6209db3fb7458f79f74d91a55cca808f68de23fa10d12f320b4a05d2b81"
+    "bytes": 2909,
+    "sha256": "7b39ce4357f32e93d5582b28192fe4ee3db154bb6268113b89d6d9c67d174e1e"
   },
   {
     "path": "shared-assets/audit-europe-flow.png",
@@ -63,5 +63,15 @@
     "path": "shared-assets/p1final-root-russia-net.png",
     "bytes": 59592,
     "sha256": "ff2bfab450d44a3fca83c13524f68226b55e16edf5a9a89f45ddaeddd2a7ccae"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-channels.png",
+    "bytes": 102208,
+    "sha256": "cb00314425dc1c28f3b835622f54160f19de70b00dd76530e51910c36a70c438"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-revenue.png",
+    "bytes": 85262,
+    "sha256": "4dc04a6ecacaf1e4fa54466632f665b9f2876dbea3aed4d543988f5af8a28482"
   }
 ]

@@ -1,62 +1,74 @@
 [
   {
-    "id": "source-gpu-architecture-001",
-    "label": "docs.nvidia.com",
-    "url": "https://docs.nvidia.com/deeplearning/performance/pdf/GPU-Performance-Background-User-Guide.pdf#page=6",
+    "id": "source-gpu-architecture-001-p2-1",
+    "label": "NVIDIA CUDA Programming Guide — grids, thread blocks, warps and execution model",
+    "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html",
     "lessonId": "lesson-gpu-architecture-001"
   },
   {
-    "id": "source-gpu-architecture-002",
-    "label": "people.maths.ox.ac.uk",
-    "url": "https://people.maths.ox.ac.uk/gilesm/cuda/lecs/lec5.pdf#page=2",
+    "id": "source-gpu-architecture-001-p2-2",
+    "label": "NVIDIA CUDA C++ Best Practices Guide — memory optimization and coalescing",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "lessonId": "lesson-gpu-architecture-001"
+  },
+  {
+    "id": "source-gpu-architecture-001-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-gpu-architecture-001"
+  },
+  {
+    "id": "source-gpu-architecture-002-p2-1",
+    "label": "NVIDIA — Programming Tensor Cores in CUDA 9, October 2017",
+    "url": "https://developer.nvidia.com/blog/?p=8496",
     "lessonId": "lesson-gpu-architecture-002"
   },
   {
-    "id": "source-gpu-architecture-003",
-    "label": "www.micron.com",
-    "url": "https://www.micron.com/products/memory/hbm",
+    "id": "source-gpu-architecture-002-p2-2",
+    "label": "NVIDIA PTX instruction set documentation — matrix multiply-accumulate shapes and operations",
+    "url": "https://docs.nvidia.com/cuda/parallel-thread-execution/",
+    "lessonId": "lesson-gpu-architecture-002"
+  },
+  {
+    "id": "source-gpu-architecture-002-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-gpu-architecture-002"
+  },
+  {
+    "id": "source-gpu-architecture-003-p2-1",
+    "label": "AMD — MI300X accelerator specifications: HBM3 capacity, interface and peak memory bandwidth",
+    "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
     "lessonId": "lesson-gpu-architecture-003"
   },
   {
-    "id": "source-gpu-architecture-004",
-    "label": "www.intel.com",
-    "url": "https://www.intel.com/content/www/us/en/learn/ai-accelerators.html",
+    "id": "source-gpu-architecture-003-p2-2",
+    "label": "NVIDIA CUDA C++ Best Practices Guide — device memory traffic and effective bandwidth",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "lessonId": "lesson-gpu-architecture-003"
+  },
+  {
+    "id": "source-gpu-architecture-003-p2-3",
+    "label": "Kwon and colleagues — Efficient Memory Management for Large Language Model Serving with PagedAttention, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "lessonId": "lesson-gpu-architecture-003"
+  },
+  {
+    "id": "source-gpu-architecture-004-p2-1",
+    "label": "Jouppi and colleagues — In-Datacenter Performance Analysis of a Tensor Processing Unit, 2017",
+    "url": "https://research.google/pubs/in-datacenter-performance-analysis-of-a-tensor-processing-unit/",
     "lessonId": "lesson-gpu-architecture-004"
   },
   {
-    "id": "source-gpu-architecture-001-reading-1",
-    "label": "Wikipedia contributors · Graphics processing unit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392068834",
-    "lessonId": "lesson-gpu-architecture-001"
+    "id": "source-gpu-architecture-004-p2-2",
+    "label": "NVIDIA — Programming Tensor Cores in CUDA 9, 2017",
+    "url": "https://developer.nvidia.com/blog/?p=8496",
+    "lessonId": "lesson-gpu-architecture-004"
   },
   {
-    "id": "source-gpu-architecture-002-reading-1",
-    "label": "Wikipedia contributors · Volta (microarchitecture) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1364515325",
-    "lessonId": "lesson-gpu-architecture-002"
-  },
-  {
-    "id": "source-gpu-architecture-002-reading-2",
-    "label": "Wikipedia contributors · Ampere (microarchitecture) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1372660346",
-    "lessonId": "lesson-gpu-architecture-002"
-  },
-  {
-    "id": "source-gpu-architecture-002-reading-3",
-    "label": "Wikipedia contributors · Matrix multiplication (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390326711",
-    "lessonId": "lesson-gpu-architecture-002"
-  },
-  {
-    "id": "source-gpu-architecture-003-reading-1",
-    "label": "Wikipedia contributors · High Bandwidth Memory (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388150425",
-    "lessonId": "lesson-gpu-architecture-003"
-  },
-  {
-    "id": "source-gpu-architecture-004-reading-1",
-    "label": "Wikipedia contributors · Neural processing unit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390339323",
+    "id": "source-gpu-architecture-004-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
     "lessonId": "lesson-gpu-architecture-004"
   }
 ]

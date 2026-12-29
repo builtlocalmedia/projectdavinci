@@ -3,7 +3,7 @@
   "title": "Fiber optics",
   "description": "A higher-index core guides optical modes along a fiber.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4332,
+  "wordCount": 4234,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,8 @@
       "title": "Lasers",
       "markdown": "courses/fiber-optics/lessons/002.md",
       "sourceIds": [
-        "source-fiber-optics-002",
-        "source-fiber-optics-002-reading-1"
+        "source-fiber-optics-002-p2-1",
+        "source-fiber-optics-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lasers",
@@ -101,7 +101,9 @@
     "shared-assets/p1final-semi-fiber-guide.png",
     "shared-assets/p1final-semi-fiber-pulses.png",
     "shared-assets/p1final-semi-cables-system.png",
-    "shared-assets/p1final-semi-cables-capacity.png"
+    "shared-assets/p1final-semi-cables-capacity.png",
+    "shared-assets/p2-ext-laser-transitions.png",
+    "shared-assets/p2-ext-laser-resonator.png"
   ],
   "sources": "courses/fiber-optics/sources.json",
   "quizzes": "courses/fiber-optics/quizzes.json",

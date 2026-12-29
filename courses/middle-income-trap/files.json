@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/middle-income-trap/course.json",
-    "bytes": 3331,
-    "sha256": "497c40a29579f6ff8c7b2ba8b1f10de84e52ef783527f13777eb47e581641bba"
+    "bytes": 3534,
+    "sha256": "d736865932e7ed2116e4dd1e2a81aba9867707a29ca902b7af94c8ea44fabc09"
   },
   {
     "path": "courses/middle-income-trap/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/middle-income-trap/lessons/002.md",
-    "bytes": 6337,
-    "sha256": "196a99a2b7c7ddcea8f7350d54d40232a2ae73795534b29424b49abceeff1c13"
+    "bytes": 6557,
+    "sha256": "7d2ea5c147215e571f584c205804c42cfdbb4a94f4d306362c5f7b54b69a3568"
   },
   {
     "path": "courses/middle-income-trap/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/middle-income-trap/lessons/004.md",
-    "bytes": 6940,
-    "sha256": "051e2caf41c5eaefa25cef279504380a5c7276c6e2195b96ceecae40ac68ebde"
+    "bytes": 6715,
+    "sha256": "3a26310bba2c889c4b700b1e93d1aceab57060a029b54038f13885cf25e25bf2"
   },
   {
     "path": "courses/middle-income-trap/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/middle-income-trap/sources.json",
-    "bytes": 2439,
-    "sha256": "cb4ac0bdbd0813ebb288bea04b1d8d4ef1dacfe4f1910f77e658c6be302d5f91"
+    "bytes": 2551,
+    "sha256": "bc332983278f93c052154d1b30d2fdf9c846045785c64cf20483d67c9ad6490f"
+  },
+  {
+    "path": "shared-assets/p2-ext-labor-effects.png",
+    "bytes": 100784,
+    "sha256": "bbb7e995b87810b4c38e95d0fedaf7cb9d26b522922c0a538c287d241003e23f"
+  },
+  {
+    "path": "shared-assets/p2-ext-labor-productivity.png",
+    "bytes": 105802,
+    "sha256": "fb1b0747051e593cf00e8e57addf7921fe2fa2bbbc3a3aa73ff857a97a6b08ef"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-growth.png",
+    "bytes": 94778,
+    "sha256": "4d67d759502f788940587e53d96e53ac0ec42b5f9a52944478edeabe986e3715"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-loaves.png",
+    "bytes": 80966,
+    "sha256": "39110cbbff341262c5d51c80da6317d0d9b3d9eee71a9a33b2705f91bc5ce516"
   }
 ]

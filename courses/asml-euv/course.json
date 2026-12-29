@@ -3,7 +3,7 @@
   "title": "ASML EUV",
   "description": "EUV uses 13.5 nm radiation and reflective optics in vacuum.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4081,
+  "estimatedMinutes": 22,
+  "wordCount": 4273,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "ASML EUV",
       "markdown": "courses/asml-euv/lessons/001.md",
       "sourceIds": [
-        "source-asml-euv-001",
-        "source-asml-euv-001-reading-1"
+        "source-asml-euv-001-p2-1",
+        "source-asml-euv-001-p2-2",
+        "source-asml-euv-001-p2-3",
+        "source-asml-euv-001-p2-4",
+        "source-asml-euv-001-p2-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-asml-euv",
@@ -62,8 +65,8 @@
       "title": "Lasers",
       "markdown": "courses/asml-euv/lessons/003.md",
       "sourceIds": [
-        "source-asml-euv-003",
-        "source-asml-euv-003-reading-1"
+        "source-asml-euv-003-p2-1",
+        "source-asml-euv-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lasers",
@@ -98,7 +101,11 @@
     "shared-assets/p1final-semi-litho-flow.png",
     "shared-assets/p1final-semi-litho-overlay.png",
     "shared-assets/p1final-semi-controls-channels.png",
-    "shared-assets/p1final-semi-controls-stock.png"
+    "shared-assets/p1final-semi-controls-stock.png",
+    "shared-assets/p2-chip-euv-resolution.png",
+    "shared-assets/p2-chip-euv-path.png",
+    "shared-assets/p2-ext-laser-transitions.png",
+    "shared-assets/p2-ext-laser-resonator.png"
   ],
   "sources": "courses/asml-euv/sources.json",
   "quizzes": "courses/asml-euv/quizzes.json",

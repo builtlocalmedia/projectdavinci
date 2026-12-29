@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/ai-alignment-and-existential-risk/course.json",
-    "bytes": 3695,
-    "sha256": "5cb948ac62d6ab1f6c6c39230c948dd1289a7e9325a044557cfcaa2a096d2ba4"
+    "bytes": 4212,
+    "sha256": "4273d20275165bd7e95c523d24110303f8596163d0cd0e9e4ab74e2033349a11"
   },
   {
     "path": "courses/ai-alignment-and-existential-risk/lessons/001.md",
-    "bytes": 7102,
-    "sha256": "b12dded049e204e19e30a626125610fc163cbd122c6b93611cc809cc92982a69"
+    "bytes": 7418,
+    "sha256": "a968150a374e20238d20a25f72fdfa4ed546605465c6f3767b02b310d248ffa4"
   },
   {
     "path": "courses/ai-alignment-and-existential-risk/lessons/002.md",
-    "bytes": 6778,
-    "sha256": "0aaf7c42d036cb9796a79e0e9722031334e918eb04fab406d0f6c9c5c8208f7c"
+    "bytes": 7054,
+    "sha256": "0c0b786003ebbd33b7ae77bad2dcbf46f9b1cedbd100f193d4d075aab782b142"
   },
   {
     "path": "courses/ai-alignment-and-existential-risk/lessons/003.md",
-    "bytes": 7367,
-    "sha256": "654599aa12c19fcde79cadeab5f3b86dd255fe3a082c45f40679a910e1bffdb2"
+    "bytes": 6742,
+    "sha256": "4a4d45087a2f9e8f8bf547f85a469bba6c66b241e4486121bfb34eba2da254b5"
   },
   {
     "path": "courses/ai-alignment-and-existential-risk/lessons/004.md",
-    "bytes": 6789,
-    "sha256": "41a16074c4565d187fa022b5d93851d4f8b30947df1fa22bf73516fbb6e79442"
+    "bytes": 7158,
+    "sha256": "522696461982f2c8871db8234535ad72cabc3a56189836a86d54e7127b29fbb2"
   },
   {
     "path": "courses/ai-alignment-and-existential-risk/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/ai-alignment-and-existential-risk/sources.json",
-    "bytes": 2245,
-    "sha256": "2ec419262c5e17bcd6f6db1e9d31136e903eef7fa7af2fcd8c41ae7768c8da7b"
+    "bytes": 2608,
+    "sha256": "982b8c512f9f6ca1baf36796888561293271a8f446d63669de59dbabd8a669b5"
+  },
+  {
+    "path": "shared-assets/p2-ext-ethics-flags.png",
+    "bytes": 84027,
+    "sha256": "2eb59a43e60ea7082a902185342a9e05e5d06a25c674e14530beaad39740114d"
+  },
+  {
+    "path": "shared-assets/p2-ext-ethics-lifecycle.png",
+    "bytes": 103992,
+    "sha256": "023cf194fb12ba1428831f8a225e6ff86fed08bd6fc5f84800b70fb3f6e6ed84"
+  },
+  {
+    "path": "shared-assets/p2-found-ai-agents-a.png",
+    "bytes": 86848,
+    "sha256": "fc9705960984083085a242b55a4e264a9a3067c126e4b44c3f1359b39a659d39"
+  },
+  {
+    "path": "shared-assets/p2-found-ai-agents-b.png",
+    "bytes": 100067,
+    "sha256": "08b24354258f887dd12bcb947ab916f9645054a9664824bf7a68da9dbaf8c01a"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-a.png",
+    "bytes": 91069,
+    "sha256": "515923fe135515852ce28a499f78d39b03348c1e876b98911fed2eed93f11b7f"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-b.png",
+    "bytes": 74476,
+    "sha256": "a8e5cdb485a67a3f362085b7c7bac18c8f1f465eb0e68a90d1423cb775312dac"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-alignment-and-existential-risk-1.png",
+    "bytes": 85265,
+    "sha256": "29372ee3e0852aab573dbddffbaa777768a8ee5cc018759f2064964f532ac10d"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-alignment-and-existential-risk-2.png",
+    "bytes": 76404,
+    "sha256": "b5bc14fcf3dbd13670802f38506e1bbaaf858deee59623fbfd54b6174ee98349"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Japan demographics",
   "description": "Japan’s aging coincides with regional population decline and changing workforce participation.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3955,
+  "wordCount": 3944,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/japan-demographics/lessons/004.md",
       "sourceIds": [
-        "source-japan-demographics-004",
-        "source-japan-demographics-004-reading-1"
+        "source-japan-demographics-004-p2-1",
+        "source-japan-demographics-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -92,7 +92,10 @@
     "course-africa-population",
     "course-migration"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png"
+  ],
   "sources": "courses/japan-demographics/sources.json",
   "quizzes": "courses/japan-demographics/quizzes.json",
   "guideId": "discipline-demographics"

@@ -3,7 +3,7 @@
   "title": "Entropy",
   "description": "Entropy relates to how many microscopic configurations realize a macroscopic state.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 23,
-  "wordCount": 4467,
+  "wordCount": 4423,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -63,8 +63,9 @@
       "title": "Quantum mechanics",
       "markdown": "courses/entropy/lessons/003.md",
       "sourceIds": [
-        "source-entropy-003",
-        "source-entropy-003-reading-1"
+        "source-entropy-003-p2-1",
+        "source-entropy-003-p2-2",
+        "source-entropy-003-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -101,7 +102,9 @@
     "shared-assets/p1final-eng-thermo-flow.png",
     "shared-assets/p1final-eng-thermo-carnot.png",
     "shared-assets/p1final-eng-materials-chain.png",
-    "shared-assets/p1final-eng-materials-stress.png"
+    "shared-assets/p1final-eng-materials-stress.png",
+    "shared-assets/p2-ext-quantum-photons.png",
+    "shared-assets/p2-ext-quantum-interference.png"
   ],
   "sources": "courses/entropy/sources.json",
   "quizzes": "courses/entropy/quizzes.json",

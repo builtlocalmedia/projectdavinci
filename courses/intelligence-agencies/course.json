@@ -3,7 +3,7 @@
   "title": "Intelligence agencies",
   "description": "Collection acquires information. Analysis assesses competing interpretations for policymakers.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3881,
+  "wordCount": 3878,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/intelligence-agencies/lessons/002.md",
       "sourceIds": [
-        "source-intelligence-agencies-002",
-        "source-intelligence-agencies-002-reading-1"
+        "source-intelligence-agencies-002-p2-1",
+        "source-intelligence-agencies-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -62,8 +62,8 @@
       "title": "Epistemology",
       "markdown": "courses/intelligence-agencies/lessons/003.md",
       "sourceIds": [
-        "source-intelligence-agencies-003",
-        "source-intelligence-agencies-003-reading-1"
+        "source-intelligence-agencies-003-p2-1",
+        "source-intelligence-agencies-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -93,7 +93,12 @@
     "course-hybrid-warfare",
     "course-defense-industrial-base"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-bayes-tree.png",
+    "shared-assets/p2-ext-bayes-curve.png",
+    "shared-assets/p2-ext-epistemology-clock.png",
+    "shared-assets/p2-ext-epistemology-evidence.png"
+  ],
   "sources": "courses/intelligence-agencies/sources.json",
   "quizzes": "courses/intelligence-agencies/quizzes.json",
   "guideId": "discipline-strategy"

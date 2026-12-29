@@ -3,7 +3,7 @@
   "title": "Weights and biases",
   "description": "Weights scale inputs and a bias shifts the sum before activation.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4089,
+  "estimatedMinutes": 20,
+  "wordCount": 3998,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Weights and biases",
       "markdown": "courses/weights-and-biases/lessons/001.md",
       "sourceIds": [
-        "source-weights-and-biases-001",
-        "source-weights-and-biases-001-reading-1"
+        "source-weights-and-biases-001-p2-1",
+        "source-weights-and-biases-001-p2-2",
+        "source-weights-and-biases-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-weights-and-biases",
@@ -46,8 +47,9 @@
       "title": "Neural networks",
       "markdown": "courses/weights-and-biases/lessons/002.md",
       "sourceIds": [
-        "source-weights-and-biases-002",
-        "source-weights-and-biases-002-reading-1"
+        "source-weights-and-biases-002-p2-1",
+        "source-weights-and-biases-002-p2-2",
+        "source-weights-and-biases-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-neural-networks",
@@ -61,9 +63,8 @@
       "title": "Gradient descent",
       "markdown": "courses/weights-and-biases/lessons/003.md",
       "sourceIds": [
-        "source-weights-and-biases-003",
-        "source-weights-and-biases-003-reading-1",
-        "source-weights-and-biases-003-reading-2"
+        "source-weights-and-biases-003-p2-1",
+        "source-weights-and-biases-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gradient-descent",
@@ -77,8 +78,8 @@
       "title": "Backpropagation",
       "markdown": "courses/weights-and-biases/lessons/004.md",
       "sourceIds": [
-        "source-weights-and-biases-004",
-        "source-weights-and-biases-004-reading-1"
+        "source-weights-and-biases-004-p2-1",
+        "source-weights-and-biases-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-backpropagation",
@@ -93,7 +94,16 @@
     "course-backpropagation",
     "course-embeddings"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-found-weights-and-biases-a.png",
+    "shared-assets/p2-found-weights-and-biases-b.png",
+    "shared-assets/p2-found-neural-networks-a.png",
+    "shared-assets/p2-found-neural-networks-b.png",
+    "shared-assets/p2-found-gradient-descent-a.png",
+    "shared-assets/p2-found-gradient-descent-b.png",
+    "shared-assets/p2-found-backpropagation-a.png",
+    "shared-assets/p2-found-backpropagation-b.png"
+  ],
   "sources": "courses/weights-and-biases/sources.json",
   "quizzes": "courses/weights-and-biases/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

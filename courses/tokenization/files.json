@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/tokenization/course.json",
-    "bytes": 3174,
-    "sha256": "52ff6dbc2f3427ffa0b7b81ab1a0147e5fdb4611119b4db41d8511965e9def48"
+    "bytes": 3671,
+    "sha256": "f31550e46ce5760e36fef6053ba107c1bbcb7f867b0a93a9a7027c055725d6bd"
   },
   {
     "path": "courses/tokenization/lessons/001.md",
-    "bytes": 7096,
-    "sha256": "bee37b724c816a26bfdab78c9f6cca212ebd9a668b632a707370da8fbc183f12"
+    "bytes": 6798,
+    "sha256": "03db7c36c6aece4209cd1952fb04bff1d873ca979bca4ad73d7e43f48331e483"
   },
   {
     "path": "courses/tokenization/lessons/002.md",
-    "bytes": 6544,
-    "sha256": "8f6d118ac256f0b79cb0a47f6ed1703218281e974f1b0fdd9450a377248a4ad3"
+    "bytes": 6744,
+    "sha256": "bc9e9f0f0f8a519b34d7b725c1e47a0d0c774b11171b46cec9b5e74e9eec1ce1"
   },
   {
     "path": "courses/tokenization/lessons/003.md",
-    "bytes": 6664,
-    "sha256": "e44a1fc1e2b957538fea130186c961dd446df2d90a52e7afa70927f47dc52c77"
+    "bytes": 6840,
+    "sha256": "437640578ef5947da6125d2b36239b514867f1392d46b009434cfc40b6a5a80b"
   },
   {
     "path": "courses/tokenization/lessons/004.md",
-    "bytes": 7680,
-    "sha256": "40b11ba4032ab13501c4bad01ce37359a6018da5fef09bea3dcc0a2d2e9afb34"
+    "bytes": 7008,
+    "sha256": "a66c4bf5d8ea794bc2514079542269df3d61bbea450c79c0292d9ce6d774e006"
   },
   {
     "path": "courses/tokenization/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/tokenization/sources.json",
-    "bytes": 2058,
-    "sha256": "a888b147a93341d6ecaf7341622649ee0fba5dbdcffd998b7e201331835719c8"
+    "bytes": 2531,
+    "sha256": "d91a3621dc100da442df805d0e024ae7576a172af25d10d396ad7f16d9794259"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-a.png",
+    "bytes": 72553,
+    "sha256": "7c9577af14ad1e6ffb5f1e13f2c5892e9f9329a47306ae79a7ed501389e47047"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-b.png",
+    "bytes": 81168,
+    "sha256": "e65d6eb2bf83d81207394e70c527083ba44de1f97501b5f959bb387c303c6847"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-a.png",
+    "bytes": 74162,
+    "sha256": "99719d1a2e9f96634e171ed8c72d98b19820d2a6770f79f378294690b07a59b3"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-b.png",
+    "bytes": 71839,
+    "sha256": "07478a87b63d6c851b7538e16b6f685e2d8a3a4d7d838a367972e0b2a5f6246b"
+  },
+  {
+    "path": "shared-assets/p2-found-tokenization-a.png",
+    "bytes": 67290,
+    "sha256": "b7061efaabb4e60d0e09ab01b774d9eed08ac404f0d2cdea0fc742ad79b347f0"
+  },
+  {
+    "path": "shared-assets/p2-found-tokenization-b.png",
+    "bytes": 83359,
+    "sha256": "e13bd9999b6facbfeb38fb2504fe34766e163bf8fcfc44a8129d3ce27f2152ce"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-1.png",
+    "bytes": 69755,
+    "sha256": "45c612856b777313033bb2607c2d40af1015aab758bd0f7d32eb439982cd87da"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-2.png",
+    "bytes": 71442,
+    "sha256": "60b274d070c9fa7a01ffd99a462ec0a0119695bf12e35ae15a7e90a13f4c00a9"
   }
 ]

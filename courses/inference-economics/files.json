@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/inference-economics/course.json",
-    "bytes": 3539,
-    "sha256": "3c0db347d8e1ace271f43b8302eac8f686b1d9ac42995d699902c6b404d26247"
+    "bytes": 3830,
+    "sha256": "a400f07c9ce0af0aaf5c05dbec66b62ba658af2529a8e5e52ac63568d7028035"
   },
   {
     "path": "courses/inference-economics/lessons/001.md",
-    "bytes": 7680,
-    "sha256": "40b11ba4032ab13501c4bad01ce37359a6018da5fef09bea3dcc0a2d2e9afb34"
+    "bytes": 7008,
+    "sha256": "a66c4bf5d8ea794bc2514079542269df3d61bbea450c79c0292d9ce6d774e006"
   },
   {
     "path": "courses/inference-economics/lessons/002.md",
-    "bytes": 7702,
-    "sha256": "f88820d7c3d3cb8ad835a9d13b55fee12798ee4a8dbd82e3fcd5b4443bc1b35e"
+    "bytes": 6783,
+    "sha256": "4142a3c455940e33ac1dd18a0ba3b139ea666d38c524e426c3a4ca79acf5c394"
   },
   {
     "path": "courses/inference-economics/lessons/003.md",
-    "bytes": 7076,
-    "sha256": "b488a9c5830d2087b6e252105154961a40b288b9d46a6ede5789583d1fddde87"
+    "bytes": 6351,
+    "sha256": "e6939d519b8ad22370c6026445fa0cb709517342715c4a1cf7eb02343bf66307"
   },
   {
     "path": "courses/inference-economics/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/inference-economics/sources.json",
-    "bytes": 2575,
-    "sha256": "cb433d057e0cdf95061fd17115b242f6775a9504832db5edc0db4eea7fddee7f"
+    "bytes": 2614,
+    "sha256": "4527aac77eaaa9464f89fb9970f7aadfbb6c9ae10dda9a66c5d170859b892a94"
   },
   {
     "path": "shared-assets/audit-jevons-counterfactual.png",
@@ -45,8 +45,33 @@
     "sha256": "fd5590224043c223e7338c2b904ddef5966d5e2f8c4a56c6d6e7bd236b496e00"
   },
   {
-    "path": "shared-assets/pdv-324.png",
-    "bytes": 36894,
-    "sha256": "100b0d37f04c0edb7ed82e75d641e2980f95c09a4cd618146d051d9d85e64203"
+    "path": "shared-assets/p2-found-context-windows-a.png",
+    "bytes": 73687,
+    "sha256": "16408d9652a1ef4df7f098745738077428b0c8ad52dc4bafa3fb4e0cec96b415"
+  },
+  {
+    "path": "shared-assets/p2-found-context-windows-b.png",
+    "bytes": 101225,
+    "sha256": "b1f20de617c5d000d88cb3e412e121232fbc854a2063feaf302b4144e20a7c18"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-1.png",
+    "bytes": 69755,
+    "sha256": "45c612856b777313033bb2607c2d40af1015aab758bd0f7d32eb439982cd87da"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-2.png",
+    "bytes": 71442,
+    "sha256": "60b274d070c9fa7a01ffd99a462ec0a0119695bf12e35ae15a7e90a13f4c00a9"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-1.png",
+    "bytes": 65758,
+    "sha256": "e01c9aac74d5c2f2d5d549a68294b9b3042481ead7d2cbe781df577291558100"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-2.png",
+    "bytes": 74098,
+    "sha256": "c61b7fbeffd5c876c449454fb5aae59c34fb43f5a11256022b5c0cee1fa32676"
   }
 ]

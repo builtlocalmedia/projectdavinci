@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/multimodal-models/course.json",
-    "bytes": 3290,
-    "sha256": "169ce9a2ab4aefdcb45f68b6fdbc1b4c526b3841883e29f9f883ec23ee6d7ae0"
+    "bytes": 3862,
+    "sha256": "fcdf185412dcb27182532cd6e7d8f07287a11dd4e571c73f16e78c623bf51bc0"
   },
   {
     "path": "courses/multimodal-models/lessons/001.md",
-    "bytes": 6838,
-    "sha256": "6bcb41b1da983eb02c23b759263c7a4b5156c24a77acdbdeac578a0d19ae3330"
+    "bytes": 7134,
+    "sha256": "61a00541dca0be172e09530b6c47b0a677562a3453477525c68820285cbaa141"
   },
   {
     "path": "courses/multimodal-models/lessons/002.md",
-    "bytes": 6544,
-    "sha256": "8f6d118ac256f0b79cb0a47f6ed1703218281e974f1b0fdd9450a377248a4ad3"
+    "bytes": 6744,
+    "sha256": "bc9e9f0f0f8a519b34d7b725c1e47a0d0c774b11171b46cec9b5e74e9eec1ce1"
   },
   {
     "path": "courses/multimodal-models/lessons/003.md",
-    "bytes": 6664,
-    "sha256": "e44a1fc1e2b957538fea130186c961dd446df2d90a52e7afa70927f47dc52c77"
+    "bytes": 6840,
+    "sha256": "437640578ef5947da6125d2b36239b514867f1392d46b009434cfc40b6a5a80b"
   },
   {
     "path": "courses/multimodal-models/lessons/004.md",
-    "bytes": 6561,
-    "sha256": "54ae7ed63273faa20077ff49108d300e1bceac266866dda8e47cdb5c2109c39c"
+    "bytes": 7243,
+    "sha256": "b408220f02697112e88fa4088e1879ce185a758676359356691d469db8b82570"
   },
   {
     "path": "courses/multimodal-models/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/multimodal-models/sources.json",
-    "bytes": 2125,
-    "sha256": "cf410316465d0ad561a8152a7a74fafa79ea448f853ce3e918cc57fe2770aece"
+    "bytes": 2901,
+    "sha256": "00b56b4e2a068ced75ab4ef4f6c09af536248e4b5bc0ce147d5980003e879edb"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-a.png",
+    "bytes": 72553,
+    "sha256": "7c9577af14ad1e6ffb5f1e13f2c5892e9f9329a47306ae79a7ed501389e47047"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-b.png",
+    "bytes": 81168,
+    "sha256": "e65d6eb2bf83d81207394e70c527083ba44de1f97501b5f959bb387c303c6847"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-a.png",
+    "bytes": 74162,
+    "sha256": "99719d1a2e9f96634e171ed8c72d98b19820d2a6770f79f378294690b07a59b3"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-b.png",
+    "bytes": 71839,
+    "sha256": "07478a87b63d6c851b7538e16b6f685e2d8a3a4d7d838a367972e0b2a5f6246b"
+  },
+  {
+    "path": "shared-assets/p2-found-multimodal-models-a.png",
+    "bytes": 67201,
+    "sha256": "33a1137c3ed72bb7f5d9a001681b456983714002aec99ea05aeaab178100a125"
+  },
+  {
+    "path": "shared-assets/p2-found-multimodal-models-b.png",
+    "bytes": 81896,
+    "sha256": "51908121e5ac68f85c352043448b2c7b3d6dc5836b4aecd29687f6bb064ca006"
+  },
+  {
+    "path": "shared-assets/p2-found-robotics-and-physical-ai-a.png",
+    "bytes": 72110,
+    "sha256": "bc2b867ae52484dcb748b5b385b31564eea9131cfbe7b489ca585442631e7daf"
+  },
+  {
+    "path": "shared-assets/p2-found-robotics-and-physical-ai-b.png",
+    "bytes": 93185,
+    "sha256": "c36d5e009e876bc7b3dceddc6fd8bb00ce502625898bc3cb43e6a1a30f260d3e"
   }
 ]

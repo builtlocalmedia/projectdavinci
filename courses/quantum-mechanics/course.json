@@ -3,7 +3,7 @@
   "title": "Quantum mechanics",
   "description": "Quantum states assign amplitudes to outcomes. Amplitudes can reinforce or cancel before probabilities are calculated.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4263,
+  "estimatedMinutes": 21,
+  "wordCount": 4121,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Quantum mechanics",
       "markdown": "courses/quantum-mechanics/lessons/001.md",
       "sourceIds": [
-        "source-quantum-mechanics-001",
-        "source-quantum-mechanics-001-reading-1"
+        "source-quantum-mechanics-001-p2-1",
+        "source-quantum-mechanics-001-p2-2",
+        "source-quantum-mechanics-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -78,8 +79,8 @@
       "title": "Lasers",
       "markdown": "courses/quantum-mechanics/lessons/004.md",
       "sourceIds": [
-        "source-quantum-mechanics-004",
-        "source-quantum-mechanics-004-reading-1"
+        "source-quantum-mechanics-004-p2-1",
+        "source-quantum-mechanics-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lasers",
@@ -98,7 +99,11 @@
     "shared-assets/audit-em-flux.png",
     "shared-assets/audit-em-energy.png",
     "shared-assets/p1final-semi-physics-bands.png",
-    "shared-assets/p1final-semi-physics-gate.png"
+    "shared-assets/p1final-semi-physics-gate.png",
+    "shared-assets/p2-ext-quantum-photons.png",
+    "shared-assets/p2-ext-quantum-interference.png",
+    "shared-assets/p2-ext-laser-transitions.png",
+    "shared-assets/p2-ext-laser-resonator.png"
   ],
   "sources": "courses/quantum-mechanics/sources.json",
   "quizzes": "courses/quantum-mechanics/quizzes.json",

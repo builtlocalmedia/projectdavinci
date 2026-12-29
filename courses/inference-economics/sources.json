@@ -1,50 +1,50 @@
 [
   {
-    "id": "source-inference-economics-001",
-    "label": "hai.stanford.edu",
-    "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf?v=1763403967#page=65",
+    "id": "source-inference-economics-001-p2-1",
+    "label": "Kwon and colleagues — vLLM and PagedAttention, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
     "lessonId": "lesson-inference-economics-001"
   },
   {
-    "id": "source-inference-economics-001-reading-1",
-    "label": "Wikipedia contributors · Generative pre-trained transformer (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388896214",
+    "id": "source-inference-economics-001-p2-2",
+    "label": "Yu and colleagues — Orca iteration-level scheduling, 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
     "lessonId": "lesson-inference-economics-001"
   },
   {
-    "id": "source-inference-economics-002",
-    "label": "cloud.google.com",
-    "url": "https://cloud.google.com/discover/inference-optimization",
+    "id": "source-inference-economics-001-p2-3",
+    "label": "MLCommons — end-to-end inference benchmarking and defined service scenarios",
+    "url": "https://mlcommons.org/2026/08/endtoend-inference/",
+    "lessonId": "lesson-inference-economics-001"
+  },
+  {
+    "id": "source-inference-economics-002-p2-1",
+    "label": "Yu and colleagues — Orca: A Distributed Serving System for Transformer-Based Generative Models, 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
     "lessonId": "lesson-inference-economics-002"
   },
   {
-    "id": "source-inference-economics-002-reading-1",
-    "label": "Wikipedia contributors · Model compression (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1352523580",
+    "id": "source-inference-economics-002-p2-2",
+    "label": "Kwon and colleagues — PagedAttention and vLLM memory management, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
     "lessonId": "lesson-inference-economics-002"
   },
   {
-    "id": "source-inference-economics-002-reading-2",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
+    "id": "source-inference-economics-002-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
     "lessonId": "lesson-inference-economics-002"
   },
   {
-    "id": "source-inference-economics-003",
-    "label": "hsph.harvard.edu",
-    "url": "https://hsph.harvard.edu/advanced-learning-academy/news/context-window/",
+    "id": "source-inference-economics-003-p2-1",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-inference-economics-003"
   },
   {
-    "id": "source-inference-economics-003-reading-1",
-    "label": "Wikipedia contributors · Context window (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391398194",
-    "lessonId": "lesson-inference-economics-003"
-  },
-  {
-    "id": "source-inference-economics-003-reading-2",
-    "label": "Wikipedia contributors · Prompt engineering (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392016786",
+    "id": "source-inference-economics-003-p2-2",
+    "label": "Liu et al. — Lost in the Middle: How Language Models Use Long Contexts (2023)",
+    "url": "https://arxiv.org/abs/2307.03172",
     "lessonId": "lesson-inference-economics-003"
   },
   {

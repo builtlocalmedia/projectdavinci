@@ -1,50 +1,56 @@
 [
   {
-    "id": "source-post-training-and-alignment-001",
-    "label": "stem.elearning.unipd.it",
-    "url": "https://stem.elearning.unipd.it/pluginfile.php/1364553/mod_resource/content/1/08_LLM_and_post-training.pdf#page=5",
+    "id": "source-post-training-and-alignment-001-p2-1",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
     "lessonId": "lesson-post-training-and-alignment-001"
   },
   {
-    "id": "source-post-training-and-alignment-002",
-    "label": "introml.mit.edu",
-    "url": "https://introml.mit.edu/_static/spring24/LectureNotes/chapter_Reinforcement_learning.pdf#page=2",
+    "id": "source-post-training-and-alignment-001-p2-2",
+    "label": "Rafailov et al. — Direct Preference Optimization (2023)",
+    "url": "https://arxiv.org/abs/2305.18290",
+    "lessonId": "lesson-post-training-and-alignment-001"
+  },
+  {
+    "id": "source-post-training-and-alignment-002-p2-1",
+    "label": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+    "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
     "lessonId": "lesson-post-training-and-alignment-002"
   },
   {
-    "id": "source-post-training-and-alignment-003",
-    "label": "developers.openai.com",
-    "url": "https://developers.openai.com/api/docs/guides/reasoning",
+    "id": "source-post-training-and-alignment-002-p2-2",
+    "label": "Mnih et al. — Playing Atari with Deep Reinforcement Learning (2013)",
+    "url": "https://arxiv.org/abs/1312.5602",
+    "lessonId": "lesson-post-training-and-alignment-002"
+  },
+  {
+    "id": "source-post-training-and-alignment-002-p2-3",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "lessonId": "lesson-post-training-and-alignment-002"
+  },
+  {
+    "id": "source-post-training-and-alignment-003-p2-1",
+    "label": "Wei et al. — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2201.11903",
     "lessonId": "lesson-post-training-and-alignment-003"
   },
   {
-    "id": "source-post-training-and-alignment-004",
-    "label": "iep.utm.edu",
-    "url": "https://iep.utm.edu/ethics-of-artificial-intelligence/",
+    "id": "source-post-training-and-alignment-003-p2-2",
+    "label": "Turpin et al. — Language Models Don't Always Say What They Think (2023)",
+    "url": "https://arxiv.org/abs/2305.04388",
+    "lessonId": "lesson-post-training-and-alignment-003"
+  },
+  {
+    "id": "source-post-training-and-alignment-004-p2-1",
+    "label": "NIST AI Risk Management Framework 1.0, 2023",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
     "lessonId": "lesson-post-training-and-alignment-004"
   },
   {
-    "id": "source-post-training-and-alignment-001-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning from human feedback (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393273683",
-    "lessonId": "lesson-post-training-and-alignment-001"
-  },
-  {
-    "id": "source-post-training-and-alignment-002-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393295564",
-    "lessonId": "lesson-post-training-and-alignment-002"
-  },
-  {
-    "id": "source-post-training-and-alignment-003-reading-1",
-    "label": "Wikipedia contributors · Prompt engineering (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392016786",
-    "lessonId": "lesson-post-training-and-alignment-003"
-  },
-  {
-    "id": "source-post-training-and-alignment-004-reading-1",
-    "label": "Wikipedia contributors · Ethics of artificial intelligence (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392914525",
+    "id": "source-post-training-and-alignment-004-p2-2",
+    "label": "Chouldechova, 2017 — Fair prediction with disparate impact",
+    "url": "https://doi.org/10.1089/big.2016.0047",
     "lessonId": "lesson-post-training-and-alignment-004"
   }
 ]

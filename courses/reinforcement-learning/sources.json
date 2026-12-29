@@ -1,50 +1,68 @@
 [
   {
-    "id": "source-reinforcement-learning-001",
-    "label": "introml.mit.edu",
-    "url": "https://introml.mit.edu/_static/spring24/LectureNotes/chapter_Reinforcement_learning.pdf#page=2",
+    "id": "source-reinforcement-learning-001-p2-1",
+    "label": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+    "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
     "lessonId": "lesson-reinforcement-learning-001"
   },
   {
-    "id": "source-reinforcement-learning-002",
-    "label": "www.nvidia.com",
-    "url": "https://www.nvidia.com/en-gb/glossary/world-models/",
+    "id": "source-reinforcement-learning-001-p2-2",
+    "label": "Mnih et al. — Playing Atari with Deep Reinforcement Learning (2013)",
+    "url": "https://arxiv.org/abs/1312.5602",
+    "lessonId": "lesson-reinforcement-learning-001"
+  },
+  {
+    "id": "source-reinforcement-learning-001-p2-3",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "lessonId": "lesson-reinforcement-learning-001"
+  },
+  {
+    "id": "source-reinforcement-learning-002-p2-1",
+    "label": "Ha and Schmidhuber — World Models (2018)",
+    "url": "https://arxiv.org/abs/1803.10122",
     "lessonId": "lesson-reinforcement-learning-002"
   },
   {
-    "id": "source-reinforcement-learning-003",
-    "label": "stem.elearning.unipd.it",
-    "url": "https://stem.elearning.unipd.it/pluginfile.php/1364553/mod_resource/content/1/08_LLM_and_post-training.pdf#page=5",
+    "id": "source-reinforcement-learning-002-p2-2",
+    "label": "Schrittwieser et al. — Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model (2019)",
+    "url": "https://arxiv.org/abs/1911.08265",
+    "lessonId": "lesson-reinforcement-learning-002"
+  },
+  {
+    "id": "source-reinforcement-learning-002-p2-3",
+    "label": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+    "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
+    "lessonId": "lesson-reinforcement-learning-002"
+  },
+  {
+    "id": "source-reinforcement-learning-003-p2-1",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
     "lessonId": "lesson-reinforcement-learning-003"
   },
   {
-    "id": "source-reinforcement-learning-004",
-    "label": "internationalaisafetyreport.org",
-    "url": "https://internationalaisafetyreport.org/sites/default/files/2025-10/international_ai_safety_report_2025_english.pdf#page=105",
+    "id": "source-reinforcement-learning-003-p2-2",
+    "label": "Rafailov et al. — Direct Preference Optimization (2023)",
+    "url": "https://arxiv.org/abs/2305.18290",
+    "lessonId": "lesson-reinforcement-learning-003"
+  },
+  {
+    "id": "source-reinforcement-learning-004-p2-1",
+    "label": "Ouyang and colleagues — Training Language Models to Follow Instructions with Human Feedback, 2022",
+    "url": "https://arxiv.org/abs/2203.02155",
     "lessonId": "lesson-reinforcement-learning-004"
   },
   {
-    "id": "source-reinforcement-learning-001-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393295564",
-    "lessonId": "lesson-reinforcement-learning-001"
+    "id": "source-reinforcement-learning-004-p2-2",
+    "label": "International AI Safety Report 2025 — synthesis of general-purpose AI risk evidence",
+    "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+    "lessonId": "lesson-reinforcement-learning-004"
   },
   {
-    "id": "source-reinforcement-learning-002-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393295564",
-    "lessonId": "lesson-reinforcement-learning-002"
-  },
-  {
-    "id": "source-reinforcement-learning-003-reading-1",
-    "label": "Wikipedia contributors · Reinforcement learning from human feedback (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393273683",
-    "lessonId": "lesson-reinforcement-learning-003"
-  },
-  {
-    "id": "source-reinforcement-learning-004-reading-1",
-    "label": "Wikipedia contributors · AI alignment (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393476621",
+    "id": "source-reinforcement-learning-004-p2-3",
+    "label": "NIST — Artificial Intelligence Risk Management Framework: Generative AI Profile, 2024",
+    "url": "https://doi.org/10.6028/NIST.AI.600-1",
     "lessonId": "lesson-reinforcement-learning-004"
   }
 ]

@@ -1,56 +1,68 @@
 [
   {
-    "id": "source-tokenization-001",
-    "label": "huggingface.co",
-    "url": "https://huggingface.co/learn/llm-course/chapter2/4",
+    "id": "source-tokenization-001-p2-1",
+    "label": "Sennrich, Haddow and Birch — Neural Machine Translation of Rare Words with Subword Units (2016)",
+    "url": "https://aclanthology.org/P16-1162/",
     "lessonId": "lesson-tokenization-001"
   },
   {
-    "id": "source-tokenization-002",
-    "label": "www.cs.uic.edu",
-    "url": "https://www.cs.uic.edu/~asudeh/teaching/archive/cs516spring25/CS516-03-17.pdf#page=1",
+    "id": "source-tokenization-001-p2-2",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "lessonId": "lesson-tokenization-001"
+  },
+  {
+    "id": "source-tokenization-002-p2-1",
+    "label": "Mikolov et al. — Efficient Estimation of Word Representations in Vector Space (2013)",
+    "url": "https://arxiv.org/abs/1301.3781",
     "lessonId": "lesson-tokenization-002"
   },
   {
-    "id": "source-tokenization-003",
-    "label": "craft.stanford.edu",
-    "url": "https://craft.stanford.edu/resource/what-are-large-language-models-llms/",
+    "id": "source-tokenization-002-p2-2",
+    "label": "Google — Embeddings",
+    "url": "https://developers.google.com/machine-learning/crash-course/embeddings",
+    "lessonId": "lesson-tokenization-002"
+  },
+  {
+    "id": "source-tokenization-002-p2-3",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "lessonId": "lesson-tokenization-002"
+  },
+  {
+    "id": "source-tokenization-003-p2-1",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
     "lessonId": "lesson-tokenization-003"
   },
   {
-    "id": "source-tokenization-004",
-    "label": "hai.stanford.edu",
-    "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf?v=1763403967#page=65",
+    "id": "source-tokenization-003-p2-2",
+    "label": "Hoffmann et al. — Training Compute-Optimal Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "lessonId": "lesson-tokenization-003"
+  },
+  {
+    "id": "source-tokenization-003-p2-3",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "lessonId": "lesson-tokenization-003"
+  },
+  {
+    "id": "source-tokenization-004-p2-1",
+    "label": "Kwon and colleagues — vLLM and PagedAttention, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
     "lessonId": "lesson-tokenization-004"
   },
   {
-    "id": "source-tokenization-001-reading-1",
-    "label": "Wikipedia contributors · Byte-pair encoding (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1346605957",
-    "lessonId": "lesson-tokenization-001"
+    "id": "source-tokenization-004-p2-2",
+    "label": "Yu and colleagues — Orca iteration-level scheduling, 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
+    "lessonId": "lesson-tokenization-004"
   },
   {
-    "id": "source-tokenization-001-reading-2",
-    "label": "Wikipedia contributors · Language model (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388426769",
-    "lessonId": "lesson-tokenization-001"
-  },
-  {
-    "id": "source-tokenization-002-reading-1",
-    "label": "Wikipedia contributors · Word embedding (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391467987",
-    "lessonId": "lesson-tokenization-002"
-  },
-  {
-    "id": "source-tokenization-003-reading-1",
-    "label": "Wikipedia contributors · Large language model (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393451062",
-    "lessonId": "lesson-tokenization-003"
-  },
-  {
-    "id": "source-tokenization-004-reading-1",
-    "label": "Wikipedia contributors · Generative pre-trained transformer (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388896214",
+    "id": "source-tokenization-004-p2-3",
+    "label": "MLCommons — end-to-end inference benchmarking and defined service scenarios",
+    "url": "https://mlcommons.org/2026/08/endtoend-inference/",
     "lessonId": "lesson-tokenization-004"
   }
 ]

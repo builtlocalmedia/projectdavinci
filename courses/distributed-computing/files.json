@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/distributed-computing/course.json",
-    "bytes": 3432,
-    "sha256": "5fbd911dbb50dc5586ba196073b96eabc9f1c64fcc1b072be697070fb436445f"
+    "bytes": 3938,
+    "sha256": "978719d6768fa248fa67b3c4d5f3e3dea075bd9c720ee59bb79485ab1346d2df"
   },
   {
     "path": "courses/distributed-computing/lessons/001.md",
-    "bytes": 7402,
-    "sha256": "81a6f2f6a763db64b3851a2d0cb91c534add7204d72424f6e90ee9112f1a056a"
+    "bytes": 6557,
+    "sha256": "3780b2fa9b4885795eefe580fb781be3d1a641374b6ea90aed4ed4bfa52a6514"
   },
   {
     "path": "courses/distributed-computing/lessons/002.md",
-    "bytes": 7871,
-    "sha256": "9edb4eea76cd812edebf62c6b9fb92aa5399d87cbe34d22577e6c6b56230d8a3"
+    "bytes": 6394,
+    "sha256": "50cf358f1a7d2eb8747f6f23143ecef9d2e3d1803944aeaf7d9ecdbfceda919f"
   },
   {
     "path": "courses/distributed-computing/lessons/003.md",
-    "bytes": 6666,
-    "sha256": "2085d9fb8cf67205851b52d5cbdf4db11616e01883227a576d730a635c024864"
+    "bytes": 7071,
+    "sha256": "d56f0a032e2463651529373e9f542be3567d7960d62cb9aa32a21c409c668e47"
   },
   {
     "path": "courses/distributed-computing/lessons/004.md",
-    "bytes": 6825,
-    "sha256": "19f06aa0f5c49d021e4a34064f5730e2e643973fd2383609bde0c08ff1df66b5"
+    "bytes": 6888,
+    "sha256": "45b7890bd00df468a316c6da03402ee9aac8d6fee8240fbd69d17a9aef9f80a1"
   },
   {
     "path": "courses/distributed-computing/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/distributed-computing/sources.json",
-    "bytes": 2168,
-    "sha256": "9dd0a3b0f9cf684b2bba3349dce0e98cf0a03677b98f138555411539b6b9707a"
+    "bytes": 2787,
+    "sha256": "9d81c32cc0dcb2660804465dc220f12ffacedc53691c383081ead07bb71cb8b9"
+  },
+  {
+    "path": "shared-assets/p2-ext-complex-loops.png",
+    "bytes": 105946,
+    "sha256": "db1ac82b1c2040a1f3216ca3e34bafd6a667747067bc4724661e2b14ec5bbe81"
+  },
+  {
+    "path": "shared-assets/p2-ext-complex-network.png",
+    "bytes": 104509,
+    "sha256": "40c6809907bd79c84c137c0522c0ef1dea55b5fd5cb8f1a9861dc5941f8951fd"
+  },
+  {
+    "path": "shared-assets/p2-infra-collective-communications-1.png",
+    "bytes": 98979,
+    "sha256": "4b524a7f5068e692f63a2a846f24ee901c0d94610a6779cc1e04d37d0264e0f3"
+  },
+  {
+    "path": "shared-assets/p2-infra-collective-communications-2.png",
+    "bytes": 80307,
+    "sha256": "35c8da346d906cd02acbcd19fea5cea4cc60fb19a71a22d4405c33e7cef6a884"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-computing-1.png",
+    "bytes": 73657,
+    "sha256": "79ae10a5b18f38671d94ab698433ad9967ca52a99c703004a21761f862cc2a6a"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-computing-2.png",
+    "bytes": 77016,
+    "sha256": "2ceb3793c56fd32e43a80ac9eeb227d1adc527b58d0ec3108030cfb051fd0b5d"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-1.png",
+    "bytes": 92806,
+    "sha256": "86e52453c5a873d5c64d577f6ae990341160b8bc9975e28994e13d9238a4590e"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-2.png",
+    "bytes": 75311,
+    "sha256": "92b41c57f68a39d135810c5ef486ded35ec43476d505aca28361abba80eb6a30"
   }
 ]

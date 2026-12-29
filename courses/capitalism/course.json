@@ -3,7 +3,7 @@
   "title": "Capitalism",
   "description": "Capitalism combines private control of productive assets with market exchange and investment for returns.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4153,
+  "wordCount": 4198,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,8 +78,8 @@
       "title": "Creative destruction",
       "markdown": "courses/capitalism/lessons/004.md",
       "sourceIds": [
-        "source-capitalism-004",
-        "source-capitalism-004-reading-1"
+        "source-capitalism-004-p2-1",
+        "source-capitalism-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",
@@ -96,7 +96,9 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-industry-capacity.png",
-    "shared-assets/p1final-eng-industry-system.png"
+    "shared-assets/p1final-eng-industry-system.png",
+    "shared-assets/p2-ext-destruction-margin.png",
+    "shared-assets/p2-ext-destruction-cycle.png"
   ],
   "sources": "courses/capitalism/sources.json",
   "quizzes": "courses/capitalism/quizzes.json",

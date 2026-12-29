@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/telecommunications-sovereignty/course.json",
-    "bytes": 3620,
-    "sha256": "0f07126484b40b4bdbc049b8d907354b0560f134001a28a0b023cd2403b13142"
+    "bytes": 3883,
+    "sha256": "b0d69c6c6ddd172d9b27677e7c6d256a6c90067773607bf7a497c7a3184aa32d"
   },
   {
     "path": "courses/telecommunications-sovereignty/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/telecommunications-sovereignty/lessons/002.md",
-    "bytes": 6777,
-    "sha256": "1aac60e6eb4ec999f8afe305c8cb8ba6294a20bc51064c99560bf3899f22facd"
+    "bytes": 6896,
+    "sha256": "6a5786d5eb1ddbba0bc3f784a3fd66839b62a103de1fdcfd55a168747cd4970d"
   },
   {
     "path": "courses/telecommunications-sovereignty/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/telecommunications-sovereignty/lessons/004.md",
-    "bytes": 7711,
-    "sha256": "3722edbad357a776223d1547b7546fdcacab7f5a5261da97473a5818fbd68084"
+    "bytes": 7170,
+    "sha256": "2c55df368248484f47a3143fd222c626baa58603db129ffee2a5c6fd2ac366df"
   },
   {
     "path": "courses/telecommunications-sovereignty/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/telecommunications-sovereignty/sources.json",
-    "bytes": 2629,
-    "sha256": "282b8623a2d8e693564adf9a6402ca113a64a4c8c765a9a9dd2e3aef05365354"
+    "bytes": 3231,
+    "sha256": "7d10fce7d52157a80fa3cba34afa4063e4dc2e7ddbe6ce8c385b0b07d6e93d09"
+  },
+  {
+    "path": "shared-assets/p2-ext-sovereignty-lifecycle.png",
+    "bytes": 104368,
+    "sha256": "c9a724822383a6be94a4507d13768c6a5ce13265167507d3e57ec17b5b1934d5"
+  },
+  {
+    "path": "shared-assets/p2-ext-sovereignty-volume.png",
+    "bytes": 85760,
+    "sha256": "51981a7262449bbf9971ae4db36459f56887d1717d4e9bb65778915d4f419e7f"
+  },
+  {
+    "path": "shared-assets/p2-infra-sovereign-ai-1.png",
+    "bytes": 73960,
+    "sha256": "18bbc5e448b5b1cbdfaf6f9d5bd150d5b90cb8610eb77e38bc6136dd33b69f77"
+  },
+  {
+    "path": "shared-assets/p2-infra-sovereign-ai-2.png",
+    "bytes": 76291,
+    "sha256": "71700d5477e12fce458897c2e7248267ededb53d0eebffc7a6be23819f3a3838"
   }
 ]

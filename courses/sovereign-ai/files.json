@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/sovereign-ai/course.json",
-    "bytes": 3331,
-    "sha256": "f7ccc0ce7666531b43a5a84e2ce4728507bc597e3646ed022cec64b1df33862e"
+    "bytes": 3748,
+    "sha256": "9e7d3d06b8d6bb633da22b7d676ee0174157a360e1b50b92ade0fff9503a4fba"
   },
   {
     "path": "courses/sovereign-ai/lessons/001.md",
-    "bytes": 7711,
-    "sha256": "3722edbad357a776223d1547b7546fdcacab7f5a5261da97473a5818fbd68084"
+    "bytes": 7170,
+    "sha256": "2c55df368248484f47a3143fd222c626baa58603db129ffee2a5c6fd2ac366df"
   },
   {
     "path": "courses/sovereign-ai/lessons/002.md",
-    "bytes": 6841,
-    "sha256": "3bdefac6363f4010707ef3273593a9dc14207335b765182ba8a6705de6a1e580"
+    "bytes": 6802,
+    "sha256": "7757f4f3a0670084274f6da3d1fb3c642d0f3c88577c93ee6539f9762314942c"
   },
   {
     "path": "courses/sovereign-ai/lessons/003.md",
-    "bytes": 6777,
-    "sha256": "1aac60e6eb4ec999f8afe305c8cb8ba6294a20bc51064c99560bf3899f22facd"
+    "bytes": 6896,
+    "sha256": "6a5786d5eb1ddbba0bc3f784a3fd66839b62a103de1fdcfd55a168747cd4970d"
   },
   {
     "path": "courses/sovereign-ai/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/sovereign-ai/sources.json",
-    "bytes": 2223,
-    "sha256": "f1196a8ec7a54b657b44a97d956fe088faaa5362f8128873cd97eb938937485c"
+    "bytes": 3110,
+    "sha256": "ec6fc167a6283176edd28b64f1bd0b0f8d03425a829a7745d28f3325268dcd1a"
   },
   {
     "path": "shared-assets/p1final-semi-controls-channels.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-semi-controls-stock.png",
     "bytes": 101473,
     "sha256": "a82e77cc76599fa1704af01bed9894e1828052b1c93e2306255d58a3b38bb045"
+  },
+  {
+    "path": "shared-assets/p2-ext-sovereignty-lifecycle.png",
+    "bytes": 104368,
+    "sha256": "c9a724822383a6be94a4507d13768c6a5ce13265167507d3e57ec17b5b1934d5"
+  },
+  {
+    "path": "shared-assets/p2-ext-sovereignty-volume.png",
+    "bytes": 85760,
+    "sha256": "51981a7262449bbf9971ae4db36459f56887d1717d4e9bb65778915d4f419e7f"
+  },
+  {
+    "path": "shared-assets/p2-infra-open-weights-vs-proprietary-ai-1.png",
+    "bytes": 88725,
+    "sha256": "7b39505b419fb16cee862f84e6d0984b142b18a251df471d64dec007c5218ecd"
+  },
+  {
+    "path": "shared-assets/p2-infra-open-weights-vs-proprietary-ai-2.png",
+    "bytes": 82220,
+    "sha256": "8865b12aee8c9f2b0a58beb4575bf7f8ae29e725ed13adcfcde6b00e386917c9"
+  },
+  {
+    "path": "shared-assets/p2-infra-sovereign-ai-1.png",
+    "bytes": 73960,
+    "sha256": "18bbc5e448b5b1cbdfaf6f9d5bd150d5b90cb8610eb77e38bc6136dd33b69f77"
+  },
+  {
+    "path": "shared-assets/p2-infra-sovereign-ai-2.png",
+    "bytes": 76291,
+    "sha256": "71700d5477e12fce458897c2e7248267ededb53d0eebffc7a6be23819f3a3838"
   }
 ]

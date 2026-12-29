@@ -3,7 +3,7 @@
   "title": "Planetary defense",
   "description": "Early discovery extends the time available to refine an orbit and assess possible deflection.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3951,
+  "estimatedMinutes": 21,
+  "wordCount": 4004,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/planetary-defense/lessons/004.md",
       "sourceIds": [
-        "source-planetary-defense-004",
-        "source-planetary-defense-004-reading-1"
+        "source-planetary-defense-004-p2-1",
+        "source-planetary-defense-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -92,7 +92,10 @@
     "course-mars-colonization",
     "course-extraterrestrial-intelligence"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-bayes-tree.png",
+    "shared-assets/p2-ext-bayes-curve.png"
+  ],
   "sources": "courses/planetary-defense/sources.json",
   "quizzes": "courses/planetary-defense/quizzes.json",
   "guideId": "discipline-space"

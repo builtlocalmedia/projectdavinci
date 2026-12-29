@@ -3,7 +3,7 @@
   "title": "Robotics and automation",
   "description": "Feedback compares measured state with a target and corrects deviation.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4278,
+  "estimatedMinutes": 21,
+  "wordCount": 4133,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -49,8 +49,9 @@
       "title": "Robotics and physical AI",
       "markdown": "courses/robotics-and-automation/lessons/002.md",
       "sourceIds": [
-        "source-robotics-and-automation-002",
-        "source-robotics-and-automation-002-reading-1"
+        "source-robotics-and-automation-002-p2-1",
+        "source-robotics-and-automation-002-p2-2",
+        "source-robotics-and-automation-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-robotics-and-physical-ai",
@@ -64,8 +65,9 @@
       "title": "World models",
       "markdown": "courses/robotics-and-automation/lessons/003.md",
       "sourceIds": [
-        "source-robotics-and-automation-003",
-        "source-robotics-and-automation-003-reading-1"
+        "source-robotics-and-automation-003-p2-1",
+        "source-robotics-and-automation-003-p2-2",
+        "source-robotics-and-automation-003-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-world-models",
@@ -97,7 +99,11 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-robot-loop.png",
-    "shared-assets/p1final-eng-robot-bottleneck.png"
+    "shared-assets/p1final-eng-robot-bottleneck.png",
+    "shared-assets/p2-found-robotics-and-physical-ai-a.png",
+    "shared-assets/p2-found-robotics-and-physical-ai-b.png",
+    "shared-assets/p2-found-world-models-a.png",
+    "shared-assets/p2-found-world-models-b.png"
   ],
   "sources": "courses/robotics-and-automation/sources.json",
   "quizzes": "courses/robotics-and-automation/quizzes.json",

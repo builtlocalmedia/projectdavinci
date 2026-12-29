@@ -3,7 +3,7 @@
   "title": "Black swans",
   "description": "Rare, consequential surprises often acquire convincing explanations after the fact.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4089,
+  "wordCount": 4104,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,8 @@
       "title": "Butterfly effect",
       "markdown": "courses/black-swans/lessons/002.md",
       "sourceIds": [
-        "source-black-swans-002",
-        "source-black-swans-002-reading-1"
+        "source-black-swans-002-p2-1",
+        "source-black-swans-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-butterfly-effect",
@@ -95,7 +95,9 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-chain-network.png",
-    "shared-assets/p1final-eng-chain-buffer.png"
+    "shared-assets/p1final-eng-chain-buffer.png",
+    "shared-assets/p2-ext-butterfly-trajectories.png",
+    "shared-assets/p2-ext-butterfly-error.png"
   ],
   "sources": "courses/black-swans/sources.json",
   "quizzes": "courses/black-swans/quizzes.json",

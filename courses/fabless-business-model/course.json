@@ -3,7 +3,7 @@
   "title": "Fabless business model",
   "description": "Fabless firms design chips and contract fabrication.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4154,
+  "estimatedMinutes": 22,
+  "wordCount": 4241,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,9 @@
       "title": "Fabless business model",
       "markdown": "courses/fabless-business-model/lessons/001.md",
       "sourceIds": [
-        "source-fabless-business-model-001",
-        "source-fabless-business-model-001-reading-1",
-        "source-fabless-business-model-001-reading-2"
+        "source-fabless-business-model-001-p2-1",
+        "source-fabless-business-model-001-p2-2",
+        "source-fabless-business-model-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fabless-business-model",
@@ -47,8 +47,10 @@
       "title": "TSMC Samsung Intel",
       "markdown": "courses/fabless-business-model/lessons/002.md",
       "sourceIds": [
-        "source-fabless-business-model-002",
-        "source-fabless-business-model-002-reading-1"
+        "source-fabless-business-model-002-p2-1",
+        "source-fabless-business-model-002-p2-2",
+        "source-fabless-business-model-002-p2-3",
+        "source-fabless-business-model-002-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tsmc-samsung-intel",
@@ -62,8 +64,10 @@
       "title": "Broadcom",
       "markdown": "courses/fabless-business-model/lessons/003.md",
       "sourceIds": [
-        "source-fabless-business-model-003",
-        "source-fabless-business-model-003-reading-1"
+        "source-fabless-business-model-003-p2-1",
+        "source-fabless-business-model-003-p2-2",
+        "source-fabless-business-model-003-p2-3",
+        "source-fabless-business-model-003-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-broadcom",
@@ -95,7 +99,13 @@
   ],
   "assets": [
     "shared-assets/audit-scale-cost.png",
-    "shared-assets/audit-scale-step.png"
+    "shared-assets/audit-scale-step.png",
+    "shared-assets/p2-chip-fabless-chain.png",
+    "shared-assets/p2-chip-fabless-utilization.png",
+    "shared-assets/p2-chip-foundries-models.png",
+    "shared-assets/p2-chip-foundries-intel-revenue.png",
+    "shared-assets/p2-chip-broadcom-timeline.png",
+    "shared-assets/p2-chip-broadcom-segments.png"
   ],
   "sources": "courses/fabless-business-model/sources.json",
   "quizzes": "courses/fabless-business-model/quizzes.json",

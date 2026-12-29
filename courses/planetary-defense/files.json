@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/planetary-defense/course.json",
-    "bytes": 3157,
-    "sha256": "cb73f3c30df5bfc2ab29804f701ad033ead4e51c25517ac0a07c8271b8fd3edb"
+    "bytes": 3246,
+    "sha256": "9cd7cecf62f82bba9b5b4f7a27e37da28f8fa546f4fb40a0126c20ae5cec2141"
   },
   {
     "path": "courses/planetary-defense/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/planetary-defense/lessons/004.md",
-    "bytes": 6636,
-    "sha256": "84cabdd8883a5fa9f91d07df4e3793b4d55be3d68b8a505507695f1fe98a7c12"
+    "bytes": 6673,
+    "sha256": "e846c509ce0dd314877c1d78032bbb05245b5c02cb4c3434f20fe0013aef7de0"
   },
   {
     "path": "courses/planetary-defense/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/planetary-defense/sources.json",
-    "bytes": 1873,
-    "sha256": "b2afeb03c5ccf15ddd5e72c3452e137c639510c28c471f74a05f29699f4dade2"
+    "bytes": 1950,
+    "sha256": "0b573ab53fa868e564fb71f2dbb0b0f0ca295f3ac27e31489e7f98a2d398f64e"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-curve.png",
+    "bytes": 110509,
+    "sha256": "a67ef0793ac82bf62fd7816ac587894c364d5d106f3a38c741c33838fbaa8a94"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-tree.png",
+    "bytes": 97812,
+    "sha256": "5d92ac96e0108ac5ca479c357fcc18e1116299f0605936bce18787aba0de4fb3"
   }
 ]

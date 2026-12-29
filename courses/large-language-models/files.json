@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/large-language-models/course.json",
-    "bytes": 3387,
-    "sha256": "e5458603d5ecf503921840a918bf289b51650dc1fb6d285da9f860041397f52c"
+    "bytes": 3910,
+    "sha256": "115342c783e3d3ef7c471743afb5590051225f539ccf15c2419abafc66f25c17"
   },
   {
     "path": "courses/large-language-models/lessons/001.md",
-    "bytes": 6664,
-    "sha256": "e44a1fc1e2b957538fea130186c961dd446df2d90a52e7afa70927f47dc52c77"
+    "bytes": 6840,
+    "sha256": "437640578ef5947da6125d2b36239b514867f1392d46b009434cfc40b6a5a80b"
   },
   {
     "path": "courses/large-language-models/lessons/002.md",
-    "bytes": 6418,
-    "sha256": "406025b64bda1a162b8041dd9a84d923f942ea46a72de5801543eac0a915f370"
+    "bytes": 7415,
+    "sha256": "b24c6f0bb3110498f303803774f7fa88587f83c46d0f41139b77988d01e052cc"
   },
   {
     "path": "courses/large-language-models/lessons/003.md",
-    "bytes": 7096,
-    "sha256": "bee37b724c816a26bfdab78c9f6cca212ebd9a668b632a707370da8fbc183f12"
+    "bytes": 6798,
+    "sha256": "03db7c36c6aece4209cd1952fb04bff1d873ca979bca4ad73d7e43f48331e483"
   },
   {
     "path": "courses/large-language-models/lessons/004.md",
-    "bytes": 7583,
-    "sha256": "03c5ac8172d310fb7e7da81e7fe6c45ec0c278d4f2e4a09053355475a60e976e"
+    "bytes": 7054,
+    "sha256": "86e7a97d275281659e87c03326cf36899579d0108790790c9fd5c59194ec6bca"
   },
   {
     "path": "courses/large-language-models/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/large-language-models/sources.json",
-    "bytes": 2247,
-    "sha256": "de4941457d40e1d4e0a99a930c75cbcd4a1dea93858164d204f044507db6fdbe"
+    "bytes": 2728,
+    "sha256": "4fc1963c719a254871db3d773070e7555d7320dbc5d7639069ce3c74d3430097"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-a.png",
+    "bytes": 74162,
+    "sha256": "99719d1a2e9f96634e171ed8c72d98b19820d2a6770f79f378294690b07a59b3"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-b.png",
+    "bytes": 71839,
+    "sha256": "07478a87b63d6c851b7538e16b6f685e2d8a3a4d7d838a367972e0b2a5f6246b"
+  },
+  {
+    "path": "shared-assets/p2-found-tokenization-a.png",
+    "bytes": 67290,
+    "sha256": "b7061efaabb4e60d0e09ab01b774d9eed08ac404f0d2cdea0fc742ad79b347f0"
+  },
+  {
+    "path": "shared-assets/p2-found-tokenization-b.png",
+    "bytes": 83359,
+    "sha256": "e13bd9999b6facbfeb38fb2504fe34766e163bf8fcfc44a8129d3ce27f2152ce"
+  },
+  {
+    "path": "shared-assets/p2-found-training-vs-inference-a.png",
+    "bytes": 87043,
+    "sha256": "68f6214b1ddaed7716af8f3d27778f927877a5d6c4ce96ff0f430d9bc738787d"
+  },
+  {
+    "path": "shared-assets/p2-found-training-vs-inference-b.png",
+    "bytes": 73035,
+    "sha256": "5a5a4ee64ae14a32aa9a5086fab61e5a2330b6f8d34f6e6497500a13489a529c"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-a.png",
+    "bytes": 92110,
+    "sha256": "7bbd6ee1944b091382c1ddf56d6d566294ed6ce718c37668aaf11999a1971ac7"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-b.png",
+    "bytes": 85315,
+    "sha256": "4e04fed9848f69c3f55884628dea3815246441cea687466ddf6dcba2a953fa06"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Backpropagation",
   "description": "Backpropagation applies the chain rule backward, reusing derivatives of shared operations.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4025,
+  "estimatedMinutes": 20,
+  "wordCount": 3973,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Backpropagation",
       "markdown": "courses/backpropagation/lessons/001.md",
       "sourceIds": [
-        "source-backpropagation-001",
-        "source-backpropagation-001-reading-1"
+        "source-backpropagation-001-p2-1",
+        "source-backpropagation-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-backpropagation",
@@ -46,9 +46,8 @@
       "title": "Gradient descent",
       "markdown": "courses/backpropagation/lessons/002.md",
       "sourceIds": [
-        "source-backpropagation-002",
-        "source-backpropagation-002-reading-1",
-        "source-backpropagation-002-reading-2"
+        "source-backpropagation-002-p2-1",
+        "source-backpropagation-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gradient-descent",
@@ -62,8 +61,9 @@
       "title": "Neural networks",
       "markdown": "courses/backpropagation/lessons/003.md",
       "sourceIds": [
-        "source-backpropagation-003",
-        "source-backpropagation-003-reading-1"
+        "source-backpropagation-003-p2-1",
+        "source-backpropagation-003-p2-2",
+        "source-backpropagation-003-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-neural-networks",
@@ -77,8 +77,9 @@
       "title": "Distributed model training",
       "markdown": "courses/backpropagation/lessons/004.md",
       "sourceIds": [
-        "source-backpropagation-004",
-        "source-backpropagation-004-reading-1"
+        "source-backpropagation-004-p2-1",
+        "source-backpropagation-004-p2-2",
+        "source-backpropagation-004-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-model-training",
@@ -93,7 +94,16 @@
     "course-probability-and-prediction",
     "course-transformers"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-found-backpropagation-a.png",
+    "shared-assets/p2-found-backpropagation-b.png",
+    "shared-assets/p2-found-gradient-descent-a.png",
+    "shared-assets/p2-found-gradient-descent-b.png",
+    "shared-assets/p2-found-neural-networks-a.png",
+    "shared-assets/p2-found-neural-networks-b.png",
+    "shared-assets/p2-infra-distributed-model-training-1.png",
+    "shared-assets/p2-infra-distributed-model-training-2.png"
+  ],
   "sources": "courses/backpropagation/sources.json",
   "quizzes": "courses/backpropagation/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

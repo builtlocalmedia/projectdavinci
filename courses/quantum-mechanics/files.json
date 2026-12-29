@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/quantum-mechanics/course.json",
-    "bytes": 3548,
-    "sha256": "9c6ef09c54e340abde194abc5fe8fd5180c64874e3c9421bcb02ea7ce6d7f558"
+    "bytes": 3792,
+    "sha256": "c81b0567f7b0f677419418aad6640cf43bf337e79c2a491f52e1f9c01fb00c3c"
   },
   {
     "path": "courses/quantum-mechanics/lessons/001.md",
-    "bytes": 6824,
-    "sha256": "958ffac5017291caabdea5cb612abb7a1f8e6d6af0bd646dfce02cbe684f8209"
+    "bytes": 6909,
+    "sha256": "cccf712374b3f721eb984e275428f19db52aa6894a94cc156c2d88727a28c6e2"
   },
   {
     "path": "courses/quantum-mechanics/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/quantum-mechanics/lessons/004.md",
-    "bytes": 6743,
-    "sha256": "b50c2f1d39d145aa3e70769612cf6f94d05c062e5b073f551d745902eac8ff98"
+    "bytes": 6771,
+    "sha256": "3f724a78e8a89ff6bea2f98220da5ec129dc200ca7c9828ee9bb940056ca9dd4"
   },
   {
     "path": "courses/quantum-mechanics/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/quantum-mechanics/sources.json",
-    "bytes": 2661,
-    "sha256": "76d2235dc5fdf7506575c4fab9ff4562abe3c8f9e72e712c287c94c2e03f9445"
+    "bytes": 3142,
+    "sha256": "2b8953e654c49f66c598bbb2fdd0e2dfd7dbf8c10ebb18fc7acc54f7407d015a"
   },
   {
     "path": "shared-assets/audit-em-energy.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1final-semi-physics-gate.png",
     "bytes": 70717,
     "sha256": "e7992f9a1c062cc76988441fb90ff1c3e1a6a10f1c3814fa6f79bd7bf51d56bd"
+  },
+  {
+    "path": "shared-assets/p2-ext-laser-resonator.png",
+    "bytes": 85536,
+    "sha256": "29bdfff3099edd5f02b05fd7c9545595442a94e4ea5820fb4af23f7f4288c7db"
+  },
+  {
+    "path": "shared-assets/p2-ext-laser-transitions.png",
+    "bytes": 106647,
+    "sha256": "1a742a04a5bdc5e3465a4347f834c4137218059716a0dd1464686ca50a429867"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-interference.png",
+    "bytes": 94222,
+    "sha256": "5f1f6b04999b19a63d2225361b528edcb923334144e4f091f2d4db9e0e7e921d"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-photons.png",
+    "bytes": 93557,
+    "sha256": "b9052c3afc175c2397230785146bd421c776864fcda034a1908609599349dfb4"
   }
 ]

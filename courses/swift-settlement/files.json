@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/swift-settlement/course.json",
-    "bytes": 3270,
-    "sha256": "9ac410fd843450ccc05e0564e83c6d1f82bd3fce50651c9cd4a4221fd13cb988"
+    "bytes": 3373,
+    "sha256": "208f82971e5d8b3d576bee46d757f4906c5cb68254cfdf9a09b767fd11b40352"
   },
   {
     "path": "courses/swift-settlement/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/swift-settlement/lessons/004.md",
-    "bytes": 7084,
-    "sha256": "6d33d3ef554e5bfd1a2cd850a7b823d597e876f43bf80ce7da065bd210550341"
+    "bytes": 7076,
+    "sha256": "0b68c213e0ee688a880243fbf618474319c26d26dfac30acee8d4a538e1f4971"
   },
   {
     "path": "courses/swift-settlement/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/swift-settlement/sources.json",
-    "bytes": 2142,
-    "sha256": "17854b53cb34f58dbc3d306acf959d620ef9c19a8f237e221276d2c0c186f5b9"
+    "bytes": 2207,
+    "sha256": "5a440d55bd19c26fd642184f78f17fce1d33c89d5cb97324b1a1c779c2494617"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-channels.png",
+    "bytes": 102208,
+    "sha256": "cb00314425dc1c28f3b835622f54160f19de70b00dd76530e51910c36a70c438"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-revenue.png",
+    "bytes": 85262,
+    "sha256": "4dc04a6ecacaf1e4fa54466632f665b9f2876dbea3aed4d543988f5af8a28482"
   }
 ]

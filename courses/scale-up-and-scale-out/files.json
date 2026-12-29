@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/scale-up-and-scale-out/course.json",
-    "bytes": 3706,
-    "sha256": "9919d66d449211f7375e0f8e81ad6afd91aa917ee5f538f812b7a8273a7372c0"
+    "bytes": 4006,
+    "sha256": "468b1681b3d7cf2d7ed65f371e9e57012e300e5747c0e9e8a5912654dcb497ae"
   },
   {
     "path": "courses/scale-up-and-scale-out/lessons/001.md",
-    "bytes": 6825,
-    "sha256": "8ed3eaeba0b84b5865a384eedb882029a2ce564fab7e5c33a1a782ef2a7e061c"
+    "bytes": 7134,
+    "sha256": "1e192806c950cfb4e543824ad43611167c551decc296ac534deed8b77a91c44f"
   },
   {
     "path": "courses/scale-up-and-scale-out/lessons/002.md",
-    "bytes": 6600,
-    "sha256": "3ae7fdcfe5295d324d0ce021c9ff2497a9d7a8992549315b6dd966daaa3bd77c"
+    "bytes": 7143,
+    "sha256": "7b684df0e7112c0895c21ff61da557b028f67a5be416d3592590cb8039e18379"
   },
   {
     "path": "courses/scale-up-and-scale-out/lessons/003.md",
-    "bytes": 8016,
-    "sha256": "9b0f6548b4394828594b3c626c9bfdf00a3b02cede07e9e3105f39bedf26cdb8"
+    "bytes": 6488,
+    "sha256": "a97ca7a60602b6930e1f5452d91d85b535efd36f5d67e405084d1bfade064d4a"
   },
   {
     "path": "courses/scale-up-and-scale-out/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/scale-up-and-scale-out/sources.json",
-    "bytes": 2857,
-    "sha256": "757ccf8f2016bf875ad18f8ada4d31cf2dde3c43926a54375b0c404860ee01c7"
+    "bytes": 3652,
+    "sha256": "01d8cb19dffecfc8176bee00b4c516a6e53111954096ba80d320afd4e951bd01"
   },
   {
     "path": "shared-assets/audit-ai-bottleneck.png",
@@ -45,13 +45,33 @@
     "sha256": "de1161cbd1d13f31a284c0eb4c139a943cad2cce129e76c6fc9e957b4f7f9dab"
   },
   {
-    "path": "shared-assets/pdv-114.png",
-    "bytes": 42460,
-    "sha256": "cf234a362843f538e3ee1dbda592f1a72d78b32d54f8570b34c2894392fd628d"
+    "path": "shared-assets/p2-infra-ai-networking-1.png",
+    "bytes": 66782,
+    "sha256": "0639f5726f94112fc4040d9cfb1c5e12d012c56f9a5aab9a5d11edd3d1f16ac0"
   },
   {
-    "path": "shared-assets/pdv-116.png",
-    "bytes": 37264,
-    "sha256": "71dc9b739dae35e5fd3dbc3183fa945fd5507638edf78cb504e7b06b24aa5673"
+    "path": "shared-assets/p2-infra-ai-networking-2.png",
+    "bytes": 71068,
+    "sha256": "4084d2ad222562064ff64df9a1c037b044b888525c79dc02fb4b1c97b7ba2305"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-interconnects-1.png",
+    "bytes": 87691,
+    "sha256": "084b355f248148ae2f331503e32b7403bbec729dc23af1c9b67a5b9055d79322"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-interconnects-2.png",
+    "bytes": 64061,
+    "sha256": "8eefd9f5f113b766a002e188fcb41f352670a843f2dbf5f5faab68f59a013078"
+  },
+  {
+    "path": "shared-assets/p2-infra-scale-up-and-scale-out-1.png",
+    "bytes": 76200,
+    "sha256": "1f76fa96046bcfce294ec5b9fe3a8de64e7fe2a95280e578de0b78003d7b7c71"
+  },
+  {
+    "path": "shared-assets/p2-infra-scale-up-and-scale-out-2.png",
+    "bytes": 71441,
+    "sha256": "c6a1f6a2b333e3cbd4506746a1198a9ab435c76e6cefc6b7ff81ae30e5c25224"
   }
 ]

@@ -66,3 +66,7 @@ The 120 shared `p1-*.png` files are original conceptual teaching charts and diag
 ## Edition 1.11.0 — Priority 1 final connection audit
 
 The 66 shared `p1final-*.png` instructional figures are original PDV graphics. Observation periods and source attributions are identified in the lessons and evidence notes, and conceptual models are not presented as measured data. The four reproducible renderers are linked in the [final audit](PRIORITY1_FINAL_AUDIT.md); superseded attribution records are retained in its linked source archive. No Atlas assets or underlying previously registered shared assets were deleted.
+
+## Edition 1.12.0 — Priority 2
+
+The 140 shared `p2-*.png` graphics are original PDV instructional artwork. Observed inputs and observation dates are documented in the lessons and track evidence; constructed examples and conceptual diagrams are labeled. [Priority 2 modernization](PRIORITY2_MODERNIZATION.md) links renderers, verification and attribution history. No previously registered underlying assets were deleted.

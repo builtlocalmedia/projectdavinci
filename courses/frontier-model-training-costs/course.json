@@ -3,7 +3,7 @@
   "title": "Frontier model training costs",
   "description": "Accelerator count times hours times effective hourly cost gives a first estimate for a training run.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4187,
+  "wordCount": 4057,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Frontier model training costs",
       "markdown": "courses/frontier-model-training-costs/lessons/001.md",
       "sourceIds": [
-        "source-frontier-model-training-costs-001",
-        "source-frontier-model-training-costs-001-reading-1"
+        "source-frontier-model-training-costs-001-p2-1",
+        "source-frontier-model-training-costs-001-p2-2",
+        "source-frontier-model-training-costs-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frontier-model-training-costs",
@@ -46,8 +47,9 @@
       "title": "Distributed model training",
       "markdown": "courses/frontier-model-training-costs/lessons/002.md",
       "sourceIds": [
-        "source-frontier-model-training-costs-002",
-        "source-frontier-model-training-costs-002-reading-1"
+        "source-frontier-model-training-costs-002-p2-1",
+        "source-frontier-model-training-costs-002-p2-2",
+        "source-frontier-model-training-costs-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-model-training",
@@ -77,9 +79,9 @@
       "title": "AI scaling limits",
       "markdown": "courses/frontier-model-training-costs/lessons/004.md",
       "sourceIds": [
-        "source-frontier-model-training-costs-004",
-        "source-frontier-model-training-costs-004-reading-1",
-        "source-frontier-model-training-costs-004-reading-2"
+        "source-frontier-model-training-costs-004-p2-1",
+        "source-frontier-model-training-costs-004-p2-2",
+        "source-frontier-model-training-costs-004-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-scaling-limits",
@@ -96,7 +98,13 @@
   ],
   "assets": [
     "shared-assets/audit-ai-system.png",
-    "shared-assets/audit-ai-bottleneck.png"
+    "shared-assets/audit-ai-bottleneck.png",
+    "shared-assets/p2-infra-frontier-model-training-costs-1.png",
+    "shared-assets/p2-infra-frontier-model-training-costs-2.png",
+    "shared-assets/p2-infra-distributed-model-training-1.png",
+    "shared-assets/p2-infra-distributed-model-training-2.png",
+    "shared-assets/p2-infra-ai-scaling-limits-1.png",
+    "shared-assets/p2-infra-ai-scaling-limits-2.png"
   ],
   "sources": "courses/frontier-model-training-costs/sources.json",
   "quizzes": "courses/frontier-model-training-costs/quizzes.json",

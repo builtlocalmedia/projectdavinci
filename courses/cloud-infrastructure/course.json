@@ -3,7 +3,7 @@
   "title": "Cloud infrastructure",
   "description": "Cloud infrastructure pools compute, networking and storage behind service interfaces.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4151,
+  "estimatedMinutes": 20,
+  "wordCount": 3968,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,9 +46,9 @@
       "title": "Distributed computing",
       "markdown": "courses/cloud-infrastructure/lessons/002.md",
       "sourceIds": [
-        "source-cloud-infrastructure-002",
-        "source-cloud-infrastructure-002-reading-1",
-        "source-cloud-infrastructure-002-reading-2"
+        "source-cloud-infrastructure-002-p2-1",
+        "source-cloud-infrastructure-002-p2-2",
+        "source-cloud-infrastructure-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-distributed-computing",
@@ -62,8 +62,8 @@
       "title": "Data sovereignty",
       "markdown": "courses/cloud-infrastructure/lessons/003.md",
       "sourceIds": [
-        "source-cloud-infrastructure-003",
-        "source-cloud-infrastructure-003-reading-1"
+        "source-cloud-infrastructure-003-p2-1",
+        "source-cloud-infrastructure-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-sovereignty",
@@ -96,7 +96,11 @@
   ],
   "assets": [
     "shared-assets/audit-ai-system.png",
-    "shared-assets/audit-ai-bottleneck.png"
+    "shared-assets/audit-ai-bottleneck.png",
+    "shared-assets/p2-infra-distributed-computing-1.png",
+    "shared-assets/p2-infra-distributed-computing-2.png",
+    "shared-assets/p2-ext-sovereignty-lifecycle.png",
+    "shared-assets/p2-ext-sovereignty-volume.png"
   ],
   "sources": "courses/cloud-infrastructure/sources.json",
   "quizzes": "courses/cloud-infrastructure/quizzes.json",

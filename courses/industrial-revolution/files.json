@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/industrial-revolution/course.json",
-    "bytes": 3627,
-    "sha256": "7c706113cb684c2df600a0c228a4ab2e197a763f56cfe56cae23684abc0c6a86"
+    "bytes": 3832,
+    "sha256": "edc0a3763eebeb20c761cbbc840d8a8ed7b4d9af22cc3a3849ef3e89d353b337"
   },
   {
     "path": "courses/industrial-revolution/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/industrial-revolution/lessons/003.md",
-    "bytes": 6463,
-    "sha256": "a8c7096d8b904f55df7d1a0261dc8666c852523377b82d7bc3b9a9b75b307e50"
+    "bytes": 7105,
+    "sha256": "43a81e0cb5cbd1abf9906b7fcafba0fa9f2a4af8c7998f09c83094e9ec84d3ef"
   },
   {
     "path": "courses/industrial-revolution/lessons/004.md",
-    "bytes": 6337,
-    "sha256": "196a99a2b7c7ddcea8f7350d54d40232a2ae73795534b29424b49abceeff1c13"
+    "bytes": 6557,
+    "sha256": "7d2ea5c147215e571f584c205804c42cfdbb4a94f4d306362c5f7b54b69a3568"
   },
   {
     "path": "courses/industrial-revolution/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/industrial-revolution/sources.json",
-    "bytes": 2742,
-    "sha256": "6e302b4abf38d56030e5c516e282f1441dacc7a60834cad509428333776e54dd"
+    "bytes": 2832,
+    "sha256": "85e48fb78951b1e529bea19889ac760b9a3c38fc4933f31fc043c07a7254e2eb"
   },
   {
     "path": "shared-assets/p1-energy-coal-mass.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1final-eng-industry-system.png",
     "bytes": 79595,
     "sha256": "ac53f0de902c3847bb5251aea4acb2deb0af76437ddcfa35ed0d8996047853ae"
+  },
+  {
+    "path": "shared-assets/p2-ext-destruction-cycle.png",
+    "bytes": 97056,
+    "sha256": "1867d77ab1dc16bff8a42b60767e5e6fa4d20a4f2c21c3eb529070bf12857fcd"
+  },
+  {
+    "path": "shared-assets/p2-ext-destruction-margin.png",
+    "bytes": 73059,
+    "sha256": "7fd5c99e19fc0ff4e95d865f9852065a94e9c511dc34f8400265599e15e44738"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-growth.png",
+    "bytes": 94778,
+    "sha256": "4d67d759502f788940587e53d96e53ac0ec42b5f9a52944478edeabe986e3715"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-loaves.png",
+    "bytes": 80966,
+    "sha256": "39110cbbff341262c5d51c80da6317d0d9b3d9eee71a9a33b2705f91bc5ce516"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Cuba",
   "description": "Cuba sits near major Gulf shipping approaches but imports much of its fuel. Proximity alone confers little control over passing vessels.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4113,
+  "wordCount": 4001,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -80,8 +80,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/cuba/lessons/004.md",
       "sourceIds": [
-        "source-cuba-004",
-        "source-cuba-004-reading-1"
+        "source-cuba-004-p2-1",
+        "source-cuba-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -101,7 +101,9 @@
     "shared-assets/p1final-root-cuba-oil.png",
     "shared-assets/p1final-root-cuba-feedback.png",
     "shared-assets/p1-energy-oil-market-chain.png",
-    "shared-assets/p1-energy-oil-market-balance.png"
+    "shared-assets/p1-energy-oil-market-balance.png",
+    "shared-assets/p2-ext-sanctions-channels.png",
+    "shared-assets/p2-ext-sanctions-revenue.png"
   ],
   "sources": "courses/cuba/sources.json",
   "quizzes": "courses/cuba/quizzes.json",

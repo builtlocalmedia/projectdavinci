@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/ai-agents/course.json",
-    "bytes": 3018,
-    "sha256": "50c1138639b32132e7a38590d0ee52bcf58a0cd07bb988495f49ca2121ca7d4d"
+    "bytes": 3447,
+    "sha256": "03407aa15c7749f08fd8a3b7df66e62450a8c3a56020fd5012fc505d2a2daea0"
   },
   {
     "path": "courses/ai-agents/lessons/001.md",
-    "bytes": 7367,
-    "sha256": "654599aa12c19fcde79cadeab5f3b86dd255fe3a082c45f40679a910e1bffdb2"
+    "bytes": 6742,
+    "sha256": "4a4d45087a2f9e8f8bf547f85a469bba6c66b241e4486121bfb34eba2da254b5"
   },
   {
     "path": "courses/ai-agents/lessons/002.md",
-    "bytes": 7040,
-    "sha256": "6e44066162f77baa91211121b787faa1aa49fbdc4c543d70f347a8b51196a083"
+    "bytes": 6628,
+    "sha256": "a5ca965741ea49ae9ee22b565ebd474bcbd1f881f25f4cad5fd0d10f3890c6af"
   },
   {
     "path": "courses/ai-agents/lessons/003.md",
-    "bytes": 7731,
-    "sha256": "79b29d7640ae231c30a4ae61a64747604f1b275688258ad24e1017ace34c74db"
+    "bytes": 7044,
+    "sha256": "11bde823267ef6642b77b8c71fac3b7c1f7fba3dbb92d95bc8ad0a8b8083b168"
   },
   {
     "path": "courses/ai-agents/lessons/004.md",
-    "bytes": 6789,
-    "sha256": "41a16074c4565d187fa022b5d93851d4f8b30947df1fa22bf73516fbb6e79442"
+    "bytes": 7158,
+    "sha256": "522696461982f2c8871db8234535ad72cabc3a56189836a86d54e7127b29fbb2"
   },
   {
     "path": "courses/ai-agents/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/ai-agents/sources.json",
-    "bytes": 1697,
-    "sha256": "7f617a7225fabb55f00b246bad70142db9cd0432c6f0ec36cf99ee23c15629e2"
+    "bytes": 2127,
+    "sha256": "0004ee848fb8f212e58bb945268481a43bab0f56100ef765f915d27d192efbde"
+  },
+  {
+    "path": "shared-assets/p2-ext-ethics-flags.png",
+    "bytes": 84027,
+    "sha256": "2eb59a43e60ea7082a902185342a9e05e5d06a25c674e14530beaad39740114d"
+  },
+  {
+    "path": "shared-assets/p2-ext-ethics-lifecycle.png",
+    "bytes": 103992,
+    "sha256": "023cf194fb12ba1428831f8a225e6ff86fed08bd6fc5f84800b70fb3f6e6ed84"
+  },
+  {
+    "path": "shared-assets/p2-found-ai-agents-a.png",
+    "bytes": 86848,
+    "sha256": "fc9705960984083085a242b55a4e264a9a3067c126e4b44c3f1359b39a659d39"
+  },
+  {
+    "path": "shared-assets/p2-found-ai-agents-b.png",
+    "bytes": 100067,
+    "sha256": "08b24354258f887dd12bcb947ab916f9645054a9664824bf7a68da9dbaf8c01a"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-a.png",
+    "bytes": 81017,
+    "sha256": "58ead8f2a49f112147283bc9ba489aedac5fd2489b21c91ddf0cf2b4688e3a33"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-b.png",
+    "bytes": 99883,
+    "sha256": "379a354e5e47a55a8ac024cd63b9a471bf68d99001fdec798901a3dfd8e664b9"
+  },
+  {
+    "path": "shared-assets/p2-found-world-models-a.png",
+    "bytes": 81482,
+    "sha256": "25e669c40736571722f1a8bdaf93f20b8d148e6245165ae966ca2a343de91dff"
+  },
+  {
+    "path": "shared-assets/p2-found-world-models-b.png",
+    "bytes": 96144,
+    "sha256": "dcf67ac4b50ebf1c0e54ac37df8205544c852186b47dea4625035f3166e2482b"
   }
 ]

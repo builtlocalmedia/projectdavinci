@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/ai-scaling-limits/course.json",
-    "bytes": 3729,
-    "sha256": "efc429b07346fa087f0814e5d458c4862ca0b239be49b95edd20e31468180067"
+    "bytes": 4192,
+    "sha256": "a1c153db5866723e31c1a5b88d412b64b32ab4a9c80e415d7bfd4dadc0e3cdae"
   },
   {
     "path": "courses/ai-scaling-limits/lessons/001.md",
-    "bytes": 7540,
-    "sha256": "ba821a3d31421c311a48b0ac7b897ff8c91989ff42abb63edb507e98ceb2c0c2"
+    "bytes": 7002,
+    "sha256": "09c1caf31788b458687a5459b06c5b9ccaa349de29e66f4ba8bfa4a133d2aa3a"
   },
   {
     "path": "courses/ai-scaling-limits/lessons/002.md",
-    "bytes": 7169,
-    "sha256": "09c0bc68818b916ad1df0d14d92cd66e14e58552f4e50c3e3f3576bd3a0eeb97"
+    "bytes": 7001,
+    "sha256": "6b97192c8a58e81388164b5a92bce118bd63709188688b4d63d0a8c524a0eb8f"
   },
   {
     "path": "courses/ai-scaling-limits/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/ai-scaling-limits/lessons/004.md",
-    "bytes": 6914,
-    "sha256": "07b534ca3881a2bf0ec949f8b90c779841c200b7c3a8ef42423bfb6c83fd1627"
+    "bytes": 7883,
+    "sha256": "2e214c2366196f1b84786f4b83fa05a402cfcdf6f8971f7d21cb30f864888e26"
   },
   {
     "path": "courses/ai-scaling-limits/quizzes.json",
@@ -31,8 +31,38 @@
   },
   {
     "path": "courses/ai-scaling-limits/sources.json",
-    "bytes": 3464,
-    "sha256": "2094ccd6731642b6717162649943d93e9c60549c3411156859dd3d53f46e85a5"
+    "bytes": 4676,
+    "sha256": "d40a795a3d964f49c5face5ffeca9c8d6f34f1533b18d2cf7038985614e4dea0"
+  },
+  {
+    "path": "shared-assets/p2-chip-moore-doubling.png",
+    "bytes": 118238,
+    "sha256": "14f44bc9ee08aaad7611848e45015dc62e2c92bce0b14929d05418fde673227c"
+  },
+  {
+    "path": "shared-assets/p2-chip-moore-power.png",
+    "bytes": 102499,
+    "sha256": "97e50c8e6098896f90b6721a1e207457d0006034e897c5e7e7e2a97273da1fdc"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-scaling-limits-1.png",
+    "bytes": 89252,
+    "sha256": "8641a26f36807b52e319783a5e4d0f5e6cf49ff9807ac9a9a8dd5df5b3a3db22"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-scaling-limits-2.png",
+    "bytes": 72690,
+    "sha256": "aea793d7f7458ace721b97cbc51bb97aaa3a21527620749acf5db6991e8dd2ef"
+  },
+  {
+    "path": "shared-assets/p2-infra-frontier-model-training-costs-1.png",
+    "bytes": 62634,
+    "sha256": "63eecbb2edf803013d4730c96d1e3d54485d161eee82134bb1a15d0f187ee9f6"
+  },
+  {
+    "path": "shared-assets/p2-infra-frontier-model-training-costs-2.png",
+    "bytes": 88346,
+    "sha256": "22c934adb997c41847bc461d62e56ad1f0c57a49b771425663de73254f6cde13"
   },
   {
     "path": "shared-assets/wave4-ai-georgia.png",

@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/drone-warfare-history/course.json",
-    "bytes": 3316,
-    "sha256": "e512e785aecec83d3df088b92bb34b70a453eb1172b701a2c080f871c423869f"
+    "bytes": 3581,
+    "sha256": "295b8c16392a9fde859dcbeb2214f1bcd3c187676c132c2d5493f04887bdf2dc"
   },
   {
     "path": "courses/drone-warfare-history/lessons/001.md",
-    "bytes": 6303,
-    "sha256": "a59bfc66c544e95d508fe7d41088c3de9f3e6a57e9a37be8dd1be893a6b104e9"
+    "bytes": 7118,
+    "sha256": "87b955c436f3a1c460314ac75479ede2296f6507f9f7996ab9d590da91e146c4"
   },
   {
     "path": "courses/drone-warfare-history/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/drone-warfare-history/lessons/003.md",
-    "bytes": 6561,
-    "sha256": "54ae7ed63273faa20077ff49108d300e1bceac266866dda8e47cdb5c2109c39c"
+    "bytes": 7243,
+    "sha256": "b408220f02697112e88fa4088e1879ce185a758676359356691d469db8b82570"
   },
   {
     "path": "courses/drone-warfare-history/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/drone-warfare-history/sources.json",
-    "bytes": 2316,
-    "sha256": "33fc66b92cdb01f66847e9e500fd13ce0809b802fc6fe6b25aeae2987bc16154"
+    "bytes": 2780,
+    "sha256": "5a104c831b9c61998dba02a4185729477b9768cf6e31eceec581c82245fdbd6f"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-control.png",
+    "bytes": 112872,
+    "sha256": "8587eec29bc0c1de1b4e70a35f3ce52bc39eb3bd680129896993db40b7e9cd9f"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-history.png",
+    "bytes": 99747,
+    "sha256": "dc3a0ae076f9051e9fb5d0a9a244e1314f68b97d74fb284d6ebaf92ca2338120"
+  },
+  {
+    "path": "shared-assets/p2-found-robotics-and-physical-ai-a.png",
+    "bytes": 72110,
+    "sha256": "bc2b867ae52484dcb748b5b385b31564eea9131cfbe7b489ca585442631e7daf"
+  },
+  {
+    "path": "shared-assets/p2-found-robotics-and-physical-ai-b.png",
+    "bytes": 93185,
+    "sha256": "c36d5e009e876bc7b3dceddc6fd8bb00ce502625898bc3cb43e6a1a30f260d3e"
   }
 ]

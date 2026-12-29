@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/economic-sanctions/course.json",
-    "bytes": 3176,
-    "sha256": "379fc8bc0f66f3a680a1f682cfd3e69b4dfe2dbe81e220661de4bcf90066feb3"
+    "bytes": 3279,
+    "sha256": "9a002eeb50cfacf23abed6793c467ddc122a289d243da8974426d1b7b254f8a4"
   },
   {
     "path": "courses/economic-sanctions/lessons/001.md",
-    "bytes": 7084,
-    "sha256": "6d33d3ef554e5bfd1a2cd850a7b823d597e876f43bf80ce7da065bd210550341"
+    "bytes": 7076,
+    "sha256": "0b68c213e0ee688a880243fbf618474319c26d26dfac30acee8d4a538e1f4971"
   },
   {
     "path": "courses/economic-sanctions/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/economic-sanctions/sources.json",
-    "bytes": 2010,
-    "sha256": "d90087cae4ea18cd3729dc303f60c1334b921b62ea34c8e4f57d858bc7076b80"
+    "bytes": 2075,
+    "sha256": "ed055d2bb5aa98c86a41ca5760e0c4713e611866a66eacbdeffa759ef5e4ccb4"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-channels.png",
+    "bytes": 102208,
+    "sha256": "cb00314425dc1c28f3b835622f54160f19de70b00dd76530e51910c36a70c438"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-revenue.png",
+    "bytes": 85262,
+    "sha256": "4dc04a6ecacaf1e4fa54466632f665b9f2876dbea3aed4d543988f5af8a28482"
   }
 ]

@@ -1,56 +1,68 @@
 [
   {
-    "id": "source-mixture-of-experts-001",
-    "label": "hai.stanford.edu",
-    "url": "https://hai.stanford.edu/what-is-a-mixture-of-experts",
+    "id": "source-mixture-of-experts-001-p2-1",
+    "label": "Fedus, Zoph and Shazeer — Switch Transformers (2021)",
+    "url": "https://arxiv.org/abs/2101.03961",
     "lessonId": "lesson-mixture-of-experts-001"
   },
   {
-    "id": "source-mixture-of-experts-002",
-    "label": "introml.mit.edu",
-    "url": "https://introml.mit.edu/notes/transformers.html",
+    "id": "source-mixture-of-experts-001-p2-2",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "lessonId": "lesson-mixture-of-experts-001"
+  },
+  {
+    "id": "source-mixture-of-experts-002-p2-1",
+    "label": "Vaswani et al. — Attention Is All You Need (2017), original model architecture",
+    "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-mixture-of-experts-002"
   },
   {
-    "id": "source-mixture-of-experts-003",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/ai-networking",
+    "id": "source-mixture-of-experts-002-p2-2",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "lessonId": "lesson-mixture-of-experts-002"
+  },
+  {
+    "id": "source-mixture-of-experts-002-p2-3",
+    "label": "Dosovitskiy et al. — An Image is Worth 16x16 Words (2020)",
+    "url": "https://arxiv.org/abs/2010.11929",
+    "lessonId": "lesson-mixture-of-experts-002"
+  },
+  {
+    "id": "source-mixture-of-experts-003-p2-1",
+    "label": "Jiang and colleagues — MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs, 2024",
+    "url": "https://arxiv.org/abs/2402.15627",
     "lessonId": "lesson-mixture-of-experts-003"
   },
   {
-    "id": "source-mixture-of-experts-004",
-    "label": "www.micron.com",
-    "url": "https://www.micron.com/products/memory/hbm",
+    "id": "source-mixture-of-experts-003-p2-2",
+    "label": "Narayanan and colleagues — Megatron-LM topology-aware distributed training, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
+    "lessonId": "lesson-mixture-of-experts-003"
+  },
+  {
+    "id": "source-mixture-of-experts-003-p2-3",
+    "label": "NVIDIA NCCL — collective communication semantics",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
+    "lessonId": "lesson-mixture-of-experts-003"
+  },
+  {
+    "id": "source-mixture-of-experts-004-p2-1",
+    "label": "AMD — MI300X accelerator specifications: HBM3 capacity, interface and peak memory bandwidth",
+    "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
     "lessonId": "lesson-mixture-of-experts-004"
   },
   {
-    "id": "source-mixture-of-experts-001-reading-1",
-    "label": "Wikipedia contributors · Mixture of experts (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392676275",
-    "lessonId": "lesson-mixture-of-experts-001"
+    "id": "source-mixture-of-experts-004-p2-2",
+    "label": "NVIDIA CUDA C++ Best Practices Guide — device memory traffic and effective bandwidth",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "lessonId": "lesson-mixture-of-experts-004"
   },
   {
-    "id": "source-mixture-of-experts-002-reading-1",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
-    "lessonId": "lesson-mixture-of-experts-002"
-  },
-  {
-    "id": "source-mixture-of-experts-003-reading-1",
-    "label": "Wikipedia contributors · Remote direct memory access (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1379803790",
-    "lessonId": "lesson-mixture-of-experts-003"
-  },
-  {
-    "id": "source-mixture-of-experts-003-reading-2",
-    "label": "Wikipedia contributors · InfiniBand (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386175529",
-    "lessonId": "lesson-mixture-of-experts-003"
-  },
-  {
-    "id": "source-mixture-of-experts-004-reading-1",
-    "label": "Wikipedia contributors · High Bandwidth Memory (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388150425",
+    "id": "source-mixture-of-experts-004-p2-3",
+    "label": "Kwon and colleagues — Efficient Memory Management for Large Language Model Serving with PagedAttention, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
     "lessonId": "lesson-mixture-of-experts-004"
   }
 ]

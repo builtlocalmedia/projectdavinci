@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/manufacturing-yield/course.json",
-    "bytes": 3658,
-    "sha256": "bf58170a1f30ac8236ec891cf633c22581aa0c484b387e61b14e5209be1809ee"
+    "bytes": 3853,
+    "sha256": "c2d0354891c64ae4732475ad41d83cfeb555a8f6038de521a453fe4f537abb53"
   },
   {
     "path": "courses/manufacturing-yield/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/manufacturing-yield/lessons/003.md",
-    "bytes": 6098,
-    "sha256": "fe9365951c56aa36953ef6cca799f74b60e188cda8da9d6bce02889103c41c5b"
+    "bytes": 7541,
+    "sha256": "d5b5afa1a7389a21e2507c5496316a43f7f812c7022b85525cca0bbcd85c1f45"
   },
   {
     "path": "courses/manufacturing-yield/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/manufacturing-yield/sources.json",
-    "bytes": 3140,
-    "sha256": "8c063a5199190d9546d779ae68779e447a7a0cd6ed39ae5e99760887004632d3"
+    "bytes": 3716,
+    "sha256": "4b8bccb6ad2e7cd4e298a268d4c07a5ce786cd9bbfc6873a8504c749d662fb4e"
   },
   {
     "path": "shared-assets/audit-scale-cost.png",
@@ -63,5 +63,15 @@
     "path": "shared-assets/p1final-semi-yield-poisson.png",
     "bytes": 129548,
     "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-2d3d.png",
+    "bytes": 83595,
+    "sha256": "09bb9248210c4a760a0b6ca28b78a6dbc6b4812054a854595891cffb4ff33118"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-wire-flip.png",
+    "bytes": 104610,
+    "sha256": "df6f21b9925081b8b25a6a15edc2b156e798d9695445d4890bff879b81cf7ba7"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Agricultural automation",
   "description": "Guidance systems, sensors and automated application can target inputs more precisely.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4353,
+  "wordCount": 4293,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -80,8 +80,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/agricultural-automation/lessons/004.md",
       "sourceIds": [
-        "source-agricultural-automation-004",
-        "source-agricultural-automation-004-reading-1"
+        "source-agricultural-automation-004-p2-1",
+        "source-agricultural-automation-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -100,7 +100,9 @@
     "shared-assets/p1final-eng-robot-loop.png",
     "shared-assets/p1final-eng-robot-bottleneck.png",
     "shared-assets/p1final-food-econ-budget.png",
-    "shared-assets/p1final-food-econ-productivity.png"
+    "shared-assets/p1final-food-econ-productivity.png",
+    "shared-assets/p2-ext-labor-productivity.png",
+    "shared-assets/p2-ext-labor-effects.png"
   ],
   "sources": "courses/agricultural-automation/sources.json",
   "quizzes": "courses/agricultural-automation/quizzes.json",

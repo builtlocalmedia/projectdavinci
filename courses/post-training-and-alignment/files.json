@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/post-training-and-alignment/course.json",
-    "bytes": 3478,
-    "sha256": "91f895d90b0f09958afd1e6736f0d7ac8eccfeba9e285b3b87d7f443344d90b7"
+    "bytes": 3981,
+    "sha256": "6ede4871f14f45d98e81944482839c4500787aff43b40bf2762e16dec4cf7628"
   },
   {
     "path": "courses/post-training-and-alignment/lessons/001.md",
-    "bytes": 6778,
-    "sha256": "0aaf7c42d036cb9796a79e0e9722031334e918eb04fab406d0f6c9c5c8208f7c"
+    "bytes": 7054,
+    "sha256": "0c0b786003ebbd33b7ae77bad2dcbf46f9b1cedbd100f193d4d075aab782b142"
   },
   {
     "path": "courses/post-training-and-alignment/lessons/002.md",
-    "bytes": 6754,
-    "sha256": "4a0f91843d30ff3bca75f5fe971f0de8b7ea75074d87fcd48cdebac3b26a1aa5"
+    "bytes": 6465,
+    "sha256": "327f6b69463a94cc3806689e61b8934f21d3789d27c22db20fc0e19fe58f8ff3"
   },
   {
     "path": "courses/post-training-and-alignment/lessons/003.md",
-    "bytes": 7040,
-    "sha256": "6e44066162f77baa91211121b787faa1aa49fbdc4c543d70f347a8b51196a083"
+    "bytes": 6628,
+    "sha256": "a5ca965741ea49ae9ee22b565ebd474bcbd1f881f25f4cad5fd0d10f3890c6af"
   },
   {
     "path": "courses/post-training-and-alignment/lessons/004.md",
-    "bytes": 6789,
-    "sha256": "41a16074c4565d187fa022b5d93851d4f8b30947df1fa22bf73516fbb6e79442"
+    "bytes": 7158,
+    "sha256": "522696461982f2c8871db8234535ad72cabc3a56189836a86d54e7127b29fbb2"
   },
   {
     "path": "courses/post-training-and-alignment/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/post-training-and-alignment/sources.json",
-    "bytes": 2121,
-    "sha256": "21c05392eeceee9bff72cd5e255db1cc1490aac16f66aa16b96950ed663e18db"
+    "bytes": 2413,
+    "sha256": "26d30833af9e7b7029398ee8fc93c4a25b19a8623b1a20f26658587b0a2c5055"
+  },
+  {
+    "path": "shared-assets/p2-ext-ethics-flags.png",
+    "bytes": 84027,
+    "sha256": "2eb59a43e60ea7082a902185342a9e05e5d06a25c674e14530beaad39740114d"
+  },
+  {
+    "path": "shared-assets/p2-ext-ethics-lifecycle.png",
+    "bytes": 103992,
+    "sha256": "023cf194fb12ba1428831f8a225e6ff86fed08bd6fc5f84800b70fb3f6e6ed84"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-a.png",
+    "bytes": 91069,
+    "sha256": "515923fe135515852ce28a499f78d39b03348c1e876b98911fed2eed93f11b7f"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-b.png",
+    "bytes": 74476,
+    "sha256": "a8e5cdb485a67a3f362085b7c7bac18c8f1f465eb0e68a90d1423cb775312dac"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-a.png",
+    "bytes": 81017,
+    "sha256": "58ead8f2a49f112147283bc9ba489aedac5fd2489b21c91ddf0cf2b4688e3a33"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-b.png",
+    "bytes": 99883,
+    "sha256": "379a354e5e47a55a8ac024cd63b9a471bf68d99001fdec798901a3dfd8e664b9"
+  },
+  {
+    "path": "shared-assets/p2-found-reinforcement-learning-a.png",
+    "bytes": 68503,
+    "sha256": "2eda92dac73fa42ab85ffb14b223447cf13c30b83066f30e6e36b64dca74f143"
+  },
+  {
+    "path": "shared-assets/p2-found-reinforcement-learning-b.png",
+    "bytes": 65576,
+    "sha256": "0e373c3b72bf9259a083cedba937fc93f4e1b508bf5c2c929099a2ebd4b29345"
   }
 ]

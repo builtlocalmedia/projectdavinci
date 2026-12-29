@@ -3,7 +3,7 @@
   "title": "Complex systems",
   "description": "Local interactions and feedback generate system-level patterns.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4139,
+  "wordCount": 4115,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Complex systems",
       "markdown": "courses/complex-systems/lessons/001.md",
       "sourceIds": [
-        "source-complex-systems-001",
-        "source-complex-systems-001-reading-1"
+        "source-complex-systems-001-p2-1",
+        "source-complex-systems-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-complex-systems",
@@ -46,8 +46,8 @@
       "title": "Butterfly effect",
       "markdown": "courses/complex-systems/lessons/002.md",
       "sourceIds": [
-        "source-complex-systems-002",
-        "source-complex-systems-002-reading-1"
+        "source-complex-systems-002-p2-1",
+        "source-complex-systems-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-butterfly-effect",
@@ -97,7 +97,11 @@
   ],
   "assets": [
     "shared-assets/wave2-cascade-chain.png",
-    "shared-assets/wave2-cascade-paths.png"
+    "shared-assets/wave2-cascade-paths.png",
+    "shared-assets/p2-ext-complex-loops.png",
+    "shared-assets/p2-ext-complex-network.png",
+    "shared-assets/p2-ext-butterfly-trajectories.png",
+    "shared-assets/p2-ext-butterfly-error.png"
   ],
   "sources": "courses/complex-systems/sources.json",
   "quizzes": "courses/complex-systems/quizzes.json",

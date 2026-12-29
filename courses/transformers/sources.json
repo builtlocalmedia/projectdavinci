@@ -1,56 +1,68 @@
 [
   {
-    "id": "source-transformers-001",
-    "label": "introml.mit.edu",
-    "url": "https://introml.mit.edu/notes/transformers.html",
+    "id": "source-transformers-001-p2-1",
+    "label": "Vaswani et al. — Attention Is All You Need (2017), original model architecture",
+    "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-transformers-001"
   },
   {
-    "id": "source-transformers-002",
-    "label": "arxiv.org",
+    "id": "source-transformers-001-p2-2",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "lessonId": "lesson-transformers-001"
+  },
+  {
+    "id": "source-transformers-001-p2-3",
+    "label": "Dosovitskiy et al. — An Image is Worth 16x16 Words (2020)",
+    "url": "https://arxiv.org/abs/2010.11929",
+    "lessonId": "lesson-transformers-001"
+  },
+  {
+    "id": "source-transformers-002-p2-1",
+    "label": "Vaswani et al. — Attention Is All You Need, section 3.2 (2017)",
     "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-transformers-002"
   },
   {
-    "id": "source-transformers-003",
-    "label": "www.cs.uic.edu",
-    "url": "https://www.cs.uic.edu/~asudeh/teaching/archive/cs516spring25/CS516-03-17.pdf#page=1",
+    "id": "source-transformers-002-p2-2",
+    "label": "Liu et al. — Lost in the Middle: How Language Models Use Long Contexts (2023)",
+    "url": "https://arxiv.org/abs/2307.03172",
+    "lessonId": "lesson-transformers-002"
+  },
+  {
+    "id": "source-transformers-003-p2-1",
+    "label": "Mikolov et al. — Efficient Estimation of Word Representations in Vector Space (2013)",
+    "url": "https://arxiv.org/abs/1301.3781",
     "lessonId": "lesson-transformers-003"
   },
   {
-    "id": "source-transformers-004",
-    "label": "craft.stanford.edu",
-    "url": "https://craft.stanford.edu/resource/what-are-large-language-models-llms/",
+    "id": "source-transformers-003-p2-2",
+    "label": "Google — Embeddings",
+    "url": "https://developers.google.com/machine-learning/crash-course/embeddings",
+    "lessonId": "lesson-transformers-003"
+  },
+  {
+    "id": "source-transformers-003-p2-3",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "lessonId": "lesson-transformers-003"
+  },
+  {
+    "id": "source-transformers-004-p2-1",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
     "lessonId": "lesson-transformers-004"
   },
   {
-    "id": "source-transformers-001-reading-1",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
-    "lessonId": "lesson-transformers-001"
+    "id": "source-transformers-004-p2-2",
+    "label": "Hoffmann et al. — Training Compute-Optimal Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "lessonId": "lesson-transformers-004"
   },
   {
-    "id": "source-transformers-002-reading-1",
-    "label": "Wikipedia contributors · Attention (machine learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389575947",
-    "lessonId": "lesson-transformers-002"
-  },
-  {
-    "id": "source-transformers-002-reading-2",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
-    "lessonId": "lesson-transformers-002"
-  },
-  {
-    "id": "source-transformers-003-reading-1",
-    "label": "Wikipedia contributors · Word embedding (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391467987",
-    "lessonId": "lesson-transformers-003"
-  },
-  {
-    "id": "source-transformers-004-reading-1",
-    "label": "Wikipedia contributors · Large language model (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393451062",
+    "id": "source-transformers-004-p2-3",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
     "lessonId": "lesson-transformers-004"
   }
 ]

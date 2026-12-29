@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/probability-and-prediction/course.json",
-    "bytes": 3440,
-    "sha256": "9900a30e6737c958e4f4dca5dac4bff83fdb0027d2d31d4a459b893b44ecc632"
+    "bytes": 3985,
+    "sha256": "278dfae8edad3d0ecf7d34543375e53955c2fbde0950b1b15a7b9e4c387c86da"
   },
   {
     "path": "courses/probability-and-prediction/lessons/001.md",
-    "bytes": 7015,
-    "sha256": "e6d6300c2191012b15dfe5214f3fdd547294df74cdc9f28e8f789c0dfe982523"
+    "bytes": 6680,
+    "sha256": "f06189ad4b10e486707ed3014fb2636888316e58b59ff9aa948f36287359e224"
   },
   {
     "path": "courses/probability-and-prediction/lessons/002.md",
-    "bytes": 6664,
-    "sha256": "e44a1fc1e2b957538fea130186c961dd446df2d90a52e7afa70927f47dc52c77"
+    "bytes": 6840,
+    "sha256": "437640578ef5947da6125d2b36239b514867f1392d46b009434cfc40b6a5a80b"
   },
   {
     "path": "courses/probability-and-prediction/lessons/003.md",
-    "bytes": 6636,
-    "sha256": "84cabdd8883a5fa9f91d07df4e3793b4d55be3d68b8a505507695f1fe98a7c12"
+    "bytes": 6673,
+    "sha256": "e846c509ce0dd314877c1d78032bbb05245b5c02cb4c3434f20fe0013aef7de0"
   },
   {
     "path": "courses/probability-and-prediction/lessons/004.md",
-    "bytes": 7040,
-    "sha256": "6e44066162f77baa91211121b787faa1aa49fbdc4c543d70f347a8b51196a083"
+    "bytes": 6628,
+    "sha256": "a5ca965741ea49ae9ee22b565ebd474bcbd1f881f25f4cad5fd0d10f3890c6af"
   },
   {
     "path": "courses/probability-and-prediction/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/probability-and-prediction/sources.json",
-    "bytes": 1986,
-    "sha256": "c510ced815e703b7e2970d5c853aa697b6b1c9dd76fa9832bfe0de149714ddda"
+    "bytes": 2634,
+    "sha256": "63d65f432bb6915f673ef7f812cbeeb102fe32f1a267ad01240a63b66c8b500b"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-curve.png",
+    "bytes": 110509,
+    "sha256": "a67ef0793ac82bf62fd7816ac587894c364d5d106f3a38c741c33838fbaa8a94"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-tree.png",
+    "bytes": 97812,
+    "sha256": "5d92ac96e0108ac5ca479c357fcc18e1116299f0605936bce18787aba0de4fb3"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-a.png",
+    "bytes": 74162,
+    "sha256": "99719d1a2e9f96634e171ed8c72d98b19820d2a6770f79f378294690b07a59b3"
+  },
+  {
+    "path": "shared-assets/p2-found-large-language-models-b.png",
+    "bytes": 71839,
+    "sha256": "07478a87b63d6c851b7538e16b6f685e2d8a3a4d7d838a367972e0b2a5f6246b"
+  },
+  {
+    "path": "shared-assets/p2-found-probability-and-prediction-a.png",
+    "bytes": 86897,
+    "sha256": "4351ac695a342540d3d86d3a5ee1dcd2f937b08c67e4effd183f1853168e0f22"
+  },
+  {
+    "path": "shared-assets/p2-found-probability-and-prediction-b.png",
+    "bytes": 105496,
+    "sha256": "6055e81bf9d67539c56931604722ba2de93d154c13d926fc54fb9fe52d0dec2f"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-a.png",
+    "bytes": 81017,
+    "sha256": "58ead8f2a49f112147283bc9ba489aedac5fd2489b21c91ddf0cf2b4688e3a33"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-b.png",
+    "bytes": 99883,
+    "sha256": "379a354e5e47a55a8ac024cd63b9a471bf68d99001fdec798901a3dfd8e664b9"
   }
 ]

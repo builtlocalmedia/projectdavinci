@@ -3,7 +3,7 @@
   "title": "Defense industrial base",
   "description": "Defense production depends on qualified suppliers, skilled labor and predictable orders.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4275,
+  "wordCount": 4323,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,10 +78,10 @@
       "title": "Chiplets",
       "markdown": "courses/defense-industrial-base/lessons/004.md",
       "sourceIds": [
-        "source-defense-industrial-base-004",
-        "source-defense-industrial-base-004-reading-1",
-        "source-defense-industrial-base-004-reading-2",
-        "source-defense-industrial-base-004-reading-3"
+        "source-defense-industrial-base-004-p2-1",
+        "source-defense-industrial-base-004-p2-2",
+        "source-defense-industrial-base-004-p2-3",
+        "source-defense-industrial-base-004-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-chiplets",
@@ -98,7 +98,9 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-chain-network.png",
-    "shared-assets/p1final-eng-chain-buffer.png"
+    "shared-assets/p1final-eng-chain-buffer.png",
+    "shared-assets/p2-chip-chiplets-yield.png",
+    "shared-assets/p2-chip-chiplets-partition.png"
   ],
   "sources": "courses/defense-industrial-base/sources.json",
   "quizzes": "courses/defense-industrial-base/quizzes.json",

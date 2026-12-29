@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/backpropagation/course.json",
-    "bytes": 3270,
-    "sha256": "f725a7b4a4c419af817d97bef4f6cdd9a97083c9800879a182e7541cddb87ae1"
+    "bytes": 3750,
+    "sha256": "9e20af332385ffc10b15555cf6bcfb40555860dc6286e3de53e5ad94af6f35a0"
   },
   {
     "path": "courses/backpropagation/lessons/001.md",
-    "bytes": 6018,
-    "sha256": "88c20c08d06f811b66c4937543002e73a0b4cfd5d524bf5ffff80fd1d04683b8"
+    "bytes": 6478,
+    "sha256": "4af616314ae6aefbd15141c543600c52523af708c30310d1f02cb7af30788841"
   },
   {
     "path": "courses/backpropagation/lessons/002.md",
-    "bytes": 6918,
-    "sha256": "7b0de48dca30c102702ed502d6d42a63d8e914b4f9808576e22da6f497d1744b"
+    "bytes": 6496,
+    "sha256": "df81a7629215b426bc003cdc47db81d90de49cc56906f7458a8b62c4db536baf"
   },
   {
     "path": "courses/backpropagation/lessons/003.md",
-    "bytes": 7283,
-    "sha256": "1ac55a8a7cc24889a59e4cf8acd0783eff9f8ae11866254fb1e1aa7a61c43b30"
+    "bytes": 6885,
+    "sha256": "2fb924f15c73ac3a0976cf728b809caa0f3c0f487502ac1ba4ba8cf6afe8504a"
   },
   {
     "path": "courses/backpropagation/lessons/004.md",
-    "bytes": 6666,
-    "sha256": "2085d9fb8cf67205851b52d5cbdf4db11616e01883227a576d730a635c024864"
+    "bytes": 7071,
+    "sha256": "d56f0a032e2463651529373e9f542be3567d7960d62cb9aa32a21c409c668e47"
   },
   {
     "path": "courses/backpropagation/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/backpropagation/sources.json",
-    "bytes": 2087,
-    "sha256": "69d89ef1b9ec1c9aa834553fbf68c8b77a9169433ba64150fe921596eb35c8e7"
+    "bytes": 2722,
+    "sha256": "36305934d5b4ec25cdacfcde7bb83ff98b610e379ba1535cb4e49636af1d8e28"
+  },
+  {
+    "path": "shared-assets/p2-found-backpropagation-a.png",
+    "bytes": 65495,
+    "sha256": "9a921d811f06dc64a66280337005ef57ec07388ea03b2ff998598c7120a3f524"
+  },
+  {
+    "path": "shared-assets/p2-found-backpropagation-b.png",
+    "bytes": 78345,
+    "sha256": "3e6c4f58d7c4320ad4f2bc52727df4351a2fa104218d099dcf7d97fec144678f"
+  },
+  {
+    "path": "shared-assets/p2-found-gradient-descent-a.png",
+    "bytes": 80172,
+    "sha256": "c4a72f52ba0b48b3f3fb6abc115d4cd163ebbafc85abeca01a7243e031befe67"
+  },
+  {
+    "path": "shared-assets/p2-found-gradient-descent-b.png",
+    "bytes": 99942,
+    "sha256": "4e591f29eb9559d5e5252ff557abd4ec694948d38e6edfa148fc34a47a7ad8e1"
+  },
+  {
+    "path": "shared-assets/p2-found-neural-networks-a.png",
+    "bytes": 72838,
+    "sha256": "41bbc47da014980f96f155086d4b566ecf391759cd0d58c928ee3c8860592354"
+  },
+  {
+    "path": "shared-assets/p2-found-neural-networks-b.png",
+    "bytes": 70400,
+    "sha256": "af06d7354a9bf60aa21dc6198c00be19cab27980bb86d013c517eb772167d726"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-1.png",
+    "bytes": 92806,
+    "sha256": "86e52453c5a873d5c64d577f6ae990341160b8bc9975e28994e13d9238a4590e"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-2.png",
+    "bytes": 75311,
+    "sha256": "92b41c57f68a39d135810c5ef486ded35ec43476d505aca28361abba80eb6a30"
   }
 ]

@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/ai-national-security/course.json",
-    "bytes": 3380,
-    "sha256": "086973fc430e1783cbcb1ad2fe63d2c7da364b402114666dab0a4e06602197cf"
+    "bytes": 3970,
+    "sha256": "98bdc20254e7fc90c196436e9427424bd4d992f5dc0f0594c1c0ac514b40bcba"
   },
   {
     "path": "courses/ai-national-security/lessons/001.md",
-    "bytes": 7423,
-    "sha256": "a124878e1d4283082a2c069be0d0cc49a64563f181ffeedbfc2398fdd9896bd5"
+    "bytes": 7333,
+    "sha256": "aff0d33cdd985a783f433f27cea091b914e0c7b8ab8617ceda9f4deae1d2aab4"
   },
   {
     "path": "courses/ai-national-security/lessons/002.md",
-    "bytes": 7711,
-    "sha256": "3722edbad357a776223d1547b7546fdcacab7f5a5261da97473a5818fbd68084"
+    "bytes": 7170,
+    "sha256": "2c55df368248484f47a3143fd222c626baa58603db129ffee2a5c6fd2ac366df"
   },
   {
     "path": "courses/ai-national-security/lessons/003.md",
-    "bytes": 7102,
-    "sha256": "b12dded049e204e19e30a626125610fc163cbd122c6b93611cc809cc92982a69"
+    "bytes": 7418,
+    "sha256": "a968150a374e20238d20a25f72fdfa4ed546605465c6f3767b02b310d248ffa4"
   },
   {
     "path": "courses/ai-national-security/lessons/004.md",
-    "bytes": 6303,
-    "sha256": "a59bfc66c544e95d508fe7d41088c3de9f3e6a57e9a37be8dd1be893a6b104e9"
+    "bytes": 7118,
+    "sha256": "87b955c436f3a1c460314ac75479ede2296f6507f9f7996ab9d590da91e146c4"
   },
   {
     "path": "courses/ai-national-security/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/ai-national-security/sources.json",
-    "bytes": 2011,
-    "sha256": "9fdd108b8fe80a7c0c10382e717134555c9cf6ffa01b0085d7b11aec47bd3721"
+    "bytes": 3432,
+    "sha256": "af71ce9f330a6c5525d67cdbbd59b838371d9be7160b59527d645fe00776cc0a"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-control.png",
+    "bytes": 112872,
+    "sha256": "8587eec29bc0c1de1b4e70a35f3ce52bc39eb3bd680129896993db40b7e9cd9f"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-history.png",
+    "bytes": 99747,
+    "sha256": "dc3a0ae076f9051e9fb5d0a9a244e1314f68b97d74fb284d6ebaf92ca2338120"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-alignment-and-existential-risk-1.png",
+    "bytes": 85265,
+    "sha256": "29372ee3e0852aab573dbddffbaa777768a8ee5cc018759f2064964f532ac10d"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-alignment-and-existential-risk-2.png",
+    "bytes": 76404,
+    "sha256": "b5bc14fcf3dbd13670802f38506e1bbaaf858deee59623fbfd54b6174ee98349"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-national-security-1.png",
+    "bytes": 64365,
+    "sha256": "10c8ecd1425712c6160b43f79170967f4697fa3ea53b5f16453143b1e8c7a9a9"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-national-security-2.png",
+    "bytes": 76388,
+    "sha256": "83a8639a6b7253fb94e4dfda4a866eb7ce21ab08b2f2bf8c7df69b6c492978bf"
+  },
+  {
+    "path": "shared-assets/p2-infra-sovereign-ai-1.png",
+    "bytes": 73960,
+    "sha256": "18bbc5e448b5b1cbdfaf6f9d5bd150d5b90cb8610eb77e38bc6136dd33b69f77"
+  },
+  {
+    "path": "shared-assets/p2-infra-sovereign-ai-2.png",
+    "bytes": 76291,
+    "sha256": "71700d5477e12fce458897c2e7248267ededb53d0eebffc7a6be23819f3a3838"
   }
 ]

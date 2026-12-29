@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/extraterrestrial-intelligence/course.json",
-    "bytes": 3389,
-    "sha256": "578273cbf7a2241b4539b972f9692f995d2c85a25905a70c6e06afb9e9301767"
+    "bytes": 3583,
+    "sha256": "95ab2d7c031b0cb203ed13a1973ed3f837ef30ddedc115aeb2d751d42f488981"
   },
   {
     "path": "courses/extraterrestrial-intelligence/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/extraterrestrial-intelligence/lessons/003.md",
-    "bytes": 7254,
-    "sha256": "0af2edb1cfdf08593fcb833364113c24146a392827a69048308c14b4a2802ecf"
+    "bytes": 6784,
+    "sha256": "46b42c9c99086bd8752325867ef89f55afadb8bd6292aadca90be102a8e0e21d"
   },
   {
     "path": "courses/extraterrestrial-intelligence/lessons/004.md",
-    "bytes": 6636,
-    "sha256": "84cabdd8883a5fa9f91d07df4e3793b4d55be3d68b8a505507695f1fe98a7c12"
+    "bytes": 6673,
+    "sha256": "e846c509ce0dd314877c1d78032bbb05245b5c02cb4c3434f20fe0013aef7de0"
   },
   {
     "path": "courses/extraterrestrial-intelligence/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/extraterrestrial-intelligence/sources.json",
-    "bytes": 1976,
-    "sha256": "176dbf9eb66b3080ea8542dcf0152ad818e4412fbf0b4dd5b47d4bae23f3d775"
+    "bytes": 2106,
+    "sha256": "363235a06bae2468f44bdf127f79f21d8b30bf69af6411b064001eac84516eed"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-curve.png",
+    "bytes": 110509,
+    "sha256": "a67ef0793ac82bf62fd7816ac587894c364d5d106f3a38c741c33838fbaa8a94"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-tree.png",
+    "bytes": 97812,
+    "sha256": "5d92ac96e0108ac5ca479c357fcc18e1116299f0605936bce18787aba0de4fb3"
+  },
+  {
+    "path": "shared-assets/p2-ext-epistemology-clock.png",
+    "bytes": 110958,
+    "sha256": "c1b179eb38452f93c8831a289819c49221133f1609d9bf163e471f5ebd64518a"
+  },
+  {
+    "path": "shared-assets/p2-ext-epistemology-evidence.png",
+    "bytes": 126978,
+    "sha256": "6ad1198223fc16b35c23873346dee3413644113fe126e8dd35b49df9809c1bcd"
   }
 ]

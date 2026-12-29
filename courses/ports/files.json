@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/ports/course.json",
-    "bytes": 2836,
-    "sha256": "d5e901bc9d020510a1fa0e4b13560314c10b735c708dfcae1626a9eebe7d04e7"
+    "bytes": 2932,
+    "sha256": "ecc9cc53eb6074688a124b3100350fb851840c0769f09468e2c3a180e14273b2"
   },
   {
     "path": "courses/ports/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/ports/lessons/004.md",
-    "bytes": 6825,
-    "sha256": "19f06aa0f5c49d021e4a34064f5730e2e643973fd2383609bde0c08ff1df66b5"
+    "bytes": 6888,
+    "sha256": "45b7890bd00df468a316c6da03402ee9aac8d6fee8240fbd69d17a9aef9f80a1"
   },
   {
     "path": "courses/ports/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/ports/sources.json",
-    "bytes": 1726,
-    "sha256": "3437f83beef985f1b630934f73b083135e5983d9ecedf3469d1263bb4642973d"
+    "bytes": 1739,
+    "sha256": "856f0c4ced1ccc560ee4e67d2f144ebb344a01087402828662867ab12f806137"
+  },
+  {
+    "path": "shared-assets/p2-ext-complex-loops.png",
+    "bytes": 105946,
+    "sha256": "db1ac82b1c2040a1f3216ca3e34bafd6a667747067bc4724661e2b14ec5bbe81"
+  },
+  {
+    "path": "shared-assets/p2-ext-complex-network.png",
+    "bytes": 104509,
+    "sha256": "40c6809907bd79c84c137c0522c0ef1dea55b5fd5cb8f1a9861dc5941f8951fd"
   }
 ]

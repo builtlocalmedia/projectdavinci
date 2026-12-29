@@ -1,8 +1,14 @@
 [
   {
-    "id": "source-data-sovereignty-001",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/data-sovereignty_msm_moved",
+    "id": "source-data-sovereignty-001-p2-1",
+    "label": "European Union Regulation 2016/679 — GDPR, particularly Chapter V",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679",
+    "lessonId": "lesson-data-sovereignty-001"
+  },
+  {
+    "id": "source-data-sovereignty-001-p2-2",
+    "label": "European Commission — Adequacy decisions and international transfers",
+    "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
     "lessonId": "lesson-data-sovereignty-001"
   },
   {
@@ -12,28 +18,16 @@
     "lessonId": "lesson-data-sovereignty-002"
   },
   {
-    "id": "source-data-sovereignty-003",
-    "label": "guides.loc.gov",
-    "url": "https://guides.loc.gov/telecommunications-industry/industry-sectors",
-    "lessonId": "lesson-data-sovereignty-003"
-  },
-  {
-    "id": "source-data-sovereignty-004",
-    "label": "hai.stanford.edu",
-    "url": "https://hai.stanford.edu/ai-definitions/what-is-sovereign-ai",
-    "lessonId": "lesson-data-sovereignty-004"
-  },
-  {
-    "id": "source-data-sovereignty-001-reading-1",
-    "label": "Wikipedia contributors · Data sovereignty (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392562095",
-    "lessonId": "lesson-data-sovereignty-001"
-  },
-  {
     "id": "source-data-sovereignty-002-reading-1",
     "label": "Wikipedia contributors · Cloud computing (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1393503606",
     "lessonId": "lesson-data-sovereignty-002"
+  },
+  {
+    "id": "source-data-sovereignty-003",
+    "label": "guides.loc.gov",
+    "url": "https://guides.loc.gov/telecommunications-industry/industry-sectors",
+    "lessonId": "lesson-data-sovereignty-003"
   },
   {
     "id": "source-data-sovereignty-003-reading-1",
@@ -48,9 +42,21 @@
     "lessonId": "lesson-data-sovereignty-003"
   },
   {
-    "id": "source-data-sovereignty-004-reading-1",
-    "label": "Wikipedia contributors · Digital sovereignty (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392286204",
+    "id": "source-data-sovereignty-004-p2-1",
+    "label": "OECD — A blueprint for building national compute capacity for artificial intelligence, 2023",
+    "url": "https://www.oecd.org/en/publications/a-blueprint-for-building-national-compute-capacity-for-artificial-intelligence_876367e3-en.html",
+    "lessonId": "lesson-data-sovereignty-004"
+  },
+  {
+    "id": "source-data-sovereignty-004-p2-2",
+    "label": "UK government — AI Research Resource, programme guidance first published July 2025",
+    "url": "https://www.gov.uk/government/publications/ai-research-resource",
+    "lessonId": "lesson-data-sovereignty-004"
+  },
+  {
+    "id": "source-data-sovereignty-004-p2-3",
+    "label": "Open Source Initiative — Open Source AI Definition and available model artifacts, 2024",
+    "url": "https://opensource.org/ai/open-source-ai-definition",
     "lessonId": "lesson-data-sovereignty-004"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Logic",
   "description": "Validity means true premises would guarantee the conclusion. Soundness also requires true premises.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4102,
+  "wordCount": 4046,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,8 @@
       "title": "Epistemology",
       "markdown": "courses/logic/lessons/002.md",
       "sourceIds": [
-        "source-logic-002",
-        "source-logic-002-reading-1"
+        "source-logic-002-p2-1",
+        "source-logic-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -95,7 +95,9 @@
   ],
   "assets": [
     "shared-assets/p1final-root-game-matrix.png",
-    "shared-assets/p1final-root-game-repeat.png"
+    "shared-assets/p1final-root-game-repeat.png",
+    "shared-assets/p2-ext-epistemology-clock.png",
+    "shared-assets/p2-ext-epistemology-evidence.png"
   ],
   "sources": "courses/logic/sources.json",
   "quizzes": "courses/logic/quizzes.json",

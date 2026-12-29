@@ -3,7 +3,7 @@
   "title": "Inflation and deflation",
   "description": "Inflation measures change in a broad price index. Disinflation means prices rise more slowly, while deflation means they fall.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4077,
+  "wordCount": 4066,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/inflation-and-deflation/lessons/003.md",
       "sourceIds": [
-        "source-inflation-and-deflation-003",
-        "source-inflation-and-deflation-003-reading-1"
+        "source-inflation-and-deflation-003-p2-1",
+        "source-inflation-and-deflation-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -98,7 +98,9 @@
     "shared-assets/p1-energy-oil-market-chain.png",
     "shared-assets/p1-energy-oil-market-balance.png",
     "shared-assets/p1final-root-inflation-basket.png",
-    "shared-assets/p1final-root-inflation-history.png"
+    "shared-assets/p1final-root-inflation-history.png",
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png"
   ],
   "sources": "courses/inflation-and-deflation/sources.json",
   "quizzes": "courses/inflation-and-deflation/quizzes.json",

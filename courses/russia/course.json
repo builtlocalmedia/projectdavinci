@@ -3,7 +3,7 @@
   "title": "Russia",
   "description": "Russian oil can travel by tanker to new buyers more readily than pipeline gas confined to existing connections.",
   "kind": "short-course",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4043,
+  "estimatedMinutes": 20,
+  "wordCount": 3931,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -80,8 +80,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/russia/lessons/004.md",
       "sourceIds": [
-        "source-russia-004",
-        "source-russia-004-reading-1"
+        "source-russia-004-p2-1",
+        "source-russia-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -102,7 +102,9 @@
     "shared-assets/p1-energy-pipeline-network.png",
     "shared-assets/p1-energy-pipeline-balance.png",
     "shared-assets/p1final-root-russia-gas.png",
-    "shared-assets/p1final-root-russia-net.png"
+    "shared-assets/p1final-root-russia-net.png",
+    "shared-assets/p2-ext-sanctions-channels.png",
+    "shared-assets/p2-ext-sanctions-revenue.png"
   ],
   "sources": "courses/russia/sources.json",
   "quizzes": "courses/russia/quizzes.json",

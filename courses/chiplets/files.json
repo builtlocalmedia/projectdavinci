@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/chiplets/course.json",
-    "bytes": 3194,
-    "sha256": "bda14acdc7854d79f25f23cd3a4440639c3445b6e8041dd881f3a97c05da9932"
+    "bytes": 3597,
+    "sha256": "856de100680702045aa9f39d87d91b0d0c525c379837f26d27ef06250ba49cc2"
   },
   {
     "path": "courses/chiplets/lessons/001.md",
-    "bytes": 7013,
-    "sha256": "4309f4124a6fe06e764871313a42b36307ddd31bae1c65c33af4bbb07c857f25"
+    "bytes": 7679,
+    "sha256": "4744048e0ac87e2b59b693da2add0eede1432e016b113d533727a4fb84660706"
   },
   {
     "path": "courses/chiplets/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/chiplets/lessons/003.md",
-    "bytes": 6098,
-    "sha256": "fe9365951c56aa36953ef6cca799f74b60e188cda8da9d6bce02889103c41c5b"
+    "bytes": 7541,
+    "sha256": "d5b5afa1a7389a21e2507c5496316a43f7f812c7022b85525cca0bbcd85c1f45"
   },
   {
     "path": "courses/chiplets/lessons/004.md",
-    "bytes": 6730,
-    "sha256": "481eeaab72437d0136bf11f0eb4f2718c0707075b4808640446d02f58ea0d9a7"
+    "bytes": 6787,
+    "sha256": "1f21e0a6a85faa96d437b761c4e4ae90c30f4e2790dca085ef39d1a364b73362"
   },
   {
     "path": "courses/chiplets/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/chiplets/sources.json",
-    "bytes": 2640,
-    "sha256": "7f2e3c20be7a0d231560735bcbd18fc0181eaf6dda989fe73a8baa5320601a9a"
+    "bytes": 3668,
+    "sha256": "005cf04cfb38ae20569f60e5d9da88525353e5fb42f3f946a9b9f296514a39bb"
   },
   {
     "path": "shared-assets/p1final-semi-yield-cost.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-semi-yield-poisson.png",
     "bytes": 129548,
     "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
+  },
+  {
+    "path": "shared-assets/p2-chip-chiplets-partition.png",
+    "bytes": 84632,
+    "sha256": "5f2808d9bebdd96119941da082b1a86b0e936d3f81500bfe57225542a54168b4"
+  },
+  {
+    "path": "shared-assets/p2-chip-chiplets-yield.png",
+    "bytes": 91132,
+    "sha256": "b00c200a4ec67912db09a3bb2e2ae72f918d61aa8c82e6b9057e902b2ae2e881"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-2d3d.png",
+    "bytes": 83595,
+    "sha256": "09bb9248210c4a760a0b6ca28b78a6dbc6b4812054a854595891cffb4ff33118"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-wire-flip.png",
+    "bytes": 104610,
+    "sha256": "df6f21b9925081b8b25a6a15edc2b156e798d9695445d4890bff879b81cf7ba7"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-accelerators-1.png",
+    "bytes": 86192,
+    "sha256": "c31c7a702b3c64c4af59809bf772e42db84e231f18ac175fbbb8336f2bbff7a8"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-accelerators-2.png",
+    "bytes": 67511,
+    "sha256": "ce5a21a4997e96834d4c04deafec3a2e4d00b390a601d6cbaaf57ca412a28bdf"
   }
 ]

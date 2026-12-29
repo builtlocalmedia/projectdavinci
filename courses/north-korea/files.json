@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/north-korea/course.json",
-    "bytes": 3120,
-    "sha256": "c74bc2b181f0a09887c5bfc78c5e512649926fc4d31f94584b935c65604e77c5"
+    "bytes": 3412,
+    "sha256": "d853944069b2f21a306f61185b9305e121bc2982ef582eb9ac877c59f4ac5f41"
   },
   {
     "path": "courses/north-korea/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/north-korea/lessons/002.md",
-    "bytes": 7084,
-    "sha256": "6d33d3ef554e5bfd1a2cd850a7b823d597e876f43bf80ce7da065bd210550341"
+    "bytes": 7076,
+    "sha256": "0b68c213e0ee688a880243fbf618474319c26d26dfac30acee8d4a538e1f4971"
   },
   {
     "path": "courses/north-korea/lessons/003.md",
-    "bytes": 6575,
-    "sha256": "931f6249443e02afcb7dd90054e25993d3f2b4dc2dd360e320d128d095a161e8"
+    "bytes": 7784,
+    "sha256": "65d5dfcf03020ad76bf3b30032ea53461e96998281c67cea71e12fa5fa0846ee"
   },
   {
     "path": "courses/north-korea/lessons/004.md",
-    "bytes": 6303,
-    "sha256": "a59bfc66c544e95d508fe7d41088c3de9f3e6a57e9a37be8dd1be893a6b104e9"
+    "bytes": 7118,
+    "sha256": "87b955c436f3a1c460314ac75479ede2296f6507f9f7996ab9d590da91e146c4"
   },
   {
     "path": "courses/north-korea/quizzes.json",
@@ -31,13 +31,38 @@
   },
   {
     "path": "courses/north-korea/sources.json",
-    "bytes": 1864,
-    "sha256": "3b8f1123cb703fde95c1a57c95c292fdbf992873783803250541e473eae9be37"
+    "bytes": 2346,
+    "sha256": "d0409630ff07185f74193e2ea74899a325894bb5231456400021b6476bfea4c4"
   },
   {
-    "path": "shared-assets/pdv-2.png",
-    "bytes": 51102,
-    "sha256": "bf1fe27873f3cff7362787a2c063686e8dd25688d5a20360965cff95ce8e0295"
+    "path": "shared-assets/p2-ext-china-timeline.png",
+    "bytes": 90443,
+    "sha256": "44e3b3301b280fa26c8c34ab384b247905126eac416da5669b17ee0bb2a988fa"
+  },
+  {
+    "path": "shared-assets/p2-ext-china-value.png",
+    "bytes": 96951,
+    "sha256": "40669fc7bb05b190be50a03e489bcee36b1abf60d24c7c667a583d5d0ac61df1"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-control.png",
+    "bytes": 112872,
+    "sha256": "8587eec29bc0c1de1b4e70a35f3ce52bc39eb3bd680129896993db40b7e9cd9f"
+  },
+  {
+    "path": "shared-assets/p2-ext-drone-history.png",
+    "bytes": 99747,
+    "sha256": "dc3a0ae076f9051e9fb5d0a9a244e1314f68b97d74fb284d6ebaf92ca2338120"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-channels.png",
+    "bytes": 102208,
+    "sha256": "cb00314425dc1c28f3b835622f54160f19de70b00dd76530e51910c36a70c438"
+  },
+  {
+    "path": "shared-assets/p2-ext-sanctions-revenue.png",
+    "bytes": 85262,
+    "sha256": "4dc04a6ecacaf1e4fa54466632f665b9f2876dbea3aed4d543988f5af8a28482"
   },
   {
     "path": "shared-assets/pdv-5.png",

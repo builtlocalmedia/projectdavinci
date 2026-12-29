@@ -3,7 +3,7 @@
   "title": "Chip export controls",
   "description": "Controls may target equipment, performance levels, destinations or end users.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4189,
+  "wordCount": 4197,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,10 @@
       "title": "China semiconductor industry",
       "markdown": "courses/chip-export-controls/lessons/002.md",
       "sourceIds": [
-        "source-chip-export-controls-002",
-        "source-chip-export-controls-002-reading-1"
+        "source-chip-export-controls-002-p2-1",
+        "source-chip-export-controls-002-p2-2",
+        "source-chip-export-controls-002-p2-3",
+        "source-chip-export-controls-002-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china-semiconductor-industry",
@@ -62,8 +64,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/chip-export-controls/lessons/003.md",
       "sourceIds": [
-        "source-chip-export-controls-003",
-        "source-chip-export-controls-003-reading-1"
+        "source-chip-export-controls-003-p2-1",
+        "source-chip-export-controls-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -98,7 +100,11 @@
     "shared-assets/p1-materials-rare-earths-chain.png",
     "shared-assets/p1-materials-rare-earths-data.png",
     "shared-assets/p1final-semi-controls-channels.png",
-    "shared-assets/p1final-semi-controls-stock.png"
+    "shared-assets/p1final-semi-controls-stock.png",
+    "shared-assets/p2-chip-china-chain.png",
+    "shared-assets/p2-chip-china-survey.png",
+    "shared-assets/p2-ext-sanctions-channels.png",
+    "shared-assets/p2-ext-sanctions-revenue.png"
   ],
   "sources": "courses/chip-export-controls/sources.json",
   "quizzes": "courses/chip-export-controls/quizzes.json",

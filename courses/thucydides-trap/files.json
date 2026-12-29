@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/thucydides-trap/course.json",
-    "bytes": 3262,
-    "sha256": "ff2e299efd02d8472b7fe3227ba34fed5c0737fb32e4c93405937d056defc4d2"
+    "bytes": 3365,
+    "sha256": "598d98108b95fe915d2dedc84f7bc0a188b206c2887a39ea9ec195a871f855b8"
   },
   {
     "path": "courses/thucydides-trap/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/thucydides-trap/lessons/003.md",
-    "bytes": 6575,
-    "sha256": "931f6249443e02afcb7dd90054e25993d3f2b4dc2dd360e320d128d095a161e8"
+    "bytes": 7784,
+    "sha256": "65d5dfcf03020ad76bf3b30032ea53461e96998281c67cea71e12fa5fa0846ee"
   },
   {
     "path": "courses/thucydides-trap/lessons/004.md",
@@ -31,17 +31,22 @@
   },
   {
     "path": "courses/thucydides-trap/sources.json",
-    "bytes": 2451,
-    "sha256": "58aa6e1f79f3258150b6d3f90c3b1ddf2496978a9615fdf876867bfbd48dd730"
+    "bytes": 2701,
+    "sha256": "153d0af7ede61e87cdb6c9c566e393bb6f4c74c9d302564e159ad594c2deb2f3"
+  },
+  {
+    "path": "shared-assets/p2-ext-china-timeline.png",
+    "bytes": 90443,
+    "sha256": "44e3b3301b280fa26c8c34ab384b247905126eac416da5669b17ee0bb2a988fa"
+  },
+  {
+    "path": "shared-assets/p2-ext-china-value.png",
+    "bytes": 96951,
+    "sha256": "40669fc7bb05b190be50a03e489bcee36b1abf60d24c7c667a583d5d0ac61df1"
   },
   {
     "path": "shared-assets/pdv-1.png",
     "bytes": 60759,
     "sha256": "04778cb7573f190741b63712d034fcb1f410a5def6264eb8cd816bf4775f402f"
-  },
-  {
-    "path": "shared-assets/pdv-2.png",
-    "bytes": 51102,
-    "sha256": "bf1fe27873f3cff7362787a2c063686e8dd25688d5a20360965cff95ce8e0295"
   }
 ]

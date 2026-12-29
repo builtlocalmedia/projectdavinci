@@ -1,50 +1,92 @@
 [
   {
-    "id": "source-ai-history-001",
-    "label": "www.cs.cmu.edu",
-    "url": "https://www.cs.cmu.edu/~tom/pubs/AI_Overview_History_Status_Futures_February_2024.pdf#page=1",
+    "id": "source-ai-history-001-p2-1",
+    "label": "McCarthy, Minsky, Rochester and Shannon — Dartmouth proposal (1955)",
+    "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html",
     "lessonId": "lesson-ai-history-001"
   },
   {
-    "id": "source-ai-history-002",
-    "label": "mitsloan.mit.edu",
-    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained",
+    "id": "source-ai-history-001-p2-2",
+    "label": "IBM — Deep Blue historical account",
+    "url": "https://www.ibm.com/history/deep-blue",
+    "lessonId": "lesson-ai-history-001"
+  },
+  {
+    "id": "source-ai-history-001-p2-3",
+    "label": "Rumelhart, Hinton and Williams — Learning representations by back-propagating errors (1986)",
+    "url": "https://www.nature.com/articles/323533a0",
+    "lessonId": "lesson-ai-history-001"
+  },
+  {
+    "id": "source-ai-history-001-p2-4",
+    "label": "Krizhevsky, Sutskever and Hinton — ImageNet classification with deep convolutional neural networks (2012)",
+    "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+    "lessonId": "lesson-ai-history-001"
+  },
+  {
+    "id": "source-ai-history-001-p2-5",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "lessonId": "lesson-ai-history-001"
+  },
+  {
+    "id": "source-ai-history-001-p2-6",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "lessonId": "lesson-ai-history-001"
+  },
+  {
+    "id": "source-ai-history-002-p2-1",
+    "label": "Google — Machine Learning Crash Course: linear regression",
+    "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
     "lessonId": "lesson-ai-history-002"
   },
   {
-    "id": "source-ai-history-003",
-    "label": "uomustansiriyah.edu.iq",
-    "url": "https://uomustansiriyah.edu.iq/media/lectures/5/5_2026_10_15%2111_00_33_PM.pdf#page=1",
+    "id": "source-ai-history-002-p2-2",
+    "label": "Google — Datasets, generalization and overfitting",
+    "url": "https://developers.google.com/machine-learning/crash-course/overfitting",
+    "lessonId": "lesson-ai-history-002"
+  },
+  {
+    "id": "source-ai-history-002-p2-3",
+    "label": "Google — Machine Learning Crash Course: classification",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification",
+    "lessonId": "lesson-ai-history-002"
+  },
+  {
+    "id": "source-ai-history-003-p2-1",
+    "label": "Google — Neural networks",
+    "url": "https://developers.google.com/machine-learning/crash-course/neural-networks",
     "lessonId": "lesson-ai-history-003"
   },
   {
-    "id": "source-ai-history-004",
-    "label": "egyankosh.ac.in",
-    "url": "https://egyankosh.ac.in/bitstream/123456789/65118/3/Block-2.pdf#page=25",
+    "id": "source-ai-history-003-p2-2",
+    "label": "Rumelhart, Hinton and Williams — Learning representations by back-propagating errors (1986)",
+    "url": "https://www.nature.com/articles/323533a0",
+    "lessonId": "lesson-ai-history-003"
+  },
+  {
+    "id": "source-ai-history-003-p2-3",
+    "label": "Krizhevsky, Sutskever and Hinton — ImageNet classification with deep convolutional neural networks (2012)",
+    "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+    "lessonId": "lesson-ai-history-003"
+  },
+  {
+    "id": "source-ai-history-004-p2-1",
+    "label": "Alan Turing — Computing Machinery and Intelligence, 1950",
+    "url": "https://doi.org/10.1093/mind/LIX.236.433",
     "lessonId": "lesson-ai-history-004"
   },
   {
-    "id": "source-ai-history-001-reading-1",
-    "label": "Wikipedia contributors · History of artificial intelligence (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391584966",
-    "lessonId": "lesson-ai-history-001"
+    "id": "source-ai-history-004-p2-2",
+    "label": "Legg and Hutter — Universal Intelligence: A Definition of Machine Intelligence, 2007",
+    "url": "https://arxiv.org/abs/0712.3329",
+    "lessonId": "lesson-ai-history-004"
   },
   {
-    "id": "source-ai-history-002-reading-1",
-    "label": "Wikipedia contributors · Machine learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392544201",
-    "lessonId": "lesson-ai-history-002"
-  },
-  {
-    "id": "source-ai-history-003-reading-1",
-    "label": "Wikipedia contributors · Neural network (machine learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392998271",
-    "lessonId": "lesson-ai-history-003"
-  },
-  {
-    "id": "source-ai-history-004-reading-1",
-    "label": "Wikipedia contributors · Theory of multiple intelligences (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393547725",
+    "id": "source-ai-history-004-p2-3",
+    "label": "Chollet — On the Measure of Intelligence, 2019",
+    "url": "https://arxiv.org/abs/1911.01547",
     "lessonId": "lesson-ai-history-004"
   }
 ]

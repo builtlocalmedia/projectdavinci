@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/taiwan/course.json",
-    "bytes": 3044,
-    "sha256": "849380397c84572a8467d4465303eff198b798aa9a998aabf3bf0a7dba53d0da"
+    "bytes": 3517,
+    "sha256": "23930f5bae7c6589d825c00ce2b5ff0586167277f11762c43b44259f8b2553cc"
   },
   {
     "path": "courses/taiwan/lessons/001.md",
-    "bytes": 7073,
-    "sha256": "73529d55f70e04b54aa4f2bdb24c2618f705711858c3b7c1faeec3306a6bf202"
+    "bytes": 7242,
+    "sha256": "ee129970fd99ac5d281324b6f4b60d8d4062badc709136a52096fd1b71beeff6"
   },
   {
     "path": "courses/taiwan/lessons/002.md",
-    "bytes": 7294,
-    "sha256": "649042619eec519de2af4bdb0b9f2405f7be4d070a78325ffe1473970dcba792"
+    "bytes": 7750,
+    "sha256": "ef39397f512aa7455259f76f2b8b9b70c38eb24cef96565e632ed1fa9ae2a5fb"
   },
   {
     "path": "courses/taiwan/lessons/003.md",
-    "bytes": 6098,
-    "sha256": "fe9365951c56aa36953ef6cca799f74b60e188cda8da9d6bce02889103c41c5b"
+    "bytes": 7541,
+    "sha256": "d5b5afa1a7389a21e2507c5496316a43f7f812c7022b85525cca0bbcd85c1f45"
   },
   {
     "path": "courses/taiwan/lessons/004.md",
@@ -31,13 +31,38 @@
   },
   {
     "path": "courses/taiwan/sources.json",
-    "bytes": 1747,
-    "sha256": "61ab80dd5fcb16c0a00d7e48cc8f70580a0d5269125550327c0766f5bb2c0fde"
+    "bytes": 3448,
+    "sha256": "c778516a1ec6012b2d9b8d47ecac5836c372f187275e3d183ff4da05f6fa1748"
   },
   {
-    "path": "shared-assets/pdv-13.png",
-    "bytes": 36700,
-    "sha256": "5e6c3791b0756de10c201d5e61b12e0c5ebca13c8a83069822e54a484a061568"
+    "path": "shared-assets/p2-chip-foundries-intel-revenue.png",
+    "bytes": 92037,
+    "sha256": "84b3a81faccc53737f27e6b6d734a85b64ff1dc18b956a5ae0c4ccc0d9827998"
+  },
+  {
+    "path": "shared-assets/p2-chip-foundries-models.png",
+    "bytes": 106151,
+    "sha256": "03544e10f7974d20b6b599922685c6d5b1ada85ae7a9f1f79d7daba8c7176fe3"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-2d3d.png",
+    "bytes": 83595,
+    "sha256": "09bb9248210c4a760a0b6ca28b78a6dbc6b4812054a854595891cffb4ff33118"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-wire-flip.png",
+    "bytes": 104610,
+    "sha256": "df6f21b9925081b8b25a6a15edc2b156e798d9695445d4890bff879b81cf7ba7"
+  },
+  {
+    "path": "shared-assets/p2-ext-taiwan-timeline.png",
+    "bytes": 106941,
+    "sha256": "559792604bc94b37388a97956bb8cb821ec80d9d675ea5cd3831cec4c77f9ce8"
+  },
+  {
+    "path": "shared-assets/p2-ext-taiwan-wafer.png",
+    "bytes": 85900,
+    "sha256": "3060d21f53e6b27d40485b8403f065ec3cb027e805d2056541fa17c3f5f3d20a"
   },
   {
     "path": "shared-assets/pdv-21.png",

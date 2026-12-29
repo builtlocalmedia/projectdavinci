@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/supervised-and-unsupervised-learning/course.json",
-    "bytes": 3749,
-    "sha256": "9a345113de756bf697a34b601a5ab2ad4655ae192d595413182dc4549c8199ad"
+    "bytes": 4328,
+    "sha256": "256afc3caecb538584ca1b2c4d9953b474f638ef9c4c7dde883cddbe6f18319b"
   },
   {
     "path": "courses/supervised-and-unsupervised-learning/lessons/001.md",
-    "bytes": 6926,
-    "sha256": "4620e7abede4e295df7b066e05051e7461122b44eae91d002916d1bf0cdba9df"
+    "bytes": 6987,
+    "sha256": "595344afef2aae66b34ca663d8f9c18e95ed9321e711222d8edb4868e1c2edca"
   },
   {
     "path": "courses/supervised-and-unsupervised-learning/lessons/002.md",
-    "bytes": 6377,
-    "sha256": "c6435f4e9fa9171d5ae153418f4d1d49cc4b438366fcf897458657346e33c165"
+    "bytes": 7104,
+    "sha256": "77d68132ea4b9b2d5d8f5fa3360909c4cd021a12ca7117c9c92b92ace8f86ea2"
   },
   {
     "path": "courses/supervised-and-unsupervised-learning/lessons/003.md",
-    "bytes": 6544,
-    "sha256": "8f6d118ac256f0b79cb0a47f6ed1703218281e974f1b0fdd9450a377248a4ad3"
+    "bytes": 6744,
+    "sha256": "bc9e9f0f0f8a519b34d7b725c1e47a0d0c774b11171b46cec9b5e74e9eec1ce1"
   },
   {
     "path": "courses/supervised-and-unsupervised-learning/lessons/004.md",
-    "bytes": 6298,
-    "sha256": "7d8d476083eca90705ce96b33a6509c7fa248a08015405e2a83ddcad29e6ed74"
+    "bytes": 6611,
+    "sha256": "08d5df5b1ce250b67d3cbb298d99b15c46246d94563ed297db5c171e0ba609d0"
   },
   {
     "path": "courses/supervised-and-unsupervised-learning/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/supervised-and-unsupervised-learning/sources.json",
-    "bytes": 2525,
-    "sha256": "ef7c72e845aa3355d255cf0f8489916c4cce5ff72be13ff9e0d3e71d6ff228e1"
+    "bytes": 3249,
+    "sha256": "42738552dec2a77e85ca9f09a241819c6e5989ece1c029591948640c8bd1fe6e"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-a.png",
+    "bytes": 72553,
+    "sha256": "7c9577af14ad1e6ffb5f1e13f2c5892e9f9329a47306ae79a7ed501389e47047"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-b.png",
+    "bytes": 81168,
+    "sha256": "e65d6eb2bf83d81207394e70c527083ba44de1f97501b5f959bb387c303c6847"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-a.png",
+    "bytes": 100000,
+    "sha256": "ff87e2c397d65f8e674e2948f45f2a1ece290ca2dbebd86cb8b0c5628861d587"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-b.png",
+    "bytes": 85021,
+    "sha256": "c304b0ff1e6c91a5aeb62fd30d9b3e9307b4751204499ccc8c344b03a5e77f93"
+  },
+  {
+    "path": "shared-assets/p2-found-supervised-and-unsupervised-learning-a.png",
+    "bytes": 82134,
+    "sha256": "32884c20aa3b3351f8980b4ceb95a81e03784c3242fe5519831ba333584e2a83"
+  },
+  {
+    "path": "shared-assets/p2-found-supervised-and-unsupervised-learning-b.png",
+    "bytes": 74803,
+    "sha256": "c1a5dfc1ac8015efe998d12b9c887b956d4cad95837571cca366822f89a5bd95"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-1.png",
+    "bytes": 63697,
+    "sha256": "9d9261749152169c193c0755b911c3a2f9eb6575c42909825793ecf874853b51"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-2.png",
+    "bytes": 82193,
+    "sha256": "9610916856c9180e7ad311bfb3cb2aaa0d66e6e7c84476a89d9976e702c63457"
   }
 ]

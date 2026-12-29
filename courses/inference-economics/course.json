@@ -3,7 +3,7 @@
   "title": "Inference economics",
   "description": "Serving cost depends on utilization, context length, output length and hardware.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4203,
+  "estimatedMinutes": 20,
+  "wordCount": 3889,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Inference economics",
       "markdown": "courses/inference-economics/lessons/001.md",
       "sourceIds": [
-        "source-inference-economics-001",
-        "source-inference-economics-001-reading-1"
+        "source-inference-economics-001-p2-1",
+        "source-inference-economics-001-p2-2",
+        "source-inference-economics-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-economics",
@@ -46,9 +47,9 @@
       "title": "Inference optimization",
       "markdown": "courses/inference-economics/lessons/002.md",
       "sourceIds": [
-        "source-inference-economics-002",
-        "source-inference-economics-002-reading-1",
-        "source-inference-economics-002-reading-2"
+        "source-inference-economics-002-p2-1",
+        "source-inference-economics-002-p2-2",
+        "source-inference-economics-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-inference-optimization",
@@ -62,9 +63,8 @@
       "title": "Context windows",
       "markdown": "courses/inference-economics/lessons/003.md",
       "sourceIds": [
-        "source-inference-economics-003",
-        "source-inference-economics-003-reading-1",
-        "source-inference-economics-003-reading-2"
+        "source-inference-economics-003-p2-1",
+        "source-inference-economics-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-context-windows",
@@ -95,9 +95,14 @@
     "course-ai-and-employment"
   ],
   "assets": [
-    "shared-assets/pdv-324.png",
     "shared-assets/audit-jevons-threshold.png",
-    "shared-assets/audit-jevons-counterfactual.png"
+    "shared-assets/audit-jevons-counterfactual.png",
+    "shared-assets/p2-infra-inference-economics-1.png",
+    "shared-assets/p2-infra-inference-economics-2.png",
+    "shared-assets/p2-infra-inference-optimization-1.png",
+    "shared-assets/p2-infra-inference-optimization-2.png",
+    "shared-assets/p2-found-context-windows-a.png",
+    "shared-assets/p2-found-context-windows-b.png"
   ],
   "sources": "courses/inference-economics/sources.json",
   "quizzes": "courses/inference-economics/quizzes.json",

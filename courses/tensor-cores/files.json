@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/tensor-cores/course.json",
-    "bytes": 3288,
-    "sha256": "397c3a0504bc58b3e13f5c0973d0e87bb7d2b8a43507ac5740ff8ed3c97ca78e"
+    "bytes": 3753,
+    "sha256": "bca560f02a7ccb3a071acec5500af9e9832fa9ef99d6aea76ae56cc088557236"
   },
   {
     "path": "courses/tensor-cores/lessons/001.md",
-    "bytes": 7703,
-    "sha256": "6af0c9c6e6768f5de5bdf63b80300a60624520c5197b93ffe369e36761ff7382"
+    "bytes": 6687,
+    "sha256": "28d8f617df32ce02d52470705c96042ba5fc7014c2ea4c2b7e8d863f97da92cf"
   },
   {
     "path": "courses/tensor-cores/lessons/002.md",
-    "bytes": 7076,
-    "sha256": "98548b0a5ad197e71ee0272b9e268ed83ce55d8e921c3423fea53cc6807edf57"
+    "bytes": 7093,
+    "sha256": "257573ca979c8fc02d7082bc0e5f534b44d40979cfa4c05dfcca0eb6b420d748"
   },
   {
     "path": "courses/tensor-cores/lessons/003.md",
-    "bytes": 7702,
-    "sha256": "f88820d7c3d3cb8ad835a9d13b55fee12798ee4a8dbd82e3fcd5b4443bc1b35e"
+    "bytes": 6783,
+    "sha256": "4142a3c455940e33ac1dd18a0ba3b139ea666d38c524e426c3a4ca79acf5c394"
   },
   {
     "path": "courses/tensor-cores/lessons/004.md",
-    "bytes": 6349,
-    "sha256": "d41ea0945fd3dfb7fb1f05b1fb4ff1c637ab49fc8d75ff3a506a2c6107da1b84"
+    "bytes": 6848,
+    "sha256": "0625b1cd0c95b5b7976737e90ab31f9c6e17494778d6ecbc2ba05bb6fce3fab5"
   },
   {
     "path": "courses/tensor-cores/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/tensor-cores/sources.json",
-    "bytes": 2539,
-    "sha256": "2e28639ea7d50d5e1b5da58368f8000ea4624544d961577857d18b79bb08b680"
+    "bytes": 3114,
+    "sha256": "66855204966d8188175d51b5c0fe0e0c4056cd1c2668b8a8087e5870b454c66c"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-architecture-1.png",
+    "bytes": 106437,
+    "sha256": "dab321d949e533b9817e8995c97293f52be779d4cda3451953b1406c660f361b"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-architecture-2.png",
+    "bytes": 80748,
+    "sha256": "9ad875872bb92aea52e8edc678d90c39567c45b2bdd182c82fea755c6b9c017c"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-1.png",
+    "bytes": 70936,
+    "sha256": "b8b8e9ba93b3c1613949f2278988de06bdc2b75057e89f929cc6f6569a0173ce"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-2.png",
+    "bytes": 70692,
+    "sha256": "b531bc3f244beaf9a9fe868e059f7a6452a5c1886a67f549116b0435b686684b"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-1.png",
+    "bytes": 65758,
+    "sha256": "e01c9aac74d5c2f2d5d549a68294b9b3042481ead7d2cbe781df577291558100"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-2.png",
+    "bytes": 74098,
+    "sha256": "c61b7fbeffd5c876c449454fb5aae59c34fb43f5a11256022b5c0cee1fa32676"
+  },
+  {
+    "path": "shared-assets/p2-infra-tensor-cores-1.png",
+    "bytes": 64056,
+    "sha256": "5d4346c19b4e4d05f8c3da74076c589a26aa478cd4aab0112b2e774b4eeb47fa"
+  },
+  {
+    "path": "shared-assets/p2-infra-tensor-cores-2.png",
+    "bytes": 69372,
+    "sha256": "4699fab823b0bfa918d874c567181ef5aeeeede4b9d91f9fecb28c873cc69f19"
   }
 ]

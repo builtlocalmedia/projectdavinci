@@ -3,7 +3,7 @@
   "title": "Nuclear fission and fusion",
   "description": "Splitting heavy nuclei or combining suitable light nuclei can release binding energy.",
   "kind": "short-course",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 29,
-  "wordCount": 5696,
+  "wordCount": 5652,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -49,8 +49,9 @@
       "title": "Quantum mechanics",
       "markdown": "courses/nuclear-fission-and-fusion/lessons/002.md",
       "sourceIds": [
-        "source-nuclear-fission-and-fusion-002",
-        "source-nuclear-fission-and-fusion-002-reading-1"
+        "source-nuclear-fission-and-fusion-002-p2-1",
+        "source-nuclear-fission-and-fusion-002-p2-2",
+        "source-nuclear-fission-and-fusion-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -115,7 +116,9 @@
     "shared-assets/audit-fuel-chain.png",
     "shared-assets/audit-fuel-capacity.png",
     "shared-assets/p1final-eng-nuclear-chain.png",
-    "shared-assets/p1final-eng-nuclear-nif.png"
+    "shared-assets/p1final-eng-nuclear-nif.png",
+    "shared-assets/p2-ext-quantum-photons.png",
+    "shared-assets/p2-ext-quantum-interference.png"
   ],
   "sources": "courses/nuclear-fission-and-fusion/sources.json",
   "quizzes": "courses/nuclear-fission-and-fusion/quizzes.json",

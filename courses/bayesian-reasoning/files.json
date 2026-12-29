@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/bayesian-reasoning/course.json",
-    "bytes": 3263,
-    "sha256": "95eb9cbea68311e6f2cbecd13c1f8c5241f1b7f8a1275789a442c281cdefc54b"
+    "bytes": 3629,
+    "sha256": "9e9afc17126a51be34c9d01e160a90202129afa42f9739f87d847d18f031e6eb"
   },
   {
     "path": "courses/bayesian-reasoning/lessons/001.md",
-    "bytes": 6636,
-    "sha256": "84cabdd8883a5fa9f91d07df4e3793b4d55be3d68b8a505507695f1fe98a7c12"
+    "bytes": 6673,
+    "sha256": "e846c509ce0dd314877c1d78032bbb05245b5c02cb4c3434f20fe0013aef7de0"
   },
   {
     "path": "courses/bayesian-reasoning/lessons/002.md",
-    "bytes": 7015,
-    "sha256": "e6d6300c2191012b15dfe5214f3fdd547294df74cdc9f28e8f789c0dfe982523"
+    "bytes": 6680,
+    "sha256": "f06189ad4b10e486707ed3014fb2636888316e58b59ff9aa948f36287359e224"
   },
   {
     "path": "courses/bayesian-reasoning/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/bayesian-reasoning/lessons/004.md",
-    "bytes": 7254,
-    "sha256": "0af2edb1cfdf08593fcb833364113c24146a392827a69048308c14b4a2802ecf"
+    "bytes": 6784,
+    "sha256": "46b42c9c99086bd8752325867ef89f55afadb8bd6292aadca90be102a8e0e21d"
   },
   {
     "path": "courses/bayesian-reasoning/quizzes.json",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/bayesian-reasoning/sources.json",
-    "bytes": 2059,
-    "sha256": "80d3e7eca3282443e7c03d788f0df095134177a9b5b2d4b01dfe864e52f2fa39"
+    "bytes": 2433,
+    "sha256": "7edb88ba060d2d208c56fe98ad2b5216071bfca2b6e879901cb031d663699fcd"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-curve.png",
+    "bytes": 110509,
+    "sha256": "a67ef0793ac82bf62fd7816ac587894c364d5d106f3a38c741c33838fbaa8a94"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-tree.png",
+    "bytes": 97812,
+    "sha256": "5d92ac96e0108ac5ca479c357fcc18e1116299f0605936bce18787aba0de4fb3"
+  },
+  {
+    "path": "shared-assets/p2-ext-epistemology-clock.png",
+    "bytes": 110958,
+    "sha256": "c1b179eb38452f93c8831a289819c49221133f1609d9bf163e471f5ebd64518a"
+  },
+  {
+    "path": "shared-assets/p2-ext-epistemology-evidence.png",
+    "bytes": 126978,
+    "sha256": "6ad1198223fc16b35c23873346dee3413644113fe126e8dd35b49df9809c1bcd"
+  },
+  {
+    "path": "shared-assets/p2-found-probability-and-prediction-a.png",
+    "bytes": 86897,
+    "sha256": "4351ac695a342540d3d86d3a5ee1dcd2f937b08c67e4effd183f1853168e0f22"
+  },
+  {
+    "path": "shared-assets/p2-found-probability-and-prediction-b.png",
+    "bytes": 105496,
+    "sha256": "6055e81bf9d67539c56931604722ba2de93d154c13d926fc54fb9fe52d0dec2f"
   }
 ]

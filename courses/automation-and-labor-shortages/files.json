@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/automation-and-labor-shortages/course.json",
-    "bytes": 3792,
-    "sha256": "376b6397c2cd36d77d064989724ee9fe3ae2533f903476b434890e7fec6225e3"
+    "bytes": 4101,
+    "sha256": "c1621fa91e71ce6f35045d537971edf674a02af2b323342433e809f8f238456c"
   },
   {
     "path": "courses/automation-and-labor-shortages/lessons/001.md",
-    "bytes": 6940,
-    "sha256": "051e2caf41c5eaefa25cef279504380a5c7276c6e2195b96ceecae40ac68ebde"
+    "bytes": 6715,
+    "sha256": "3a26310bba2c889c4b700b1e93d1aceab57060a029b54038f13885cf25e25bf2"
   },
   {
     "path": "courses/automation-and-labor-shortages/lessons/002.md",
-    "bytes": 6298,
-    "sha256": "7d8d476083eca90705ce96b33a6509c7fa248a08015405e2a83ddcad29e6ed74"
+    "bytes": 6611,
+    "sha256": "08d5df5b1ce250b67d3cbb298d99b15c46246d94563ed297db5c171e0ba609d0"
   },
   {
     "path": "courses/automation-and-labor-shortages/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/automation-and-labor-shortages/lessons/004.md",
-    "bytes": 6337,
-    "sha256": "196a99a2b7c7ddcea8f7350d54d40232a2ae73795534b29424b49abceeff1c13"
+    "bytes": 6557,
+    "sha256": "7d2ea5c147215e571f584c205804c42cfdbb4a94f4d306362c5f7b54b69a3568"
   },
   {
     "path": "courses/automation-and-labor-shortages/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/automation-and-labor-shortages/sources.json",
-    "bytes": 3094,
-    "sha256": "b05b1ffa6bbe470e490105f256f9a41b8fb680d55431849f6c85ff9129722dc5"
+    "bytes": 3328,
+    "sha256": "7a0da93d83ff7c592434c6162b53905ab5fc703e3654603b45b4fb05e72f7fbf"
   },
   {
     "path": "shared-assets/p1final-eng-robot-bottleneck.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-eng-robot-loop.png",
     "bytes": 83967,
     "sha256": "2221f8d9b7f1bde7122cc7ff8906c2cb753c28f42a6ab6ebc77644d4c19ff798"
+  },
+  {
+    "path": "shared-assets/p2-ext-labor-effects.png",
+    "bytes": 100784,
+    "sha256": "bbb7e995b87810b4c38e95d0fedaf7cb9d26b522922c0a538c287d241003e23f"
+  },
+  {
+    "path": "shared-assets/p2-ext-labor-productivity.png",
+    "bytes": 105802,
+    "sha256": "fb1b0747051e593cf00e8e57addf7921fe2fa2bbbc3a3aa73ff857a97a6b08ef"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-growth.png",
+    "bytes": 94778,
+    "sha256": "4d67d759502f788940587e53d96e53ac0ec42b5f9a52944478edeabe986e3715"
+  },
+  {
+    "path": "shared-assets/p2-ext-productivity-loaves.png",
+    "bytes": 80966,
+    "sha256": "39110cbbff341262c5d51c80da6317d0d9b3d9eee71a9a33b2705f91bc5ce516"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-1.png",
+    "bytes": 63697,
+    "sha256": "9d9261749152169c193c0755b911c3a2f9eb6575c42909825793ecf874853b51"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-and-employment-2.png",
+    "bytes": 82193,
+    "sha256": "9610916856c9180e7ad311bfb3cb2aaa0d66e6e7c84476a89d9976e702c63457"
   }
 ]

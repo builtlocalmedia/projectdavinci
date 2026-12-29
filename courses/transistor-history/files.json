@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/transistor-history/course.json",
-    "bytes": 3356,
-    "sha256": "1f0e5ab55d955056dee3ededc1cd2ba6074a69523a0ec17063282e2eb8e902ab"
+    "bytes": 3929,
+    "sha256": "81de2179723a8c5b35eabb33bcdfccb0a7b26d8e9843d3310a73e94090ccdf83"
   },
   {
     "path": "courses/transistor-history/lessons/001.md",
-    "bytes": 6629,
-    "sha256": "6b1dc1b8ad36e5cae2c00dc931de07bddfa5db4d76430996a4a22456a7affa17"
+    "bytes": 8253,
+    "sha256": "cfd93c877e00287a90fd1b50f5360807c330bddf4a3f269a74fdd393b73b0370"
   },
   {
     "path": "courses/transistor-history/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/transistor-history/lessons/003.md",
-    "bytes": 6824,
-    "sha256": "958ffac5017291caabdea5cb612abb7a1f8e6d6af0bd646dfce02cbe684f8209"
+    "bytes": 6909,
+    "sha256": "cccf712374b3f721eb984e275428f19db52aa6894a94cc156c2d88727a28c6e2"
   },
   {
     "path": "courses/transistor-history/lessons/004.md",
-    "bytes": 6914,
-    "sha256": "07b534ca3881a2bf0ec949f8b90c779841c200b7c3a8ef42423bfb6c83fd1627"
+    "bytes": 7883,
+    "sha256": "2e214c2366196f1b84786f4b83fa05a402cfcdf6f8971f7d21cb30f864888e26"
   },
   {
     "path": "courses/transistor-history/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/transistor-history/sources.json",
-    "bytes": 2315,
-    "sha256": "48cc45ae27178f7cabcea91dc55e72adf755d25096c3d6330e750ecd6004c550"
+    "bytes": 4483,
+    "sha256": "1c73b444e36b8c66bf1664328b3cafe1a20280b104e0b9482e297894af89fedd"
   },
   {
     "path": "shared-assets/p1final-semi-physics-bands.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-semi-physics-gate.png",
     "bytes": 70717,
     "sha256": "e7992f9a1c062cc76988441fb90ff1c3e1a6a10f1c3814fa6f79bd7bf51d56bd"
+  },
+  {
+    "path": "shared-assets/p2-chip-history-integration.png",
+    "bytes": 88425,
+    "sha256": "5a6c6fd520adb2271bc74a7ca3ab1ac90554ac17e145b49359a5f68af968ad53"
+  },
+  {
+    "path": "shared-assets/p2-chip-history-timeline.png",
+    "bytes": 95555,
+    "sha256": "e7df3a8625907b568d60c040430477a0c6b80c32beb44cb6d07a59aafb880e99"
+  },
+  {
+    "path": "shared-assets/p2-chip-moore-doubling.png",
+    "bytes": 118238,
+    "sha256": "14f44bc9ee08aaad7611848e45015dc62e2c92bce0b14929d05418fde673227c"
+  },
+  {
+    "path": "shared-assets/p2-chip-moore-power.png",
+    "bytes": 102499,
+    "sha256": "97e50c8e6098896f90b6721a1e207457d0006034e897c5e7e7e2a97273da1fdc"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-interference.png",
+    "bytes": 94222,
+    "sha256": "5f1f6b04999b19a63d2225361b528edcb923334144e4f091f2d4db9e0e7e921d"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-photons.png",
+    "bytes": 93557,
+    "sha256": "b9052c3afc175c2397230785146bd421c776864fcda034a1908609599349dfb4"
   }
 ]

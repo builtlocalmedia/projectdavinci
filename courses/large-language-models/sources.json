@@ -1,56 +1,68 @@
 [
   {
-    "id": "source-large-language-models-001",
-    "label": "craft.stanford.edu",
-    "url": "https://craft.stanford.edu/resource/what-are-large-language-models-llms/",
+    "id": "source-large-language-models-001-p2-1",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
     "lessonId": "lesson-large-language-models-001"
   },
   {
-    "id": "source-large-language-models-002",
-    "label": "introml.mit.edu",
-    "url": "https://introml.mit.edu/notes/transformers.html",
+    "id": "source-large-language-models-001-p2-2",
+    "label": "Hoffmann et al. — Training Compute-Optimal Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "lessonId": "lesson-large-language-models-001"
+  },
+  {
+    "id": "source-large-language-models-001-p2-3",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "lessonId": "lesson-large-language-models-001"
+  },
+  {
+    "id": "source-large-language-models-002-p2-1",
+    "label": "Vaswani et al. — Attention Is All You Need (2017), original model architecture",
+    "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-large-language-models-002"
   },
   {
-    "id": "source-large-language-models-003",
-    "label": "huggingface.co",
-    "url": "https://huggingface.co/learn/llm-course/chapter2/4",
+    "id": "source-large-language-models-002-p2-2",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "lessonId": "lesson-large-language-models-002"
+  },
+  {
+    "id": "source-large-language-models-002-p2-3",
+    "label": "Dosovitskiy et al. — An Image is Worth 16x16 Words (2020)",
+    "url": "https://arxiv.org/abs/2010.11929",
+    "lessonId": "lesson-large-language-models-002"
+  },
+  {
+    "id": "source-large-language-models-003-p2-1",
+    "label": "Sennrich, Haddow and Birch — Neural Machine Translation of Rare Words with Subword Units (2016)",
+    "url": "https://aclanthology.org/P16-1162/",
     "lessonId": "lesson-large-language-models-003"
   },
   {
-    "id": "source-large-language-models-004",
-    "label": "api.oecd.ai",
-    "url": "https://api.oecd.ai/storage/policy-initiatives/May2026/117ojph5zkmpbabalb-IndiaAI%2BExpert%2BGroup%2BReport-First%2BEdition.pdf#page=137",
+    "id": "source-large-language-models-003-p2-2",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "lessonId": "lesson-large-language-models-003"
+  },
+  {
+    "id": "source-large-language-models-004-p2-1",
+    "label": "PyTorch — Automatic differentiation with torch.autograd",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
     "lessonId": "lesson-large-language-models-004"
   },
   {
-    "id": "source-large-language-models-001-reading-1",
-    "label": "Wikipedia contributors · Large language model (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393451062",
-    "lessonId": "lesson-large-language-models-001"
+    "id": "source-large-language-models-004-p2-2",
+    "label": "Hoffmann et al. — Training Compute-Optimal Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "lessonId": "lesson-large-language-models-004"
   },
   {
-    "id": "source-large-language-models-002-reading-1",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
-    "lessonId": "lesson-large-language-models-002"
-  },
-  {
-    "id": "source-large-language-models-003-reading-1",
-    "label": "Wikipedia contributors · Byte-pair encoding (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1346605957",
-    "lessonId": "lesson-large-language-models-003"
-  },
-  {
-    "id": "source-large-language-models-003-reading-2",
-    "label": "Wikipedia contributors · Language model (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388426769",
-    "lessonId": "lesson-large-language-models-003"
-  },
-  {
-    "id": "source-large-language-models-004-reading-1",
-    "label": "Wikipedia contributors · Training, validation, and test data sets (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1383340372",
+    "id": "source-large-language-models-004-p2-3",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-large-language-models-004"
   }
 ]

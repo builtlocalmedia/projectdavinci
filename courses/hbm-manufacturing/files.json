@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/hbm-manufacturing/course.json",
-    "bytes": 3346,
-    "sha256": "4d6ca48da03bff2c82f6fcac39cdeccdb17b13d40a510e43ff7df86c8bbb99a9"
+    "bytes": 3824,
+    "sha256": "e7bcbb5fb16dfd47d87e8c7532120de673597ce963aca8b9952fe16449595cc0"
   },
   {
     "path": "courses/hbm-manufacturing/lessons/001.md",
-    "bytes": 6687,
-    "sha256": "47b34a09713ab5d2c7b49e30ebe62b51778f9403718a7d46142624874c6c40d8"
+    "bytes": 7635,
+    "sha256": "cacba8191c00de9a2bb666510197b39287163b1ee00cff30bd671e8e80c3457f"
   },
   {
     "path": "courses/hbm-manufacturing/lessons/002.md",
-    "bytes": 6098,
-    "sha256": "fe9365951c56aa36953ef6cca799f74b60e188cda8da9d6bce02889103c41c5b"
+    "bytes": 7541,
+    "sha256": "d5b5afa1a7389a21e2507c5496316a43f7f812c7022b85525cca0bbcd85c1f45"
   },
   {
     "path": "courses/hbm-manufacturing/lessons/003.md",
-    "bytes": 6349,
-    "sha256": "d41ea0945fd3dfb7fb1f05b1fb4ff1c637ab49fc8d75ff3a506a2c6107da1b84"
+    "bytes": 6848,
+    "sha256": "0625b1cd0c95b5b7976737e90ab31f9c6e17494778d6ecbc2ba05bb6fce3fab5"
   },
   {
     "path": "courses/hbm-manufacturing/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/hbm-manufacturing/sources.json",
-    "bytes": 2582,
-    "sha256": "111047bd4a4dc5996c78e4d8071e23dde3c76ed729431c52344e4c2560d43279"
+    "bytes": 3901,
+    "sha256": "5c6bc527c4699b8e08143fa9e7af283fe5a00a525fa6ff03d697c36618df8298"
   },
   {
     "path": "shared-assets/p1final-semi-yield-cost.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-semi-yield-poisson.png",
     "bytes": 129548,
     "sha256": "6002f3855854cac5386507daf0f2349cda4e538a202162c1d87f44b74ceff47e"
+  },
+  {
+    "path": "shared-assets/p2-chip-hbm-stack.png",
+    "bytes": 98020,
+    "sha256": "609ffb9ecc794d92cf2da9cc9db638ced04bac15e5633f6d74b326c4599ccfc2"
+  },
+  {
+    "path": "shared-assets/p2-chip-hbm-yield.png",
+    "bytes": 120296,
+    "sha256": "9c33c0aaf6ffba4ddbdd470f7b8cbc43559e87c618dc018e39e7a57281050f8a"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-2d3d.png",
+    "bytes": 83595,
+    "sha256": "09bb9248210c4a760a0b6ca28b78a6dbc6b4812054a854595891cffb4ff33118"
+  },
+  {
+    "path": "shared-assets/p2-chip-packaging-wire-flip.png",
+    "bytes": 104610,
+    "sha256": "df6f21b9925081b8b25a6a15edc2b156e798d9695445d4890bff879b81cf7ba7"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-1.png",
+    "bytes": 70936,
+    "sha256": "b8b8e9ba93b3c1613949f2278988de06bdc2b75057e89f929cc6f6569a0173ce"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-2.png",
+    "bytes": 70692,
+    "sha256": "b531bc3f244beaf9a9fe868e059f7a6452a5c1886a67f549116b0435b686684b"
   }
 ]

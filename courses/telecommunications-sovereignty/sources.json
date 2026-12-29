@@ -6,24 +6,6 @@
     "lessonId": "lesson-telecommunications-sovereignty-001"
   },
   {
-    "id": "source-telecommunications-sovereignty-002",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/data-sovereignty_msm_moved",
-    "lessonId": "lesson-telecommunications-sovereignty-002"
-  },
-  {
-    "id": "source-telecommunications-sovereignty-003",
-    "label": "www.internetsociety.org",
-    "url": "https://www.internetsociety.org/resources/internet-fragmentation/about-the-explainer/",
-    "lessonId": "lesson-telecommunications-sovereignty-003"
-  },
-  {
-    "id": "source-telecommunications-sovereignty-004",
-    "label": "hai.stanford.edu",
-    "url": "https://hai.stanford.edu/ai-definitions/what-is-sovereign-ai",
-    "lessonId": "lesson-telecommunications-sovereignty-004"
-  },
-  {
     "id": "source-telecommunications-sovereignty-001-reading-1",
     "label": "Wikipedia contributors · Technological sovereignty (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1377131517",
@@ -36,10 +18,22 @@
     "lessonId": "lesson-telecommunications-sovereignty-001"
   },
   {
-    "id": "source-telecommunications-sovereignty-002-reading-1",
-    "label": "Wikipedia contributors · Data sovereignty (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392562095",
+    "id": "source-telecommunications-sovereignty-002-p2-1",
+    "label": "European Union Regulation 2016/679 — GDPR, particularly Chapter V",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679",
     "lessonId": "lesson-telecommunications-sovereignty-002"
+  },
+  {
+    "id": "source-telecommunications-sovereignty-002-p2-2",
+    "label": "European Commission — Adequacy decisions and international transfers",
+    "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+    "lessonId": "lesson-telecommunications-sovereignty-002"
+  },
+  {
+    "id": "source-telecommunications-sovereignty-003",
+    "label": "www.internetsociety.org",
+    "url": "https://www.internetsociety.org/resources/internet-fragmentation/about-the-explainer/",
+    "lessonId": "lesson-telecommunications-sovereignty-003"
   },
   {
     "id": "source-telecommunications-sovereignty-003-reading-1",
@@ -54,9 +48,21 @@
     "lessonId": "lesson-telecommunications-sovereignty-003"
   },
   {
-    "id": "source-telecommunications-sovereignty-004-reading-1",
-    "label": "Wikipedia contributors · Digital sovereignty (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392286204",
+    "id": "source-telecommunications-sovereignty-004-p2-1",
+    "label": "OECD — A blueprint for building national compute capacity for artificial intelligence, 2023",
+    "url": "https://www.oecd.org/en/publications/a-blueprint-for-building-national-compute-capacity-for-artificial-intelligence_876367e3-en.html",
+    "lessonId": "lesson-telecommunications-sovereignty-004"
+  },
+  {
+    "id": "source-telecommunications-sovereignty-004-p2-2",
+    "label": "UK government — AI Research Resource, programme guidance first published July 2025",
+    "url": "https://www.gov.uk/government/publications/ai-research-resource",
+    "lessonId": "lesson-telecommunications-sovereignty-004"
+  },
+  {
+    "id": "source-telecommunications-sovereignty-004-p2-3",
+    "label": "Open Source Initiative — Open Source AI Definition and available model artifacts, 2024",
+    "url": "https://opensource.org/ai/open-source-ai-definition",
     "lessonId": "lesson-telecommunications-sovereignty-004"
   }
 ]

@@ -1,0 +1,1679 @@
+{
+  "baseline": "c22c82bb8f667fe0a6c3470c65f68aba59f564ba",
+  "scopeCourseIds": [
+    "course-advanced-packaging",
+    "course-ai-accelerators",
+    "course-ai-agents",
+    "course-ai-alignment-and-existential-risk",
+    "course-ai-and-employment",
+    "course-ai-data-centers",
+    "course-ai-history",
+    "course-ai-national-security",
+    "course-ai-networking",
+    "course-ai-scaling-limits",
+    "course-artificial-general-intelligence",
+    "course-asml-euv",
+    "course-attention-mechanisms",
+    "course-backpropagation",
+    "course-broadcom",
+    "course-china-semiconductor-industry",
+    "course-chip-export-controls",
+    "course-chip-fabrication",
+    "course-chiplets",
+    "course-chipmaking-equipment",
+    "course-collective-communications",
+    "course-context-windows",
+    "course-distributed-computing",
+    "course-distributed-model-training",
+    "course-embeddings",
+    "course-fabless-business-model",
+    "course-frontier-model-training-costs",
+    "course-gpu-architecture",
+    "course-gpu-interconnects",
+    "course-gradient-descent",
+    "course-hbm-manufacturing",
+    "course-high-bandwidth-memory",
+    "course-inference-economics",
+    "course-inference-optimization",
+    "course-large-language-models",
+    "course-liquid-cooling",
+    "course-machine-learning",
+    "course-manufacturing-yield",
+    "course-mixture-of-experts",
+    "course-moores-law",
+    "course-multimodal-models",
+    "course-neural-networks",
+    "course-open-weights-vs-proprietary-ai",
+    "course-photolithography",
+    "course-post-training-and-alignment",
+    "course-probability-and-prediction",
+    "course-process-nodes",
+    "course-reasoning-models",
+    "course-reinforcement-learning",
+    "course-robotics-and-physical-ai",
+    "course-scale-up-and-scale-out",
+    "course-semiconductor-physics",
+    "course-silicon-wafers",
+    "course-sovereign-ai",
+    "course-supervised-and-unsupervised-learning",
+    "course-tensor-cores",
+    "course-theories-of-intelligence",
+    "course-tokenization",
+    "course-training-vs-inference",
+    "course-transformers",
+    "course-transistor-history",
+    "course-tsmc-samsung-intel",
+    "course-weights-and-biases",
+    "course-world-models"
+  ],
+  "origins": [
+    "course-advanced-packaging",
+    "course-ai-accelerators",
+    "course-ai-agents",
+    "course-ai-alignment-and-existential-risk",
+    "course-ai-and-employment",
+    "course-ai-ethics",
+    "course-ai-history",
+    "course-ai-national-security",
+    "course-ai-networking",
+    "course-ai-scaling-limits",
+    "course-artificial-general-intelligence",
+    "course-asml-euv",
+    "course-attention-mechanisms",
+    "course-automation-and-labor-shortages",
+    "course-backpropagation",
+    "course-bayesian-reasoning",
+    "course-broadcom",
+    "course-butterfly-effect",
+    "course-china",
+    "course-china-semiconductor-industry",
+    "course-chiplets",
+    "course-collective-communications",
+    "course-complex-systems",
+    "course-context-windows",
+    "course-creative-destruction",
+    "course-data-sovereignty",
+    "course-distributed-computing",
+    "course-distributed-model-training",
+    "course-drone-warfare-history",
+    "course-economic-sanctions",
+    "course-embeddings",
+    "course-epistemology",
+    "course-fabless-business-model",
+    "course-frontier-model-training-costs",
+    "course-gpu-architecture",
+    "course-gpu-interconnects",
+    "course-gradient-descent",
+    "course-hbm-manufacturing",
+    "course-high-bandwidth-memory",
+    "course-inference-economics",
+    "course-inference-optimization",
+    "course-large-language-models",
+    "course-lasers",
+    "course-machine-learning",
+    "course-mixture-of-experts",
+    "course-moores-law",
+    "course-multimodal-models",
+    "course-neural-networks",
+    "course-open-weights-vs-proprietary-ai",
+    "course-post-training-and-alignment",
+    "course-probability-and-prediction",
+    "course-process-nodes",
+    "course-productivity-and-growth",
+    "course-quantum-mechanics",
+    "course-reasoning-models",
+    "course-reinforcement-learning",
+    "course-robotics-and-physical-ai",
+    "course-scale-up-and-scale-out",
+    "course-sovereign-ai",
+    "course-supervised-and-unsupervised-learning",
+    "course-taiwan",
+    "course-tensor-cores",
+    "course-theories-of-intelligence",
+    "course-tokenization",
+    "course-training-vs-inference",
+    "course-transformers",
+    "course-transistor-history",
+    "course-tsmc-samsung-intel",
+    "course-weights-and-biases",
+    "course-world-models"
+  ],
+  "scopeEntries": [
+    {
+      "courseId": "course-ai-history",
+      "lessonId": "lesson-ai-history-001",
+      "origin": "course-ai-history",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-history",
+      "lessonId": "lesson-ai-history-002",
+      "origin": "course-machine-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-history",
+      "lessonId": "lesson-ai-history-003",
+      "origin": "course-neural-networks",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-history",
+      "lessonId": "lesson-ai-history-004",
+      "origin": "course-theories-of-intelligence",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-machine-learning",
+      "lessonId": "lesson-machine-learning-001",
+      "origin": "course-machine-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-machine-learning",
+      "lessonId": "lesson-machine-learning-002",
+      "origin": "course-supervised-and-unsupervised-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-machine-learning",
+      "lessonId": "lesson-machine-learning-003",
+      "origin": "course-gradient-descent",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-machine-learning",
+      "lessonId": "lesson-machine-learning-004",
+      "origin": "course-probability-and-prediction",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-supervised-and-unsupervised-learning",
+      "lessonId": "lesson-supervised-and-unsupervised-learning-001",
+      "origin": "course-supervised-and-unsupervised-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-supervised-and-unsupervised-learning",
+      "lessonId": "lesson-supervised-and-unsupervised-learning-002",
+      "origin": "course-machine-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-supervised-and-unsupervised-learning",
+      "lessonId": "lesson-supervised-and-unsupervised-learning-003",
+      "origin": "course-embeddings",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-supervised-and-unsupervised-learning",
+      "lessonId": "lesson-supervised-and-unsupervised-learning-004",
+      "origin": "course-ai-and-employment",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-neural-networks",
+      "lessonId": "lesson-neural-networks-001",
+      "origin": "course-neural-networks",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-neural-networks",
+      "lessonId": "lesson-neural-networks-002",
+      "origin": "course-weights-and-biases",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-neural-networks",
+      "lessonId": "lesson-neural-networks-003",
+      "origin": "course-backpropagation",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-neural-networks",
+      "lessonId": "lesson-neural-networks-004",
+      "origin": "course-transformers",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-weights-and-biases",
+      "lessonId": "lesson-weights-and-biases-001",
+      "origin": "course-weights-and-biases",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-weights-and-biases",
+      "lessonId": "lesson-weights-and-biases-002",
+      "origin": "course-neural-networks",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-weights-and-biases",
+      "lessonId": "lesson-weights-and-biases-003",
+      "origin": "course-gradient-descent",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-weights-and-biases",
+      "lessonId": "lesson-weights-and-biases-004",
+      "origin": "course-backpropagation",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gradient-descent",
+      "lessonId": "lesson-gradient-descent-001",
+      "origin": "course-gradient-descent",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gradient-descent",
+      "lessonId": "lesson-gradient-descent-002",
+      "origin": "course-weights-and-biases",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gradient-descent",
+      "lessonId": "lesson-gradient-descent-003",
+      "origin": "course-backpropagation",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gradient-descent",
+      "lessonId": "lesson-gradient-descent-004",
+      "origin": "course-machine-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-backpropagation",
+      "lessonId": "lesson-backpropagation-001",
+      "origin": "course-backpropagation",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-backpropagation",
+      "lessonId": "lesson-backpropagation-002",
+      "origin": "course-gradient-descent",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-backpropagation",
+      "lessonId": "lesson-backpropagation-003",
+      "origin": "course-neural-networks",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-backpropagation",
+      "lessonId": "lesson-backpropagation-004",
+      "origin": "course-distributed-model-training",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-embeddings",
+      "lessonId": "lesson-embeddings-001",
+      "origin": "course-embeddings",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-embeddings",
+      "lessonId": "lesson-embeddings-002",
+      "origin": "course-tokenization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-embeddings",
+      "lessonId": "lesson-embeddings-003",
+      "origin": "course-attention-mechanisms",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-embeddings",
+      "lessonId": "lesson-embeddings-004",
+      "origin": "course-multimodal-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-probability-and-prediction",
+      "lessonId": "lesson-probability-and-prediction-001",
+      "origin": "course-probability-and-prediction",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-probability-and-prediction",
+      "lessonId": "lesson-probability-and-prediction-002",
+      "origin": "course-large-language-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-probability-and-prediction",
+      "lessonId": "lesson-probability-and-prediction-003",
+      "origin": "course-bayesian-reasoning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-probability-and-prediction",
+      "lessonId": "lesson-probability-and-prediction-004",
+      "origin": "course-reasoning-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-transformers",
+      "lessonId": "lesson-transformers-001",
+      "origin": "course-transformers",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-transformers",
+      "lessonId": "lesson-transformers-002",
+      "origin": "course-attention-mechanisms",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-transformers",
+      "lessonId": "lesson-transformers-003",
+      "origin": "course-embeddings",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-transformers",
+      "lessonId": "lesson-transformers-004",
+      "origin": "course-large-language-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-attention-mechanisms",
+      "lessonId": "lesson-attention-mechanisms-001",
+      "origin": "course-attention-mechanisms",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-attention-mechanisms",
+      "lessonId": "lesson-attention-mechanisms-002",
+      "origin": "course-embeddings",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-attention-mechanisms",
+      "lessonId": "lesson-attention-mechanisms-003",
+      "origin": "course-transformers",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-attention-mechanisms",
+      "lessonId": "lesson-attention-mechanisms-004",
+      "origin": "course-context-windows",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tokenization",
+      "lessonId": "lesson-tokenization-001",
+      "origin": "course-tokenization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tokenization",
+      "lessonId": "lesson-tokenization-002",
+      "origin": "course-embeddings",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tokenization",
+      "lessonId": "lesson-tokenization-003",
+      "origin": "course-large-language-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tokenization",
+      "lessonId": "lesson-tokenization-004",
+      "origin": "course-inference-economics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-large-language-models",
+      "lessonId": "lesson-large-language-models-001",
+      "origin": "course-large-language-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-large-language-models",
+      "lessonId": "lesson-large-language-models-002",
+      "origin": "course-transformers",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-large-language-models",
+      "lessonId": "lesson-large-language-models-003",
+      "origin": "course-tokenization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-large-language-models",
+      "lessonId": "lesson-large-language-models-004",
+      "origin": "course-training-vs-inference",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-context-windows",
+      "lessonId": "lesson-context-windows-001",
+      "origin": "course-context-windows",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-context-windows",
+      "lessonId": "lesson-context-windows-002",
+      "origin": "course-attention-mechanisms",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-context-windows",
+      "lessonId": "lesson-context-windows-003",
+      "origin": "course-inference-optimization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-context-windows",
+      "lessonId": "lesson-context-windows-004",
+      "origin": "course-inference-economics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-training-vs-inference",
+      "lessonId": "lesson-training-vs-inference-001",
+      "origin": "course-training-vs-inference",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-training-vs-inference",
+      "lessonId": "lesson-training-vs-inference-002",
+      "origin": "course-distributed-model-training",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-training-vs-inference",
+      "lessonId": "lesson-training-vs-inference-003",
+      "origin": "course-inference-optimization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-training-vs-inference",
+      "lessonId": "lesson-training-vs-inference-004",
+      "origin": "course-frontier-model-training-costs",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reinforcement-learning",
+      "lessonId": "lesson-reinforcement-learning-001",
+      "origin": "course-reinforcement-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reinforcement-learning",
+      "lessonId": "lesson-reinforcement-learning-002",
+      "origin": "course-world-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reinforcement-learning",
+      "lessonId": "lesson-reinforcement-learning-003",
+      "origin": "course-post-training-and-alignment",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reinforcement-learning",
+      "lessonId": "lesson-reinforcement-learning-004",
+      "origin": "course-ai-alignment-and-existential-risk",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-post-training-and-alignment",
+      "lessonId": "lesson-post-training-and-alignment-001",
+      "origin": "course-post-training-and-alignment",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-post-training-and-alignment",
+      "lessonId": "lesson-post-training-and-alignment-002",
+      "origin": "course-reinforcement-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-post-training-and-alignment",
+      "lessonId": "lesson-post-training-and-alignment-003",
+      "origin": "course-reasoning-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-post-training-and-alignment",
+      "lessonId": "lesson-post-training-and-alignment-004",
+      "origin": "course-ai-ethics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reasoning-models",
+      "lessonId": "lesson-reasoning-models-001",
+      "origin": "course-reasoning-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reasoning-models",
+      "lessonId": "lesson-reasoning-models-002",
+      "origin": "course-post-training-and-alignment",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reasoning-models",
+      "lessonId": "lesson-reasoning-models-003",
+      "origin": "course-ai-agents",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-reasoning-models",
+      "lessonId": "lesson-reasoning-models-004",
+      "origin": "course-inference-economics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-mixture-of-experts",
+      "lessonId": "lesson-mixture-of-experts-001",
+      "origin": "course-mixture-of-experts",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-mixture-of-experts",
+      "lessonId": "lesson-mixture-of-experts-002",
+      "origin": "course-transformers",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-mixture-of-experts",
+      "lessonId": "lesson-mixture-of-experts-003",
+      "origin": "course-ai-networking",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-mixture-of-experts",
+      "lessonId": "lesson-mixture-of-experts-004",
+      "origin": "course-high-bandwidth-memory",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-multimodal-models",
+      "lessonId": "lesson-multimodal-models-001",
+      "origin": "course-multimodal-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-multimodal-models",
+      "lessonId": "lesson-multimodal-models-002",
+      "origin": "course-embeddings",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-multimodal-models",
+      "lessonId": "lesson-multimodal-models-003",
+      "origin": "course-large-language-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-multimodal-models",
+      "lessonId": "lesson-multimodal-models-004",
+      "origin": "course-robotics-and-physical-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-agents",
+      "lessonId": "lesson-ai-agents-001",
+      "origin": "course-ai-agents",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-agents",
+      "lessonId": "lesson-ai-agents-002",
+      "origin": "course-reasoning-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-agents",
+      "lessonId": "lesson-ai-agents-003",
+      "origin": "course-world-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-agents",
+      "lessonId": "lesson-ai-agents-004",
+      "origin": "course-ai-ethics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-world-models",
+      "lessonId": "lesson-world-models-001",
+      "origin": "course-world-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-world-models",
+      "lessonId": "lesson-world-models-002",
+      "origin": "course-reinforcement-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-world-models",
+      "lessonId": "lesson-world-models-003",
+      "origin": "course-robotics-and-physical-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-world-models",
+      "lessonId": "lesson-world-models-004",
+      "origin": "course-butterfly-effect",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-robotics-and-physical-ai",
+      "lessonId": "lesson-robotics-and-physical-ai-001",
+      "origin": "course-robotics-and-physical-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-robotics-and-physical-ai",
+      "lessonId": "lesson-robotics-and-physical-ai-002",
+      "origin": "course-world-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-robotics-and-physical-ai",
+      "lessonId": "lesson-robotics-and-physical-ai-003",
+      "origin": "course-robotics-and-automation",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-robotics-and-physical-ai",
+      "lessonId": "lesson-robotics-and-physical-ai-004",
+      "origin": "course-automation-and-labor-shortages",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-architecture",
+      "lessonId": "lesson-gpu-architecture-001",
+      "origin": "course-gpu-architecture",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-architecture",
+      "lessonId": "lesson-gpu-architecture-002",
+      "origin": "course-tensor-cores",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-architecture",
+      "lessonId": "lesson-gpu-architecture-003",
+      "origin": "course-high-bandwidth-memory",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-architecture",
+      "lessonId": "lesson-gpu-architecture-004",
+      "origin": "course-ai-accelerators",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tensor-cores",
+      "lessonId": "lesson-tensor-cores-001",
+      "origin": "course-tensor-cores",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tensor-cores",
+      "lessonId": "lesson-tensor-cores-002",
+      "origin": "course-gpu-architecture",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tensor-cores",
+      "lessonId": "lesson-tensor-cores-003",
+      "origin": "course-inference-optimization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tensor-cores",
+      "lessonId": "lesson-tensor-cores-004",
+      "origin": "course-high-bandwidth-memory",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-high-bandwidth-memory",
+      "lessonId": "lesson-high-bandwidth-memory-001",
+      "origin": "course-high-bandwidth-memory",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-high-bandwidth-memory",
+      "lessonId": "lesson-high-bandwidth-memory-002",
+      "origin": "course-hbm-manufacturing",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-high-bandwidth-memory",
+      "lessonId": "lesson-high-bandwidth-memory-003",
+      "origin": "course-gpu-architecture",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-high-bandwidth-memory",
+      "lessonId": "lesson-high-bandwidth-memory-004",
+      "origin": "course-inference-optimization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-interconnects",
+      "lessonId": "lesson-gpu-interconnects-001",
+      "origin": "course-gpu-interconnects",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-interconnects",
+      "lessonId": "lesson-gpu-interconnects-002",
+      "origin": "course-scale-up-and-scale-out",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-interconnects",
+      "lessonId": "lesson-gpu-interconnects-003",
+      "origin": "course-collective-communications",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gpu-interconnects",
+      "lessonId": "lesson-gpu-interconnects-004",
+      "origin": "course-ai-networking",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-computing",
+      "lessonId": "lesson-distributed-computing-001",
+      "origin": "course-distributed-computing",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-computing",
+      "lessonId": "lesson-distributed-computing-002",
+      "origin": "course-collective-communications",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-computing",
+      "lessonId": "lesson-distributed-computing-003",
+      "origin": "course-distributed-model-training",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-computing",
+      "lessonId": "lesson-distributed-computing-004",
+      "origin": "course-complex-systems",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-model-training",
+      "lessonId": "lesson-distributed-model-training-001",
+      "origin": "course-distributed-model-training",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-model-training",
+      "lessonId": "lesson-distributed-model-training-002",
+      "origin": "course-distributed-computing",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-model-training",
+      "lessonId": "lesson-distributed-model-training-003",
+      "origin": "course-collective-communications",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-distributed-model-training",
+      "lessonId": "lesson-distributed-model-training-004",
+      "origin": "course-ai-networking",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-networking",
+      "lessonId": "lesson-ai-networking-001",
+      "origin": "course-ai-networking",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-networking",
+      "lessonId": "lesson-ai-networking-002",
+      "origin": "course-gpu-interconnects",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-networking",
+      "lessonId": "lesson-ai-networking-003",
+      "origin": "course-collective-communications",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-networking",
+      "lessonId": "lesson-ai-networking-004",
+      "origin": "course-scale-up-and-scale-out",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-collective-communications",
+      "lessonId": "lesson-collective-communications-001",
+      "origin": "course-collective-communications",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-collective-communications",
+      "lessonId": "lesson-collective-communications-002",
+      "origin": "course-distributed-computing",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-collective-communications",
+      "lessonId": "lesson-collective-communications-003",
+      "origin": "course-distributed-model-training",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-collective-communications",
+      "lessonId": "lesson-collective-communications-004",
+      "origin": "course-ai-networking",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-scale-up-and-scale-out",
+      "lessonId": "lesson-scale-up-and-scale-out-001",
+      "origin": "course-scale-up-and-scale-out",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-scale-up-and-scale-out",
+      "lessonId": "lesson-scale-up-and-scale-out-002",
+      "origin": "course-gpu-interconnects",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-scale-up-and-scale-out",
+      "lessonId": "lesson-scale-up-and-scale-out-003",
+      "origin": "course-ai-networking",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-scale-up-and-scale-out",
+      "lessonId": "lesson-scale-up-and-scale-out-004",
+      "origin": "course-ai-data-centers",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-ai-data-centers",
+      "lessonId": "lesson-ai-data-centers-001",
+      "origin": "course-ai-data-centers",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-ai-data-centers",
+      "lessonId": "lesson-ai-data-centers-002",
+      "origin": "course-data-center-power-distribution",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-ai-data-centers",
+      "lessonId": "lesson-ai-data-centers-003",
+      "origin": "course-liquid-cooling",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-ai-data-centers",
+      "lessonId": "lesson-ai-data-centers-004",
+      "origin": "course-ai-electricity-demand",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-liquid-cooling",
+      "lessonId": "lesson-liquid-cooling-001",
+      "origin": "course-liquid-cooling",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-liquid-cooling",
+      "lessonId": "lesson-liquid-cooling-002",
+      "origin": "course-ai-data-centers",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-liquid-cooling",
+      "lessonId": "lesson-liquid-cooling-003",
+      "origin": "course-thermodynamics",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-liquid-cooling",
+      "lessonId": "lesson-liquid-cooling-004",
+      "origin": "course-data-center-power-distribution",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-inference-optimization",
+      "lessonId": "lesson-inference-optimization-001",
+      "origin": "course-inference-optimization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-inference-optimization",
+      "lessonId": "lesson-inference-optimization-002",
+      "origin": "course-high-bandwidth-memory",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-inference-optimization",
+      "lessonId": "lesson-inference-optimization-003",
+      "origin": "course-context-windows",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-inference-optimization",
+      "lessonId": "lesson-inference-optimization-004",
+      "origin": "course-inference-economics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-accelerators",
+      "lessonId": "lesson-ai-accelerators-001",
+      "origin": "course-ai-accelerators",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-accelerators",
+      "lessonId": "lesson-ai-accelerators-002",
+      "origin": "course-gpu-architecture",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-accelerators",
+      "lessonId": "lesson-ai-accelerators-003",
+      "origin": "course-broadcom",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-accelerators",
+      "lessonId": "lesson-ai-accelerators-004",
+      "origin": "course-chiplets",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-frontier-model-training-costs",
+      "lessonId": "lesson-frontier-model-training-costs-001",
+      "origin": "course-frontier-model-training-costs",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-frontier-model-training-costs",
+      "lessonId": "lesson-frontier-model-training-costs-002",
+      "origin": "course-distributed-model-training",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-frontier-model-training-costs",
+      "lessonId": "lesson-frontier-model-training-costs-003",
+      "origin": "course-ai-data-centers",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-frontier-model-training-costs",
+      "lessonId": "lesson-frontier-model-training-costs-004",
+      "origin": "course-ai-scaling-limits",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-inference-economics",
+      "lessonId": "lesson-inference-economics-001",
+      "origin": "course-inference-economics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-inference-economics",
+      "lessonId": "lesson-inference-economics-002",
+      "origin": "course-inference-optimization",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-inference-economics",
+      "lessonId": "lesson-inference-economics-003",
+      "origin": "course-context-windows",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-inference-economics",
+      "lessonId": "lesson-inference-economics-004",
+      "origin": "course-jevons-paradox",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-open-weights-vs-proprietary-ai",
+      "lessonId": "lesson-open-weights-vs-proprietary-ai-001",
+      "origin": "course-open-weights-vs-proprietary-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-open-weights-vs-proprietary-ai",
+      "lessonId": "lesson-open-weights-vs-proprietary-ai-002",
+      "origin": "course-large-language-models",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-open-weights-vs-proprietary-ai",
+      "lessonId": "lesson-open-weights-vs-proprietary-ai-003",
+      "origin": "course-sovereign-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-open-weights-vs-proprietary-ai",
+      "lessonId": "lesson-open-weights-vs-proprietary-ai-004",
+      "origin": "course-data-sovereignty",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-sovereign-ai",
+      "lessonId": "lesson-sovereign-ai-001",
+      "origin": "course-sovereign-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-sovereign-ai",
+      "lessonId": "lesson-sovereign-ai-002",
+      "origin": "course-open-weights-vs-proprietary-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-sovereign-ai",
+      "lessonId": "lesson-sovereign-ai-003",
+      "origin": "course-data-sovereignty",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-sovereign-ai",
+      "lessonId": "lesson-sovereign-ai-004",
+      "origin": "course-chip-export-controls",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-ai-and-employment",
+      "lessonId": "lesson-ai-and-employment-001",
+      "origin": "course-ai-and-employment",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-and-employment",
+      "lessonId": "lesson-ai-and-employment-002",
+      "origin": "course-automation-and-labor-shortages",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-and-employment",
+      "lessonId": "lesson-ai-and-employment-003",
+      "origin": "course-productivity-and-growth",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-and-employment",
+      "lessonId": "lesson-ai-and-employment-004",
+      "origin": "course-creative-destruction",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-national-security",
+      "lessonId": "lesson-ai-national-security-001",
+      "origin": "course-ai-national-security",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-national-security",
+      "lessonId": "lesson-ai-national-security-002",
+      "origin": "course-sovereign-ai",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-national-security",
+      "lessonId": "lesson-ai-national-security-003",
+      "origin": "course-ai-alignment-and-existential-risk",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-national-security",
+      "lessonId": "lesson-ai-national-security-004",
+      "origin": "course-drone-warfare-history",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-artificial-general-intelligence",
+      "lessonId": "lesson-artificial-general-intelligence-001",
+      "origin": "course-artificial-general-intelligence",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-artificial-general-intelligence",
+      "lessonId": "lesson-artificial-general-intelligence-002",
+      "origin": "course-theories-of-intelligence",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-artificial-general-intelligence",
+      "lessonId": "lesson-artificial-general-intelligence-003",
+      "origin": "course-ai-scaling-limits",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-artificial-general-intelligence",
+      "lessonId": "lesson-artificial-general-intelligence-004",
+      "origin": "course-ai-and-employment",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-alignment-and-existential-risk",
+      "lessonId": "lesson-ai-alignment-and-existential-risk-001",
+      "origin": "course-ai-alignment-and-existential-risk",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-alignment-and-existential-risk",
+      "lessonId": "lesson-ai-alignment-and-existential-risk-002",
+      "origin": "course-post-training-and-alignment",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-alignment-and-existential-risk",
+      "lessonId": "lesson-ai-alignment-and-existential-risk-003",
+      "origin": "course-ai-agents",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-alignment-and-existential-risk",
+      "lessonId": "lesson-ai-alignment-and-existential-risk-004",
+      "origin": "course-ai-ethics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-theories-of-intelligence",
+      "lessonId": "lesson-theories-of-intelligence-001",
+      "origin": "course-theories-of-intelligence",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-theories-of-intelligence",
+      "lessonId": "lesson-theories-of-intelligence-002",
+      "origin": "course-machine-learning",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-theories-of-intelligence",
+      "lessonId": "lesson-theories-of-intelligence-003",
+      "origin": "course-artificial-general-intelligence",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-theories-of-intelligence",
+      "lessonId": "lesson-theories-of-intelligence-004",
+      "origin": "course-epistemology",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-scaling-limits",
+      "lessonId": "lesson-ai-scaling-limits-001",
+      "origin": "course-ai-scaling-limits",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-scaling-limits",
+      "lessonId": "lesson-ai-scaling-limits-002",
+      "origin": "course-frontier-model-training-costs",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ai-scaling-limits",
+      "lessonId": "lesson-ai-scaling-limits-003",
+      "origin": "course-ai-electricity-demand",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-ai-scaling-limits",
+      "lessonId": "lesson-ai-scaling-limits-004",
+      "origin": "course-moores-law",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-transistor-history",
+      "lessonId": "lesson-transistor-history-001",
+      "origin": "course-transistor-history",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-transistor-history",
+      "lessonId": "lesson-transistor-history-002",
+      "origin": "course-semiconductor-physics",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-transistor-history",
+      "lessonId": "lesson-transistor-history-003",
+      "origin": "course-quantum-mechanics",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-transistor-history",
+      "lessonId": "lesson-transistor-history-004",
+      "origin": "course-moores-law",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-semiconductor-physics",
+      "lessonId": "lesson-semiconductor-physics-001",
+      "origin": "course-semiconductor-physics",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-semiconductor-physics",
+      "lessonId": "lesson-semiconductor-physics-002",
+      "origin": "course-transistor-history",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-semiconductor-physics",
+      "lessonId": "lesson-semiconductor-physics-003",
+      "origin": "course-silicon-wafers",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-semiconductor-physics",
+      "lessonId": "lesson-semiconductor-physics-004",
+      "origin": "course-gallium",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-silicon-wafers",
+      "lessonId": "lesson-silicon-wafers-001",
+      "origin": "course-silicon-wafers",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-silicon-wafers",
+      "lessonId": "lesson-silicon-wafers-002",
+      "origin": "course-high-purity-quartz",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-silicon-wafers",
+      "lessonId": "lesson-silicon-wafers-003",
+      "origin": "course-chip-fabrication",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-silicon-wafers",
+      "lessonId": "lesson-silicon-wafers-004",
+      "origin": "course-manufacturing-yield",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-photolithography",
+      "lessonId": "lesson-photolithography-001",
+      "origin": "course-photolithography",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-photolithography",
+      "lessonId": "lesson-photolithography-002",
+      "origin": "course-asml-euv",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-photolithography",
+      "lessonId": "lesson-photolithography-003",
+      "origin": "course-chip-fabrication",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-photolithography",
+      "lessonId": "lesson-photolithography-004",
+      "origin": "course-neon-gas",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-asml-euv",
+      "lessonId": "lesson-asml-euv-001",
+      "origin": "course-asml-euv",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-asml-euv",
+      "lessonId": "lesson-asml-euv-002",
+      "origin": "course-photolithography",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-asml-euv",
+      "lessonId": "lesson-asml-euv-003",
+      "origin": "course-lasers",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-asml-euv",
+      "lessonId": "lesson-asml-euv-004",
+      "origin": "course-chip-export-controls",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chip-fabrication",
+      "lessonId": "lesson-chip-fabrication-001",
+      "origin": "course-chip-fabrication",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chip-fabrication",
+      "lessonId": "lesson-chip-fabrication-002",
+      "origin": "course-silicon-wafers",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chip-fabrication",
+      "lessonId": "lesson-chip-fabrication-003",
+      "origin": "course-photolithography",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chip-fabrication",
+      "lessonId": "lesson-chip-fabrication-004",
+      "origin": "course-manufacturing-yield",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-process-nodes",
+      "lessonId": "lesson-process-nodes-001",
+      "origin": "course-process-nodes",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-process-nodes",
+      "lessonId": "lesson-process-nodes-002",
+      "origin": "course-moores-law",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-process-nodes",
+      "lessonId": "lesson-process-nodes-003",
+      "origin": "course-manufacturing-yield",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-process-nodes",
+      "lessonId": "lesson-process-nodes-004",
+      "origin": "course-chiplets",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-manufacturing-yield",
+      "lessonId": "lesson-manufacturing-yield-001",
+      "origin": "course-manufacturing-yield",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-manufacturing-yield",
+      "lessonId": "lesson-manufacturing-yield-002",
+      "origin": "course-chip-fabrication",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-manufacturing-yield",
+      "lessonId": "lesson-manufacturing-yield-003",
+      "origin": "course-advanced-packaging",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-manufacturing-yield",
+      "lessonId": "lesson-manufacturing-yield-004",
+      "origin": "course-economies-of-scale",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-advanced-packaging",
+      "lessonId": "lesson-advanced-packaging-001",
+      "origin": "course-advanced-packaging",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-advanced-packaging",
+      "lessonId": "lesson-advanced-packaging-002",
+      "origin": "course-chiplets",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-advanced-packaging",
+      "lessonId": "lesson-advanced-packaging-003",
+      "origin": "course-hbm-manufacturing",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-advanced-packaging",
+      "lessonId": "lesson-advanced-packaging-004",
+      "origin": "course-high-bandwidth-memory",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-chiplets",
+      "lessonId": "lesson-chiplets-001",
+      "origin": "course-chiplets",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-chiplets",
+      "lessonId": "lesson-chiplets-002",
+      "origin": "course-manufacturing-yield",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chiplets",
+      "lessonId": "lesson-chiplets-003",
+      "origin": "course-advanced-packaging",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-chiplets",
+      "lessonId": "lesson-chiplets-004",
+      "origin": "course-ai-accelerators",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-hbm-manufacturing",
+      "lessonId": "lesson-hbm-manufacturing-001",
+      "origin": "course-hbm-manufacturing",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-hbm-manufacturing",
+      "lessonId": "lesson-hbm-manufacturing-002",
+      "origin": "course-advanced-packaging",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-hbm-manufacturing",
+      "lessonId": "lesson-hbm-manufacturing-003",
+      "origin": "course-high-bandwidth-memory",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-hbm-manufacturing",
+      "lessonId": "lesson-hbm-manufacturing-004",
+      "origin": "course-manufacturing-yield",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-tsmc-samsung-intel",
+      "lessonId": "lesson-tsmc-samsung-intel-001",
+      "origin": "course-tsmc-samsung-intel",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tsmc-samsung-intel",
+      "lessonId": "lesson-tsmc-samsung-intel-002",
+      "origin": "course-fabless-business-model",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-tsmc-samsung-intel",
+      "lessonId": "lesson-tsmc-samsung-intel-003",
+      "origin": "course-chip-fabrication",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-tsmc-samsung-intel",
+      "lessonId": "lesson-tsmc-samsung-intel-004",
+      "origin": "course-taiwan",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-fabless-business-model",
+      "lessonId": "lesson-fabless-business-model-001",
+      "origin": "course-fabless-business-model",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-fabless-business-model",
+      "lessonId": "lesson-fabless-business-model-002",
+      "origin": "course-tsmc-samsung-intel",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-fabless-business-model",
+      "lessonId": "lesson-fabless-business-model-003",
+      "origin": "course-broadcom",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-fabless-business-model",
+      "lessonId": "lesson-fabless-business-model-004",
+      "origin": "course-economies-of-scale",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-broadcom",
+      "lessonId": "lesson-broadcom-001",
+      "origin": "course-broadcom",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-broadcom",
+      "lessonId": "lesson-broadcom-002",
+      "origin": "course-fabless-business-model",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-broadcom",
+      "lessonId": "lesson-broadcom-003",
+      "origin": "course-ai-accelerators",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-broadcom",
+      "lessonId": "lesson-broadcom-004",
+      "origin": "course-ai-networking",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-chipmaking-equipment",
+      "lessonId": "lesson-chipmaking-equipment-001",
+      "origin": "course-chipmaking-equipment",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chipmaking-equipment",
+      "lessonId": "lesson-chipmaking-equipment-002",
+      "origin": "course-photolithography",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chipmaking-equipment",
+      "lessonId": "lesson-chipmaking-equipment-003",
+      "origin": "course-asml-euv",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-chipmaking-equipment",
+      "lessonId": "lesson-chipmaking-equipment-004",
+      "origin": "course-china-semiconductor-industry",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-china-semiconductor-industry",
+      "lessonId": "lesson-china-semiconductor-industry-001",
+      "origin": "course-china-semiconductor-industry",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-china-semiconductor-industry",
+      "lessonId": "lesson-china-semiconductor-industry-002",
+      "origin": "course-china",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-china-semiconductor-industry",
+      "lessonId": "lesson-china-semiconductor-industry-003",
+      "origin": "course-chipmaking-equipment",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-china-semiconductor-industry",
+      "lessonId": "lesson-china-semiconductor-industry-004",
+      "origin": "course-chip-export-controls",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chip-export-controls",
+      "lessonId": "lesson-chip-export-controls-001",
+      "origin": "course-chip-export-controls",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-chip-export-controls",
+      "lessonId": "lesson-chip-export-controls-002",
+      "origin": "course-china-semiconductor-industry",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-chip-export-controls",
+      "lessonId": "lesson-chip-export-controls-003",
+      "origin": "course-economic-sanctions",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-chip-export-controls",
+      "lessonId": "lesson-chip-export-controls-004",
+      "origin": "course-rare-earths",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-moores-law",
+      "lessonId": "lesson-moores-law-001",
+      "origin": "course-moores-law",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-moores-law",
+      "lessonId": "lesson-moores-law-002",
+      "origin": "course-process-nodes",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-moores-law",
+      "lessonId": "lesson-moores-law-003",
+      "origin": "course-chiplets",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-moores-law",
+      "lessonId": "lesson-moores-law-004",
+      "origin": "course-ai-scaling-limits",
+      "rewrite": true
+    }
+  ]
+}

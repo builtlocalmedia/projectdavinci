@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/reasoning-models/course.json",
-    "bytes": 3229,
-    "sha256": "26a6e2ed8a808cb63a61fb48ae6d15a19e2f3076a073eb7b8f9716eb69c3eb6d"
+    "bytes": 3713,
+    "sha256": "b8a9310b3284f194e08c08ddc152781f56757e60fb654360608052953e103cf3"
   },
   {
     "path": "courses/reasoning-models/lessons/001.md",
-    "bytes": 7040,
-    "sha256": "6e44066162f77baa91211121b787faa1aa49fbdc4c543d70f347a8b51196a083"
+    "bytes": 6628,
+    "sha256": "a5ca965741ea49ae9ee22b565ebd474bcbd1f881f25f4cad5fd0d10f3890c6af"
   },
   {
     "path": "courses/reasoning-models/lessons/002.md",
-    "bytes": 6778,
-    "sha256": "0aaf7c42d036cb9796a79e0e9722031334e918eb04fab406d0f6c9c5c8208f7c"
+    "bytes": 7054,
+    "sha256": "0c0b786003ebbd33b7ae77bad2dcbf46f9b1cedbd100f193d4d075aab782b142"
   },
   {
     "path": "courses/reasoning-models/lessons/003.md",
-    "bytes": 7367,
-    "sha256": "654599aa12c19fcde79cadeab5f3b86dd255fe3a082c45f40679a910e1bffdb2"
+    "bytes": 6742,
+    "sha256": "4a4d45087a2f9e8f8bf547f85a469bba6c66b241e4486121bfb34eba2da254b5"
   },
   {
     "path": "courses/reasoning-models/lessons/004.md",
-    "bytes": 7680,
-    "sha256": "40b11ba4032ab13501c4bad01ce37359a6018da5fef09bea3dcc0a2d2e9afb34"
+    "bytes": 7008,
+    "sha256": "a66c4bf5d8ea794bc2514079542269df3d61bbea450c79c0292d9ce6d774e006"
   },
   {
     "path": "courses/reasoning-models/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/reasoning-models/sources.json",
-    "bytes": 1939,
-    "sha256": "41a952491fc708926ac5fd0dbeeaf8b494b94fbaee2328b44883941f9df5da18"
+    "bytes": 2235,
+    "sha256": "0dd62391afec49a2153deb4848c9014c60a0ac7c1c0737bfd9616681f5a57bbc"
+  },
+  {
+    "path": "shared-assets/p2-found-ai-agents-a.png",
+    "bytes": 86848,
+    "sha256": "fc9705960984083085a242b55a4e264a9a3067c126e4b44c3f1359b39a659d39"
+  },
+  {
+    "path": "shared-assets/p2-found-ai-agents-b.png",
+    "bytes": 100067,
+    "sha256": "08b24354258f887dd12bcb947ab916f9645054a9664824bf7a68da9dbaf8c01a"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-a.png",
+    "bytes": 91069,
+    "sha256": "515923fe135515852ce28a499f78d39b03348c1e876b98911fed2eed93f11b7f"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-b.png",
+    "bytes": 74476,
+    "sha256": "a8e5cdb485a67a3f362085b7c7bac18c8f1f465eb0e68a90d1423cb775312dac"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-a.png",
+    "bytes": 81017,
+    "sha256": "58ead8f2a49f112147283bc9ba489aedac5fd2489b21c91ddf0cf2b4688e3a33"
+  },
+  {
+    "path": "shared-assets/p2-found-reasoning-models-b.png",
+    "bytes": 99883,
+    "sha256": "379a354e5e47a55a8ac024cd63b9a471bf68d99001fdec798901a3dfd8e664b9"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-1.png",
+    "bytes": 69755,
+    "sha256": "45c612856b777313033bb2607c2d40af1015aab758bd0f7d32eb439982cd87da"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-2.png",
+    "bytes": 71442,
+    "sha256": "60b274d070c9fa7a01ffd99a462ec0a0119695bf12e35ae15a7e90a13f4c00a9"
   }
 ]

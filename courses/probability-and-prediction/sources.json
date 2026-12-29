@@ -1,50 +1,62 @@
 [
   {
-    "id": "source-probability-and-prediction-001",
-    "label": "people.cs.umass.edu",
-    "url": "https://people.cs.umass.edu/~akshay/courses/cs690m/files/lec1.pdf#page=1",
+    "id": "source-probability-and-prediction-001-p2-1",
+    "label": "Google — Logistic regression",
+    "url": "https://developers.google.com/machine-learning/crash-course/logistic-regression",
     "lessonId": "lesson-probability-and-prediction-001"
   },
   {
-    "id": "source-probability-and-prediction-002",
-    "label": "craft.stanford.edu",
-    "url": "https://craft.stanford.edu/resource/what-are-large-language-models-llms/",
+    "id": "source-probability-and-prediction-001-p2-2",
+    "label": "Google — Classification and thresholds",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification",
+    "lessonId": "lesson-probability-and-prediction-001"
+  },
+  {
+    "id": "source-probability-and-prediction-001-p2-3",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "lessonId": "lesson-probability-and-prediction-001"
+  },
+  {
+    "id": "source-probability-and-prediction-002-p2-1",
+    "label": "Brown et al. — Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
     "lessonId": "lesson-probability-and-prediction-002"
   },
   {
-    "id": "source-probability-and-prediction-003",
-    "label": "oecs.mit.edu",
-    "url": "https://oecs.mit.edu/pub/98iya9su/",
+    "id": "source-probability-and-prediction-002-p2-2",
+    "label": "Hoffmann et al. — Training Compute-Optimal Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "lessonId": "lesson-probability-and-prediction-002"
+  },
+  {
+    "id": "source-probability-and-prediction-002-p2-3",
+    "label": "Ouyang et al. — Training language models to follow instructions with human feedback (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "lessonId": "lesson-probability-and-prediction-002"
+  },
+  {
+    "id": "source-probability-and-prediction-003-p2-1",
+    "label": "Penn State STAT 414 — Bayes' theorem and partitioning the sample space",
+    "url": "https://online.stat.psu.edu/stat414/Lesson06",
     "lessonId": "lesson-probability-and-prediction-003"
   },
   {
-    "id": "source-probability-and-prediction-004",
-    "label": "developers.openai.com",
-    "url": "https://developers.openai.com/api/docs/guides/reasoning",
+    "id": "source-probability-and-prediction-003-p2-2",
+    "label": "Thomas Bayes, 1763 — An essay towards solving a problem in the doctrine of chances",
+    "url": "https://www.jstor.org/stable/105741",
+    "lessonId": "lesson-probability-and-prediction-003"
+  },
+  {
+    "id": "source-probability-and-prediction-004-p2-1",
+    "label": "Wei et al. — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2201.11903",
     "lessonId": "lesson-probability-and-prediction-004"
   },
   {
-    "id": "source-probability-and-prediction-001-reading-1",
-    "label": "Wikipedia contributors · Probability distribution (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389480834",
-    "lessonId": "lesson-probability-and-prediction-001"
-  },
-  {
-    "id": "source-probability-and-prediction-002-reading-1",
-    "label": "Wikipedia contributors · Large language model (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393451062",
-    "lessonId": "lesson-probability-and-prediction-002"
-  },
-  {
-    "id": "source-probability-and-prediction-003-reading-1",
-    "label": "Wikipedia contributors · Bayesian inference (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393012986",
-    "lessonId": "lesson-probability-and-prediction-003"
-  },
-  {
-    "id": "source-probability-and-prediction-004-reading-1",
-    "label": "Wikipedia contributors · Prompt engineering (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392016786",
+    "id": "source-probability-and-prediction-004-p2-2",
+    "label": "Turpin et al. — Language Models Don't Always Say What They Think (2023)",
+    "url": "https://arxiv.org/abs/2305.04388",
     "lessonId": "lesson-probability-and-prediction-004"
   }
 ]

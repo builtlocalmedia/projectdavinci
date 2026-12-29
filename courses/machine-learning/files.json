@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/machine-learning/course.json",
-    "bytes": 3381,
-    "sha256": "7f14c315453c1771b5d5f6412e568a916f2244c6bf3a662db2d3347e80e70179"
+    "bytes": 3901,
+    "sha256": "d2c60dbd8c967301d56a6f3674f0144c71c9e69793053c8bf6cd3b5fb5bf574f"
   },
   {
     "path": "courses/machine-learning/lessons/001.md",
-    "bytes": 6377,
-    "sha256": "c6435f4e9fa9171d5ae153418f4d1d49cc4b438366fcf897458657346e33c165"
+    "bytes": 7104,
+    "sha256": "77d68132ea4b9b2d5d8f5fa3360909c4cd021a12ca7117c9c92b92ace8f86ea2"
   },
   {
     "path": "courses/machine-learning/lessons/002.md",
-    "bytes": 6926,
-    "sha256": "4620e7abede4e295df7b066e05051e7461122b44eae91d002916d1bf0cdba9df"
+    "bytes": 6987,
+    "sha256": "595344afef2aae66b34ca663d8f9c18e95ed9321e711222d8edb4868e1c2edca"
   },
   {
     "path": "courses/machine-learning/lessons/003.md",
-    "bytes": 6918,
-    "sha256": "7b0de48dca30c102702ed502d6d42a63d8e914b4f9808576e22da6f497d1744b"
+    "bytes": 6496,
+    "sha256": "df81a7629215b426bc003cdc47db81d90de49cc56906f7458a8b62c4db536baf"
   },
   {
     "path": "courses/machine-learning/lessons/004.md",
-    "bytes": 7015,
-    "sha256": "e6d6300c2191012b15dfe5214f3fdd547294df74cdc9f28e8f789c0dfe982523"
+    "bytes": 6680,
+    "sha256": "f06189ad4b10e486707ed3014fb2636888316e58b59ff9aa948f36287359e224"
   },
   {
     "path": "courses/machine-learning/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/machine-learning/sources.json",
-    "bytes": 2363,
-    "sha256": "05a49fc2db4b17ad4c6bdb92ec264456842d2e596251e1eb30c3204ff47496fc"
+    "bytes": 2753,
+    "sha256": "99403a85a9a5bd35afe0e0f7a52adefd241dee7658bc15d870974f3d5e5ba77d"
+  },
+  {
+    "path": "shared-assets/p2-found-gradient-descent-a.png",
+    "bytes": 80172,
+    "sha256": "c4a72f52ba0b48b3f3fb6abc115d4cd163ebbafc85abeca01a7243e031befe67"
+  },
+  {
+    "path": "shared-assets/p2-found-gradient-descent-b.png",
+    "bytes": 99942,
+    "sha256": "4e591f29eb9559d5e5252ff557abd4ec694948d38e6edfa148fc34a47a7ad8e1"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-a.png",
+    "bytes": 100000,
+    "sha256": "ff87e2c397d65f8e674e2948f45f2a1ece290ca2dbebd86cb8b0c5628861d587"
+  },
+  {
+    "path": "shared-assets/p2-found-machine-learning-b.png",
+    "bytes": 85021,
+    "sha256": "c304b0ff1e6c91a5aeb62fd30d9b3e9307b4751204499ccc8c344b03a5e77f93"
+  },
+  {
+    "path": "shared-assets/p2-found-probability-and-prediction-a.png",
+    "bytes": 86897,
+    "sha256": "4351ac695a342540d3d86d3a5ee1dcd2f937b08c67e4effd183f1853168e0f22"
+  },
+  {
+    "path": "shared-assets/p2-found-probability-and-prediction-b.png",
+    "bytes": 105496,
+    "sha256": "6055e81bf9d67539c56931604722ba2de93d154c13d926fc54fb9fe52d0dec2f"
+  },
+  {
+    "path": "shared-assets/p2-found-supervised-and-unsupervised-learning-a.png",
+    "bytes": 82134,
+    "sha256": "32884c20aa3b3351f8980b4ceb95a81e03784c3242fe5519831ba333584e2a83"
+  },
+  {
+    "path": "shared-assets/p2-found-supervised-and-unsupervised-learning-b.png",
+    "bytes": 74803,
+    "sha256": "c1a5dfc1ac8015efe998d12b9c887b956d4cad95837571cca366822f89a5bd95"
   }
 ]

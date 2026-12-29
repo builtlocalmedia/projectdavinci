@@ -3,7 +3,7 @@
   "title": "Labor force participation",
   "description": "The labor force includes employed people and active job seekers under standard definitions.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3976,
+  "wordCount": 3905,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/labor-force-participation/lessons/003.md",
       "sourceIds": [
-        "source-labor-force-participation-003",
-        "source-labor-force-participation-003-reading-1"
+        "source-labor-force-participation-003-p2-1",
+        "source-labor-force-participation-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -76,8 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/labor-force-participation/lessons/004.md",
       "sourceIds": [
-        "source-labor-force-participation-004",
-        "source-labor-force-participation-004-reading-1"
+        "source-labor-force-participation-004-p2-1",
+        "source-labor-force-participation-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -92,7 +92,12 @@
     "course-housing-affordability",
     "course-pension-systems"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-labor-productivity.png",
+    "shared-assets/p2-ext-labor-effects.png",
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png"
+  ],
   "sources": "courses/labor-force-participation/sources.json",
   "quizzes": "courses/labor-force-participation/quizzes.json",
   "guideId": "discipline-demographics"

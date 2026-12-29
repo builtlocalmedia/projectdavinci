@@ -3,7 +3,7 @@
   "title": "Private equity",
   "description": "Buyout funds combine equity with borrowed funds to acquire businesses.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4058,
+  "wordCount": 4047,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/private-equity/lessons/004.md",
       "sourceIds": [
-        "source-private-equity-004",
-        "source-private-equity-004-reading-1"
+        "source-private-equity-004-p2-1",
+        "source-private-equity-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -94,7 +94,9 @@
   ],
   "assets": [
     "shared-assets/pdv-167.png",
-    "shared-assets/pdv-155.png"
+    "shared-assets/pdv-155.png",
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png"
   ],
   "sources": "courses/private-equity/sources.json",
   "quizzes": "courses/private-equity/quizzes.json",

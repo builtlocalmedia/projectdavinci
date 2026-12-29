@@ -3,7 +3,7 @@
   "title": "Data sovereignty",
   "description": "Data location and legal control overlap imperfectly.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4120,
+  "estimatedMinutes": 20,
+  "wordCount": 3887,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Data sovereignty",
       "markdown": "courses/data-sovereignty/lessons/001.md",
       "sourceIds": [
-        "source-data-sovereignty-001",
-        "source-data-sovereignty-001-reading-1"
+        "source-data-sovereignty-001-p2-1",
+        "source-data-sovereignty-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-sovereignty",
@@ -77,8 +77,9 @@
       "title": "Sovereign AI",
       "markdown": "courses/data-sovereignty/lessons/004.md",
       "sourceIds": [
-        "source-data-sovereignty-004",
-        "source-data-sovereignty-004-reading-1"
+        "source-data-sovereignty-004-p2-1",
+        "source-data-sovereignty-004-p2-2",
+        "source-data-sovereignty-004-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-ai",
@@ -93,7 +94,12 @@
     "course-submarine-cables",
     "course-cable-landing-stations"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-sovereignty-lifecycle.png",
+    "shared-assets/p2-ext-sovereignty-volume.png",
+    "shared-assets/p2-infra-sovereign-ai-1.png",
+    "shared-assets/p2-infra-sovereign-ai-2.png"
+  ],
   "sources": "courses/data-sovereignty/sources.json",
   "quizzes": "courses/data-sovereignty/quizzes.json",
   "guideId": "discipline-connectivity"

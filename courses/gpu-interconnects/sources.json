@@ -1,62 +1,68 @@
 [
   {
-    "id": "source-gpu-interconnects-001",
-    "label": "www.nvidia.com",
-    "url": "https://www.nvidia.com/en-us/products/workstations/nvlink-bridges/",
+    "id": "source-gpu-interconnects-001-p2-1",
+    "label": "NVIDIA — Introducing the HGX H100 accelerator platform, April 2022",
+    "url": "https://developer.nvidia.com/blog/introducing-nvidia-hgx-h100-an-accelerated-server-platform-for-ai-and-high-performance-computing",
     "lessonId": "lesson-gpu-interconnects-001"
   },
   {
-    "id": "source-gpu-interconnects-002",
-    "label": "scalablebook.icsgen-ai.org",
-    "url": "https://scalablebook.icsgen-ai.org/part-1-foundations/module-01-scale-out-ai/section-1.3.html",
+    "id": "source-gpu-interconnects-001-p2-2",
+    "label": "Narayanan and colleagues — Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
+    "lessonId": "lesson-gpu-interconnects-001"
+  },
+  {
+    "id": "source-gpu-interconnects-001-p2-3",
+    "label": "NVIDIA NCCL — collective-operation semantics",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
+    "lessonId": "lesson-gpu-interconnects-001"
+  },
+  {
+    "id": "source-gpu-interconnects-002-p2-1",
+    "label": "Narayanan and colleagues — Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
     "lessonId": "lesson-gpu-interconnects-002"
   },
   {
-    "id": "source-gpu-interconnects-003",
-    "label": "cvw.cac.cornell.edu",
-    "url": "https://cvw.cac.cornell.edu/mpicc/intro/index",
-    "lessonId": "lesson-gpu-interconnects-003"
-  },
-  {
-    "id": "source-gpu-interconnects-004",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/ai-networking",
-    "lessonId": "lesson-gpu-interconnects-004"
-  },
-  {
-    "id": "source-gpu-interconnects-001-reading-1",
-    "label": "Wikipedia contributors · NVLink (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391264999",
-    "lessonId": "lesson-gpu-interconnects-001"
-  },
-  {
-    "id": "source-gpu-interconnects-001-reading-2",
-    "label": "Wikipedia contributors · PCI Express (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390177536",
-    "lessonId": "lesson-gpu-interconnects-001"
-  },
-  {
-    "id": "source-gpu-interconnects-002-reading-1",
-    "label": "Wikipedia contributors · Scalability (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388583345",
+    "id": "source-gpu-interconnects-002-p2-2",
+    "label": "Microsoft Research — Megatron-Turing 530B parallelism and network configuration, 2021",
+    "url": "https://www.microsoft.com/en-us/research/blog/using-deepspeed-and-megatron-to-train-megatron-turing-nlg-530b-the-worlds-largest-and-most-powerful-generative-language-model/",
     "lessonId": "lesson-gpu-interconnects-002"
   },
   {
-    "id": "source-gpu-interconnects-003-reading-1",
-    "label": "Wikipedia contributors · Message Passing Interface (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393546670",
+    "id": "source-gpu-interconnects-002-p2-3",
+    "label": "NVIDIA — HGX H100 platform and interconnect specifications, 2022",
+    "url": "https://developer.nvidia.com/blog/introducing-nvidia-hgx-h100-an-accelerated-server-platform-for-ai-and-high-performance-computing",
+    "lessonId": "lesson-gpu-interconnects-002"
+  },
+  {
+    "id": "source-gpu-interconnects-003-p2-1",
+    "label": "NVIDIA NCCL documentation — broadcast, reduce, all-reduce, all-gather and reduce-scatter",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
     "lessonId": "lesson-gpu-interconnects-003"
   },
   {
-    "id": "source-gpu-interconnects-004-reading-1",
-    "label": "Wikipedia contributors · Remote direct memory access (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1379803790",
+    "id": "source-gpu-interconnects-003-p2-2",
+    "label": "Narayanan and colleagues — Combining communication strategies for large-scale model training, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
+    "lessonId": "lesson-gpu-interconnects-003"
+  },
+  {
+    "id": "source-gpu-interconnects-004-p2-1",
+    "label": "Jiang and colleagues — MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs, 2024",
+    "url": "https://arxiv.org/abs/2402.15627",
     "lessonId": "lesson-gpu-interconnects-004"
   },
   {
-    "id": "source-gpu-interconnects-004-reading-2",
-    "label": "Wikipedia contributors · InfiniBand (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386175529",
+    "id": "source-gpu-interconnects-004-p2-2",
+    "label": "Narayanan and colleagues — Megatron-LM topology-aware distributed training, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
+    "lessonId": "lesson-gpu-interconnects-004"
+  },
+  {
+    "id": "source-gpu-interconnects-004-p2-3",
+    "label": "NVIDIA NCCL — collective communication semantics",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
     "lessonId": "lesson-gpu-interconnects-004"
   }
 ]

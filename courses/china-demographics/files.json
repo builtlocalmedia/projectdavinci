@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/china-demographics/course.json",
-    "bytes": 3209,
-    "sha256": "04fa96056f193c8f37ec2bcce070269215b1575cc98d89cd0b5de8d0f8066a4d"
+    "bytes": 3412,
+    "sha256": "2a6e4aa5d91ed9b510e29daa67340b82b51ff3f492f912a5fe7a19747c9d3f6c"
   },
   {
     "path": "courses/china-demographics/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/china-demographics/lessons/003.md",
-    "bytes": 6575,
-    "sha256": "931f6249443e02afcb7dd90054e25993d3f2b4dc2dd360e320d128d095a161e8"
+    "bytes": 7784,
+    "sha256": "65d5dfcf03020ad76bf3b30032ea53461e96998281c67cea71e12fa5fa0846ee"
   },
   {
     "path": "courses/china-demographics/lessons/004.md",
-    "bytes": 6940,
-    "sha256": "051e2caf41c5eaefa25cef279504380a5c7276c6e2195b96ceecae40ac68ebde"
+    "bytes": 6715,
+    "sha256": "3a26310bba2c889c4b700b1e93d1aceab57060a029b54038f13885cf25e25bf2"
   },
   {
     "path": "courses/china-demographics/quizzes.json",
@@ -31,12 +31,27 @@
   },
   {
     "path": "courses/china-demographics/sources.json",
-    "bytes": 1990,
-    "sha256": "7eb31decfdee36ac00385afc1e3f9042e19aea81f92c8e9a675eb1ad3599a5c3"
+    "bytes": 2355,
+    "sha256": "c996fb70b11de62b7361c2e3ffcfef5064bd9270f5bb5f2b807f849e3537551d"
   },
   {
-    "path": "shared-assets/pdv-2.png",
-    "bytes": 51102,
-    "sha256": "bf1fe27873f3cff7362787a2c063686e8dd25688d5a20360965cff95ce8e0295"
+    "path": "shared-assets/p2-ext-china-timeline.png",
+    "bytes": 90443,
+    "sha256": "44e3b3301b280fa26c8c34ab384b247905126eac416da5669b17ee0bb2a988fa"
+  },
+  {
+    "path": "shared-assets/p2-ext-china-value.png",
+    "bytes": 96951,
+    "sha256": "40669fc7bb05b190be50a03e489bcee36b1abf60d24c7c667a583d5d0ac61df1"
+  },
+  {
+    "path": "shared-assets/p2-ext-labor-effects.png",
+    "bytes": 100784,
+    "sha256": "bbb7e995b87810b4c38e95d0fedaf7cb9d26b522922c0a538c287d241003e23f"
+  },
+  {
+    "path": "shared-assets/p2-ext-labor-productivity.png",
+    "bytes": 105802,
+    "sha256": "fb1b0747051e593cf00e8e57addf7921fe2fa2bbbc3a3aa73ff857a97a6b08ef"
   }
 ]

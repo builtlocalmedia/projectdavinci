@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/lindy-effect/course.json",
-    "bytes": 3114,
-    "sha256": "5942b6c8eb0c8a6dac56a2dfac63bbac05fc4994d017da1f0578c2e32cf117ce"
+    "bytes": 3203,
+    "sha256": "5cf0174a2e33ba2ca1c83650b69fec7509222b595af35181c2d63529c1554014"
   },
   {
     "path": "courses/lindy-effect/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/lindy-effect/lessons/002.md",
-    "bytes": 6636,
-    "sha256": "84cabdd8883a5fa9f91d07df4e3793b4d55be3d68b8a505507695f1fe98a7c12"
+    "bytes": 6673,
+    "sha256": "e846c509ce0dd314877c1d78032bbb05245b5c02cb4c3434f20fe0013aef7de0"
   },
   {
     "path": "courses/lindy-effect/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/lindy-effect/sources.json",
-    "bytes": 1996,
-    "sha256": "d4184757d2d38532b2d3ab75c1817dbfb285d7ead131996ab9d5e008cd220b5d"
+    "bytes": 2073,
+    "sha256": "ca374366ab0e2da3bf2941c9df315e817a2e6fee924ef30c3034a9617e9b185f"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-curve.png",
+    "bytes": 110509,
+    "sha256": "a67ef0793ac82bf62fd7816ac587894c364d5d106f3a38c741c33838fbaa8a94"
+  },
+  {
+    "path": "shared-assets/p2-ext-bayes-tree.png",
+    "bytes": 97812,
+    "sha256": "5d92ac96e0108ac5ca479c357fcc18e1116299f0605936bce18787aba0de4fb3"
   }
 ]

@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/high-bandwidth-memory/course.json",
-    "bytes": 3419,
-    "sha256": "2ca5a7001088284e922b5c3630c18f0364ba1b6da61694fb961054c2b30b0a8f"
+    "bytes": 3984,
+    "sha256": "e8f4f24ec7c1a83cbc9339e1f9b44a6e6595c95059f28bc1a47ac5bd20c5c660"
   },
   {
     "path": "courses/high-bandwidth-memory/lessons/001.md",
-    "bytes": 6349,
-    "sha256": "d41ea0945fd3dfb7fb1f05b1fb4ff1c637ab49fc8d75ff3a506a2c6107da1b84"
+    "bytes": 6848,
+    "sha256": "0625b1cd0c95b5b7976737e90ab31f9c6e17494778d6ecbc2ba05bb6fce3fab5"
   },
   {
     "path": "courses/high-bandwidth-memory/lessons/002.md",
-    "bytes": 6687,
-    "sha256": "47b34a09713ab5d2c7b49e30ebe62b51778f9403718a7d46142624874c6c40d8"
+    "bytes": 7635,
+    "sha256": "cacba8191c00de9a2bb666510197b39287163b1ee00cff30bd671e8e80c3457f"
   },
   {
     "path": "courses/high-bandwidth-memory/lessons/003.md",
-    "bytes": 7076,
-    "sha256": "98548b0a5ad197e71ee0272b9e268ed83ce55d8e921c3423fea53cc6807edf57"
+    "bytes": 7093,
+    "sha256": "257573ca979c8fc02d7082bc0e5f534b44d40979cfa4c05dfcca0eb6b420d748"
   },
   {
     "path": "courses/high-bandwidth-memory/lessons/004.md",
-    "bytes": 7702,
-    "sha256": "f88820d7c3d3cb8ad835a9d13b55fee12798ee4a8dbd82e3fcd5b4443bc1b35e"
+    "bytes": 6783,
+    "sha256": "4142a3c455940e33ac1dd18a0ba3b139ea666d38c524e426c3a4ca79acf5c394"
   },
   {
     "path": "courses/high-bandwidth-memory/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/high-bandwidth-memory/sources.json",
-    "bytes": 2479,
-    "sha256": "c8015bfd856d1c538bd722b4cb4d942963dbe8360eed62c3adf3dac7ac158116"
+    "bytes": 3640,
+    "sha256": "2e0424f1e179d1a81081ccc50c4fdb9004c279cefc54e67928647b495a0a26a7"
+  },
+  {
+    "path": "shared-assets/p2-chip-hbm-stack.png",
+    "bytes": 98020,
+    "sha256": "609ffb9ecc794d92cf2da9cc9db638ced04bac15e5633f6d74b326c4599ccfc2"
+  },
+  {
+    "path": "shared-assets/p2-chip-hbm-yield.png",
+    "bytes": 120296,
+    "sha256": "9c33c0aaf6ffba4ddbdd470f7b8cbc43559e87c618dc018e39e7a57281050f8a"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-architecture-1.png",
+    "bytes": 106437,
+    "sha256": "dab321d949e533b9817e8995c97293f52be779d4cda3451953b1406c660f361b"
+  },
+  {
+    "path": "shared-assets/p2-infra-gpu-architecture-2.png",
+    "bytes": 80748,
+    "sha256": "9ad875872bb92aea52e8edc678d90c39567c45b2bdd182c82fea755c6b9c017c"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-1.png",
+    "bytes": 70936,
+    "sha256": "b8b8e9ba93b3c1613949f2278988de06bdc2b75057e89f929cc6f6569a0173ce"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-2.png",
+    "bytes": 70692,
+    "sha256": "b531bc3f244beaf9a9fe868e059f7a6452a5c1886a67f549116b0435b686684b"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-1.png",
+    "bytes": 65758,
+    "sha256": "e01c9aac74d5c2f2d5d549a68294b9b3042481ead7d2cbe781df577291558100"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-2.png",
+    "bytes": 74098,
+    "sha256": "c61b7fbeffd5c876c449454fb5aae59c34fb43f5a11256022b5c0cee1fa32676"
   }
 ]

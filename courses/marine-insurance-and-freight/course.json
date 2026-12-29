@@ -3,7 +3,7 @@
   "title": "Marine insurance and freight",
   "description": "Freight pays for movement. Insurance transfers defined losses, sometimes with separate war coverage.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4358,
+  "wordCount": 4246,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -80,8 +80,8 @@
       "title": "Economic sanctions",
       "markdown": "courses/marine-insurance-and-freight/lessons/004.md",
       "sourceIds": [
-        "source-marine-insurance-and-freight-004",
-        "source-marine-insurance-and-freight-004-reading-1"
+        "source-marine-insurance-and-freight-004-p2-1",
+        "source-marine-insurance-and-freight-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-sanctions",
@@ -99,7 +99,9 @@
   "assets": [
     "shared-assets/pdv-25.png",
     "shared-assets/p1final-eng-marine-incoterms.png",
-    "shared-assets/p1final-eng-marine-premium.png"
+    "shared-assets/p1final-eng-marine-premium.png",
+    "shared-assets/p2-ext-sanctions-channels.png",
+    "shared-assets/p2-ext-sanctions-revenue.png"
   ],
   "sources": "courses/marine-insurance-and-freight/sources.json",
   "quizzes": "courses/marine-insurance-and-freight/quizzes.json",

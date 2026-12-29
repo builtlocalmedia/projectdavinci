@@ -3,7 +3,7 @@
   "title": "Probability and prediction",
   "description": "A predictive distribution assigns probabilities across possible outcomes.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3922,
+  "wordCount": 3901,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Probability and prediction",
       "markdown": "courses/probability-and-prediction/lessons/001.md",
       "sourceIds": [
-        "source-probability-and-prediction-001",
-        "source-probability-and-prediction-001-reading-1"
+        "source-probability-and-prediction-001-p2-1",
+        "source-probability-and-prediction-001-p2-2",
+        "source-probability-and-prediction-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-probability-and-prediction",
@@ -46,8 +47,9 @@
       "title": "Large language models",
       "markdown": "courses/probability-and-prediction/lessons/002.md",
       "sourceIds": [
-        "source-probability-and-prediction-002",
-        "source-probability-and-prediction-002-reading-1"
+        "source-probability-and-prediction-002-p2-1",
+        "source-probability-and-prediction-002-p2-2",
+        "source-probability-and-prediction-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-large-language-models",
@@ -61,8 +63,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/probability-and-prediction/lessons/003.md",
       "sourceIds": [
-        "source-probability-and-prediction-003",
-        "source-probability-and-prediction-003-reading-1"
+        "source-probability-and-prediction-003-p2-1",
+        "source-probability-and-prediction-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -76,8 +78,8 @@
       "title": "Reasoning models",
       "markdown": "courses/probability-and-prediction/lessons/004.md",
       "sourceIds": [
-        "source-probability-and-prediction-004",
-        "source-probability-and-prediction-004-reading-1"
+        "source-probability-and-prediction-004-p2-1",
+        "source-probability-and-prediction-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reasoning-models",
@@ -92,7 +94,16 @@
     "course-attention-mechanisms",
     "course-tokenization"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-found-probability-and-prediction-a.png",
+    "shared-assets/p2-found-probability-and-prediction-b.png",
+    "shared-assets/p2-found-large-language-models-a.png",
+    "shared-assets/p2-found-large-language-models-b.png",
+    "shared-assets/p2-ext-bayes-tree.png",
+    "shared-assets/p2-ext-bayes-curve.png",
+    "shared-assets/p2-found-reasoning-models-a.png",
+    "shared-assets/p2-found-reasoning-models-b.png"
+  ],
   "sources": "courses/probability-and-prediction/sources.json",
   "quizzes": "courses/probability-and-prediction/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

@@ -1,26 +1,32 @@
 [
   {
-    "id": "source-lasers-001",
-    "label": "physicsbook.gatech.edu",
-    "url": "https://physicsbook.gatech.edu/Lasers",
+    "id": "source-lasers-001-p2-1",
+    "label": "NIST — Context of discovery: Jan Hall, laser and maser history",
+    "url": "https://www.nist.gov/nist-and-nobel/jan-hall/context-discovery-jan-hall",
     "lessonId": "lesson-lasers-001"
   },
   {
-    "id": "source-lasers-001-reading-1",
-    "label": "Wikipedia contributors · Laser (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392939558",
+    "id": "source-lasers-001-p2-2",
+    "label": "Nobel Prize — Roy Glauber, 100 years of light quanta",
+    "url": "https://www.nobelprize.org/uploads/2018/06/glauber-slides.pdf",
     "lessonId": "lesson-lasers-001"
   },
   {
-    "id": "source-lasers-002",
-    "label": "www.energy.gov",
-    "url": "https://www.energy.gov/science/doe-explainsquantum-mechanics",
+    "id": "source-lasers-002-p2-1",
+    "label": "OpenStax University Physics Volume 3 — Photoelectric effect",
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
     "lessonId": "lesson-lasers-002"
   },
   {
-    "id": "source-lasers-002-reading-1",
-    "label": "Wikipedia contributors · Quantum mechanics (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393580289",
+    "id": "source-lasers-002-p2-2",
+    "label": "OpenStax University Physics Volume 3 — Heisenberg uncertainty principle",
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle",
+    "lessonId": "lesson-lasers-002"
+  },
+  {
+    "id": "source-lasers-002-p2-3",
+    "label": "Nobel Prize — Roy Glauber's 2005 lecture on light quanta",
+    "url": "https://www.nobelprize.org/uploads/2018/06/glauber-slides.pdf",
     "lessonId": "lesson-lasers-002"
   },
   {
@@ -36,15 +42,33 @@
     "lessonId": "lesson-lasers-003"
   },
   {
-    "id": "source-lasers-004",
-    "label": "www.asml.com",
-    "url": "https://www.asml.com/en/en/products/euv-lithography-systems",
+    "id": "source-lasers-004-p2-1",
+    "label": "ASML: optical systems, Rayleigh criterion and numerical aperture",
+    "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
     "lessonId": "lesson-lasers-004"
   },
   {
-    "id": "source-lasers-004-reading-1",
-    "label": "Wikipedia contributors · EUV lithography (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391941392",
+    "id": "source-lasers-004-p2-2",
+    "label": "ASML: EUV source, reflective masks and vacuum environment",
+    "url": "https://www.asml.com/en/careers/technical-fields/mechatronics-jobs",
+    "lessonId": "lesson-lasers-004"
+  },
+  {
+    "id": "source-lasers-004-p2-3",
+    "label": "ASML: NXE:3600D conventional EUV scanner",
+    "url": "https://www.asml.com/en/products/euv-lithography-systems/twinscan-nxe-3600d",
+    "lessonId": "lesson-lasers-004"
+  },
+  {
+    "id": "source-lasers-004-p2-4",
+    "label": "ASML: EXE:5000 high-NA system and exposure-field trade-off",
+    "url": "https://www.asml.com/en/en/products/euv-lithography-systems/twinscan-exe-5000",
+    "lessonId": "lesson-lasers-004"
+  },
+  {
+    "id": "source-lasers-004-p2-5",
+    "label": "ASML: company history and development milestones",
+    "url": "https://www.asml.com/en/company/about-asml/history",
     "lessonId": "lesson-lasers-004"
   }
 ]

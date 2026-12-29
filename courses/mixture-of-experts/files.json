@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/mixture-of-experts/course.json",
-    "bytes": 3340,
-    "sha256": "0824ed2d022015659d4e61feb1919580689a1e458ec61958f87d0b5de90d8d98"
+    "bytes": 3818,
+    "sha256": "b9452b1357abb64153de6df4489bba4331754b5b1ce29161156f45a45b29b962"
   },
   {
     "path": "courses/mixture-of-experts/lessons/001.md",
-    "bytes": 6053,
-    "sha256": "97c9f0a843380fb1e8558fbeb963c244a64edd60f2427b541be992c936a9f847"
+    "bytes": 6731,
+    "sha256": "06f3df436125feec1465df5f902aed8b0801fe183bdcb3acdf8646683a58eed6"
   },
   {
     "path": "courses/mixture-of-experts/lessons/002.md",
-    "bytes": 6418,
-    "sha256": "406025b64bda1a162b8041dd9a84d923f942ea46a72de5801543eac0a915f370"
+    "bytes": 7415,
+    "sha256": "b24c6f0bb3110498f303803774f7fa88587f83c46d0f41139b77988d01e052cc"
   },
   {
     "path": "courses/mixture-of-experts/lessons/003.md",
-    "bytes": 8016,
-    "sha256": "9b0f6548b4394828594b3c626c9bfdf00a3b02cede07e9e3105f39bedf26cdb8"
+    "bytes": 6488,
+    "sha256": "a97ca7a60602b6930e1f5452d91d85b535efd36f5d67e405084d1bfade064d4a"
   },
   {
     "path": "courses/mixture-of-experts/lessons/004.md",
-    "bytes": 6349,
-    "sha256": "d41ea0945fd3dfb7fb1f05b1fb4ff1c637ab49fc8d75ff3a506a2c6107da1b84"
+    "bytes": 6848,
+    "sha256": "0625b1cd0c95b5b7976737e90ab31f9c6e17494778d6ecbc2ba05bb6fce3fab5"
   },
   {
     "path": "courses/mixture-of-experts/quizzes.json",
@@ -31,12 +31,47 @@
   },
   {
     "path": "courses/mixture-of-experts/sources.json",
-    "bytes": 2058,
-    "sha256": "dcebf407af97335597c603fae6c60f0a3fdb4b7d501fb2144837fbc6c234148b"
+    "bytes": 2814,
+    "sha256": "c43086b563ca559e834d5d10935592aa8160abaf2bf252b609ccd2a37c5a41e6"
   },
   {
-    "path": "shared-assets/pdv-114.png",
-    "bytes": 42460,
-    "sha256": "cf234a362843f538e3ee1dbda592f1a72d78b32d54f8570b34c2894392fd628d"
+    "path": "shared-assets/p2-found-mixture-of-experts-a.png",
+    "bytes": 86873,
+    "sha256": "b1f2b0bef527180566ed762eb2603dede80945e49d4594c2e63fb4939b247fac"
+  },
+  {
+    "path": "shared-assets/p2-found-mixture-of-experts-b.png",
+    "bytes": 76380,
+    "sha256": "39b470681bfb513039dbbef147e6da080eab93398ac0878d5476b57a6838bfaf"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-a.png",
+    "bytes": 92110,
+    "sha256": "7bbd6ee1944b091382c1ddf56d6d566294ed6ce718c37668aaf11999a1971ac7"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-b.png",
+    "bytes": 85315,
+    "sha256": "4e04fed9848f69c3f55884628dea3815246441cea687466ddf6dcba2a953fa06"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-networking-1.png",
+    "bytes": 66782,
+    "sha256": "0639f5726f94112fc4040d9cfb1c5e12d012c56f9a5aab9a5d11edd3d1f16ac0"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-networking-2.png",
+    "bytes": 71068,
+    "sha256": "4084d2ad222562064ff64df9a1c037b044b888525c79dc02fb4b1c97b7ba2305"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-1.png",
+    "bytes": 70936,
+    "sha256": "b8b8e9ba93b3c1613949f2278988de06bdc2b75057e89f929cc6f6569a0173ce"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-2.png",
+    "bytes": 70692,
+    "sha256": "b531bc3f244beaf9a9fe868e059f7a6452a5c1886a67f549116b0435b686684b"
   }
 ]

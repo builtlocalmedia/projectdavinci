@@ -3,7 +3,7 @@
   "title": "Lasers",
   "description": "Stimulated emission amplifies matched light in a gain medium.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3992,
+  "estimatedMinutes": 21,
+  "wordCount": 4140,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Lasers",
       "markdown": "courses/lasers/lessons/001.md",
       "sourceIds": [
-        "source-lasers-001",
-        "source-lasers-001-reading-1"
+        "source-lasers-001-p2-1",
+        "source-lasers-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lasers",
@@ -46,8 +46,9 @@
       "title": "Quantum mechanics",
       "markdown": "courses/lasers/lessons/002.md",
       "sourceIds": [
-        "source-lasers-002",
-        "source-lasers-002-reading-1"
+        "source-lasers-002-p2-1",
+        "source-lasers-002-p2-2",
+        "source-lasers-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantum-mechanics",
@@ -76,8 +77,11 @@
       "title": "ASML EUV",
       "markdown": "courses/lasers/lessons/004.md",
       "sourceIds": [
-        "source-lasers-004",
-        "source-lasers-004-reading-1"
+        "source-lasers-004-p2-1",
+        "source-lasers-004-p2-2",
+        "source-lasers-004-p2-3",
+        "source-lasers-004-p2-4",
+        "source-lasers-004-p2-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-asml-euv",
@@ -94,7 +98,13 @@
   ],
   "assets": [
     "shared-assets/p1final-semi-fiber-guide.png",
-    "shared-assets/p1final-semi-fiber-pulses.png"
+    "shared-assets/p1final-semi-fiber-pulses.png",
+    "shared-assets/p2-ext-laser-transitions.png",
+    "shared-assets/p2-ext-laser-resonator.png",
+    "shared-assets/p2-ext-quantum-photons.png",
+    "shared-assets/p2-ext-quantum-interference.png",
+    "shared-assets/p2-chip-euv-resolution.png",
+    "shared-assets/p2-chip-euv-path.png"
   ],
   "sources": "courses/lasers/sources.json",
   "quizzes": "courses/lasers/quizzes.json",

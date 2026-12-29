@@ -3,7 +3,7 @@
   "title": "Post training and alignment",
   "description": "Demonstrations and preference feedback steer an already trained model toward desired behavior.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3966,
+  "wordCount": 3898,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Post training and alignment",
       "markdown": "courses/post-training-and-alignment/lessons/001.md",
       "sourceIds": [
-        "source-post-training-and-alignment-001",
-        "source-post-training-and-alignment-001-reading-1"
+        "source-post-training-and-alignment-001-p2-1",
+        "source-post-training-and-alignment-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-post-training-and-alignment",
@@ -46,8 +46,9 @@
       "title": "Reinforcement learning",
       "markdown": "courses/post-training-and-alignment/lessons/002.md",
       "sourceIds": [
-        "source-post-training-and-alignment-002",
-        "source-post-training-and-alignment-002-reading-1"
+        "source-post-training-and-alignment-002-p2-1",
+        "source-post-training-and-alignment-002-p2-2",
+        "source-post-training-and-alignment-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reinforcement-learning",
@@ -61,8 +62,8 @@
       "title": "Reasoning models",
       "markdown": "courses/post-training-and-alignment/lessons/003.md",
       "sourceIds": [
-        "source-post-training-and-alignment-003",
-        "source-post-training-and-alignment-003-reading-1"
+        "source-post-training-and-alignment-003-p2-1",
+        "source-post-training-and-alignment-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reasoning-models",
@@ -76,8 +77,8 @@
       "title": "AI ethics",
       "markdown": "courses/post-training-and-alignment/lessons/004.md",
       "sourceIds": [
-        "source-post-training-and-alignment-004",
-        "source-post-training-and-alignment-004-reading-1"
+        "source-post-training-and-alignment-004-p2-1",
+        "source-post-training-and-alignment-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-ethics",
@@ -92,7 +93,16 @@
     "course-mixture-of-experts",
     "course-multimodal-models"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-found-post-training-and-alignment-a.png",
+    "shared-assets/p2-found-post-training-and-alignment-b.png",
+    "shared-assets/p2-found-reinforcement-learning-a.png",
+    "shared-assets/p2-found-reinforcement-learning-b.png",
+    "shared-assets/p2-found-reasoning-models-a.png",
+    "shared-assets/p2-found-reasoning-models-b.png",
+    "shared-assets/p2-ext-ethics-flags.png",
+    "shared-assets/p2-ext-ethics-lifecycle.png"
+  ],
   "sources": "courses/post-training-and-alignment/sources.json",
   "quizzes": "courses/post-training-and-alignment/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

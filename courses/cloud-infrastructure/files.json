@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/cloud-infrastructure/course.json",
-    "bytes": 3490,
-    "sha256": "c33532eff595c78fa480031cb21e4c42e2dc0e8c9cbdb6ac52f689df15d130c4"
+    "bytes": 3706,
+    "sha256": "1112cdb66701a897d3b217980c58120a1640230af9ed4cd6cc6d313295fd739d"
   },
   {
     "path": "courses/cloud-infrastructure/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/cloud-infrastructure/lessons/002.md",
-    "bytes": 7402,
-    "sha256": "81a6f2f6a763db64b3851a2d0cb91c534add7204d72424f6e90ee9112f1a056a"
+    "bytes": 6557,
+    "sha256": "3780b2fa9b4885795eefe580fb781be3d1a641374b6ea90aed4ed4bfa52a6514"
   },
   {
     "path": "courses/cloud-infrastructure/lessons/003.md",
-    "bytes": 6777,
-    "sha256": "1aac60e6eb4ec999f8afe305c8cb8ba6294a20bc51064c99560bf3899f22facd"
+    "bytes": 6896,
+    "sha256": "6a5786d5eb1ddbba0bc3f784a3fd66839b62a103de1fdcfd55a168747cd4970d"
   },
   {
     "path": "courses/cloud-infrastructure/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/cloud-infrastructure/sources.json",
-    "bytes": 2524,
-    "sha256": "515af41d2318290b4ce7bb53b424b6d3c0a2e9a73f8dbc7d6e5b88c730090b2d"
+    "bytes": 2740,
+    "sha256": "6dee7b99f0fa0f964ce2f06cdd15c5020ccaa5a2de8f4d6d486ac4f45506ff2e"
   },
   {
     "path": "shared-assets/audit-ai-bottleneck.png",
@@ -43,5 +43,25 @@
     "path": "shared-assets/audit-ai-system.png",
     "bytes": 79533,
     "sha256": "de1161cbd1d13f31a284c0eb4c139a943cad2cce129e76c6fc9e957b4f7f9dab"
+  },
+  {
+    "path": "shared-assets/p2-ext-sovereignty-lifecycle.png",
+    "bytes": 104368,
+    "sha256": "c9a724822383a6be94a4507d13768c6a5ce13265167507d3e57ec17b5b1934d5"
+  },
+  {
+    "path": "shared-assets/p2-ext-sovereignty-volume.png",
+    "bytes": 85760,
+    "sha256": "51981a7262449bbf9971ae4db36459f56887d1717d4e9bb65778915d4f419e7f"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-computing-1.png",
+    "bytes": 73657,
+    "sha256": "79ae10a5b18f38671d94ab698433ad9967ca52a99c703004a21761f862cc2a6a"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-computing-2.png",
+    "bytes": 77016,
+    "sha256": "2ceb3793c56fd32e43a80ac9eeb227d1adc527b58d0ec3108030cfb051fd0b5d"
   }
 ]

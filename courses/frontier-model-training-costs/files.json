@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/frontier-model-training-costs/course.json",
-    "bytes": 3755,
-    "sha256": "de2b9bbdefd963e55c91983a3ef64e3028d7a37f34de3a6190280bc5797b93ee"
+    "bytes": 4230,
+    "sha256": "a2bf3b4c30489ad8a962a9454b01bad2f1ae60e0c6640c9d46b68fabb9834724"
   },
   {
     "path": "courses/frontier-model-training-costs/lessons/001.md",
-    "bytes": 7169,
-    "sha256": "09c0bc68818b916ad1df0d14d92cd66e14e58552f4e50c3e3f3576bd3a0eeb97"
+    "bytes": 7001,
+    "sha256": "6b97192c8a58e81388164b5a92bce118bd63709188688b4d63d0a8c524a0eb8f"
   },
   {
     "path": "courses/frontier-model-training-costs/lessons/002.md",
-    "bytes": 6666,
-    "sha256": "2085d9fb8cf67205851b52d5cbdf4db11616e01883227a576d730a635c024864"
+    "bytes": 7071,
+    "sha256": "d56f0a032e2463651529373e9f542be3567d7960d62cb9aa32a21c409c668e47"
   },
   {
     "path": "courses/frontier-model-training-costs/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/frontier-model-training-costs/lessons/004.md",
-    "bytes": 7540,
-    "sha256": "ba821a3d31421c311a48b0ac7b897ff8c91989ff42abb63edb507e98ceb2c0c2"
+    "bytes": 7002,
+    "sha256": "09c1caf31788b458687a5459b06c5b9ccaa349de29e66f4ba8bfa4a133d2aa3a"
   },
   {
     "path": "courses/frontier-model-training-costs/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/frontier-model-training-costs/sources.json",
-    "bytes": 2714,
-    "sha256": "ffa9e02de3c26e6a53458e905ab85209463cc8564986ce133ebdda5a2abfd957"
+    "bytes": 3546,
+    "sha256": "7e02b0af2cfc41552ff8ae79fa2162983ca9420e543990d53cbfd54103d5eddf"
   },
   {
     "path": "shared-assets/audit-ai-bottleneck.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/audit-ai-system.png",
     "bytes": 79533,
     "sha256": "de1161cbd1d13f31a284c0eb4c139a943cad2cce129e76c6fc9e957b4f7f9dab"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-scaling-limits-1.png",
+    "bytes": 89252,
+    "sha256": "8641a26f36807b52e319783a5e4d0f5e6cf49ff9807ac9a9a8dd5df5b3a3db22"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-scaling-limits-2.png",
+    "bytes": 72690,
+    "sha256": "aea793d7f7458ace721b97cbc51bb97aaa3a21527620749acf5db6991e8dd2ef"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-1.png",
+    "bytes": 92806,
+    "sha256": "86e52453c5a873d5c64d577f6ae990341160b8bc9975e28994e13d9238a4590e"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-2.png",
+    "bytes": 75311,
+    "sha256": "92b41c57f68a39d135810c5ef486ded35ec43476d505aca28361abba80eb6a30"
+  },
+  {
+    "path": "shared-assets/p2-infra-frontier-model-training-costs-1.png",
+    "bytes": 62634,
+    "sha256": "63eecbb2edf803013d4730c96d1e3d54485d161eee82134bb1a15d0f187ee9f6"
+  },
+  {
+    "path": "shared-assets/p2-infra-frontier-model-training-costs-2.png",
+    "bytes": 88346,
+    "sha256": "22c934adb997c41847bc461d62e56ad1f0c57a49b771425663de73254f6cde13"
   }
 ]

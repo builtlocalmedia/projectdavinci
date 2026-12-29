@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/embeddings/course.json",
-    "bytes": 3222,
-    "sha256": "f4921e0a95db84cca578c86e156a5a403a846dfd87ca808b774d2dd60b5bcfa0"
+    "bytes": 3585,
+    "sha256": "df2c34e20176309296ab36cd2b28b23c785bc0180ce91057dd7d1e86a824d6e3"
   },
   {
     "path": "courses/embeddings/lessons/001.md",
-    "bytes": 6544,
-    "sha256": "8f6d118ac256f0b79cb0a47f6ed1703218281e974f1b0fdd9450a377248a4ad3"
+    "bytes": 6744,
+    "sha256": "bc9e9f0f0f8a519b34d7b725c1e47a0d0c774b11171b46cec9b5e74e9eec1ce1"
   },
   {
     "path": "courses/embeddings/lessons/002.md",
-    "bytes": 7096,
-    "sha256": "bee37b724c816a26bfdab78c9f6cca212ebd9a668b632a707370da8fbc183f12"
+    "bytes": 6798,
+    "sha256": "03db7c36c6aece4209cd1952fb04bff1d873ca979bca4ad73d7e43f48331e483"
   },
   {
     "path": "courses/embeddings/lessons/003.md",
-    "bytes": 7717,
-    "sha256": "38ce61efdcf4f29067c837437bb8c7a974bd18550ad38e899169884215e5ea7d"
+    "bytes": 6454,
+    "sha256": "e4c895775419497fbeac483d62b2b976dd755bdbe589a3782b9fcffdeef84ce7"
   },
   {
     "path": "courses/embeddings/lessons/004.md",
-    "bytes": 6838,
-    "sha256": "6bcb41b1da983eb02c23b759263c7a4b5156c24a77acdbdeac578a0d19ae3330"
+    "bytes": 7134,
+    "sha256": "61a00541dca0be172e09530b6c47b0a677562a3453477525c68820285cbaa141"
   },
   {
     "path": "courses/embeddings/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/embeddings/sources.json",
-    "bytes": 2397,
-    "sha256": "3c8fa18665a75dd73032e9ac996bc1d97cb29c147a4f40f377572319b59eff34"
+    "bytes": 2226,
+    "sha256": "af7261d1bda1419bed745fa482e44e74d6946c2d0967eca8cedc4f3f87940a2f"
+  },
+  {
+    "path": "shared-assets/p2-found-attention-mechanisms-a.png",
+    "bytes": 76982,
+    "sha256": "246e9a8b18591ab32c1d8e31f8524811dcffdcedff337a421368d1ffb1bdeb27"
+  },
+  {
+    "path": "shared-assets/p2-found-attention-mechanisms-b.png",
+    "bytes": 54395,
+    "sha256": "3d56af52fecba91c97c5fa40456d929c3ff71d0b71310ffcf704e46e09a648da"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-a.png",
+    "bytes": 72553,
+    "sha256": "7c9577af14ad1e6ffb5f1e13f2c5892e9f9329a47306ae79a7ed501389e47047"
+  },
+  {
+    "path": "shared-assets/p2-found-embeddings-b.png",
+    "bytes": 81168,
+    "sha256": "e65d6eb2bf83d81207394e70c527083ba44de1f97501b5f959bb387c303c6847"
+  },
+  {
+    "path": "shared-assets/p2-found-multimodal-models-a.png",
+    "bytes": 67201,
+    "sha256": "33a1137c3ed72bb7f5d9a001681b456983714002aec99ea05aeaab178100a125"
+  },
+  {
+    "path": "shared-assets/p2-found-multimodal-models-b.png",
+    "bytes": 81896,
+    "sha256": "51908121e5ac68f85c352043448b2c7b3d6dc5836b4aecd29687f6bb064ca006"
+  },
+  {
+    "path": "shared-assets/p2-found-tokenization-a.png",
+    "bytes": 67290,
+    "sha256": "b7061efaabb4e60d0e09ab01b774d9eed08ac404f0d2cdea0fc742ad79b347f0"
+  },
+  {
+    "path": "shared-assets/p2-found-tokenization-b.png",
+    "bytes": 83359,
+    "sha256": "e13bd9999b6facbfeb38fb2504fe34766e163bf8fcfc44a8129d3ce27f2152ce"
   }
 ]

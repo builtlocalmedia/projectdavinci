@@ -1,56 +1,62 @@
 [
   {
-    "id": "source-backpropagation-001",
-    "label": "www.niser.ac.in",
-    "url": "https://www.niser.ac.in/~smishra/teach/cs460/2020/lectures/lec19_1/",
+    "id": "source-backpropagation-001-p2-1",
+    "label": "Rumelhart, Hinton and Williams — Learning representations by back-propagating errors (1986)",
+    "url": "https://www.nature.com/articles/323533a0",
     "lessonId": "lesson-backpropagation-001"
   },
   {
-    "id": "source-backpropagation-002",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/gradient-descent",
+    "id": "source-backpropagation-001-p2-2",
+    "label": "PyTorch — Automatic differentiation with torch.autograd",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+    "lessonId": "lesson-backpropagation-001"
+  },
+  {
+    "id": "source-backpropagation-002-p2-1",
+    "label": "Google — Linear regression, loss and gradient descent",
+    "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
     "lessonId": "lesson-backpropagation-002"
   },
   {
-    "id": "source-backpropagation-003",
-    "label": "uomustansiriyah.edu.iq",
-    "url": "https://uomustansiriyah.edu.iq/media/lectures/5/5_2026_10_15%2111_00_33_PM.pdf#page=1",
+    "id": "source-backpropagation-002-p2-2",
+    "label": "PyTorch — Automatic differentiation with torch.autograd",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+    "lessonId": "lesson-backpropagation-002"
+  },
+  {
+    "id": "source-backpropagation-003-p2-1",
+    "label": "Google — Neural networks",
+    "url": "https://developers.google.com/machine-learning/crash-course/neural-networks",
     "lessonId": "lesson-backpropagation-003"
   },
   {
-    "id": "source-backpropagation-004",
-    "label": "lightning.ai",
-    "url": "https://lightning.ai/pages/community/tutorial/distributed-training-guide/",
+    "id": "source-backpropagation-003-p2-2",
+    "label": "Rumelhart, Hinton and Williams — Learning representations by back-propagating errors (1986)",
+    "url": "https://www.nature.com/articles/323533a0",
+    "lessonId": "lesson-backpropagation-003"
+  },
+  {
+    "id": "source-backpropagation-003-p2-3",
+    "label": "Krizhevsky, Sutskever and Hinton — ImageNet classification with deep convolutional neural networks (2012)",
+    "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+    "lessonId": "lesson-backpropagation-003"
+  },
+  {
+    "id": "source-backpropagation-004-p2-1",
+    "label": "Narayanan and colleagues — Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
     "lessonId": "lesson-backpropagation-004"
   },
   {
-    "id": "source-backpropagation-001-reading-1",
-    "label": "Wikipedia contributors · Backpropagation (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386722640",
-    "lessonId": "lesson-backpropagation-001"
+    "id": "source-backpropagation-004-p2-2",
+    "label": "Shoeybi and colleagues — Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism, 2019",
+    "url": "https://arxiv.org/abs/1909.08053",
+    "lessonId": "lesson-backpropagation-004"
   },
   {
-    "id": "source-backpropagation-002-reading-1",
-    "label": "Wikipedia contributors · Gradient descent (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390170783",
-    "lessonId": "lesson-backpropagation-002"
-  },
-  {
-    "id": "source-backpropagation-002-reading-2",
-    "label": "Wikipedia contributors · Machine learning (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392544201",
-    "lessonId": "lesson-backpropagation-002"
-  },
-  {
-    "id": "source-backpropagation-003-reading-1",
-    "label": "Wikipedia contributors · Neural network (machine learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392998271",
-    "lessonId": "lesson-backpropagation-003"
-  },
-  {
-    "id": "source-backpropagation-004-reading-1",
-    "label": "Wikipedia contributors · Data parallelism (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392196844",
+    "id": "source-backpropagation-004-p2-3",
+    "label": "NVIDIA NCCL — collective operations in distributed communication",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
     "lessonId": "lesson-backpropagation-004"
   }
 ]

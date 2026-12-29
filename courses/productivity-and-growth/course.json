@@ -3,7 +3,7 @@
   "title": "Productivity and growth",
   "description": "Output per hour can rise through capital investment, skills or better organization.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3909,
+  "wordCount": 3883,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/productivity-and-growth/lessons/001.md",
       "sourceIds": [
-        "source-productivity-and-growth-001",
-        "source-productivity-and-growth-001-reading-1"
+        "source-productivity-and-growth-001-p2-1",
+        "source-productivity-and-growth-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -46,8 +46,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/productivity-and-growth/lessons/002.md",
       "sourceIds": [
-        "source-productivity-and-growth-002",
-        "source-productivity-and-growth-002-reading-1"
+        "source-productivity-and-growth-002-p2-1",
+        "source-productivity-and-growth-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -61,8 +61,8 @@
       "title": "Creative destruction",
       "markdown": "courses/productivity-and-growth/lessons/003.md",
       "sourceIds": [
-        "source-productivity-and-growth-003",
-        "source-productivity-and-growth-003-reading-1"
+        "source-productivity-and-growth-003-p2-1",
+        "source-productivity-and-growth-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",
@@ -92,7 +92,14 @@
     "course-robotics-and-automation",
     "course-automation-and-labor-shortages"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png",
+    "shared-assets/p2-ext-labor-productivity.png",
+    "shared-assets/p2-ext-labor-effects.png",
+    "shared-assets/p2-ext-destruction-margin.png",
+    "shared-assets/p2-ext-destruction-cycle.png"
+  ],
   "sources": "courses/productivity-and-growth/sources.json",
   "quizzes": "courses/productivity-and-growth/quizzes.json",
   "guideId": "discipline-global-finance"

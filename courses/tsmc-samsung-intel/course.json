@@ -3,7 +3,7 @@
   "title": "TSMC Samsung Intel",
   "description": "TSMC focuses on foundry services. Samsung and Intel also design products.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4313,
+  "wordCount": 4256,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "TSMC Samsung Intel",
       "markdown": "courses/tsmc-samsung-intel/lessons/001.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-001",
-        "source-tsmc-samsung-intel-001-reading-1"
+        "source-tsmc-samsung-intel-001-p2-1",
+        "source-tsmc-samsung-intel-001-p2-2",
+        "source-tsmc-samsung-intel-001-p2-3",
+        "source-tsmc-samsung-intel-001-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tsmc-samsung-intel",
@@ -46,9 +48,9 @@
       "title": "Fabless business model",
       "markdown": "courses/tsmc-samsung-intel/lessons/002.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-002",
-        "source-tsmc-samsung-intel-002-reading-1",
-        "source-tsmc-samsung-intel-002-reading-2"
+        "source-tsmc-samsung-intel-002-p2-1",
+        "source-tsmc-samsung-intel-002-p2-2",
+        "source-tsmc-samsung-intel-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-fabless-business-model",
@@ -79,8 +81,10 @@
       "title": "Taiwan",
       "markdown": "courses/tsmc-samsung-intel/lessons/004.md",
       "sourceIds": [
-        "source-tsmc-samsung-intel-004",
-        "source-tsmc-samsung-intel-004-reading-1"
+        "source-tsmc-samsung-intel-004-p2-1",
+        "source-tsmc-samsung-intel-004-p2-2",
+        "source-tsmc-samsung-intel-004-p2-3",
+        "source-tsmc-samsung-intel-004-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-taiwan",
@@ -96,9 +100,14 @@
     "course-chipmaking-equipment"
   ],
   "assets": [
-    "shared-assets/pdv-13.png",
     "shared-assets/p1final-semi-fab-flow.png",
-    "shared-assets/p1final-semi-fab-stack.png"
+    "shared-assets/p1final-semi-fab-stack.png",
+    "shared-assets/p2-chip-foundries-models.png",
+    "shared-assets/p2-chip-foundries-intel-revenue.png",
+    "shared-assets/p2-chip-fabless-chain.png",
+    "shared-assets/p2-chip-fabless-utilization.png",
+    "shared-assets/p2-ext-taiwan-timeline.png",
+    "shared-assets/p2-ext-taiwan-wafer.png"
   ],
   "sources": "courses/tsmc-samsung-intel/sources.json",
   "quizzes": "courses/tsmc-samsung-intel/quizzes.json",

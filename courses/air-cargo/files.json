@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/air-cargo/course.json",
-    "bytes": 3209,
-    "sha256": "d688d1b2494058f670e1848dc15aded59f4bbe5f07bffd3dee6acfc2e7e01030"
+    "bytes": 3327,
+    "sha256": "7477a9069c9312705dac6addeebbfabfc70754043df4abf2ca4f8454c55bf04a"
   },
   {
     "path": "courses/air-cargo/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/air-cargo/lessons/004.md",
-    "bytes": 6687,
-    "sha256": "47b34a09713ab5d2c7b49e30ebe62b51778f9403718a7d46142624874c6c40d8"
+    "bytes": 7635,
+    "sha256": "cacba8191c00de9a2bb666510197b39287163b1ee00cff30bd671e8e80c3457f"
   },
   {
     "path": "courses/air-cargo/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/air-cargo/sources.json",
-    "bytes": 2643,
-    "sha256": "ecd4863c74c06b952c388ca29d5a05b5c611a588962108795df81cb51f9119ac"
+    "bytes": 2955,
+    "sha256": "c93e37ee7167d4694dab452803c133e6154ae896c01672c680789d5290315e3c"
   },
   {
     "path": "shared-assets/p1final-eng-chain-buffer.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/p1final-eng-chain-network.png",
     "bytes": 84757,
     "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p2-chip-hbm-stack.png",
+    "bytes": 98020,
+    "sha256": "609ffb9ecc794d92cf2da9cc9db638ced04bac15e5633f6d74b326c4599ccfc2"
+  },
+  {
+    "path": "shared-assets/p2-chip-hbm-yield.png",
+    "bytes": 120296,
+    "sha256": "9c33c0aaf6ffba4ddbdd470f7b8cbc43559e87c618dc018e39e7a57281050f8a"
   }
 ]

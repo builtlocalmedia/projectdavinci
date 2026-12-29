@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/training-vs-inference/course.json",
-    "bytes": 3475,
-    "sha256": "0adbfdb7fef437447c4283c9b2713bf78c43576fb0e282f90a461730220e98aa"
+    "bytes": 4111,
+    "sha256": "b2ff211ae597b4087cf052f5e2c515ab107245f9d056c8256acb028d2549b44f"
   },
   {
     "path": "courses/training-vs-inference/lessons/001.md",
-    "bytes": 7583,
-    "sha256": "03c5ac8172d310fb7e7da81e7fe6c45ec0c278d4f2e4a09053355475a60e976e"
+    "bytes": 7054,
+    "sha256": "86e7a97d275281659e87c03326cf36899579d0108790790c9fd5c59194ec6bca"
   },
   {
     "path": "courses/training-vs-inference/lessons/002.md",
-    "bytes": 6666,
-    "sha256": "2085d9fb8cf67205851b52d5cbdf4db11616e01883227a576d730a635c024864"
+    "bytes": 7071,
+    "sha256": "d56f0a032e2463651529373e9f542be3567d7960d62cb9aa32a21c409c668e47"
   },
   {
     "path": "courses/training-vs-inference/lessons/003.md",
-    "bytes": 7702,
-    "sha256": "f88820d7c3d3cb8ad835a9d13b55fee12798ee4a8dbd82e3fcd5b4443bc1b35e"
+    "bytes": 6783,
+    "sha256": "4142a3c455940e33ac1dd18a0ba3b139ea666d38c524e426c3a4ca79acf5c394"
   },
   {
     "path": "courses/training-vs-inference/lessons/004.md",
-    "bytes": 7169,
-    "sha256": "09c0bc68818b916ad1df0d14d92cd66e14e58552f4e50c3e3f3576bd3a0eeb97"
+    "bytes": 7001,
+    "sha256": "6b97192c8a58e81388164b5a92bce118bd63709188688b4d63d0a8c524a0eb8f"
   },
   {
     "path": "courses/training-vs-inference/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/training-vs-inference/sources.json",
-    "bytes": 2261,
-    "sha256": "1d6807b6381400516de2e7203e2915f39e6460af9f030b326ca33d299d02744a"
+    "bytes": 3236,
+    "sha256": "c9e97768a89ce48c6a6e8b8752d0a0a88b7167d4c583bdeab7ee6006b2d9efdc"
+  },
+  {
+    "path": "shared-assets/p2-found-training-vs-inference-a.png",
+    "bytes": 87043,
+    "sha256": "68f6214b1ddaed7716af8f3d27778f927877a5d6c4ce96ff0f430d9bc738787d"
+  },
+  {
+    "path": "shared-assets/p2-found-training-vs-inference-b.png",
+    "bytes": 73035,
+    "sha256": "5a5a4ee64ae14a32aa9a5086fab61e5a2330b6f8d34f6e6497500a13489a529c"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-1.png",
+    "bytes": 92806,
+    "sha256": "86e52453c5a873d5c64d577f6ae990341160b8bc9975e28994e13d9238a4590e"
+  },
+  {
+    "path": "shared-assets/p2-infra-distributed-model-training-2.png",
+    "bytes": 75311,
+    "sha256": "92b41c57f68a39d135810c5ef486ded35ec43476d505aca28361abba80eb6a30"
+  },
+  {
+    "path": "shared-assets/p2-infra-frontier-model-training-costs-1.png",
+    "bytes": 62634,
+    "sha256": "63eecbb2edf803013d4730c96d1e3d54485d161eee82134bb1a15d0f187ee9f6"
+  },
+  {
+    "path": "shared-assets/p2-infra-frontier-model-training-costs-2.png",
+    "bytes": 88346,
+    "sha256": "22c934adb997c41847bc461d62e56ad1f0c57a49b771425663de73254f6cde13"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-1.png",
+    "bytes": 65758,
+    "sha256": "e01c9aac74d5c2f2d5d549a68294b9b3042481ead7d2cbe781df577291558100"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-2.png",
+    "bytes": 74098,
+    "sha256": "c61b7fbeffd5c876c449454fb5aae59c34fb43f5a11256022b5c0cee1fa32676"
   }
 ]

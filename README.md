@@ -19,6 +19,8 @@ The [PDV lesson standard](PDV_LESSON_STANDARD.md) defines the instructional, res
 
 The [Priority 1 modernization](PRIORITY1_MODERNIZATION.md) covers all 66 canonical readings in Energy, Critical Materials and Commodity Markets & Trading (60 newly rewritten and six preserved), including 120 new original explanatory graphics. The [final connection audit](PRIORITY1_FINAL_AUDIT.md) completes the 48 remaining external-origin readings, bringing all 162 Priority 1 entries onto modernized bodies, and records the 66 additional original graphics and source checks.
 
+The [Priority 2 modernization](PRIORITY2_MODERNIZATION.md) reconciles all 256 AI and Semiconductor readings, completing 70 outstanding canonical originals including 15 interdisciplinary connections, with 140 original teaching figures.
+
 ## Edition 1.4.0
 
 [Four reading paths and five new courses](EDITION_1_4.md) add 29 original readings, 24 teaching graphics and reproducible examples.

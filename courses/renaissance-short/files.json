@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/renaissance-short/course.json",
-    "bytes": 3235,
-    "sha256": "08dc7e8846c1d914d44c062e2d14ed23b19a6eec64a52ea8fc012e7c610fd6b7"
+    "bytes": 3338,
+    "sha256": "9f623b693d89802b8ac4ba7b011f41e60e0c9b1cf613965c13c86bce9014d53c"
   },
   {
     "path": "courses/renaissance-short/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/renaissance-short/lessons/004.md",
-    "bytes": 6463,
-    "sha256": "a8c7096d8b904f55df7d1a0261dc8666c852523377b82d7bc3b9a9b75b307e50"
+    "bytes": 7105,
+    "sha256": "43a81e0cb5cbd1abf9906b7fcafba0fa9f2a4af8c7998f09c83094e9ec84d3ef"
   },
   {
     "path": "courses/renaissance-short/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/renaissance-short/sources.json",
-    "bytes": 2007,
-    "sha256": "1629386e19c13222751ac779e2a0d3e98451ca3be9d550b096d530ced09776a8"
+    "bytes": 2094,
+    "sha256": "bbb2b50a01c9b2323a75ded647c6340b92e87ffac6e095c296840559ad277705"
+  },
+  {
+    "path": "shared-assets/p2-ext-destruction-cycle.png",
+    "bytes": 97056,
+    "sha256": "1867d77ab1dc16bff8a42b60767e5e6fa4d20a4f2c21c3eb529070bf12857fcd"
+  },
+  {
+    "path": "shared-assets/p2-ext-destruction-margin.png",
+    "bytes": 73059,
+    "sha256": "7fd5c99e19fc0ff4e95d865f9852065a94e9c511dc34f8400265599e15e44738"
   }
 ]

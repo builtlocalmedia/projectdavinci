@@ -3,7 +3,7 @@
   "title": "Epistemology",
   "description": "Epistemology studies knowledge and justification. A true belief may result from luck.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4110,
+  "wordCount": 4107,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Epistemology",
       "markdown": "courses/epistemology/lessons/001.md",
       "sourceIds": [
-        "source-epistemology-001",
-        "source-epistemology-001-reading-1"
+        "source-epistemology-001-p2-1",
+        "source-epistemology-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -61,8 +61,8 @@
       "title": "Bayesian reasoning",
       "markdown": "courses/epistemology/lessons/003.md",
       "sourceIds": [
-        "source-epistemology-003",
-        "source-epistemology-003-reading-1"
+        "source-epistemology-003-p2-1",
+        "source-epistemology-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bayesian-reasoning",
@@ -93,7 +93,12 @@
     "course-christianity-history",
     "course-biblical-archaeology"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-epistemology-clock.png",
+    "shared-assets/p2-ext-epistemology-evidence.png",
+    "shared-assets/p2-ext-bayes-tree.png",
+    "shared-assets/p2-ext-bayes-curve.png"
+  ],
   "sources": "courses/epistemology/sources.json",
   "quizzes": "courses/epistemology/quizzes.json",
   "guideId": "discipline-ideas-religion"

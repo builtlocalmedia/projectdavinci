@@ -3,7 +3,7 @@
   "title": "AI ethics",
   "description": "AI ethics examines competing values in design and deployment.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-ideas-religion"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4054,
+  "estimatedMinutes": 20,
+  "wordCount": 3987,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "AI ethics",
       "markdown": "courses/ai-ethics/lessons/001.md",
       "sourceIds": [
-        "source-ai-ethics-001",
-        "source-ai-ethics-001-reading-1"
+        "source-ai-ethics-001-p2-1",
+        "source-ai-ethics-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-ethics",
@@ -46,8 +46,8 @@
       "title": "Post training and alignment",
       "markdown": "courses/ai-ethics/lessons/002.md",
       "sourceIds": [
-        "source-ai-ethics-002",
-        "source-ai-ethics-002-reading-1"
+        "source-ai-ethics-002-p2-1",
+        "source-ai-ethics-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-post-training-and-alignment",
@@ -61,8 +61,9 @@
       "title": "AI alignment and existential risk",
       "markdown": "courses/ai-ethics/lessons/003.md",
       "sourceIds": [
-        "source-ai-ethics-003",
-        "source-ai-ethics-003-reading-1"
+        "source-ai-ethics-003-p2-1",
+        "source-ai-ethics-003-p2-2",
+        "source-ai-ethics-003-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-alignment-and-existential-risk",
@@ -76,8 +77,8 @@
       "title": "Epistemology",
       "markdown": "courses/ai-ethics/lessons/004.md",
       "sourceIds": [
-        "source-ai-ethics-004",
-        "source-ai-ethics-004-reading-1"
+        "source-ai-ethics-004-p2-1",
+        "source-ai-ethics-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-epistemology",
@@ -92,7 +93,16 @@
     "course-renaissance-short",
     "course-enlightenment"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-ethics-flags.png",
+    "shared-assets/p2-ext-ethics-lifecycle.png",
+    "shared-assets/p2-found-post-training-and-alignment-a.png",
+    "shared-assets/p2-found-post-training-and-alignment-b.png",
+    "shared-assets/p2-infra-ai-alignment-and-existential-risk-1.png",
+    "shared-assets/p2-infra-ai-alignment-and-existential-risk-2.png",
+    "shared-assets/p2-ext-epistemology-clock.png",
+    "shared-assets/p2-ext-epistemology-evidence.png"
+  ],
   "sources": "courses/ai-ethics/sources.json",
   "quizzes": "courses/ai-ethics/quizzes.json",
   "guideId": "discipline-ideas-religion"

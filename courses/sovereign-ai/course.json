@@ -3,7 +3,7 @@
   "title": "Sovereign AI",
   "description": "Sovereign AI can mean domestic compute, control over data or local model capability.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4319,
+  "estimatedMinutes": 21,
+  "wordCount": 4016,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Sovereign AI",
       "markdown": "courses/sovereign-ai/lessons/001.md",
       "sourceIds": [
-        "source-sovereign-ai-001",
-        "source-sovereign-ai-001-reading-1"
+        "source-sovereign-ai-001-p2-1",
+        "source-sovereign-ai-001-p2-2",
+        "source-sovereign-ai-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-ai",
@@ -46,8 +47,9 @@
       "title": "Open weights vs proprietary AI",
       "markdown": "courses/sovereign-ai/lessons/002.md",
       "sourceIds": [
-        "source-sovereign-ai-002",
-        "source-sovereign-ai-002-reading-1"
+        "source-sovereign-ai-002-p2-1",
+        "source-sovereign-ai-002-p2-2",
+        "source-sovereign-ai-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-open-weights-vs-proprietary-ai",
@@ -61,8 +63,8 @@
       "title": "Data sovereignty",
       "markdown": "courses/sovereign-ai/lessons/003.md",
       "sourceIds": [
-        "source-sovereign-ai-003",
-        "source-sovereign-ai-003-reading-1"
+        "source-sovereign-ai-003-p2-1",
+        "source-sovereign-ai-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-sovereignty",
@@ -95,7 +97,13 @@
   ],
   "assets": [
     "shared-assets/p1final-semi-controls-channels.png",
-    "shared-assets/p1final-semi-controls-stock.png"
+    "shared-assets/p1final-semi-controls-stock.png",
+    "shared-assets/p2-infra-sovereign-ai-1.png",
+    "shared-assets/p2-infra-sovereign-ai-2.png",
+    "shared-assets/p2-infra-open-weights-vs-proprietary-ai-1.png",
+    "shared-assets/p2-infra-open-weights-vs-proprietary-ai-2.png",
+    "shared-assets/p2-ext-sovereignty-lifecycle.png",
+    "shared-assets/p2-ext-sovereignty-volume.png"
   ],
   "sources": "courses/sovereign-ai/sources.json",
   "quizzes": "courses/sovereign-ai/quizzes.json",

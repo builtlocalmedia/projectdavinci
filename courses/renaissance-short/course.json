@@ -3,7 +3,7 @@
   "title": "Renaissance",
   "description": "Humanists studied ancient texts through language and comparison. Patrons funded art for devotion, reputation and authority.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4045,
+  "wordCount": 4090,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,8 @@
       "title": "Creative destruction",
       "markdown": "courses/renaissance-short/lessons/004.md",
       "sourceIds": [
-        "source-renaissance-short-004",
-        "source-renaissance-short-004-reading-1"
+        "source-renaissance-short-004-p2-1",
+        "source-renaissance-short-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",
@@ -92,7 +92,10 @@
     "course-enlightenment",
     "course-creative-destruction"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-ext-destruction-margin.png",
+    "shared-assets/p2-ext-destruction-cycle.png"
+  ],
   "sources": "courses/renaissance-short/sources.json",
   "quizzes": "courses/renaissance-short/quizzes.json",
   "guideId": "discipline-world-history"

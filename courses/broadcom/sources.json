@@ -1,62 +1,80 @@
 [
   {
-    "id": "source-broadcom-001",
-    "label": "www.sec.gov",
-    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm",
+    "id": "source-broadcom-001-p2-1",
+    "label": "SEC filing: February 2016 Avago and Broadcom business combination announcement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1649345/000119312516446881/d114853dex991.htm",
     "lessonId": "lesson-broadcom-001"
   },
   {
-    "id": "source-broadcom-002",
-    "label": "www.trade.gov",
-    "url": "https://www.trade.gov/sites/default/files/2025-01/20212024-Quadrennial-Supply-Chain-Review.pdf#page=292",
-    "lessonId": "lesson-broadcom-002"
-  },
-  {
-    "id": "source-broadcom-003",
-    "label": "www.intel.com",
-    "url": "https://www.intel.com/content/www/us/en/learn/ai-accelerators.html",
-    "lessonId": "lesson-broadcom-003"
-  },
-  {
-    "id": "source-broadcom-004",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/ai-networking",
-    "lessonId": "lesson-broadcom-004"
-  },
-  {
-    "id": "source-broadcom-001-reading-1",
-    "label": "Wikipedia contributors · Broadcom (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391981128",
+    "id": "source-broadcom-001-p2-2",
+    "label": "Broadcom: Tomahawk 5 shipment announcement, August 2022",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-ships-tomahawk-5-industrys-highest-bandwidth-switch",
     "lessonId": "lesson-broadcom-001"
   },
   {
-    "id": "source-broadcom-002-reading-1",
-    "label": "Wikipedia contributors · Fabless manufacturing (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1379429367",
+    "id": "source-broadcom-001-p2-3",
+    "label": "Broadcom: VMware acquisition completion, November 22, 2023",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware",
+    "lessonId": "lesson-broadcom-001"
+  },
+  {
+    "id": "source-broadcom-001-p2-4",
+    "label": "Broadcom: fiscal 2024 Form 10-K, business overview and segment revenue",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312525044131/d886393dars.pdf",
+    "lessonId": "lesson-broadcom-001"
+  },
+  {
+    "id": "source-broadcom-002-p2-1",
+    "label": "TSMC: 2024 annual report, introduction to the pure-play foundry model",
+    "url": "https://investor.tsmc.com/sites/ir/annual-report/2024/2024%20Annual%20Report_E.pdf",
     "lessonId": "lesson-broadcom-002"
   },
   {
-    "id": "source-broadcom-002-reading-2",
-    "label": "Wikipedia contributors · Integrated circuit design (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1385040302",
+    "id": "source-broadcom-002-p2-2",
+    "label": "NVIDIA: fiscal 2025 Form 10-K, Note 12 purchase obligations and supply agreements",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
     "lessonId": "lesson-broadcom-002"
   },
   {
-    "id": "source-broadcom-003-reading-1",
-    "label": "Wikipedia contributors · Neural processing unit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390339323",
+    "id": "source-broadcom-002-p2-3",
+    "label": "Intel: 2024 annual report, foundry segment and integrated manufacturing cost context",
+    "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000052/a2024arsform10-k.pdf",
+    "lessonId": "lesson-broadcom-002"
+  },
+  {
+    "id": "source-broadcom-003-p2-1",
+    "label": "Jouppi and colleagues — In-Datacenter Performance Analysis of a Tensor Processing Unit, 2017",
+    "url": "https://research.google/pubs/in-datacenter-performance-analysis-of-a-tensor-processing-unit/",
     "lessonId": "lesson-broadcom-003"
   },
   {
-    "id": "source-broadcom-004-reading-1",
-    "label": "Wikipedia contributors · Remote direct memory access (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1379803790",
+    "id": "source-broadcom-003-p2-2",
+    "label": "NVIDIA — Programming Tensor Cores in CUDA 9, 2017",
+    "url": "https://developer.nvidia.com/blog/?p=8496",
+    "lessonId": "lesson-broadcom-003"
+  },
+  {
+    "id": "source-broadcom-003-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-broadcom-003"
+  },
+  {
+    "id": "source-broadcom-004-p2-1",
+    "label": "Jiang and colleagues — MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs, 2024",
+    "url": "https://arxiv.org/abs/2402.15627",
     "lessonId": "lesson-broadcom-004"
   },
   {
-    "id": "source-broadcom-004-reading-2",
-    "label": "Wikipedia contributors · InfiniBand (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386175529",
+    "id": "source-broadcom-004-p2-2",
+    "label": "Narayanan and colleagues — Megatron-LM topology-aware distributed training, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
+    "lessonId": "lesson-broadcom-004"
+  },
+  {
+    "id": "source-broadcom-004-p2-3",
+    "label": "NVIDIA NCCL — collective communication semantics",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
     "lessonId": "lesson-broadcom-004"
   }
 ]

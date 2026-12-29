@@ -3,7 +3,7 @@
   "title": "Machine learning",
   "description": "A model adjusts parameters to reduce a training error called loss.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4040,
+  "estimatedMinutes": 20,
+  "wordCount": 4000,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Machine learning",
       "markdown": "courses/machine-learning/lessons/001.md",
       "sourceIds": [
-        "source-machine-learning-001",
-        "source-machine-learning-001-reading-1"
+        "source-machine-learning-001-p2-1",
+        "source-machine-learning-001-p2-2",
+        "source-machine-learning-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-machine-learning",
@@ -46,9 +47,9 @@
       "title": "Supervised and unsupervised learning",
       "markdown": "courses/machine-learning/lessons/002.md",
       "sourceIds": [
-        "source-machine-learning-002",
-        "source-machine-learning-002-reading-1",
-        "source-machine-learning-002-reading-2"
+        "source-machine-learning-002-p2-1",
+        "source-machine-learning-002-p2-2",
+        "source-machine-learning-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-supervised-and-unsupervised-learning",
@@ -62,9 +63,8 @@
       "title": "Gradient descent",
       "markdown": "courses/machine-learning/lessons/003.md",
       "sourceIds": [
-        "source-machine-learning-003",
-        "source-machine-learning-003-reading-1",
-        "source-machine-learning-003-reading-2"
+        "source-machine-learning-003-p2-1",
+        "source-machine-learning-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gradient-descent",
@@ -78,8 +78,9 @@
       "title": "Probability and prediction",
       "markdown": "courses/machine-learning/lessons/004.md",
       "sourceIds": [
-        "source-machine-learning-004",
-        "source-machine-learning-004-reading-1"
+        "source-machine-learning-004-p2-1",
+        "source-machine-learning-004-p2-2",
+        "source-machine-learning-004-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-probability-and-prediction",
@@ -94,7 +95,16 @@
     "course-neural-networks",
     "course-weights-and-biases"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p2-found-machine-learning-a.png",
+    "shared-assets/p2-found-machine-learning-b.png",
+    "shared-assets/p2-found-supervised-and-unsupervised-learning-a.png",
+    "shared-assets/p2-found-supervised-and-unsupervised-learning-b.png",
+    "shared-assets/p2-found-gradient-descent-a.png",
+    "shared-assets/p2-found-gradient-descent-b.png",
+    "shared-assets/p2-found-probability-and-prediction-a.png",
+    "shared-assets/p2-found-probability-and-prediction-b.png"
+  ],
   "sources": "courses/machine-learning/sources.json",
   "quizzes": "courses/machine-learning/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

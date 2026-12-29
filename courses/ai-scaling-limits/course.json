@@ -3,7 +3,7 @@
   "title": "AI scaling limits",
   "description": "Larger training runs require chips, energy, data and efficient communication.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 29,
-  "wordCount": 5619,
+  "estimatedMinutes": 28,
+  "wordCount": 5577,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,9 @@
       "title": "AI scaling limits",
       "markdown": "courses/ai-scaling-limits/lessons/001.md",
       "sourceIds": [
-        "source-ai-scaling-limits-001",
-        "source-ai-scaling-limits-001-reading-1",
-        "source-ai-scaling-limits-001-reading-2"
+        "source-ai-scaling-limits-001-p2-1",
+        "source-ai-scaling-limits-001-p2-2",
+        "source-ai-scaling-limits-001-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-scaling-limits",
@@ -47,8 +47,9 @@
       "title": "Frontier model training costs",
       "markdown": "courses/ai-scaling-limits/lessons/002.md",
       "sourceIds": [
-        "source-ai-scaling-limits-002",
-        "source-ai-scaling-limits-002-reading-1"
+        "source-ai-scaling-limits-002-p2-1",
+        "source-ai-scaling-limits-002-p2-2",
+        "source-ai-scaling-limits-002-p2-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frontier-model-training-costs",
@@ -81,8 +82,10 @@
       "title": "Moore’s law",
       "markdown": "courses/ai-scaling-limits/lessons/004.md",
       "sourceIds": [
-        "source-ai-scaling-limits-004",
-        "source-ai-scaling-limits-004-reading-1"
+        "source-ai-scaling-limits-004-p2-1",
+        "source-ai-scaling-limits-004-p2-2",
+        "source-ai-scaling-limits-004-p2-3",
+        "source-ai-scaling-limits-004-p2-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-moores-law",
@@ -102,7 +105,13 @@
     "shared-assets/wave4-ai-site-energy.png",
     "shared-assets/wave4-ai-us-estimates.png",
     "shared-assets/wave4-ai-global.png",
-    "shared-assets/wave4-ai-georgia.png"
+    "shared-assets/wave4-ai-georgia.png",
+    "shared-assets/p2-infra-ai-scaling-limits-1.png",
+    "shared-assets/p2-infra-ai-scaling-limits-2.png",
+    "shared-assets/p2-infra-frontier-model-training-costs-1.png",
+    "shared-assets/p2-infra-frontier-model-training-costs-2.png",
+    "shared-assets/p2-chip-moore-doubling.png",
+    "shared-assets/p2-chip-moore-power.png"
   ],
   "sources": "courses/ai-scaling-limits/sources.json",
   "quizzes": "courses/ai-scaling-limits/quizzes.json",

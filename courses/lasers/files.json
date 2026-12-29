@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/lasers/course.json",
-    "bytes": 3026,
-    "sha256": "d3cbeee8c0ba1c5c1c60b076efdca804df9fe7fd6c48c310f6356490f7d653b4"
+    "bytes": 3451,
+    "sha256": "3619d569868648c435f9f92ead70bbbeb8ecd93ec3a4b23411c2c320ba5f8bee"
   },
   {
     "path": "courses/lasers/lessons/001.md",
-    "bytes": 6743,
-    "sha256": "b50c2f1d39d145aa3e70769612cf6f94d05c062e5b073f551d745902eac8ff98"
+    "bytes": 6771,
+    "sha256": "3f724a78e8a89ff6bea2f98220da5ec129dc200ca7c9828ee9bb940056ca9dd4"
   },
   {
     "path": "courses/lasers/lessons/002.md",
-    "bytes": 6824,
-    "sha256": "958ffac5017291caabdea5cb612abb7a1f8e6d6af0bd646dfce02cbe684f8209"
+    "bytes": 6909,
+    "sha256": "cccf712374b3f721eb984e275428f19db52aa6894a94cc156c2d88727a28c6e2"
   },
   {
     "path": "courses/lasers/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/lasers/lessons/004.md",
-    "bytes": 5537,
-    "sha256": "8c88431a595e28450676cfcd5469f7e35e8eb85f1a5316efd36da967059ca6c2"
+    "bytes": 7652,
+    "sha256": "00482a64d215d61b79afb45fe2647e34c0a96dce60cc42f2d7ccaeff5f090a62"
   },
   {
     "path": "courses/lasers/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/lasers/sources.json",
-    "bytes": 1838,
-    "sha256": "a6bc345c3a68eb989bfae8a45f96cd3a571de8eb7984473ba563278d4e5cdc46"
+    "bytes": 3067,
+    "sha256": "1f36d5b268b5cf4cfbe18d3cd36b53266081854ebb361d0128f9755b36d2a380"
   },
   {
     "path": "shared-assets/p1final-semi-fiber-guide.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-semi-fiber-pulses.png",
     "bytes": 97955,
     "sha256": "3a3f914533f41a2c9283399821e66ee2503f4d0687fcd526f3ca1fdcf2a730c0"
+  },
+  {
+    "path": "shared-assets/p2-chip-euv-path.png",
+    "bytes": 94228,
+    "sha256": "83bbdb07555ae148e11a2d1a8728c20e1d5f0050452de0bd845a81ab8cefcbdc"
+  },
+  {
+    "path": "shared-assets/p2-chip-euv-resolution.png",
+    "bytes": 73946,
+    "sha256": "940a9c498ba1188f8ed240ae98faf5b448f738f4afa3d25411f2621829621df0"
+  },
+  {
+    "path": "shared-assets/p2-ext-laser-resonator.png",
+    "bytes": 85536,
+    "sha256": "29bdfff3099edd5f02b05fd7c9545595442a94e4ea5820fb4af23f7f4288c7db"
+  },
+  {
+    "path": "shared-assets/p2-ext-laser-transitions.png",
+    "bytes": 106647,
+    "sha256": "1a742a04a5bdc5e3465a4347f834c4137218059716a0dd1464686ca50a429867"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-interference.png",
+    "bytes": 94222,
+    "sha256": "5f1f6b04999b19a63d2225361b528edcb923334144e4f091f2d4db9e0e7e921d"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-photons.png",
+    "bytes": 93557,
+    "sha256": "b9052c3afc175c2397230785146bd421c776864fcda034a1908609599349dfb4"
   }
 ]

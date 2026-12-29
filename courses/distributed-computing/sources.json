@@ -1,56 +1,62 @@
 [
   {
-    "id": "source-distributed-computing-001",
-    "label": "www.u-aizu.ac.jp",
-    "url": "https://www.u-aizu.ac.jp/~benab/classes/distributed/",
+    "id": "source-distributed-computing-001-p2-1",
+    "label": "Dean and Ghemawat — MapReduce: Simplified Data Processing on Large Clusters, 2004",
+    "url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/",
     "lessonId": "lesson-distributed-computing-001"
   },
   {
-    "id": "source-distributed-computing-002",
-    "label": "cvw.cac.cornell.edu",
-    "url": "https://cvw.cac.cornell.edu/mpicc/intro/index",
+    "id": "source-distributed-computing-001-p2-2",
+    "label": "Dean and Barroso — The Tail at Scale, 2013",
+    "url": "https://research.google/pubs/the-tail-at-scale/",
+    "lessonId": "lesson-distributed-computing-001"
+  },
+  {
+    "id": "source-distributed-computing-001-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model and relation to Amdahl's law, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-distributed-computing-001"
+  },
+  {
+    "id": "source-distributed-computing-002-p2-1",
+    "label": "NVIDIA NCCL documentation — broadcast, reduce, all-reduce, all-gather and reduce-scatter",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
     "lessonId": "lesson-distributed-computing-002"
   },
   {
-    "id": "source-distributed-computing-003",
-    "label": "lightning.ai",
-    "url": "https://lightning.ai/pages/community/tutorial/distributed-training-guide/",
+    "id": "source-distributed-computing-002-p2-2",
+    "label": "Narayanan and colleagues — Combining communication strategies for large-scale model training, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
+    "lessonId": "lesson-distributed-computing-002"
+  },
+  {
+    "id": "source-distributed-computing-003-p2-1",
+    "label": "Narayanan and colleagues — Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
     "lessonId": "lesson-distributed-computing-003"
   },
   {
-    "id": "source-distributed-computing-004",
-    "label": "www2.econ.iastate.edu",
-    "url": "https://www2.econ.iastate.edu/tesfatsi/MacroAsNetwork.Foster.pdf#page=3",
+    "id": "source-distributed-computing-003-p2-2",
+    "label": "Shoeybi and colleagues — Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism, 2019",
+    "url": "https://arxiv.org/abs/1909.08053",
+    "lessonId": "lesson-distributed-computing-003"
+  },
+  {
+    "id": "source-distributed-computing-003-p2-3",
+    "label": "NVIDIA NCCL — collective operations in distributed communication",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
+    "lessonId": "lesson-distributed-computing-003"
+  },
+  {
+    "id": "source-distributed-computing-004-p2-1",
+    "label": "Santa Fe Institute — What is complex systems science?",
+    "url": "https://www.santafe.edu/about/overview",
     "lessonId": "lesson-distributed-computing-004"
   },
   {
-    "id": "source-distributed-computing-001-reading-1",
-    "label": "Wikipedia contributors · Distributed computing (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393398943",
-    "lessonId": "lesson-distributed-computing-001"
-  },
-  {
-    "id": "source-distributed-computing-001-reading-2",
-    "label": "Wikipedia contributors · Parallel computing (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393522845",
-    "lessonId": "lesson-distributed-computing-001"
-  },
-  {
-    "id": "source-distributed-computing-002-reading-1",
-    "label": "Wikipedia contributors · Message Passing Interface (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393546670",
-    "lessonId": "lesson-distributed-computing-002"
-  },
-  {
-    "id": "source-distributed-computing-003-reading-1",
-    "label": "Wikipedia contributors · Data parallelism (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392196844",
-    "lessonId": "lesson-distributed-computing-003"
-  },
-  {
-    "id": "source-distributed-computing-004-reading-1",
-    "label": "Wikipedia contributors · Complex system (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392061787",
+    "id": "source-distributed-computing-004-p2-2",
+    "label": "Edward Lorenz, 1963 — Deterministic nonperiodic flow",
+    "url": "https://wind.mit.edu/~emanuel/Lorenz/EdLorenz/Deterministic_63.pdf",
     "lessonId": "lesson-distributed-computing-004"
   }
 ]

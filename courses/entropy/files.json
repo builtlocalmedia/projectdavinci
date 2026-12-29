@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/entropy/course.json",
-    "bytes": 3429,
-    "sha256": "8be2c615d1a2429e9eac4a5fe3e60f7fba3fcccc21fd66693190df5b35815ce6"
+    "bytes": 3565,
+    "sha256": "aa08229e2cf2b3bb552e1124bb01afb384f39cc07637b34f7f25c5aebb856216"
   },
   {
     "path": "courses/entropy/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/entropy/lessons/003.md",
-    "bytes": 6824,
-    "sha256": "958ffac5017291caabdea5cb612abb7a1f8e6d6af0bd646dfce02cbe684f8209"
+    "bytes": 6909,
+    "sha256": "cccf712374b3f721eb984e275428f19db52aa6894a94cc156c2d88727a28c6e2"
   },
   {
     "path": "courses/entropy/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/entropy/sources.json",
-    "bytes": 3263,
-    "sha256": "ae491ec60aa59400d371f9c8c56c57269184377e107223739373f1cc6bce27aa"
+    "bytes": 3632,
+    "sha256": "58a0dac8ac693676d18f1386e387d0a83ce47cf6804e51e35484c1d8e6e7d342"
   },
   {
     "path": "shared-assets/p1final-eng-materials-chain.png",
@@ -53,5 +53,15 @@
     "path": "shared-assets/p1final-eng-thermo-flow.png",
     "bytes": 74863,
     "sha256": "4fc12fa0a1c5fafe52e06bb744eed8d149c1cddac76011c0a610be9b03c2e153"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-interference.png",
+    "bytes": 94222,
+    "sha256": "5f1f6b04999b19a63d2225361b528edcb923334144e4f091f2d4db9e0e7e921d"
+  },
+  {
+    "path": "shared-assets/p2-ext-quantum-photons.png",
+    "bytes": 93557,
+    "sha256": "b9052c3afc175c2397230785146bd421c776864fcda034a1908609599349dfb4"
   }
 ]

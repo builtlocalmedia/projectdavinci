@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/reinforcement-learning/course.json",
-    "bytes": 3400,
-    "sha256": "4e1f03b92f786850fe700f6449c5b48b2638a9c813840732aaf2817a4e1c18b5"
+    "bytes": 4036,
+    "sha256": "8827cde064c2992296aff9173e3ea506964c07c92dee82a2445b151f22e3234d"
   },
   {
     "path": "courses/reinforcement-learning/lessons/001.md",
-    "bytes": 6754,
-    "sha256": "4a0f91843d30ff3bca75f5fe971f0de8b7ea75074d87fcd48cdebac3b26a1aa5"
+    "bytes": 6465,
+    "sha256": "327f6b69463a94cc3806689e61b8934f21d3789d27c22db20fc0e19fe58f8ff3"
   },
   {
     "path": "courses/reinforcement-learning/lessons/002.md",
-    "bytes": 7731,
-    "sha256": "79b29d7640ae231c30a4ae61a64747604f1b275688258ad24e1017ace34c74db"
+    "bytes": 7044,
+    "sha256": "11bde823267ef6642b77b8c71fac3b7c1f7fba3dbb92d95bc8ad0a8b8083b168"
   },
   {
     "path": "courses/reinforcement-learning/lessons/003.md",
-    "bytes": 6778,
-    "sha256": "0aaf7c42d036cb9796a79e0e9722031334e918eb04fab406d0f6c9c5c8208f7c"
+    "bytes": 7054,
+    "sha256": "0c0b786003ebbd33b7ae77bad2dcbf46f9b1cedbd100f193d4d075aab782b142"
   },
   {
     "path": "courses/reinforcement-learning/lessons/004.md",
-    "bytes": 7102,
-    "sha256": "b12dded049e204e19e30a626125610fc163cbd122c6b93611cc809cc92982a69"
+    "bytes": 7418,
+    "sha256": "a968150a374e20238d20a25f72fdfa4ed546605465c6f3767b02b310d248ffa4"
   },
   {
     "path": "courses/reinforcement-learning/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/reinforcement-learning/sources.json",
-    "bytes": 2103,
-    "sha256": "d0f9662f8bc645099a618e1f74c9631ee4d9cbca38a7f1b2e16fc95607e84ca8"
+    "bytes": 2981,
+    "sha256": "527bc015896d722d9ca4b34063690236b4bb128e87e91d7b4bd372fb95dd25c6"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-a.png",
+    "bytes": 91069,
+    "sha256": "515923fe135515852ce28a499f78d39b03348c1e876b98911fed2eed93f11b7f"
+  },
+  {
+    "path": "shared-assets/p2-found-post-training-and-alignment-b.png",
+    "bytes": 74476,
+    "sha256": "a8e5cdb485a67a3f362085b7c7bac18c8f1f465eb0e68a90d1423cb775312dac"
+  },
+  {
+    "path": "shared-assets/p2-found-reinforcement-learning-a.png",
+    "bytes": 68503,
+    "sha256": "2eda92dac73fa42ab85ffb14b223447cf13c30b83066f30e6e36b64dca74f143"
+  },
+  {
+    "path": "shared-assets/p2-found-reinforcement-learning-b.png",
+    "bytes": 65576,
+    "sha256": "0e373c3b72bf9259a083cedba937fc93f4e1b508bf5c2c929099a2ebd4b29345"
+  },
+  {
+    "path": "shared-assets/p2-found-world-models-a.png",
+    "bytes": 81482,
+    "sha256": "25e669c40736571722f1a8bdaf93f20b8d148e6245165ae966ca2a343de91dff"
+  },
+  {
+    "path": "shared-assets/p2-found-world-models-b.png",
+    "bytes": 96144,
+    "sha256": "dcf67ac4b50ebf1c0e54ac37df8205544c852186b47dea4625035f3166e2482b"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-alignment-and-existential-risk-1.png",
+    "bytes": 85265,
+    "sha256": "29372ee3e0852aab573dbddffbaa777768a8ee5cc018759f2064964f532ac10d"
+  },
+  {
+    "path": "shared-assets/p2-infra-ai-alignment-and-existential-risk-2.png",
+    "bytes": 76404,
+    "sha256": "b5bc14fcf3dbd13670802f38506e1bbaaf858deee59623fbfd54b6174ee98349"
   }
 ]

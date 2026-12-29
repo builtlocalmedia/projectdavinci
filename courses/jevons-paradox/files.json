@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/jevons-paradox/course.json",
-    "bytes": 3786,
-    "sha256": "b05fc6bc609d57e7f34960f79c60ac94cff7330ac0cbaabdaa02a90d9f78e2db"
+    "bytes": 4020,
+    "sha256": "c8ecfa7734a227bb842349f6ec87b41efd37b1bb00af7b6f8f60c5254dba7a0c"
   },
   {
     "path": "courses/jevons-paradox/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/jevons-paradox/lessons/002.md",
-    "bytes": 7702,
-    "sha256": "f88820d7c3d3cb8ad835a9d13b55fee12798ee4a8dbd82e3fcd5b4443bc1b35e"
+    "bytes": 6783,
+    "sha256": "4142a3c455940e33ac1dd18a0ba3b139ea666d38c524e426c3a4ca79acf5c394"
   },
   {
     "path": "courses/jevons-paradox/lessons/003.md",
-    "bytes": 7680,
-    "sha256": "40b11ba4032ab13501c4bad01ce37359a6018da5fef09bea3dcc0a2d2e9afb34"
+    "bytes": 7008,
+    "sha256": "a66c4bf5d8ea794bc2514079542269df3d61bbea450c79c0292d9ce6d774e006"
   },
   {
     "path": "courses/jevons-paradox/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/jevons-paradox/sources.json",
-    "bytes": 3626,
-    "sha256": "22f80340664b9e9950d8513b541351979ab05c58b3719bfe015137b8634325d7"
+    "bytes": 3912,
+    "sha256": "47cb0644f636502b321e68e142387b3f363153783336da6f4b0b14706229b838"
   },
   {
     "path": "shared-assets/audit-jevons-counterfactual.png",
@@ -45,9 +45,24 @@
     "sha256": "fd5590224043c223e7338c2b904ddef5966d5e2f8c4a56c6d6e7bd236b496e00"
   },
   {
-    "path": "shared-assets/pdv-324.png",
-    "bytes": 36894,
-    "sha256": "100b0d37f04c0edb7ed82e75d641e2980f95c09a4cd618146d051d9d85e64203"
+    "path": "shared-assets/p2-infra-inference-economics-1.png",
+    "bytes": 69755,
+    "sha256": "45c612856b777313033bb2607c2d40af1015aab758bd0f7d32eb439982cd87da"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-2.png",
+    "bytes": 71442,
+    "sha256": "60b274d070c9fa7a01ffd99a462ec0a0119695bf12e35ae15a7e90a13f4c00a9"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-1.png",
+    "bytes": 65758,
+    "sha256": "e01c9aac74d5c2f2d5d549a68294b9b3042481ead7d2cbe781df577291558100"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-2.png",
+    "bytes": 74098,
+    "sha256": "c61b7fbeffd5c876c449454fb5aae59c34fb43f5a11256022b5c0cee1fa32676"
   },
   {
     "path": "shared-assets/wave4-ai-georgia.png",

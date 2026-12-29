@@ -3,7 +3,7 @@
   "title": "Automation and labor shortages",
   "description": "Automation replaces some tasks and complements others.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4071,
+  "estimatedMinutes": 20,
+  "wordCount": 3983,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Automation and labor shortages",
       "markdown": "courses/automation-and-labor-shortages/lessons/001.md",
       "sourceIds": [
-        "source-automation-and-labor-shortages-001",
-        "source-automation-and-labor-shortages-001-reading-1"
+        "source-automation-and-labor-shortages-001-p2-1",
+        "source-automation-and-labor-shortages-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-automation-and-labor-shortages",
@@ -46,8 +46,8 @@
       "title": "AI and employment",
       "markdown": "courses/automation-and-labor-shortages/lessons/002.md",
       "sourceIds": [
-        "source-automation-and-labor-shortages-002",
-        "source-automation-and-labor-shortages-002-reading-1"
+        "source-automation-and-labor-shortages-002-p2-1",
+        "source-automation-and-labor-shortages-002-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-and-employment",
@@ -79,8 +79,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/automation-and-labor-shortages/lessons/004.md",
       "sourceIds": [
-        "source-automation-and-labor-shortages-004",
-        "source-automation-and-labor-shortages-004-reading-1"
+        "source-automation-and-labor-shortages-004-p2-1",
+        "source-automation-and-labor-shortages-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -97,7 +97,13 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-robot-loop.png",
-    "shared-assets/p1final-eng-robot-bottleneck.png"
+    "shared-assets/p1final-eng-robot-bottleneck.png",
+    "shared-assets/p2-ext-labor-productivity.png",
+    "shared-assets/p2-ext-labor-effects.png",
+    "shared-assets/p2-infra-ai-and-employment-1.png",
+    "shared-assets/p2-infra-ai-and-employment-2.png",
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png"
   ],
   "sources": "courses/automation-and-labor-shortages/sources.json",
   "quizzes": "courses/automation-and-labor-shortages/quizzes.json",

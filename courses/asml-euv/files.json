@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/asml-euv/course.json",
-    "bytes": 3218,
-    "sha256": "e71b3043b890df53cf25003a79693cd55aae4f6c39bbc21403ddf2037ddac169"
+    "bytes": 3514,
+    "sha256": "e9712ee4435408c1b65cd2b54929e2dda31629186642bf55fb29801abb1c151c"
   },
   {
     "path": "courses/asml-euv/lessons/001.md",
-    "bytes": 5537,
-    "sha256": "8c88431a595e28450676cfcd5469f7e35e8eb85f1a5316efd36da967059ca6c2"
+    "bytes": 7652,
+    "sha256": "00482a64d215d61b79afb45fe2647e34c0a96dce60cc42f2d7ccaeff5f090a62"
   },
   {
     "path": "courses/asml-euv/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/asml-euv/lessons/003.md",
-    "bytes": 6743,
-    "sha256": "b50c2f1d39d145aa3e70769612cf6f94d05c062e5b073f551d745902eac8ff98"
+    "bytes": 6771,
+    "sha256": "3f724a78e8a89ff6bea2f98220da5ec129dc200ca7c9828ee9bb940056ca9dd4"
   },
   {
     "path": "courses/asml-euv/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/asml-euv/sources.json",
-    "bytes": 2504,
-    "sha256": "dcafabf61d160119abb95ee6cc2c0ec938fbbc50b88c25792322580d4b993788"
+    "bytes": 3378,
+    "sha256": "26720883d90ccdcdca1d75b774ce4b1c65b60c8502cc11c0e95a16e26c7a54be"
   },
   {
     "path": "shared-assets/p1final-semi-controls-channels.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1final-semi-litho-overlay.png",
     "bytes": 59819,
     "sha256": "c47bde770cd1fea08a3fc66175e39831f8138a8f6cbd1e298763bc871df0128b"
+  },
+  {
+    "path": "shared-assets/p2-chip-euv-path.png",
+    "bytes": 94228,
+    "sha256": "83bbdb07555ae148e11a2d1a8728c20e1d5f0050452de0bd845a81ab8cefcbdc"
+  },
+  {
+    "path": "shared-assets/p2-chip-euv-resolution.png",
+    "bytes": 73946,
+    "sha256": "940a9c498ba1188f8ed240ae98faf5b448f738f4afa3d25411f2621829621df0"
+  },
+  {
+    "path": "shared-assets/p2-ext-laser-resonator.png",
+    "bytes": 85536,
+    "sha256": "29bdfff3099edd5f02b05fd7c9545595442a94e4ea5820fb4af23f7f4288c7db"
+  },
+  {
+    "path": "shared-assets/p2-ext-laser-transitions.png",
+    "bytes": 106647,
+    "sha256": "1a742a04a5bdc5e3465a4347f834c4137218059716a0dd1464686ca50a429867"
   }
 ]

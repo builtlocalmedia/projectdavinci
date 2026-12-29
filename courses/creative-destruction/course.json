@@ -3,7 +3,7 @@
   "title": "Creative destruction",
   "description": "Innovation shifts demand and resources toward new producers while destroying existing business models.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4021,
+  "wordCount": 4038,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Creative destruction",
       "markdown": "courses/creative-destruction/lessons/001.md",
       "sourceIds": [
-        "source-creative-destruction-001",
-        "source-creative-destruction-001-reading-1"
+        "source-creative-destruction-001-p2-1",
+        "source-creative-destruction-001-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",
@@ -63,8 +63,8 @@
       "title": "AI and employment",
       "markdown": "courses/creative-destruction/lessons/003.md",
       "sourceIds": [
-        "source-creative-destruction-003",
-        "source-creative-destruction-003-reading-1"
+        "source-creative-destruction-003-p2-1",
+        "source-creative-destruction-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-and-employment",
@@ -78,8 +78,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/creative-destruction/lessons/004.md",
       "sourceIds": [
-        "source-creative-destruction-004",
-        "source-creative-destruction-004-reading-1"
+        "source-creative-destruction-004-p2-1",
+        "source-creative-destruction-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -96,7 +96,13 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-industry-capacity.png",
-    "shared-assets/p1final-eng-industry-system.png"
+    "shared-assets/p1final-eng-industry-system.png",
+    "shared-assets/p2-ext-destruction-margin.png",
+    "shared-assets/p2-ext-destruction-cycle.png",
+    "shared-assets/p2-infra-ai-and-employment-1.png",
+    "shared-assets/p2-infra-ai-and-employment-2.png",
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png"
   ],
   "sources": "courses/creative-destruction/sources.json",
   "quizzes": "courses/creative-destruction/quizzes.json",

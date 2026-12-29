@@ -3,7 +3,7 @@
   "title": "Industrial Revolution",
   "description": "Fossil energy, mechanization and factory organization expanded output per worker in key sectors.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3999,
+  "estimatedMinutes": 21,
+  "wordCount": 4033,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -63,8 +63,8 @@
       "title": "Creative destruction",
       "markdown": "courses/industrial-revolution/lessons/003.md",
       "sourceIds": [
-        "source-industrial-revolution-003",
-        "source-industrial-revolution-003-reading-1"
+        "source-industrial-revolution-003-p2-1",
+        "source-industrial-revolution-003-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-creative-destruction",
@@ -78,8 +78,8 @@
       "title": "Productivity and growth",
       "markdown": "courses/industrial-revolution/lessons/004.md",
       "sourceIds": [
-        "source-industrial-revolution-004",
-        "source-industrial-revolution-004-reading-1"
+        "source-industrial-revolution-004-p2-1",
+        "source-industrial-revolution-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-productivity-and-growth",
@@ -98,7 +98,11 @@
     "shared-assets/p1-energy-coal-routes.png",
     "shared-assets/p1-energy-coal-mass.png",
     "shared-assets/p1final-eng-industry-capacity.png",
-    "shared-assets/p1final-eng-industry-system.png"
+    "shared-assets/p1final-eng-industry-system.png",
+    "shared-assets/p2-ext-destruction-margin.png",
+    "shared-assets/p2-ext-destruction-cycle.png",
+    "shared-assets/p2-ext-productivity-loaves.png",
+    "shared-assets/p2-ext-productivity-growth.png"
   ],
   "sources": "courses/industrial-revolution/sources.json",
   "quizzes": "courses/industrial-revolution/quizzes.json",

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/complex-systems/course.json",
-    "bytes": 3372,
-    "sha256": "6eac97492be81e99f4f9b4d863a05af209ab02a0a33a459bfee0155d61bcc292"
+    "bytes": 3569,
+    "sha256": "015060143d695f1083bedfe07e1e30d9b20a1663ddf9457f696335424948529d"
   },
   {
     "path": "courses/complex-systems/lessons/001.md",
-    "bytes": 6825,
-    "sha256": "19f06aa0f5c49d021e4a34064f5730e2e643973fd2383609bde0c08ff1df66b5"
+    "bytes": 6888,
+    "sha256": "45b7890bd00df468a316c6da03402ee9aac8d6fee8240fbd69d17a9aef9f80a1"
   },
   {
     "path": "courses/complex-systems/lessons/002.md",
-    "bytes": 6174,
-    "sha256": "0741b9494ec842bcf2cd0885562beca2f66f8f0875e3b3c69cc7d7f741db39eb"
+    "bytes": 6780,
+    "sha256": "e3765f706538d42351260c2d4f6803aaefe028978c15726be1955024a6a825fd"
   },
   {
     "path": "courses/complex-systems/lessons/003.md",
@@ -31,8 +31,28 @@
   },
   {
     "path": "courses/complex-systems/sources.json",
-    "bytes": 2864,
-    "sha256": "9de69df3bf31bca6285d410ca33640530f5f4badf7fe0d9be64f78e54b210427"
+    "bytes": 2894,
+    "sha256": "13993e3cc55addcb3709c92912e92ed2986f18d3a50958eb7dab1f9c9dd84961"
+  },
+  {
+    "path": "shared-assets/p2-ext-butterfly-error.png",
+    "bytes": 108400,
+    "sha256": "580a6f757f4bdafe592c18bcf80b64317dcbfd26048f9236fcdd298af8ab9826"
+  },
+  {
+    "path": "shared-assets/p2-ext-butterfly-trajectories.png",
+    "bytes": 188955,
+    "sha256": "57bfc257242d0920dcd26bc47a41331b4833dd256a04f676188ce8981cdc48d1"
+  },
+  {
+    "path": "shared-assets/p2-ext-complex-loops.png",
+    "bytes": 105946,
+    "sha256": "db1ac82b1c2040a1f3216ca3e34bafd6a667747067bc4724661e2b14ec5bbe81"
+  },
+  {
+    "path": "shared-assets/p2-ext-complex-network.png",
+    "bytes": 104509,
+    "sha256": "40c6809907bd79c84c137c0522c0ef1dea55b5fd5cb8f1a9861dc5941f8951fd"
   },
   {
     "path": "shared-assets/wave2-cascade-chain.png",

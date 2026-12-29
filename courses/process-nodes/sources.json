@@ -1,26 +1,50 @@
 [
   {
-    "id": "source-process-nodes-001",
-    "label": "www.gao.gov",
-    "url": "https://www.gao.gov/assets/gao-26-107882.pdf#page=9",
+    "id": "source-process-nodes-001-p2-1",
+    "label": "Intel: 2017 discussion of node naming and density comparisons",
+    "url": "https://download.intel.com/newsroom/2021/archive/2017-03-28-editorials-lets-clear-up-node-naming-mess.pdf",
     "lessonId": "lesson-process-nodes-001"
   },
   {
-    "id": "source-process-nodes-001-reading-1",
-    "label": "Wikipedia contributors · Semiconductor device fabrication (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391297509",
+    "id": "source-process-nodes-001-p2-2",
+    "label": "Intel: 2021 process innovation roadmap and naming conventions",
+    "url": "https://download.intel.com/newsroom/2021/client-computing/accelerating-process-innovation.pdf",
     "lessonId": "lesson-process-nodes-001"
   },
   {
-    "id": "source-process-nodes-002",
-    "label": "online.hbs.edu",
-    "url": "https://online.hbs.edu/blog/post/moores-law",
+    "id": "source-process-nodes-001-p2-3",
+    "label": "Intel research: 2011 tri-gate technology milestones",
+    "url": "https://download.intel.com/newsroom/kits/research/2011/pdfs/Components-Research_Enabling_Breakthroughs_Technology.pdf",
+    "lessonId": "lesson-process-nodes-001"
+  },
+  {
+    "id": "source-process-nodes-001-p2-4",
+    "label": "Samsung: June 2022 gate-all-around production announcement",
+    "url": "https://news.samsung.com/global/samsung-begins-chip-production-using-3nm-process-technology-with-gaa-architecture",
+    "lessonId": "lesson-process-nodes-001"
+  },
+  {
+    "id": "source-process-nodes-002-p2-1",
+    "label": "Gordon Moore: Cramming More Components onto Integrated Circuits, 1965 original paper",
+    "url": "https://www.computerhistory.org/semiconductor/assets/media/classic-papers-pdfs/Moore_1965_Article.pdf",
     "lessonId": "lesson-process-nodes-002"
   },
   {
-    "id": "source-process-nodes-002-reading-1",
-    "label": "Wikipedia contributors · Moore's law (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391059035",
+    "id": "source-process-nodes-002-p2-2",
+    "label": "Computer History Museum: Fairchild history and Moore's 1975 revision",
+    "url": "https://computerhistory.org/blog/fairchild-semiconductor-the-60th-anniversary-of-a-silicon-valley-legend/",
+    "lessonId": "lesson-process-nodes-002"
+  },
+  {
+    "id": "source-process-nodes-002-p2-3",
+    "label": "IBM Research: Dennard and colleagues, 1974 paper on MOSFET scaling relationships",
+    "url": "https://research.ibm.com/publications/design-of-ion-implanted-mosfets-with-very-small-physical-dimensions",
+    "lessonId": "lesson-process-nodes-002"
+  },
+  {
+    "id": "source-process-nodes-002-p2-4",
+    "label": "Intel: 2017 process-node naming and density discussion",
+    "url": "https://download.intel.com/newsroom/2021/archive/2017-03-28-editorials-lets-clear-up-node-naming-mess.pdf",
     "lessonId": "lesson-process-nodes-002"
   },
   {
@@ -42,27 +66,27 @@
     "lessonId": "lesson-process-nodes-003"
   },
   {
-    "id": "source-process-nodes-004",
-    "label": "nvlpubs.nist.gov",
-    "url": "https://nvlpubs.nist.gov/nistpubs/CHIPS/NIST.CHIPS.1400-2.pdf#page=14",
+    "id": "source-process-nodes-004-p2-1",
+    "label": "AMD: Ryzen 7 7700 technical specifications, two dies and process generations",
+    "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html",
     "lessonId": "lesson-process-nodes-004"
   },
   {
-    "id": "source-process-nodes-004-reading-1",
-    "label": "Wikipedia contributors · Chiplet (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1382246450",
+    "id": "source-process-nodes-004-p2-2",
+    "label": "AMD: August 2022 Ryzen 7000 family introduction",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1089/amdlaunches-ryzen-7000-series-desktop-processors-with-zen-4-architecture-the-fastest-core-in-gaming",
     "lessonId": "lesson-process-nodes-004"
   },
   {
-    "id": "source-process-nodes-004-reading-2",
-    "label": "Wikipedia contributors · Multi-chip module (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386343287",
+    "id": "source-process-nodes-004-p2-3",
+    "label": "UCIe Consortium: standardized package-level communications and compliance",
+    "url": "https://www.uciexpress.org/specifications",
     "lessonId": "lesson-process-nodes-004"
   },
   {
-    "id": "source-process-nodes-004-reading-3",
-    "label": "Wikipedia contributors · Integrated circuit packaging (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390121817",
+    "id": "source-process-nodes-004-p2-4",
+    "label": "TSMC: SoIC heterogeneous integration and tested die assembly",
+    "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/SoIC.htm",
     "lessonId": "lesson-process-nodes-004"
   }
 ]

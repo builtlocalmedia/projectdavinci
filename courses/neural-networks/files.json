@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/neural-networks/course.json",
-    "bytes": 3232,
-    "sha256": "975159d8d30c7744d86d07112b1b57fa3c44c49165f5b5737d2806d451df8f5e"
+    "bytes": 3779,
+    "sha256": "5d09a3c138382b5dc1ac492ea38832c2b012c452ae4aaf4dad713b8f8f60f3f7"
   },
   {
     "path": "courses/neural-networks/lessons/001.md",
-    "bytes": 7283,
-    "sha256": "1ac55a8a7cc24889a59e4cf8acd0783eff9f8ae11866254fb1e1aa7a61c43b30"
+    "bytes": 6885,
+    "sha256": "2fb924f15c73ac3a0976cf728b809caa0f3c0f487502ac1ba4ba8cf6afe8504a"
   },
   {
     "path": "courses/neural-networks/lessons/002.md",
-    "bytes": 7066,
-    "sha256": "76dc3f9d50a6051d29e7041788fc47d1e29096c6f27e74b67993ac37250e8462"
+    "bytes": 6712,
+    "sha256": "8fbf9983716b807b8c523defeba7bd9c6ccd1bb3f252416d7f53e081c0e2e039"
   },
   {
     "path": "courses/neural-networks/lessons/003.md",
-    "bytes": 6018,
-    "sha256": "88c20c08d06f811b66c4937543002e73a0b4cfd5d524bf5ffff80fd1d04683b8"
+    "bytes": 6478,
+    "sha256": "4af616314ae6aefbd15141c543600c52523af708c30310d1f02cb7af30788841"
   },
   {
     "path": "courses/neural-networks/lessons/004.md",
-    "bytes": 6418,
-    "sha256": "406025b64bda1a162b8041dd9a84d923f942ea46a72de5801543eac0a915f370"
+    "bytes": 7415,
+    "sha256": "b24c6f0bb3110498f303803774f7fa88587f83c46d0f41139b77988d01e052cc"
   },
   {
     "path": "courses/neural-networks/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/neural-networks/sources.json",
-    "bytes": 1847,
-    "sha256": "4849c9cff80eabb246ec73708615f5b69eb966cf5696c4c5e8c419af0e5454a0"
+    "bytes": 2781,
+    "sha256": "e679f5d41f9625a3a7b5f8fb9a11afb1f6091574af0681bc0c4a6d18bf2cc0a5"
+  },
+  {
+    "path": "shared-assets/p2-found-backpropagation-a.png",
+    "bytes": 65495,
+    "sha256": "9a921d811f06dc64a66280337005ef57ec07388ea03b2ff998598c7120a3f524"
+  },
+  {
+    "path": "shared-assets/p2-found-backpropagation-b.png",
+    "bytes": 78345,
+    "sha256": "3e6c4f58d7c4320ad4f2bc52727df4351a2fa104218d099dcf7d97fec144678f"
+  },
+  {
+    "path": "shared-assets/p2-found-neural-networks-a.png",
+    "bytes": 72838,
+    "sha256": "41bbc47da014980f96f155086d4b566ecf391759cd0d58c928ee3c8860592354"
+  },
+  {
+    "path": "shared-assets/p2-found-neural-networks-b.png",
+    "bytes": 70400,
+    "sha256": "af06d7354a9bf60aa21dc6198c00be19cab27980bb86d013c517eb772167d726"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-a.png",
+    "bytes": 92110,
+    "sha256": "7bbd6ee1944b091382c1ddf56d6d566294ed6ce718c37668aaf11999a1971ac7"
+  },
+  {
+    "path": "shared-assets/p2-found-transformers-b.png",
+    "bytes": 85315,
+    "sha256": "4e04fed9848f69c3f55884628dea3815246441cea687466ddf6dcba2a953fa06"
+  },
+  {
+    "path": "shared-assets/p2-found-weights-and-biases-a.png",
+    "bytes": 105588,
+    "sha256": "121e0a261214f62a2d3bc2510f9911cc92efee6f460fe5283c27a604e1b65a24"
+  },
+  {
+    "path": "shared-assets/p2-found-weights-and-biases-b.png",
+    "bytes": 92767,
+    "sha256": "30d3d40ab9fcaab83d27a11c0bfc623f05d7f832ac182d1ada83d7a977713a6e"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Second order thinking",
   "description": "A policy changes behavior, which then changes the outcome again.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4078,
+  "wordCount": 4039,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,8 @@
       "title": "Complex systems",
       "markdown": "courses/second-order-thinking/lessons/004.md",
       "sourceIds": [
-        "source-second-order-thinking-004",
-        "source-second-order-thinking-004-reading-1"
+        "source-second-order-thinking-004-p2-1",
+        "source-second-order-thinking-004-p2-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-complex-systems",
@@ -94,9 +94,10 @@
     "course-butterfly-effect"
   ],
   "assets": [
-    "shared-assets/pdv-324.png",
     "shared-assets/audit-jevons-threshold.png",
-    "shared-assets/audit-jevons-counterfactual.png"
+    "shared-assets/audit-jevons-counterfactual.png",
+    "shared-assets/p2-ext-complex-loops.png",
+    "shared-assets/p2-ext-complex-network.png"
   ],
   "sources": "courses/second-order-thinking/sources.json",
   "quizzes": "courses/second-order-thinking/quizzes.json",

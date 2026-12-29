@@ -3,7 +3,7 @@
   "title": "Semiconductor physics",
   "description": "Doping changes populations of mobile carriers. Electric fields can control conduction.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4239,
+  "wordCount": 4319,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,11 @@
       "title": "Transistor history",
       "markdown": "courses/semiconductor-physics/lessons/002.md",
       "sourceIds": [
-        "source-semiconductor-physics-002",
-        "source-semiconductor-physics-002-reading-1"
+        "source-semiconductor-physics-002-p2-1",
+        "source-semiconductor-physics-002-p2-2",
+        "source-semiconductor-physics-002-p2-3",
+        "source-semiconductor-physics-002-p2-4",
+        "source-semiconductor-physics-002-p2-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transistor-history",
@@ -100,7 +103,9 @@
     "shared-assets/p1final-semi-physics-bands.png",
     "shared-assets/p1final-semi-physics-gate.png",
     "shared-assets/p1final-semi-wafers-flow.png",
-    "shared-assets/p1final-semi-wafers-area.png"
+    "shared-assets/p1final-semi-wafers-area.png",
+    "shared-assets/p2-chip-history-timeline.png",
+    "shared-assets/p2-chip-history-integration.png"
   ],
   "sources": "courses/semiconductor-physics/sources.json",
   "quizzes": "courses/semiconductor-physics/quizzes.json",

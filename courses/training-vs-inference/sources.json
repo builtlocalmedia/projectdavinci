@@ -1,56 +1,74 @@
 [
   {
-    "id": "source-training-vs-inference-001",
-    "label": "api.oecd.ai",
-    "url": "https://api.oecd.ai/storage/policy-initiatives/May2026/117ojph5zkmpbabalb-IndiaAI%2BExpert%2BGroup%2BReport-First%2BEdition.pdf#page=137",
+    "id": "source-training-vs-inference-001-p2-1",
+    "label": "PyTorch — Automatic differentiation with torch.autograd",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
     "lessonId": "lesson-training-vs-inference-001"
   },
   {
-    "id": "source-training-vs-inference-002",
-    "label": "lightning.ai",
-    "url": "https://lightning.ai/pages/community/tutorial/distributed-training-guide/",
+    "id": "source-training-vs-inference-001-p2-2",
+    "label": "Hoffmann et al. — Training Compute-Optimal Large Language Models (2022)",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "lessonId": "lesson-training-vs-inference-001"
+  },
+  {
+    "id": "source-training-vs-inference-001-p2-3",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "lessonId": "lesson-training-vs-inference-001"
+  },
+  {
+    "id": "source-training-vs-inference-002-p2-1",
+    "label": "Narayanan and colleagues — Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM, 2021",
+    "url": "https://arxiv.org/abs/2104.04473",
     "lessonId": "lesson-training-vs-inference-002"
   },
   {
-    "id": "source-training-vs-inference-003",
-    "label": "cloud.google.com",
-    "url": "https://cloud.google.com/discover/inference-optimization",
+    "id": "source-training-vs-inference-002-p2-2",
+    "label": "Shoeybi and colleagues — Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism, 2019",
+    "url": "https://arxiv.org/abs/1909.08053",
+    "lessonId": "lesson-training-vs-inference-002"
+  },
+  {
+    "id": "source-training-vs-inference-002-p2-3",
+    "label": "NVIDIA NCCL — collective operations in distributed communication",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html",
+    "lessonId": "lesson-training-vs-inference-002"
+  },
+  {
+    "id": "source-training-vs-inference-003-p2-1",
+    "label": "Yu and colleagues — Orca: A Distributed Serving System for Transformer-Based Generative Models, 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
     "lessonId": "lesson-training-vs-inference-003"
   },
   {
-    "id": "source-training-vs-inference-004",
-    "label": "epoch.ai",
+    "id": "source-training-vs-inference-003-p2-2",
+    "label": "Kwon and colleagues — PagedAttention and vLLM memory management, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "lessonId": "lesson-training-vs-inference-003"
+  },
+  {
+    "id": "source-training-vs-inference-003-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-training-vs-inference-003"
+  },
+  {
+    "id": "source-training-vs-inference-004-p2-1",
+    "label": "Cottier and colleagues — The rising costs of training frontier AI models, 2024",
+    "url": "https://arxiv.org/abs/2405.21015",
+    "lessonId": "lesson-training-vs-inference-004"
+  },
+  {
+    "id": "source-training-vs-inference-004-p2-2",
+    "label": "Epoch AI — companion analysis of hardware, rental and R&D cost estimation, 2024",
     "url": "https://epoch.ai/publications/how-much-does-it-cost-to-train-frontier-ai-models",
     "lessonId": "lesson-training-vs-inference-004"
   },
   {
-    "id": "source-training-vs-inference-001-reading-1",
-    "label": "Wikipedia contributors · Training, validation, and test data sets (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1383340372",
-    "lessonId": "lesson-training-vs-inference-001"
-  },
-  {
-    "id": "source-training-vs-inference-002-reading-1",
-    "label": "Wikipedia contributors · Data parallelism (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392196844",
-    "lessonId": "lesson-training-vs-inference-002"
-  },
-  {
-    "id": "source-training-vs-inference-003-reading-1",
-    "label": "Wikipedia contributors · Model compression (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1352523580",
-    "lessonId": "lesson-training-vs-inference-003"
-  },
-  {
-    "id": "source-training-vs-inference-003-reading-2",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
-    "lessonId": "lesson-training-vs-inference-003"
-  },
-  {
-    "id": "source-training-vs-inference-004-reading-1",
-    "label": "Wikipedia contributors · GPT-3 (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392585613",
+    "id": "source-training-vs-inference-004-p2-3",
+    "label": "Hoffmann and colleagues — Training Compute-Optimal Large Language Models, 2022",
+    "url": "https://arxiv.org/abs/2203.15556",
     "lessonId": "lesson-training-vs-inference-004"
   }
 ]

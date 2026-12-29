@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/inference-optimization/course.json",
-    "bytes": 3522,
-    "sha256": "9875182938e330a116f0a0e578d484b98b4a2a4fd1ba26cfdf1971e5d5f35c07"
+    "bytes": 4014,
+    "sha256": "2fc8d8fccebcf8837df9f2b038881ff852d508c9286766420b880450d4e98935"
   },
   {
     "path": "courses/inference-optimization/lessons/001.md",
-    "bytes": 7702,
-    "sha256": "f88820d7c3d3cb8ad835a9d13b55fee12798ee4a8dbd82e3fcd5b4443bc1b35e"
+    "bytes": 6783,
+    "sha256": "4142a3c455940e33ac1dd18a0ba3b139ea666d38c524e426c3a4ca79acf5c394"
   },
   {
     "path": "courses/inference-optimization/lessons/002.md",
-    "bytes": 6349,
-    "sha256": "d41ea0945fd3dfb7fb1f05b1fb4ff1c637ab49fc8d75ff3a506a2c6107da1b84"
+    "bytes": 6848,
+    "sha256": "0625b1cd0c95b5b7976737e90ab31f9c6e17494778d6ecbc2ba05bb6fce3fab5"
   },
   {
     "path": "courses/inference-optimization/lessons/003.md",
-    "bytes": 7076,
-    "sha256": "b488a9c5830d2087b6e252105154961a40b288b9d46a6ede5789583d1fddde87"
+    "bytes": 6351,
+    "sha256": "e6939d519b8ad22370c6026445fa0cb709517342715c4a1cf7eb02343bf66307"
   },
   {
     "path": "courses/inference-optimization/lessons/004.md",
-    "bytes": 7680,
-    "sha256": "40b11ba4032ab13501c4bad01ce37359a6018da5fef09bea3dcc0a2d2e9afb34"
+    "bytes": 7008,
+    "sha256": "a66c4bf5d8ea794bc2514079542269df3d61bbea450c79c0292d9ce6d774e006"
   },
   {
     "path": "courses/inference-optimization/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/inference-optimization/sources.json",
-    "bytes": 2476,
-    "sha256": "31e7e6ff061b3fe795884f0406bfcdc36013f411574685332c0f98e4cbdf86f5"
+    "bytes": 2948,
+    "sha256": "5ff0f9ae26be62297ec70ee0b1ce410f447ce3e9440b39d61ca20fb327a608ae"
+  },
+  {
+    "path": "shared-assets/p2-found-context-windows-a.png",
+    "bytes": 73687,
+    "sha256": "16408d9652a1ef4df7f098745738077428b0c8ad52dc4bafa3fb4e0cec96b415"
+  },
+  {
+    "path": "shared-assets/p2-found-context-windows-b.png",
+    "bytes": 101225,
+    "sha256": "b1f20de617c5d000d88cb3e412e121232fbc854a2063feaf302b4144e20a7c18"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-1.png",
+    "bytes": 70936,
+    "sha256": "b8b8e9ba93b3c1613949f2278988de06bdc2b75057e89f929cc6f6569a0173ce"
+  },
+  {
+    "path": "shared-assets/p2-infra-high-bandwidth-memory-2.png",
+    "bytes": 70692,
+    "sha256": "b531bc3f244beaf9a9fe868e059f7a6452a5c1886a67f549116b0435b686684b"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-1.png",
+    "bytes": 69755,
+    "sha256": "45c612856b777313033bb2607c2d40af1015aab758bd0f7d32eb439982cd87da"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-economics-2.png",
+    "bytes": 71442,
+    "sha256": "60b274d070c9fa7a01ffd99a462ec0a0119695bf12e35ae15a7e90a13f4c00a9"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-1.png",
+    "bytes": 65758,
+    "sha256": "e01c9aac74d5c2f2d5d549a68294b9b3042481ead7d2cbe781df577291558100"
+  },
+  {
+    "path": "shared-assets/p2-infra-inference-optimization-2.png",
+    "bytes": 74098,
+    "sha256": "c61b7fbeffd5c876c449454fb5aae59c34fb43f5a11256022b5c0cee1fa32676"
   }
 ]

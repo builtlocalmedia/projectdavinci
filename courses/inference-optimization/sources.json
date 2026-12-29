@@ -1,62 +1,68 @@
 [
   {
-    "id": "source-inference-optimization-001",
-    "label": "cloud.google.com",
-    "url": "https://cloud.google.com/discover/inference-optimization",
+    "id": "source-inference-optimization-001-p2-1",
+    "label": "Yu and colleagues — Orca: A Distributed Serving System for Transformer-Based Generative Models, 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
     "lessonId": "lesson-inference-optimization-001"
   },
   {
-    "id": "source-inference-optimization-002",
-    "label": "www.micron.com",
-    "url": "https://www.micron.com/products/memory/hbm",
+    "id": "source-inference-optimization-001-p2-2",
+    "label": "Kwon and colleagues — PagedAttention and vLLM memory management, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "lessonId": "lesson-inference-optimization-001"
+  },
+  {
+    "id": "source-inference-optimization-001-p2-3",
+    "label": "Williams, Waterman and Patterson — Roofline performance model, 2009",
+    "url": "https://escholarship.org/uc/item/5tz795vq",
+    "lessonId": "lesson-inference-optimization-001"
+  },
+  {
+    "id": "source-inference-optimization-002-p2-1",
+    "label": "AMD — MI300X accelerator specifications: HBM3 capacity, interface and peak memory bandwidth",
+    "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
     "lessonId": "lesson-inference-optimization-002"
   },
   {
-    "id": "source-inference-optimization-003",
-    "label": "hsph.harvard.edu",
-    "url": "https://hsph.harvard.edu/advanced-learning-academy/news/context-window/",
+    "id": "source-inference-optimization-002-p2-2",
+    "label": "NVIDIA CUDA C++ Best Practices Guide — device memory traffic and effective bandwidth",
+    "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+    "lessonId": "lesson-inference-optimization-002"
+  },
+  {
+    "id": "source-inference-optimization-002-p2-3",
+    "label": "Kwon and colleagues — Efficient Memory Management for Large Language Model Serving with PagedAttention, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "lessonId": "lesson-inference-optimization-002"
+  },
+  {
+    "id": "source-inference-optimization-003-p2-1",
+    "label": "Vaswani et al. — Attention Is All You Need (2017)",
+    "url": "https://arxiv.org/abs/1706.03762",
     "lessonId": "lesson-inference-optimization-003"
   },
   {
-    "id": "source-inference-optimization-004",
-    "label": "hai.stanford.edu",
-    "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf?v=1763403967#page=65",
+    "id": "source-inference-optimization-003-p2-2",
+    "label": "Liu et al. — Lost in the Middle: How Language Models Use Long Contexts (2023)",
+    "url": "https://arxiv.org/abs/2307.03172",
+    "lessonId": "lesson-inference-optimization-003"
+  },
+  {
+    "id": "source-inference-optimization-004-p2-1",
+    "label": "Kwon and colleagues — vLLM and PagedAttention, 2023",
+    "url": "https://arxiv.org/abs/2309.06180",
     "lessonId": "lesson-inference-optimization-004"
   },
   {
-    "id": "source-inference-optimization-001-reading-1",
-    "label": "Wikipedia contributors · Model compression (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1352523580",
-    "lessonId": "lesson-inference-optimization-001"
+    "id": "source-inference-optimization-004-p2-2",
+    "label": "Yu and colleagues — Orca iteration-level scheduling, 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
+    "lessonId": "lesson-inference-optimization-004"
   },
   {
-    "id": "source-inference-optimization-001-reading-2",
-    "label": "Wikipedia contributors · Transformer (deep learning) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393570386",
-    "lessonId": "lesson-inference-optimization-001"
-  },
-  {
-    "id": "source-inference-optimization-002-reading-1",
-    "label": "Wikipedia contributors · High Bandwidth Memory (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388150425",
-    "lessonId": "lesson-inference-optimization-002"
-  },
-  {
-    "id": "source-inference-optimization-003-reading-1",
-    "label": "Wikipedia contributors · Context window (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391398194",
-    "lessonId": "lesson-inference-optimization-003"
-  },
-  {
-    "id": "source-inference-optimization-003-reading-2",
-    "label": "Wikipedia contributors · Prompt engineering (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392016786",
-    "lessonId": "lesson-inference-optimization-003"
-  },
-  {
-    "id": "source-inference-optimization-004-reading-1",
-    "label": "Wikipedia contributors · Generative pre-trained transformer (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388896214",
+    "id": "source-inference-optimization-004-p2-3",
+    "label": "MLCommons — end-to-end inference benchmarking and defined service scenarios",
+    "url": "https://mlcommons.org/2026/08/endtoend-inference/",
     "lessonId": "lesson-inference-optimization-004"
   }
 ]
