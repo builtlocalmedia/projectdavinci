@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-qatar",
   "title": "Qatar · Country profile",
-  "description": "How does a small state turn gas into a global relationship? Liquefaction lets gas travel by sea.",
+  "description": "How did a small peninsula become a major supplier of energy to distant countries? Qatar is a small peninsula extending from Arabia into the Persian Gulf.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-27.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5781,
+  "estimatedMinutes": 30,
+  "wordCount": 5966,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-qatar-001",
-      "title": "How does a small state turn gas into a global relationship?",
+      "title": "How did a small peninsula become a major supplier of energy to distant countries?",
       "lessonIds": [
         "lesson-atlas-qatar-001"
       ]
     },
     {
       "id": "chapter-atlas-qatar-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-qatar-002"
       ]
     },
     {
       "id": "chapter-atlas-qatar-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-qatar-003"
       ]
     },
     {
       "id": "chapter-atlas-qatar-004",
-      "title": "How Qatar earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-qatar-004"
       ]
     },
     {
       "id": "chapter-atlas-qatar-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-qatar-005"
       ]
     },
     {
       "id": "chapter-atlas-qatar-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-qatar-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-qatar-001",
-      "title": "How does a small state turn gas into a global relationship?",
+      "title": "How did a small peninsula become a major supplier of energy to distant countries?",
       "markdown": "courses/atlas-qatar/lessons/001.md",
       "sourceIds": [
         "source-atlas-qatar-001-1",
@@ -87,7 +87,7 @@
     },
     {
       "id": "lesson-atlas-qatar-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-qatar/lessons/002.md",
       "sourceIds": [
         "source-atlas-qatar-002-1",
@@ -102,7 +102,7 @@
     },
     {
       "id": "lesson-atlas-qatar-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-qatar/lessons/003.md",
       "sourceIds": [
         "source-atlas-qatar-003-1",
@@ -117,7 +117,7 @@
     },
     {
       "id": "lesson-atlas-qatar-004",
-      "title": "How Qatar earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-qatar/lessons/004.md",
       "sourceIds": [
         "source-atlas-qatar-004-1",
@@ -132,11 +132,12 @@
     },
     {
       "id": "lesson-atlas-qatar-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-qatar/lessons/005.md",
       "sourceIds": [
         "source-atlas-qatar-005-1",
-        "source-atlas-qatar-005-2"
+        "source-atlas-qatar-005-2",
+        "source-atlas-qatar-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",
@@ -147,7 +148,7 @@
     },
     {
       "id": "lesson-atlas-qatar-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-qatar/lessons/006.md",
       "sourceIds": [
         "source-atlas-qatar-006-1",

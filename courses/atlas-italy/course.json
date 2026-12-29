@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-italy",
   "title": "Italy · Country profile",
-  "description": "How can small firms compete in global manufacturing? A specialized district lets separate companies share nearby tooling, skills and suppliers.",
+  "description": "How did towns of small workshops become global manufacturing centers? Italy extends from the Alps into the Mediterranean.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-54.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5777,
+  "estimatedMinutes": 30,
+  "wordCount": 5967,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-italy-001",
-      "title": "How can small firms compete in global manufacturing?",
+      "title": "How did towns of small workshops become global manufacturing centers?",
       "lessonIds": [
         "lesson-atlas-italy-001"
       ]
     },
     {
       "id": "chapter-atlas-italy-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-italy-002"
       ]
     },
     {
       "id": "chapter-atlas-italy-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-italy-003"
       ]
     },
     {
       "id": "chapter-atlas-italy-004",
-      "title": "How Italy earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-italy-004"
       ]
     },
     {
       "id": "chapter-atlas-italy-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-italy-005"
       ]
     },
     {
       "id": "chapter-atlas-italy-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-italy-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-italy-001",
-      "title": "How can small firms compete in global manufacturing?",
+      "title": "How did towns of small workshops become global manufacturing centers?",
       "markdown": "courses/atlas-italy/lessons/001.md",
       "sourceIds": [
         "source-atlas-italy-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-italy-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-italy/lessons/002.md",
       "sourceIds": [
         "source-atlas-italy-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-italy-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-italy/lessons/003.md",
       "sourceIds": [
         "source-atlas-italy-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-italy-004",
-      "title": "How Italy earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-italy/lessons/004.md",
       "sourceIds": [
         "source-atlas-italy-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-italy-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-italy/lessons/005.md",
       "sourceIds": [
         "source-atlas-italy-005-1",
-        "source-atlas-italy-005-2"
+        "source-atlas-italy-005-2",
+        "source-atlas-italy-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-italy",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-italy-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-italy/lessons/006.md",
       "sourceIds": [
         "source-atlas-italy-006-1",

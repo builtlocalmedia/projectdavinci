@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-indonesia",
   "title": "Indonesia · Country profile",
-  "description": "How does a government govern distance across thousands of islands? Shipping between domestic markets can involve more handling than some international trades.",
+  "description": "What holds a country of thousands of islands together? Indonesia spans an island chain between the Indian and Pacific oceans.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-37.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 28,
-  "wordCount": 5538,
+  "estimatedMinutes": 29,
+  "wordCount": 5767,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-indonesia-001",
-      "title": "How does a government govern distance across thousands of islands?",
+      "title": "What holds a country of thousands of islands together?",
       "lessonIds": [
         "lesson-atlas-indonesia-001"
       ]
     },
     {
       "id": "chapter-atlas-indonesia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-indonesia-002"
       ]
     },
     {
       "id": "chapter-atlas-indonesia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-indonesia-003"
       ]
     },
     {
       "id": "chapter-atlas-indonesia-004",
-      "title": "How Indonesia earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-indonesia-004"
       ]
     },
     {
       "id": "chapter-atlas-indonesia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-indonesia-005"
       ]
     },
     {
       "id": "chapter-atlas-indonesia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-indonesia-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-indonesia-001",
-      "title": "How does a government govern distance across thousands of islands?",
+      "title": "What holds a country of thousands of islands together?",
       "markdown": "courses/atlas-indonesia/lessons/001.md",
       "sourceIds": [
         "source-atlas-indonesia-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-indonesia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-indonesia/lessons/002.md",
       "sourceIds": [
         "source-atlas-indonesia-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-indonesia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-indonesia/lessons/003.md",
       "sourceIds": [
         "source-atlas-indonesia-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-indonesia-004",
-      "title": "How Indonesia earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-indonesia/lessons/004.md",
       "sourceIds": [
         "source-atlas-indonesia-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-indonesia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-indonesia/lessons/005.md",
       "sourceIds": [
         "source-atlas-indonesia-005-1",
-        "source-atlas-indonesia-005-2"
+        "source-atlas-indonesia-005-2",
+        "source-atlas-indonesia-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-indonesia",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-indonesia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-indonesia/lessons/006.md",
       "sourceIds": [
         "source-atlas-indonesia-006-1",

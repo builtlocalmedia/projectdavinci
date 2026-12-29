@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-ukraine",
   "title": "Ukraine · Country profile",
-  "description": "Why can a port closure cut farm income far inland? A trader works backward from a destination price, subtracting insurance, freight and handling.",
+  "description": "How does access to the Black Sea shape life on farms far inland? Ukraine stretches from the Carpathian Mountains across fertile plains toward the Black Sea.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-19.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5608,
+  "estimatedMinutes": 30,
+  "wordCount": 5845,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-ukraine-001",
-      "title": "Why can a port closure cut farm income far inland?",
+      "title": "How does access to the Black Sea shape life on farms far inland?",
       "lessonIds": [
         "lesson-atlas-ukraine-001"
       ]
     },
     {
       "id": "chapter-atlas-ukraine-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-ukraine-002"
       ]
     },
     {
       "id": "chapter-atlas-ukraine-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-ukraine-003"
       ]
     },
     {
       "id": "chapter-atlas-ukraine-004",
-      "title": "How Ukraine earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-ukraine-004"
       ]
     },
     {
       "id": "chapter-atlas-ukraine-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-ukraine-005"
       ]
     },
     {
       "id": "chapter-atlas-ukraine-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-ukraine-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-ukraine-001",
-      "title": "Why can a port closure cut farm income far inland?",
+      "title": "How does access to the Black Sea shape life on farms far inland?",
       "markdown": "courses/atlas-ukraine/lessons/001.md",
       "sourceIds": [
         "source-atlas-ukraine-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-ukraine-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-ukraine/lessons/002.md",
       "sourceIds": [
         "source-atlas-ukraine-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-ukraine-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-ukraine/lessons/003.md",
       "sourceIds": [
         "source-atlas-ukraine-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-ukraine-004",
-      "title": "How Ukraine earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-ukraine/lessons/004.md",
       "sourceIds": [
         "source-atlas-ukraine-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-ukraine-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-ukraine/lessons/005.md",
       "sourceIds": [
         "source-atlas-ukraine-005-1",
-        "source-atlas-ukraine-005-2"
+        "source-atlas-ukraine-005-2",
+        "source-atlas-ukraine-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ukraine",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-ukraine-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-ukraine/lessons/006.md",
       "sourceIds": [
         "source-atlas-ukraine-006-1",

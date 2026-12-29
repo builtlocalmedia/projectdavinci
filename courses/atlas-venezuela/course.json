@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-venezuela",
   "title": "Venezuela · Country profile",
-  "description": "When does a barrel underground become spendable income? Much of the Orinoco resource is exceptionally heavy.",
+  "description": "Why have vast oil deposits failed to guarantee prosperity for Venezuelans? Venezuela faces the Caribbean from the northern edge of South America.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-9.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5795,
+  "estimatedMinutes": 31,
+  "wordCount": 6035,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-venezuela-001",
-      "title": "When does a barrel underground become spendable income?",
+      "title": "Why have vast oil deposits failed to guarantee prosperity for Venezuelans?",
       "lessonIds": [
         "lesson-atlas-venezuela-001"
       ]
     },
     {
       "id": "chapter-atlas-venezuela-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-venezuela-002"
       ]
     },
     {
       "id": "chapter-atlas-venezuela-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-venezuela-003"
       ]
     },
     {
       "id": "chapter-atlas-venezuela-004",
-      "title": "How Venezuela earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-venezuela-004"
       ]
     },
     {
       "id": "chapter-atlas-venezuela-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-venezuela-005"
       ]
     },
     {
       "id": "chapter-atlas-venezuela-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-venezuela-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-venezuela-001",
-      "title": "When does a barrel underground become spendable income?",
+      "title": "Why have vast oil deposits failed to guarantee prosperity for Venezuelans?",
       "markdown": "courses/atlas-venezuela/lessons/001.md",
       "sourceIds": [
         "source-atlas-venezuela-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-venezuela-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-venezuela/lessons/002.md",
       "sourceIds": [
         "source-atlas-venezuela-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-venezuela-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-venezuela/lessons/003.md",
       "sourceIds": [
         "source-atlas-venezuela-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-venezuela-004",
-      "title": "How Venezuela earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-venezuela/lessons/004.md",
       "sourceIds": [
         "source-atlas-venezuela-004-1",
@@ -130,12 +130,13 @@
     },
     {
       "id": "lesson-atlas-venezuela-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-venezuela/lessons/005.md",
       "sourceIds": [
         "source-atlas-venezuela-005-1",
         "source-atlas-venezuela-005-2",
-        "source-atlas-venezuela-005-3"
+        "source-atlas-venezuela-005-3",
+        "source-atlas-venezuela-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-venezuela",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-venezuela-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-venezuela/lessons/006.md",
       "sourceIds": [
         "source-atlas-venezuela-006-1",

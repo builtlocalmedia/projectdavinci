@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-greece",
   "title": "Greece · Country profile",
-  "description": "How can a fleet be national while its ships sail elsewhere? A ship can be owned, managed, financed, registered and crewed in different jurisdictions.",
+  "description": "How did a mountainous country of islands and peninsulas become a global shipping power? Greece lies at the southern end of the Balkan Peninsula, where mountain ridges give way to sheltered bays and islands spread across the Aegean.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-57.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5687,
+  "estimatedMinutes": 30,
+  "wordCount": 5877,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-greece-001",
-      "title": "How can a fleet be national while its ships sail elsewhere?",
+      "title": "How did a mountainous country of islands and peninsulas become a global shipping power?",
       "lessonIds": [
         "lesson-atlas-greece-001"
       ]
     },
     {
       "id": "chapter-atlas-greece-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-greece-002"
       ]
     },
     {
       "id": "chapter-atlas-greece-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-greece-003"
       ]
     },
     {
       "id": "chapter-atlas-greece-004",
-      "title": "How Greece earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-greece-004"
       ]
     },
     {
       "id": "chapter-atlas-greece-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-greece-005"
       ]
     },
     {
       "id": "chapter-atlas-greece-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-greece-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-greece-001",
-      "title": "How can a fleet be national while its ships sail elsewhere?",
+      "title": "How did a mountainous country of islands and peninsulas become a global shipping power?",
       "markdown": "courses/atlas-greece/lessons/001.md",
       "sourceIds": [
         "source-atlas-greece-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-greece-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-greece/lessons/002.md",
       "sourceIds": [
         "source-atlas-greece-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-greece-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-greece/lessons/003.md",
       "sourceIds": [
         "source-atlas-greece-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-greece-004",
-      "title": "How Greece earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-greece/lessons/004.md",
       "sourceIds": [
         "source-atlas-greece-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-greece-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-greece/lessons/005.md",
       "sourceIds": [
         "source-atlas-greece-005-1",
-        "source-atlas-greece-005-2"
+        "source-atlas-greece-005-2",
+        "source-atlas-greece-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-greece-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-greece/lessons/006.md",
       "sourceIds": [
         "source-atlas-greece-006-1",

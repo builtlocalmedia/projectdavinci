@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-argentina",
   "title": "Argentina · Country profile",
-  "description": "Why can a food exporter face a shortage of dollars? A harvest earns foreign currency at particular times of year.",
+  "description": "How did a country famous for feeding the world come to struggle for dollars? South of Brazil, Argentina stretches from subtropical forests to the windswept plains of Patagonia.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-8.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5675,
+  "estimatedMinutes": 30,
+  "wordCount": 5880,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-argentina-001",
-      "title": "Why can a food exporter face a shortage of dollars?",
+      "title": "How did a country famous for feeding the world come to struggle for dollars?",
       "lessonIds": [
         "lesson-atlas-argentina-001"
       ]
     },
     {
       "id": "chapter-atlas-argentina-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-argentina-002"
       ]
     },
     {
       "id": "chapter-atlas-argentina-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-argentina-003"
       ]
     },
     {
       "id": "chapter-atlas-argentina-004",
-      "title": "How Argentina earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-argentina-004"
       ]
     },
     {
       "id": "chapter-atlas-argentina-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-argentina-005"
       ]
     },
     {
       "id": "chapter-atlas-argentina-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-argentina-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-argentina-001",
-      "title": "Why can a food exporter face a shortage of dollars?",
+      "title": "How did a country famous for feeding the world come to struggle for dollars?",
       "markdown": "courses/atlas-argentina/lessons/001.md",
       "sourceIds": [
         "source-atlas-argentina-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-argentina-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-argentina/lessons/002.md",
       "sourceIds": [
         "source-atlas-argentina-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-argentina-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-argentina/lessons/003.md",
       "sourceIds": [
         "source-atlas-argentina-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-argentina-004",
-      "title": "How Argentina earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-argentina/lessons/004.md",
       "sourceIds": [
         "source-atlas-argentina-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-argentina-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-argentina/lessons/005.md",
       "sourceIds": [
         "source-atlas-argentina-005-1",
-        "source-atlas-argentina-005-2"
+        "source-atlas-argentina-005-2",
+        "source-atlas-argentina-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-argentina",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-argentina-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-argentina/lessons/006.md",
       "sourceIds": [
         "source-atlas-argentina-006-1",

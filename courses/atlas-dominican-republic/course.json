@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-dominican-republic",
   "title": "Dominican Republic · Country profile",
-  "description": "Who keeps the proceeds from a resort stay? A room sold overseas can pay local wages, imported food suppliers, international booking platforms and foreign owners.",
+  "description": "How did a Caribbean sugar economy become a destination for millions of travelers? The Dominican Republic occupies the eastern portion of Hispaniola, sharing the island with Haiti.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-5.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5949,
+  "estimatedMinutes": 31,
+  "wordCount": 6143,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-dominican-republic-001",
-      "title": "Who keeps the proceeds from a resort stay?",
+      "title": "How did a Caribbean sugar economy become a destination for millions of travelers?",
       "lessonIds": [
         "lesson-atlas-dominican-republic-001"
       ]
     },
     {
       "id": "chapter-atlas-dominican-republic-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-dominican-republic-002"
       ]
     },
     {
       "id": "chapter-atlas-dominican-republic-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-dominican-republic-003"
       ]
     },
     {
       "id": "chapter-atlas-dominican-republic-004",
-      "title": "How Dominican Republic earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-dominican-republic-004"
       ]
     },
     {
       "id": "chapter-atlas-dominican-republic-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-dominican-republic-005"
       ]
     },
     {
       "id": "chapter-atlas-dominican-republic-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-dominican-republic-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-dominican-republic-001",
-      "title": "Who keeps the proceeds from a resort stay?",
+      "title": "How did a Caribbean sugar economy become a destination for millions of travelers?",
       "markdown": "courses/atlas-dominican-republic/lessons/001.md",
       "sourceIds": [
         "source-atlas-dominican-republic-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-dominican-republic-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-dominican-republic/lessons/002.md",
       "sourceIds": [
         "source-atlas-dominican-republic-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-dominican-republic-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-dominican-republic/lessons/003.md",
       "sourceIds": [
         "source-atlas-dominican-republic-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-dominican-republic-004",
-      "title": "How Dominican Republic earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-dominican-republic/lessons/004.md",
       "sourceIds": [
         "source-atlas-dominican-republic-004-1",
@@ -130,12 +130,13 @@
     },
     {
       "id": "lesson-atlas-dominican-republic-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-dominican-republic/lessons/005.md",
       "sourceIds": [
         "source-atlas-dominican-republic-005-1",
         "source-atlas-dominican-republic-005-2",
-        "source-atlas-dominican-republic-005-3"
+        "source-atlas-dominican-republic-005-3",
+        "source-atlas-dominican-republic-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-dominican-republic",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-dominican-republic-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-dominican-republic/lessons/006.md",
       "sourceIds": [
         "source-atlas-dominican-republic-006-1",

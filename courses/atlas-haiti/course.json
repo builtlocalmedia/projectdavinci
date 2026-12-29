@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-haiti",
   "title": "Haiti · Country profile",
-  "description": "Why do two halves of an island have different economic histories? Start with the mountain barriers, then compare the colonial economies and paths to independence on either side of Hispaniola.",
+  "description": "How did two countries sharing one Caribbean island follow such different paths? Haiti occupies the mountainous western portion of Hispaniola.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-4.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5694,
+  "estimatedMinutes": 30,
+  "wordCount": 5891,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-haiti-001",
-      "title": "Why do two halves of an island have different economic histories?",
+      "title": "How did two countries sharing one Caribbean island follow such different paths?",
       "lessonIds": [
         "lesson-atlas-haiti-001"
       ]
     },
     {
       "id": "chapter-atlas-haiti-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-haiti-002"
       ]
     },
     {
       "id": "chapter-atlas-haiti-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-haiti-003"
       ]
     },
     {
       "id": "chapter-atlas-haiti-004",
-      "title": "How Haiti earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-haiti-004"
       ]
     },
     {
       "id": "chapter-atlas-haiti-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-haiti-005"
       ]
     },
     {
       "id": "chapter-atlas-haiti-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-haiti-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-haiti-001",
-      "title": "Why do two halves of an island have different economic histories?",
+      "title": "How did two countries sharing one Caribbean island follow such different paths?",
       "markdown": "courses/atlas-haiti/lessons/001.md",
       "sourceIds": [
         "source-atlas-haiti-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-haiti-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-haiti/lessons/002.md",
       "sourceIds": [
         "source-atlas-haiti-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-haiti-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-haiti/lessons/003.md",
       "sourceIds": [
         "source-atlas-haiti-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-haiti-004",
-      "title": "How Haiti earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-haiti/lessons/004.md",
       "sourceIds": [
         "source-atlas-haiti-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-haiti-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-haiti/lessons/005.md",
       "sourceIds": [
         "source-atlas-haiti-005-1",
-        "source-atlas-haiti-005-2"
+        "source-atlas-haiti-005-2",
+        "source-atlas-haiti-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-haiti",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-haiti-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-haiti/lessons/006.md",
       "sourceIds": [
         "source-atlas-haiti-006-1",

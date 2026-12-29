@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-ethiopia",
   "title": "Ethiopia · Country profile",
-  "description": "What does access to the sea cost a highland economy? Follow coffee from an inland collection point through a border crossing to Djibouti.",
+  "description": "How does a highland nation reach the world after losing its coastline? Ethiopia rises from the lowlands of the Horn of Africa into a highland interior where farming communities and kingdoms developed over centuries.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-44.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5650,
+  "estimatedMinutes": 30,
+  "wordCount": 5840,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-ethiopia-001",
-      "title": "What does access to the sea cost a highland economy?",
+      "title": "How does a highland nation reach the world after losing its coastline?",
       "lessonIds": [
         "lesson-atlas-ethiopia-001"
       ]
     },
     {
       "id": "chapter-atlas-ethiopia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-ethiopia-002"
       ]
     },
     {
       "id": "chapter-atlas-ethiopia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-ethiopia-003"
       ]
     },
     {
       "id": "chapter-atlas-ethiopia-004",
-      "title": "How Ethiopia earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-ethiopia-004"
       ]
     },
     {
       "id": "chapter-atlas-ethiopia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-ethiopia-005"
       ]
     },
     {
       "id": "chapter-atlas-ethiopia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-ethiopia-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-ethiopia-001",
-      "title": "What does access to the sea cost a highland economy?",
+      "title": "How does a highland nation reach the world after losing its coastline?",
       "markdown": "courses/atlas-ethiopia/lessons/001.md",
       "sourceIds": [
         "source-atlas-ethiopia-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-ethiopia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-ethiopia/lessons/002.md",
       "sourceIds": [
         "source-atlas-ethiopia-002-1",
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-ethiopia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-ethiopia/lessons/003.md",
       "sourceIds": [
         "source-atlas-ethiopia-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-ethiopia-004",
-      "title": "How Ethiopia earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-ethiopia/lessons/004.md",
       "sourceIds": [
         "source-atlas-ethiopia-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-ethiopia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-ethiopia/lessons/005.md",
       "sourceIds": [
         "source-atlas-ethiopia-005-1",
-        "source-atlas-ethiopia-005-2"
+        "source-atlas-ethiopia-005-2",
+        "source-atlas-ethiopia-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ethiopia",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-ethiopia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-ethiopia/lessons/006.md",
       "sourceIds": [
         "source-atlas-ethiopia-006-1",

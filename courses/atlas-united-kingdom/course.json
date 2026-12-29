@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-united-kingdom",
   "title": "United Kingdom · Country profile",
-  "description": "What replaces the factory in a trading nation? A financial contract, insurance policy or engineering design can be sold abroad without crossing a customs checkpoint in a container.",
+  "description": "How did a birthplace of industrialization become a major exporter of services? The United Kingdom brings together England, Scotland, Wales and Northern Ireland.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-15.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5825,
+  "estimatedMinutes": 31,
+  "wordCount": 6037,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-united-kingdom-001",
-      "title": "What replaces the factory in a trading nation?",
+      "title": "How did a birthplace of industrialization become a major exporter of services?",
       "lessonIds": [
         "lesson-atlas-united-kingdom-001"
       ]
     },
     {
       "id": "chapter-atlas-united-kingdom-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-united-kingdom-002"
       ]
     },
     {
       "id": "chapter-atlas-united-kingdom-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-united-kingdom-003"
       ]
     },
     {
       "id": "chapter-atlas-united-kingdom-004",
-      "title": "How United Kingdom earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-united-kingdom-004"
       ]
     },
     {
       "id": "chapter-atlas-united-kingdom-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-united-kingdom-005"
       ]
     },
     {
       "id": "chapter-atlas-united-kingdom-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-united-kingdom-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-united-kingdom-001",
-      "title": "What replaces the factory in a trading nation?",
+      "title": "How did a birthplace of industrialization become a major exporter of services?",
       "markdown": "courses/atlas-united-kingdom/lessons/001.md",
       "sourceIds": [
         "source-atlas-united-kingdom-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-united-kingdom-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-united-kingdom/lessons/002.md",
       "sourceIds": [
         "source-atlas-united-kingdom-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-united-kingdom-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-united-kingdom/lessons/003.md",
       "sourceIds": [
         "source-atlas-united-kingdom-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-united-kingdom-004",
-      "title": "How United Kingdom earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-united-kingdom/lessons/004.md",
       "sourceIds": [
         "source-atlas-united-kingdom-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-united-kingdom-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-united-kingdom/lessons/005.md",
       "sourceIds": [
         "source-atlas-united-kingdom-005-1",
-        "source-atlas-united-kingdom-005-2"
+        "source-atlas-united-kingdom-005-2",
+        "source-atlas-united-kingdom-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-united-kingdom",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-united-kingdom-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-united-kingdom/lessons/006.md",
       "sourceIds": [
         "source-atlas-united-kingdom-006-1",

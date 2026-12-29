@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-bangladesh",
   "title": "Bangladesh · Country profile",
-  "description": "Why do delivery dates matter to the economy of a river delta? Garment factories sell against seasonal retail calendars.",
+  "description": "How did a country built by rivers become a global center of clothing production? Bangladesh lies where great rivers descending from the Himalayas spread across a low plain before reaching the Bay of Bengal.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-42.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5722,
+  "estimatedMinutes": 30,
+  "wordCount": 5935,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-bangladesh-001",
-      "title": "Why do delivery dates matter to the economy of a river delta?",
+      "title": "How did a country built by rivers become a global center of clothing production?",
       "lessonIds": [
         "lesson-atlas-bangladesh-001"
       ]
     },
     {
       "id": "chapter-atlas-bangladesh-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-bangladesh-002"
       ]
     },
     {
       "id": "chapter-atlas-bangladesh-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-bangladesh-003"
       ]
     },
     {
       "id": "chapter-atlas-bangladesh-004",
-      "title": "How Bangladesh earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-bangladesh-004"
       ]
     },
     {
       "id": "chapter-atlas-bangladesh-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-bangladesh-005"
       ]
     },
     {
       "id": "chapter-atlas-bangladesh-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-bangladesh-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-bangladesh-001",
-      "title": "Why do delivery dates matter to the economy of a river delta?",
+      "title": "How did a country built by rivers become a global center of clothing production?",
       "markdown": "courses/atlas-bangladesh/lessons/001.md",
       "sourceIds": [
         "source-atlas-bangladesh-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-bangladesh-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-bangladesh/lessons/002.md",
       "sourceIds": [
         "source-atlas-bangladesh-002-1",
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-bangladesh-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-bangladesh/lessons/003.md",
       "sourceIds": [
         "source-atlas-bangladesh-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-bangladesh-004",
-      "title": "How Bangladesh earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-bangladesh/lessons/004.md",
       "sourceIds": [
         "source-atlas-bangladesh-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-bangladesh-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-bangladesh/lessons/005.md",
       "sourceIds": [
         "source-atlas-bangladesh-005-1",
-        "source-atlas-bangladesh-005-2"
+        "source-atlas-bangladesh-005-2",
+        "source-atlas-bangladesh-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-bangladesh",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-bangladesh-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-bangladesh/lessons/006.md",
       "sourceIds": [
         "source-atlas-bangladesh-006-1",

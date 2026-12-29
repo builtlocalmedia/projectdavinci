@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-australia",
   "title": "Australia · Country profile",
-  "description": "How can demand in East Asia affect a household in Perth? An increase in steel demand can lift iron ore receipts, mining investment, wages and state royalties.",
+  "description": "How did Australia’s remote western coast become so closely tied to East Asia? Australia occupies a continent between the Indian and Pacific oceans.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-49.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5724,
+  "estimatedMinutes": 30,
+  "wordCount": 5927,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-australia-001",
-      "title": "How can demand in East Asia affect a household in Perth?",
+      "title": "How did Australia’s remote western coast become so closely tied to East Asia?",
       "lessonIds": [
         "lesson-atlas-australia-001"
       ]
     },
     {
       "id": "chapter-atlas-australia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-australia-002"
       ]
     },
     {
       "id": "chapter-atlas-australia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-australia-003"
       ]
     },
     {
       "id": "chapter-atlas-australia-004",
-      "title": "How Australia earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-australia-004"
       ]
     },
     {
       "id": "chapter-atlas-australia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-australia-005"
       ]
     },
     {
       "id": "chapter-atlas-australia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-australia-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-australia-001",
-      "title": "How can demand in East Asia affect a household in Perth?",
+      "title": "How did Australia’s remote western coast become so closely tied to East Asia?",
       "markdown": "courses/atlas-australia/lessons/001.md",
       "sourceIds": [
         "source-atlas-australia-001-1",
@@ -87,7 +87,7 @@
     },
     {
       "id": "lesson-atlas-australia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-australia/lessons/002.md",
       "sourceIds": [
         "source-atlas-australia-002-1"
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-australia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-australia/lessons/003.md",
       "sourceIds": [
         "source-atlas-australia-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-australia-004",
-      "title": "How Australia earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-australia/lessons/004.md",
       "sourceIds": [
         "source-atlas-australia-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-australia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-australia/lessons/005.md",
       "sourceIds": [
         "source-atlas-australia-005-1",
-        "source-atlas-australia-005-2"
+        "source-atlas-australia-005-2",
+        "source-atlas-australia-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-australia",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-australia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-australia/lessons/006.md",
       "sourceIds": [
         "source-atlas-australia-006-1",

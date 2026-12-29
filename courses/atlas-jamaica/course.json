@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-jamaica",
   "title": "Jamaica · Country profile",
-  "description": "Can one island export both an experience and a mineral? Tourism sells access to the coast while bauxite and alumina depend on mines, energy and bulk terminals.",
+  "description": "How did one Caribbean island build livelihoods around beaches and an aluminum ore? Jamaica rises steeply from the Caribbean south of Cuba.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-6.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5693,
+  "estimatedMinutes": 30,
+  "wordCount": 5873,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-jamaica-001",
-      "title": "Can one island export both an experience and a mineral?",
+      "title": "How did one Caribbean island build livelihoods around beaches and an aluminum ore?",
       "lessonIds": [
         "lesson-atlas-jamaica-001"
       ]
     },
     {
       "id": "chapter-atlas-jamaica-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-jamaica-002"
       ]
     },
     {
       "id": "chapter-atlas-jamaica-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-jamaica-003"
       ]
     },
     {
       "id": "chapter-atlas-jamaica-004",
-      "title": "How Jamaica earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-jamaica-004"
       ]
     },
     {
       "id": "chapter-atlas-jamaica-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-jamaica-005"
       ]
     },
     {
       "id": "chapter-atlas-jamaica-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-jamaica-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-jamaica-001",
-      "title": "Can one island export both an experience and a mineral?",
+      "title": "How did one Caribbean island build livelihoods around beaches and an aluminum ore?",
       "markdown": "courses/atlas-jamaica/lessons/001.md",
       "sourceIds": [
         "source-atlas-jamaica-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-jamaica-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-jamaica/lessons/002.md",
       "sourceIds": [
         "source-atlas-jamaica-002-1",
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-jamaica-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-jamaica/lessons/003.md",
       "sourceIds": [
         "source-atlas-jamaica-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-jamaica-004",
-      "title": "How Jamaica earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-jamaica/lessons/004.md",
       "sourceIds": [
         "source-atlas-jamaica-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-jamaica-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-jamaica/lessons/005.md",
       "sourceIds": [
         "source-atlas-jamaica-005-1",
-        "source-atlas-jamaica-005-2"
+        "source-atlas-jamaica-005-2",
+        "source-atlas-jamaica-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-jamaica-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-jamaica/lessons/006.md",
       "sourceIds": [
         "source-atlas-jamaica-006-1",

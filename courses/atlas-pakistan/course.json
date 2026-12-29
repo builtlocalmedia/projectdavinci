@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-pakistan",
   "title": "Pakistan · Country profile",
-  "description": "How can a cotton harvest affect access to foreign currency? Textile exporters need fiber, dependable electricity and imported machinery.",
+  "description": "How does water from the mountains connect Pakistani farmers to clothing stores abroad? The Indus River runs from mountain country in the north toward the Arabian Sea.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-41.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5916,
+  "estimatedMinutes": 31,
+  "wordCount": 6141,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-pakistan-001",
-      "title": "How can a cotton harvest affect access to foreign currency?",
+      "title": "How does water from the mountains connect Pakistani farmers to clothing stores abroad?",
       "lessonIds": [
         "lesson-atlas-pakistan-001"
       ]
     },
     {
       "id": "chapter-atlas-pakistan-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-pakistan-002"
       ]
     },
     {
       "id": "chapter-atlas-pakistan-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-pakistan-003"
       ]
     },
     {
       "id": "chapter-atlas-pakistan-004",
-      "title": "How Pakistan earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-pakistan-004"
       ]
     },
     {
       "id": "chapter-atlas-pakistan-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-pakistan-005"
       ]
     },
     {
       "id": "chapter-atlas-pakistan-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-pakistan-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-pakistan-001",
-      "title": "How can a cotton harvest affect access to foreign currency?",
+      "title": "How does water from the mountains connect Pakistani farmers to clothing stores abroad?",
       "markdown": "courses/atlas-pakistan/lessons/001.md",
       "sourceIds": [
         "source-atlas-pakistan-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-pakistan-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-pakistan/lessons/002.md",
       "sourceIds": [
         "source-atlas-pakistan-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-pakistan-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-pakistan/lessons/003.md",
       "sourceIds": [
         "source-atlas-pakistan-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-pakistan-004",
-      "title": "How Pakistan earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-pakistan/lessons/004.md",
       "sourceIds": [
         "source-atlas-pakistan-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-pakistan-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-pakistan/lessons/005.md",
       "sourceIds": [
         "source-atlas-pakistan-005-1",
-        "source-atlas-pakistan-005-2"
+        "source-atlas-pakistan-005-2",
+        "source-atlas-pakistan-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-pakistan",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-pakistan-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-pakistan/lessons/006.md",
       "sourceIds": [
         "source-atlas-pakistan-006-1",

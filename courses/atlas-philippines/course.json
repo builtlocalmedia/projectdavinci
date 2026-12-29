@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-philippines",
   "title": "Philippines · Country profile",
-  "description": "What does a worker overseas contribute to the home economy? Remittances fund consumption, education and housing while offshore services bring work to domestic cities.",
+  "description": "How do Filipinos working overseas shape life back home? The Philippines is an archipelago in the western Pacific.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 6,
   "lessonCount": 6,
   "estimatedMinutes": 29,
-  "wordCount": 5609,
+  "wordCount": 5799,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-philippines-001",
-      "title": "What does a worker overseas contribute to the home economy?",
+      "title": "How do Filipinos working overseas shape life back home?",
       "lessonIds": [
         "lesson-atlas-philippines-001"
       ]
     },
     {
       "id": "chapter-atlas-philippines-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-philippines-002"
       ]
     },
     {
       "id": "chapter-atlas-philippines-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-philippines-003"
       ]
     },
     {
       "id": "chapter-atlas-philippines-004",
-      "title": "How Philippines earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-philippines-004"
       ]
     },
     {
       "id": "chapter-atlas-philippines-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-philippines-005"
       ]
     },
     {
       "id": "chapter-atlas-philippines-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-philippines-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-philippines-001",
-      "title": "What does a worker overseas contribute to the home economy?",
+      "title": "How do Filipinos working overseas shape life back home?",
       "markdown": "courses/atlas-philippines/lessons/001.md",
       "sourceIds": [
         "source-atlas-philippines-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-philippines-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-philippines/lessons/002.md",
       "sourceIds": [
         "source-atlas-philippines-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-philippines-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-philippines/lessons/003.md",
       "sourceIds": [
         "source-atlas-philippines-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-philippines-004",
-      "title": "How Philippines earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-philippines/lessons/004.md",
       "sourceIds": [
         "source-atlas-philippines-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-philippines-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-philippines/lessons/005.md",
       "sourceIds": [
         "source-atlas-philippines-005-1",
-        "source-atlas-philippines-005-2"
+        "source-atlas-philippines-005-2",
+        "source-atlas-philippines-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-philippines",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-philippines-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-philippines/lessons/006.md",
       "sourceIds": [
         "source-atlas-philippines-006-1",

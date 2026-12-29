@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-germany",
   "title": "Germany · Country profile",
-  "description": "Why can a low river become an industrial shock? A chemical plant along the Rhine buys inputs and ships finished products in bulk.",
+  "description": "How did a river become so important to one of the world’s great manufacturing economies? Germany occupies the heart of northern Europe.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-13.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5966,
+  "estimatedMinutes": 31,
+  "wordCount": 6167,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-germany-001",
-      "title": "Why can a low river become an industrial shock?",
+      "title": "How did a river become so important to one of the world’s great manufacturing economies?",
       "lessonIds": [
         "lesson-atlas-germany-001"
       ]
     },
     {
       "id": "chapter-atlas-germany-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-germany-002"
       ]
     },
     {
       "id": "chapter-atlas-germany-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-germany-003"
       ]
     },
     {
       "id": "chapter-atlas-germany-004",
-      "title": "How Germany earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-germany-004"
       ]
     },
     {
       "id": "chapter-atlas-germany-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-germany-005"
       ]
     },
     {
       "id": "chapter-atlas-germany-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-germany-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-germany-001",
-      "title": "Why can a low river become an industrial shock?",
+      "title": "How did a river become so important to one of the world’s great manufacturing economies?",
       "markdown": "courses/atlas-germany/lessons/001.md",
       "sourceIds": [
         "source-atlas-germany-001-1",
@@ -87,7 +87,7 @@
     },
     {
       "id": "lesson-atlas-germany-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-germany/lessons/002.md",
       "sourceIds": [
         "source-atlas-germany-002-1",
@@ -102,7 +102,7 @@
     },
     {
       "id": "lesson-atlas-germany-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-germany/lessons/003.md",
       "sourceIds": [
         "source-atlas-germany-003-1",
@@ -117,7 +117,7 @@
     },
     {
       "id": "lesson-atlas-germany-004",
-      "title": "How Germany earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-germany/lessons/004.md",
       "sourceIds": [
         "source-atlas-germany-004-1",
@@ -132,11 +132,12 @@
     },
     {
       "id": "lesson-atlas-germany-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-germany/lessons/005.md",
       "sourceIds": [
         "source-atlas-germany-005-1",
-        "source-atlas-germany-005-2"
+        "source-atlas-germany-005-2",
+        "source-atlas-germany-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-germany",
@@ -147,7 +148,7 @@
     },
     {
       "id": "lesson-atlas-germany-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-germany/lessons/006.md",
       "sourceIds": [
         "source-atlas-germany-006-1",

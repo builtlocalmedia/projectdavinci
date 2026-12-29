@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-new-zealand",
   "title": "New Zealand · Country profile",
-  "description": "How does a remote producer export perishable value? Turning milk into powder removes much of the water and extends storage life.",
+  "description": "How did farmers in the South Pacific find customers on the other side of the world? New Zealand lies in the southwestern Pacific, separated from Australia by the Tasman Sea.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-50.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5770,
+  "estimatedMinutes": 30,
+  "wordCount": 5957,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-new-zealand-001",
-      "title": "How does a remote producer export perishable value?",
+      "title": "How did farmers in the South Pacific find customers on the other side of the world?",
       "lessonIds": [
         "lesson-atlas-new-zealand-001"
       ]
     },
     {
       "id": "chapter-atlas-new-zealand-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-new-zealand-002"
       ]
     },
     {
       "id": "chapter-atlas-new-zealand-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-new-zealand-003"
       ]
     },
     {
       "id": "chapter-atlas-new-zealand-004",
-      "title": "How New Zealand earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-new-zealand-004"
       ]
     },
     {
       "id": "chapter-atlas-new-zealand-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-new-zealand-005"
       ]
     },
     {
       "id": "chapter-atlas-new-zealand-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-new-zealand-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-new-zealand-001",
-      "title": "How does a remote producer export perishable value?",
+      "title": "How did farmers in the South Pacific find customers on the other side of the world?",
       "markdown": "courses/atlas-new-zealand/lessons/001.md",
       "sourceIds": [
         "source-atlas-new-zealand-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-new-zealand-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-new-zealand/lessons/002.md",
       "sourceIds": [
         "source-atlas-new-zealand-002-1",
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-new-zealand-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-new-zealand/lessons/003.md",
       "sourceIds": [
         "source-atlas-new-zealand-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-new-zealand-004",
-      "title": "How New Zealand earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-new-zealand/lessons/004.md",
       "sourceIds": [
         "source-atlas-new-zealand-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-new-zealand-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-new-zealand/lessons/005.md",
       "sourceIds": [
         "source-atlas-new-zealand-005-1",
-        "source-atlas-new-zealand-005-2"
+        "source-atlas-new-zealand-005-2",
+        "source-atlas-new-zealand-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-new-zealand",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-new-zealand-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-new-zealand/lessons/006.md",
       "sourceIds": [
         "source-atlas-new-zealand-006-1",

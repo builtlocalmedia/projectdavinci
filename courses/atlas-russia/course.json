@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-russia",
   "title": "Russia · Country profile",
-  "description": "Can a gas producer change customers as quickly as an oil exporter? A ship can often change its destination.",
+  "description": "How has Russia’s immense size shaped its ability to sell energy? Russia spans northern Eurasia from the Baltic region to the Pacific.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-20.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5777,
+  "estimatedMinutes": 30,
+  "wordCount": 5971,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-russia-001",
-      "title": "Can a gas producer change customers as quickly as an oil exporter?",
+      "title": "How has Russia’s immense size shaped its ability to sell energy?",
       "lessonIds": [
         "lesson-atlas-russia-001"
       ]
     },
     {
       "id": "chapter-atlas-russia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-russia-002"
       ]
     },
     {
       "id": "chapter-atlas-russia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-russia-003"
       ]
     },
     {
       "id": "chapter-atlas-russia-004",
-      "title": "How Russia earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-russia-004"
       ]
     },
     {
       "id": "chapter-atlas-russia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-russia-005"
       ]
     },
     {
       "id": "chapter-atlas-russia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-russia-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-russia-001",
-      "title": "Can a gas producer change customers as quickly as an oil exporter?",
+      "title": "How has Russia’s immense size shaped its ability to sell energy?",
       "markdown": "courses/atlas-russia/lessons/001.md",
       "sourceIds": [
         "source-atlas-russia-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-russia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-russia/lessons/002.md",
       "sourceIds": [
         "source-atlas-russia-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-russia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-russia/lessons/003.md",
       "sourceIds": [
         "source-atlas-russia-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-russia-004",
-      "title": "How Russia earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-russia/lessons/004.md",
       "sourceIds": [
         "source-atlas-russia-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-russia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-russia/lessons/005.md",
       "sourceIds": [
         "source-atlas-russia-005-1",
-        "source-atlas-russia-005-2"
+        "source-atlas-russia-005-2",
+        "source-atlas-russia-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-russia",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-russia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-russia/lessons/006.md",
       "sourceIds": [
         "source-atlas-russia-006-1",

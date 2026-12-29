@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-malaysia",
   "title": "Malaysia · Country profile",
-  "description": "What does an electronics cluster gain from a nearby sea lane? Frequent shipping services shorten replenishment cycles, while engineering skills and testing facilities make it possible to specialize.",
+  "description": "How did a trading island off Malaysia become part of the global chip industry? Malaysia has two main regions separated by the South China Sea.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-39.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5712,
+  "estimatedMinutes": 30,
+  "wordCount": 5935,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-malaysia-001",
-      "title": "What does an electronics cluster gain from a nearby sea lane?",
+      "title": "How did a trading island off Malaysia become part of the global chip industry?",
       "lessonIds": [
         "lesson-atlas-malaysia-001"
       ]
     },
     {
       "id": "chapter-atlas-malaysia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-malaysia-002"
       ]
     },
     {
       "id": "chapter-atlas-malaysia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-malaysia-003"
       ]
     },
     {
       "id": "chapter-atlas-malaysia-004",
-      "title": "How Malaysia earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-malaysia-004"
       ]
     },
     {
       "id": "chapter-atlas-malaysia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-malaysia-005"
       ]
     },
     {
       "id": "chapter-atlas-malaysia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-malaysia-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-malaysia-001",
-      "title": "What does an electronics cluster gain from a nearby sea lane?",
+      "title": "How did a trading island off Malaysia become part of the global chip industry?",
       "markdown": "courses/atlas-malaysia/lessons/001.md",
       "sourceIds": [
         "source-atlas-malaysia-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-malaysia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-malaysia/lessons/002.md",
       "sourceIds": [
         "source-atlas-malaysia-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-malaysia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-malaysia/lessons/003.md",
       "sourceIds": [
         "source-atlas-malaysia-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-malaysia-004",
-      "title": "How Malaysia earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-malaysia/lessons/004.md",
       "sourceIds": [
         "source-atlas-malaysia-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-malaysia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-malaysia/lessons/005.md",
       "sourceIds": [
         "source-atlas-malaysia-005-1",
-        "source-atlas-malaysia-005-2"
+        "source-atlas-malaysia-005-2",
+        "source-atlas-malaysia-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-malaysia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-malaysia/lessons/006.md",
       "sourceIds": [
         "source-atlas-malaysia-006-1",

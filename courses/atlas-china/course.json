@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-china",
   "title": "China · Country profile",
-  "description": "Where does the value in an exported device originate? Separate imported components, local labor, tooling, supplier coordination and intellectual property.",
+  "description": "How did China become the workshop of the world, and how much of each sale stays there? China’s eastern plains face the Pacific, while mountains and deserts separate much of the interior from the coast.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-30.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5770,
+  "estimatedMinutes": 30,
+  "wordCount": 5998,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-china-001",
-      "title": "Where does the value in an exported device originate?",
+      "title": "How did China become the workshop of the world, and how much of each sale stays there?",
       "lessonIds": [
         "lesson-atlas-china-001"
       ]
     },
     {
       "id": "chapter-atlas-china-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-china-002"
       ]
     },
     {
       "id": "chapter-atlas-china-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-china-003"
       ]
     },
     {
       "id": "chapter-atlas-china-004",
-      "title": "How China earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-china-004"
       ]
     },
     {
       "id": "chapter-atlas-china-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-china-005"
       ]
     },
     {
       "id": "chapter-atlas-china-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-china-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-china-001",
-      "title": "Where does the value in an exported device originate?",
+      "title": "How did China become the workshop of the world, and how much of each sale stays there?",
       "markdown": "courses/atlas-china/lessons/001.md",
       "sourceIds": [
         "source-atlas-china-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-china-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-china/lessons/002.md",
       "sourceIds": [
         "source-atlas-china-002-1",
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-china-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-china/lessons/003.md",
       "sourceIds": [
         "source-atlas-china-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-china-004",
-      "title": "How China earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-china/lessons/004.md",
       "sourceIds": [
         "source-atlas-china-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-china-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-china/lessons/005.md",
       "sourceIds": [
         "source-atlas-china-005-1",
-        "source-atlas-china-005-2"
+        "source-atlas-china-005-2",
+        "source-atlas-china-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-china",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-china-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-china/lessons/006.md",
       "sourceIds": [
         "source-atlas-china-006-1",

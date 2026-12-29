@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-morocco",
   "title": "Morocco · Country profile",
-  "description": "How can one short sea crossing reshape a manufacturing sector? Frequent services across the Strait of Gibraltar allow factories to supply European customers on short schedules.",
+  "description": "How did a narrow stretch of sea help Morocco build a car industry? Morocco occupies Africa’s northwestern corner, where the Atlantic meets the Mediterranean.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-48.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5783,
+  "estimatedMinutes": 30,
+  "wordCount": 5955,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-morocco-001",
-      "title": "How can one short sea crossing reshape a manufacturing sector?",
+      "title": "How did a narrow stretch of sea help Morocco build a car industry?",
       "lessonIds": [
         "lesson-atlas-morocco-001"
       ]
     },
     {
       "id": "chapter-atlas-morocco-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-morocco-002"
       ]
     },
     {
       "id": "chapter-atlas-morocco-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-morocco-003"
       ]
     },
     {
       "id": "chapter-atlas-morocco-004",
-      "title": "How Morocco earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-morocco-004"
       ]
     },
     {
       "id": "chapter-atlas-morocco-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-morocco-005"
       ]
     },
     {
       "id": "chapter-atlas-morocco-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-morocco-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-morocco-001",
-      "title": "How can one short sea crossing reshape a manufacturing sector?",
+      "title": "How did a narrow stretch of sea help Morocco build a car industry?",
       "markdown": "courses/atlas-morocco/lessons/001.md",
       "sourceIds": [
         "source-atlas-morocco-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-morocco-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-morocco/lessons/002.md",
       "sourceIds": [
         "source-atlas-morocco-002-1",
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-morocco-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-morocco/lessons/003.md",
       "sourceIds": [
         "source-atlas-morocco-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-morocco-004",
-      "title": "How Morocco earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-morocco/lessons/004.md",
       "sourceIds": [
         "source-atlas-morocco-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-morocco-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-morocco/lessons/005.md",
       "sourceIds": [
         "source-atlas-morocco-005-1",
-        "source-atlas-morocco-005-2"
+        "source-atlas-morocco-005-2",
+        "source-atlas-morocco-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-morocco",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-morocco-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-morocco/lessons/006.md",
       "sourceIds": [
         "source-atlas-morocco-006-1",

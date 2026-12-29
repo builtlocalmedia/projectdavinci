@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-saudi-arabia",
   "title": "Saudi Arabia · Country profile",
-  "description": "What does it cost a state to produce a barrel, and to balance its budget? The expense of pumping an additional barrel and the export price needed to finance a year of public expenditure answer different questions.",
+  "description": "How did oil change what Saudi Arabia could afford to build? Saudi Arabia occupies much of the Arabian Peninsula.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-25.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5664,
+  "estimatedMinutes": 30,
+  "wordCount": 5871,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-saudi-arabia-001",
-      "title": "What does it cost a state to produce a barrel, and to balance its budget?",
+      "title": "How did oil change what Saudi Arabia could afford to build?",
       "lessonIds": [
         "lesson-atlas-saudi-arabia-001"
       ]
     },
     {
       "id": "chapter-atlas-saudi-arabia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-saudi-arabia-002"
       ]
     },
     {
       "id": "chapter-atlas-saudi-arabia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-saudi-arabia-003"
       ]
     },
     {
       "id": "chapter-atlas-saudi-arabia-004",
-      "title": "How Saudi Arabia earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-saudi-arabia-004"
       ]
     },
     {
       "id": "chapter-atlas-saudi-arabia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-saudi-arabia-005"
       ]
     },
     {
       "id": "chapter-atlas-saudi-arabia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-saudi-arabia-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-saudi-arabia-001",
-      "title": "What does it cost a state to produce a barrel, and to balance its budget?",
+      "title": "How did oil change what Saudi Arabia could afford to build?",
       "markdown": "courses/atlas-saudi-arabia/lessons/001.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-001-1",
@@ -87,7 +87,7 @@
     },
     {
       "id": "lesson-atlas-saudi-arabia-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-saudi-arabia/lessons/002.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-002-1",
@@ -102,7 +102,7 @@
     },
     {
       "id": "lesson-atlas-saudi-arabia-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-saudi-arabia/lessons/003.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-003-1",
@@ -117,7 +117,7 @@
     },
     {
       "id": "lesson-atlas-saudi-arabia-004",
-      "title": "How Saudi Arabia earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-saudi-arabia/lessons/004.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-004-1",
@@ -132,11 +132,12 @@
     },
     {
       "id": "lesson-atlas-saudi-arabia-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-saudi-arabia/lessons/005.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-005-1",
-        "source-atlas-saudi-arabia-005-2"
+        "source-atlas-saudi-arabia-005-2",
+        "source-atlas-saudi-arabia-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",
@@ -147,7 +148,7 @@
     },
     {
       "id": "lesson-atlas-saudi-arabia-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-saudi-arabia/lessons/006.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-006-1",

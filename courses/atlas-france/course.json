@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-france",
   "title": "France · Country profile",
-  "description": "How does electricity become a diplomatic issue? A large nuclear fleet can support exports in some periods while simultaneous maintenance needs can increase imports in others.",
+  "description": "How did France’s search for energy security reshape its place in Europe? France opens onto the Atlantic, the English Channel and the Mediterranean.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-14.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5777,
+  "estimatedMinutes": 30,
+  "wordCount": 5975,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-france-001",
-      "title": "How does electricity become a diplomatic issue?",
+      "title": "How did France’s search for energy security reshape its place in Europe?",
       "lessonIds": [
         "lesson-atlas-france-001"
       ]
     },
     {
       "id": "chapter-atlas-france-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-france-002"
       ]
     },
     {
       "id": "chapter-atlas-france-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-france-003"
       ]
     },
     {
       "id": "chapter-atlas-france-004",
-      "title": "How France earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-france-004"
       ]
     },
     {
       "id": "chapter-atlas-france-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-france-005"
       ]
     },
     {
       "id": "chapter-atlas-france-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-france-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-france-001",
-      "title": "How does electricity become a diplomatic issue?",
+      "title": "How did France’s search for energy security reshape its place in Europe?",
       "markdown": "courses/atlas-france/lessons/001.md",
       "sourceIds": [
         "source-atlas-france-001-1",
@@ -87,7 +87,7 @@
     },
     {
       "id": "lesson-atlas-france-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-france/lessons/002.md",
       "sourceIds": [
         "source-atlas-france-002-1"
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-france-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-france/lessons/003.md",
       "sourceIds": [
         "source-atlas-france-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-france-004",
-      "title": "How France earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-france/lessons/004.md",
       "sourceIds": [
         "source-atlas-france-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-france-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-france/lessons/005.md",
       "sourceIds": [
         "source-atlas-france-005-1",
-        "source-atlas-france-005-2"
+        "source-atlas-france-005-2",
+        "source-atlas-france-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-france",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-france-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-france/lessons/006.md",
       "sourceIds": [
         "source-atlas-france-006-1",

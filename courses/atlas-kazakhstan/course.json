@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-kazakhstan",
   "title": "Kazakhstan · Country profile",
-  "description": "How does an oil exporter bargain without a coastline on the open ocean? Ports on the Caspian connect to another set of land routes.",
+  "description": "How does a country at the heart of Eurasia sell oil across an ocean it cannot reach? Kazakhstan stretches across the Eurasian steppe between Russia and China.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 6,
   "lessonCount": 6,
   "estimatedMinutes": 29,
-  "wordCount": 5616,
+  "wordCount": 5800,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-kazakhstan-001",
-      "title": "How does an oil exporter bargain without a coastline on the open ocean?",
+      "title": "How does a country at the heart of Eurasia sell oil across an ocean it cannot reach?",
       "lessonIds": [
         "lesson-atlas-kazakhstan-001"
       ]
     },
     {
       "id": "chapter-atlas-kazakhstan-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-kazakhstan-002"
       ]
     },
     {
       "id": "chapter-atlas-kazakhstan-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-kazakhstan-003"
       ]
     },
     {
       "id": "chapter-atlas-kazakhstan-004",
-      "title": "How Kazakhstan earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-kazakhstan-004"
       ]
     },
     {
       "id": "chapter-atlas-kazakhstan-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-kazakhstan-005"
       ]
     },
     {
       "id": "chapter-atlas-kazakhstan-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-kazakhstan-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-kazakhstan-001",
-      "title": "How does an oil exporter bargain without a coastline on the open ocean?",
+      "title": "How does a country at the heart of Eurasia sell oil across an ocean it cannot reach?",
       "markdown": "courses/atlas-kazakhstan/lessons/001.md",
       "sourceIds": [
         "source-atlas-kazakhstan-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-kazakhstan-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-kazakhstan/lessons/002.md",
       "sourceIds": [
         "source-atlas-kazakhstan-002-1",
@@ -101,7 +101,7 @@
     },
     {
       "id": "lesson-atlas-kazakhstan-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-kazakhstan/lessons/003.md",
       "sourceIds": [
         "source-atlas-kazakhstan-003-1",
@@ -116,7 +116,7 @@
     },
     {
       "id": "lesson-atlas-kazakhstan-004",
-      "title": "How Kazakhstan earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-kazakhstan/lessons/004.md",
       "sourceIds": [
         "source-atlas-kazakhstan-004-1",
@@ -131,11 +131,12 @@
     },
     {
       "id": "lesson-atlas-kazakhstan-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-kazakhstan/lessons/005.md",
       "sourceIds": [
         "source-atlas-kazakhstan-005-1",
-        "source-atlas-kazakhstan-005-2"
+        "source-atlas-kazakhstan-005-2",
+        "source-atlas-kazakhstan-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",
@@ -146,7 +147,7 @@
     },
     {
       "id": "lesson-atlas-kazakhstan-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-kazakhstan/lessons/006.md",
       "sourceIds": [
         "source-atlas-kazakhstan-006-1",

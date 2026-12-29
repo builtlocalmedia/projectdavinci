@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-israel",
   "title": "Israel · Country profile",
-  "description": "How does replacing imported fuel change national security? Offshore gas development changes the balance between imports and local production.",
+  "description": "How did finding gas beneath the Mediterranean change Israel’s place in the region? Israel lies on the eastern Mediterranean, with a densely settled coastal plain, inland hills and the arid Negev to the south.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-24.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5676,
+  "estimatedMinutes": 30,
+  "wordCount": 5903,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-israel-001",
-      "title": "How does replacing imported fuel change national security?",
+      "title": "How did finding gas beneath the Mediterranean change Israel’s place in the region?",
       "lessonIds": [
         "lesson-atlas-israel-001"
       ]
     },
     {
       "id": "chapter-atlas-israel-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-israel-002"
       ]
     },
     {
       "id": "chapter-atlas-israel-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-israel-003"
       ]
     },
     {
       "id": "chapter-atlas-israel-004",
-      "title": "How Israel earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-israel-004"
       ]
     },
     {
       "id": "chapter-atlas-israel-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-israel-005"
       ]
     },
     {
       "id": "chapter-atlas-israel-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-israel-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-israel-001",
-      "title": "How does replacing imported fuel change national security?",
+      "title": "How did finding gas beneath the Mediterranean change Israel’s place in the region?",
       "markdown": "courses/atlas-israel/lessons/001.md",
       "sourceIds": [
         "source-atlas-israel-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-israel-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-israel/lessons/002.md",
       "sourceIds": [
         "source-atlas-israel-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-israel-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-israel/lessons/003.md",
       "sourceIds": [
         "source-atlas-israel-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-israel-004",
-      "title": "How Israel earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-israel/lessons/004.md",
       "sourceIds": [
         "source-atlas-israel-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-israel-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-israel/lessons/005.md",
       "sourceIds": [
         "source-atlas-israel-005-1",
-        "source-atlas-israel-005-2"
+        "source-atlas-israel-005-2",
+        "source-atlas-israel-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-israel",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-israel-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-israel/lessons/006.md",
       "sourceIds": [
         "source-atlas-israel-006-1",

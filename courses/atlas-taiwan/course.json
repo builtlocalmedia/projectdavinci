@@ -1,9 +1,9 @@
 {
   "id": "course-atlas-taiwan",
   "title": "Taiwan · Country profile",
-  "description": "What does a semiconductor cluster need from the rest of the world? Fabrication depends on imported equipment, specialized chemicals, electricity, water and engineers.",
+  "description": "How did an island off the coast of China become central to the world’s electronics? Taiwan lies off the southeastern coast of mainland China.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-31.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 28,
-  "wordCount": 5539,
+  "estimatedMinutes": 29,
+  "wordCount": 5785,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -27,42 +27,42 @@
   "chapters": [
     {
       "id": "chapter-atlas-taiwan-001",
-      "title": "What does a semiconductor cluster need from the rest of the world?",
+      "title": "How did an island off the coast of China become central to the world’s electronics?",
       "lessonIds": [
         "lesson-atlas-taiwan-001"
       ]
     },
     {
       "id": "chapter-atlas-taiwan-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "lessonIds": [
         "lesson-atlas-taiwan-002"
       ]
     },
     {
       "id": "chapter-atlas-taiwan-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "lessonIds": [
         "lesson-atlas-taiwan-003"
       ]
     },
     {
       "id": "chapter-atlas-taiwan-004",
-      "title": "How Taiwan earns income",
+      "title": "Economy and industry",
       "lessonIds": [
         "lesson-atlas-taiwan-004"
       ]
     },
     {
       "id": "chapter-atlas-taiwan-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "lessonIds": [
         "lesson-atlas-taiwan-005"
       ]
     },
     {
       "id": "chapter-atlas-taiwan-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "lessonIds": [
         "lesson-atlas-taiwan-006"
       ]
@@ -71,7 +71,7 @@
   "lessons": [
     {
       "id": "lesson-atlas-taiwan-001",
-      "title": "What does a semiconductor cluster need from the rest of the world?",
+      "title": "How did an island off the coast of China become central to the world’s electronics?",
       "markdown": "courses/atlas-taiwan/lessons/001.md",
       "sourceIds": [
         "source-atlas-taiwan-001-1",
@@ -86,7 +86,7 @@
     },
     {
       "id": "lesson-atlas-taiwan-002",
-      "title": "How the modern state took shape",
+      "title": "History · How the modern state took shape",
       "markdown": "courses/atlas-taiwan/lessons/002.md",
       "sourceIds": [
         "source-atlas-taiwan-002-1"
@@ -100,7 +100,7 @@
     },
     {
       "id": "lesson-atlas-taiwan-003",
-      "title": "People, institutions and political power",
+      "title": "People, culture and government",
       "markdown": "courses/atlas-taiwan/lessons/003.md",
       "sourceIds": [
         "source-atlas-taiwan-003-1",
@@ -115,7 +115,7 @@
     },
     {
       "id": "lesson-atlas-taiwan-004",
-      "title": "How Taiwan earns income",
+      "title": "Economy and industry",
       "markdown": "courses/atlas-taiwan/lessons/004.md",
       "sourceIds": [
         "source-atlas-taiwan-004-1",
@@ -130,11 +130,12 @@
     },
     {
       "id": "lesson-atlas-taiwan-005",
-      "title": "Energy, resources and transport",
+      "title": "Natural resources, energy and trade",
       "markdown": "courses/atlas-taiwan/lessons/005.md",
       "sourceIds": [
         "source-atlas-taiwan-005-1",
-        "source-atlas-taiwan-005-2"
+        "source-atlas-taiwan-005-2",
+        "source-atlas-taiwan-005-market"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",
@@ -145,7 +146,7 @@
     },
     {
       "id": "lesson-atlas-taiwan-006",
-      "title": "Alliances, security and external interests",
+      "title": "Geopolitics, defense and the future",
       "markdown": "courses/atlas-taiwan/lessons/006.md",
       "sourceIds": [
         "source-atlas-taiwan-006-1",
