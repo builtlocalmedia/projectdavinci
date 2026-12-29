@@ -13,3 +13,7 @@
 8. Keep the explanation continuous. Put source links, revision and license notices, and any further reading in one final level-two Resources section. Store source records with lesson IDs. Keep optional navigation in the lesson or course relationship fields. Any visible Related section belongs after the teaching text. Run scripts/check_reading_layout.py to detect interruptions.
 9. Open with a specific problem or historical situation. Explain technical terms, units and assumptions before using numerical results. Separate measured observations from hypothetical scenarios. Use original charts or documented reusable artwork with meaningful alternative text. Favor roughly 800 to 1,500 words when the material warrants it. Editorial review should test relevance and mechanism independently of length.
 10. Review time-sensitive claims against dated sources. Identify the date of a threat assessment separately from the dates of the incidents. Distinguish allegations, public attributions and verified effects. In market examples, state product, location, interval, units and excluded costs.
+
+## Country profiles
+
+Follow [COUNTRY_PROFILE_STANDARD.md](COUNTRY_PROFILE_STANDARD.md) when creating or upgrading a country profile. Canada and Japan are the approved reference packages. The standard adds lesson coverage, original graphics, corporate history, country-specific research and publication checks to the general policy above.

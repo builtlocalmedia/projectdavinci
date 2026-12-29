@@ -11,7 +11,7 @@ python -m pip install -r requirements.txt
 python scripts/validate.py
 ```
 
-See [authoring](CONTENT_AUTHORING.md) before editing. Git should preserve LF and binary bytes. Preserve the license notices and revision links in all distributed copies.
+See [authoring](CONTENT_AUTHORING.md) before editing. For country profiles, follow the [country profile authoring standard](COUNTRY_PROFILE_STANDARD.md), based on the approved Canada and Japan profiles. Git should preserve LF and binary bytes. Preserve the license notices and revision links in all distributed copies.
 
 ## Edition 1.4.0
 
