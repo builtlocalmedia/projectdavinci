@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/course.json",
-    "bytes": 8013,
-    "sha256": "574ec0c9bdc92ef51bb9c13b61004bcb0fff03f62f50ee938b8e59f0a040c136"
+    "bytes": 10143,
+    "sha256": "cad908c92716420cc6c6531a76e36dcb43b172a8e47069452f1f474ec7c5f086"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/001.md",
-    "bytes": 6720,
-    "sha256": "538b47b17d62ad58d0067864688a1c0caa112ef802ba7f9933f1441afc7d85c4"
+    "bytes": 7475,
+    "sha256": "02813a36c30d1ef83ab0ce7c0e77cbc0cf3550d47bba81e2849f94dede8dad86"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/002.md",
-    "bytes": 6100,
-    "sha256": "0ef19d8a6b49ec6f27282bdc33ba349a31ff8fda6b12b901b29371394fe6804f"
+    "bytes": 7531,
+    "sha256": "3617519ec5612be64de3283a59cfa9ce0f3c2bff063ba24cd521cffee2159fc0"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/003.md",
-    "bytes": 5872,
-    "sha256": "2679ab53f856f7ea1a836c0cc082e91955c2aa44a7fef0016f6b7bd56751017c"
+    "bytes": 7162,
+    "sha256": "b1ae211495d0d433ec3b43a06fc7e430f0a5839d9277e8a1ec0a93531360c529"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/004.md",
-    "bytes": 6199,
-    "sha256": "bbf0b3c9d7a39ce37b3fdc1ae2f08e5f12ba5e4bdadc02a36e8c113d699dc326"
+    "bytes": 7683,
+    "sha256": "47712d0e49e1e9a79d1b161b6e3f99860adc66882f7391d18250b45ef062fe43"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/005.md",
-    "bytes": 6215,
-    "sha256": "f7fb81a9211ef5daed153cb7a0dfb3c81b91b29bd07dc7b0448744e02465ae91"
+    "bytes": 7600,
+    "sha256": "890352046b2faf4b5730046c6cfcc854430937b9049e19fc1aebdfc7607978de"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/006.md",
-    "bytes": 6214,
-    "sha256": "fc4254eea46dd1fb685ef3f0dd69f910b4cb0ddd933054bd01b2577458f1a67d"
+    "bytes": 7575,
+    "sha256": "c00774b30cc60ab63987382b909af4235137c110a0d303fd37dd8407084a3887"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/007.md",
-    "bytes": 6263,
-    "sha256": "8f62cab7ea05d3e314f24d6d835c02bf1454cdb016a79f74bfc160803ef18296"
+    "bytes": 8182,
+    "sha256": "577973f4bc95bfa09c243fb7133ed988085d01323755fb063429a94c08c01537"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/008.md",
-    "bytes": 5770,
-    "sha256": "7ce19be5494cd984e7e1ea27bd170cc116bdf06951e7264d058c2166cfde9c5e"
+    "bytes": 7458,
+    "sha256": "74780196de72b7099a82b1b6d61230f9eb8c2afe255ee283c8c7df31ce81ab15"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/lessons/009.md",
-    "bytes": 5952,
-    "sha256": "dd8589234935c09458f3e58681ca49439c209da99245502b539d47348f60027a"
+    "bytes": 8111,
+    "sha256": "5a09c0aad50baae780ee65a4c5d3110e0800032fa00758c0e79ccbdaaff29671"
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/quizzes.json",
@@ -56,12 +56,57 @@
   },
   {
     "path": "courses/study-circuit-theory-for-the-trading-desk/sources.json",
-    "bytes": 2967,
-    "sha256": "a43d069e78c9ff12ed49dfaeae670ee150d6a9ef79aab200f72ffb036304c9bf"
+    "bytes": 12123,
+    "sha256": "ca537550f0bf23c85580e41e67345bc8c0e5b9cadd43d4ad3496efbf1d080774"
   },
   {
     "path": "shared-assets/desk-24-7.png",
     "bytes": 17941,
     "sha256": "dc794d24abe8e988d2da8cd155dbcaab3eed97ed3b662018c52f85678b4f5f61"
+  },
+  {
+    "path": "shared-assets/wave1-ac-power.png",
+    "bytes": 110816,
+    "sha256": "d758f27bed49cf3af42a49a237d87b11356650028e32f613fabe7c81289c4b39"
+  },
+  {
+    "path": "shared-assets/wave1-capacitance.png",
+    "bytes": 91312,
+    "sha256": "979e08d0aa3ccf08f405a75407d7cf38445f302a54cf9f54dac9061708ad7280"
+  },
+  {
+    "path": "shared-assets/wave1-current-flow.png",
+    "bytes": 68166,
+    "sha256": "8cc89ba88d2590a3785c474be40c2f277bd8b491766a607937ad5e856d0ecc74"
+  },
+  {
+    "path": "shared-assets/wave1-impedance.png",
+    "bytes": 54142,
+    "sha256": "c6068a0e9cb81fd9586d6de28e96f59e2da8c2c97bc93ff49b745c865f53937d"
+  },
+  {
+    "path": "shared-assets/wave1-inductance.png",
+    "bytes": 91735,
+    "sha256": "90ba4a61c2aed5c5f099dd03d8a78327f1480302776d589ff75fb00a6e7573ce"
+  },
+  {
+    "path": "shared-assets/wave1-kirchhoff.png",
+    "bytes": 59581,
+    "sha256": "f2653441081fe62112f91364b5aa0095f4828869a4db1da6cf2c9c4005827711"
+  },
+  {
+    "path": "shared-assets/wave1-ohm.png",
+    "bytes": 73407,
+    "sha256": "304d49ad51d69880672ff0dca18fb552fde8c39eee0356df5c631573d95ec5ae"
+  },
+  {
+    "path": "shared-assets/wave1-pf.png",
+    "bytes": 67519,
+    "sha256": "14c3028906671977dd665b546e4e411a6978f78a348277b31cd5283a812a555e"
+  },
+  {
+    "path": "shared-assets/wave1-potential-step.png",
+    "bytes": 80010,
+    "sha256": "0b603708bff1ad5afe7fdc3d393ae405d79db05ddaa87065398d19b458492dcd"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Power markets",
   "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4070,
+  "wordCount": 4132,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,11 @@
       "title": "High voltage transmission",
       "markdown": "courses/power-markets/lessons/003.md",
       "sourceIds": [
-        "source-power-markets-003",
-        "source-power-markets-003-reading-1"
+        "source-power-markets-003-wave1-01",
+        "source-power-markets-003-wave1-02",
+        "source-power-markets-003-wave1-03",
+        "source-power-markets-003-wave1-04",
+        "source-power-markets-003-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -94,7 +97,9 @@
     "course-transformer-shortages"
   ],
   "assets": [
-    "shared-assets/pdv-70.png"
+    "shared-assets/pdv-70.png",
+    "shared-assets/wave1-parallel-paths.png",
+    "shared-assets/wave1-transmission-loss.png"
   ],
   "sources": "courses/power-markets/sources.json",
   "quizzes": "courses/power-markets/quizzes.json",

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/us-electric-grid/course.json",
-    "bytes": 3250,
-    "sha256": "2c930ecdc5da5bf51f582fddf9fad51414f8332d912b4b2f7d1576c50756c181"
+    "bytes": 3682,
+    "sha256": "e45d32de20dd067e838d2d839a8600b35f883a91c7912e51c24b887078cc74c0"
   },
   {
     "path": "courses/us-electric-grid/lessons/001.md",
-    "bytes": 6376,
-    "sha256": "42373ef8933cf6a32ea3ab23e824bd54debe122d76d689d3b36cfaa2af6cb809"
+    "bytes": 8150,
+    "sha256": "499f07b0efc55f98e34ff494a31c6031de54da747a7370afb4e1d3b824d969ac"
   },
   {
     "path": "courses/us-electric-grid/lessons/002.md",
-    "bytes": 6484,
-    "sha256": "a8f486d6b1e76697d70ad19631ebc657da6bf446bd6e82213e619f9f6ed19373"
+    "bytes": 7567,
+    "sha256": "0ced3e7bc1d6ed03804d3a28fc833392d635f9894558412037277346e9691125"
   },
   {
     "path": "courses/us-electric-grid/lessons/003.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/us-electric-grid/sources.json",
-    "bytes": 1821,
-    "sha256": "4007d2d0774426d737b1333ba416df5bde2ed869e39b864cf6d449616e6dcf11"
+    "bytes": 3277,
+    "sha256": "d5e7babd3382eeb69a0515f9c025c837e277b9508088892c37b8b956a3bd2c3e"
+  },
+  {
+    "path": "shared-assets/wave1-grid-path.png",
+    "bytes": 104091,
+    "sha256": "30b6f715a4b1942c5e44a03495b427411bb37237dd1867c50ed5dff50795773e"
+  },
+  {
+    "path": "shared-assets/wave1-interconnections.png",
+    "bytes": 71858,
+    "sha256": "e6688417c0115336e9bb2177b2c182d497e3864dfbf7cc445f257b85bf1b2db9"
+  },
+  {
+    "path": "shared-assets/wave1-substation.png",
+    "bytes": 104780,
+    "sha256": "19241eae67b8c86945b310680f6e48de7f916843fea078f320ed44858f300579"
+  },
+  {
+    "path": "shared-assets/wave1-transformer.png",
+    "bytes": 87497,
+    "sha256": "42cf6a6343f8efd78343379a09bb378c02485d1695672f3471eaf729390e4b66"
   }
 ]

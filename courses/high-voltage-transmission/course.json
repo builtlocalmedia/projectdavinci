@@ -3,7 +3,7 @@
   "title": "High voltage transmission",
   "description": "Resistive losses scale with current squared.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3811,
+  "estimatedMinutes": 22,
+  "wordCount": 4253,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "High voltage transmission",
       "markdown": "courses/high-voltage-transmission/lessons/001.md",
       "sourceIds": [
-        "source-high-voltage-transmission-001",
-        "source-high-voltage-transmission-001-reading-1"
+        "source-high-voltage-transmission-001-wave1-01",
+        "source-high-voltage-transmission-001-wave1-02",
+        "source-high-voltage-transmission-001-wave1-03",
+        "source-high-voltage-transmission-001-wave1-04",
+        "source-high-voltage-transmission-001-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -46,9 +49,11 @@
       "title": "Electricity basics",
       "markdown": "courses/high-voltage-transmission/lessons/002.md",
       "sourceIds": [
-        "source-high-voltage-transmission-002",
-        "source-high-voltage-transmission-002-reading-1",
-        "source-high-voltage-transmission-002-reading-2"
+        "source-high-voltage-transmission-002-wave1-01",
+        "source-high-voltage-transmission-002-wave1-02",
+        "source-high-voltage-transmission-002-wave1-03",
+        "source-high-voltage-transmission-002-wave1-04",
+        "source-high-voltage-transmission-002-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electricity-basics",
@@ -62,8 +67,10 @@
       "title": "Transformers and substations",
       "markdown": "courses/high-voltage-transmission/lessons/003.md",
       "sourceIds": [
-        "source-high-voltage-transmission-003",
-        "source-high-voltage-transmission-003-reading-1"
+        "source-high-voltage-transmission-003-wave1-01",
+        "source-high-voltage-transmission-003-wave1-02",
+        "source-high-voltage-transmission-003-wave1-03",
+        "source-high-voltage-transmission-003-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -94,7 +101,13 @@
     "course-power-markets"
   ],
   "assets": [
-    "shared-assets/pdv-70.png"
+    "shared-assets/pdv-70.png",
+    "shared-assets/wave1-duty-cycle.png",
+    "shared-assets/wave1-electric-circuit.png",
+    "shared-assets/wave1-parallel-paths.png",
+    "shared-assets/wave1-substation.png",
+    "shared-assets/wave1-transformer.png",
+    "shared-assets/wave1-transmission-loss.png"
   ],
   "sources": "courses/high-voltage-transmission/sources.json",
   "quizzes": "courses/high-voltage-transmission/quizzes.json",

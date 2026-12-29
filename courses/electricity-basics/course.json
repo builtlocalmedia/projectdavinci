@@ -3,7 +3,7 @@
   "title": "Electricity basics",
   "description": "Voltage measures energy per charge. Current measures charge per second.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3992,
+  "estimatedMinutes": 22,
+  "wordCount": 4367,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,11 @@
       "title": "Electricity basics",
       "markdown": "courses/electricity-basics/lessons/001.md",
       "sourceIds": [
-        "source-electricity-basics-001",
-        "source-electricity-basics-001-reading-1",
-        "source-electricity-basics-001-reading-2"
+        "source-electricity-basics-001-wave1-01",
+        "source-electricity-basics-001-wave1-02",
+        "source-electricity-basics-001-wave1-03",
+        "source-electricity-basics-001-wave1-04",
+        "source-electricity-basics-001-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electricity-basics",
@@ -62,8 +64,9 @@
       "title": "Generators",
       "markdown": "courses/electricity-basics/lessons/003.md",
       "sourceIds": [
-        "source-electricity-basics-003",
-        "source-electricity-basics-003-reading-1"
+        "source-electricity-basics-003-wave1-01",
+        "source-electricity-basics-003-wave1-02",
+        "source-electricity-basics-003-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -77,8 +80,11 @@
       "title": "High voltage transmission",
       "markdown": "courses/electricity-basics/lessons/004.md",
       "sourceIds": [
-        "source-electricity-basics-004",
-        "source-electricity-basics-004-reading-1"
+        "source-electricity-basics-004-wave1-01",
+        "source-electricity-basics-004-wave1-02",
+        "source-electricity-basics-004-wave1-03",
+        "source-electricity-basics-004-wave1-04",
+        "source-electricity-basics-004-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -94,7 +100,12 @@
     "course-three-phase-power"
   ],
   "assets": [
-    "shared-assets/pdv-70.png"
+    "shared-assets/pdv-70.png",
+    "shared-assets/wave1-duty-cycle.png",
+    "shared-assets/wave1-electric-circuit.png",
+    "shared-assets/wave1-generator.png",
+    "shared-assets/wave1-parallel-paths.png",
+    "shared-assets/wave1-transmission-loss.png"
   ],
   "sources": "courses/electricity-basics/sources.json",
   "quizzes": "courses/electricity-basics/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Eastern Western and Texas interconnections",
   "description": "Most contiguous US demand lies within three large synchronous regions. Controlled links exchange limited power across boundaries.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4009,
+  "estimatedMinutes": 22,
+  "wordCount": 4215,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,11 @@
       "title": "US electric grid",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/002.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-002",
-        "source-eastern-western-and-texas-interconnections-002-reading-1"
+        "source-eastern-western-and-texas-interconnections-002-wave1-01",
+        "source-eastern-western-and-texas-interconnections-002-wave1-02",
+        "source-eastern-western-and-texas-interconnections-002-wave1-03",
+        "source-eastern-western-and-texas-interconnections-002-wave1-04",
+        "source-eastern-western-and-texas-interconnections-002-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-electric-grid",
@@ -61,8 +64,10 @@
       "title": "HVDC",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/003.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-003",
-        "source-eastern-western-and-texas-interconnections-003-reading-1"
+        "source-eastern-western-and-texas-interconnections-003-wave1-01",
+        "source-eastern-western-and-texas-interconnections-003-wave1-02",
+        "source-eastern-western-and-texas-interconnections-003-wave1-03",
+        "source-eastern-western-and-texas-interconnections-003-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hvdc",
@@ -92,7 +97,12 @@
     "course-baseload-and-peak-demand",
     "course-power-markets"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave1-grid-path.png",
+    "shared-assets/wave1-hvdc-crossover.png",
+    "shared-assets/wave1-hvdc.png",
+    "shared-assets/wave1-interconnections.png"
+  ],
   "sources": "courses/eastern-western-and-texas-interconnections/sources.json",
   "quizzes": "courses/eastern-western-and-texas-interconnections/quizzes.json",
   "guideId": "discipline-power-grids"

@@ -3,7 +3,7 @@
   "title": "Electromagnetism",
   "description": "Electric charges source electric fields. Changing magnetic flux induces an electric field.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3959,
+  "estimatedMinutes": 22,
+  "wordCount": 4272,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,9 +46,11 @@
       "title": "Electricity basics",
       "markdown": "courses/electromagnetism/lessons/002.md",
       "sourceIds": [
-        "source-electromagnetism-002",
-        "source-electromagnetism-002-reading-1",
-        "source-electromagnetism-002-reading-2"
+        "source-electromagnetism-002-wave1-01",
+        "source-electromagnetism-002-wave1-02",
+        "source-electromagnetism-002-wave1-03",
+        "source-electromagnetism-002-wave1-04",
+        "source-electromagnetism-002-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electricity-basics",
@@ -62,8 +64,9 @@
       "title": "Generators",
       "markdown": "courses/electromagnetism/lessons/003.md",
       "sourceIds": [
-        "source-electromagnetism-003",
-        "source-electromagnetism-003-reading-1"
+        "source-electromagnetism-003-wave1-01",
+        "source-electromagnetism-003-wave1-02",
+        "source-electromagnetism-003-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -93,7 +96,11 @@
     "course-quantum-mechanics",
     "course-general-and-special-relativity"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave1-duty-cycle.png",
+    "shared-assets/wave1-electric-circuit.png",
+    "shared-assets/wave1-generator.png"
+  ],
   "sources": "courses/electromagnetism/sources.json",
   "quizzes": "courses/electromagnetism/quizzes.json",
   "guideId": "discipline-physics-engineering"

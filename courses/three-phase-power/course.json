@@ -3,7 +3,7 @@
   "title": "Three phase power",
   "description": "Three sinusoidal phases offset by 120 degrees deliver steady total power under balanced sinusoidal conditions.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4067,
+  "estimatedMinutes": 22,
+  "wordCount": 4396,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Three phase power",
       "markdown": "courses/three-phase-power/lessons/001.md",
       "sourceIds": [
-        "source-three-phase-power-001",
-        "source-three-phase-power-001-reading-1"
+        "source-three-phase-power-001-wave1-01",
+        "source-three-phase-power-001-wave1-02",
+        "source-three-phase-power-001-wave1-03",
+        "source-three-phase-power-001-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-three-phase-power",
@@ -46,8 +48,12 @@
       "title": "AC and DC",
       "markdown": "courses/three-phase-power/lessons/002.md",
       "sourceIds": [
-        "source-three-phase-power-002",
-        "source-three-phase-power-002-reading-1"
+        "source-three-phase-power-002-wave1-01",
+        "source-three-phase-power-002-wave1-02",
+        "source-three-phase-power-002-wave1-03",
+        "source-three-phase-power-002-wave1-04",
+        "source-three-phase-power-002-wave1-05",
+        "source-three-phase-power-002-wave1-06"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ac-and-dc",
@@ -61,8 +67,9 @@
       "title": "Generators",
       "markdown": "courses/three-phase-power/lessons/003.md",
       "sourceIds": [
-        "source-three-phase-power-003",
-        "source-three-phase-power-003-reading-1"
+        "source-three-phase-power-003-wave1-01",
+        "source-three-phase-power-003-wave1-02",
+        "source-three-phase-power-003-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -92,7 +99,12 @@
     "course-high-voltage-transmission",
     "course-hvdc"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave1-ac-dc.png",
+    "shared-assets/wave1-generator.png",
+    "shared-assets/wave1-three-phase.png",
+    "shared-assets/wave1-wye-delta.png"
+  ],
   "sources": "courses/three-phase-power/sources.json",
   "quizzes": "courses/three-phase-power/quizzes.json",
   "guideId": "discipline-power-grids"

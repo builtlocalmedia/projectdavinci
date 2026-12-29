@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/transformers-and-substations/course.json",
-    "bytes": 3469,
-    "sha256": "35df567a9117fd78283765c6257eabc863994f5c257fa51d558fdde59f9bc703"
+    "bytes": 4250,
+    "sha256": "df50bc9ef26d7fba15e258a3f1b73314718901c3156dd335ffe03d0e65c82fc8"
   },
   {
     "path": "courses/transformers-and-substations/lessons/001.md",
-    "bytes": 6484,
-    "sha256": "a8f486d6b1e76697d70ad19631ebc657da6bf446bd6e82213e619f9f6ed19373"
+    "bytes": 7567,
+    "sha256": "0ced3e7bc1d6ed03804d3a28fc833392d635f9894558412037277346e9691125"
   },
   {
     "path": "courses/transformers-and-substations/lessons/002.md",
-    "bytes": 6766,
-    "sha256": "8a636f286836d82e9f4ab1f6fe0cfcca86c2c90e0fb54245d78ac55383896748"
+    "bytes": 7656,
+    "sha256": "9b17972ee4a734e6b8e143525183dd3af0de7d02ff49bf26de08b6fa1bbf1add"
   },
   {
     "path": "courses/transformers-and-substations/lessons/003.md",
-    "bytes": 6939,
-    "sha256": "270f38454cb87d693608a078c6db78f96ee894a7f4cb446004c6e793369bf316"
+    "bytes": 7349,
+    "sha256": "f7255eedd3a8c797c4e43945320666d4a0e8622cf44a6445f8ac71feec045536"
   },
   {
     "path": "courses/transformers-and-substations/lessons/004.md",
@@ -31,12 +31,37 @@
   },
   {
     "path": "courses/transformers-and-substations/sources.json",
-    "bytes": 2094,
-    "sha256": "56460c2a5bae9f2a015e50af52dd7e249187df670a7cf82bf095bd073a7ef087"
+    "bytes": 4763,
+    "sha256": "f081f189873b7a6e156059b1a1ac4cb35a4f17fd0c45be65daf552038d5aa9eb"
   },
   {
     "path": "shared-assets/pdv-70.png",
     "bytes": 24783,
     "sha256": "ff2ccc11bf16e6feadbbe3fab864d2a8308bdeb9beffaa881753df144ef47511"
+  },
+  {
+    "path": "shared-assets/wave1-ac-dc.png",
+    "bytes": 84205,
+    "sha256": "4609f8476b7d7ab10295377382bf44867e7c53b6fa62c2b42419cd33d6e92de0"
+  },
+  {
+    "path": "shared-assets/wave1-parallel-paths.png",
+    "bytes": 55105,
+    "sha256": "e7a9a7e8426b0bf3da34c87f1cb1697a945d5467164a2c68357fafbbd25aca02"
+  },
+  {
+    "path": "shared-assets/wave1-substation.png",
+    "bytes": 104780,
+    "sha256": "19241eae67b8c86945b310680f6e48de7f916843fea078f320ed44858f300579"
+  },
+  {
+    "path": "shared-assets/wave1-transformer.png",
+    "bytes": 87497,
+    "sha256": "42cf6a6343f8efd78343379a09bb378c02485d1695672f3471eaf729390e4b66"
+  },
+  {
+    "path": "shared-assets/wave1-transmission-loss.png",
+    "bytes": 69095,
+    "sha256": "b128a151ed2920aff0111e935721f7556021232dc86457c704346034544463b0"
   }
 ]

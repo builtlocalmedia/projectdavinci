@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/black-start/course.json",
-    "bytes": 3138,
-    "sha256": "9a996dbddf2161a99dcda9f106b8f23aed0b017112109920e66d0bc424b0995e"
+    "bytes": 3230,
+    "sha256": "b0bb6e6fe34d6b080ac5243ac827a3480f706305c9b3ce1c785530149b3fed35"
   },
   {
     "path": "courses/black-start/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/black-start/lessons/003.md",
-    "bytes": 6807,
-    "sha256": "24338253bdfefe196a0766090dce3fa7ed0c97d756c20d3d47eb33d8653c27ed"
+    "bytes": 7256,
+    "sha256": "410166ae9c0abc66f46899cb8d581f55f9c915a53327aaa48d8c97e77c39aa68"
   },
   {
     "path": "courses/black-start/lessons/004.md",
@@ -31,12 +31,17 @@
   },
   {
     "path": "courses/black-start/sources.json",
-    "bytes": 2566,
-    "sha256": "f282e708ee9c00c1e2a70e74effb4a02e1cb02279fdbca4ab33944d9a2fb5cd1"
+    "bytes": 2887,
+    "sha256": "a5830cdecae8099b7589d11c34b252c5e104f650e0df9e67ef2267983d651859"
   },
   {
     "path": "shared-assets/pdv-79.png",
     "bytes": 57912,
     "sha256": "a8105b7029fe79b257c01e9559bbfa732999ab41d2886620a24d98864ff45e69"
+  },
+  {
+    "path": "shared-assets/wave1-generator.png",
+    "bytes": 94744,
+    "sha256": "ae718fa21f8f8ff96e93a53ac6b22953378ba63a3741a76dac822ece0e8c9bb3"
   }
 ]

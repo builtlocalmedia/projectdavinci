@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.4.6",
-  "lastUpdated": "2026-12-29T05:41:27.611+00:00",
+  "catalogVersion": "1.5.0",
+  "lastUpdated": "2026-12-29T14:09:20.967+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -1389,7 +1389,7 @@
       "title": "Copper",
       "description": "Copper conducts current efficiently and is widely used in wiring.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1399,16 +1399,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3996,
+      "estimatedMinutes": 21,
+      "wordCount": 4058,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic60",
       "manifest": "courses/copper/course.json",
       "fileIndex": "courses/copper/files.json",
-      "downloadBytes": 57649,
-      "sha256": "cb8f519e5c022d30858d4e02df680382e06179bb2e0529febca0a9209cc8ce4c"
+      "downloadBytes": 183483,
+      "sha256": "2764cd34f655b586de3c8e06283da02e84f8853aca743a6c6741efc0b0b17755"
     },
     {
       "id": "course-lithium",
@@ -1779,7 +1779,7 @@
       "title": "Electricity basics",
       "description": "Voltage measures energy per charge. Current measures charge per second.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1789,23 +1789,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3992,
+      "estimatedMinutes": 22,
+      "wordCount": 4367,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic75",
       "manifest": "courses/electricity-basics/course.json",
       "fileIndex": "courses/electricity-basics/files.json",
-      "downloadBytes": 58656,
-      "sha256": "f463480947c149fe7a569e780cfdac5c003b5e2ee7c37c77a3915fe303a3b51b"
+      "downloadBytes": 410629,
+      "sha256": "6d4c7e6fb4eb6245587fa1a7b2d4d8a560100f736569433e7fc76bc925b1a455"
     },
     {
       "id": "course-generators",
       "title": "Generators",
       "description": "Changing magnetic flux through windings induces voltage.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1815,23 +1815,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4055,
+      "estimatedMinutes": 22,
+      "wordCount": 4368,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic76",
       "manifest": "courses/generators/course.json",
       "fileIndex": "courses/generators/files.json",
-      "downloadBytes": 91404,
-      "sha256": "0309ec59388b9350a3512881909d4b2a09e9bfc0271659a960804ade4f7c94d4"
+      "downloadBytes": 317363,
+      "sha256": "916956a43a3aa8a8b32366ffc0b6b847ebcbfa33844aa7a43d300be783d64f3b"
     },
     {
       "id": "course-ac-and-dc",
       "title": "AC and DC",
       "description": "AC reverses periodically. DC maintains polarity.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1841,23 +1841,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4013,
+      "estimatedMinutes": 23,
+      "wordCount": 4420,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic77",
       "manifest": "courses/ac-and-dc/course.json",
       "fileIndex": "courses/ac-and-dc/files.json",
-      "downloadBytes": 57522,
-      "sha256": "3fb7e52750c5f6c4db6b5f3bafe223f642a843aa8ccbe3455bf23dbd90b082fe"
+      "downloadBytes": 656131,
+      "sha256": "f1ad68d8cb96b2581904cc2c1eedf8585f14cdfcc12cb2b9266191041a638d3a"
     },
     {
       "id": "course-three-phase-power",
       "title": "Three phase power",
       "description": "Three sinusoidal phases offset by 120 degrees deliver steady total power under balanced sinusoidal conditions.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1867,23 +1867,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4067,
+      "estimatedMinutes": 22,
+      "wordCount": 4396,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic78",
       "manifest": "courses/three-phase-power/course.json",
       "fileIndex": "courses/three-phase-power/files.json",
-      "downloadBytes": 33024,
-      "sha256": "f203db9f653259d2b183b3b327e48455fd4941a6174ed70f21d6ebb94865d3cc"
+      "downloadBytes": 413794,
+      "sha256": "048a7a52332d0b8077a90f82f28097453a4b31ef1e9e5b1eaf6629efea4e0584"
     },
     {
       "id": "course-transformers-and-substations",
       "title": "Transformers and substations",
       "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1893,23 +1893,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4059,
+      "estimatedMinutes": 23,
+      "wordCount": 4407,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic79",
       "manifest": "courses/transformers-and-substations/course.json",
       "fileIndex": "courses/transformers-and-substations/files.json",
-      "downloadBytes": 59036,
-      "sha256": "438057290a607cf6c5e25b566496141dab9e7882a409c746df0611d3f97995ee"
+      "downloadBytes": 466359,
+      "sha256": "e367a473ced797ca425e5c05dcdb17472927401289aa605bd1a3922c0077fcbb"
     },
     {
       "id": "course-high-voltage-transmission",
       "title": "High voltage transmission",
       "description": "Resistive losses scale with current squared.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1919,23 +1919,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3811,
+      "estimatedMinutes": 22,
+      "wordCount": 4253,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic80",
       "manifest": "courses/high-voltage-transmission/course.json",
       "fileIndex": "courses/high-voltage-transmission/files.json",
-      "downloadBytes": 57531,
-      "sha256": "91ca80be50cf1a9a8624987ad36cec79f70e727d515b21cc162619756c274876"
+      "downloadBytes": 508330,
+      "sha256": "26d7ffc1cc2e89930acf57050869e99206f8b668e24d00f0e5d9a69e3292be79"
     },
     {
       "id": "course-hvdc",
       "title": "HVDC",
       "description": "High voltage DC requires expensive converter terminals but avoids AC cable charging current.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1945,23 +1945,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4129,
+      "estimatedMinutes": 22,
+      "wordCount": 4316,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic81",
       "manifest": "courses/hvdc/course.json",
       "fileIndex": "courses/hvdc/files.json",
-      "downloadBytes": 32653,
-      "sha256": "5a0cd9778d3faaf60b489c3ddcf25e2306793453952f90b38e673b04cbff56e0"
+      "downloadBytes": 310902,
+      "sha256": "f845dd7125434a2fd7919be47de29fa96824537dd690996d8204ad3cc704a3c2"
     },
     {
       "id": "course-us-electric-grid",
       "title": "US electric grid",
       "description": "Generators feed transmission, substations reduce voltage and distribution delivers locally.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1971,23 +1971,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3973,
+      "estimatedMinutes": 22,
+      "wordCount": 4278,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic82",
       "manifest": "courses/us-electric-grid/course.json",
       "fileIndex": "courses/us-electric-grid/files.json",
-      "downloadBytes": 32312,
-      "sha256": "8d4855f29ecd733d7c01afd684b259ed0fde3691a560ccb3ce86fad587909214"
+      "downloadBytes": 405931,
+      "sha256": "06bc4f380873d63b2d6b6fd92e186661a608031ebb9458c18594e02d793704ce"
     },
     {
       "id": "course-eastern-western-and-texas-interconnections",
       "title": "Eastern Western and Texas interconnections",
       "description": "Most contiguous US demand lies within three large synchronous regions. Controlled links exchange limited power across boundaries.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1997,23 +1997,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4009,
+      "estimatedMinutes": 22,
+      "wordCount": 4215,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic83",
       "manifest": "courses/eastern-western-and-texas-interconnections/course.json",
       "fileIndex": "courses/eastern-western-and-texas-interconnections/files.json",
-      "downloadBytes": 34031,
-      "sha256": "f22352a7f3a1d695f0793b350a34fb9a9f932b1aed00af7358d4372e3d249852"
+      "downloadBytes": 405428,
+      "sha256": "ab1ac39f5a3fc6b2c77e9cb8e4ea05a837ac89a2773b0e669ba55848b1dee9d2"
     },
     {
       "id": "course-frequency-synchronization",
       "title": "Frequency synchronization",
       "description": "Within a synchronous region, rotating generators share nominal frequency. A generation deficit initially slows machines.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2024,15 +2024,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4085,
+      "wordCount": 4176,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic84",
       "manifest": "courses/frequency-synchronization/course.json",
       "fileIndex": "courses/frequency-synchronization/files.json",
-      "downloadBytes": 91556,
-      "sha256": "de7785ba194434cdbf1ebdb0511d62088a2bd1e22e10237789f7271a67182f39"
+      "downloadBytes": 187363,
+      "sha256": "6d45b0cdb2408f272d183cb17b1fe8dea88341d99c674670feea5db99cabac68"
     },
     {
       "id": "course-baseload-and-peak-demand",
@@ -2065,7 +2065,7 @@
       "title": "Power markets",
       "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2076,15 +2076,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4070,
+      "wordCount": 4132,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic86",
       "manifest": "courses/power-markets/course.json",
       "fileIndex": "courses/power-markets/files.json",
-      "downloadBytes": 58391,
-      "sha256": "b3b96edffee94292015a5488dac287a3721ed2655ce9ceb5466c28ece40db9a1"
+      "downloadBytes": 184288,
+      "sha256": "93c03e6fc0b13a13a45c05cc6d57a9ffdfe7866d21921e4acaabdcb7416db003"
     },
     {
       "id": "course-grid-inertia",
@@ -2143,7 +2143,7 @@
       "title": "Black start",
       "description": "Black-start resources can begin without outside grid power and energize other plants.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2154,22 +2154,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4034,
+      "wordCount": 4125,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic89",
       "manifest": "courses/black-start/course.json",
       "fileIndex": "courses/black-start/files.json",
-      "downloadBytes": 91354,
-      "sha256": "165773f67c8aa5e15b366e3db115bf0caa9b3caa27bfbbe60b8bc2193398cc03"
+      "downloadBytes": 187119,
+      "sha256": "1394589c6b667017f41b68899f530f38fe8c46fefbb19dd4dc462c89929c9770"
     },
     {
       "id": "course-transformer-shortages",
       "title": "Transformer shortages",
       "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2179,16 +2179,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3925,
+      "estimatedMinutes": 21,
+      "wordCount": 4083,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic90",
       "manifest": "courses/transformer-shortages/course.json",
       "fileIndex": "courses/transformer-shortages/files.json",
-      "downloadBytes": 32856,
-      "sha256": "477893c64c251f3e48c10d3d004438f13980ee0121abc36f7157a118b1627d1b"
+      "downloadBytes": 227341,
+      "sha256": "a76e0e5b439cdb878b7a710051d04923132b04c1171ce8a9682e40c6f394e8ef"
     },
     {
       "id": "course-data-center-power-distribution",
@@ -6121,7 +6121,7 @@
       "title": "Electromagnetism",
       "description": "Electric charges source electric fields. Changing magnetic flux induces an electric field.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6131,16 +6131,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3959,
+      "estimatedMinutes": 22,
+      "wordCount": 4272,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic242",
       "manifest": "courses/electromagnetism/course.json",
       "fileIndex": "courses/electromagnetism/files.json",
-      "downloadBytes": 33053,
-      "sha256": "fda8fd61696183e8221802cedf73c6ef47ab2a4e036356d5f52a5e6a8ce205ed"
+      "downloadBytes": 259068,
+      "sha256": "935b77a94e7ad6ca9cfba6d7eb589efa8f79ba7cbf6485356a967de5e6823aee"
     },
     {
       "id": "course-nuclear-fission-and-fusion",
@@ -7291,7 +7291,7 @@
       "title": "Nile water politics",
       "description": "Ethiopian hydropower and downstream irrigation create different priorities for reservoir timing.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7301,16 +7301,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4141,
+      "estimatedMinutes": 22,
+      "wordCount": 4232,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic287",
       "manifest": "courses/nile-water-politics/course.json",
       "fileIndex": "courses/nile-water-politics/files.json",
-      "downloadBytes": 79952,
-      "sha256": "9c50ef517f45bd1dcc2751d5e11b47dfd71e4ca35c92bfea2c2392d43eecdd3b"
+      "downloadBytes": 175741,
+      "sha256": "62f8194638f200933a87054d722cee6571ad30fe3afe3385b06bfb563cb5e741"
     },
     {
       "id": "course-agricultural-automation",
@@ -10931,7 +10931,7 @@
       "title": "Circuit theory for the trading desk",
       "description": "Use circuit quantities to separate energy delivered from equipment loading.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -10941,16 +10941,16 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 44,
-      "wordCount": 8615,
+      "estimatedMinutes": 53,
+      "wordCount": 10519,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-circuit-theory-for-the-trading-desk/course.json",
       "fileIndex": "courses/study-circuit-theory-for-the-trading-desk/files.json",
-      "sha256": "074acb7dc940edb9ed2eafe9210234e224989f7e318b6a9116af31307b61f016",
-      "downloadBytes": 86643
+      "sha256": "22b67b1089a46ab8b5e138d6238db547d7dbbfdcb7291160dcc42734d9498bef",
+      "downloadBytes": 809520
     },
     {
       "id": "course-study-power-from-fuel-to-busbar",

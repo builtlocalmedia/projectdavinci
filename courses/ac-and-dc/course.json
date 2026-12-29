@@ -3,7 +3,7 @@
   "title": "AC and DC",
   "description": "AC reverses periodically. DC maintains polarity.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4013,
+  "estimatedMinutes": 23,
+  "wordCount": 4420,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,12 @@
       "title": "AC and DC",
       "markdown": "courses/ac-and-dc/lessons/001.md",
       "sourceIds": [
-        "source-ac-and-dc-001",
-        "source-ac-and-dc-001-reading-1"
+        "source-ac-and-dc-001-wave1-01",
+        "source-ac-and-dc-001-wave1-02",
+        "source-ac-and-dc-001-wave1-03",
+        "source-ac-and-dc-001-wave1-04",
+        "source-ac-and-dc-001-wave1-05",
+        "source-ac-and-dc-001-wave1-06"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ac-and-dc",
@@ -46,8 +50,10 @@
       "title": "Transformers and substations",
       "markdown": "courses/ac-and-dc/lessons/002.md",
       "sourceIds": [
-        "source-ac-and-dc-002",
-        "source-ac-and-dc-002-reading-1"
+        "source-ac-and-dc-002-wave1-01",
+        "source-ac-and-dc-002-wave1-02",
+        "source-ac-and-dc-002-wave1-03",
+        "source-ac-and-dc-002-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -61,8 +67,10 @@
       "title": "HVDC",
       "markdown": "courses/ac-and-dc/lessons/003.md",
       "sourceIds": [
-        "source-ac-and-dc-003",
-        "source-ac-and-dc-003-reading-1"
+        "source-ac-and-dc-003-wave1-01",
+        "source-ac-and-dc-003-wave1-02",
+        "source-ac-and-dc-003-wave1-03",
+        "source-ac-and-dc-003-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hvdc",
@@ -76,8 +84,11 @@
       "title": "High voltage transmission",
       "markdown": "courses/ac-and-dc/lessons/004.md",
       "sourceIds": [
-        "source-ac-and-dc-004",
-        "source-ac-and-dc-004-reading-1"
+        "source-ac-and-dc-004-wave1-01",
+        "source-ac-and-dc-004-wave1-02",
+        "source-ac-and-dc-004-wave1-03",
+        "source-ac-and-dc-004-wave1-04",
+        "source-ac-and-dc-004-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -93,7 +104,14 @@
     "course-high-voltage-transmission"
   ],
   "assets": [
-    "shared-assets/pdv-70.png"
+    "shared-assets/pdv-70.png",
+    "shared-assets/wave1-ac-dc.png",
+    "shared-assets/wave1-hvdc-crossover.png",
+    "shared-assets/wave1-hvdc.png",
+    "shared-assets/wave1-parallel-paths.png",
+    "shared-assets/wave1-substation.png",
+    "shared-assets/wave1-transformer.png",
+    "shared-assets/wave1-transmission-loss.png"
   ],
   "sources": "courses/ac-and-dc/sources.json",
   "quizzes": "courses/ac-and-dc/quizzes.json",

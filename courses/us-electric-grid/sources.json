@@ -1,17 +1,5 @@
 [
   {
-    "id": "source-us-electric-grid-001",
-    "label": "www.energy.gov",
-    "url": "https://www.energy.gov/topics/electric-grids",
-    "lessonId": "lesson-us-electric-grid-001"
-  },
-  {
-    "id": "source-us-electric-grid-002",
-    "label": "www.ferc.gov",
-    "url": "https://www.ferc.gov/sites/default/files/2024-10/24_Reliability-Primer_0710.pdf#page=21",
-    "lessonId": "lesson-us-electric-grid-002"
-  },
-  {
     "id": "source-us-electric-grid-003",
     "label": "www.energy.gov",
     "url": "https://www.energy.gov/oe/learn-more-about-interconnections",
@@ -24,18 +12,6 @@
     "lessonId": "lesson-us-electric-grid-004"
   },
   {
-    "id": "source-us-electric-grid-001-reading-1",
-    "label": "Wikipedia contributors · Electrical grid (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393376769",
-    "lessonId": "lesson-us-electric-grid-001"
-  },
-  {
-    "id": "source-us-electric-grid-002-reading-1",
-    "label": "Wikipedia contributors · Transformer (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391180807",
-    "lessonId": "lesson-us-electric-grid-002"
-  },
-  {
     "id": "source-us-electric-grid-003-reading-1",
     "label": "Wikipedia contributors · North American power transmission grid (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1393153786",
@@ -46,5 +22,59 @@
     "label": "Wikipedia contributors · Cascading failure (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389113145",
     "lessonId": "lesson-us-electric-grid-004"
+  },
+  {
+    "id": "source-us-electric-grid-001-wave1-01",
+    "label": "U.S. EIA — Electricity delivery to consumers",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+    "lessonId": "lesson-us-electric-grid-001"
+  },
+  {
+    "id": "source-us-electric-grid-001-wave1-02",
+    "label": "U.S. DOE — Advanced Transmission Technologies report",
+    "url": "https://www.energy.gov/oe/articles/advanced-transmission-technologies-report",
+    "lessonId": "lesson-us-electric-grid-001"
+  },
+  {
+    "id": "source-us-electric-grid-001-wave1-03",
+    "label": "U.S. DOE — Connecting the country with HVDC",
+    "url": "https://www.energy.gov/oe/articles/connecting-country-hvdc",
+    "lessonId": "lesson-us-electric-grid-001"
+  },
+  {
+    "id": "source-us-electric-grid-001-wave1-04",
+    "label": "FERC — Electric power markets and regional market structures",
+    "url": "https://www.ferc.gov/electric-power-markets",
+    "lessonId": "lesson-us-electric-grid-001"
+  },
+  {
+    "id": "source-us-electric-grid-001-wave1-05",
+    "label": "ERCOT, May 2025 — Electricity Connection and Transfer",
+    "url": "https://www.ercot.com/files/docs/2025/05/12/ERCOT-Grid-Insights-Electricity-Connection-and-Transfer.pdf#page=1",
+    "lessonId": "lesson-us-electric-grid-001"
+  },
+  {
+    "id": "source-us-electric-grid-002-wave1-01",
+    "label": "Royal Institution — Faraday's ring-coil apparatus",
+    "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+    "lessonId": "lesson-us-electric-grid-002"
+  },
+  {
+    "id": "source-us-electric-grid-002-wave1-02",
+    "label": "OpenStax — Transformers",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+    "lessonId": "lesson-us-electric-grid-002"
+  },
+  {
+    "id": "source-us-electric-grid-002-wave1-03",
+    "label": "U.S. EIA — Electricity delivery",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+    "lessonId": "lesson-us-electric-grid-002"
+  },
+  {
+    "id": "source-us-electric-grid-002-wave1-04",
+    "label": "U.S. DOE — Transformer Resilience and Advanced Components program",
+    "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+    "lessonId": "lesson-us-electric-grid-002"
   }
 ]

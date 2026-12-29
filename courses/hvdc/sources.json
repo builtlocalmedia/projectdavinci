@@ -1,17 +1,5 @@
 [
   {
-    "id": "source-hvdc-001",
-    "label": "gridtechpedia.inl.gov",
-    "url": "https://gridtechpedia.inl.gov/technology/hvdc/",
-    "lessonId": "lesson-hvdc-001"
-  },
-  {
-    "id": "source-hvdc-002",
-    "label": "www.osti.gov",
-    "url": "https://www.osti.gov/servlets/purl/2394640#page=5",
-    "lessonId": "lesson-hvdc-002"
-  },
-  {
     "id": "source-hvdc-003",
     "label": "www.energy.gov",
     "url": "https://www.energy.gov/oe/learn-more-about-interconnections",
@@ -24,18 +12,6 @@
     "lessonId": "lesson-hvdc-004"
   },
   {
-    "id": "source-hvdc-001-reading-1",
-    "label": "Wikipedia contributors · High-voltage direct current (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393481356",
-    "lessonId": "lesson-hvdc-001"
-  },
-  {
-    "id": "source-hvdc-002-reading-1",
-    "label": "Wikipedia contributors · Alternating current (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393283574",
-    "lessonId": "lesson-hvdc-002"
-  },
-  {
     "id": "source-hvdc-003-reading-1",
     "label": "Wikipedia contributors · North American power transmission grid (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1393153786",
@@ -46,5 +22,65 @@
     "label": "Wikipedia contributors · Cost of electricity by source (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392861912",
     "lessonId": "lesson-hvdc-004"
+  },
+  {
+    "id": "source-hvdc-001-wave1-01",
+    "label": "OpenStax — Capacitors and capacitance",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+    "lessonId": "lesson-hvdc-001"
+  },
+  {
+    "id": "source-hvdc-001-wave1-02",
+    "label": "OpenStax — AC circuit reactance",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits",
+    "lessonId": "lesson-hvdc-001"
+  },
+  {
+    "id": "source-hvdc-001-wave1-03",
+    "label": "U.S. DOE — Connecting the country with HVDC",
+    "url": "https://www.energy.gov/oe/articles/connecting-country-hvdc",
+    "lessonId": "lesson-hvdc-001"
+  },
+  {
+    "id": "source-hvdc-001-wave1-04",
+    "label": "U.S. DOE — Advanced Transmission Technologies",
+    "url": "https://www.energy.gov/oe/articles/advanced-transmission-technologies-report",
+    "lessonId": "lesson-hvdc-001"
+  },
+  {
+    "id": "source-hvdc-002-wave1-01",
+    "label": "U.S. DOE — The War of the Currents",
+    "url": "https://www.energy.gov/articles/war-currents-ac-vs-dc-power",
+    "lessonId": "lesson-hvdc-002"
+  },
+  {
+    "id": "source-hvdc-002-wave1-02",
+    "label": "U.S. DOE — Electricity system overview (QER, 2017)",
+    "url": "https://www.energy.gov/sites/prod/files/2017/01/f34/Appendix%20A%20Electricity%20System%20Overview_0.pdf",
+    "lessonId": "lesson-hvdc-002"
+  },
+  {
+    "id": "source-hvdc-002-wave1-03",
+    "label": "OpenStax — Simple AC circuits",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits",
+    "lessonId": "lesson-hvdc-002"
+  },
+  {
+    "id": "source-hvdc-002-wave1-04",
+    "label": "University of Wisconsin–Madison — Transmission lines, skin-effect losses (p. 24)",
+    "url": "https://www.physics.wisc.edu/courses/home/spring2025/623/sn/1-Transmission_Line_notes.pdf#page=24",
+    "lessonId": "lesson-hvdc-002"
+  },
+  {
+    "id": "source-hvdc-002-wave1-05",
+    "label": "OpenStax — Transformers",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+    "lessonId": "lesson-hvdc-002"
+  },
+  {
+    "id": "source-hvdc-002-wave1-06",
+    "label": "U.S. DOE — Connecting the country with HVDC",
+    "url": "https://www.energy.gov/oe/articles/connecting-country-hvdc",
+    "lessonId": "lesson-hvdc-002"
   }
 ]

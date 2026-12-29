@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/electromagnetism/course.json",
-    "bytes": 3241,
-    "sha256": "f9fcd4fe8742ce601e9405443f63e73ac8587e91ff7c3fc56a4559f6d9c761d1"
+    "bytes": 3533,
+    "sha256": "3fb0ce55785540760df3c8421f6b44ac1f4254adc0be160667117864b3b01868"
   },
   {
     "path": "courses/electromagnetism/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/electromagnetism/lessons/002.md",
-    "bytes": 6647,
-    "sha256": "d6e7cb34a01dc99e4854767eff22fe299e68effc38486599d4852effada01c27"
+    "bytes": 7921,
+    "sha256": "3b0ec1c6d3c9ee7a92e004790e766e55a6b4ae5a45661d4378ecf51f1492d838"
   },
   {
     "path": "courses/electromagnetism/lessons/003.md",
-    "bytes": 6807,
-    "sha256": "24338253bdfefe196a0766090dce3fa7ed0c97d756c20d3d47eb33d8653c27ed"
+    "bytes": 7256,
+    "sha256": "410166ae9c0abc66f46899cb8d581f55f9c915a53327aaa48d8c97e77c39aa68"
   },
   {
     "path": "courses/electromagnetism/lessons/004.md",
@@ -31,7 +31,22 @@
   },
   {
     "path": "courses/electromagnetism/sources.json",
-    "bytes": 2126,
-    "sha256": "d1dcd8bd2e6c9335ecc3c1bc50dcd013715884423cc4ba1b1ae54820a8c3652b"
+    "bytes": 3089,
+    "sha256": "3517cb62cf4fd688e1fc26e8261dcc7a77a8ba579964724a5aade70ac29f99c0"
+  },
+  {
+    "path": "shared-assets/wave1-duty-cycle.png",
+    "bytes": 66341,
+    "sha256": "8fcdc2dfe721d71de32b7666a9bb7d2834f7e89e8470341658072c2d26e0df77"
+  },
+  {
+    "path": "shared-assets/wave1-electric-circuit.png",
+    "bytes": 61467,
+    "sha256": "7b255a0e4ccfbf6ac848e74a430c5b6f83eeafabd5af613c57cb97dabe91b67b"
+  },
+  {
+    "path": "shared-assets/wave1-generator.png",
+    "bytes": 94744,
+    "sha256": "ae718fa21f8f8ff96e93a53ac6b22953378ba63a3741a76dac822ece0e8c9bb3"
   }
 ]

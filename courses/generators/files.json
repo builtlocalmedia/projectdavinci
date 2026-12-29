@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/generators/course.json",
-    "bytes": 3102,
-    "sha256": "c1955c97e3aff6fa39b8c5b19e896a67c6f4241edf9e07db748c5ef6b895cfc2"
+    "bytes": 3374,
+    "sha256": "7e4534818816347edad8cb2276b83257a693e52327da5a34017458eac9c2a141"
   },
   {
     "path": "courses/generators/lessons/001.md",
-    "bytes": 6807,
-    "sha256": "24338253bdfefe196a0766090dce3fa7ed0c97d756c20d3d47eb33d8653c27ed"
+    "bytes": 7256,
+    "sha256": "410166ae9c0abc66f46899cb8d581f55f9c915a53327aaa48d8c97e77c39aa68"
   },
   {
     "path": "courses/generators/lessons/002.md",
-    "bytes": 6647,
-    "sha256": "d6e7cb34a01dc99e4854767eff22fe299e68effc38486599d4852effada01c27"
+    "bytes": 7921,
+    "sha256": "3b0ec1c6d3c9ee7a92e004790e766e55a6b4ae5a45661d4378ecf51f1492d838"
   },
   {
     "path": "courses/generators/lessons/003.md",
@@ -31,12 +31,27 @@
   },
   {
     "path": "courses/generators/sources.json",
-    "bytes": 2263,
-    "sha256": "3756785b9748b2720110c6aa3ece1a32c0def2ff483e1267e329c4b5c36d9671"
+    "bytes": 3190,
+    "sha256": "ed2b5f43800452ba6985aa2e2311c371f60879deb1374415cbec235f6803e8bd"
   },
   {
     "path": "shared-assets/pdv-74.png",
     "bytes": 57912,
     "sha256": "a8105b7029fe79b257c01e9559bbfa732999ab41d2886620a24d98864ff45e69"
+  },
+  {
+    "path": "shared-assets/wave1-duty-cycle.png",
+    "bytes": 66341,
+    "sha256": "8fcdc2dfe721d71de32b7666a9bb7d2834f7e89e8470341658072c2d26e0df77"
+  },
+  {
+    "path": "shared-assets/wave1-electric-circuit.png",
+    "bytes": 61467,
+    "sha256": "7b255a0e4ccfbf6ac848e74a430c5b6f83eeafabd5af613c57cb97dabe91b67b"
+  },
+  {
+    "path": "shared-assets/wave1-generator.png",
+    "bytes": 94744,
+    "sha256": "ae718fa21f8f8ff96e93a53ac6b22953378ba63a3741a76dac822ece0e8c9bb3"
   }
 ]

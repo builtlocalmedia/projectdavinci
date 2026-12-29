@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/transformer-shortages/course.json",
-    "bytes": 3274,
-    "sha256": "15a6e356288d30cfba57374ed1c259dc6c6dca08c7825401eed12778d2c8a367"
+    "bytes": 3475,
+    "sha256": "02fffdf29d2b44c1946bbf674c0c63fda84cb24c59e24a92fe6fa4de87dcd4b8"
   },
   {
     "path": "courses/transformer-shortages/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/transformer-shortages/lessons/002.md",
-    "bytes": 6484,
-    "sha256": "a8f486d6b1e76697d70ad19631ebc657da6bf446bd6e82213e619f9f6ed19373"
+    "bytes": 7567,
+    "sha256": "0ced3e7bc1d6ed03804d3a28fc833392d635f9894558412037277346e9691125"
   },
   {
     "path": "courses/transformer-shortages/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/transformer-shortages/sources.json",
-    "bytes": 1963,
-    "sha256": "3edbdd820f4d9f87f0711c5cebe03c1ea9ee42e3d774b6d3632c6ba111651fdf"
+    "bytes": 2565,
+    "sha256": "5ce585e791a13e5bc4841227237044f25cd25febbd45ef918adcb09158daa40e"
+  },
+  {
+    "path": "shared-assets/wave1-substation.png",
+    "bytes": 104780,
+    "sha256": "19241eae67b8c86945b310680f6e48de7f916843fea078f320ed44858f300579"
+  },
+  {
+    "path": "shared-assets/wave1-transformer.png",
+    "bytes": 87497,
+    "sha256": "42cf6a6343f8efd78343379a09bb378c02485d1695672f3471eaf729390e4b66"
   }
 ]

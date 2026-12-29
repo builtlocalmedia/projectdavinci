@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/hvdc/course.json",
-    "bytes": 2934,
-    "sha256": "0b817be05e92e774f40a18794774f845c7f9bf518ba602e983e2d560b3e82060"
+    "bytes": 3287,
+    "sha256": "0de06f71f3b40fd819fe1691859a5614ff281c50997508676f428d46478d5f1b"
   },
   {
     "path": "courses/hvdc/lessons/001.md",
-    "bytes": 6539,
-    "sha256": "a54f6733df672be8d7fc6fc87b1889fa7411ded29a96f07faa8f5967afe79f46"
+    "bytes": 7313,
+    "sha256": "f8ecbef219d574a8add63799e1bf1458aecc8c390eb56e3204c1778e1fc7e459"
   },
   {
     "path": "courses/hvdc/lessons/002.md",
-    "bytes": 6766,
-    "sha256": "8a636f286836d82e9f4ab1f6fe0cfcca86c2c90e0fb54245d78ac55383896748"
+    "bytes": 7656,
+    "sha256": "9b17972ee4a734e6b8e143525183dd3af0de7d02ff49bf26de08b6fa1bbf1add"
   },
   {
     "path": "courses/hvdc/lessons/003.md",
@@ -31,7 +31,22 @@
   },
   {
     "path": "courses/hvdc/sources.json",
-    "bytes": 1686,
-    "sha256": "742824e6f2ec3258ad0da25ef7b9a42d80abad600a9df381714943d2614baa1c"
+    "bytes": 3244,
+    "sha256": "229ae524c1afee76f63201d1f095f91ec021a1ed36b122a548927d7fde1ba77b"
+  },
+  {
+    "path": "shared-assets/wave1-ac-dc.png",
+    "bytes": 84205,
+    "sha256": "4609f8476b7d7ab10295377382bf44867e7c53b6fa62c2b42419cd33d6e92de0"
+  },
+  {
+    "path": "shared-assets/wave1-hvdc-crossover.png",
+    "bytes": 106209,
+    "sha256": "8ffbee235a5ccd1b0320464c701e1cd14ecf2f240b73fafddacd35bc549ec7b6"
+  },
+  {
+    "path": "shared-assets/wave1-hvdc.png",
+    "bytes": 83786,
+    "sha256": "bc4336820e36f18eef4cf675da08cead45d73e8bcb7380384c2bf63d9e5a78a0"
   }
 ]

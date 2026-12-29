@@ -3,7 +3,7 @@
   "title": "Transformer shortages",
   "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3925,
+  "estimatedMinutes": 21,
+  "wordCount": 4083,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,10 @@
       "title": "Transformers and substations",
       "markdown": "courses/transformer-shortages/lessons/002.md",
       "sourceIds": [
-        "source-transformer-shortages-002",
-        "source-transformer-shortages-002-reading-1"
+        "source-transformer-shortages-002-wave1-01",
+        "source-transformer-shortages-002-wave1-02",
+        "source-transformer-shortages-002-wave1-03",
+        "source-transformer-shortages-002-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -92,7 +94,10 @@
     "course-ai-electricity-demand",
     "course-baseload-and-peak-demand"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave1-substation.png",
+    "shared-assets/wave1-transformer.png"
+  ],
   "sources": "courses/transformer-shortages/sources.json",
   "quizzes": "courses/transformer-shortages/quizzes.json",
   "guideId": "discipline-power-grids"

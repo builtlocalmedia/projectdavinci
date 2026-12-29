@@ -1,56 +1,98 @@
 [
   {
-    "id": "source-high-voltage-transmission-001",
-    "label": "ia.cpuc.ca.gov",
-    "url": "https://ia.cpuc.ca.gov/Environment/info/aspen/cltp/archive/Files_8_26_14/_2ElectricTransmissionFactSheet.pdf#page=1",
-    "lessonId": "lesson-high-voltage-transmission-001"
-  },
-  {
-    "id": "source-high-voltage-transmission-002",
-    "label": "www.energy.gov",
-    "url": "https://www.energy.gov/documents/theharnessedatomteacherseditionweb26feb2016pdf#page=54",
-    "lessonId": "lesson-high-voltage-transmission-002"
-  },
-  {
-    "id": "source-high-voltage-transmission-003",
-    "label": "www.ferc.gov",
-    "url": "https://www.ferc.gov/sites/default/files/2024-10/24_Reliability-Primer_0710.pdf#page=21",
-    "lessonId": "lesson-high-voltage-transmission-003"
-  },
-  {
     "id": "source-high-voltage-transmission-004",
     "label": "www.usgs.gov",
     "url": "https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information",
     "lessonId": "lesson-high-voltage-transmission-004"
   },
   {
-    "id": "source-high-voltage-transmission-001-reading-1",
-    "label": "Wikipedia contributors · Electric power transmission (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392995995",
-    "lessonId": "lesson-high-voltage-transmission-001"
-  },
-  {
-    "id": "source-high-voltage-transmission-002-reading-1",
-    "label": "Wikipedia contributors · Electric power (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393016628",
-    "lessonId": "lesson-high-voltage-transmission-002"
-  },
-  {
-    "id": "source-high-voltage-transmission-002-reading-2",
-    "label": "Wikipedia contributors · Electricity generation (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391926113",
-    "lessonId": "lesson-high-voltage-transmission-002"
-  },
-  {
-    "id": "source-high-voltage-transmission-003-reading-1",
-    "label": "Wikipedia contributors · Transformer (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391180807",
-    "lessonId": "lesson-high-voltage-transmission-003"
-  },
-  {
     "id": "source-high-voltage-transmission-004-reading-1",
     "label": "Wikipedia contributors · Copper (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392030211",
     "lessonId": "lesson-high-voltage-transmission-004"
+  },
+  {
+    "id": "source-high-voltage-transmission-001-wave1-01",
+    "label": "OpenStax — Transformers and power transmission",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+    "lessonId": "lesson-high-voltage-transmission-001"
+  },
+  {
+    "id": "source-high-voltage-transmission-001-wave1-02",
+    "label": "U.S. DOE — Electricity transmission primer",
+    "url": "https://www.energy.gov/oe/articles/electricity-transmission-primer",
+    "lessonId": "lesson-high-voltage-transmission-001"
+  },
+  {
+    "id": "source-high-voltage-transmission-001-wave1-03",
+    "label": "U.S. DOE — Advanced Transmission Technologies report",
+    "url": "https://www.energy.gov/oe/articles/advanced-transmission-technologies-report",
+    "lessonId": "lesson-high-voltage-transmission-001"
+  },
+  {
+    "id": "source-high-voltage-transmission-001-wave1-04",
+    "label": "U.S. DOE — The War of the Currents",
+    "url": "https://www.energy.gov/articles/war-currents-ac-vs-dc-power",
+    "lessonId": "lesson-high-voltage-transmission-001"
+  },
+  {
+    "id": "source-high-voltage-transmission-001-wave1-05",
+    "label": "U.S. EIA — Electricity delivery",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+    "lessonId": "lesson-high-voltage-transmission-001"
+  },
+  {
+    "id": "source-high-voltage-transmission-002-wave1-01",
+    "label": "OpenStax, University Physics Vol. 2 — Electric potential and potential difference",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+    "lessonId": "lesson-high-voltage-transmission-002"
+  },
+  {
+    "id": "source-high-voltage-transmission-002-wave1-02",
+    "label": "OpenStax — Electrical current",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current",
+    "lessonId": "lesson-high-voltage-transmission-002"
+  },
+  {
+    "id": "source-high-voltage-transmission-002-wave1-03",
+    "label": "OpenStax — Electrical energy and power",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power",
+    "lessonId": "lesson-high-voltage-transmission-002"
+  },
+  {
+    "id": "source-high-voltage-transmission-002-wave1-04",
+    "label": "OpenStax — Ohm's law",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
+    "lessonId": "lesson-high-voltage-transmission-002"
+  },
+  {
+    "id": "source-high-voltage-transmission-002-wave1-05",
+    "label": "U.S. Energy Information Administration — How electricity is delivered",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+    "lessonId": "lesson-high-voltage-transmission-002"
+  },
+  {
+    "id": "source-high-voltage-transmission-003-wave1-01",
+    "label": "Royal Institution — Faraday's ring-coil apparatus",
+    "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+    "lessonId": "lesson-high-voltage-transmission-003"
+  },
+  {
+    "id": "source-high-voltage-transmission-003-wave1-02",
+    "label": "OpenStax — Transformers",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+    "lessonId": "lesson-high-voltage-transmission-003"
+  },
+  {
+    "id": "source-high-voltage-transmission-003-wave1-03",
+    "label": "U.S. EIA — Electricity delivery",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+    "lessonId": "lesson-high-voltage-transmission-003"
+  },
+  {
+    "id": "source-high-voltage-transmission-003-wave1-04",
+    "label": "U.S. DOE — Transformer Resilience and Advanced Components program",
+    "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+    "lessonId": "lesson-high-voltage-transmission-003"
   }
 ]

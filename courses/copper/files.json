@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/copper/course.json",
-    "bytes": 2978,
-    "sha256": "0883bf3eedfc85adcb60460efa0919c75b4d552bf4f43316d813eac026bda9e4"
+    "bytes": 3195,
+    "sha256": "ee277d3e885cddb9a71a29b159c8511bd404eafc5fae2d22375da0d533ae0fb3"
   },
   {
     "path": "courses/copper/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/copper/lessons/002.md",
-    "bytes": 6939,
-    "sha256": "270f38454cb87d693608a078c6db78f96ee894a7f4cb446004c6e793369bf316"
+    "bytes": 7349,
+    "sha256": "f7255eedd3a8c797c4e43945320666d4a0e8622cf44a6445f8ac71feec045536"
   },
   {
     "path": "courses/copper/lessons/003.md",
@@ -31,12 +31,22 @@
   },
   {
     "path": "courses/copper/sources.json",
-    "bytes": 1769,
-    "sha256": "7e20244c80599c369cb3dc0e9e05f06ef62df8c2cc9801a4bfc4653739bb55f0"
+    "bytes": 2445,
+    "sha256": "450f18e71aa4115a5fa87adae57522a773938d2b13cf3441c2e4221a2d72e89f"
   },
   {
     "path": "shared-assets/pdv-70.png",
     "bytes": 24783,
     "sha256": "ff2ccc11bf16e6feadbbe3fab864d2a8308bdeb9beffaa881753df144ef47511"
+  },
+  {
+    "path": "shared-assets/wave1-parallel-paths.png",
+    "bytes": 55105,
+    "sha256": "e7a9a7e8426b0bf3da34c87f1cb1697a945d5467164a2c68357fafbbd25aca02"
+  },
+  {
+    "path": "shared-assets/wave1-transmission-loss.png",
+    "bytes": 69095,
+    "sha256": "b128a151ed2920aff0111e935721f7556021232dc86457c704346034544463b0"
   }
 ]

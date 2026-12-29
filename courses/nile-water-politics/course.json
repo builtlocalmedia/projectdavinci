@@ -3,7 +3,7 @@
   "title": "Nile water politics",
   "description": "Ethiopian hydropower and downstream irrigation create different priorities for reservoir timing.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4141,
+  "estimatedMinutes": 22,
+  "wordCount": 4232,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,9 @@
       "title": "Generators",
       "markdown": "courses/nile-water-politics/lessons/004.md",
       "sourceIds": [
-        "source-nile-water-politics-004",
-        "source-nile-water-politics-004-reading-1"
+        "source-nile-water-politics-004-wave1-01",
+        "source-nile-water-politics-004-wave1-02",
+        "source-nile-water-politics-004-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-generators",
@@ -93,7 +94,8 @@
     "course-global-food-production"
   ],
   "assets": [
-    "shared-assets/pdv-277.png"
+    "shared-assets/pdv-277.png",
+    "shared-assets/wave1-generator.png"
   ],
   "sources": "courses/nile-water-politics/sources.json",
   "quizzes": "courses/nile-water-politics/quizzes.json",

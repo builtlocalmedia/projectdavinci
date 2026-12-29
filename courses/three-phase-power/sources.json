@@ -1,50 +1,92 @@
 [
   {
-    "id": "source-three-phase-power-001",
-    "label": "www.ferc.gov",
-    "url": "https://www.ferc.gov/sites/default/files/2024-10/24_Reliability-Primer_0710.pdf#page=19",
-    "lessonId": "lesson-three-phase-power-001"
-  },
-  {
-    "id": "source-three-phase-power-002",
-    "label": "www.osti.gov",
-    "url": "https://www.osti.gov/servlets/purl/2394640#page=5",
-    "lessonId": "lesson-three-phase-power-002"
-  },
-  {
-    "id": "source-three-phase-power-003",
-    "label": "www.eia.gov",
-    "url": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
-    "lessonId": "lesson-three-phase-power-003"
-  },
-  {
     "id": "source-three-phase-power-004",
     "label": "www.energy.gov",
     "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf#page=33",
     "lessonId": "lesson-three-phase-power-004"
   },
   {
-    "id": "source-three-phase-power-001-reading-1",
-    "label": "Wikipedia contributors · Three-phase electric power (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391744956",
-    "lessonId": "lesson-three-phase-power-001"
-  },
-  {
-    "id": "source-three-phase-power-002-reading-1",
-    "label": "Wikipedia contributors · Alternating current (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393283574",
-    "lessonId": "lesson-three-phase-power-002"
-  },
-  {
-    "id": "source-three-phase-power-003-reading-1",
-    "label": "Wikipedia contributors · Electric generator (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393042016",
-    "lessonId": "lesson-three-phase-power-003"
-  },
-  {
     "id": "source-three-phase-power-004-reading-1",
     "label": "Wikipedia contributors · Uninterruptible power supply (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390542372",
     "lessonId": "lesson-three-phase-power-004"
+  },
+  {
+    "id": "source-three-phase-power-001-wave1-01",
+    "label": "U.S. DOE Fundamentals Handbook, Electrical Science Volume 3 — Three-phase circuits",
+    "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL3.pdf",
+    "lessonId": "lesson-three-phase-power-001"
+  },
+  {
+    "id": "source-three-phase-power-001-wave1-02",
+    "label": "OpenStax — Power in an AC circuit",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-4-power-in-an-ac-circuit",
+    "lessonId": "lesson-three-phase-power-001"
+  },
+  {
+    "id": "source-three-phase-power-001-wave1-03",
+    "label": "Schneider Electric — Power quality management, neutral-conductor harmonics (p. 16)",
+    "url": "https://download.se.com/doc/PowerQualityManagement/Session%206-Power%20Quality%20Management.pdf#page=16",
+    "lessonId": "lesson-three-phase-power-001"
+  },
+  {
+    "id": "source-three-phase-power-001-wave1-04",
+    "label": "U.S. DOE — Determining electric motor load and efficiency",
+    "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/10097517.pdf",
+    "lessonId": "lesson-three-phase-power-001"
+  },
+  {
+    "id": "source-three-phase-power-002-wave1-01",
+    "label": "U.S. DOE — The War of the Currents",
+    "url": "https://www.energy.gov/articles/war-currents-ac-vs-dc-power",
+    "lessonId": "lesson-three-phase-power-002"
+  },
+  {
+    "id": "source-three-phase-power-002-wave1-02",
+    "label": "U.S. DOE — Electricity system overview (QER, 2017)",
+    "url": "https://www.energy.gov/sites/prod/files/2017/01/f34/Appendix%20A%20Electricity%20System%20Overview_0.pdf",
+    "lessonId": "lesson-three-phase-power-002"
+  },
+  {
+    "id": "source-three-phase-power-002-wave1-03",
+    "label": "OpenStax — Simple AC circuits",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits",
+    "lessonId": "lesson-three-phase-power-002"
+  },
+  {
+    "id": "source-three-phase-power-002-wave1-04",
+    "label": "University of Wisconsin–Madison — Transmission lines, skin-effect losses (p. 24)",
+    "url": "https://www.physics.wisc.edu/courses/home/spring2025/623/sn/1-Transmission_Line_notes.pdf#page=24",
+    "lessonId": "lesson-three-phase-power-002"
+  },
+  {
+    "id": "source-three-phase-power-002-wave1-05",
+    "label": "OpenStax — Transformers",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+    "lessonId": "lesson-three-phase-power-002"
+  },
+  {
+    "id": "source-three-phase-power-002-wave1-06",
+    "label": "U.S. DOE — Connecting the country with HVDC",
+    "url": "https://www.energy.gov/oe/articles/connecting-country-hvdc",
+    "lessonId": "lesson-three-phase-power-002"
+  },
+  {
+    "id": "source-three-phase-power-003-wave1-01",
+    "label": "Royal Institution — Michael Faraday's ring-coil apparatus, August 1831",
+    "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
+    "lessonId": "lesson-three-phase-power-003"
+  },
+  {
+    "id": "source-three-phase-power-003-wave1-02",
+    "label": "OpenStax — Electric generators and back emf",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/13-6-electric-generators-and-back-emf",
+    "lessonId": "lesson-three-phase-power-003"
+  },
+  {
+    "id": "source-three-phase-power-003-wave1-03",
+    "label": "U.S. EIA — Electricity explained",
+    "url": "https://www.eia.gov/energyexplained/electricity/",
+    "lessonId": "lesson-three-phase-power-003"
   }
 ]

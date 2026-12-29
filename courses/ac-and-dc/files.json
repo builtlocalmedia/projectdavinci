@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/ac-and-dc/course.json",
-    "bytes": 2995,
-    "sha256": "e1236bc8294b59c256ac854a8756d57f8a0cb1d49fee5b418a7540457040d6c2"
+    "bytes": 3777,
+    "sha256": "eb72f01fa2df116d4371e88306609dd8cbaba4754f36aede66a47a4b5ccd9fc1"
   },
   {
     "path": "courses/ac-and-dc/lessons/001.md",
-    "bytes": 6766,
-    "sha256": "8a636f286836d82e9f4ab1f6fe0cfcca86c2c90e0fb54245d78ac55383896748"
+    "bytes": 7656,
+    "sha256": "9b17972ee4a734e6b8e143525183dd3af0de7d02ff49bf26de08b6fa1bbf1add"
   },
   {
     "path": "courses/ac-and-dc/lessons/002.md",
-    "bytes": 6484,
-    "sha256": "a8f486d6b1e76697d70ad19631ebc657da6bf446bd6e82213e619f9f6ed19373"
+    "bytes": 7567,
+    "sha256": "0ced3e7bc1d6ed03804d3a28fc833392d635f9894558412037277346e9691125"
   },
   {
     "path": "courses/ac-and-dc/lessons/003.md",
-    "bytes": 6539,
-    "sha256": "a54f6733df672be8d7fc6fc87b1889fa7411ded29a96f07faa8f5967afe79f46"
+    "bytes": 7313,
+    "sha256": "f8ecbef219d574a8add63799e1bf1458aecc8c390eb56e3204c1778e1fc7e459"
   },
   {
     "path": "courses/ac-and-dc/lessons/004.md",
-    "bytes": 6939,
-    "sha256": "270f38454cb87d693608a078c6db78f96ee894a7f4cb446004c6e793369bf316"
+    "bytes": 7349,
+    "sha256": "f7255eedd3a8c797c4e43945320666d4a0e8622cf44a6445f8ac71feec045536"
   },
   {
     "path": "courses/ac-and-dc/quizzes.json",
@@ -31,12 +31,47 @@
   },
   {
     "path": "courses/ac-and-dc/sources.json",
-    "bytes": 1771,
-    "sha256": "ce96b5b154f088492813fc3c032c58c6b3daac33aee528e6d310134a5e1df103"
+    "bytes": 4637,
+    "sha256": "72f1f026912f8675766b27fc113e011f342462591b4a803f6570a10b13dfc3f8"
   },
   {
     "path": "shared-assets/pdv-70.png",
     "bytes": 24783,
     "sha256": "ff2ccc11bf16e6feadbbe3fab864d2a8308bdeb9beffaa881753df144ef47511"
+  },
+  {
+    "path": "shared-assets/wave1-ac-dc.png",
+    "bytes": 84205,
+    "sha256": "4609f8476b7d7ab10295377382bf44867e7c53b6fa62c2b42419cd33d6e92de0"
+  },
+  {
+    "path": "shared-assets/wave1-hvdc-crossover.png",
+    "bytes": 106209,
+    "sha256": "8ffbee235a5ccd1b0320464c701e1cd14ecf2f240b73fafddacd35bc549ec7b6"
+  },
+  {
+    "path": "shared-assets/wave1-hvdc.png",
+    "bytes": 83786,
+    "sha256": "bc4336820e36f18eef4cf675da08cead45d73e8bcb7380384c2bf63d9e5a78a0"
+  },
+  {
+    "path": "shared-assets/wave1-parallel-paths.png",
+    "bytes": 55105,
+    "sha256": "e7a9a7e8426b0bf3da34c87f1cb1697a945d5467164a2c68357fafbbd25aca02"
+  },
+  {
+    "path": "shared-assets/wave1-substation.png",
+    "bytes": 104780,
+    "sha256": "19241eae67b8c86945b310680f6e48de7f916843fea078f320ed44858f300579"
+  },
+  {
+    "path": "shared-assets/wave1-transformer.png",
+    "bytes": 87497,
+    "sha256": "42cf6a6343f8efd78343379a09bb378c02485d1695672f3471eaf729390e4b66"
+  },
+  {
+    "path": "shared-assets/wave1-transmission-loss.png",
+    "bytes": 69095,
+    "sha256": "b128a151ed2920aff0111e935721f7556021232dc86457c704346034544463b0"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/eastern-western-and-texas-interconnections/course.json",
-    "bytes": 3745,
-    "sha256": "13bc33aeb79fdbd52ffea5947a2471008f005941851b6dd88ee6ee81fe6ec170"
+    "bytes": 4304,
+    "sha256": "d840c75a80a30c5c42ce68b7bace0f9a55fc0d924a787fc153627f68d52d451a"
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/lessons/002.md",
-    "bytes": 6376,
-    "sha256": "42373ef8933cf6a32ea3ab23e824bd54debe122d76d689d3b36cfaa2af6cb809"
+    "bytes": 8150,
+    "sha256": "499f07b0efc55f98e34ff494a31c6031de54da747a7370afb4e1d3b824d969ac"
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/lessons/003.md",
-    "bytes": 6539,
-    "sha256": "a54f6733df672be8d7fc6fc87b1889fa7411ded29a96f07faa8f5967afe79f46"
+    "bytes": 7313,
+    "sha256": "f8ecbef219d574a8add63799e1bf1458aecc8c390eb56e3204c1778e1fc7e459"
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/sources.json",
-    "bytes": 2210,
-    "sha256": "59b3e7d71c26aed82ed553fa516642a7c1f6f17a7ed3160200d405e989cbe1f4"
+    "bytes": 3911,
+    "sha256": "6f4a2a74d333f346050954bb71a87e7633e38773663f89b599410ff8ffd31896"
+  },
+  {
+    "path": "shared-assets/wave1-grid-path.png",
+    "bytes": 104091,
+    "sha256": "30b6f715a4b1942c5e44a03495b427411bb37237dd1867c50ed5dff50795773e"
+  },
+  {
+    "path": "shared-assets/wave1-hvdc-crossover.png",
+    "bytes": 106209,
+    "sha256": "8ffbee235a5ccd1b0320464c701e1cd14ecf2f240b73fafddacd35bc549ec7b6"
+  },
+  {
+    "path": "shared-assets/wave1-hvdc.png",
+    "bytes": 83786,
+    "sha256": "bc4336820e36f18eef4cf675da08cead45d73e8bcb7380384c2bf63d9e5a78a0"
+  },
+  {
+    "path": "shared-assets/wave1-interconnections.png",
+    "bytes": 71858,
+    "sha256": "e6688417c0115336e9bb2177b2c182d497e3864dfbf7cc445f257b85bf1b2db9"
   }
 ]

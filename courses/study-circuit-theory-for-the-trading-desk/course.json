@@ -3,7 +3,7 @@
   "title": "Circuit theory for the trading desk",
   "description": "Use circuit quantities to separate energy delivered from equipment loading.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 44,
-  "wordCount": 8615,
+  "estimatedMinutes": 53,
+  "wordCount": 10519,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,8 +95,9 @@
       "title": "Electric potential",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/001.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-001-1",
-        "source-study-circuit-theory-for-the-trading-desk-001-2"
+        "source-study-circuit-theory-for-the-trading-desk-001-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-001-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-001-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -110,7 +111,10 @@
       "title": "Electric current",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/002.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-002-1"
+        "source-study-circuit-theory-for-the-trading-desk-002-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-002-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-002-wave1-03",
+        "source-study-circuit-theory-for-the-trading-desk-002-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -124,7 +128,9 @@
       "title": "Ohm's law",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/003.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-003-1"
+        "source-study-circuit-theory-for-the-trading-desk-003-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-003-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-003-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -138,8 +144,9 @@
       "title": "Kirchhoff's circuit laws",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/004.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-004-1",
-        "source-study-circuit-theory-for-the-trading-desk-004-2"
+        "source-study-circuit-theory-for-the-trading-desk-004-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-004-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-004-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -153,7 +160,9 @@
       "title": "Electrical impedance",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/005.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-005-1"
+        "source-study-circuit-theory-for-the-trading-desk-005-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-005-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-005-wave1-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -167,8 +176,10 @@
       "title": "Inductance",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/006.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-006-1",
-        "source-study-circuit-theory-for-the-trading-desk-006-2"
+        "source-study-circuit-theory-for-the-trading-desk-006-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-006-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-006-wave1-03",
+        "source-study-circuit-theory-for-the-trading-desk-006-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -182,7 +193,12 @@
       "title": "Capacitance",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/007.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-007-1"
+        "source-study-circuit-theory-for-the-trading-desk-007-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-007-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-007-wave1-03",
+        "source-study-circuit-theory-for-the-trading-desk-007-wave1-04",
+        "source-study-circuit-theory-for-the-trading-desk-007-wave1-05",
+        "source-study-circuit-theory-for-the-trading-desk-007-wave1-06"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -196,7 +212,10 @@
       "title": "Power factor",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/008.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-008-1"
+        "source-study-circuit-theory-for-the-trading-desk-008-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-008-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-008-wave1-03",
+        "source-study-circuit-theory-for-the-trading-desk-008-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -210,7 +229,11 @@
       "title": "AC power",
       "markdown": "courses/study-circuit-theory-for-the-trading-desk/lessons/009.md",
       "sourceIds": [
-        "source-study-circuit-theory-for-the-trading-desk-009-1"
+        "source-study-circuit-theory-for-the-trading-desk-009-wave1-01",
+        "source-study-circuit-theory-for-the-trading-desk-009-wave1-02",
+        "source-study-circuit-theory-for-the-trading-desk-009-wave1-03",
+        "source-study-circuit-theory-for-the-trading-desk-009-wave1-04",
+        "source-study-circuit-theory-for-the-trading-desk-009-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-circuit-theory-for-the-trading-desk",
@@ -224,7 +247,16 @@
     "course-study-power-from-fuel-to-busbar"
   ],
   "assets": [
-    "shared-assets/desk-24-7.png"
+    "shared-assets/desk-24-7.png",
+    "shared-assets/wave1-ac-power.png",
+    "shared-assets/wave1-capacitance.png",
+    "shared-assets/wave1-current-flow.png",
+    "shared-assets/wave1-impedance.png",
+    "shared-assets/wave1-inductance.png",
+    "shared-assets/wave1-kirchhoff.png",
+    "shared-assets/wave1-ohm.png",
+    "shared-assets/wave1-pf.png",
+    "shared-assets/wave1-potential-step.png"
   ],
   "sources": "courses/study-circuit-theory-for-the-trading-desk/sources.json",
   "quizzes": "courses/study-circuit-theory-for-the-trading-desk/quizzes.json",

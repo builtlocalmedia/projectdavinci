@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/high-voltage-transmission/course.json",
-    "bytes": 3393,
-    "sha256": "db51ed5a6ad0c23285a697c8a8b02988f2f511f3cc9e862bbc285d1f6a61c6e2"
+    "bytes": 4085,
+    "sha256": "c58c0c4f853b0cbcba227d2f7d5a880f6bdd84f3146bb1ac5aded4086ab2e465"
   },
   {
     "path": "courses/high-voltage-transmission/lessons/001.md",
-    "bytes": 6939,
-    "sha256": "270f38454cb87d693608a078c6db78f96ee894a7f4cb446004c6e793369bf316"
+    "bytes": 7349,
+    "sha256": "f7255eedd3a8c797c4e43945320666d4a0e8622cf44a6445f8ac71feec045536"
   },
   {
     "path": "courses/high-voltage-transmission/lessons/002.md",
-    "bytes": 6647,
-    "sha256": "d6e7cb34a01dc99e4854767eff22fe299e68effc38486599d4852effada01c27"
+    "bytes": 7921,
+    "sha256": "3b0ec1c6d3c9ee7a92e004790e766e55a6b4ae5a45661d4378ecf51f1492d838"
   },
   {
     "path": "courses/high-voltage-transmission/lessons/003.md",
-    "bytes": 6484,
-    "sha256": "a8f486d6b1e76697d70ad19631ebc657da6bf446bd6e82213e619f9f6ed19373"
+    "bytes": 7567,
+    "sha256": "0ced3e7bc1d6ed03804d3a28fc833392d635f9894558412037277346e9691125"
   },
   {
     "path": "courses/high-voltage-transmission/lessons/004.md",
@@ -31,12 +31,42 @@
   },
   {
     "path": "courses/high-voltage-transmission/sources.json",
-    "bytes": 2357,
-    "sha256": "e0de99cbf985b0876161d7889f325984738fa1bf7c5eeada5ec909dad6286e4d"
+    "bytes": 4433,
+    "sha256": "e9f8c77bc2eb9b8bc4ba03fbefa4098d84e4c963ae251415f47f3a5a21c9a8d2"
   },
   {
     "path": "shared-assets/pdv-70.png",
     "bytes": 24783,
     "sha256": "ff2ccc11bf16e6feadbbe3fab864d2a8308bdeb9beffaa881753df144ef47511"
+  },
+  {
+    "path": "shared-assets/wave1-duty-cycle.png",
+    "bytes": 66341,
+    "sha256": "8fcdc2dfe721d71de32b7666a9bb7d2834f7e89e8470341658072c2d26e0df77"
+  },
+  {
+    "path": "shared-assets/wave1-electric-circuit.png",
+    "bytes": 61467,
+    "sha256": "7b255a0e4ccfbf6ac848e74a430c5b6f83eeafabd5af613c57cb97dabe91b67b"
+  },
+  {
+    "path": "shared-assets/wave1-parallel-paths.png",
+    "bytes": 55105,
+    "sha256": "e7a9a7e8426b0bf3da34c87f1cb1697a945d5467164a2c68357fafbbd25aca02"
+  },
+  {
+    "path": "shared-assets/wave1-substation.png",
+    "bytes": 104780,
+    "sha256": "19241eae67b8c86945b310680f6e48de7f916843fea078f320ed44858f300579"
+  },
+  {
+    "path": "shared-assets/wave1-transformer.png",
+    "bytes": 87497,
+    "sha256": "42cf6a6343f8efd78343379a09bb378c02485d1695672f3471eaf729390e4b66"
+  },
+  {
+    "path": "shared-assets/wave1-transmission-loss.png",
+    "bytes": 69095,
+    "sha256": "b128a151ed2920aff0111e935721f7556021232dc86457c704346034544463b0"
   }
 ]

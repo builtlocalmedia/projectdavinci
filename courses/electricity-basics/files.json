@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/electricity-basics/course.json",
-    "bytes": 3240,
-    "sha256": "d0973589553ffc57fb907bbeeadf2c47d3b702e84eb57162d241e2f6856d3b60"
+    "bytes": 3789,
+    "sha256": "eff27f2ddc8185f33c030fee9042e586d00ab83e77e24449ee2fd5cec36a69d1"
   },
   {
     "path": "courses/electricity-basics/lessons/001.md",
-    "bytes": 6647,
-    "sha256": "d6e7cb34a01dc99e4854767eff22fe299e68effc38486599d4852effada01c27"
+    "bytes": 7921,
+    "sha256": "3b0ec1c6d3c9ee7a92e004790e766e55a6b4ae5a45661d4378ecf51f1492d838"
   },
   {
     "path": "courses/electricity-basics/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/electricity-basics/lessons/003.md",
-    "bytes": 6807,
-    "sha256": "24338253bdfefe196a0766090dce3fa7ed0c97d756c20d3d47eb33d8653c27ed"
+    "bytes": 7256,
+    "sha256": "410166ae9c0abc66f46899cb8d581f55f9c915a53327aaa48d8c97e77c39aa68"
   },
   {
     "path": "courses/electricity-basics/lessons/004.md",
-    "bytes": 6939,
-    "sha256": "270f38454cb87d693608a078c6db78f96ee894a7f4cb446004c6e793369bf316"
+    "bytes": 7349,
+    "sha256": "f7255eedd3a8c797c4e43945320666d4a0e8622cf44a6445f8ac71feec045536"
   },
   {
     "path": "courses/electricity-basics/quizzes.json",
@@ -31,12 +31,37 @@
   },
   {
     "path": "courses/electricity-basics/sources.json",
-    "bytes": 2235,
-    "sha256": "0e87053bf8f619f0ccb63f73cb60f20d2ddb9b9aa8343a25d049255ffc68d16b"
+    "bytes": 3958,
+    "sha256": "2f518ffa45a4a1ad58e27f4b119c3dfd9cf028b146c3ba200f0b758ffe9f6ac3"
   },
   {
     "path": "shared-assets/pdv-70.png",
     "bytes": 24783,
     "sha256": "ff2ccc11bf16e6feadbbe3fab864d2a8308bdeb9beffaa881753df144ef47511"
+  },
+  {
+    "path": "shared-assets/wave1-duty-cycle.png",
+    "bytes": 66341,
+    "sha256": "8fcdc2dfe721d71de32b7666a9bb7d2834f7e89e8470341658072c2d26e0df77"
+  },
+  {
+    "path": "shared-assets/wave1-electric-circuit.png",
+    "bytes": 61467,
+    "sha256": "7b255a0e4ccfbf6ac848e74a430c5b6f83eeafabd5af613c57cb97dabe91b67b"
+  },
+  {
+    "path": "shared-assets/wave1-generator.png",
+    "bytes": 94744,
+    "sha256": "ae718fa21f8f8ff96e93a53ac6b22953378ba63a3741a76dac822ece0e8c9bb3"
+  },
+  {
+    "path": "shared-assets/wave1-parallel-paths.png",
+    "bytes": 55105,
+    "sha256": "e7a9a7e8426b0bf3da34c87f1cb1697a945d5467164a2c68357fafbbd25aca02"
+  },
+  {
+    "path": "shared-assets/wave1-transmission-loss.png",
+    "bytes": 69095,
+    "sha256": "b128a151ed2920aff0111e935721f7556021232dc86457c704346034544463b0"
   }
 ]

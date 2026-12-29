@@ -3,7 +3,7 @@
   "title": "Transformers and substations",
   "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4059,
+  "estimatedMinutes": 23,
+  "wordCount": 4407,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Transformers and substations",
       "markdown": "courses/transformers-and-substations/lessons/001.md",
       "sourceIds": [
-        "source-transformers-and-substations-001",
-        "source-transformers-and-substations-001-reading-1"
+        "source-transformers-and-substations-001-wave1-01",
+        "source-transformers-and-substations-001-wave1-02",
+        "source-transformers-and-substations-001-wave1-03",
+        "source-transformers-and-substations-001-wave1-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformers-and-substations",
@@ -46,8 +48,12 @@
       "title": "AC and DC",
       "markdown": "courses/transformers-and-substations/lessons/002.md",
       "sourceIds": [
-        "source-transformers-and-substations-002",
-        "source-transformers-and-substations-002-reading-1"
+        "source-transformers-and-substations-002-wave1-01",
+        "source-transformers-and-substations-002-wave1-02",
+        "source-transformers-and-substations-002-wave1-03",
+        "source-transformers-and-substations-002-wave1-04",
+        "source-transformers-and-substations-002-wave1-05",
+        "source-transformers-and-substations-002-wave1-06"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ac-and-dc",
@@ -61,8 +67,11 @@
       "title": "High voltage transmission",
       "markdown": "courses/transformers-and-substations/lessons/003.md",
       "sourceIds": [
-        "source-transformers-and-substations-003",
-        "source-transformers-and-substations-003-reading-1"
+        "source-transformers-and-substations-003-wave1-01",
+        "source-transformers-and-substations-003-wave1-02",
+        "source-transformers-and-substations-003-wave1-03",
+        "source-transformers-and-substations-003-wave1-04",
+        "source-transformers-and-substations-003-wave1-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-voltage-transmission",
@@ -93,7 +102,12 @@
     "course-us-electric-grid"
   ],
   "assets": [
-    "shared-assets/pdv-70.png"
+    "shared-assets/pdv-70.png",
+    "shared-assets/wave1-ac-dc.png",
+    "shared-assets/wave1-parallel-paths.png",
+    "shared-assets/wave1-substation.png",
+    "shared-assets/wave1-transformer.png",
+    "shared-assets/wave1-transmission-loss.png"
   ],
   "sources": "courses/transformers-and-substations/sources.json",
   "quizzes": "courses/transformers-and-substations/quizzes.json",

@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/three-phase-power/course.json",
-    "bytes": 3178,
-    "sha256": "0503095bc63d2b2428cb3a28add5611b32cbbd571ff6d300b6606f474182055d"
+    "bytes": 3709,
+    "sha256": "bbe4071aed7bf3fb5b04da03411fe9f3acaa2c97d77708d6893252e12af3b722"
   },
   {
     "path": "courses/three-phase-power/lessons/001.md",
-    "bytes": 6725,
-    "sha256": "9e6e1657164e31b778dcd2f76018955604e48eb29353468abf9a95a097218e95"
+    "bytes": 7397,
+    "sha256": "490c5d725dd4e36de42f52b1e156fa8ee2a7f1086e85a6a951dedd4837226943"
   },
   {
     "path": "courses/three-phase-power/lessons/002.md",
-    "bytes": 6766,
-    "sha256": "8a636f286836d82e9f4ab1f6fe0cfcca86c2c90e0fb54245d78ac55383896748"
+    "bytes": 7656,
+    "sha256": "9b17972ee4a734e6b8e143525183dd3af0de7d02ff49bf26de08b6fa1bbf1add"
   },
   {
     "path": "courses/three-phase-power/lessons/003.md",
-    "bytes": 6807,
-    "sha256": "24338253bdfefe196a0766090dce3fa7ed0c97d756c20d3d47eb33d8653c27ed"
+    "bytes": 7256,
+    "sha256": "410166ae9c0abc66f46899cb8d581f55f9c915a53327aaa48d8c97e77c39aa68"
   },
   {
     "path": "courses/three-phase-power/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/three-phase-power/sources.json",
-    "bytes": 1916,
-    "sha256": "f25e429fe031b4307496112927ea18237909269401b362ffe3c487b51e0ab60e"
+    "bytes": 4052,
+    "sha256": "7d75683db87ea9430ba012f7f1ca724017f59b78b53e826f2fedee21fa32899d"
+  },
+  {
+    "path": "shared-assets/wave1-ac-dc.png",
+    "bytes": 84205,
+    "sha256": "4609f8476b7d7ab10295377382bf44867e7c53b6fa62c2b42419cd33d6e92de0"
+  },
+  {
+    "path": "shared-assets/wave1-generator.png",
+    "bytes": 94744,
+    "sha256": "ae718fa21f8f8ff96e93a53ac6b22953378ba63a3741a76dac822ece0e8c9bb3"
+  },
+  {
+    "path": "shared-assets/wave1-three-phase.png",
+    "bytes": 105525,
+    "sha256": "9133bf600dbf45a9e67707ef358dacafde889353fb9f081003506882eef615b2"
+  },
+  {
+    "path": "shared-assets/wave1-wye-delta.png",
+    "bytes": 90983,
+    "sha256": "0b6b9deba63bb3c893ad884e704f5b1a24ae536b56a2266f1553c60bba1337fb"
   }
 ]

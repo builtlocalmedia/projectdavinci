@@ -1,39 +1,9 @@
 [
   {
-    "id": "source-electricity-basics-001",
-    "label": "www.energy.gov",
-    "url": "https://www.energy.gov/documents/theharnessedatomteacherseditionweb26feb2016pdf#page=54",
-    "lessonId": "lesson-electricity-basics-001"
-  },
-  {
     "id": "source-electricity-basics-002",
     "label": "www.schools.utah.gov",
     "url": "https://www.schools.utah.gov/curr/science/_science_/PhysicsOERSciTextbook.pdf#page=114",
     "lessonId": "lesson-electricity-basics-002"
-  },
-  {
-    "id": "source-electricity-basics-003",
-    "label": "www.eia.gov",
-    "url": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
-    "lessonId": "lesson-electricity-basics-003"
-  },
-  {
-    "id": "source-electricity-basics-004",
-    "label": "ia.cpuc.ca.gov",
-    "url": "https://ia.cpuc.ca.gov/Environment/info/aspen/cltp/archive/Files_8_26_14/_2ElectricTransmissionFactSheet.pdf#page=1",
-    "lessonId": "lesson-electricity-basics-004"
-  },
-  {
-    "id": "source-electricity-basics-001-reading-1",
-    "label": "Wikipedia contributors · Electric power (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393016628",
-    "lessonId": "lesson-electricity-basics-001"
-  },
-  {
-    "id": "source-electricity-basics-001-reading-2",
-    "label": "Wikipedia contributors · Electricity generation (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391926113",
-    "lessonId": "lesson-electricity-basics-001"
   },
   {
     "id": "source-electricity-basics-002-reading-1",
@@ -42,15 +12,81 @@
     "lessonId": "lesson-electricity-basics-002"
   },
   {
-    "id": "source-electricity-basics-003-reading-1",
-    "label": "Wikipedia contributors · Electric generator (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393042016",
+    "id": "source-electricity-basics-001-wave1-01",
+    "label": "OpenStax, University Physics Vol. 2 — Electric potential and potential difference",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+    "lessonId": "lesson-electricity-basics-001"
+  },
+  {
+    "id": "source-electricity-basics-001-wave1-02",
+    "label": "OpenStax — Electrical current",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current",
+    "lessonId": "lesson-electricity-basics-001"
+  },
+  {
+    "id": "source-electricity-basics-001-wave1-03",
+    "label": "OpenStax — Electrical energy and power",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power",
+    "lessonId": "lesson-electricity-basics-001"
+  },
+  {
+    "id": "source-electricity-basics-001-wave1-04",
+    "label": "OpenStax — Ohm's law",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
+    "lessonId": "lesson-electricity-basics-001"
+  },
+  {
+    "id": "source-electricity-basics-001-wave1-05",
+    "label": "U.S. Energy Information Administration — How electricity is delivered",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+    "lessonId": "lesson-electricity-basics-001"
+  },
+  {
+    "id": "source-electricity-basics-003-wave1-01",
+    "label": "Royal Institution — Michael Faraday's ring-coil apparatus, August 1831",
+    "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
     "lessonId": "lesson-electricity-basics-003"
   },
   {
-    "id": "source-electricity-basics-004-reading-1",
-    "label": "Wikipedia contributors · Electric power transmission (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392995995",
+    "id": "source-electricity-basics-003-wave1-02",
+    "label": "OpenStax — Electric generators and back emf",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/13-6-electric-generators-and-back-emf",
+    "lessonId": "lesson-electricity-basics-003"
+  },
+  {
+    "id": "source-electricity-basics-003-wave1-03",
+    "label": "U.S. EIA — Electricity explained",
+    "url": "https://www.eia.gov/energyexplained/electricity/",
+    "lessonId": "lesson-electricity-basics-003"
+  },
+  {
+    "id": "source-electricity-basics-004-wave1-01",
+    "label": "OpenStax — Transformers and power transmission",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+    "lessonId": "lesson-electricity-basics-004"
+  },
+  {
+    "id": "source-electricity-basics-004-wave1-02",
+    "label": "U.S. DOE — Electricity transmission primer",
+    "url": "https://www.energy.gov/oe/articles/electricity-transmission-primer",
+    "lessonId": "lesson-electricity-basics-004"
+  },
+  {
+    "id": "source-electricity-basics-004-wave1-03",
+    "label": "U.S. DOE — Advanced Transmission Technologies report",
+    "url": "https://www.energy.gov/oe/articles/advanced-transmission-technologies-report",
+    "lessonId": "lesson-electricity-basics-004"
+  },
+  {
+    "id": "source-electricity-basics-004-wave1-04",
+    "label": "U.S. DOE — The War of the Currents",
+    "url": "https://www.energy.gov/articles/war-currents-ac-vs-dc-power",
+    "lessonId": "lesson-electricity-basics-004"
+  },
+  {
+    "id": "source-electricity-basics-004-wave1-05",
+    "label": "U.S. EIA — Electricity delivery",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
     "lessonId": "lesson-electricity-basics-004"
   }
 ]
