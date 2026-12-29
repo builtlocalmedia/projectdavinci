@@ -3,7 +3,7 @@
   "title": "Cascading blackouts",
   "description": "When a line disconnects, power redistributes through remaining paths according to network physics.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -101,7 +101,6 @@
     "course-data-center-power-distribution"
   ],
   "assets": [
-    "shared-assets/pdv-74.png",
     "shared-assets/pdv-79.png",
     "shared-assets/wave2-blackstart-path.png",
     "shared-assets/wave2-cascade-chain.png",

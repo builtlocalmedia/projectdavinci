@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/containerization/course.json",
-    "bytes": 3129,
-    "sha256": "8dca85751f546da8fd14207df7ed33d4ab53d2fcbbb8f4c12d766a0d9e5809cf"
+    "bytes": 3221,
+    "sha256": "5867e6e7166b3e5ac99408910f4a522297fd020fd10c9b8c9bea5b1145e133f7"
   },
   {
     "path": "courses/containerization/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/containerization/lessons/004.md",
-    "bytes": 6484,
-    "sha256": "e0436b3cae224f888ebdd2930e06533ce65f59a7e52dbf27383bf136a26b9b51"
+    "bytes": 6637,
+    "sha256": "1d139beb5b6a3d24a5b49c22546ac393284b7c895b2121750991d3823df79786"
   },
   {
     "path": "courses/containerization/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/containerization/sources.json",
-    "bytes": 1906,
-    "sha256": "ee02ea009137ef2c0efb78d2ecd19846e0657f77b00a57bfca83015c0eeb4273"
+    "bytes": 2029,
+    "sha256": "b5a2b94392db53d1138f3d853868e6662a6529d137aa44a8718252baa5da1362"
+  },
+  {
+    "path": "shared-assets/audit-scale-cost.png",
+    "bytes": 86160,
+    "sha256": "6dde0ec041758ba4ea1ddda8a196879aa849f0b87abe547fae63eb4673464a77"
+  },
+  {
+    "path": "shared-assets/audit-scale-step.png",
+    "bytes": 86967,
+    "sha256": "afa1a5c6c6b6c4a12c982ed60fefdd926642ae8d5efe57e599e2ad68b6ca09d1"
   }
 ]

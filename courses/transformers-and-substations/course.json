@@ -3,7 +3,7 @@
   "title": "Transformers and substations",
   "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -111,7 +111,6 @@
     "course-us-electric-grid"
   ],
   "assets": [
-    "shared-assets/pdv-70.png",
     "shared-assets/wave1-ac-dc.png",
     "shared-assets/wave1-parallel-paths.png",
     "shared-assets/wave1-substation.png",

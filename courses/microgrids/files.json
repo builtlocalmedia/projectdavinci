@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/microgrids/course.json",
-    "bytes": 3401,
-    "sha256": "ecfee7bf41f7362a3105fbedc19189e77ec69e1bd1ddee5c5221e6dc68d7d8e9"
+    "bytes": 3649,
+    "sha256": "03a8e04ee6654111696a668567d94de2bab18f721657beeb717a3030933bd4f7"
   },
   {
     "path": "courses/microgrids/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/microgrids/lessons/002.md",
-    "bytes": 7179,
-    "sha256": "b7f9a0e00e788551af558c1dc5e6e4285e6ca01609e027f68479bfd200d00fbb"
+    "bytes": 7135,
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa"
   },
   {
     "path": "courses/microgrids/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/microgrids/lessons/004.md",
-    "bytes": 6790,
-    "sha256": "c87e9fdd2dda11bc8ac0dbe21a133e6c8d1ebac567f7a2ea6df8c344661d5e14"
+    "bytes": 6725,
+    "sha256": "d902c58173e5b2aa2a3f056f2028093c6704419f5385fb407cb90494d3882e20"
   },
   {
     "path": "courses/microgrids/quizzes.json",
@@ -31,13 +31,28 @@
   },
   {
     "path": "courses/microgrids/sources.json",
-    "bytes": 3367,
-    "sha256": "d202f59826069f94d3a6e9228b4ca7d4dac6ec8e12baf35c287d4a29c24d2b2c"
+    "bytes": 4053,
+    "sha256": "3345c1eea1d467655a1d0ce6dfc67793b52074a8d1e608d7026275b10dc95edc"
   },
   {
-    "path": "shared-assets/pdv-47.png",
-    "bytes": 28035,
-    "sha256": "13a966de7e827e37c006fbd71c9de08ff8501075581aff6b1e7e743b31b738a6"
+    "path": "shared-assets/audit-battery-cycle.png",
+    "bytes": 89980,
+    "sha256": "f435c352a41ad493b65bb0529f401d72ca26be387e3732fdcdae5fdc60701577"
+  },
+  {
+    "path": "shared-assets/audit-battery-duration.png",
+    "bytes": 61248,
+    "sha256": "609dbf5712a25c12c7597438a2e48ea972796bdd8da78a0bc0941aa576829b96"
+  },
+  {
+    "path": "shared-assets/audit-renewable-cost.png",
+    "bytes": 67794,
+    "sha256": "d30ded3f88142d7f64d1feb1388f0704f3aa169ab54a223fcbbc5cf5ab22ada1"
+  },
+  {
+    "path": "shared-assets/audit-renewable-value.png",
+    "bytes": 64548,
+    "sha256": "3651de4ed3d4abd8a87c194a952779d1771a92a1ae193560a7492353c427690a"
   },
   {
     "path": "shared-assets/pdv-79.png",

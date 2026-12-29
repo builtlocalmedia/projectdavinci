@@ -6,24 +6,6 @@
     "lessonId": "lesson-manufacturing-yield-001"
   },
   {
-    "id": "source-manufacturing-yield-002",
-    "label": "www.everycrsreport.com",
-    "url": "https://www.everycrsreport.com/reports/R49031.html",
-    "lessonId": "lesson-manufacturing-yield-002"
-  },
-  {
-    "id": "source-manufacturing-yield-003",
-    "label": "newsroom.lamresearch.com",
-    "url": "https://newsroom.lamresearch.com/what-is-advanced-packaging-semi-101/?blog=true",
-    "lessonId": "lesson-manufacturing-yield-003"
-  },
-  {
-    "id": "source-manufacturing-yield-004",
-    "label": "pages.stern.nyu.edu",
-    "url": "https://pages.stern.nyu.edu/~wbaumol/ScaleEconomiesAverageCost.pdf#page=3",
-    "lessonId": "lesson-manufacturing-yield-004"
-  },
-  {
     "id": "source-manufacturing-yield-001-reading-1",
     "label": "Wikipedia contributors · Die (integrated circuit) (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392292081",
@@ -36,10 +18,22 @@
     "lessonId": "lesson-manufacturing-yield-001"
   },
   {
+    "id": "source-manufacturing-yield-002",
+    "label": "www.everycrsreport.com",
+    "url": "https://www.everycrsreport.com/reports/R49031.html",
+    "lessonId": "lesson-manufacturing-yield-002"
+  },
+  {
     "id": "source-manufacturing-yield-002-reading-1",
     "label": "Wikipedia contributors · Semiconductor device fabrication (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1391297509",
     "lessonId": "lesson-manufacturing-yield-002"
+  },
+  {
+    "id": "source-manufacturing-yield-003",
+    "label": "newsroom.lamresearch.com",
+    "url": "https://newsroom.lamresearch.com/what-is-advanced-packaging-semi-101/?blog=true",
+    "lessonId": "lesson-manufacturing-yield-003"
   },
   {
     "id": "source-manufacturing-yield-003-reading-1",
@@ -48,9 +42,15 @@
     "lessonId": "lesson-manufacturing-yield-003"
   },
   {
-    "id": "source-manufacturing-yield-004-reading-1",
-    "label": "Wikipedia contributors · Economies of scale (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1383333805",
+    "id": "source-manufacturing-yield-004-audit-1",
+    "label": "OpenStax Principles of Microeconomics, costs in the long run",
+    "url": "https://openstax.org/books/principles-microeconomics-2e/pages/7-5-costs-in-the-long-run",
+    "lessonId": "lesson-manufacturing-yield-004"
+  },
+  {
+    "id": "source-manufacturing-yield-004-audit-2",
+    "label": "Ford Motor Company historical account of the Highland Park assembly line",
+    "url": "https://www.fromtheroad.ford.com/us/en/articles/2021/highland-park--birthplace-of-moving-assembly-line",
     "lessonId": "lesson-manufacturing-yield-004"
   }
 ]

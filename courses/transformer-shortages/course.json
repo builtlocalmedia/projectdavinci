@@ -3,7 +3,7 @@
   "title": "Transformer shortages",
   "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 34,
-  "wordCount": 6765,
+  "estimatedMinutes": 35,
+  "wordCount": 6894,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -72,8 +72,9 @@
       "title": "Copper",
       "markdown": "courses/transformer-shortages/lessons/003.md",
       "sourceIds": [
-        "source-transformer-shortages-003",
-        "source-transformer-shortages-003-reading-1"
+        "source-transformer-shortages-003-audit-1",
+        "source-transformer-shortages-003-audit-2",
+        "source-transformer-shortages-003-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-copper",
@@ -118,7 +119,9 @@
     "shared-assets/wave4-ai-site-energy.png",
     "shared-assets/wave4-ai-us-estimates.png",
     "shared-assets/wave4-ai-global.png",
-    "shared-assets/wave4-ai-georgia.png"
+    "shared-assets/wave4-ai-georgia.png",
+    "shared-assets/audit-copper-area.png",
+    "shared-assets/audit-copper-mass.png"
   ],
   "sources": "courses/transformer-shortages/sources.json",
   "quizzes": "courses/transformer-shortages/quizzes.json",

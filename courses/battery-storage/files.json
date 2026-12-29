@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/battery-storage/course.json",
-    "bytes": 3246,
-    "sha256": "57b6fe93b8f6960e75c7d3dbcbe0e69443cdf6c9853880f199f2870357a15b6a"
+    "bytes": 3437,
+    "sha256": "dc6d64a4844ec34e1392d48ed9f15d9957a1deca6a73ee6dcc051d602f183663"
   },
   {
     "path": "courses/battery-storage/lessons/001.md",
-    "bytes": 7179,
-    "sha256": "b7f9a0e00e788551af558c1dc5e6e4285e6ca01609e027f68479bfd200d00fbb"
+    "bytes": 7135,
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa"
   },
   {
     "path": "courses/battery-storage/lessons/002.md",
@@ -31,8 +31,18 @@
   },
   {
     "path": "courses/battery-storage/sources.json",
-    "bytes": 2135,
-    "sha256": "922ee042a79d5eab1e1341b006449dc6c08227f543961e2a4dccddf5ba212640"
+    "bytes": 2765,
+    "sha256": "1205c51e2f159c708135be4851babab4439e9c6fd8179b83eefa6ba2c84659be"
+  },
+  {
+    "path": "shared-assets/audit-battery-cycle.png",
+    "bytes": 89980,
+    "sha256": "f435c352a41ad493b65bb0529f401d72ca26be387e3732fdcdae5fdc60701577"
+  },
+  {
+    "path": "shared-assets/audit-battery-duration.png",
+    "bytes": 61248,
+    "sha256": "609dbf5712a25c12c7597438a2e48ea972796bdd8da78a0bc0941aa576829b96"
   },
   {
     "path": "shared-assets/pdv-47.png",

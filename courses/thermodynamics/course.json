@@ -3,7 +3,7 @@
   "title": "Thermodynamics",
   "description": "Energy is conserved, but a cyclic heat engine must reject some heat to a cooler reservoir.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4172,
+  "wordCount": 4089,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,9 @@
       "title": "Liquid cooling",
       "markdown": "courses/thermodynamics/lessons/004.md",
       "sourceIds": [
-        "source-thermodynamics-004",
-        "source-thermodynamics-004-reading-1"
+        "source-thermodynamics-004-audit-1",
+        "source-thermodynamics-004-audit-2",
+        "source-thermodynamics-004-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquid-cooling",
@@ -92,7 +93,10 @@
     "course-electromagnetism",
     "course-nuclear-fission-and-fusion"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/audit-cooling-loop.png",
+    "shared-assets/audit-cooling-flow.png"
+  ],
   "sources": "courses/thermodynamics/sources.json",
   "quizzes": "courses/thermodynamics/quizzes.json",
   "guideId": "discipline-physics-engineering"

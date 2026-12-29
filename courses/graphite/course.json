@@ -3,7 +3,7 @@
   "title": "Graphite",
   "description": "Graphite stores lithium in many battery anodes. Both natural and synthetic routes require processing.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4082,
+  "wordCount": 4001,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,10 @@
       "title": "Battery storage",
       "markdown": "courses/graphite/lessons/003.md",
       "sourceIds": [
-        "source-graphite-003",
-        "source-graphite-003-reading-1"
+        "source-graphite-003-audit-1",
+        "source-graphite-003-audit-2",
+        "source-graphite-003-audit-3",
+        "source-graphite-003-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -93,7 +95,9 @@
     "course-neon-gas"
   ],
   "assets": [
-    "shared-assets/pdv-47.png"
+    "shared-assets/pdv-47.png",
+    "shared-assets/audit-battery-duration.png",
+    "shared-assets/audit-battery-cycle.png"
   ],
   "sources": "courses/graphite/sources.json",
   "quizzes": "courses/graphite/quizzes.json",

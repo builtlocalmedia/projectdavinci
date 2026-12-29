@@ -3,7 +3,7 @@
   "title": "Europe",
   "description": "Europe combines a large common market with national differences in energy systems.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4359,
+  "wordCount": 4335,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,9 @@
       "title": "European energy security",
       "markdown": "courses/europe/lessons/002.md",
       "sourceIds": [
-        "source-europe-002",
-        "source-europe-002-reading-1"
+        "source-europe-002-audit-1",
+        "source-europe-002-audit-2",
+        "source-europe-002-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-european-energy-security",
@@ -99,7 +100,9 @@
   "assets": [
     "shared-assets/pdv-8.png",
     "shared-assets/wave3-market-primary-stack.png",
-    "shared-assets/wave3-market-primary-network.png"
+    "shared-assets/wave3-market-primary-network.png",
+    "shared-assets/audit-europe-flow.png",
+    "shared-assets/audit-europe-refill.png"
   ],
   "sources": "courses/europe/sources.json",
   "quizzes": "courses/europe/quizzes.json",

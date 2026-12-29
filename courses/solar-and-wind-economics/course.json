@@ -3,7 +3,7 @@
   "title": "Solar and wind economics",
   "description": "Wind and solar have low operating fuel costs but weather-dependent output.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4413,
+  "estimatedMinutes": 22,
+  "wordCount": 4249,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Solar and wind economics",
       "markdown": "courses/solar-and-wind-economics/lessons/001.md",
       "sourceIds": [
-        "source-solar-and-wind-economics-001",
-        "source-solar-and-wind-economics-001-reading-1"
+        "source-solar-and-wind-economics-001-audit-1",
+        "source-solar-and-wind-economics-001-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-solar-and-wind-economics",
@@ -62,8 +62,10 @@
       "title": "Battery storage",
       "markdown": "courses/solar-and-wind-economics/lessons/003.md",
       "sourceIds": [
-        "source-solar-and-wind-economics-003",
-        "source-solar-and-wind-economics-003-reading-1"
+        "source-solar-and-wind-economics-003-audit-1",
+        "source-solar-and-wind-economics-003-audit-2",
+        "source-solar-and-wind-economics-003-audit-3",
+        "source-solar-and-wind-economics-003-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -100,7 +102,11 @@
     "shared-assets/wave2-baseload-day.png",
     "shared-assets/wave2-baseload-duration.png",
     "shared-assets/wave3-market-primary-stack.png",
-    "shared-assets/wave3-market-primary-network.png"
+    "shared-assets/wave3-market-primary-network.png",
+    "shared-assets/audit-renewable-cost.png",
+    "shared-assets/audit-renewable-value.png",
+    "shared-assets/audit-battery-duration.png",
+    "shared-assets/audit-battery-cycle.png"
   ],
   "sources": "courses/solar-and-wind-economics/sources.json",
   "quizzes": "courses/solar-and-wind-economics/quizzes.json",

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/uranium/course.json",
-    "bytes": 3585,
-    "sha256": "cd0bb238b2c0cccc7ca9fe552c455817a35d724d5a0eb5d09a2f385192b6ada1"
+    "bytes": 3930,
+    "sha256": "600cdb30126105b2c26ed0f789501bbb2e990644d305e2cb62678beac1102072"
   },
   {
     "path": "courses/uranium/lessons/001.md",
-    "bytes": 6147,
-    "sha256": "c8f95b8be1bd6c0da52a071496db0669193dcff149f37e59a48bec7db5dc9a53"
+    "bytes": 6826,
+    "sha256": "a15179ce1439d0f5a259cc8ababdde56f2c6de5dbdac89141d7af7e1cf3b4944"
   },
   {
     "path": "courses/uranium/lessons/002.md",
-    "bytes": 6157,
-    "sha256": "3aff48efc3ce47750172df114fbf90342552031667de2d530099fc6e5780c539"
+    "bytes": 7397,
+    "sha256": "bfba3fec44e0f6f4c0e073179a52757fa5e563e278a0d129d61d35ba76c7adec"
   },
   {
     "path": "courses/uranium/lessons/003.md",
@@ -31,8 +31,28 @@
   },
   {
     "path": "courses/uranium/sources.json",
-    "bytes": 4912,
-    "sha256": "5203d3a568371b6a1115dd63c389128bd99ce32e6d012b4b500acf47a3587804"
+    "bytes": 5934,
+    "sha256": "0f66ef05d0106cea6e3d05e16308411f68ad313088d17719ee1266f0df364f86"
+  },
+  {
+    "path": "shared-assets/audit-fuel-capacity.png",
+    "bytes": 57411,
+    "sha256": "f9a15dfa957bfb6188b821cbcfc9c9703feb086cedd7fa70b74f91d4b4a24383"
+  },
+  {
+    "path": "shared-assets/audit-fuel-chain.png",
+    "bytes": 107383,
+    "sha256": "7a13c96c35b124dbf69ef004d119ef40c0d12c45c36dea82b82c9b6f8bb9a47b"
+  },
+  {
+    "path": "shared-assets/audit-uranium-contract.png",
+    "bytes": 67365,
+    "sha256": "9fffb85c11711287a43108e0559d712d2ea67d3c010e67d00c7e2e02d2e4ec1a"
+  },
+  {
+    "path": "shared-assets/audit-uranium-origin.png",
+    "bytes": 76724,
+    "sha256": "8ce6e973509e27801349c40cfbd396475936b5201309c5018de9c41308368714"
   },
   {
     "path": "shared-assets/wave4-smr-energy-balance.png",

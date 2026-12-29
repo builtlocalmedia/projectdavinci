@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/inference-economics/course.json",
-    "bytes": 3432,
-    "sha256": "2ca4c191dbffc9d96237c522c38b745bcc6f02b41896e73c1f6a48c078761eed"
+    "bytes": 3539,
+    "sha256": "3c0db347d8e1ace271f43b8302eac8f686b1d9ac42995d699902c6b404d26247"
   },
   {
     "path": "courses/inference-economics/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/inference-economics/lessons/004.md",
-    "bytes": 6397,
-    "sha256": "f508f1034e3482c04ddbc188f0d29a5eaaf0f22f878d136f81645f347785cbb3"
+    "bytes": 6301,
+    "sha256": "f9c977406a53d260ac6bbaf01f10ca64fbd05810f727e4723718654270111ac1"
   },
   {
     "path": "courses/inference-economics/quizzes.json",
@@ -31,8 +31,18 @@
   },
   {
     "path": "courses/inference-economics/sources.json",
-    "bytes": 2426,
-    "sha256": "6c8b2da282d7409e25eebb5e9cb5496be433adf6de9094b4f22adbfb77df7f3a"
+    "bytes": 2575,
+    "sha256": "cb433d057e0cdf95061fd17115b242f6775a9504832db5edc0db4eea7fddee7f"
+  },
+  {
+    "path": "shared-assets/audit-jevons-counterfactual.png",
+    "bytes": 63922,
+    "sha256": "b49d56135c86ca45f3d1b58d703db023bed3c723afa5df9c923168523fffb917"
+  },
+  {
+    "path": "shared-assets/audit-jevons-threshold.png",
+    "bytes": 89060,
+    "sha256": "fd5590224043c223e7338c2b904ddef5966d5e2f8c4a56c6d6e7bd236b496e00"
   },
   {
     "path": "shared-assets/pdv-324.png",

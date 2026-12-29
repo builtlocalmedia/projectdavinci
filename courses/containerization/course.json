@@ -3,7 +3,7 @@
   "title": "Containerization",
   "description": "Standard boxes transfer between ship, rail and truck without unpacking the contents.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4020,
+  "wordCount": 4010,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,8 @@
       "title": "Economies of scale",
       "markdown": "courses/containerization/lessons/004.md",
       "sourceIds": [
-        "source-containerization-004",
-        "source-containerization-004-reading-1"
+        "source-containerization-004-audit-1",
+        "source-containerization-004-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",
@@ -92,7 +92,10 @@
     "course-marine-insurance-and-freight",
     "course-shipping-lanes"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/audit-scale-cost.png",
+    "shared-assets/audit-scale-step.png"
+  ],
   "sources": "courses/containerization/sources.json",
   "quizzes": "courses/containerization/quizzes.json",
   "guideId": "discipline-trade-logistics"

@@ -3,7 +3,7 @@
   "title": "Quantum mechanics",
   "description": "Quantum states assign amplitudes to outcomes. Amplitudes can reinforce or cancel before probabilities are calculated.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3953,
+  "estimatedMinutes": 21,
+  "wordCount": 4011,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Electromagnetism",
       "markdown": "courses/quantum-mechanics/lessons/002.md",
       "sourceIds": [
-        "source-quantum-mechanics-002",
-        "source-quantum-mechanics-002-reading-1"
+        "source-quantum-mechanics-002-audit-1",
+        "source-quantum-mechanics-002-audit-2",
+        "source-quantum-mechanics-002-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electromagnetism",
@@ -92,7 +93,10 @@
     "course-nature-of-time",
     "course-rocket-propulsion"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/audit-em-flux.png",
+    "shared-assets/audit-em-energy.png"
+  ],
   "sources": "courses/quantum-mechanics/sources.json",
   "quizzes": "courses/quantum-mechanics/quizzes.json",
   "guideId": "discipline-physics-engineering"

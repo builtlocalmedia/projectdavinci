@@ -3,7 +3,7 @@
   "title": "Manufacturing yield",
   "description": "Yield is the fraction of usable dies. Larger dies expose more area to random defects.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4126,
+  "wordCount": 4116,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,8 @@
       "title": "Economies of scale",
       "markdown": "courses/manufacturing-yield/lessons/004.md",
       "sourceIds": [
-        "source-manufacturing-yield-004",
-        "source-manufacturing-yield-004-reading-1"
+        "source-manufacturing-yield-004-audit-1",
+        "source-manufacturing-yield-004-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",
@@ -94,7 +94,9 @@
     "course-hbm-manufacturing"
   ],
   "assets": [
-    "shared-assets/pdv-138.png"
+    "shared-assets/pdv-138.png",
+    "shared-assets/audit-scale-cost.png",
+    "shared-assets/audit-scale-step.png"
   ],
   "sources": "courses/manufacturing-yield/sources.json",
   "quizzes": "courses/manufacturing-yield/quizzes.json",

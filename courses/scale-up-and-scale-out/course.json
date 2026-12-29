@@ -3,7 +3,7 @@
   "title": "Scale up and scale out",
   "description": "Scale-up tightly couples accelerators within a domain. Scale-out connects domains through a wider network.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4300,
+  "wordCount": 4274,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,8 +78,9 @@
       "title": "AI data centers",
       "markdown": "courses/scale-up-and-scale-out/lessons/004.md",
       "sourceIds": [
-        "source-scale-up-and-scale-out-004",
-        "source-scale-up-and-scale-out-004-reading-1"
+        "source-scale-up-and-scale-out-004-audit-1",
+        "source-scale-up-and-scale-out-004-audit-2",
+        "source-scale-up-and-scale-out-004-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-data-centers",
@@ -96,7 +97,9 @@
   ],
   "assets": [
     "shared-assets/pdv-116.png",
-    "shared-assets/pdv-114.png"
+    "shared-assets/pdv-114.png",
+    "shared-assets/audit-ai-system.png",
+    "shared-assets/audit-ai-bottleneck.png"
   ],
   "sources": "courses/scale-up-and-scale-out/sources.json",
   "quizzes": "courses/scale-up-and-scale-out/quizzes.json",

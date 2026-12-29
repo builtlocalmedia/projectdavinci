@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/data-center-power-distribution/course.json",
-    "bytes": 4472,
-    "sha256": "9a2e937783ddb6a544d05d19abd8e42cb7edf91ece843c5427ba5748f59aa1d9"
+    "bytes": 4627,
+    "sha256": "566d8d69b73d45bea7fc87386e4fa1c3e542a4b6671e2ab63cb29feba299f464"
   },
   {
     "path": "courses/data-center-power-distribution/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/data-center-power-distribution/lessons/003.md",
-    "bytes": 7612,
-    "sha256": "8b2b7e0a28f43c17717bf6dee761bc3f163cbb1534831701a9ffc92c29c3b69d"
+    "bytes": 7014,
+    "sha256": "1b5ae57ade5b8ddf430cd07f83b5e62087e6bd49169e1285cef4201c3e689bce"
   },
   {
     "path": "courses/data-center-power-distribution/lessons/004.md",
@@ -31,8 +31,18 @@
   },
   {
     "path": "courses/data-center-power-distribution/sources.json",
-    "bytes": 5403,
-    "sha256": "1711ee16e016362175f7409236f69054c63b7f7ce286fcdaef3847a09711636a"
+    "bytes": 5604,
+    "sha256": "22214821f20c5123bca25360d95da9bd8eadf9dfb328ac01784ddf0a350826a2"
+  },
+  {
+    "path": "shared-assets/audit-cooling-flow.png",
+    "bytes": 66489,
+    "sha256": "9b11a8694f9860b0eeaea2fd169b2cd3d6cd76e57f04da0e679bfe0f299d0fc4"
+  },
+  {
+    "path": "shared-assets/audit-cooling-loop.png",
+    "bytes": 97357,
+    "sha256": "68df146d0024a4d2d615ed241141fdfb439090416601e267a6be6905e1687a85"
   },
   {
     "path": "shared-assets/wave2-microgrid-energy.png",

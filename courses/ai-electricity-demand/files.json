@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/ai-electricity-demand/course.json",
-    "bytes": 3883,
-    "sha256": "99f2d7a76e8b7e05df047f054f9bb3110539c4b07b03a618e364c7cccd78aa30"
+    "bytes": 4101,
+    "sha256": "d32763a493f0f52066430b567a0580a568507c0e30b93535f411388bacf06ef3"
   },
   {
     "path": "courses/ai-electricity-demand/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/ai-electricity-demand/lessons/002.md",
-    "bytes": 7025,
-    "sha256": "93c33140701567a9e64ebc92fe009ae652fd1719d4b6444d14e7448601a3da45"
+    "bytes": 7246,
+    "sha256": "43c4f85196ddf1c3bd29ba5f21d54b010e5f752b36ad50938ef43995a07d6a74"
   },
   {
     "path": "courses/ai-electricity-demand/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/ai-electricity-demand/lessons/004.md",
-    "bytes": 6397,
-    "sha256": "f508f1034e3482c04ddbc188f0d29a5eaaf0f22f878d136f81645f347785cbb3"
+    "bytes": 6301,
+    "sha256": "f9c977406a53d260ac6bbaf01f10ca64fbd05810f727e4723718654270111ac1"
   },
   {
     "path": "courses/ai-electricity-demand/quizzes.json",
@@ -31,13 +31,28 @@
   },
   {
     "path": "courses/ai-electricity-demand/sources.json",
-    "bytes": 3680,
-    "sha256": "56052be3c63531d3906bbc0a35d49b7b932398a35552abc5acc67efce59e9206"
+    "bytes": 4213,
+    "sha256": "0b0b5c6d163866a134f5dfc2a3287c37394ac2575eb995907b27f01463eda94f"
   },
   {
-    "path": "shared-assets/pdv-324.png",
-    "bytes": 36894,
-    "sha256": "100b0d37f04c0edb7ed82e75d641e2980f95c09a4cd618146d051d9d85e64203"
+    "path": "shared-assets/audit-ai-bottleneck.png",
+    "bytes": 57467,
+    "sha256": "727ac599213dfba42d98b36a0e19aad1e3455fdda87601ad52e0dc37cf69c532"
+  },
+  {
+    "path": "shared-assets/audit-ai-system.png",
+    "bytes": 79533,
+    "sha256": "de1161cbd1d13f31a284c0eb4c139a943cad2cce129e76c6fc9e957b4f7f9dab"
+  },
+  {
+    "path": "shared-assets/audit-jevons-counterfactual.png",
+    "bytes": 63922,
+    "sha256": "b49d56135c86ca45f3d1b58d703db023bed3c723afa5df9c923168523fffb917"
+  },
+  {
+    "path": "shared-assets/audit-jevons-threshold.png",
+    "bytes": 89060,
+    "sha256": "fd5590224043c223e7338c2b904ddef5966d5e2f8c4a56c6d6e7bd236b496e00"
   },
   {
     "path": "shared-assets/wave2-baseload-day.png",

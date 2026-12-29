@@ -1,39 +1,27 @@
 [
   {
-    "id": "source-battery-storage-001",
-    "label": "understand-energy.stanford.edu",
-    "url": "https://understand-energy.stanford.edu/tools/energy-storage",
+    "id": "source-battery-storage-001-audit-1",
+    "label": "EIA, duration of utility-scale batteries depends on how they are used, March 2022",
+    "url": "https://www.eia.gov/TODAYinenergy/detail.php?id=51798",
     "lessonId": "lesson-battery-storage-001"
   },
   {
-    "id": "source-battery-storage-003",
-    "label": "pubs.usgs.gov",
-    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf#page=1",
-    "lessonId": "lesson-battery-storage-003"
-  },
-  {
-    "id": "source-battery-storage-004",
-    "label": "www.usgs.gov",
-    "url": "https://www.usgs.gov/centers/national-minerals-information-center/graphite-statistics-and-information",
-    "lessonId": "lesson-battery-storage-004"
-  },
-  {
-    "id": "source-battery-storage-001-reading-1",
-    "label": "Wikipedia contributors · Battery energy storage system (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391648482",
+    "id": "source-battery-storage-001-audit-2",
+    "label": "EIA, batteries perform many different functions on the power grid",
+    "url": "https://www.eia.gov/TODAYinenergy/detail.php?id=34432",
     "lessonId": "lesson-battery-storage-001"
   },
   {
-    "id": "source-battery-storage-003-reading-1",
-    "label": "Wikipedia contributors · Lithium (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391270815",
-    "lessonId": "lesson-battery-storage-003"
+    "id": "source-battery-storage-001-audit-3",
+    "label": "DOE, battery energy storage system power conversion and management, page 28",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/BESSIE_supply-chain-battery-report_111124_OPENRELEASE_SJ_1.pdf#page=28",
+    "lessonId": "lesson-battery-storage-001"
   },
   {
-    "id": "source-battery-storage-004-reading-1",
-    "label": "Wikipedia contributors · Graphite (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392815360",
-    "lessonId": "lesson-battery-storage-004"
+    "id": "source-battery-storage-001-audit-4",
+    "label": "DOE, inverters and grid services",
+    "url": "https://www.energy.gov/cmei/systems/solar-integration-inverters-and-grid-services-basics",
+    "lessonId": "lesson-battery-storage-001"
   },
   {
     "id": "source-battery-storage-002-wave2-01",
@@ -52,5 +40,29 @@
     "label": "NREL, Inertia and the Power Grid: A Guide Without the Spin (2020)",
     "url": "https://www.nrel.gov/docs/fy20osti/73856.pdf",
     "lessonId": "lesson-battery-storage-002"
+  },
+  {
+    "id": "source-battery-storage-003",
+    "label": "pubs.usgs.gov",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf#page=1",
+    "lessonId": "lesson-battery-storage-003"
+  },
+  {
+    "id": "source-battery-storage-003-reading-1",
+    "label": "Wikipedia contributors · Lithium (CC BY-SA 4.0)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391270815",
+    "lessonId": "lesson-battery-storage-003"
+  },
+  {
+    "id": "source-battery-storage-004",
+    "label": "www.usgs.gov",
+    "url": "https://www.usgs.gov/centers/national-minerals-information-center/graphite-statistics-and-information",
+    "lessonId": "lesson-battery-storage-004"
+  },
+  {
+    "id": "source-battery-storage-004-reading-1",
+    "label": "Wikipedia contributors · Graphite (CC BY-SA 4.0)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392815360",
+    "lessonId": "lesson-battery-storage-004"
   }
 ]

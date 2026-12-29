@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/launch-economics/course.json",
-    "bytes": 3097,
-    "sha256": "914baa57dc1de6d4cd88358a8963d4d7d4d26b4d886bb743d62c330986fba2ee"
+    "bytes": 3189,
+    "sha256": "3748e4c34aa822dbccfd4ae3876afbd765f319ffa761dfc9edc34d16ca364fd5"
   },
   {
     "path": "courses/launch-economics/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/launch-economics/lessons/004.md",
-    "bytes": 6484,
-    "sha256": "e0436b3cae224f888ebdd2930e06533ce65f59a7e52dbf27383bf136a26b9b51"
+    "bytes": 6637,
+    "sha256": "1d139beb5b6a3d24a5b49c22546ac393284b7c895b2121750991d3823df79786"
   },
   {
     "path": "courses/launch-economics/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/launch-economics/sources.json",
-    "bytes": 1825,
-    "sha256": "460f42a740f6f52396b7600f6f186690aacba83cb82e5f6c995e5038027f4890"
+    "bytes": 1948,
+    "sha256": "afd793fc5523665c2b55ca137f9eb219e964071086f0da148274a139cde922da"
+  },
+  {
+    "path": "shared-assets/audit-scale-cost.png",
+    "bytes": 86160,
+    "sha256": "6dde0ec041758ba4ea1ddda8a196879aa849f0b87abe547fae63eb4673464a77"
+  },
+  {
+    "path": "shared-assets/audit-scale-step.png",
+    "bytes": 86967,
+    "sha256": "afa1a5c6c6b6c4a12c982ed60fefdd926642ae8d5efe57e599e2ad68b6ca09d1"
   }
 ]

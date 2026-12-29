@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/baseload-and-peak-demand/course.json",
-    "bytes": 3725,
-    "sha256": "fc0a24a707d837a3b9030a342d2c569786eb9dbe806c47755691e5b16e236354"
+    "bytes": 4001,
+    "sha256": "d04ba4a48851f3de8a2b7222767ad726c196598fa21b6db1d757feefa7eb2599"
   },
   {
     "path": "courses/baseload-and-peak-demand/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/baseload-and-peak-demand/lessons/003.md",
-    "bytes": 6790,
-    "sha256": "c87e9fdd2dda11bc8ac0dbe21a133e6c8d1ebac567f7a2ea6df8c344661d5e14"
+    "bytes": 6725,
+    "sha256": "d902c58173e5b2aa2a3f056f2028093c6704419f5385fb407cb90494d3882e20"
   },
   {
     "path": "courses/baseload-and-peak-demand/lessons/004.md",
-    "bytes": 7179,
-    "sha256": "b7f9a0e00e788551af558c1dc5e6e4285e6ca01609e027f68479bfd200d00fbb"
+    "bytes": 7135,
+    "sha256": "3e767b2bdb702d1c2bfe1d777eb8f3dee2acb15a6aad8219de20bf5439baccaa"
   },
   {
     "path": "courses/baseload-and-peak-demand/quizzes.json",
@@ -31,13 +31,28 @@
   },
   {
     "path": "courses/baseload-and-peak-demand/sources.json",
-    "bytes": 3120,
-    "sha256": "3ec702f7da2dfc17422f7e5aad1e3ee725998136ea2b7948f4b286c39a6f43cf"
+    "bytes": 3862,
+    "sha256": "f76224211bcd453e800a42a0e0f23915d4fb4436d2175c1207b1145fcc9af6cd"
   },
   {
-    "path": "shared-assets/pdv-47.png",
-    "bytes": 28035,
-    "sha256": "13a966de7e827e37c006fbd71c9de08ff8501075581aff6b1e7e743b31b738a6"
+    "path": "shared-assets/audit-battery-cycle.png",
+    "bytes": 89980,
+    "sha256": "f435c352a41ad493b65bb0529f401d72ca26be387e3732fdcdae5fdc60701577"
+  },
+  {
+    "path": "shared-assets/audit-battery-duration.png",
+    "bytes": 61248,
+    "sha256": "609dbf5712a25c12c7597438a2e48ea972796bdd8da78a0bc0941aa576829b96"
+  },
+  {
+    "path": "shared-assets/audit-renewable-cost.png",
+    "bytes": 67794,
+    "sha256": "d30ded3f88142d7f64d1feb1388f0704f3aa169ab54a223fcbbc5cf5ab22ada1"
+  },
+  {
+    "path": "shared-assets/audit-renewable-value.png",
+    "bytes": 64548,
+    "sha256": "3651de4ed3d4abd8a87c194a952779d1771a92a1ae193560a7492353c427690a"
   },
   {
     "path": "shared-assets/wave2-baseload-day.png",

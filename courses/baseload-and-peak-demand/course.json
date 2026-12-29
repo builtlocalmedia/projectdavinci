@@ -3,7 +3,7 @@
   "title": "Baseload and peak demand",
   "description": "Baseload describes persistent minimum demand. Peak capacity must cover rare high hours.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4413,
+  "estimatedMinutes": 22,
+  "wordCount": 4249,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -64,8 +64,8 @@
       "title": "Solar and wind economics",
       "markdown": "courses/baseload-and-peak-demand/lessons/003.md",
       "sourceIds": [
-        "source-baseload-and-peak-demand-003",
-        "source-baseload-and-peak-demand-003-reading-1"
+        "source-baseload-and-peak-demand-003-audit-1",
+        "source-baseload-and-peak-demand-003-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-solar-and-wind-economics",
@@ -79,8 +79,10 @@
       "title": "Battery storage",
       "markdown": "courses/baseload-and-peak-demand/lessons/004.md",
       "sourceIds": [
-        "source-baseload-and-peak-demand-004",
-        "source-baseload-and-peak-demand-004-reading-1"
+        "source-baseload-and-peak-demand-004-audit-1",
+        "source-baseload-and-peak-demand-004-audit-2",
+        "source-baseload-and-peak-demand-004-audit-3",
+        "source-baseload-and-peak-demand-004-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -96,11 +98,14 @@
     "course-transformer-shortages"
   ],
   "assets": [
-    "shared-assets/pdv-47.png",
     "shared-assets/wave2-baseload-day.png",
     "shared-assets/wave2-baseload-duration.png",
     "shared-assets/wave3-market-primary-stack.png",
-    "shared-assets/wave3-market-primary-network.png"
+    "shared-assets/wave3-market-primary-network.png",
+    "shared-assets/audit-renewable-cost.png",
+    "shared-assets/audit-renewable-value.png",
+    "shared-assets/audit-battery-duration.png",
+    "shared-assets/audit-battery-cycle.png"
   ],
   "sources": "courses/baseload-and-peak-demand/sources.json",
   "quizzes": "courses/baseload-and-peak-demand/quizzes.json",

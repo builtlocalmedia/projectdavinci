@@ -3,7 +3,7 @@
   "title": "AC and DC",
   "description": "AC reverses periodically. DC maintains polarity.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -104,7 +104,6 @@
     "course-high-voltage-transmission"
   ],
   "assets": [
-    "shared-assets/pdv-70.png",
     "shared-assets/wave1-ac-dc.png",
     "shared-assets/wave1-hvdc-crossover.png",
     "shared-assets/wave1-hvdc.png",

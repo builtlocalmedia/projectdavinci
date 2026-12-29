@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/container-ship-economics/course.json",
-    "bytes": 3349,
-    "sha256": "fb10d1bdf9a13cda964c6dc8b77f59a4ca4538dc1bc30d4366ac95c78468008e"
+    "bytes": 3441,
+    "sha256": "e0bb4fbd4ceb696a2f4d45b89403f1a2efccaf5af479bf538c18b92824eb28e8"
   },
   {
     "path": "courses/container-ship-economics/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/container-ship-economics/lessons/004.md",
-    "bytes": 6484,
-    "sha256": "e0436b3cae224f888ebdd2930e06533ce65f59a7e52dbf27383bf136a26b9b51"
+    "bytes": 6637,
+    "sha256": "1d139beb5b6a3d24a5b49c22546ac393284b7c895b2121750991d3823df79786"
   },
   {
     "path": "courses/container-ship-economics/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/container-ship-economics/sources.json",
-    "bytes": 2012,
-    "sha256": "5b7e26ddcd172d5eb4ca2a8b19e89cb864b0d7fb5d87585335d4d102d6669089"
+    "bytes": 2135,
+    "sha256": "7c324b411262191954b164d58690d5f2f9799f1f86293418061dab09166871c7"
+  },
+  {
+    "path": "shared-assets/audit-scale-cost.png",
+    "bytes": 86160,
+    "sha256": "6dde0ec041758ba4ea1ddda8a196879aa849f0b87abe547fae63eb4673464a77"
+  },
+  {
+    "path": "shared-assets/audit-scale-step.png",
+    "bytes": 86967,
+    "sha256": "afa1a5c6c6b6c4a12c982ed60fefdd926642ae8d5efe57e599e2ad68b6ca09d1"
   }
 ]

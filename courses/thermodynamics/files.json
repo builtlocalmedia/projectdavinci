@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/thermodynamics/course.json",
-    "bytes": 3128,
-    "sha256": "82659bf8e3bfaceea5437203ec91429f95afb5e312f24bccfb3e3ae1bb8503eb"
+    "bytes": 3269,
+    "sha256": "13282518449247e9d9a6e83690e403a417a7faf73fdc3f760a04a024374cf527"
   },
   {
     "path": "courses/thermodynamics/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/thermodynamics/lessons/004.md",
-    "bytes": 7612,
-    "sha256": "8b2b7e0a28f43c17717bf6dee761bc3f163cbb1534831701a9ffc92c29c3b69d"
+    "bytes": 7014,
+    "sha256": "1b5ae57ade5b8ddf430cd07f83b5e62087e6bd49169e1285cef4201c3e689bce"
   },
   {
     "path": "courses/thermodynamics/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/thermodynamics/sources.json",
-    "bytes": 2047,
-    "sha256": "a87829932040f0c0bf0f69390f23fe792cddf639d9ae5016bfd7b8e542589993"
+    "bytes": 2216,
+    "sha256": "af7407bed9845dda4d056042add1e4218830aae6ffc13ebfd2c84697c44387d2"
+  },
+  {
+    "path": "shared-assets/audit-cooling-flow.png",
+    "bytes": 66489,
+    "sha256": "9b11a8694f9860b0eeaea2fd169b2cd3d6cd76e57f04da0e679bfe0f299d0fc4"
+  },
+  {
+    "path": "shared-assets/audit-cooling-loop.png",
+    "bytes": 97357,
+    "sha256": "68df146d0024a4d2d615ed241141fdfb439090416601e267a6be6905e1687a85"
   }
 ]

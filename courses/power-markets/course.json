@@ -3,7 +3,7 @@
   "title": "Power markets",
   "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
   "kind": "short-course",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4285,
+  "wordCount": 4261,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -82,8 +82,9 @@
       "title": "European energy security",
       "markdown": "courses/power-markets/lessons/004.md",
       "sourceIds": [
-        "source-power-markets-004",
-        "source-power-markets-004-reading-1"
+        "source-power-markets-004-audit-1",
+        "source-power-markets-004-audit-2",
+        "source-power-markets-004-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-european-energy-security",
@@ -99,13 +100,14 @@
     "course-transformer-shortages"
   ],
   "assets": [
-    "shared-assets/pdv-70.png",
     "shared-assets/wave1-parallel-paths.png",
     "shared-assets/wave1-transmission-loss.png",
     "shared-assets/wave2-baseload-day.png",
     "shared-assets/wave2-baseload-duration.png",
     "shared-assets/wave3-market-primary-stack.png",
-    "shared-assets/wave3-market-primary-network.png"
+    "shared-assets/wave3-market-primary-network.png",
+    "shared-assets/audit-europe-flow.png",
+    "shared-assets/audit-europe-refill.png"
   ],
   "sources": "courses/power-markets/sources.json",
   "quizzes": "courses/power-markets/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Generators",
   "description": "Changing magnetic flux through windings induces voltage.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -100,7 +100,6 @@
     "course-power-markets"
   ],
   "assets": [
-    "shared-assets/pdv-74.png",
     "shared-assets/wave1-duty-cycle.png",
     "shared-assets/wave1-electric-circuit.png",
     "shared-assets/wave1-generator.png",

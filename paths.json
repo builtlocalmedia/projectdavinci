@@ -775,6 +775,93 @@
           "lessonId": "lesson-study-location-decisions-and-regional-wealth-008"
         }
       ]
+    },
+    {
+      "id": "path-power-grids-from-foundations-to-emerging-infrastructure",
+      "title": "From electricity to AI infrastructure and modular reactors",
+      "description": "Follow a deliberate sequence of primary lessons, from fields and generation to reliability, economic tradeoffs, computing infrastructure and civilian nuclear fuel supply. Each reading appears only once; the longer power-desk path remains available for deeper study.",
+      "steps": [
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-generators",
+          "lessonId": "lesson-generators-001"
+        },
+        {
+          "courseId": "course-transformers-and-substations",
+          "lessonId": "lesson-transformers-and-substations-001"
+        },
+        {
+          "courseId": "course-high-voltage-transmission",
+          "lessonId": "lesson-high-voltage-transmission-001"
+        },
+        {
+          "courseId": "course-frequency-synchronization",
+          "lessonId": "lesson-frequency-synchronization-001"
+        },
+        {
+          "courseId": "course-baseload-and-peak-demand",
+          "lessonId": "lesson-baseload-and-peak-demand-001"
+        },
+        {
+          "courseId": "course-solar-and-wind-economics",
+          "lessonId": "lesson-solar-and-wind-economics-001"
+        },
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        },
+        {
+          "courseId": "course-power-markets",
+          "lessonId": "lesson-power-markets-001"
+        },
+        {
+          "courseId": "course-transformer-shortages",
+          "lessonId": "lesson-transformer-shortages-001"
+        },
+        {
+          "courseId": "course-ai-data-centers",
+          "lessonId": "lesson-ai-data-centers-001"
+        },
+        {
+          "courseId": "course-data-center-power-distribution",
+          "lessonId": "lesson-data-center-power-distribution-001"
+        },
+        {
+          "courseId": "course-liquid-cooling",
+          "lessonId": "lesson-liquid-cooling-001"
+        },
+        {
+          "courseId": "course-ai-electricity-demand",
+          "lessonId": "lesson-ai-electricity-demand-001"
+        },
+        {
+          "courseId": "course-jevons-paradox",
+          "lessonId": "lesson-jevons-paradox-001"
+        },
+        {
+          "courseId": "course-uranium",
+          "lessonId": "lesson-uranium-001"
+        },
+        {
+          "courseId": "course-nuclear-fuel-cycle",
+          "lessonId": "lesson-nuclear-fuel-cycle-001"
+        },
+        {
+          "courseId": "course-economies-of-scale",
+          "lessonId": "lesson-economies-of-scale-001"
+        },
+        {
+          "courseId": "course-small-modular-reactors",
+          "lessonId": "lesson-small-modular-reactors-001"
+        }
+      ]
     }
   ]
 }

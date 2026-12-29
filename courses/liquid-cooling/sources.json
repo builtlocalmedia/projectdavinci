@@ -1,26 +1,38 @@
 [
   {
-    "id": "source-liquid-cooling-001",
-    "label": "www.hpe.com",
-    "url": "https://www.hpe.com/psnow/downloadDoc/Liquid%20cooling%20and%20the%20future%20of%20AI%20data%20centers-a50012023enw.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=a50012023enw&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=2#page=3",
+    "id": "source-liquid-cooling-001-audit-1",
+    "label": "US Department of Energy, 2024 Best Practices Guide for Energy-Efficient Data Center Design",
+    "url": "https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design",
     "lessonId": "lesson-liquid-cooling-001"
   },
   {
-    "id": "source-liquid-cooling-001-reading-1",
-    "label": "Wikipedia contributors · Water cooling (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1385914200",
+    "id": "source-liquid-cooling-001-audit-2",
+    "label": "DOE guide, direct liquid cooling and water-side economizers, section 5.6",
+    "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design_0.pdf#page=28",
     "lessonId": "lesson-liquid-cooling-001"
   },
   {
-    "id": "source-liquid-cooling-002",
-    "label": "www.newamerica.org",
-    "url": "https://www.newamerica.org/insights/securing-the-backbone-of-ai/the-evolution-of-data-centers/",
+    "id": "source-liquid-cooling-001-audit-3",
+    "label": "OpenStax College Physics, heat transfer and specific heat",
+    "url": "https://openstax.org/books/college-physics/pages/14-section-summary",
+    "lessonId": "lesson-liquid-cooling-001"
+  },
+  {
+    "id": "source-liquid-cooling-002-audit-1",
+    "label": "DOE Best Practices Guide for Energy-Efficient Data Center Design, July 2024",
+    "url": "https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design",
     "lessonId": "lesson-liquid-cooling-002"
   },
   {
-    "id": "source-liquid-cooling-002-reading-1",
-    "label": "Wikipedia contributors · Data center (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393042642",
+    "id": "source-liquid-cooling-002-audit-2",
+    "label": "Berkeley Lab, US Data Center Energy Usage Report: 2025 Update, June 2026",
+    "url": "https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025",
+    "lessonId": "lesson-liquid-cooling-002"
+  },
+  {
+    "id": "source-liquid-cooling-002-audit-3",
+    "label": "NVIDIA NCCL documentation, inter-GPU communication",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html",
     "lessonId": "lesson-liquid-cooling-002"
   },
   {

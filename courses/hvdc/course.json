@@ -3,7 +3,7 @@
   "title": "HVDC",
   "description": "High voltage DC requires expensive converter terminals but avoids AC cable charging current.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4369,
+  "wordCount": 4286,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -83,8 +83,8 @@
       "title": "Solar and wind economics",
       "markdown": "courses/hvdc/lessons/004.md",
       "sourceIds": [
-        "source-hvdc-004",
-        "source-hvdc-004-reading-1"
+        "source-hvdc-004-audit-1",
+        "source-hvdc-004-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-solar-and-wind-economics",
@@ -104,7 +104,9 @@
     "shared-assets/wave1-hvdc-crossover.png",
     "shared-assets/wave1-hvdc.png",
     "shared-assets/wave3-inst-00a.png",
-    "shared-assets/wave3-inst-00b.png"
+    "shared-assets/wave3-inst-00b.png",
+    "shared-assets/audit-renewable-cost.png",
+    "shared-assets/audit-renewable-value.png"
   ],
   "sources": "courses/hvdc/sources.json",
   "quizzes": "courses/hvdc/quizzes.json",

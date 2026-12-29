@@ -15,7 +15,7 @@ See [authoring](CONTENT_AUTHORING.md) before editing. For country profiles, foll
 
 ## Curriculum modernization
 
-The [PDV lesson standard](PDV_LESSON_STANDARD.md) defines the instructional, research, visual and verification requirements for future content and revisions. The [curriculum quality register](CURRICULUM_QUALITY_REGISTER.md) tracks compliance independently of publication status. Power Grids & Electricity is the recommended first pilot; this documentation alone does not certify or change any lesson.
+The [PDV lesson standard](PDV_LESSON_STANDARD.md) defines the instructional, research, visual and verification requirements for future content and revisions. The [curriculum quality register](CURRICULUM_QUALITY_REGISTER.md) tracks compliance independently of publication status. Power Grids & Electricity is the completed modernization production pilot. The [final editorial and integration audit](POWER_GRIDS_FINAL_AUDIT.md) records the 160-entry reconciliation, canonical-copy parity, optional reading path, and remaining verification limitations.
 
 ## Edition 1.4.0
 

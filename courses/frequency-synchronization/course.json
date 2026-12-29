@@ -3,7 +3,7 @@
   "title": "Frequency synchronization",
   "description": "Within a synchronous region, rotating generators share nominal frequency. A generation deficit initially slows machines.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -99,7 +99,6 @@
     "course-grid-inertia"
   ],
   "assets": [
-    "shared-assets/pdv-74.png",
     "shared-assets/wave1-generator.png",
     "shared-assets/wave2-cascade-chain.png",
     "shared-assets/wave2-cascade-paths.png",

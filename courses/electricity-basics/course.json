@@ -3,7 +3,7 @@
   "title": "Electricity basics",
   "description": "Voltage measures energy per charge. Current measures charge per second.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4367,
+  "estimatedMinutes": 23,
+  "wordCount": 4425,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -49,8 +49,9 @@
       "title": "Electromagnetism",
       "markdown": "courses/electricity-basics/lessons/002.md",
       "sourceIds": [
-        "source-electricity-basics-002",
-        "source-electricity-basics-002-reading-1"
+        "source-electricity-basics-002-audit-1",
+        "source-electricity-basics-002-audit-2",
+        "source-electricity-basics-002-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electromagnetism",
@@ -100,12 +101,13 @@
     "course-three-phase-power"
   ],
   "assets": [
-    "shared-assets/pdv-70.png",
     "shared-assets/wave1-duty-cycle.png",
     "shared-assets/wave1-electric-circuit.png",
     "shared-assets/wave1-generator.png",
     "shared-assets/wave1-parallel-paths.png",
-    "shared-assets/wave1-transmission-loss.png"
+    "shared-assets/wave1-transmission-loss.png",
+    "shared-assets/audit-em-flux.png",
+    "shared-assets/audit-em-energy.png"
   ],
   "sources": "courses/electricity-basics/sources.json",
   "quizzes": "courses/electricity-basics/quizzes.json",

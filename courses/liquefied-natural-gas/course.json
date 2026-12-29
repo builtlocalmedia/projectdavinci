@@ -3,7 +3,7 @@
   "title": "Liquefied natural gas",
   "description": "Cooling natural gas to about −162°C makes ocean transport practical. Terminals return it to gas.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4046,
+  "wordCount": 4022,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,9 @@
       "title": "European energy security",
       "markdown": "courses/liquefied-natural-gas/lessons/004.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-004",
-        "source-liquefied-natural-gas-004-reading-1"
+        "source-liquefied-natural-gas-004-audit-1",
+        "source-liquefied-natural-gas-004-audit-2",
+        "source-liquefied-natural-gas-004-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-european-energy-security",
@@ -94,7 +95,9 @@
   ],
   "assets": [
     "shared-assets/pdv-20.png",
-    "shared-assets/pdv-2000.png"
+    "shared-assets/pdv-2000.png",
+    "shared-assets/audit-europe-flow.png",
+    "shared-assets/audit-europe-refill.png"
   ],
   "sources": "courses/liquefied-natural-gas/sources.json",
   "quizzes": "courses/liquefied-natural-gas/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "High voltage transmission",
   "description": "Resistive losses scale with current squared.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4253,
+  "wordCount": 4382,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -84,8 +84,9 @@
       "title": "Copper",
       "markdown": "courses/high-voltage-transmission/lessons/004.md",
       "sourceIds": [
-        "source-high-voltage-transmission-004",
-        "source-high-voltage-transmission-004-reading-1"
+        "source-high-voltage-transmission-004-audit-1",
+        "source-high-voltage-transmission-004-audit-2",
+        "source-high-voltage-transmission-004-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-copper",
@@ -101,13 +102,14 @@
     "course-power-markets"
   ],
   "assets": [
-    "shared-assets/pdv-70.png",
     "shared-assets/wave1-duty-cycle.png",
     "shared-assets/wave1-electric-circuit.png",
     "shared-assets/wave1-parallel-paths.png",
     "shared-assets/wave1-substation.png",
     "shared-assets/wave1-transformer.png",
-    "shared-assets/wave1-transmission-loss.png"
+    "shared-assets/wave1-transmission-loss.png",
+    "shared-assets/audit-copper-area.png",
+    "shared-assets/audit-copper-mass.png"
   ],
   "sources": "courses/high-voltage-transmission/sources.json",
   "quizzes": "courses/high-voltage-transmission/quizzes.json",

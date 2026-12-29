@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.8.0",
-  "lastUpdated": "2026-12-29T18:57:16.949+00:00",
+  "catalogVersion": "1.9.0",
+  "lastUpdated": "2026-12-29T19:16:19.355+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -167,7 +167,7 @@
       "title": "Russia",
       "description": "Russian oil can travel by tanker to new buyers more readily than pipeline gas confined to existing connections.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -178,15 +178,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4296,
+      "wordCount": 4272,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic13",
       "manifest": "courses/russia/course.json",
       "fileIndex": "courses/russia/files.json",
-      "downloadBytes": 93746,
-      "sha256": "b50e12207bff81ab1c0beeac256818165a1c755806372bcd5c0c95096cf2df7e"
+      "downloadBytes": 255390,
+      "sha256": "4ed68f887e75d1e247f4bd26b4ed6663a3d1786d0f4a3f1af41a10dd12bedeb0"
     },
     {
       "id": "course-cuba",
@@ -297,7 +297,7 @@
       "title": "Europe",
       "description": "Europe combines a large common market with national differences in energy systems.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -308,15 +308,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4359,
+      "wordCount": 4335,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic18",
       "manifest": "courses/europe/course.json",
       "fileIndex": "courses/europe/files.json",
-      "downloadBytes": 256336,
-      "sha256": "8255f7d5d18e47367ce1596ef5d699f361d532930c32b11d6f3e2dbde5024031"
+      "downloadBytes": 417980,
+      "sha256": "9f4e47fa1e983899aeb6f0eb4a970db9d77740e42165da515aeae6ee5c63fe4e"
     },
     {
       "id": "course-middle-east",
@@ -505,7 +505,7 @@
       "title": "Containerization",
       "description": "Standard boxes transfer between ship, rail and truck without unpacking the contents.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -516,22 +516,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4020,
+      "wordCount": 4010,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic26",
       "manifest": "courses/containerization/course.json",
       "fileIndex": "courses/containerization/files.json",
-      "downloadBytes": 32089,
-      "sha256": "55402826effd0076c124bf5918b980d08937ada827e642b48d4f7e99bbead76d"
+      "downloadBytes": 205904,
+      "sha256": "b7032a4c495b479c66d258318eaaf1deec5b073c764fbff6d7d192b2421960eb"
     },
     {
       "id": "course-container-ship-economics",
       "title": "Container ship economics",
       "description": "A ship spreads voyage costs across paying containers. Empty return slots raise cost per loaded box.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -542,15 +542,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4226,
+      "wordCount": 4216,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic27",
       "manifest": "courses/container-ship-economics/course.json",
       "fileIndex": "courses/container-ship-economics/files.json",
-      "downloadBytes": 33970,
-      "sha256": "f343b2a0415eaddc4f6c2caca4910be17f1961149ea27333e3d86ad6f664aa9d"
+      "downloadBytes": 207785,
+      "sha256": "034c6795ddca91a03a2b3619a533519505bf61f30cd5d8ab38eb326137057993"
     },
     {
       "id": "course-marine-insurance-and-freight",
@@ -1155,7 +1155,7 @@
       "title": "Liquefied natural gas",
       "description": "Cooling natural gas to about −162°C makes ocean transport practical. Terminals return it to gas.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1166,22 +1166,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4046,
+      "wordCount": 4022,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic51",
       "manifest": "courses/liquefied-natural-gas/course.json",
       "fileIndex": "courses/liquefied-natural-gas/files.json",
-      "downloadBytes": 117132,
-      "sha256": "0f7888369b29402f3832e8a3957632c14dcf799853e73f1fee6200f6e9b1a5b9"
+      "downloadBytes": 278821,
+      "sha256": "27f51e0ae48a746be7e3edb3530d30390dc5bd4a539f84b9416031827f337a0d"
     },
     {
       "id": "course-gas-pipelines",
       "title": "Gas pipelines",
       "description": "Compression sustains flow along pipelines. Connections and direction constrain destinations.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1192,22 +1192,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4295,
+      "wordCount": 4271,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic52",
       "manifest": "courses/gas-pipelines/course.json",
       "fileIndex": "courses/gas-pipelines/files.json",
-      "downloadBytes": 93571,
-      "sha256": "e5694ed1b6c66b280cfa944d196b32896a728fa90493c68f4914526e1faabaeb"
+      "downloadBytes": 255236,
+      "sha256": "0b717734ebcec14d4525cacc254b43afd122868e44c31839a3bf60c3a7692402"
     },
     {
       "id": "course-european-energy-security",
       "title": "European energy security",
       "description": "European storage shifts gas from summer to winter while imports replenish it.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1218,22 +1218,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4271,
+      "wordCount": 4247,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic53",
       "manifest": "courses/european-energy-security/course.json",
       "fileIndex": "courses/european-energy-security/files.json",
-      "downloadBytes": 171378,
-      "sha256": "28b440c71cbe949e64225c8df78da9ff6798818c7be9483b64d76005b8301b25"
+      "downloadBytes": 333076,
+      "sha256": "6614e9f091f4e2b30be0638d9c33e1870ac33fa1e765eeeb0adf0c5fbb0cf32a"
     },
     {
       "id": "course-nuclear-fuel-cycle",
       "title": "Nuclear fuel cycle",
       "description": "Mining, conversion, fuel preparation and reactor operation are distinct industrial stages.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1244,15 +1244,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 28,
-      "wordCount": 5456,
+      "wordCount": 5575,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic54",
       "manifest": "courses/nuclear-fuel-cycle/course.json",
       "fileIndex": "courses/nuclear-fuel-cycle/files.json",
-      "downloadBytes": 447684,
-      "sha256": "b547adb5f272129d7fc2779dd5c06d9b87bc0e251040213fdb78c83e9ce05909"
+      "downloadBytes": 760639,
+      "sha256": "b5c2ef27f01ad5243d59e8fbaea5bcafe3f34f2514377cf8f41dfe25a27bba2d"
     },
     {
       "id": "course-coal-and-industry",
@@ -1285,7 +1285,7 @@
       "title": "Solar and wind economics",
       "description": "Wind and solar have low operating fuel costs but weather-dependent output.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1295,23 +1295,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4413,
+      "estimatedMinutes": 22,
+      "wordCount": 4249,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic56",
       "manifest": "courses/solar-and-wind-economics/course.json",
       "fileIndex": "courses/solar-and-wind-economics/files.json",
-      "downloadBytes": 334708,
-      "sha256": "7319b29bdf03d7b907a0769a97e256af8fbe423d00a14f8149c1c1d26d08fcd9"
+      "downloadBytes": 619877,
+      "sha256": "1a02602a4c4f6e4b37ed53d8ea140dabb2891af1ae7ded682ca9df6f24ad3b86"
     },
     {
       "id": "course-battery-storage",
       "title": "Battery storage",
       "description": "Battery power measures instantaneous output. Energy measures duration.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1322,22 +1322,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4136,
+      "wordCount": 4055,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic57",
       "manifest": "courses/battery-storage/course.json",
       "fileIndex": "courses/battery-storage/files.json",
-      "downloadBytes": 195225,
-      "sha256": "45f1d949831786da05e3c337d47fe6cb4ff91f6a62fee5f58062ee2d7b11a84a"
+      "downloadBytes": 347559,
+      "sha256": "e54e072d6e1578b10a18addcde22b36934f4437a40b6a4c5de24b7833e5b5b76"
     },
     {
       "id": "course-hydrogen-economics",
       "title": "Hydrogen economics",
       "description": "Electrolysis converts electricity into hydrogen. Compression and transport add costs.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1348,15 +1348,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4104,
+      "wordCount": 4021,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic58",
       "manifest": "courses/hydrogen-economics/course.json",
       "fileIndex": "courses/hydrogen-economics/files.json",
-      "downloadBytes": 32741,
-      "sha256": "241ec28c25975d759be923c7ccd6a0942a5e19da422927abf3066495efad47b1"
+      "downloadBytes": 165524,
+      "sha256": "d2e9132dac42802db1cf1ccee7f1a1f7e3a0a13066e688c7ceda6d725a70f504"
     },
     {
       "id": "course-freshwater-geopolitics",
@@ -1389,7 +1389,7 @@
       "title": "Copper",
       "description": "Copper conducts current efficiently and is widely used in wiring.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1399,23 +1399,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 34,
-      "wordCount": 6740,
+      "estimatedMinutes": 35,
+      "wordCount": 6869,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic60",
       "manifest": "courses/copper/course.json",
       "fileIndex": "courses/copper/files.json",
-      "downloadBytes": 1181002,
-      "sha256": "9aa9c88c6aa4f279b13f7544ab1f66ab9cc2d9f5e7f93fc9225250ba6ca824c4"
+      "downloadBytes": 1290126,
+      "sha256": "ab406466c2dd2a3d7cb1ce69421dc4478a1b9787db29ff06da16f51376b75e9f"
     },
     {
       "id": "course-lithium",
       "title": "Lithium",
       "description": "Brines and hard rock feed conversion plants that produce battery chemicals.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1426,15 +1426,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4114,
+      "wordCount": 4033,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic61",
       "manifest": "courses/lithium/course.json",
       "fileIndex": "courses/lithium/files.json",
-      "downloadBytes": 60986,
-      "sha256": "46e00ad9c6e1f52e2087df8f4257816388ae5def875d1613f4adda74ad3a2251"
+      "downloadBytes": 213272,
+      "sha256": "f3c26e9caa2bb640ddd6852ac049f2f41bf53c700280321c1e5072bf1e37027d"
     },
     {
       "id": "course-cobalt",
@@ -1467,7 +1467,7 @@
       "title": "Nickel",
       "description": "Stainless steel and batteries use nickel in different processed forms.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1478,15 +1478,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4118,
+      "wordCount": 4037,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic63",
       "manifest": "courses/nickel/course.json",
       "fileIndex": "courses/nickel/files.json",
-      "downloadBytes": 59710,
-      "sha256": "90ef570bcca0983c5dc0130998a54a5225ab53f3d05d9fdf49b754b6affa38a8"
+      "downloadBytes": 211990,
+      "sha256": "1770844b9290ec75c5c68c4f30e61f7a96bc57b80a2bf807d8c3e0acf8978f87"
     },
     {
       "id": "course-rare-earths",
@@ -1597,7 +1597,7 @@
       "title": "Uranium",
       "description": "Uranium ore provides feed for nuclear fuel. Utilities contract across long preparation cycles.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1608,22 +1608,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 28,
-      "wordCount": 5456,
+      "wordCount": 5575,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic68",
       "manifest": "courses/uranium/course.json",
       "fileIndex": "courses/uranium/files.json",
-      "downloadBytes": 446916,
-      "sha256": "e4530ffaa9abcc2cc19f69d751429732b517d726d9360d753dc3139adf7132c0"
+      "downloadBytes": 759739,
+      "sha256": "4a2f0957e78d088c44412c399b96625aae6fe7ff361513df80790b0d4b57d74f"
     },
     {
       "id": "course-graphite",
       "title": "Graphite",
       "description": "Graphite stores lithium in many battery anodes. Both natural and synthetic routes require processing.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1634,15 +1634,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4082,
+      "wordCount": 4001,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic69",
       "manifest": "courses/graphite/course.json",
       "fileIndex": "courses/graphite/files.json",
-      "downloadBytes": 60837,
-      "sha256": "68f64a3ec7a0271f3967d99613d5417db52036bed6bd434a32a982a191bdd424"
+      "downloadBytes": 213129,
+      "sha256": "d9ad6540f6320e9b66b5cd0fe1589312be57e5304b8f3d189a7ea22d1c2d67ab"
     },
     {
       "id": "course-potash",
@@ -1779,7 +1779,7 @@
       "title": "Electricity basics",
       "description": "Voltage measures energy per charge. Current measures charge per second.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1789,23 +1789,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4367,
+      "estimatedMinutes": 23,
+      "wordCount": 4425,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic75",
       "manifest": "courses/electricity-basics/course.json",
       "fileIndex": "courses/electricity-basics/files.json",
-      "downloadBytes": 410629,
-      "sha256": "6d4c7e6fb4eb6245587fa1a7b2d4d8a560100f736569433e7fc76bc925b1a455"
+      "downloadBytes": 575348,
+      "sha256": "b4c4f2cb27326c7e19149d37e853ea510357f46282bde8940ee149207c2dd0e1"
     },
     {
       "id": "course-generators",
       "title": "Generators",
       "description": "Changing magnetic flux through windings induces voltage.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1823,15 +1823,15 @@
       "originalRoute": "#topic76",
       "manifest": "courses/generators/course.json",
       "fileIndex": "courses/generators/files.json",
-      "downloadBytes": 751460,
-      "sha256": "01dad433978850b06355bf9ebd8d8cd1c316f63fb04f09b692a1102f72fc8dc2"
+      "downloadBytes": 693366,
+      "sha256": "602949d61d88232d52c0d1075f52c4668dcbe7e90b2aa575b56efdece930d9aa"
     },
     {
       "id": "course-ac-and-dc",
       "title": "AC and DC",
       "description": "AC reverses periodically. DC maintains polarity.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1849,8 +1849,8 @@
       "originalRoute": "#topic77",
       "manifest": "courses/ac-and-dc/course.json",
       "fileIndex": "courses/ac-and-dc/files.json",
-      "downloadBytes": 656131,
-      "sha256": "f1ad68d8cb96b2581904cc2c1eedf8585f14cdfcc12cb2b9266191041a638d3a"
+      "downloadBytes": 631166,
+      "sha256": "01ed905d6682912cfd9610e8e5568e4ebdd713e48beb90cc74b8e51239ac8f74"
     },
     {
       "id": "course-three-phase-power",
@@ -1883,7 +1883,7 @@
       "title": "Transformers and substations",
       "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1901,15 +1901,15 @@
       "originalRoute": "#topic79",
       "manifest": "courses/transformers-and-substations/course.json",
       "fileIndex": "courses/transformers-and-substations/files.json",
-      "downloadBytes": 933488,
-      "sha256": "c977360130fd47048e3e230171be66a03e2f6884a3c2a80bf51feb79aaf566a1"
+      "downloadBytes": 908523,
+      "sha256": "6b483a5a0f85aaa337b368fc4335ccf2452ada216b0a5b449e96c7c4e49dd3dd"
     },
     {
       "id": "course-high-voltage-transmission",
       "title": "High voltage transmission",
       "description": "Resistive losses scale with current squared.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1920,22 +1920,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4253,
+      "wordCount": 4382,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic80",
       "manifest": "courses/high-voltage-transmission/course.json",
       "fileIndex": "courses/high-voltage-transmission/files.json",
-      "downloadBytes": 508330,
-      "sha256": "26d7ffc1cc2e89930acf57050869e99206f8b668e24d00f0e5d9a69e3292be79"
+      "downloadBytes": 592546,
+      "sha256": "5ebc9d1b7807b25a08438afb2ebeb7ee527ead3047cd702415fdd2cba8f8113b"
     },
     {
       "id": "course-hvdc",
       "title": "HVDC",
       "description": "High voltage DC requires expensive converter terminals but avoids AC cable charging current.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1946,15 +1946,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4369,
+      "wordCount": 4286,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic81",
       "manifest": "courses/hvdc/course.json",
       "fileIndex": "courses/hvdc/files.json",
-      "downloadBytes": 544346,
-      "sha256": "583f57d879461190d4f36a215b51926c89c14589ad5a990fa8a24e45d361f41f"
+      "downloadBytes": 677127,
+      "sha256": "1afd738f84b1047855e379a20846792fbb27e517a646b21c8e628359db62bee4"
     },
     {
       "id": "course-us-electric-grid",
@@ -2013,7 +2013,7 @@
       "title": "Frequency synchronization",
       "description": "Within a synchronous region, rotating generators share nominal frequency. A generation deficit initially slows machines.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2031,15 +2031,15 @@
       "originalRoute": "#topic84",
       "manifest": "courses/frequency-synchronization/course.json",
       "fileIndex": "courses/frequency-synchronization/files.json",
-      "downloadBytes": 761193,
-      "sha256": "4d4cb96ba7d5e907bee71dc92e676eec993b042246c8128731b75a7417ed1f8f"
+      "downloadBytes": 703099,
+      "sha256": "fe7fc56c40fa307432d83f012fcbfd25c20c78e92a5f4c07aa82b3730a6c0603"
     },
     {
       "id": "course-baseload-and-peak-demand",
       "title": "Baseload and peak demand",
       "description": "Baseload describes persistent minimum demand. Peak capacity must cover rare high hours.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2049,23 +2049,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4413,
+      "estimatedMinutes": 22,
+      "wordCount": 4249,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic85",
       "manifest": "courses/baseload-and-peak-demand/course.json",
       "fileIndex": "courses/baseload-and-peak-demand/files.json",
-      "downloadBytes": 334734,
-      "sha256": "05c5adbce49d64fbb048bb780b778db2b4e55d0c6f1ac2e33a2942ccd43338d3"
+      "downloadBytes": 591686,
+      "sha256": "c8d798198af900f6650bbd1c0921b1ba79e361e2d120f91219f6869a340f132e"
     },
     {
       "id": "course-power-markets",
       "title": "Power markets",
       "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2076,22 +2076,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4285,
+      "wordCount": 4261,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic86",
       "manifest": "courses/power-markets/course.json",
       "fileIndex": "courses/power-markets/files.json",
-      "downloadBytes": 456431,
-      "sha256": "8670311621056ba715ab71dd026f883ccc20f33e41855c70c9d4412c09075e98"
+      "downloadBytes": 593131,
+      "sha256": "99a782e22833768ac6238c86812580d9043ca174e1db6304ee39fb7c1a8ad9d7"
     },
     {
       "id": "course-grid-inertia",
       "title": "Grid inertia",
       "description": "Rotating mass temporarily supplies energy as speed falls.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2101,23 +2101,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4419,
+      "estimatedMinutes": 22,
+      "wordCount": 4338,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic87",
       "manifest": "courses/grid-inertia/course.json",
       "fileIndex": "courses/grid-inertia/files.json",
-      "downloadBytes": 693161,
-      "sha256": "8acc29b5c17536138f81e0138b6ea762e3b8894014b394262271951fd6b9e8fb"
+      "downloadBytes": 759166,
+      "sha256": "f8264bd9b0c9c9c9a148e8c4371993e4e1267435fc8191b67553f5d8b153df8d"
     },
     {
       "id": "course-cascading-blackouts",
       "title": "Cascading blackouts",
       "description": "When a line disconnects, power redistributes through remaining paths according to network physics.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2135,8 +2135,8 @@
       "originalRoute": "#topic88",
       "manifest": "courses/cascading-blackouts/course.json",
       "fileIndex": "courses/cascading-blackouts/files.json",
-      "downloadBytes": 802506,
-      "sha256": "cb44b381d83de62f698213fb6b2ccf8982465440d54c56cf97d0f29caf547137"
+      "downloadBytes": 744412,
+      "sha256": "d091628ffb11e1f6de454d30bf8e6fdfbba640abb35a0395f6d48276e6ccdb00"
     },
     {
       "id": "course-black-start",
@@ -2169,7 +2169,7 @@
       "title": "Transformer shortages",
       "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2179,23 +2179,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 34,
-      "wordCount": 6765,
+      "estimatedMinutes": 35,
+      "wordCount": 6894,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic90",
       "manifest": "courses/transformer-shortages/course.json",
       "fileIndex": "courses/transformer-shortages/files.json",
-      "downloadBytes": 1225445,
-      "sha256": "8159a2092b33266e4f0ff0ef25ed4945fc231cd0cbfb020960f49a3a2e5fa4e2"
+      "downloadBytes": 1334614,
+      "sha256": "9ec22a072b68b4c5a479f28bafc14768d4861a02bc69be773705d83ab48a118a"
     },
     {
       "id": "course-data-center-power-distribution",
       "title": "Data center power distribution",
       "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2205,23 +2205,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 36,
-      "wordCount": 7063,
+      "estimatedMinutes": 35,
+      "wordCount": 6980,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic91",
       "manifest": "courses/data-center-power-distribution/course.json",
       "fileIndex": "courses/data-center-power-distribution/files.json",
-      "downloadBytes": 1160858,
-      "sha256": "59477a8e91754c5b8da3110d1183ab5d6c7e010a90ea88b415457e6f10bea27e"
+      "downloadBytes": 1324786,
+      "sha256": "e1a8919ff059d253a7f8c29edd1c6f9307fed3e54d738f29c91c2299bcce2340"
     },
     {
       "id": "course-ai-electricity-demand",
       "title": "AI electricity demand",
       "description": "Multiply average IT power by facility overhead ratio and operating hours.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2232,22 +2232,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 28,
-      "wordCount": 5574,
+      "wordCount": 5479,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic92",
       "manifest": "courses/ai-electricity-demand/course.json",
       "fileIndex": "courses/ai-electricity-demand/files.json",
-      "downloadBytes": 736290,
-      "sha256": "eb9d001e30d18581f2f027ad7eec910b7fa9795ea3f2f16f0c628a0c3b44530f"
+      "downloadBytes": 990762,
+      "sha256": "cea3aeea2d86ffe66cdb26a84f6dbab876f2cd5a141cc6ac1890fc53eb8d2721"
     },
     {
       "id": "course-small-modular-reactors",
       "title": "Small modular reactors",
       "description": "Small modular designs seek repeatable factory production.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2258,22 +2258,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 28,
-      "wordCount": 5424,
+      "wordCount": 5533,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic93",
       "manifest": "courses/small-modular-reactors/course.json",
       "fileIndex": "courses/small-modular-reactors/files.json",
-      "downloadBytes": 447754,
-      "sha256": "2a4bf8b86d4f856123a4dd835dab244ff9c471e33167b147392b85b826d00b6f"
+      "downloadBytes": 934570,
+      "sha256": "070de5a17ac0e84488a457c7237661b247e126b4397fbc653dca037958c0d89f"
     },
     {
       "id": "course-microgrids",
       "title": "Microgrids",
       "description": "A microgrid can balance local resources and loads when disconnected if designed for islanding.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2283,16 +2283,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4338,
+      "estimatedMinutes": 21,
+      "wordCount": 4174,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic94",
       "manifest": "courses/microgrids/course.json",
       "fileIndex": "courses/microgrids/files.json",
-      "downloadBytes": 354417,
-      "sha256": "9228c1815d4939f4694e030026ca11b60504abc7474331502b419add36b79d8f"
+      "downloadBytes": 611285,
+      "sha256": "02b023064b9f29a39587fd748a151073996da9293d75edce56ca25f271db57d6"
     },
     {
       "id": "course-ai-history",
@@ -3105,7 +3105,7 @@
       "title": "Scale up and scale out",
       "description": "Scale-up tightly couples accelerators within a domain. Scale-out connects domains through a wider network.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3116,22 +3116,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4300,
+      "wordCount": 4274,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic126",
       "manifest": "courses/scale-up-and-scale-out/course.json",
       "fileIndex": "courses/scale-up-and-scale-out/files.json",
-      "downloadBytes": 115710,
-      "sha256": "d5d7fd1b7a297b299bc5fa1453d7ebc3c5b6eb1e0d69bcdb2c556092bb522ee6"
+      "downloadBytes": 253784,
+      "sha256": "bc184960e0d962141578d732723960632204783c33134bf55cc77d7b7d6fc50b"
     },
     {
       "id": "course-ai-data-centers",
       "title": "AI data centers",
       "description": "AI facilities coordinate power, cooling, storage and fabrics around dense compute clusters.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3141,23 +3141,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 36,
-      "wordCount": 7078,
+      "estimatedMinutes": 35,
+      "wordCount": 6969,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic127",
       "manifest": "courses/ai-data-centers/course.json",
       "fileIndex": "courses/ai-data-centers/files.json",
-      "downloadBytes": 1004838,
-      "sha256": "607c799364b07a6cb2b6be3310b5290c5879e64fe68144ffa57b7e9cdeae7ea7"
+      "downloadBytes": 1306774,
+      "sha256": "f069fe46887272aa0abe4ae5f379dced9edd7aa0863d13f85f22a089f7a47ffd"
     },
     {
       "id": "course-liquid-cooling",
       "title": "Liquid cooling",
       "description": "Coolant carries heat from cold plates to a separate rejection system.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3167,16 +3167,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 29,
-      "wordCount": 5621,
+      "estimatedMinutes": 28,
+      "wordCount": 5512,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic128",
       "manifest": "courses/liquid-cooling/course.json",
       "fileIndex": "courses/liquid-cooling/files.json",
-      "downloadBytes": 472903,
-      "sha256": "76a553f0d7cf4d62af9122efd7748586885891c097c9d2d8d5e9e6993de9ee6f"
+      "downloadBytes": 774833,
+      "sha256": "2697236479b182714233a4ff1d28fde1d899cdad0fc0dc36b61aa4c0212bb1da"
     },
     {
       "id": "course-inference-optimization",
@@ -3235,7 +3235,7 @@
       "title": "Frontier model training costs",
       "description": "Accelerator count times hours times effective hourly cost gives a first estimate for a training run.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3245,23 +3245,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4213,
+      "estimatedMinutes": 21,
+      "wordCount": 4187,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic131",
       "manifest": "courses/frontier-model-training-costs/course.json",
       "fileIndex": "courses/frontier-model-training-costs/files.json",
-      "downloadBytes": 35550,
-      "sha256": "4a260ea7074a5bbb8fd8d2e1389136445b4f94a40e893f354acc9646aa6b8f7c"
+      "downloadBytes": 173647,
+      "sha256": "2ca7387991da40a8d56b1535510aefe5c91fc49b0aa58f36ca6c557679eaf982"
     },
     {
       "id": "course-inference-economics",
       "title": "Inference economics",
       "description": "Serving cost depends on utilization, context length, output length and hardware.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3272,15 +3272,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4272,
+      "wordCount": 4203,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic132",
       "manifest": "courses/inference-economics/course.json",
       "fileIndex": "courses/inference-economics/files.json",
-      "downloadBytes": 72923,
-      "sha256": "8486fadb6faf61a4eaa82a7dbd71f446a4869b249c6f0320ac6d9c6f2222d125"
+      "downloadBytes": 226402,
+      "sha256": "75c0eadd7b33e7860f84042c7271938ab89217be664213671238a504c047dcb2"
     },
     {
       "id": "course-open-weights-vs-proprietary-ai",
@@ -3677,7 +3677,7 @@
       "title": "Manufacturing yield",
       "description": "Yield is the fraction of usable dies. Larger dies expose more area to random defects.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3688,15 +3688,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4126,
+      "wordCount": 4116,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic148",
       "manifest": "courses/manufacturing-yield/course.json",
       "fileIndex": "courses/manufacturing-yield/files.json",
-      "downloadBytes": 65991,
-      "sha256": "0e4c3b0da12596f737d024965812867f1f1900cbcea25a04e3cb0ecebf102a74"
+      "downloadBytes": 239804,
+      "sha256": "a804c13a327dd386b8ec502fc8f0227e3d199be0c15e2e9f000913864ce7df68"
     },
     {
       "id": "course-advanced-packaging",
@@ -3807,7 +3807,7 @@
       "title": "Fabless business model",
       "description": "Fabless firms design chips and contract fabrication.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3818,15 +3818,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4164,
+      "wordCount": 4154,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic153",
       "manifest": "courses/fabless-business-model/course.json",
       "fileIndex": "courses/fabless-business-model/files.json",
-      "downloadBytes": 34874,
-      "sha256": "9094bc5c494c847029dfe48200236625c5a94b8e593e572376d7f51eb0a09141"
+      "downloadBytes": 208689,
+      "sha256": "3a11ad4928f3ae3e8b7b0d105c934dca02841ad2a8a71f77a4f7beb0afe24b40"
     },
     {
       "id": "course-broadcom",
@@ -5315,7 +5315,7 @@
       "title": "Cloud infrastructure",
       "description": "Cloud infrastructure pools compute, networking and storage behind service interfaces.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5326,15 +5326,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4177,
+      "wordCount": 4151,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic211",
       "manifest": "courses/cloud-infrastructure/course.json",
       "fileIndex": "courses/cloud-infrastructure/files.json",
-      "downloadBytes": 34989,
-      "sha256": "fc6c077464f5e72f4c0198f61844d81693a1190bff5e45e41d8df1bf30152941"
+      "downloadBytes": 173059,
+      "sha256": "38a8a2ff4a70845afaac4597a6412f5be5037f6edbe5e46f7c5e7d4292cee02b"
     },
     {
       "id": "course-data-sovereignty",
@@ -6069,7 +6069,7 @@
       "title": "Thermodynamics",
       "description": "Energy is conserved, but a cyclic heat engine must reject some heat to a cooler reservoir.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6080,15 +6080,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4172,
+      "wordCount": 4089,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic240",
       "manifest": "courses/thermodynamics/course.json",
       "fileIndex": "courses/thermodynamics/files.json",
-      "downloadBytes": 33820,
-      "sha256": "aa4b62c5ff03ed0bce5064a8b35666c092edc5a0978814f7474300b09d3b730b"
+      "downloadBytes": 197702,
+      "sha256": "5cfcabb74218e2029e8c66e999e93d3d34e2bdcff66cb055a2ef8c53c40616f4"
     },
     {
       "id": "course-entropy",
@@ -6121,7 +6121,7 @@
       "title": "Electromagnetism",
       "description": "Electric charges source electric fields. Changing magnetic flux induces an electric field.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6132,22 +6132,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4272,
+      "wordCount": 4330,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic242",
       "manifest": "courses/electromagnetism/course.json",
       "fileIndex": "courses/electromagnetism/files.json",
-      "downloadBytes": 259068,
-      "sha256": "935b77a94e7ad6ca9cfba6d7eb589efa8f79ba7cbf6485356a967de5e6823aee"
+      "downloadBytes": 448746,
+      "sha256": "80b9c1133e36ad0891f441a7b7fb718e2fc8adb7630d4daceebd0481ec2ea56c"
     },
     {
       "id": "course-nuclear-fission-and-fusion",
       "title": "Nuclear fission and fusion",
       "description": "Splitting heavy nuclei or combining suitable light nuclei can release binding energy.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6158,22 +6158,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 28,
-      "wordCount": 5495,
+      "wordCount": 5584,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic243",
       "manifest": "courses/nuclear-fission-and-fusion/course.json",
       "fileIndex": "courses/nuclear-fission-and-fusion/files.json",
-      "downloadBytes": 449028,
-      "sha256": "878982f18423898984b29e39afc832df763627037a42d76569c8d131a4f131c2"
+      "downloadBytes": 616134,
+      "sha256": "4396113d68180045cb85d55a4b745f8f8a43e8357d05db016f1304ff72f797d0"
     },
     {
       "id": "course-quantum-mechanics",
       "title": "Quantum mechanics",
       "description": "Quantum states assign amplitudes to outcomes. Amplitudes can reinforce or cancel before probabilities are calculated.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6183,16 +6183,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3953,
+      "estimatedMinutes": 21,
+      "wordCount": 4011,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic244",
       "manifest": "courses/quantum-mechanics/course.json",
       "fileIndex": "courses/quantum-mechanics/files.json",
-      "downloadBytes": 32843,
-      "sha256": "6c8ec18bc14f04231f12adb00f103c3bffa520570ec4098b864b29d7cd16489e"
+      "downloadBytes": 222526,
+      "sha256": "86683f9958da9fcab93eee8c0c5146c9f63d012075efb675c3815f33dbaa357c"
     },
     {
       "id": "course-general-and-special-relativity",
@@ -6329,7 +6329,7 @@
       "title": "Radar",
       "description": "Radar estimates range from a reflected radio signal’s round-trip delay.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6340,15 +6340,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4037,
+      "wordCount": 4095,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic250",
       "manifest": "courses/radar/course.json",
       "fileIndex": "courses/radar/files.json",
-      "downloadBytes": 32641,
-      "sha256": "cb9021d9d4917b935de36933f5cad5c847553a0a8860e86f0a9b066eec109df7"
+      "downloadBytes": 222288,
+      "sha256": "c55f99f7dfe0e52f6fbad992c13547a0bafff988a3853f4893bee2e111a9f64a"
     },
     {
       "id": "course-sonar",
@@ -6641,7 +6641,7 @@
       "title": "Launch economics",
       "description": "Launch price includes vehicle, operations, integration and risk.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6652,15 +6652,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4079,
+      "wordCount": 4069,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic262",
       "manifest": "courses/launch-economics/course.json",
       "fileIndex": "courses/launch-economics/files.json",
-      "downloadBytes": 32986,
-      "sha256": "726fabe5776b3812e88e524a76922b3deac4a092ee261ce1580e408c39a1d7f2"
+      "downloadBytes": 206801,
+      "sha256": "3570c8ddd3947c5de58d71b5162c5a058728edb119d238dfa9ee67f5ce274f26"
     },
     {
       "id": "course-apollo-program",
@@ -6875,7 +6875,7 @@
       "title": "Space solar power",
       "description": "Orbital collectors could access extended sunlight but require assembly and energy transmission to Earth.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6886,15 +6886,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4097,
+      "wordCount": 4014,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic271",
       "manifest": "courses/space-solar-power/course.json",
       "fileIndex": "courses/space-solar-power/files.json",
-      "downloadBytes": 32915,
-      "sha256": "00b1856ffdb6dcac389875856ad6c587ffabc70643d3464e0ff9dfdfdf1a4d02"
+      "downloadBytes": 165698,
+      "sha256": "1db18103b7518ad1bec9aaec73cca3dc7c5e4eb20ede97e608a6962a85cfbfb0"
     },
     {
       "id": "course-mars-colonization",
@@ -8513,7 +8513,7 @@
       "title": "Jevons paradox",
       "description": "Efficiency lowers the effective price of a service. Demand can rise enough to increase total resource use.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8524,15 +8524,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 29,
-      "wordCount": 5705,
+      "wordCount": 5636,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic334",
       "manifest": "courses/jevons-paradox/course.json",
       "fileIndex": "courses/jevons-paradox/files.json",
-      "downloadBytes": 603646,
-      "sha256": "33726f70b820e292b3313e24c815c07711f663f60902fa9f4e964a3372b575c6"
+      "downloadBytes": 757125,
+      "sha256": "174f1b50086f2148e6a979d78ff05777a6fc3fbe4fb8c9da197c042cdb20a668"
     },
     {
       "id": "course-lindy-effect",
@@ -8591,7 +8591,7 @@
       "title": "Second order thinking",
       "description": "A policy changes behavior, which then changes the outcome again.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8602,15 +8602,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4147,
+      "wordCount": 4078,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic337",
       "manifest": "courses/second-order-thinking/course.json",
       "fileIndex": "courses/second-order-thinking/files.json",
-      "downloadBytes": 70956,
-      "sha256": "3fc6dfde656a29a9e58bb38ad1d7fc13006352bd1717751d011e68213c2b724d"
+      "downloadBytes": 224435,
+      "sha256": "a5fbe778834ed2de8126c027421b54528da10d5c5a2bed6a225dde2ae513b407"
     },
     {
       "id": "course-bayesian-reasoning",
@@ -8695,7 +8695,7 @@
       "title": "Economies of scale",
       "description": "Average cost can decline as output spreads fixed costs or supports specialization.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8706,15 +8706,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4299,
+      "wordCount": 4289,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic341",
       "manifest": "courses/economies-of-scale/course.json",
       "fileIndex": "courses/economies-of-scale/files.json",
-      "downloadBytes": 66849,
-      "sha256": "23e708d266429056fa7c688e6e2ab0e67eb213f8fd1e46d6c7944f93702a19b1"
+      "downloadBytes": 240662,
+      "sha256": "c15655ab03c3a7f8baeac3caee78d4d623818e2756de64fffe5ac1e6d9632fd6"
     },
     {
       "id": "course-path-dependence",
@@ -10931,7 +10931,7 @@
       "title": "Circuit theory for the trading desk",
       "description": "Use circuit quantities to separate energy delivered from equipment loading.",
       "kind": "course",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -10949,8 +10949,8 @@
       "originalRoute": null,
       "manifest": "courses/study-circuit-theory-for-the-trading-desk/course.json",
       "fileIndex": "courses/study-circuit-theory-for-the-trading-desk/files.json",
-      "sha256": "22b67b1089a46ab8b5e138d6238db547d7dbbfdcb7291160dcc42734d9498bef",
-      "downloadBytes": 809520
+      "sha256": "4713a078abab50924b1cdc940936578e7e870493e1a698a0f6ec4b52aef0ba1e",
+      "downloadBytes": 791391
     },
     {
       "id": "course-study-power-from-fuel-to-busbar",
@@ -10983,7 +10983,7 @@
       "title": "Dispatch and the cost of a megawatt",
       "description": "Estimate which generating unit can serve the next increment of demand and what committing it costs.",
       "kind": "course",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11001,8 +11001,8 @@
       "originalRoute": null,
       "manifest": "courses/study-dispatch-and-the-cost-of-a-megawatt/course.json",
       "fileIndex": "courses/study-dispatch-and-the-cost-of-a-megawatt/files.json",
-      "sha256": "2454d43e36e4561cd0c1ff3f6c04c8695814ab285d94fd0dc7be6bae170848e3",
-      "downloadBytes": 1462439
+      "sha256": "2a1fef1bfaefc4d164be7016f4f9bfda71c35956fdc1c587422ef5aae4ca5e63",
+      "downloadBytes": 1441813
     },
     {
       "id": "course-study-operating-a-synchronized-system",
@@ -11113,7 +11113,7 @@
       "title": "Power forecasting and market analytics",
       "description": "Build and test a forecast with weather, calendar information and historical operating data.",
       "kind": "course",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11131,8 +11131,8 @@
       "originalRoute": null,
       "manifest": "courses/study-power-forecasting-and-market-analytics/course.json",
       "fileIndex": "courses/study-power-forecasting-and-market-analytics/files.json",
-      "sha256": "dd12448235a3f62ffffdbcb7ce98c04b3271a0e3177dfcf23ef9923adfd2f98c",
-      "downloadBytes": 1514024
+      "sha256": "5c5ea23f51b18618fb89d1a699400fb95729686cddee7bae23a4f883ba3f2400",
+      "downloadBytes": 1493057
     },
     {
       "id": "course-study-how-a-city-earns-its-location",

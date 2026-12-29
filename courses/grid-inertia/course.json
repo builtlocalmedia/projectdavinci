@@ -3,7 +3,7 @@
   "title": "Grid inertia",
   "description": "Rotating mass temporarily supplies energy as speed falls.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4419,
+  "estimatedMinutes": 22,
+  "wordCount": 4338,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -81,8 +81,10 @@
       "title": "Battery storage",
       "markdown": "courses/grid-inertia/lessons/004.md",
       "sourceIds": [
-        "source-grid-inertia-004",
-        "source-grid-inertia-004-reading-1"
+        "source-grid-inertia-004-audit-1",
+        "source-grid-inertia-004-audit-2",
+        "source-grid-inertia-004-audit-3",
+        "source-grid-inertia-004-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -98,15 +100,15 @@
     "course-transformer-shortages"
   ],
   "assets": [
-    "shared-assets/pdv-47.png",
-    "shared-assets/pdv-74.png",
     "shared-assets/wave2-cascade-chain.png",
     "shared-assets/wave2-cascade-paths.png",
     "shared-assets/wave2-inertia-energy.png",
     "shared-assets/wave2-inertia-response.png",
     "shared-assets/wave2-inertia-slope.png",
     "shared-assets/wave2-sync-drift.png",
-    "shared-assets/wave2-sync-phase.png"
+    "shared-assets/wave2-sync-phase.png",
+    "shared-assets/audit-battery-duration.png",
+    "shared-assets/audit-battery-cycle.png"
   ],
   "sources": "courses/grid-inertia/sources.json",
   "quizzes": "courses/grid-inertia/quizzes.json",

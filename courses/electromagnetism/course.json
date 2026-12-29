@@ -3,7 +3,7 @@
   "title": "Electromagnetism",
   "description": "Electric charges source electric fields. Changing magnetic flux induces an electric field.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4272,
+  "wordCount": 4330,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Electromagnetism",
       "markdown": "courses/electromagnetism/lessons/001.md",
       "sourceIds": [
-        "source-electromagnetism-001",
-        "source-electromagnetism-001-reading-1"
+        "source-electromagnetism-001-audit-1",
+        "source-electromagnetism-001-audit-2",
+        "source-electromagnetism-001-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-electromagnetism",
@@ -99,7 +100,9 @@
   "assets": [
     "shared-assets/wave1-duty-cycle.png",
     "shared-assets/wave1-electric-circuit.png",
-    "shared-assets/wave1-generator.png"
+    "shared-assets/wave1-generator.png",
+    "shared-assets/audit-em-flux.png",
+    "shared-assets/audit-em-energy.png"
   ],
   "sources": "courses/electromagnetism/sources.json",
   "quizzes": "courses/electromagnetism/quizzes.json",

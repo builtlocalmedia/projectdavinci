@@ -3,7 +3,7 @@
   "title": "AI data centers",
   "description": "AI facilities coordinate power, cooling, storage and fabrics around dense compute clusters.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 36,
-  "wordCount": 7078,
+  "estimatedMinutes": 35,
+  "wordCount": 6969,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "AI data centers",
       "markdown": "courses/ai-data-centers/lessons/001.md",
       "sourceIds": [
-        "source-ai-data-centers-001",
-        "source-ai-data-centers-001-reading-1"
+        "source-ai-data-centers-001-audit-1",
+        "source-ai-data-centers-001-audit-2",
+        "source-ai-data-centers-001-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-data-centers",
@@ -63,8 +64,9 @@
       "title": "Liquid cooling",
       "markdown": "courses/ai-data-centers/lessons/003.md",
       "sourceIds": [
-        "source-ai-data-centers-003",
-        "source-ai-data-centers-003-reading-1"
+        "source-ai-data-centers-003-audit-1",
+        "source-ai-data-centers-003-audit-2",
+        "source-ai-data-centers-003-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquid-cooling",
@@ -107,7 +109,11 @@
     "shared-assets/wave4-ai-site-energy.png",
     "shared-assets/wave4-ai-us-estimates.png",
     "shared-assets/wave4-ai-global.png",
-    "shared-assets/wave4-ai-georgia.png"
+    "shared-assets/wave4-ai-georgia.png",
+    "shared-assets/audit-ai-system.png",
+    "shared-assets/audit-ai-bottleneck.png",
+    "shared-assets/audit-cooling-loop.png",
+    "shared-assets/audit-cooling-flow.png"
   ],
   "sources": "courses/ai-data-centers/sources.json",
   "quizzes": "courses/ai-data-centers/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Battery storage",
   "description": "Battery power measures instantaneous output. Energy measures duration.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4136,
+  "wordCount": 4055,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Battery storage",
       "markdown": "courses/battery-storage/lessons/001.md",
       "sourceIds": [
-        "source-battery-storage-001",
-        "source-battery-storage-001-reading-1"
+        "source-battery-storage-001-audit-1",
+        "source-battery-storage-001-audit-2",
+        "source-battery-storage-001-audit-3",
+        "source-battery-storage-001-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -96,7 +98,9 @@
   "assets": [
     "shared-assets/pdv-47.png",
     "shared-assets/wave2-baseload-day.png",
-    "shared-assets/wave2-baseload-duration.png"
+    "shared-assets/wave2-baseload-duration.png",
+    "shared-assets/audit-battery-duration.png",
+    "shared-assets/audit-battery-cycle.png"
   ],
   "sources": "courses/battery-storage/sources.json",
   "quizzes": "courses/battery-storage/quizzes.json",

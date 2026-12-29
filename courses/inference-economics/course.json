@@ -3,7 +3,7 @@
   "title": "Inference economics",
   "description": "Serving cost depends on utilization, context length, output length and hardware.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4272,
+  "wordCount": 4203,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,8 +78,8 @@
       "title": "Jevons paradox",
       "markdown": "courses/inference-economics/lessons/004.md",
       "sourceIds": [
-        "source-inference-economics-004",
-        "source-inference-economics-004-reading-1"
+        "source-inference-economics-004-audit-1",
+        "source-inference-economics-004-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jevons-paradox",
@@ -95,7 +95,9 @@
     "course-ai-and-employment"
   ],
   "assets": [
-    "shared-assets/pdv-324.png"
+    "shared-assets/pdv-324.png",
+    "shared-assets/audit-jevons-threshold.png",
+    "shared-assets/audit-jevons-counterfactual.png"
   ],
   "sources": "courses/inference-economics/sources.json",
   "quizzes": "courses/inference-economics/quizzes.json",

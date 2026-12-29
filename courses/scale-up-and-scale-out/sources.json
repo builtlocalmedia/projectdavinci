@@ -6,28 +6,16 @@
     "lessonId": "lesson-scale-up-and-scale-out-001"
   },
   {
-    "id": "source-scale-up-and-scale-out-002",
-    "label": "www.nvidia.com",
-    "url": "https://www.nvidia.com/en-us/products/workstations/nvlink-bridges/",
-    "lessonId": "lesson-scale-up-and-scale-out-002"
-  },
-  {
-    "id": "source-scale-up-and-scale-out-003",
-    "label": "www.ibm.com",
-    "url": "https://www.ibm.com/think/topics/ai-networking",
-    "lessonId": "lesson-scale-up-and-scale-out-003"
-  },
-  {
-    "id": "source-scale-up-and-scale-out-004",
-    "label": "www.newamerica.org",
-    "url": "https://www.newamerica.org/insights/securing-the-backbone-of-ai/the-evolution-of-data-centers/",
-    "lessonId": "lesson-scale-up-and-scale-out-004"
-  },
-  {
     "id": "source-scale-up-and-scale-out-001-reading-1",
     "label": "Wikipedia contributors · Scalability (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1388583345",
     "lessonId": "lesson-scale-up-and-scale-out-001"
+  },
+  {
+    "id": "source-scale-up-and-scale-out-002",
+    "label": "www.nvidia.com",
+    "url": "https://www.nvidia.com/en-us/products/workstations/nvlink-bridges/",
+    "lessonId": "lesson-scale-up-and-scale-out-002"
   },
   {
     "id": "source-scale-up-and-scale-out-002-reading-1",
@@ -42,6 +30,12 @@
     "lessonId": "lesson-scale-up-and-scale-out-002"
   },
   {
+    "id": "source-scale-up-and-scale-out-003",
+    "label": "www.ibm.com",
+    "url": "https://www.ibm.com/think/topics/ai-networking",
+    "lessonId": "lesson-scale-up-and-scale-out-003"
+  },
+  {
     "id": "source-scale-up-and-scale-out-003-reading-1",
     "label": "Wikipedia contributors · Remote direct memory access (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1379803790",
@@ -54,9 +48,21 @@
     "lessonId": "lesson-scale-up-and-scale-out-003"
   },
   {
-    "id": "source-scale-up-and-scale-out-004-reading-1",
-    "label": "Wikipedia contributors · Data center (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393042642",
+    "id": "source-scale-up-and-scale-out-004-audit-1",
+    "label": "DOE Best Practices Guide for Energy-Efficient Data Center Design, July 2024",
+    "url": "https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design",
+    "lessonId": "lesson-scale-up-and-scale-out-004"
+  },
+  {
+    "id": "source-scale-up-and-scale-out-004-audit-2",
+    "label": "Berkeley Lab, US Data Center Energy Usage Report: 2025 Update, June 2026",
+    "url": "https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025",
+    "lessonId": "lesson-scale-up-and-scale-out-004"
+  },
+  {
+    "id": "source-scale-up-and-scale-out-004-audit-3",
+    "label": "NVIDIA NCCL documentation, inter-GPU communication",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html",
     "lessonId": "lesson-scale-up-and-scale-out-004"
   }
 ]

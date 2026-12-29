@@ -3,7 +3,7 @@
   "title": "Circuit theory for the trading desk",
   "description": "Use circuit quantities to separate energy delivered from equipment loading.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -247,7 +247,6 @@
     "course-study-power-from-fuel-to-busbar"
   ],
   "assets": [
-    "shared-assets/desk-24-7.png",
     "shared-assets/wave1-ac-power.png",
     "shared-assets/wave1-capacitance.png",
     "shared-assets/wave1-current-flow.png",

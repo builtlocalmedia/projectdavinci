@@ -3,7 +3,7 @@
   "title": "Small modular reactors",
   "description": "Small modular designs seek repeatable factory production.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 28,
-  "wordCount": 5424,
+  "wordCount": 5533,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -56,8 +56,10 @@
       "title": "Nuclear fuel cycle",
       "markdown": "courses/small-modular-reactors/lessons/002.md",
       "sourceIds": [
-        "source-small-modular-reactors-002",
-        "source-small-modular-reactors-002-reading-1"
+        "source-small-modular-reactors-002-audit-1",
+        "source-small-modular-reactors-002-audit-2",
+        "source-small-modular-reactors-002-audit-3",
+        "source-small-modular-reactors-002-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fuel-cycle",
@@ -71,8 +73,10 @@
       "title": "Uranium",
       "markdown": "courses/small-modular-reactors/lessons/003.md",
       "sourceIds": [
-        "source-small-modular-reactors-003",
-        "source-small-modular-reactors-003-reading-1"
+        "source-small-modular-reactors-003-audit-1",
+        "source-small-modular-reactors-003-audit-2",
+        "source-small-modular-reactors-003-audit-3",
+        "source-small-modular-reactors-003-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-uranium",
@@ -86,8 +90,8 @@
       "title": "Economies of scale",
       "markdown": "courses/small-modular-reactors/lessons/004.md",
       "sourceIds": [
-        "source-small-modular-reactors-004",
-        "source-small-modular-reactors-004-reading-1"
+        "source-small-modular-reactors-004-audit-1",
+        "source-small-modular-reactors-004-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economies-of-scale",
@@ -106,7 +110,13 @@
     "shared-assets/wave4-smr-energy-balance.png",
     "shared-assets/wave4-smr-staging.png",
     "shared-assets/wave4-smr-series-cost.png",
-    "shared-assets/wave4-smr-milestones.png"
+    "shared-assets/wave4-smr-milestones.png",
+    "shared-assets/audit-fuel-chain.png",
+    "shared-assets/audit-fuel-capacity.png",
+    "shared-assets/audit-uranium-origin.png",
+    "shared-assets/audit-uranium-contract.png",
+    "shared-assets/audit-scale-cost.png",
+    "shared-assets/audit-scale-step.png"
   ],
   "sources": "courses/small-modular-reactors/sources.json",
   "quizzes": "courses/small-modular-reactors/quizzes.json",

@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/electromagnetism/course.json",
-    "bytes": 3533,
-    "sha256": "3fb0ce55785540760df3c8421f6b44ac1f4254adc0be160667117864b3b01868"
+    "bytes": 3666,
+    "sha256": "2a6bccda59dce2a64b32a20957284fe4e72c1da2042ae4b1197a039898d1ba42"
   },
   {
     "path": "courses/electromagnetism/lessons/001.md",
-    "bytes": 6697,
-    "sha256": "94dfda53b2ea7f02fa9111353c2b3d49d01c0816719216efe9a8c9db5b369b0f"
+    "bytes": 6650,
+    "sha256": "c50f8aa96cc7e1e9b1be70d8d6f04b6d9b0222bb2d9cb1f0624594dce2b1d70d"
   },
   {
     "path": "courses/electromagnetism/lessons/002.md",
@@ -31,8 +31,18 @@
   },
   {
     "path": "courses/electromagnetism/sources.json",
-    "bytes": 3089,
-    "sha256": "3517cb62cf4fd688e1fc26e8261dcc7a77a8ba579964724a5aade70ac29f99c0"
+    "bytes": 3457,
+    "sha256": "be62fecba5fb031919d10a24d7008c7ffab1a9a9e0fb7b2ec79f700b09351999"
+  },
+  {
+    "path": "shared-assets/audit-em-energy.png",
+    "bytes": 101165,
+    "sha256": "8ce018d56cd9a745ccea10ada05ef2a2b5769e8a49784ee4129ad4fb310e9d35"
+  },
+  {
+    "path": "shared-assets/audit-em-flux.png",
+    "bytes": 87742,
+    "sha256": "e3cfc3eebd3b6d4ce53e359140460da509dd6da7d28da66f0f99afcef14bc5ff"
   },
   {
     "path": "shared-assets/wave1-duty-cycle.png",

@@ -3,7 +3,7 @@
   "title": "Nickel",
   "description": "Stainless steel and batteries use nickel in different processed forms.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4118,
+  "wordCount": 4037,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,10 @@
       "title": "Battery storage",
       "markdown": "courses/nickel/lessons/003.md",
       "sourceIds": [
-        "source-nickel-003",
-        "source-nickel-003-reading-1"
+        "source-nickel-003-audit-1",
+        "source-nickel-003-audit-2",
+        "source-nickel-003-audit-3",
+        "source-nickel-003-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -93,7 +95,9 @@
     "course-germanium"
   ],
   "assets": [
-    "shared-assets/pdv-47.png"
+    "shared-assets/pdv-47.png",
+    "shared-assets/audit-battery-duration.png",
+    "shared-assets/audit-battery-cycle.png"
   ],
   "sources": "courses/nickel/sources.json",
   "quizzes": "courses/nickel/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Nuclear fuel cycle",
   "description": "Mining, conversion, fuel preparation and reactor operation are distinct industrial stages.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 28,
-  "wordCount": 5456,
+  "wordCount": 5575,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Nuclear fuel cycle",
       "markdown": "courses/nuclear-fuel-cycle/lessons/001.md",
       "sourceIds": [
-        "source-nuclear-fuel-cycle-001",
-        "source-nuclear-fuel-cycle-001-reading-1"
+        "source-nuclear-fuel-cycle-001-audit-1",
+        "source-nuclear-fuel-cycle-001-audit-2",
+        "source-nuclear-fuel-cycle-001-audit-3",
+        "source-nuclear-fuel-cycle-001-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fuel-cycle",
@@ -46,8 +48,10 @@
       "title": "Uranium",
       "markdown": "courses/nuclear-fuel-cycle/lessons/002.md",
       "sourceIds": [
-        "source-nuclear-fuel-cycle-002",
-        "source-nuclear-fuel-cycle-002-reading-1"
+        "source-nuclear-fuel-cycle-002-audit-1",
+        "source-nuclear-fuel-cycle-002-audit-2",
+        "source-nuclear-fuel-cycle-002-audit-3",
+        "source-nuclear-fuel-cycle-002-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-uranium",
@@ -106,7 +110,11 @@
     "shared-assets/wave4-smr-energy-balance.png",
     "shared-assets/wave4-smr-staging.png",
     "shared-assets/wave4-smr-series-cost.png",
-    "shared-assets/wave4-smr-milestones.png"
+    "shared-assets/wave4-smr-milestones.png",
+    "shared-assets/audit-fuel-chain.png",
+    "shared-assets/audit-fuel-capacity.png",
+    "shared-assets/audit-uranium-origin.png",
+    "shared-assets/audit-uranium-contract.png"
   ],
   "sources": "courses/nuclear-fuel-cycle/sources.json",
   "quizzes": "courses/nuclear-fuel-cycle/quizzes.json",

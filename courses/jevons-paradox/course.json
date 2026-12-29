@@ -3,7 +3,7 @@
   "title": "Jevons paradox",
   "description": "Efficiency lowers the effective price of a service. Demand can rise enough to increase total resource use.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 29,
-  "wordCount": 5705,
+  "wordCount": 5636,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Jevons paradox",
       "markdown": "courses/jevons-paradox/lessons/001.md",
       "sourceIds": [
-        "source-jevons-paradox-001",
-        "source-jevons-paradox-001-reading-1"
+        "source-jevons-paradox-001-audit-1",
+        "source-jevons-paradox-001-audit-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-jevons-paradox",
@@ -103,7 +103,9 @@
     "shared-assets/wave4-ai-site-energy.png",
     "shared-assets/wave4-ai-us-estimates.png",
     "shared-assets/wave4-ai-global.png",
-    "shared-assets/wave4-ai-georgia.png"
+    "shared-assets/wave4-ai-georgia.png",
+    "shared-assets/audit-jevons-threshold.png",
+    "shared-assets/audit-jevons-counterfactual.png"
   ],
   "sources": "courses/jevons-paradox/sources.json",
   "quizzes": "courses/jevons-paradox/quizzes.json",

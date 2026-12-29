@@ -3,7 +3,7 @@
   "title": "Lithium",
   "description": "Brines and hard rock feed conversion plants that produce battery chemicals.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4114,
+  "wordCount": 4033,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,10 @@
       "title": "Battery storage",
       "markdown": "courses/lithium/lessons/002.md",
       "sourceIds": [
-        "source-lithium-002",
-        "source-lithium-002-reading-1"
+        "source-lithium-002-audit-1",
+        "source-lithium-002-audit-2",
+        "source-lithium-002-audit-3",
+        "source-lithium-002-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-battery-storage",
@@ -93,7 +95,9 @@
     "course-rare-earths"
   ],
   "assets": [
-    "shared-assets/pdv-47.png"
+    "shared-assets/pdv-47.png",
+    "shared-assets/audit-battery-duration.png",
+    "shared-assets/audit-battery-cycle.png"
   ],
   "sources": "courses/lithium/sources.json",
   "quizzes": "courses/lithium/quizzes.json",

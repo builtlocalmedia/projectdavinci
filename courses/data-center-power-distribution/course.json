@@ -3,7 +3,7 @@
   "title": "Data center power distribution",
   "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 36,
-  "wordCount": 7063,
+  "estimatedMinutes": 35,
+  "wordCount": 6980,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -67,8 +67,9 @@
       "title": "Liquid cooling",
       "markdown": "courses/data-center-power-distribution/lessons/003.md",
       "sourceIds": [
-        "source-data-center-power-distribution-003",
-        "source-data-center-power-distribution-003-reading-1"
+        "source-data-center-power-distribution-003-audit-1",
+        "source-data-center-power-distribution-003-audit-2",
+        "source-data-center-power-distribution-003-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquid-cooling",
@@ -111,7 +112,9 @@
     "shared-assets/wave4-ai-site-energy.png",
     "shared-assets/wave4-ai-us-estimates.png",
     "shared-assets/wave4-ai-global.png",
-    "shared-assets/wave4-ai-georgia.png"
+    "shared-assets/wave4-ai-georgia.png",
+    "shared-assets/audit-cooling-loop.png",
+    "shared-assets/audit-cooling-flow.png"
   ],
   "sources": "courses/data-center-power-distribution/sources.json",
   "quizzes": "courses/data-center-power-distribution/quizzes.json",

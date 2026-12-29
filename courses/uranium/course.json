@@ -3,7 +3,7 @@
   "title": "Uranium",
   "description": "Uranium ore provides feed for nuclear fuel. Utilities contract across long preparation cycles.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 28,
-  "wordCount": 5456,
+  "wordCount": 5575,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Uranium",
       "markdown": "courses/uranium/lessons/001.md",
       "sourceIds": [
-        "source-uranium-001",
-        "source-uranium-001-reading-1"
+        "source-uranium-001-audit-1",
+        "source-uranium-001-audit-2",
+        "source-uranium-001-audit-3",
+        "source-uranium-001-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-uranium",
@@ -46,8 +48,10 @@
       "title": "Nuclear fuel cycle",
       "markdown": "courses/uranium/lessons/002.md",
       "sourceIds": [
-        "source-uranium-002",
-        "source-uranium-002-reading-1"
+        "source-uranium-002-audit-1",
+        "source-uranium-002-audit-2",
+        "source-uranium-002-audit-3",
+        "source-uranium-002-audit-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nuclear-fuel-cycle",
@@ -106,7 +110,11 @@
     "shared-assets/wave4-smr-energy-balance.png",
     "shared-assets/wave4-smr-staging.png",
     "shared-assets/wave4-smr-series-cost.png",
-    "shared-assets/wave4-smr-milestones.png"
+    "shared-assets/wave4-smr-milestones.png",
+    "shared-assets/audit-uranium-origin.png",
+    "shared-assets/audit-uranium-contract.png",
+    "shared-assets/audit-fuel-chain.png",
+    "shared-assets/audit-fuel-capacity.png"
   ],
   "sources": "courses/uranium/sources.json",
   "quizzes": "courses/uranium/quizzes.json",

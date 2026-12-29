@@ -3,7 +3,7 @@
   "title": "Cloud infrastructure",
   "description": "Cloud infrastructure pools compute, networking and storage behind service interfaces.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4177,
+  "wordCount": 4151,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,9 @@
       "title": "AI data centers",
       "markdown": "courses/cloud-infrastructure/lessons/004.md",
       "sourceIds": [
-        "source-cloud-infrastructure-004",
-        "source-cloud-infrastructure-004-reading-1"
+        "source-cloud-infrastructure-004-audit-1",
+        "source-cloud-infrastructure-004-audit-2",
+        "source-cloud-infrastructure-004-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-data-centers",
@@ -93,7 +94,10 @@
     "course-financial-network-infrastructure",
     "course-submarine-cables"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/audit-ai-system.png",
+    "shared-assets/audit-ai-bottleneck.png"
+  ],
   "sources": "courses/cloud-infrastructure/sources.json",
   "quizzes": "courses/cloud-infrastructure/quizzes.json",
   "guideId": "discipline-connectivity"

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/liquid-cooling/course.json",
-    "bytes": 3484,
-    "sha256": "f403a76276f8b894ebaa95f1e553fe6427b570f588b9ef959a6c5b5bbe2be389"
+    "bytes": 3760,
+    "sha256": "32307ada8fd6602149a6532e9bcc955466965ec92d74eb93bd48ca32940501c6"
   },
   {
     "path": "courses/liquid-cooling/lessons/001.md",
-    "bytes": 7612,
-    "sha256": "8b2b7e0a28f43c17717bf6dee761bc3f163cbb1534831701a9ffc92c29c3b69d"
+    "bytes": 7014,
+    "sha256": "1b5ae57ade5b8ddf430cd07f83b5e62087e6bd49169e1285cef4201c3e689bce"
   },
   {
     "path": "courses/liquid-cooling/lessons/002.md",
-    "bytes": 7025,
-    "sha256": "93c33140701567a9e64ebc92fe009ae652fd1719d4b6444d14e7448601a3da45"
+    "bytes": 7246,
+    "sha256": "43c4f85196ddf1c3bd29ba5f21d54b010e5f752b36ad50938ef43995a07d6a74"
   },
   {
     "path": "courses/liquid-cooling/lessons/003.md",
@@ -31,8 +31,28 @@
   },
   {
     "path": "courses/liquid-cooling/sources.json",
-    "bytes": 2895,
-    "sha256": "8ebc34e4ff2fa63521261c7af3ea7a550946713ee3a493c8b237498cc658b340"
+    "bytes": 3434,
+    "sha256": "0911efa7802aad2a48146cd3e0baee4631fddb7f9948e810f0799588ed8f109b"
+  },
+  {
+    "path": "shared-assets/audit-ai-bottleneck.png",
+    "bytes": 57467,
+    "sha256": "727ac599213dfba42d98b36a0e19aad1e3455fdda87601ad52e0dc37cf69c532"
+  },
+  {
+    "path": "shared-assets/audit-ai-system.png",
+    "bytes": 79533,
+    "sha256": "de1161cbd1d13f31a284c0eb4c139a943cad2cce129e76c6fc9e957b4f7f9dab"
+  },
+  {
+    "path": "shared-assets/audit-cooling-flow.png",
+    "bytes": 66489,
+    "sha256": "9b11a8694f9860b0eeaea2fd169b2cd3d6cd76e57f04da0e679bfe0f299d0fc4"
+  },
+  {
+    "path": "shared-assets/audit-cooling-loop.png",
+    "bytes": 97357,
+    "sha256": "68df146d0024a4d2d615ed241141fdfb439090416601e267a6be6905e1687a85"
   },
   {
     "path": "shared-assets/wave4-datacenter-chain.png",

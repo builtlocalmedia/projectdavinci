@@ -6,28 +6,16 @@
     "lessonId": "lesson-frontier-model-training-costs-001"
   },
   {
-    "id": "source-frontier-model-training-costs-002",
-    "label": "lightning.ai",
-    "url": "https://lightning.ai/pages/community/tutorial/distributed-training-guide/",
-    "lessonId": "lesson-frontier-model-training-costs-002"
-  },
-  {
-    "id": "source-frontier-model-training-costs-003",
-    "label": "www.newamerica.org",
-    "url": "https://www.newamerica.org/insights/securing-the-backbone-of-ai/the-evolution-of-data-centers/",
-    "lessonId": "lesson-frontier-model-training-costs-003"
-  },
-  {
-    "id": "source-frontier-model-training-costs-004",
-    "label": "ourworldindata.org",
-    "url": "https://ourworldindata.org/scaling-up-ai",
-    "lessonId": "lesson-frontier-model-training-costs-004"
-  },
-  {
     "id": "source-frontier-model-training-costs-001-reading-1",
     "label": "Wikipedia contributors · GPT-3 (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392585613",
     "lessonId": "lesson-frontier-model-training-costs-001"
+  },
+  {
+    "id": "source-frontier-model-training-costs-002",
+    "label": "lightning.ai",
+    "url": "https://lightning.ai/pages/community/tutorial/distributed-training-guide/",
+    "lessonId": "lesson-frontier-model-training-costs-002"
   },
   {
     "id": "source-frontier-model-training-costs-002-reading-1",
@@ -36,10 +24,28 @@
     "lessonId": "lesson-frontier-model-training-costs-002"
   },
   {
-    "id": "source-frontier-model-training-costs-003-reading-1",
-    "label": "Wikipedia contributors · Data center (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393042642",
+    "id": "source-frontier-model-training-costs-003-audit-1",
+    "label": "DOE Best Practices Guide for Energy-Efficient Data Center Design, July 2024",
+    "url": "https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design",
     "lessonId": "lesson-frontier-model-training-costs-003"
+  },
+  {
+    "id": "source-frontier-model-training-costs-003-audit-2",
+    "label": "Berkeley Lab, US Data Center Energy Usage Report: 2025 Update, June 2026",
+    "url": "https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025",
+    "lessonId": "lesson-frontier-model-training-costs-003"
+  },
+  {
+    "id": "source-frontier-model-training-costs-003-audit-3",
+    "label": "NVIDIA NCCL documentation, inter-GPU communication",
+    "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html",
+    "lessonId": "lesson-frontier-model-training-costs-003"
+  },
+  {
+    "id": "source-frontier-model-training-costs-004",
+    "label": "ourworldindata.org",
+    "url": "https://ourworldindata.org/scaling-up-ai",
+    "lessonId": "lesson-frontier-model-training-costs-004"
   },
   {
     "id": "source-frontier-model-training-costs-004-reading-1",

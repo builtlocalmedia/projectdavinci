@@ -46,6 +46,15 @@ The 17 rewritten canonical lessons are original PDV instructional prose. The sha
 
 Wave 2 replaces 31 canonical readings with original PDV instruction and enhances the original Black Start reading. The new `wave2-*.png` graphics are original explanatory charts and conceptual illustrations, reproduced by the scripts in [examples/power-wave-2](examples/power-wave-2). Source data for the common load and generation scenario is invented; numeric examples are explicitly illustrative, not forecasts, tariffs, actual plant ratings or operating directions. No outside diagrams or photographs were reproduced. Superseded source records are archived in [retired-sources.json](examples/power-wave-2/retired-sources.json), while required credits for untouched readings are preserved. See the [Wave 2 release review](POWER_GRIDS_WAVE_2.md).
 
+## Power Grids Wave 3 • catalog 1.7.0
+
+Wave 3 modernizes 47 canonical readings, including the preserved original six-hour capstone. The 90 new `wave3-*.png` visuals are original explanatory graphics; see [examples/power-wave-3](examples/power-wave-3) for renderers, claim evidence, and archived superseded source records. Fictional examples illustrate market settlement, hedging, uncertainty and institutions rather than actual participant data, tariff instructions or forecasts. See the [Wave 3 review](POWER_GRIDS_WAVE_3.md).
+
 ## Power Grids Wave 4 • catalog 1.8.0
 
 Four canonical lessons are replaced with original instructional prose, 17 original `wave4-*.png` figures and reproducible code in [examples/power-wave-4](examples/power-wave-4). Dated numerical chart inputs are identified in their footers and corresponding evidence notes (DOE, LBNL, IEA, Georgia Power, public regulatory and corporate records); no third-party chart artwork or photography is reproduced. All hypothetical calculations are identified as such. Superseded records retain their source IDs, URLs and provenance in [retired-sources.json](examples/power-wave-4/retired-sources.json), preserving attribution and licenses for all untouched readings. See the [Wave 4 review](POWER_GRIDS_WAVE_4.md).
+
+
+## Power Grids final editorial and integration audit • catalog 1.9.0
+
+Eleven canonical cross-disciplinary readings are original PDV prose. All 22 `audit-*.png` teaching figures are original; [render.py](examples/power-final-audit/render.py) reproduces them. Figure inputs are invented except for the dated EIA 2025 uranium delivery origin shares (2026 report), which are attributed in the figure and lesson. The [retired source archive](examples/power-final-audit/retired-sources.json) preserves original IDs, labels, and revision URLs. No global shared artwork is deleted. Untouched readings retain their attribution. See the [final audit](POWER_GRIDS_FINAL_AUDIT.md).

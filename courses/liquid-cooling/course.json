@@ -3,7 +3,7 @@
   "title": "Liquid cooling",
   "description": "Coolant carries heat from cold plates to a separate rejection system.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 29,
-  "wordCount": 5621,
+  "estimatedMinutes": 28,
+  "wordCount": 5512,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Liquid cooling",
       "markdown": "courses/liquid-cooling/lessons/001.md",
       "sourceIds": [
-        "source-liquid-cooling-001",
-        "source-liquid-cooling-001-reading-1"
+        "source-liquid-cooling-001-audit-1",
+        "source-liquid-cooling-001-audit-2",
+        "source-liquid-cooling-001-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquid-cooling",
@@ -46,8 +47,9 @@
       "title": "AI data centers",
       "markdown": "courses/liquid-cooling/lessons/002.md",
       "sourceIds": [
-        "source-liquid-cooling-002",
-        "source-liquid-cooling-002-reading-1"
+        "source-liquid-cooling-002-audit-1",
+        "source-liquid-cooling-002-audit-2",
+        "source-liquid-cooling-002-audit-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-data-centers",
@@ -98,7 +100,11 @@
     "shared-assets/wave4-datacenter-chain.png",
     "shared-assets/wave4-datacenter-runtime.png",
     "shared-assets/wave4-datacenter-redundancy.png",
-    "shared-assets/wave4-datacenter-energy.png"
+    "shared-assets/wave4-datacenter-energy.png",
+    "shared-assets/audit-cooling-loop.png",
+    "shared-assets/audit-cooling-flow.png",
+    "shared-assets/audit-ai-system.png",
+    "shared-assets/audit-ai-bottleneck.png"
   ],
   "sources": "courses/liquid-cooling/sources.json",
   "quizzes": "courses/liquid-cooling/quizzes.json",
