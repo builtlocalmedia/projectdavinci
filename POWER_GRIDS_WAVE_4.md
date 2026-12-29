@@ -68,4 +68,4 @@ This is coverage accounting, not a discipline-wide editorial certification. A su
 
 Passed: full repository content validation (26 disciplines, 443 subjects, 446 packages, 2,096 lessons, 353 assets), all 2,096 reading layouts, Wave 1–4 checks, Power Desk numerical regression and edition 1.4 checks. Metadata, active source IDs, copy parity and numerical anchors validated. Primary sources were checked by authors and selected claims independently rechecked during integration; no external subject-matter expert review was commissioned. Native iOS and the user's local web instance were not run.
 
-Publication verification follows the release validation.
+Published and fetched from remote main at [7c02389](https://github.com/builtlocalmedia/projectdavinci/commit/7c02389dca17a08d9f78b35244aa39b9e3a6fafb); Git tree `c75a39f2cfb4bb86147bec929d03d143f58fef7c` exactly matched the validated local tree.
