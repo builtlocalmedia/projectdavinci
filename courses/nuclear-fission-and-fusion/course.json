@@ -3,7 +3,7 @@
   "title": "Nuclear fission and fusion",
   "description": "Splitting heavy nuclei or combining suitable light nuclei can release binding energy.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4079,
+  "estimatedMinutes": 28,
+  "wordCount": 5495,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,18 @@
       "title": "Small modular reactors",
       "markdown": "courses/nuclear-fission-and-fusion/lessons/004.md",
       "sourceIds": [
-        "source-nuclear-fission-and-fusion-004",
-        "source-nuclear-fission-and-fusion-004-reading-1"
+        "source-nuclear-fission-and-fusion-004-wave4-1",
+        "source-nuclear-fission-and-fusion-004-wave4-2",
+        "source-nuclear-fission-and-fusion-004-wave4-3",
+        "source-nuclear-fission-and-fusion-004-wave4-4",
+        "source-nuclear-fission-and-fusion-004-wave4-5",
+        "source-nuclear-fission-and-fusion-004-wave4-6",
+        "source-nuclear-fission-and-fusion-004-wave4-7",
+        "source-nuclear-fission-and-fusion-004-wave4-8",
+        "source-nuclear-fission-and-fusion-004-wave4-9",
+        "source-nuclear-fission-and-fusion-004-wave4-10",
+        "source-nuclear-fission-and-fusion-004-wave4-11",
+        "source-nuclear-fission-and-fusion-004-wave4-12"
       ],
       "thumbnail": null,
       "originalCourseId": "course-small-modular-reactors",
@@ -92,7 +102,12 @@
     "course-high-voltage-transmission",
     "course-power-markets"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave4-smr-energy-balance.png",
+    "shared-assets/wave4-smr-staging.png",
+    "shared-assets/wave4-smr-series-cost.png",
+    "shared-assets/wave4-smr-milestones.png"
+  ],
   "sources": "courses/nuclear-fission-and-fusion/sources.json",
   "quizzes": "courses/nuclear-fission-and-fusion/quizzes.json",
   "guideId": "discipline-physics-engineering"

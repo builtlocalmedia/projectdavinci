@@ -3,7 +3,7 @@
   "title": "Copper",
   "description": "Copper conducts current efficiently and is widely used in wiring.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4058,
+  "estimatedMinutes": 34,
+  "wordCount": 6740,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -64,8 +64,17 @@
       "title": "Transformer shortages",
       "markdown": "courses/copper/lessons/003.md",
       "sourceIds": [
-        "source-copper-003",
-        "source-copper-003-reading-1"
+        "source-copper-003-wave4-1",
+        "source-copper-003-wave4-2",
+        "source-copper-003-wave4-3",
+        "source-copper-003-wave4-4",
+        "source-copper-003-wave4-5",
+        "source-copper-003-wave4-6",
+        "source-copper-003-wave4-7",
+        "source-copper-003-wave4-8",
+        "source-copper-003-wave4-9",
+        "source-copper-003-wave4-10",
+        "source-copper-003-wave4-11"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformer-shortages",
@@ -79,8 +88,12 @@
       "title": "AI electricity demand",
       "markdown": "courses/copper/lessons/004.md",
       "sourceIds": [
-        "source-copper-004",
-        "source-copper-004-reading-1"
+        "source-copper-004-wave4-1",
+        "source-copper-004-wave4-2",
+        "source-copper-004-wave4-3",
+        "source-copper-004-wave4-4",
+        "source-copper-004-wave4-5",
+        "source-copper-004-wave4-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -98,7 +111,16 @@
   "assets": [
     "shared-assets/pdv-70.png",
     "shared-assets/wave1-parallel-paths.png",
-    "shared-assets/wave1-transmission-loss.png"
+    "shared-assets/wave1-transmission-loss.png",
+    "shared-assets/wave4-transformer-manufacture.png",
+    "shared-assets/wave4-transformer-lead.png",
+    "shared-assets/wave4-transformer-queue.png",
+    "shared-assets/wave4-transformer-invest.png",
+    "shared-assets/wave4-ai-utilization.png",
+    "shared-assets/wave4-ai-site-energy.png",
+    "shared-assets/wave4-ai-us-estimates.png",
+    "shared-assets/wave4-ai-global.png",
+    "shared-assets/wave4-ai-georgia.png"
   ],
   "sources": "courses/copper/sources.json",
   "quizzes": "courses/copper/quizzes.json",

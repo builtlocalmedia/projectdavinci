@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/nuclear-fission-and-fusion/course.json",
-    "bytes": 3421,
-    "sha256": "2eafc4c4169badea3d24f64b5e92cc6a742b68add149feaf0dff77066805da6c"
+    "bytes": 4188,
+    "sha256": "cef6b80ffd4731f52ef0c50dc7b56ec198ab22e7e8662d7d4667b17740e85f78"
   },
   {
     "path": "courses/nuclear-fission-and-fusion/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/nuclear-fission-and-fusion/lessons/004.md",
-    "bytes": 7404,
-    "sha256": "fe81b39cf1c1d952d1e47dc212b5fe3f86eb10c10d1fe63d4d1b90d367c0fb95"
+    "bytes": 17344,
+    "sha256": "af1abb9c1ac1445e2be5be9a4328eb727ec5094aea153aa9332346022a7814ea"
   },
   {
     "path": "courses/nuclear-fission-and-fusion/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/nuclear-fission-and-fusion/sources.json",
-    "bytes": 1982,
-    "sha256": "653a33c143d53d008a892ff785717ade1322e52abcc16233bd3e03814a7f48b9"
+    "bytes": 5611,
+    "sha256": "97ed6c64c032befd9f9d646a0822a58ebfaf5240dddb6f55042a05f86e3daeb7"
+  },
+  {
+    "path": "shared-assets/wave4-smr-energy-balance.png",
+    "bytes": 92623,
+    "sha256": "7177407553e008178298f369d10f14ad88109e510d369b4981fd48d31c82c9d4"
+  },
+  {
+    "path": "shared-assets/wave4-smr-milestones.png",
+    "bytes": 133856,
+    "sha256": "6ad4bc12fc1e6e8a5c7139c15cb8a52bca4406344d3072c5876e6fe9818c390e"
+  },
+  {
+    "path": "shared-assets/wave4-smr-series-cost.png",
+    "bytes": 86858,
+    "sha256": "c20caf7f15744c1bf911069c977a4c4f01f11aab7e4e2bcdd4b7c3df9ed9d286"
+  },
+  {
+    "path": "shared-assets/wave4-smr-staging.png",
+    "bytes": 87043,
+    "sha256": "94588c27c0d44e87dc62e587744a02c9bed708ebca81fe1d7efdbdf5fb2be143"
   }
 ]

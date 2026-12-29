@@ -3,7 +3,7 @@
   "title": "AI scaling limits",
   "description": "Larger training runs require chips, energy, data and efficient communication.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4243,
+  "estimatedMinutes": 29,
+  "wordCount": 5619,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,12 @@
       "title": "AI electricity demand",
       "markdown": "courses/ai-scaling-limits/lessons/003.md",
       "sourceIds": [
-        "source-ai-scaling-limits-003",
-        "source-ai-scaling-limits-003-reading-1"
+        "source-ai-scaling-limits-003-wave4-1",
+        "source-ai-scaling-limits-003-wave4-2",
+        "source-ai-scaling-limits-003-wave4-3",
+        "source-ai-scaling-limits-003-wave4-4",
+        "source-ai-scaling-limits-003-wave4-5",
+        "source-ai-scaling-limits-003-wave4-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -93,7 +97,13 @@
     "course-machine-learning",
     "course-supervised-and-unsupervised-learning"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave4-ai-utilization.png",
+    "shared-assets/wave4-ai-site-energy.png",
+    "shared-assets/wave4-ai-us-estimates.png",
+    "shared-assets/wave4-ai-global.png",
+    "shared-assets/wave4-ai-georgia.png"
+  ],
   "sources": "courses/ai-scaling-limits/sources.json",
   "quizzes": "courses/ai-scaling-limits/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

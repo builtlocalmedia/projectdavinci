@@ -3,7 +3,7 @@
   "title": "Transformers and substations",
   "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4407,
+  "estimatedMinutes": 29,
+  "wordCount": 5713,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -85,8 +85,17 @@
       "title": "Transformer shortages",
       "markdown": "courses/transformers-and-substations/lessons/004.md",
       "sourceIds": [
-        "source-transformers-and-substations-004",
-        "source-transformers-and-substations-004-reading-1"
+        "source-transformers-and-substations-004-wave4-1",
+        "source-transformers-and-substations-004-wave4-2",
+        "source-transformers-and-substations-004-wave4-3",
+        "source-transformers-and-substations-004-wave4-4",
+        "source-transformers-and-substations-004-wave4-5",
+        "source-transformers-and-substations-004-wave4-6",
+        "source-transformers-and-substations-004-wave4-7",
+        "source-transformers-and-substations-004-wave4-8",
+        "source-transformers-and-substations-004-wave4-9",
+        "source-transformers-and-substations-004-wave4-10",
+        "source-transformers-and-substations-004-wave4-11"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformer-shortages",
@@ -107,7 +116,11 @@
     "shared-assets/wave1-parallel-paths.png",
     "shared-assets/wave1-substation.png",
     "shared-assets/wave1-transformer.png",
-    "shared-assets/wave1-transmission-loss.png"
+    "shared-assets/wave1-transmission-loss.png",
+    "shared-assets/wave4-transformer-manufacture.png",
+    "shared-assets/wave4-transformer-lead.png",
+    "shared-assets/wave4-transformer-queue.png",
+    "shared-assets/wave4-transformer-invest.png"
   ],
   "sources": "courses/transformers-and-substations/sources.json",
   "quizzes": "courses/transformers-and-substations/quizzes.json",

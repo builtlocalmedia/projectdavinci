@@ -6,9 +6,21 @@
     "lessonId": "lesson-liquid-cooling-001"
   },
   {
+    "id": "source-liquid-cooling-001-reading-1",
+    "label": "Wikipedia contributors · Water cooling (CC BY-SA 4.0)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385914200",
+    "lessonId": "lesson-liquid-cooling-001"
+  },
+  {
     "id": "source-liquid-cooling-002",
     "label": "www.newamerica.org",
     "url": "https://www.newamerica.org/insights/securing-the-backbone-of-ai/the-evolution-of-data-centers/",
+    "lessonId": "lesson-liquid-cooling-002"
+  },
+  {
+    "id": "source-liquid-cooling-002-reading-1",
+    "label": "Wikipedia contributors · Data center (CC BY-SA 4.0)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393042642",
     "lessonId": "lesson-liquid-cooling-002"
   },
   {
@@ -18,33 +30,33 @@
     "lessonId": "lesson-liquid-cooling-003"
   },
   {
-    "id": "source-liquid-cooling-004",
-    "label": "www.energy.gov",
-    "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf#page=33",
-    "lessonId": "lesson-liquid-cooling-004"
-  },
-  {
-    "id": "source-liquid-cooling-001-reading-1",
-    "label": "Wikipedia contributors · Water cooling (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1385914200",
-    "lessonId": "lesson-liquid-cooling-001"
-  },
-  {
-    "id": "source-liquid-cooling-002-reading-1",
-    "label": "Wikipedia contributors · Data center (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393042642",
-    "lessonId": "lesson-liquid-cooling-002"
-  },
-  {
     "id": "source-liquid-cooling-003-reading-1",
     "label": "Wikipedia contributors · Thermodynamics (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390709472",
     "lessonId": "lesson-liquid-cooling-003"
   },
   {
-    "id": "source-liquid-cooling-004-reading-1",
-    "label": "Wikipedia contributors · Uninterruptible power supply (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390542372",
+    "id": "source-liquid-cooling-004-wave4-1",
+    "label": "US Department of Energy, Best Practices Guide for Energy-Efficient Data Center Design (2024), sections 2, 5.6, 6, 8.1",
+    "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf",
+    "lessonId": "lesson-liquid-cooling-004"
+  },
+  {
+    "id": "source-liquid-cooling-004-wave4-2",
+    "label": "Vertiv, Uninterruptible Power Supply (UPS) FAQ, topology and redundancy",
+    "url": "https://www.vertiv.com/en-us/support/faqs/uninterruptable-power-supply-ups/",
+    "lessonId": "lesson-liquid-cooling-004"
+  },
+  {
+    "id": "source-liquid-cooling-004-wave4-3",
+    "label": "Open Compute Project, Open Rack Base Frame V3 Specification, revision 1.1 (March 2024), section 12",
+    "url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-rev1-1-030524-pdf/#page=26",
+    "lessonId": "lesson-liquid-cooling-004"
+  },
+  {
+    "id": "source-liquid-cooling-004-wave4-4",
+    "label": "NVIDIA, Blackwell platform announcement (March 18, 2024)",
+    "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Blackwell-Platform-Arrives-to-Power-a-New-Era-of-Computing/",
     "lessonId": "lesson-liquid-cooling-004"
   }
 ]

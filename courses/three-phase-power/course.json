@@ -3,7 +3,7 @@
   "title": "Three phase power",
   "description": "Three sinusoidal phases offset by 120 degrees deliver steady total power under balanced sinusoidal conditions.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4396,
+  "estimatedMinutes": 30,
+  "wordCount": 5824,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -83,8 +83,10 @@
       "title": "Data center power distribution",
       "markdown": "courses/three-phase-power/lessons/004.md",
       "sourceIds": [
-        "source-three-phase-power-004",
-        "source-three-phase-power-004-reading-1"
+        "source-three-phase-power-004-wave4-1",
+        "source-three-phase-power-004-wave4-2",
+        "source-three-phase-power-004-wave4-3",
+        "source-three-phase-power-004-wave4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-center-power-distribution",
@@ -103,7 +105,11 @@
     "shared-assets/wave1-ac-dc.png",
     "shared-assets/wave1-generator.png",
     "shared-assets/wave1-three-phase.png",
-    "shared-assets/wave1-wye-delta.png"
+    "shared-assets/wave1-wye-delta.png",
+    "shared-assets/wave4-datacenter-chain.png",
+    "shared-assets/wave4-datacenter-runtime.png",
+    "shared-assets/wave4-datacenter-redundancy.png",
+    "shared-assets/wave4-datacenter-energy.png"
   ],
   "sources": "courses/three-phase-power/sources.json",
   "quizzes": "courses/three-phase-power/quizzes.json",

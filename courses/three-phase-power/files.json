@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/three-phase-power/course.json",
-    "bytes": 3709,
-    "sha256": "bbe4071aed7bf3fb5b04da03411fe9f3acaa2c97d77708d6893252e12af3b722"
+    "bytes": 4011,
+    "sha256": "0614a6507dac43367fc89f0364860e7aa5a7391f7c9fe74b0d345adbeab33fb7"
   },
   {
     "path": "courses/three-phase-power/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/three-phase-power/lessons/004.md",
-    "bytes": 6481,
-    "sha256": "54c3f03e4dbff5973c0d6af3b72f548eea3058b78551d8dbf5d525c575052eca"
+    "bytes": 16443,
+    "sha256": "df925e70d397c5943faa79bf7e395a4f7701c17237316f00c62b7d3e0332dfd7"
   },
   {
     "path": "courses/three-phase-power/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/three-phase-power/sources.json",
-    "bytes": 4052,
-    "sha256": "7d75683db87ea9430ba012f7f1ca724017f59b78b53e826f2fedee21fa32899d"
+    "bytes": 4836,
+    "sha256": "263f575c46cb57d869c700408f3f446a175078c8aacc724d08e93b22a0191ce0"
   },
   {
     "path": "shared-assets/wave1-ac-dc.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/wave1-wye-delta.png",
     "bytes": 90983,
     "sha256": "0b6b9deba63bb3c893ad884e704f5b1a24ae536b56a2266f1553c60bba1337fb"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-chain.png",
+    "bytes": 122243,
+    "sha256": "f71d0ba96a19b25178dac1e778b70c43220646c5401140f2d9abf14a80c56846"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-energy.png",
+    "bytes": 121414,
+    "sha256": "dea18eb7b304b1d34380deeaf7202cfc3b2f86480489661b87bc21d882ca164a"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-redundancy.png",
+    "bytes": 84464,
+    "sha256": "463a4b598afc55f03ad36e28aa1ffde647fe6639f38526cc258aec376e775fbd"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-runtime.png",
+    "bytes": 99007,
+    "sha256": "ef5a6e0de96d7e4021a629eb4bf8ad1bd2435611cb799a4c1993003c88151b20"
   }
 ]

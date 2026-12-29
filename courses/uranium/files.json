@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/uranium/course.json",
-    "bytes": 3008,
-    "sha256": "3afb9fce47734689a0b157123cf9c13e376abc585075d41e44e69551b4f69fb2"
+    "bytes": 3585,
+    "sha256": "cd0bb238b2c0cccc7ca9fe552c455817a35d724d5a0eb5d09a2f385192b6ada1"
   },
   {
     "path": "courses/uranium/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/uranium/lessons/003.md",
-    "bytes": 7404,
-    "sha256": "fe81b39cf1c1d952d1e47dc212b5fe3f86eb10c10d1fe63d4d1b90d367c0fb95"
+    "bytes": 17344,
+    "sha256": "af1abb9c1ac1445e2be5be9a4328eb727ec5094aea153aa9332346022a7814ea"
   },
   {
     "path": "courses/uranium/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/uranium/sources.json",
-    "bytes": 1663,
-    "sha256": "89adda55922a83b7d16846d75b3ccab966cb83f5e649bf96f8fb0b3c3e9c4b4d"
+    "bytes": 4912,
+    "sha256": "5203d3a568371b6a1115dd63c389128bd99ce32e6d012b4b500acf47a3587804"
+  },
+  {
+    "path": "shared-assets/wave4-smr-energy-balance.png",
+    "bytes": 92623,
+    "sha256": "7177407553e008178298f369d10f14ad88109e510d369b4981fd48d31c82c9d4"
+  },
+  {
+    "path": "shared-assets/wave4-smr-milestones.png",
+    "bytes": 133856,
+    "sha256": "6ad4bc12fc1e6e8a5c7139c15cb8a52bca4406344d3072c5876e6fe9818c390e"
+  },
+  {
+    "path": "shared-assets/wave4-smr-series-cost.png",
+    "bytes": 86858,
+    "sha256": "c20caf7f15744c1bf911069c977a4c4f01f11aab7e4e2bcdd4b7c3df9ed9d286"
+  },
+  {
+    "path": "shared-assets/wave4-smr-staging.png",
+    "bytes": 87043,
+    "sha256": "94588c27c0d44e87dc62e587744a02c9bed708ebca81fe1d7efdbdf5fb2be143"
   }
 ]

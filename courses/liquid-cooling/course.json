@@ -3,7 +3,7 @@
   "title": "Liquid cooling",
   "description": "Coolant carries heat from cold plates to a separate rejection system.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-artificial-intelligence"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4193,
+  "estimatedMinutes": 29,
+  "wordCount": 5621,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,10 @@
       "title": "Data center power distribution",
       "markdown": "courses/liquid-cooling/lessons/004.md",
       "sourceIds": [
-        "source-liquid-cooling-004",
-        "source-liquid-cooling-004-reading-1"
+        "source-liquid-cooling-004-wave4-1",
+        "source-liquid-cooling-004-wave4-2",
+        "source-liquid-cooling-004-wave4-3",
+        "source-liquid-cooling-004-wave4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-center-power-distribution",
@@ -92,7 +94,12 @@
     "course-ai-accelerators",
     "course-frontier-model-training-costs"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave4-datacenter-chain.png",
+    "shared-assets/wave4-datacenter-runtime.png",
+    "shared-assets/wave4-datacenter-redundancy.png",
+    "shared-assets/wave4-datacenter-energy.png"
+  ],
   "sources": "courses/liquid-cooling/sources.json",
   "quizzes": "courses/liquid-cooling/quizzes.json",
   "guideId": "discipline-artificial-intelligence"

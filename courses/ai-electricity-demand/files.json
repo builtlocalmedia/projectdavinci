@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/ai-electricity-demand/course.json",
-    "bytes": 3447,
-    "sha256": "72d8deade253f6618e2e946a94bcf351987891037cc1100477bfa4c8d8478332"
+    "bytes": 3883,
+    "sha256": "99f2d7a76e8b7e05df047f054f9bb3110539c4b07b03a618e364c7cccd78aa30"
   },
   {
     "path": "courses/ai-electricity-demand/lessons/001.md",
-    "bytes": 7262,
-    "sha256": "6ac6f0c3d4b533ec1dc87dfc1ea03eeb3e0eb447772ac8a3f41889ec7d00a1f9"
+    "bytes": 16548,
+    "sha256": "6264c781addfd8bd5bacf26b64b6564b1bd82b14c50c2dc28ec26be741128a28"
   },
   {
     "path": "courses/ai-electricity-demand/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/ai-electricity-demand/sources.json",
-    "bytes": 2226,
-    "sha256": "6c3bde90301abb4c23b7997dfa552564b241762bc43cbab9828a45031e6a72c8"
+    "bytes": 3680,
+    "sha256": "56052be3c63531d3906bbc0a35d49b7b932398a35552abc5acc67efce59e9206"
   },
   {
     "path": "shared-assets/pdv-324.png",
@@ -48,5 +48,30 @@
     "path": "shared-assets/wave2-baseload-duration.png",
     "bytes": 69095,
     "sha256": "9fbd6f4adb9a92d47d8d0d2d5ff6fcab03516194aed29ffeba3b931771127004"
+  },
+  {
+    "path": "shared-assets/wave4-ai-georgia.png",
+    "bytes": 106091,
+    "sha256": "2fcc9fc9b859581e47c3d0566d3a50055c1884012851f74e5a45ec3b79f2d7a2"
+  },
+  {
+    "path": "shared-assets/wave4-ai-global.png",
+    "bytes": 92611,
+    "sha256": "89e0612fd74642af9dd9897e83b1e96c07e3810255155f6d1cd22fdad918329a"
+  },
+  {
+    "path": "shared-assets/wave4-ai-site-energy.png",
+    "bytes": 94104,
+    "sha256": "9c1c71d45db5970e96fecb57ec2e46c2958b301d92e6eb52f5d5453456212559"
+  },
+  {
+    "path": "shared-assets/wave4-ai-us-estimates.png",
+    "bytes": 122006,
+    "sha256": "ce8d355b4291fc6599c82d70fb92ea4fbdc823b72a9d57ab2caff1144b9f4e9d"
+  },
+  {
+    "path": "shared-assets/wave4-ai-utilization.png",
+    "bytes": 104360,
+    "sha256": "5a6b702e853fe8a097c3d2594c279eba3520cddc7a1ec1c47b44a1874bc17023"
   }
 ]

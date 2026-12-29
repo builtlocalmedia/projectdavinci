@@ -3,7 +3,7 @@
   "title": "AI electricity demand",
   "description": "Multiply average IT power by facility overhead ratio and operating hours.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4198,
+  "estimatedMinutes": 28,
+  "wordCount": 5574,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,12 @@
       "title": "AI electricity demand",
       "markdown": "courses/ai-electricity-demand/lessons/001.md",
       "sourceIds": [
-        "source-ai-electricity-demand-001",
-        "source-ai-electricity-demand-001-reading-1"
+        "source-ai-electricity-demand-001-wave4-1",
+        "source-ai-electricity-demand-001-wave4-2",
+        "source-ai-electricity-demand-001-wave4-3",
+        "source-ai-electricity-demand-001-wave4-4",
+        "source-ai-electricity-demand-001-wave4-5",
+        "source-ai-electricity-demand-001-wave4-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -96,7 +100,12 @@
   "assets": [
     "shared-assets/pdv-324.png",
     "shared-assets/wave2-baseload-day.png",
-    "shared-assets/wave2-baseload-duration.png"
+    "shared-assets/wave2-baseload-duration.png",
+    "shared-assets/wave4-ai-utilization.png",
+    "shared-assets/wave4-ai-site-energy.png",
+    "shared-assets/wave4-ai-us-estimates.png",
+    "shared-assets/wave4-ai-global.png",
+    "shared-assets/wave4-ai-georgia.png"
   ],
   "sources": "courses/ai-electricity-demand/sources.json",
   "quizzes": "courses/ai-electricity-demand/quizzes.json",

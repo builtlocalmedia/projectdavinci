@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/liquid-cooling/course.json",
-    "bytes": 3186,
-    "sha256": "8125a9a236219ad21cbe22c073aa68d394e34c916e89376fc803c1fa7a4b1b94"
+    "bytes": 3484,
+    "sha256": "f403a76276f8b894ebaa95f1e553fe6427b570f588b9ef959a6c5b5bbe2be389"
   },
   {
     "path": "courses/liquid-cooling/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/liquid-cooling/lessons/004.md",
-    "bytes": 6481,
-    "sha256": "54c3f03e4dbff5973c0d6af3b72f548eea3058b78551d8dbf5d525c575052eca"
+    "bytes": 16443,
+    "sha256": "df925e70d397c5943faa79bf7e395a4f7701c17237316f00c62b7d3e0332dfd7"
   },
   {
     "path": "courses/liquid-cooling/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/liquid-cooling/sources.json",
-    "bytes": 2123,
-    "sha256": "3895b3b1d6a4b603cc3290fdc6479d9b418294bad7ef0d5f508e3b818cb4a180"
+    "bytes": 2895,
+    "sha256": "8ebc34e4ff2fa63521261c7af3ea7a550946713ee3a493c8b237498cc658b340"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-chain.png",
+    "bytes": 122243,
+    "sha256": "f71d0ba96a19b25178dac1e778b70c43220646c5401140f2d9abf14a80c56846"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-energy.png",
+    "bytes": 121414,
+    "sha256": "dea18eb7b304b1d34380deeaf7202cfc3b2f86480489661b87bc21d882ca164a"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-redundancy.png",
+    "bytes": 84464,
+    "sha256": "463a4b598afc55f03ad36e28aa1ffde647fe6639f38526cc258aec376e775fbd"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-runtime.png",
+    "bytes": 99007,
+    "sha256": "ef5a6e0de96d7e4021a629eb4bf8ad1bd2435611cb799a4c1993003c88151b20"
   }
 ]

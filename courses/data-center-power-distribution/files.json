@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/data-center-power-distribution/course.json",
-    "bytes": 3672,
-    "sha256": "cd7f67534728dbdcc7c9f36358d07eaa4ad89066df82a095b115c6cfe5cf4be1"
+    "bytes": 4472,
+    "sha256": "9a2e937783ddb6a544d05d19abd8e42cb7edf91ece843c5427ba5748f59aa1d9"
   },
   {
     "path": "courses/data-center-power-distribution/lessons/001.md",
-    "bytes": 6481,
-    "sha256": "54c3f03e4dbff5973c0d6af3b72f548eea3058b78551d8dbf5d525c575052eca"
+    "bytes": 16443,
+    "sha256": "df925e70d397c5943faa79bf7e395a4f7701c17237316f00c62b7d3e0332dfd7"
   },
   {
     "path": "courses/data-center-power-distribution/lessons/002.md",
-    "bytes": 7262,
-    "sha256": "6ac6f0c3d4b533ec1dc87dfc1ea03eeb3e0eb447772ac8a3f41889ec7d00a1f9"
+    "bytes": 16548,
+    "sha256": "6264c781addfd8bd5bacf26b64b6564b1bd82b14c50c2dc28ec26be741128a28"
   },
   {
     "path": "courses/data-center-power-distribution/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/data-center-power-distribution/sources.json",
-    "bytes": 3041,
-    "sha256": "37c2ac4866d4cb0a128905a709facff993469e87bc130a1cd7b3bd410ed1681c"
+    "bytes": 5403,
+    "sha256": "1711ee16e016362175f7409236f69054c63b7f7ce286fcdaef3847a09711636a"
   },
   {
     "path": "shared-assets/wave2-microgrid-energy.png",
@@ -43,5 +43,50 @@
     "path": "shared-assets/wave2-microgrid-modes.png",
     "bytes": 89704,
     "sha256": "bc4bb4dc20f05e1dcdfa6ee482b0501f396f86382ca5375ccac2ee09b77d72ac"
+  },
+  {
+    "path": "shared-assets/wave4-ai-georgia.png",
+    "bytes": 106091,
+    "sha256": "2fcc9fc9b859581e47c3d0566d3a50055c1884012851f74e5a45ec3b79f2d7a2"
+  },
+  {
+    "path": "shared-assets/wave4-ai-global.png",
+    "bytes": 92611,
+    "sha256": "89e0612fd74642af9dd9897e83b1e96c07e3810255155f6d1cd22fdad918329a"
+  },
+  {
+    "path": "shared-assets/wave4-ai-site-energy.png",
+    "bytes": 94104,
+    "sha256": "9c1c71d45db5970e96fecb57ec2e46c2958b301d92e6eb52f5d5453456212559"
+  },
+  {
+    "path": "shared-assets/wave4-ai-us-estimates.png",
+    "bytes": 122006,
+    "sha256": "ce8d355b4291fc6599c82d70fb92ea4fbdc823b72a9d57ab2caff1144b9f4e9d"
+  },
+  {
+    "path": "shared-assets/wave4-ai-utilization.png",
+    "bytes": 104360,
+    "sha256": "5a6b702e853fe8a097c3d2594c279eba3520cddc7a1ec1c47b44a1874bc17023"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-chain.png",
+    "bytes": 122243,
+    "sha256": "f71d0ba96a19b25178dac1e778b70c43220646c5401140f2d9abf14a80c56846"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-energy.png",
+    "bytes": 121414,
+    "sha256": "dea18eb7b304b1d34380deeaf7202cfc3b2f86480489661b87bc21d882ca164a"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-redundancy.png",
+    "bytes": 84464,
+    "sha256": "463a4b598afc55f03ad36e28aa1ffde647fe6639f38526cc258aec376e775fbd"
+  },
+  {
+    "path": "shared-assets/wave4-datacenter-runtime.png",
+    "bytes": 99007,
+    "sha256": "ef5a6e0de96d7e4021a629eb4bf8ad1bd2435611cb799a4c1993003c88151b20"
   }
 ]

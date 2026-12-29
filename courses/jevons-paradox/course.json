@@ -3,7 +3,7 @@
   "title": "Jevons paradox",
   "description": "Efficiency lowers the effective price of a service. Demand can rise enough to increase total resource use.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4329,
+  "estimatedMinutes": 29,
+  "wordCount": 5705,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,12 @@
       "title": "AI electricity demand",
       "markdown": "courses/jevons-paradox/lessons/004.md",
       "sourceIds": [
-        "source-jevons-paradox-004",
-        "source-jevons-paradox-004-reading-1"
+        "source-jevons-paradox-004-wave4-1",
+        "source-jevons-paradox-004-wave4-2",
+        "source-jevons-paradox-004-wave4-3",
+        "source-jevons-paradox-004-wave4-4",
+        "source-jevons-paradox-004-wave4-5",
+        "source-jevons-paradox-004-wave4-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -94,7 +98,12 @@
     "course-transformer-shortages"
   ],
   "assets": [
-    "shared-assets/pdv-324.png"
+    "shared-assets/pdv-324.png",
+    "shared-assets/wave4-ai-utilization.png",
+    "shared-assets/wave4-ai-site-energy.png",
+    "shared-assets/wave4-ai-us-estimates.png",
+    "shared-assets/wave4-ai-global.png",
+    "shared-assets/wave4-ai-georgia.png"
   ],
   "sources": "courses/jevons-paradox/sources.json",
   "quizzes": "courses/jevons-paradox/quizzes.json",

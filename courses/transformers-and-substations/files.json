@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/transformers-and-substations/course.json",
-    "bytes": 4250,
-    "sha256": "df50bc9ef26d7fba15e258a3f1b73314718901c3156dd335ffe03d0e65c82fc8"
+    "bytes": 4991,
+    "sha256": "6c5ca6b3a1faf602ea5771eca7bc6ccf7b82c49b7e861d0441733570e5c72c63"
   },
   {
     "path": "courses/transformers-and-substations/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/transformers-and-substations/lessons/004.md",
-    "bytes": 7123,
-    "sha256": "5b0c25aa902ce647682cd1e9dbd79c5952916eded414dc196791060edffc2cdd"
+    "bytes": 17638,
+    "sha256": "dc4fe6cf8f1e7aa0516dbd637e73546a508765db4ce37cc6ed5cd945ed937e59"
   },
   {
     "path": "courses/transformers-and-substations/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/transformers-and-substations/sources.json",
-    "bytes": 4763,
-    "sha256": "f081f189873b7a6e156059b1a1ac4cb35a4f17fd0c45be65daf552038d5aa9eb"
+    "bytes": 8303,
+    "sha256": "b35ef62132e516ea9819dd8f0e99a162a2f6e58706b6d76a99da8c824efc3815"
   },
   {
     "path": "shared-assets/pdv-70.png",
@@ -63,5 +63,25 @@
     "path": "shared-assets/wave1-transmission-loss.png",
     "bytes": 69095,
     "sha256": "b128a151ed2920aff0111e935721f7556021232dc86457c704346034544463b0"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-invest.png",
+    "bytes": 112702,
+    "sha256": "f619a3262eeef147633577c7c3bcf3b3bf272919d5b52496a2d5299594748c8d"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-lead.png",
+    "bytes": 87145,
+    "sha256": "b50a889d2bbcc79c51ceafeaca67c66e5e53074457d9d60a4542f25eacb85b9f"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-manufacture.png",
+    "bytes": 126837,
+    "sha256": "a260e12721de0dd7d1ef5210f7cc8a1602e55086a9e02ae646f7167e3142d69a"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-queue.png",
+    "bytes": 124971,
+    "sha256": "9c8c6aa5eddf948d7d40a5a73952c0c53e59aac788cd8e39dd7294ec7489ec43"
   }
 ]

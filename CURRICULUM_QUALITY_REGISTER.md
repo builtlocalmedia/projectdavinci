@@ -16,7 +16,7 @@ This editorial ledger tracks packages against the new instructional standard, in
 
 ## Pilot sequence
 
-Power Grids is the nominated first discipline. The [Phase 2 pilot audit and modernization plan](POWER_GRIDS_MODERNIZATION_PLAN.md) inventories all 29 packages and 160 lesson entries at the pinned catalog 1.4.5 snapshot. Scope work is underway (W), with targeted factual/technical verification begun on selected packages. Wave 1 production is recorded in the [release review](POWER_GRIDS_WAVE_1.md). 17 canonical original lessons replace 41 reading entries in 17 packages; 23 new original graphics. P on mixed-package validation means the complete package technically validates, not that its unchanged lessons pass instructional gates. Pub verified on remote main at [942b5da](https://github.com/builtlocalmedia/projectdavinci/commit/942b5da249e104e419c0d5ac7764d48e6994faec); remote tree matched the validated release snapshot. Wave 2 production is recorded in the [Wave 2 release review](POWER_GRIDS_WAVE_2.md): 32 canonical readings, 51 reading entries in 17 packages. Pub verified on remote main at [518f373](https://github.com/builtlocalmedia/projectdavinci/commit/518f373d40525d1989721e05c7820d7d471d88a3); remote tree matched the validated snapshot. The country-related Cuba package was entirely excluded, leaving its existing copy unchanged. Wave 3 production is recorded in the [Wave 3 release review](POWER_GRIDS_WAVE_3.md): 47 canonical readings, 55 entries across 14 packages, 90 new figures. Pub verified on remote main at [97c3367](https://github.com/builtlocalmedia/projectdavinci/commit/97c33670a5cf79d87e7f1d5956b166a1b34d7b04); remote tree matched the validated snapshot. Unchanged packages remain at their previously reviewed baseline. Do not mark reference examples as reviewed just because they are linked in the standard.
+Power Grids is the nominated first discipline. The [Phase 2 pilot audit and modernization plan](POWER_GRIDS_MODERNIZATION_PLAN.md) inventories all 29 packages and 160 lesson entries at the pinned catalog 1.4.5 snapshot. Scope work is underway (W), with targeted factual/technical verification begun on selected packages. Wave 1 production is recorded in the [release review](POWER_GRIDS_WAVE_1.md). 17 canonical original lessons replace 41 reading entries in 17 packages; 23 new original graphics. P on mixed-package validation means the complete package technically validates, not that its unchanged lessons pass instructional gates. Pub verified on remote main at [942b5da](https://github.com/builtlocalmedia/projectdavinci/commit/942b5da249e104e419c0d5ac7764d48e6994faec); remote tree matched the validated release snapshot. Wave 2 production is recorded in the [Wave 2 release review](POWER_GRIDS_WAVE_2.md): 32 canonical readings, 51 reading entries in 17 packages. Pub verified on remote main at [518f373](https://github.com/builtlocalmedia/projectdavinci/commit/518f373d40525d1989721e05c7820d7d471d88a3); remote tree matched the validated snapshot. The country-related Cuba package was entirely excluded, leaving its existing copy unchanged. Wave 3 production is recorded in the [Wave 3 release review](POWER_GRIDS_WAVE_3.md): 47 canonical readings, 55 entries across 14 packages, 90 new figures. Pub verified on remote main at [97c3367](https://github.com/builtlocalmedia/projectdavinci/commit/97c33670a5cf79d87e7f1d5956b166a1b34d7b04); remote tree matched the validated snapshot. Wave 4 production is recorded in the [Wave 4 release review](POWER_GRIDS_WAVE_4.md): 4 canonical readings, 18 entries across 14 packages, 17 new figures. Publication verification follows the release validation. Unchanged packages remain at their previously reviewed baseline. Do not mark reference examples as reviewed just because they are linked in the standard.
 
 ## Baseline register
 
@@ -81,7 +81,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-liquefied-natural-gas](courses/liquefied-natural-gas/course.json) | Liquefied natural gas | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-gas-pipelines](courses/gas-pipelines/course.json) | Gas pipelines | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-european-energy-security](courses/european-energy-security/course.json) | European energy security | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries) |
-| [course-nuclear-fuel-cycle](courses/nuclear-fuel-cycle/course.json) | Nuclear fuel cycle | 1.3.0 | U | U | U | U | U | U | U | U | — |
+| [course-nuclear-fuel-cycle](courses/nuclear-fuel-cycle/course.json) | Nuclear fuel cycle | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 | [course-coal-and-industry](courses/coal-and-industry/course.json) | Coal and industry | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-solar-and-wind-economics](courses/solar-and-wind-economics/course.json) | Solar and wind economics | 1.5.0 | W | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries); [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries) |
 | [course-battery-storage](courses/battery-storage/course.json) | Battery storage | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries) |
@@ -92,7 +92,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [course-copper](courses/copper/course.json) | Copper | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
+| [course-copper](courses/copper/course.json) | Copper | 1.5.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries); [Wave 4](./POWER_GRIDS_WAVE_4.md) (2/4 entries) |
 | [course-lithium](courses/lithium/course.json) | Lithium | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-cobalt](courses/cobalt/course.json) | Cobalt | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-nickel](courses/nickel/course.json) | Nickel | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -100,7 +100,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-gallium](courses/gallium/course.json) | Gallium | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-germanium](courses/germanium/course.json) | Germanium | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-helium](courses/helium/course.json) | Helium | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-uranium](courses/uranium/course.json) | Uranium | 1.3.0 | U | U | U | U | U | U | U | U | — |
+| [course-uranium](courses/uranium/course.json) | Uranium | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 | [course-graphite](courses/graphite/course.json) | Graphite | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-potash](courses/potash/course.json) | Potash | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-phosphate-rock](courses/phosphate-rock/course.json) | Phosphate rock | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -115,8 +115,8 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-electricity-basics](courses/electricity-basics/course.json) | Electricity basics | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
 | [course-generators](courses/generators/course.json) | Generators | 1.5.0 | P | P | P | P | P | P | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries); [Wave 2](./POWER_GRIDS_WAVE_2.md) (2/4 entries) |
 | [course-ac-and-dc](courses/ac-and-dc/course.json) | AC and DC | 1.4.0 | P | P | P | P | P | P | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (4/4 entries) |
-| [course-three-phase-power](courses/three-phase-power/course.json) | Three phase power | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
-| [course-transformers-and-substations](courses/transformers-and-substations/course.json) | Transformers and substations | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
+| [course-three-phase-power](courses/three-phase-power/course.json) | Three phase power | 1.5.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries); [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
+| [course-transformers-and-substations](courses/transformers-and-substations/course.json) | Transformers and substations | 1.5.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries); [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 | [course-high-voltage-transmission](courses/high-voltage-transmission/course.json) | High voltage transmission | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (3/4 entries) |
 | [course-hvdc](courses/hvdc/course.json) | HVDC | 1.5.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries); [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries) |
 | [course-us-electric-grid](courses/us-electric-grid/course.json) | US electric grid | 1.6.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries); [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries); [Wave 3](./POWER_GRIDS_WAVE_3.md) (1/4 entries) |
@@ -127,10 +127,10 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-grid-inertia](courses/grid-inertia/course.json) | Grid inertia | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (3/4 entries) |
 | [course-cascading-blackouts](courses/cascading-blackouts/course.json) | Cascading blackouts | 1.4.0 | P | P | P | P | P | P | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (4/4 entries) |
 | [course-black-start](courses/black-start/course.json) | Black start | 1.5.0 | P | P | P | P | P | P | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries); [Wave 2](./POWER_GRIDS_WAVE_2.md) (3/4 entries) |
-| [course-transformer-shortages](courses/transformer-shortages/course.json) | Transformer shortages | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries) |
-| [course-data-center-power-distribution](courses/data-center-power-distribution/course.json) | Data center power distribution | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries) |
-| [course-ai-electricity-demand](courses/ai-electricity-demand/course.json) | AI electricity demand | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries) |
-| [course-small-modular-reactors](courses/small-modular-reactors/course.json) | Small modular reactors | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-transformer-shortages](courses/transformer-shortages/course.json) | Transformer shortages | 1.5.0 | W | W | W | W | W | W | P | W | [Wave 1](./POWER_GRIDS_WAVE_1.md) (1/4 entries); [Wave 4](./POWER_GRIDS_WAVE_4.md) (2/4 entries) |
+| [course-data-center-power-distribution](courses/data-center-power-distribution/course.json) | Data center power distribution | 1.5.0 | W | W | W | W | W | W | P | W | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries); [Wave 4](./POWER_GRIDS_WAVE_4.md) (2/4 entries) |
+| [course-ai-electricity-demand](courses/ai-electricity-demand/course.json) | AI electricity demand | 1.5.0 | W | W | W | W | W | W | P | W | [Wave 2](./POWER_GRIDS_WAVE_2.md) (1/4 entries); [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
+| [course-small-modular-reactors](courses/small-modular-reactors/course.json) | Small modular reactors | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 | [course-microgrids](courses/microgrids/course.json) | Microgrids | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (2/4 entries) |
 | [course-study-circuit-theory-for-the-trading-desk](courses/study-circuit-theory-for-the-trading-desk/course.json) | Circuit theory for the trading desk | 1.1.0 | P | P | P | P | P | P | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (9/9 entries) |
 | [course-study-power-from-fuel-to-busbar](courses/study-power-from-fuel-to-busbar/course.json) | Power from fuel to busbar | 1.1.0 | P | P | P | P | P | P | P | P | [Wave 2](./POWER_GRIDS_WAVE_2.md) (9/9 entries) |
@@ -178,8 +178,8 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-ai-networking](courses/ai-networking/course.json) | AI networking | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-collective-communications](courses/collective-communications/course.json) | Collective communications | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-scale-up-and-scale-out](courses/scale-up-and-scale-out/course.json) | Scale up and scale out | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-ai-data-centers](courses/ai-data-centers/course.json) | AI data centers | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-liquid-cooling](courses/liquid-cooling/course.json) | Liquid cooling | 1.3.0 | U | U | U | U | U | U | U | U | — |
+| [course-ai-data-centers](courses/ai-data-centers/course.json) | AI data centers | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (2/4 entries) |
+| [course-liquid-cooling](courses/liquid-cooling/course.json) | Liquid cooling | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 | [course-inference-optimization](courses/inference-optimization/course.json) | Inference optimization | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-ai-accelerators](courses/ai-accelerators/course.json) | AI accelerators | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-frontier-model-training-costs](courses/frontier-model-training-costs/course.json) | Frontier model training costs | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -191,7 +191,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-artificial-general-intelligence](courses/artificial-general-intelligence/course.json) | Artificial general intelligence | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-ai-alignment-and-existential-risk](courses/ai-alignment-and-existential-risk/course.json) | AI alignment and existential risk | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-theories-of-intelligence](courses/theories-of-intelligence/course.json) | Theories of intelligence | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-ai-scaling-limits](courses/ai-scaling-limits/course.json) | AI scaling limits | 1.3.0 | U | U | U | U | U | U | U | U | — |
+| [course-ai-scaling-limits](courses/ai-scaling-limits/course.json) | AI scaling limits | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 
 ### Semiconductors (18)
 
@@ -341,7 +341,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-thermodynamics](courses/thermodynamics/course.json) | Thermodynamics | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-entropy](courses/entropy/course.json) | Entropy | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-electromagnetism](courses/electromagnetism/course.json) | Electromagnetism | 1.4.0 | W | W | W | W | W | W | P | P | [Wave 1](./POWER_GRIDS_WAVE_1.md) (2/4 entries) |
-| [course-nuclear-fission-and-fusion](courses/nuclear-fission-and-fusion/course.json) | Nuclear fission and fusion | 1.3.0 | U | U | U | U | U | U | U | U | — |
+| [course-nuclear-fission-and-fusion](courses/nuclear-fission-and-fusion/course.json) | Nuclear fission and fusion | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 | [course-quantum-mechanics](courses/quantum-mechanics/course.json) | Quantum mechanics | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-general-and-special-relativity](courses/general-and-special-relativity/course.json) | General and special relativity | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-nature-of-time](courses/nature-of-time/course.json) | Nature of time | 1.3.0 | U | U | U | U | U | U | U | U | — |
@@ -460,7 +460,7 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | [course-creative-destruction](courses/creative-destruction/course.json) | Creative destruction | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-middle-income-trap](courses/middle-income-trap/course.json) | Middle income trap | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-thucydides-trap](courses/thucydides-trap/course.json) | Thucydides trap | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-jevons-paradox](courses/jevons-paradox/course.json) | Jevons paradox | 1.3.0 | U | U | U | U | U | U | U | U | — |
+| [course-jevons-paradox](courses/jevons-paradox/course.json) | Jevons paradox | 1.4.0 | W | W | W | W | W | W | P | W | [Wave 4](./POWER_GRIDS_WAVE_4.md) (1/4 entries) |
 | [course-lindy-effect](courses/lindy-effect/course.json) | Lindy effect | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-black-swans](courses/black-swans/course.json) | Black swans | 1.3.0 | U | U | U | U | U | U | U | U | — |
 | [course-second-order-thinking](courses/second-order-thinking/course.json) | Second order thinking | 1.3.0 | U | U | U | U | U | U | U | U | — |

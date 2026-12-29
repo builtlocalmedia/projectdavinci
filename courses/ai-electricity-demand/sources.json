@@ -1,8 +1,38 @@
 [
   {
-    "id": "source-ai-electricity-demand-001",
-    "label": "www.iea.org",
-    "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+    "id": "source-ai-electricity-demand-001-wave4-1",
+    "label": "LBNL · 2024 United States Data Center Energy Usage Report, December 2024",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf",
+    "lessonId": "lesson-ai-electricity-demand-001"
+  },
+  {
+    "id": "source-ai-electricity-demand-001-wave4-2",
+    "label": "LBNL · United States Data Center Energy Usage Report: 2025 Update, June 2026, executive summary, Table 2 and Section 3.4",
+    "url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+    "lessonId": "lesson-ai-electricity-demand-001"
+  },
+  {
+    "id": "source-ai-electricity-demand-001-wave4-3",
+    "label": "IEA · Energy and AI, April 2025, energy demand from AI",
+    "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-aI",
+    "lessonId": "lesson-ai-electricity-demand-001"
+  },
+  {
+    "id": "source-ai-electricity-demand-001-wave4-4",
+    "label": "IEA · Key Questions on Energy and AI, April 2026, updated demand outlook and affordability",
+    "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+    "lessonId": "lesson-ai-electricity-demand-001"
+  },
+  {
+    "id": "source-ai-electricity-demand-001-wave4-5",
+    "label": "Georgia Power · Large Load Economic Development Report Q1 2026, Docket 56002, Table 2",
+    "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226607/107887",
+    "lessonId": "lesson-ai-electricity-demand-001"
+  },
+  {
+    "id": "source-ai-electricity-demand-001-wave4-6",
+    "label": "Georgia Public Service Commission · 2025 Annual Report, resource plan and all-source certification, p. 68",
+    "url": "https://psc.ga.gov/site/downloads/annual_reports/2025_GAPSC_Annual_Report.pdf#page=69",
     "lessonId": "lesson-ai-electricity-demand-001"
   },
   {
@@ -12,28 +42,10 @@
     "lessonId": "lesson-ai-electricity-demand-002"
   },
   {
-    "id": "source-ai-electricity-demand-004",
-    "label": "www.economicshelp.org",
-    "url": "https://www.economicshelp.org/blog/220917/economics/",
-    "lessonId": "lesson-ai-electricity-demand-004"
-  },
-  {
-    "id": "source-ai-electricity-demand-001-reading-1",
-    "label": "Wikipedia contributors · Environmental impact of AI (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392692635",
-    "lessonId": "lesson-ai-electricity-demand-001"
-  },
-  {
     "id": "source-ai-electricity-demand-002-reading-1",
     "label": "Wikipedia contributors · Data center (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1393042642",
     "lessonId": "lesson-ai-electricity-demand-002"
-  },
-  {
-    "id": "source-ai-electricity-demand-004-reading-1",
-    "label": "Wikipedia contributors · Jevons paradox (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392508292",
-    "lessonId": "lesson-ai-electricity-demand-004"
   },
   {
     "id": "source-ai-electricity-demand-003-wave2-01",
@@ -52,5 +64,17 @@
     "label": "NREL, Inertia and the Power Grid: A Guide Without the Spin (2020)",
     "url": "https://www.nrel.gov/docs/fy20osti/73856.pdf",
     "lessonId": "lesson-ai-electricity-demand-003"
+  },
+  {
+    "id": "source-ai-electricity-demand-004",
+    "label": "www.economicshelp.org",
+    "url": "https://www.economicshelp.org/blog/220917/economics/",
+    "lessonId": "lesson-ai-electricity-demand-004"
+  },
+  {
+    "id": "source-ai-electricity-demand-004-reading-1",
+    "label": "Wikipedia contributors · Jevons paradox (CC BY-SA 4.0)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392508292",
+    "lessonId": "lesson-ai-electricity-demand-004"
   }
 ]

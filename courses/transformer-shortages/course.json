@@ -3,7 +3,7 @@
   "title": "Transformer shortages",
   "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4083,
+  "estimatedMinutes": 34,
+  "wordCount": 6765,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,17 @@
       "title": "Transformer shortages",
       "markdown": "courses/transformer-shortages/lessons/001.md",
       "sourceIds": [
-        "source-transformer-shortages-001",
-        "source-transformer-shortages-001-reading-1"
+        "source-transformer-shortages-001-wave4-1",
+        "source-transformer-shortages-001-wave4-2",
+        "source-transformer-shortages-001-wave4-3",
+        "source-transformer-shortages-001-wave4-4",
+        "source-transformer-shortages-001-wave4-5",
+        "source-transformer-shortages-001-wave4-6",
+        "source-transformer-shortages-001-wave4-7",
+        "source-transformer-shortages-001-wave4-8",
+        "source-transformer-shortages-001-wave4-9",
+        "source-transformer-shortages-001-wave4-10",
+        "source-transformer-shortages-001-wave4-11"
       ],
       "thumbnail": null,
       "originalCourseId": "course-transformer-shortages",
@@ -78,8 +87,12 @@
       "title": "AI electricity demand",
       "markdown": "courses/transformer-shortages/lessons/004.md",
       "sourceIds": [
-        "source-transformer-shortages-004",
-        "source-transformer-shortages-004-reading-1"
+        "source-transformer-shortages-004-wave4-1",
+        "source-transformer-shortages-004-wave4-2",
+        "source-transformer-shortages-004-wave4-3",
+        "source-transformer-shortages-004-wave4-4",
+        "source-transformer-shortages-004-wave4-5",
+        "source-transformer-shortages-004-wave4-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -96,7 +109,16 @@
   ],
   "assets": [
     "shared-assets/wave1-substation.png",
-    "shared-assets/wave1-transformer.png"
+    "shared-assets/wave1-transformer.png",
+    "shared-assets/wave4-transformer-manufacture.png",
+    "shared-assets/wave4-transformer-lead.png",
+    "shared-assets/wave4-transformer-queue.png",
+    "shared-assets/wave4-transformer-invest.png",
+    "shared-assets/wave4-ai-utilization.png",
+    "shared-assets/wave4-ai-site-energy.png",
+    "shared-assets/wave4-ai-us-estimates.png",
+    "shared-assets/wave4-ai-global.png",
+    "shared-assets/wave4-ai-georgia.png"
   ],
   "sources": "courses/transformer-shortages/sources.json",
   "quizzes": "courses/transformer-shortages/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Nuclear fuel cycle",
   "description": "Mining, conversion, fuel preparation and reactor operation are distinct industrial stages.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4040,
+  "estimatedMinutes": 28,
+  "wordCount": 5456,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,18 @@
       "title": "Small modular reactors",
       "markdown": "courses/nuclear-fuel-cycle/lessons/004.md",
       "sourceIds": [
-        "source-nuclear-fuel-cycle-004",
-        "source-nuclear-fuel-cycle-004-reading-1"
+        "source-nuclear-fuel-cycle-004-wave4-1",
+        "source-nuclear-fuel-cycle-004-wave4-2",
+        "source-nuclear-fuel-cycle-004-wave4-3",
+        "source-nuclear-fuel-cycle-004-wave4-4",
+        "source-nuclear-fuel-cycle-004-wave4-5",
+        "source-nuclear-fuel-cycle-004-wave4-6",
+        "source-nuclear-fuel-cycle-004-wave4-7",
+        "source-nuclear-fuel-cycle-004-wave4-8",
+        "source-nuclear-fuel-cycle-004-wave4-9",
+        "source-nuclear-fuel-cycle-004-wave4-10",
+        "source-nuclear-fuel-cycle-004-wave4-11",
+        "source-nuclear-fuel-cycle-004-wave4-12"
       ],
       "thumbnail": null,
       "originalCourseId": "course-small-modular-reactors",
@@ -92,7 +102,12 @@
     "course-solar-and-wind-economics",
     "course-battery-storage"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave4-smr-energy-balance.png",
+    "shared-assets/wave4-smr-staging.png",
+    "shared-assets/wave4-smr-series-cost.png",
+    "shared-assets/wave4-smr-milestones.png"
+  ],
   "sources": "courses/nuclear-fuel-cycle/sources.json",
   "quizzes": "courses/nuclear-fuel-cycle/quizzes.json",
   "guideId": "discipline-energy"

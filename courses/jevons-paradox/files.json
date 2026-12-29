@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/jevons-paradox/course.json",
-    "bytes": 3271,
-    "sha256": "e5ae3eb8c884d5f2d033bad88be15c752f6d092ae2f64b83ce7317bb5ee20b72"
+    "bytes": 3679,
+    "sha256": "630757458a918d546dd28b21b9482be7f31701257eb8804b5c4bc9db9961f003"
   },
   {
     "path": "courses/jevons-paradox/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/jevons-paradox/lessons/004.md",
-    "bytes": 7262,
-    "sha256": "6ac6f0c3d4b533ec1dc87dfc1ea03eeb3e0eb447772ac8a3f41889ec7d00a1f9"
+    "bytes": 16548,
+    "sha256": "6264c781addfd8bd5bacf26b64b6564b1bd82b14c50c2dc28ec26be741128a28"
   },
   {
     "path": "courses/jevons-paradox/quizzes.json",
@@ -31,12 +31,37 @@
   },
   {
     "path": "courses/jevons-paradox/sources.json",
-    "bytes": 2079,
-    "sha256": "3ad49201e7814c72a92ee0f9625c8e7ffa64266fea2f3253ecf4000535c4f4b7"
+    "bytes": 3477,
+    "sha256": "4079e3a4ec62c6d2f6f263c0acd7d2b5a88c727781a90d3e433e8c6bb0fba7db"
   },
   {
     "path": "shared-assets/pdv-324.png",
     "bytes": 36894,
     "sha256": "100b0d37f04c0edb7ed82e75d641e2980f95c09a4cd618146d051d9d85e64203"
+  },
+  {
+    "path": "shared-assets/wave4-ai-georgia.png",
+    "bytes": 106091,
+    "sha256": "2fcc9fc9b859581e47c3d0566d3a50055c1884012851f74e5a45ec3b79f2d7a2"
+  },
+  {
+    "path": "shared-assets/wave4-ai-global.png",
+    "bytes": 92611,
+    "sha256": "89e0612fd74642af9dd9897e83b1e96c07e3810255155f6d1cd22fdad918329a"
+  },
+  {
+    "path": "shared-assets/wave4-ai-site-energy.png",
+    "bytes": 94104,
+    "sha256": "9c1c71d45db5970e96fecb57ec2e46c2958b301d92e6eb52f5d5453456212559"
+  },
+  {
+    "path": "shared-assets/wave4-ai-us-estimates.png",
+    "bytes": 122006,
+    "sha256": "ce8d355b4291fc6599c82d70fb92ea4fbdc823b72a9d57ab2caff1144b9f4e9d"
+  },
+  {
+    "path": "shared-assets/wave4-ai-utilization.png",
+    "bytes": 104360,
+    "sha256": "5a6b702e853fe8a097c3d2594c279eba3520cddc7a1ec1c47b44a1874bc17023"
   }
 ]

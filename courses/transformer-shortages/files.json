@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/transformer-shortages/course.json",
-    "bytes": 3475,
-    "sha256": "02fffdf29d2b44c1946bbf674c0c63fda84cb24c59e24a92fe6fa4de87dcd4b8"
+    "bytes": 4589,
+    "sha256": "4f666733119288a929d2985731481f2b281ac33586c29ed2e963d855f86597f6"
   },
   {
     "path": "courses/transformer-shortages/lessons/001.md",
-    "bytes": 7123,
-    "sha256": "5b0c25aa902ce647682cd1e9dbd79c5952916eded414dc196791060edffc2cdd"
+    "bytes": 17638,
+    "sha256": "dc4fe6cf8f1e7aa0516dbd637e73546a508765db4ce37cc6ed5cd945ed937e59"
   },
   {
     "path": "courses/transformer-shortages/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/transformer-shortages/lessons/004.md",
-    "bytes": 7262,
-    "sha256": "6ac6f0c3d4b533ec1dc87dfc1ea03eeb3e0eb447772ac8a3f41889ec7d00a1f9"
+    "bytes": 16548,
+    "sha256": "6264c781addfd8bd5bacf26b64b6564b1bd82b14c50c2dc28ec26be741128a28"
   },
   {
     "path": "courses/transformer-shortages/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/transformer-shortages/sources.json",
-    "bytes": 2565,
-    "sha256": "5ce585e791a13e5bc4841227237044f25cd25febbd45ef918adcb09158daa40e"
+    "bytes": 7433,
+    "sha256": "5f180d9311b65108fab337d68c1703aa12cf32934c61a35a846c27c6ea294df9"
   },
   {
     "path": "shared-assets/wave1-substation.png",
@@ -43,5 +43,50 @@
     "path": "shared-assets/wave1-transformer.png",
     "bytes": 87497,
     "sha256": "42cf6a6343f8efd78343379a09bb378c02485d1695672f3471eaf729390e4b66"
+  },
+  {
+    "path": "shared-assets/wave4-ai-georgia.png",
+    "bytes": 106091,
+    "sha256": "2fcc9fc9b859581e47c3d0566d3a50055c1884012851f74e5a45ec3b79f2d7a2"
+  },
+  {
+    "path": "shared-assets/wave4-ai-global.png",
+    "bytes": 92611,
+    "sha256": "89e0612fd74642af9dd9897e83b1e96c07e3810255155f6d1cd22fdad918329a"
+  },
+  {
+    "path": "shared-assets/wave4-ai-site-energy.png",
+    "bytes": 94104,
+    "sha256": "9c1c71d45db5970e96fecb57ec2e46c2958b301d92e6eb52f5d5453456212559"
+  },
+  {
+    "path": "shared-assets/wave4-ai-us-estimates.png",
+    "bytes": 122006,
+    "sha256": "ce8d355b4291fc6599c82d70fb92ea4fbdc823b72a9d57ab2caff1144b9f4e9d"
+  },
+  {
+    "path": "shared-assets/wave4-ai-utilization.png",
+    "bytes": 104360,
+    "sha256": "5a6b702e853fe8a097c3d2594c279eba3520cddc7a1ec1c47b44a1874bc17023"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-invest.png",
+    "bytes": 112702,
+    "sha256": "f619a3262eeef147633577c7c3bcf3b3bf272919d5b52496a2d5299594748c8d"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-lead.png",
+    "bytes": 87145,
+    "sha256": "b50a889d2bbcc79c51ceafeaca67c66e5e53074457d9d60a4542f25eacb85b9f"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-manufacture.png",
+    "bytes": 126837,
+    "sha256": "a260e12721de0dd7d1ef5210f7cc8a1602e55086a9e02ae646f7167e3142d69a"
+  },
+  {
+    "path": "shared-assets/wave4-transformer-queue.png",
+    "bytes": 124971,
+    "sha256": "9c8c6aa5eddf948d7d40a5a73952c0c53e59aac788cd8e39dd7294ec7489ec43"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.7.0",
-  "lastUpdated": "2026-12-29T18:16:46.437+00:00",
+  "catalogVersion": "1.8.0",
+  "lastUpdated": "2026-12-29T18:57:16.949+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -1233,7 +1233,7 @@
       "title": "Nuclear fuel cycle",
       "description": "Mining, conversion, fuel preparation and reactor operation are distinct industrial stages.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1243,16 +1243,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4040,
+      "estimatedMinutes": 28,
+      "wordCount": 5456,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic54",
       "manifest": "courses/nuclear-fuel-cycle/course.json",
       "fileIndex": "courses/nuclear-fuel-cycle/files.json",
-      "downloadBytes": 32548,
-      "sha256": "89fc368262224dd29b6b9b631030953ded1e6691c1e960c26abf1d2585809da1"
+      "downloadBytes": 447684,
+      "sha256": "b547adb5f272129d7fc2779dd5c06d9b87bc0e251040213fdb78c83e9ce05909"
     },
     {
       "id": "course-coal-and-industry",
@@ -1389,7 +1389,7 @@
       "title": "Copper",
       "description": "Copper conducts current efficiently and is widely used in wiring.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1399,16 +1399,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4058,
+      "estimatedMinutes": 34,
+      "wordCount": 6740,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic60",
       "manifest": "courses/copper/course.json",
       "fileIndex": "courses/copper/files.json",
-      "downloadBytes": 183483,
-      "sha256": "2764cd34f655b586de3c8e06283da02e84f8853aca743a6c6741efc0b0b17755"
+      "downloadBytes": 1181002,
+      "sha256": "9aa9c88c6aa4f279b13f7544ab1f66ab9cc2d9f5e7f93fc9225250ba6ca824c4"
     },
     {
       "id": "course-lithium",
@@ -1597,7 +1597,7 @@
       "title": "Uranium",
       "description": "Uranium ore provides feed for nuclear fuel. Utilities contract across long preparation cycles.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1607,16 +1607,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4040,
+      "estimatedMinutes": 28,
+      "wordCount": 5456,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic68",
       "manifest": "courses/uranium/course.json",
       "fileIndex": "courses/uranium/files.json",
-      "downloadBytes": 32110,
-      "sha256": "dedf4a7f3e600ebb382eea47e367fe2a057a66e904695245b54c19164a2b0ac3"
+      "downloadBytes": 446916,
+      "sha256": "e4530ffaa9abcc2cc19f69d751429732b517d726d9360d753dc3139adf7132c0"
     },
     {
       "id": "course-graphite",
@@ -1857,7 +1857,7 @@
       "title": "Three phase power",
       "description": "Three sinusoidal phases offset by 120 degrees deliver steady total power under balanced sinusoidal conditions.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1867,23 +1867,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4396,
+      "estimatedMinutes": 30,
+      "wordCount": 5824,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic78",
       "manifest": "courses/three-phase-power/course.json",
       "fileIndex": "courses/three-phase-power/files.json",
-      "downloadBytes": 413794,
-      "sha256": "048a7a52332d0b8077a90f82f28097453a4b31ef1e9e5b1eaf6629efea4e0584"
+      "downloadBytes": 852645,
+      "sha256": "610bc403ea6660a2391714713e25b284dd82e3ed154893e2300107cf954fd574"
     },
     {
       "id": "course-transformers-and-substations",
       "title": "Transformers and substations",
       "description": "Transformers exchange voltage for current through magnetic coupling. Substations also switch and protect circuits.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1893,16 +1893,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4407,
+      "estimatedMinutes": 29,
+      "wordCount": 5713,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic79",
       "manifest": "courses/transformers-and-substations/course.json",
       "fileIndex": "courses/transformers-and-substations/files.json",
-      "downloadBytes": 466359,
-      "sha256": "e367a473ced797ca425e5c05dcdb17472927401289aa605bd1a3922c0077fcbb"
+      "downloadBytes": 933488,
+      "sha256": "c977360130fd47048e3e230171be66a03e2f6884a3c2a80bf51feb79aaf566a1"
     },
     {
       "id": "course-high-voltage-transmission",
@@ -2169,7 +2169,7 @@
       "title": "Transformer shortages",
       "description": "Large transformers use specialized materials, testing and transport. Ratings differ by site.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2179,23 +2179,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4083,
+      "estimatedMinutes": 34,
+      "wordCount": 6765,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic90",
       "manifest": "courses/transformer-shortages/course.json",
       "fileIndex": "courses/transformer-shortages/files.json",
-      "downloadBytes": 227341,
-      "sha256": "a76e0e5b439cdb878b7a710051d04923132b04c1171ce8a9682e40c6f394e8ef"
+      "downloadBytes": 1225445,
+      "sha256": "8159a2092b33266e4f0ff0ef25ed4945fc231cd0cbfb020960f49a3a2e5fa4e2"
     },
     {
       "id": "course-data-center-power-distribution",
       "title": "Data center power distribution",
       "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2205,23 +2205,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4259,
+      "estimatedMinutes": 36,
+      "wordCount": 7063,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic91",
       "manifest": "courses/data-center-power-distribution/course.json",
       "fileIndex": "courses/data-center-power-distribution/files.json",
-      "downloadBytes": 190657,
-      "sha256": "39314968339320dea500d8bdb1177761f73b920cda16672aff3ce54d491f1e3d"
+      "downloadBytes": 1160858,
+      "sha256": "59477a8e91754c5b8da3110d1183ab5d6c7e010a90ea88b415457e6f10bea27e"
     },
     {
       "id": "course-ai-electricity-demand",
       "title": "AI electricity demand",
       "description": "Multiply average IT power by facility overhead ratio and operating hours.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2231,23 +2231,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4198,
+      "estimatedMinutes": 28,
+      "wordCount": 5574,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic92",
       "manifest": "courses/ai-electricity-demand/course.json",
       "fileIndex": "courses/ai-electricity-demand/files.json",
-      "downloadBytes": 205126,
-      "sha256": "bcc839beb876faa449e2d10d9e7b85edfb887fa15587af3b87f8698ab0baad89"
+      "downloadBytes": 736290,
+      "sha256": "eb9d001e30d18581f2f027ad7eec910b7fa9795ea3f2f16f0c628a0c3b44530f"
     },
     {
       "id": "course-small-modular-reactors",
       "title": "Small modular reactors",
       "description": "Small modular designs seek repeatable factory production.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2257,16 +2257,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4008,
+      "estimatedMinutes": 28,
+      "wordCount": 5424,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic93",
       "manifest": "courses/small-modular-reactors/course.json",
       "fileIndex": "courses/small-modular-reactors/files.json",
-      "downloadBytes": 32498,
-      "sha256": "59d1beb4acb311d45f50298fe1da11cd10d343dbcaf9555b2bfc10b6a93d2e5b"
+      "downloadBytes": 447754,
+      "sha256": "2a4bf8b86d4f856123a4dd835dab244ff9c471e33167b147392b85b826d00b6f"
     },
     {
       "id": "course-microgrids",
@@ -3131,7 +3131,7 @@
       "title": "AI data centers",
       "description": "AI facilities coordinate power, cooling, storage and fabrics around dense compute clusters.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3141,23 +3141,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4274,
+      "estimatedMinutes": 36,
+      "wordCount": 7078,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic127",
       "manifest": "courses/ai-data-centers/course.json",
       "fileIndex": "courses/ai-data-centers/files.json",
-      "downloadBytes": 34905,
-      "sha256": "a7f7b90b38046edc0af82b623ddc79dc91b5cd15d95e99cc3811b60a49a181af"
+      "downloadBytes": 1004838,
+      "sha256": "607c799364b07a6cb2b6be3310b5290c5879e64fe68144ffa57b7e9cdeae7ea7"
     },
     {
       "id": "course-liquid-cooling",
       "title": "Liquid cooling",
       "description": "Coolant carries heat from cold plates to a separate rejection system.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3167,16 +3167,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4193,
+      "estimatedMinutes": 29,
+      "wordCount": 5621,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic128",
       "manifest": "courses/liquid-cooling/course.json",
       "fileIndex": "courses/liquid-cooling/files.json",
-      "downloadBytes": 34068,
-      "sha256": "f3e4a649b4c9e1185e469f3f252368f86bd9106852cf8f01da00038d7a83a45f"
+      "downloadBytes": 472903,
+      "sha256": "76a553f0d7cf4d62af9122efd7748586885891c097c9d2d8d5e9e6993de9ee6f"
     },
     {
       "id": "course-inference-optimization",
@@ -3469,7 +3469,7 @@
       "title": "AI scaling limits",
       "description": "Larger training runs require chips, energy, data and efficient communication.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-artificial-intelligence"
       ],
@@ -3479,16 +3479,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4243,
+      "estimatedMinutes": 29,
+      "wordCount": 5619,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic140",
       "manifest": "courses/ai-scaling-limits/course.json",
       "fileIndex": "courses/ai-scaling-limits/files.json",
-      "downloadBytes": 35385,
-      "sha256": "f68fb989d43ebea47d839147f8017d2bdfc9c691e41819d9d6f09d97e96f385d"
+      "downloadBytes": 566503,
+      "sha256": "0504dc2cee788de1303d86f60dfd62821a70bec0ea682c924dfb124d05c7fa66"
     },
     {
       "id": "course-transistor-history",
@@ -6147,7 +6147,7 @@
       "title": "Nuclear fission and fusion",
       "description": "Splitting heavy nuclei or combining suitable light nuclei can release binding energy.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6157,16 +6157,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4079,
+      "estimatedMinutes": 28,
+      "wordCount": 5495,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic243",
       "manifest": "courses/nuclear-fission-and-fusion/course.json",
       "fileIndex": "courses/nuclear-fission-and-fusion/files.json",
-      "downloadBytes": 33652,
-      "sha256": "c333104b51b5b5b51ab635855bd21a1482fc3ee5eb9a5f3cb727ac7528b273c6"
+      "downloadBytes": 449028,
+      "sha256": "878982f18423898984b29e39afc832df763627037a42d76569c8d131a4f131c2"
     },
     {
       "id": "course-quantum-mechanics",
@@ -8513,7 +8513,7 @@
       "title": "Jevons paradox",
       "description": "Efficiency lowers the effective price of a service. Demand can rise enough to increase total resource use.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8523,16 +8523,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4329,
+      "estimatedMinutes": 29,
+      "wordCount": 5705,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic334",
       "manifest": "courses/jevons-paradox/course.json",
       "fileIndex": "courses/jevons-paradox/files.json",
-      "downloadBytes": 72566,
-      "sha256": "46527a0b9e1082177fbd76bfb3a6f720bcd28bbf04d22b570d8fe8609674cfb1"
+      "downloadBytes": 603646,
+      "sha256": "33726f70b820e292b3313e24c815c07711f663f60902fa9f4e964a3372b575c6"
     },
     {
       "id": "course-lindy-effect",

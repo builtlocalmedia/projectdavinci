@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/small-modular-reactors/course.json",
-    "bytes": 3213,
-    "sha256": "07eaba0605e00c37609384658a4d3510f8194b2110e37f08d3c41f8c8c0a179f"
+    "bytes": 3940,
+    "sha256": "6c1b4205f607ae27f723a37e61bf87b76f2c08c4aa20bbe69b8444f1a9327438"
   },
   {
     "path": "courses/small-modular-reactors/lessons/001.md",
-    "bytes": 7404,
-    "sha256": "fe81b39cf1c1d952d1e47dc212b5fe3f86eb10c10d1fe63d4d1b90d367c0fb95"
+    "bytes": 17344,
+    "sha256": "af1abb9c1ac1445e2be5be9a4328eb727ec5094aea153aa9332346022a7814ea"
   },
   {
     "path": "courses/small-modular-reactors/lessons/002.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/small-modular-reactors/sources.json",
-    "bytes": 1907,
-    "sha256": "d09c07380d062b53a9eb438ea6d430671aff2e30f33b4dc18940fb1a16c1ce19"
+    "bytes": 5456,
+    "sha256": "cd631128da115880283fa4d371ffff337d09108157bb124e672dfc0611821fc2"
+  },
+  {
+    "path": "shared-assets/wave4-smr-energy-balance.png",
+    "bytes": 92623,
+    "sha256": "7177407553e008178298f369d10f14ad88109e510d369b4981fd48d31c82c9d4"
+  },
+  {
+    "path": "shared-assets/wave4-smr-milestones.png",
+    "bytes": 133856,
+    "sha256": "6ad4bc12fc1e6e8a5c7139c15cb8a52bca4406344d3072c5876e6fe9818c390e"
+  },
+  {
+    "path": "shared-assets/wave4-smr-series-cost.png",
+    "bytes": 86858,
+    "sha256": "c20caf7f15744c1bf911069c977a4c4f01f11aab7e4e2bcdd4b7c3df9ed9d286"
+  },
+  {
+    "path": "shared-assets/wave4-smr-staging.png",
+    "bytes": 87043,
+    "sha256": "94588c27c0d44e87dc62e587744a02c9bed708ebca81fe1d7efdbdf5fb2be143"
   }
 ]

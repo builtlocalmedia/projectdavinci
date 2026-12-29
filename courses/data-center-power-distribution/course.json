@@ -3,7 +3,7 @@
   "title": "Data center power distribution",
   "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4259,
+  "estimatedMinutes": 36,
+  "wordCount": 7063,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Data center power distribution",
       "markdown": "courses/data-center-power-distribution/lessons/001.md",
       "sourceIds": [
-        "source-data-center-power-distribution-001",
-        "source-data-center-power-distribution-001-reading-1"
+        "source-data-center-power-distribution-001-wave4-1",
+        "source-data-center-power-distribution-001-wave4-2",
+        "source-data-center-power-distribution-001-wave4-3",
+        "source-data-center-power-distribution-001-wave4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-data-center-power-distribution",
@@ -46,8 +48,12 @@
       "title": "AI electricity demand",
       "markdown": "courses/data-center-power-distribution/lessons/002.md",
       "sourceIds": [
-        "source-data-center-power-distribution-002",
-        "source-data-center-power-distribution-002-reading-1"
+        "source-data-center-power-distribution-002-wave4-1",
+        "source-data-center-power-distribution-002-wave4-2",
+        "source-data-center-power-distribution-002-wave4-3",
+        "source-data-center-power-distribution-002-wave4-4",
+        "source-data-center-power-distribution-002-wave4-5",
+        "source-data-center-power-distribution-002-wave4-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ai-electricity-demand",
@@ -96,7 +102,16 @@
   ],
   "assets": [
     "shared-assets/wave2-microgrid-energy.png",
-    "shared-assets/wave2-microgrid-modes.png"
+    "shared-assets/wave2-microgrid-modes.png",
+    "shared-assets/wave4-datacenter-chain.png",
+    "shared-assets/wave4-datacenter-runtime.png",
+    "shared-assets/wave4-datacenter-redundancy.png",
+    "shared-assets/wave4-datacenter-energy.png",
+    "shared-assets/wave4-ai-utilization.png",
+    "shared-assets/wave4-ai-site-energy.png",
+    "shared-assets/wave4-ai-us-estimates.png",
+    "shared-assets/wave4-ai-global.png",
+    "shared-assets/wave4-ai-georgia.png"
   ],
   "sources": "courses/data-center-power-distribution/sources.json",
   "quizzes": "courses/data-center-power-distribution/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Small modular reactors",
   "description": "Small modular designs seek repeatable factory production.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4008,
+  "estimatedMinutes": 28,
+  "wordCount": 5424,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,18 @@
       "title": "Small modular reactors",
       "markdown": "courses/small-modular-reactors/lessons/001.md",
       "sourceIds": [
-        "source-small-modular-reactors-001",
-        "source-small-modular-reactors-001-reading-1"
+        "source-small-modular-reactors-001-wave4-1",
+        "source-small-modular-reactors-001-wave4-2",
+        "source-small-modular-reactors-001-wave4-3",
+        "source-small-modular-reactors-001-wave4-4",
+        "source-small-modular-reactors-001-wave4-5",
+        "source-small-modular-reactors-001-wave4-6",
+        "source-small-modular-reactors-001-wave4-7",
+        "source-small-modular-reactors-001-wave4-8",
+        "source-small-modular-reactors-001-wave4-9",
+        "source-small-modular-reactors-001-wave4-10",
+        "source-small-modular-reactors-001-wave4-11",
+        "source-small-modular-reactors-001-wave4-12"
       ],
       "thumbnail": null,
       "originalCourseId": "course-small-modular-reactors",
@@ -92,7 +102,12 @@
     "course-electricity-basics",
     "course-generators"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave4-smr-energy-balance.png",
+    "shared-assets/wave4-smr-staging.png",
+    "shared-assets/wave4-smr-series-cost.png",
+    "shared-assets/wave4-smr-milestones.png"
+  ],
   "sources": "courses/small-modular-reactors/sources.json",
   "quizzes": "courses/small-modular-reactors/quizzes.json",
   "guideId": "discipline-power-grids"
