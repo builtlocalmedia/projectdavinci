@@ -61,4 +61,4 @@ All course/lesson IDs, roles, ordering, chapter definitions and related links we
 
 **Status:** editorial production coverage and integration closure pass. The discipline is a candidate for the instructional reference standard, not externally certified. The cumulative author/source and check evidence supports the texts at their stated dates, but a new independent sentence-by-sentence factual re-audit of the 100 previously modernized canonical readings and client/device rendering were not performed in this pass. Accordingly the register's scope and validation gates pass, while evidence-limited gates retain W; do not imply blanket factual or visual certification. No native SwiftUI or local web client was run.
 
-Publication verification follows release validation.
+Published and fetched from remote main at [6319ad7](https://github.com/builtlocalmedia/projectdavinci/commit/6319ad781e5166d5aded012594378acc043d31b6); Git tree `d1779413f14526951d15739cd34bcdc9905e52e5` exactly matches the validated local snapshot.
