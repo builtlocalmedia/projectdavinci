@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/cobalt/course.json",
-    "bytes": 2914,
-    "sha256": "b8243b196e171d4887aa972d8196fbd5dd898a82dbbb389d2d414c815fdfac43"
+    "bytes": 3357,
+    "sha256": "73c715be1530e54443a1916f6cf0e0917fc950973495d42b90e0b1f9e9361230"
   },
   {
     "path": "courses/cobalt/lessons/001.md",
-    "bytes": 5865,
-    "sha256": "66d3e0940686b340e3df68be7f63f8fe45b37a8303dd48e697316d3fd1d73ee2"
+    "bytes": 7241,
+    "sha256": "29811449ade85e2ef7c145de3c65aec57d16a5467e5eaed380f778e2b6e7f66b"
   },
   {
     "path": "courses/cobalt/lessons/002.md",
-    "bytes": 6400,
-    "sha256": "f5d30a030ebdd44989ca8afc80e248f8f29a9d9050b0f5b992fd73de5a458854"
+    "bytes": 7575,
+    "sha256": "7c42853c4677e2f6747b8335de3bd26144d7c0103aa700e4694ac0c71df5ed79"
   },
   {
     "path": "courses/cobalt/lessons/003.md",
-    "bytes": 6760,
-    "sha256": "f34f1cee178d73b50dda246874a075fe1d0a5636a7d73a15f859379d74cdeafd"
+    "bytes": 6910,
+    "sha256": "f9c80152ffac5a09a947f8fe68d48b555152d85ab1c0283a76b43af97259d055"
   },
   {
     "path": "courses/cobalt/lessons/004.md",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/cobalt/sources.json",
-    "bytes": 1694,
-    "sha256": "098f9d9a180cdf4693f7d548b353c7c47b6e7ca8403e0e138eab09635b22cdf0"
+    "bytes": 3063,
+    "sha256": "08ac00bb7a145e978e18dda85d91da5ffd217162a31169a75d965ea0b134c2c2"
+  },
+  {
+    "path": "shared-assets/p1-materials-cobalt-chain.png",
+    "bytes": 115348,
+    "sha256": "e2eee5a950713c3b35ad1e162bf6e0224bf4fed4041b035c47a0d7141df63eb3"
+  },
+  {
+    "path": "shared-assets/p1-materials-cobalt-data.png",
+    "bytes": 72047,
+    "sha256": "282ce2140d6ed9268f7860a47b2966169dded4d652935a51fee37d5fcedd45aa"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-chain.png",
+    "bytes": 116860,
+    "sha256": "32173f194324b4969a703ab6e58047309c73bee34fdf0bc02a439f3b4475f77d"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-data.png",
+    "bytes": 66375,
+    "sha256": "1a2ae2b88b68da5b7b1aea85074c1018d2683884b3c06502185ff542617606a7"
+  },
+  {
+    "path": "shared-assets/p1-materials-nickel-chain.png",
+    "bytes": 117460,
+    "sha256": "3fa4f899b8ccb5c1731737ad49de07c47e9a9829f5a7d14f866a9c5a5bb3c806"
+  },
+  {
+    "path": "shared-assets/p1-materials-nickel-data.png",
+    "bytes": 75875,
+    "sha256": "bae37b16548b647d67d0abf39eacfdf53da59b25beb74dc4fb65b0dbffabe41b"
   }
 ]

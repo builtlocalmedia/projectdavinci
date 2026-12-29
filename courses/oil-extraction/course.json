@@ -3,7 +3,7 @@
   "title": "Oil extraction",
   "description": "Reservoir pressure and rock permeability govern flow. Production typically declines over time.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4112,
+  "wordCount": 4064,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Oil extraction",
       "markdown": "courses/oil-extraction/lessons/001.md",
       "sourceIds": [
-        "source-oil-extraction-001",
-        "source-oil-extraction-001-reading-1"
+        "source-oil-extraction-001-p1-1",
+        "source-oil-extraction-001-p1-2",
+        "source-oil-extraction-001-p1-3",
+        "source-oil-extraction-001-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-extraction",
@@ -46,9 +48,11 @@
       "title": "US shale",
       "markdown": "courses/oil-extraction/lessons/002.md",
       "sourceIds": [
-        "source-oil-extraction-002",
-        "source-oil-extraction-002-reading-1",
-        "source-oil-extraction-002-reading-2"
+        "source-oil-extraction-002-p1-1",
+        "source-oil-extraction-002-p1-2",
+        "source-oil-extraction-002-p1-3",
+        "source-oil-extraction-002-p1-4",
+        "source-oil-extraction-002-p1-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-shale",
@@ -62,8 +66,9 @@
       "title": "OPEC plus",
       "markdown": "courses/oil-extraction/lessons/003.md",
       "sourceIds": [
-        "source-oil-extraction-003",
-        "source-oil-extraction-003-reading-1"
+        "source-oil-extraction-003-p1-1",
+        "source-oil-extraction-003-p1-2",
+        "source-oil-extraction-003-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-opec-plus",
@@ -93,7 +98,14 @@
     "course-brent-and-wti",
     "course-opec-plus"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-energy-extraction-reservoir.png",
+    "shared-assets/p1-energy-extraction-recovery.png",
+    "shared-assets/p1-energy-shale-geology.png",
+    "shared-assets/p1-energy-shale-treadmill.png",
+    "shared-assets/p1-energy-opec-mechanism.png",
+    "shared-assets/p1-energy-opec-cuts.png"
+  ],
   "sources": "courses/oil-extraction/sources.json",
   "quizzes": "courses/oil-extraction/quizzes.json",
   "guideId": "discipline-energy"

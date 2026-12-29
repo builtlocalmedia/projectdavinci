@@ -3,7 +3,7 @@
   "title": "Battery storage",
   "description": "Battery power measures instantaneous output. Energy measures duration.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4055,
+  "wordCount": 4066,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -64,8 +64,9 @@
       "title": "Lithium",
       "markdown": "courses/battery-storage/lessons/003.md",
       "sourceIds": [
-        "source-battery-storage-003",
-        "source-battery-storage-003-reading-1"
+        "source-battery-storage-003-p1-1",
+        "source-battery-storage-003-p1-2",
+        "source-battery-storage-003-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lithium",
@@ -79,8 +80,9 @@
       "title": "Graphite",
       "markdown": "courses/battery-storage/lessons/004.md",
       "sourceIds": [
-        "source-battery-storage-004",
-        "source-battery-storage-004-reading-1"
+        "source-battery-storage-004-p1-1",
+        "source-battery-storage-004-p1-2",
+        "source-battery-storage-004-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-graphite",
@@ -96,11 +98,14 @@
     "course-oil-markets"
   ],
   "assets": [
-    "shared-assets/pdv-47.png",
     "shared-assets/wave2-baseload-day.png",
     "shared-assets/wave2-baseload-duration.png",
     "shared-assets/audit-battery-duration.png",
-    "shared-assets/audit-battery-cycle.png"
+    "shared-assets/audit-battery-cycle.png",
+    "shared-assets/p1-materials-lithium-chain.png",
+    "shared-assets/p1-materials-lithium-data.png",
+    "shared-assets/p1-materials-graphite-chain.png",
+    "shared-assets/p1-materials-graphite-data.png"
   ],
   "sources": "courses/battery-storage/sources.json",
   "quizzes": "courses/battery-storage/quizzes.json",

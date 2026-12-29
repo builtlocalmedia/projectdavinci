@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/liquefied-natural-gas/course.json",
-    "bytes": 3494,
-    "sha256": "2e19429cf2351227b4a085a06a558c244558a03f4743f58f21318774f7bed4c6"
+    "bytes": 3780,
+    "sha256": "d387c5c70d952d41cc87f768bc668c9906984a3e8361ecdbb7ee146e67db69ee"
   },
   {
     "path": "courses/liquefied-natural-gas/lessons/001.md",
-    "bytes": 6712,
-    "sha256": "e8b001b0bc69a567246894ed122093c15ffe31e2174b908d386220952c8c069e"
+    "bytes": 6296,
+    "sha256": "f7ef462f74d15e99e43ac08f299beeda6eab6719ee97b82647511990d1aef6a2"
   },
   {
     "path": "courses/liquefied-natural-gas/lessons/002.md",
-    "bytes": 6310,
-    "sha256": "3d26df494b5b5a99b296df8eadac03b4c243d350853b3297810e4dcb04b5f536"
+    "bytes": 6796,
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4"
   },
   {
     "path": "courses/liquefied-natural-gas/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/liquefied-natural-gas/sources.json",
-    "bytes": 2218,
-    "sha256": "817b00d3f9eac0b358d9bb468fd505f5dc928c879c3c98c6e7d985682d41c50d"
+    "bytes": 2765,
+    "sha256": "47606d515070e258a2a967fd564bf0ea8148e08b89b448242ce40d1e10f260a2"
   },
   {
     "path": "shared-assets/audit-europe-flow.png",
@@ -43,6 +43,26 @@
     "path": "shared-assets/audit-europe-refill.png",
     "bytes": 64240,
     "sha256": "2088e5be06852e388928100097622da9e6d206702097c1c5a36a6ea276700660"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-heating.png",
+    "bytes": 35112,
+    "sha256": "41d5f32acf6a910d89f03b7fe020d92ed6aadb8ac1aa7074771eb193ef93f57e"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-production.png",
+    "bytes": 45664,
+    "sha256": "7077cc628ff2fdac10d7584acb2cfe8c5c53c739e14ba6ea71d919ce3409ba6a"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-chain.png",
+    "bytes": 49407,
+    "sha256": "1c5ef8638e2780f29b2a7d10cec0ca0fe910e65cb08be51915d9521595ca8960"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-energy.png",
+    "bytes": 31367,
+    "sha256": "12e642567dfe93a3f909119af1f3aee4d1777be6d47d04a4cd40027c8f4c77e3"
   },
   {
     "path": "shared-assets/pdv-20.png",

@@ -3,7 +3,7 @@
   "title": "Industrial Revolution",
   "description": "Fossil energy, mechanization and factory organization expanded output per worker in key sectors.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3951,
+  "wordCount": 3889,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,8 @@
       "title": "Coal and industry",
       "markdown": "courses/industrial-revolution/lessons/002.md",
       "sourceIds": [
-        "source-industrial-revolution-002",
-        "source-industrial-revolution-002-reading-1"
+        "source-industrial-revolution-002-p1-1",
+        "source-industrial-revolution-002-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-coal-and-industry",
@@ -92,7 +92,10 @@
     "course-american-revolution",
     "course-napoleonic-wars"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-energy-coal-routes.png",
+    "shared-assets/p1-energy-coal-mass.png"
+  ],
   "sources": "courses/industrial-revolution/sources.json",
   "quizzes": "courses/industrial-revolution/quizzes.json",
   "guideId": "discipline-world-history"

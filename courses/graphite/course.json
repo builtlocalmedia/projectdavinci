@@ -3,7 +3,7 @@
   "title": "Graphite",
   "description": "Graphite stores lithium in many battery anodes. Both natural and synthetic routes require processing.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4001,
+  "wordCount": 4012,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Graphite",
       "markdown": "courses/graphite/lessons/001.md",
       "sourceIds": [
-        "source-graphite-001",
-        "source-graphite-001-reading-1"
+        "source-graphite-001-p1-1",
+        "source-graphite-001-p1-2",
+        "source-graphite-001-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-graphite",
@@ -46,8 +47,9 @@
       "title": "Lithium",
       "markdown": "courses/graphite/lessons/002.md",
       "sourceIds": [
-        "source-graphite-002",
-        "source-graphite-002-reading-1"
+        "source-graphite-002-p1-1",
+        "source-graphite-002-p1-2",
+        "source-graphite-002-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lithium",
@@ -95,9 +97,12 @@
     "course-neon-gas"
   ],
   "assets": [
-    "shared-assets/pdv-47.png",
     "shared-assets/audit-battery-duration.png",
-    "shared-assets/audit-battery-cycle.png"
+    "shared-assets/audit-battery-cycle.png",
+    "shared-assets/p1-materials-graphite-chain.png",
+    "shared-assets/p1-materials-graphite-data.png",
+    "shared-assets/p1-materials-lithium-chain.png",
+    "shared-assets/p1-materials-lithium-data.png"
   ],
   "sources": "courses/graphite/sources.json",
   "quizzes": "courses/graphite/quizzes.json",

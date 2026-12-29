@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/us-shale/course.json",
-    "bytes": 2939,
-    "sha256": "eb55d3961555056bfd950fceee92a58b3f5595ea68a9b2447f4dab9f23953dfa"
+    "bytes": 3591,
+    "sha256": "217a1e72769abbc6ff7895b64bf3ea6c374b5a770a076339de68bc3324c9af4a"
   },
   {
     "path": "courses/us-shale/lessons/001.md",
-    "bytes": 7075,
-    "sha256": "aa4150949e0abce51c44eb920ab9d134f30be9a2a37947255a31a97db716c652"
+    "bytes": 7006,
+    "sha256": "7b7358d93e67a0551be5d7207bb3c729934343034c1a2f135d233fb4662175e0"
   },
   {
     "path": "courses/us-shale/lessons/002.md",
-    "bytes": 6175,
-    "sha256": "16b0664d47bf0e42bbba374587b0f4c86639d943407c730cbe97cfffcc779109"
+    "bytes": 7801,
+    "sha256": "a3e707b207963a7d742914accb0fe67fc40c9dc8b96c96e727869c5d6f41b111"
   },
   {
     "path": "courses/us-shale/lessons/003.md",
-    "bytes": 6310,
-    "sha256": "3d26df494b5b5a99b296df8eadac03b4c243d350853b3297810e4dcb04b5f536"
+    "bytes": 6796,
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4"
   },
   {
     "path": "courses/us-shale/lessons/004.md",
-    "bytes": 6634,
-    "sha256": "ca9f1be7505117cc96e7782e9ad399dcfedeca57268e27cf179bb4cf66f38f97"
+    "bytes": 6831,
+    "sha256": "2a1f82f234b45818fdcb3cc6e089af4d0de99de9b3d3776f750aed85b89fdf79"
   },
   {
     "path": "courses/us-shale/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/us-shale/sources.json",
-    "bytes": 1916,
-    "sha256": "ccd975ae6418d9de671a4dab1407803e75905ac91b02d9e6db5b2f61b27457f9"
+    "bytes": 3708,
+    "sha256": "864287a059da8bb8ab8082d9415eb46ad5c3c3ab55a6a05d987e47ed54a39712"
+  },
+  {
+    "path": "shared-assets/p1-energy-extraction-recovery.png",
+    "bytes": 36979,
+    "sha256": "90a39fd74975786f27fb113bbeba2d3ef7b822a4747b220d647c23506fa09bfc"
+  },
+  {
+    "path": "shared-assets/p1-energy-extraction-reservoir.png",
+    "bytes": 39078,
+    "sha256": "b458fa557c682858763624c349e6298bf95c08523203e4e5b090fc8c5f8f1f5c"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-heating.png",
+    "bytes": 35112,
+    "sha256": "41d5f32acf6a910d89f03b7fe020d92ed6aadb8ac1aa7074771eb193ef93f57e"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-production.png",
+    "bytes": 45664,
+    "sha256": "7077cc628ff2fdac10d7584acb2cfe8c5c53c739e14ba6ea71d919ce3409ba6a"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-cuts.png",
+    "bytes": 32617,
+    "sha256": "f921d927b19609cb7f447566dbc1dbba0fd6df289835f00d521ecd715bdff3e7"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-mechanism.png",
+    "bytes": 48335,
+    "sha256": "1b3901ddbeaf0304a9ee10e1e5f53f6f2a4e6a82a42eccdb61e038fd9a3f3bf0"
+  },
+  {
+    "path": "shared-assets/p1-energy-shale-geology.png",
+    "bytes": 39908,
+    "sha256": "646f4a85bcb41eddbef661a7bf488a780393ec4b13f103054415d6bec6955144"
+  },
+  {
+    "path": "shared-assets/p1-energy-shale-treadmill.png",
+    "bytes": 36043,
+    "sha256": "ec1cddf02231c2bbe81fc1178ac5debb83a5c012cafc57fabb1632858ea1d381"
   }
 ]

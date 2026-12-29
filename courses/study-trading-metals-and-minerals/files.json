@@ -1,43 +1,43 @@
 [
   {
     "path": "courses/study-trading-metals-and-minerals/course.json",
-    "bytes": 6286,
-    "sha256": "8bd7e9e5e0f549f03515c25e9190780cf55cc8ff6b1513615a256f5b7145d86d"
+    "bytes": 7372,
+    "sha256": "0abe3eacb484d2387e0524eec825f5f43cecfcbe16e361278b9e59109a0a0347"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/lessons/001.md",
-    "bytes": 6115,
-    "sha256": "833aac462782fc0c1d1bfb1b57ef9d92eff6516fed70ecb7a708dce08530fbf5"
+    "bytes": 6123,
+    "sha256": "812ee22e1c2b0927b82ef135b0852229a9365facd0110ea905a4cd52452f0a56"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/lessons/002.md",
-    "bytes": 6399,
-    "sha256": "36e5b45ccdc4fb5fc62bd2ef79c8ef324cd9618cc9464eeb8832d3fe41024240"
+    "bytes": 5955,
+    "sha256": "bb95c37fba3dc962d70dc34155d1e826da293989dea1fccbf8b45b2e51f7f590"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/lessons/003.md",
-    "bytes": 6130,
-    "sha256": "4569434855e5dd1e7f80c9dcfc7be877767cebfed7eea8f66fcf6b1a3d5195ef"
+    "bytes": 5908,
+    "sha256": "15c9fe98bf2066142cdcb76b4e9aecb7baced67beef49987de7e575ceb67e9cf"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/lessons/004.md",
-    "bytes": 6581,
-    "sha256": "3661445ddb78b2f80f657798880af84b6a6fbd5daba8f1d809c74aca0b104f2d"
+    "bytes": 5355,
+    "sha256": "fb8e8e7f244edc34308e2b178a5cc3fe9be136b995b06042b54aafb761d30ecf"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/lessons/005.md",
-    "bytes": 6560,
-    "sha256": "43145b3c61b76e1903abf90ddf49f7e933e4f2fc11416d9312da24b95808b9b2"
+    "bytes": 5744,
+    "sha256": "1a924c2c6d9367c44d68ce548c51e44d58b602229f387c5f993a9d878725a673"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/lessons/006.md",
-    "bytes": 6105,
-    "sha256": "d874c4869d8d59e89614b508f2c480d79c1e085f6d752956ffad69b53277eaf9"
+    "bytes": 5538,
+    "sha256": "16ede376253e591d030265b75aae3cbb80b8e5dd7b45c387c3f7e7416e8adb68"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/lessons/007.md",
-    "bytes": 6041,
-    "sha256": "f6feb03bd4dee9f9b78c9c2907ab7096fdb0b12917d7c29d8c9d31514eca1f21"
+    "bytes": 5252,
+    "sha256": "f0d7e4656f37283bffd37869396110c6a98a2ee84a85b37f00c7c111effc3c61"
   },
   {
     "path": "courses/study-trading-metals-and-minerals/quizzes.json",
@@ -46,17 +46,77 @@
   },
   {
     "path": "courses/study-trading-metals-and-minerals/sources.json",
-    "bytes": 1882,
-    "sha256": "8cd83c99da6e6142089066baadbc74cd618a99697dcf250a3a4fd22572ac1fba"
+    "bytes": 4328,
+    "sha256": "f373de3262ba6cf1fb6e05ee7afc4b05c8cab1c0a60e0987c6627bb1e268c916"
   },
   {
-    "path": "shared-assets/desk-9-1.png",
-    "bytes": 23125,
-    "sha256": "d4724fb313e9712edd58d80c3c73d694b88cbce6d2d41dff486b942743396c8c"
+    "path": "shared-assets/p1-merchant-aluminium-power.png",
+    "bytes": 67734,
+    "sha256": "f26948dd9fb27697ad8a67ecc9b2790143bc4718de666a39f441c7ab8a080576"
   },
   {
-    "path": "shared-assets/desk-9-5.png",
-    "bytes": 21432,
-    "sha256": "5bc527ff1db9691da65cdc30fa5c1df7d21414268792010631fdd33028424723"
+    "path": "shared-assets/p1-merchant-aluminium-process.png",
+    "bytes": 89454,
+    "sha256": "f7cda2ffa98d664fc11e8fe06a7503f434db05ddb4d167ca7a1ad500ad1b6fce"
+  },
+  {
+    "path": "shared-assets/p1-merchant-copper-route.png",
+    "bytes": 93875,
+    "sha256": "ae06d22609e96e8b4af7dc4b717d56c11198408cec044b54efa49dd4c34e121d"
+  },
+  {
+    "path": "shared-assets/p1-merchant-copper-yield.png",
+    "bytes": 68044,
+    "sha256": "9d9db1847c79d271937f4f7da11857dbc9c23403e47264f75bc64e44cd81c4d0"
+  },
+  {
+    "path": "shared-assets/p1-merchant-gold-carry.png",
+    "bytes": 63125,
+    "sha256": "6a39bcc165b4b63ed2caf9a469adf78d0c2bcd8455e67620ee149098303d41a4"
+  },
+  {
+    "path": "shared-assets/p1-merchant-gold-regimes.png",
+    "bytes": 106145,
+    "sha256": "af926aeb9e0ca9dcd13305332ff0634e907812be33c8ef198bc5c5988e4aeaef"
+  },
+  {
+    "path": "shared-assets/p1-merchant-iron-content.png",
+    "bytes": 70839,
+    "sha256": "e308dc3b1959b01c3a07cc8cb4daf6f738fd07ee047f376c0ee2813278d79a20"
+  },
+  {
+    "path": "shared-assets/p1-merchant-iron-route.png",
+    "bytes": 101688,
+    "sha256": "1c1185cccb9a4245cd087f2d1ebb26258355fa0158fb0e6d243caf2741c622c7"
+  },
+  {
+    "path": "shared-assets/p1-merchant-lme-basis.png",
+    "bytes": 55398,
+    "sha256": "c430a7ae33066520e88a962f1740b02eebb79356ef1b6a3412d5f5be070d3986"
+  },
+  {
+    "path": "shared-assets/p1-merchant-lme-delivery.png",
+    "bytes": 102962,
+    "sha256": "870023cbdfeb85ab1fbb94ea5fdcb90a12525df0e82c7d66f05b75a9c95bc0d4"
+  },
+  {
+    "path": "shared-assets/p1-merchant-silver-supply.png",
+    "bytes": 103215,
+    "sha256": "ffa34cb4559b66ba8a52afbd636055cf475949b76fd82724ee8826029ff7d011"
+  },
+  {
+    "path": "shared-assets/p1-merchant-silver-uses.png",
+    "bytes": 82616,
+    "sha256": "e4cf5c5ac20f0cd39e7ef48120d3e6f92f522ef50773ff8787b92580551593af"
+  },
+  {
+    "path": "shared-assets/p1-merchant-uranium-chain.png",
+    "bytes": 101822,
+    "sha256": "450cb18156d8efc2332997c0c9616b710ba7970e2a08dce9754b4dd477f67914"
+  },
+  {
+    "path": "shared-assets/p1-merchant-uranium-price.png",
+    "bytes": 66285,
+    "sha256": "1e31aa6e00ed4b7e5c47da772e87bdbc77c4bcb9c4deae25a1753da7b6070133"
   }
 ]

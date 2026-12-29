@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/nickel/course.json",
-    "bytes": 3103,
-    "sha256": "a0a11d601abc72ff21821ca7007d8ac7097a46983fac3d9617e2e0965544f1d8"
+    "bytes": 3467,
+    "sha256": "eb9eaa5b6466f7afa739e7617ed9d651e343a8c7173b3cfb5a4bef82984e7928"
   },
   {
     "path": "courses/nickel/lessons/001.md",
-    "bytes": 6760,
-    "sha256": "f34f1cee178d73b50dda246874a075fe1d0a5636a7d73a15f859379d74cdeafd"
+    "bytes": 6910,
+    "sha256": "f9c80152ffac5a09a947f8fe68d48b555152d85ab1c0283a76b43af97259d055"
   },
   {
     "path": "courses/nickel/lessons/002.md",
-    "bytes": 5865,
-    "sha256": "66d3e0940686b340e3df68be7f63f8fe45b37a8303dd48e697316d3fd1d73ee2"
+    "bytes": 7241,
+    "sha256": "29811449ade85e2ef7c145de3c65aec57d16a5467e5eaed380f778e2b6e7f66b"
   },
   {
     "path": "courses/nickel/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/nickel/lessons/004.md",
-    "bytes": 5955,
-    "sha256": "e54dbc69a7f9dc5d1d55817262d6ec7535c7607a183f2ac8ece7138d25c7e9ef"
+    "bytes": 6548,
+    "sha256": "52d355c0f326b67ca1d5ca34ca638917df4ecc911c01864faf575c257424a6ed"
   },
   {
     "path": "courses/nickel/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/nickel/sources.json",
-    "bytes": 2356,
-    "sha256": "99d1a35373012bc921a3d751d42b9dd47eea2663e4253ac8a855944825532624"
+    "bytes": 3289,
+    "sha256": "a883fa92ac53fa20e80165f50125ec04740fa7e227edc99e07029acd185998d9"
   },
   {
     "path": "shared-assets/audit-battery-cycle.png",
@@ -45,8 +45,33 @@
     "sha256": "609dbf5712a25c12c7597438a2e48ea972796bdd8da78a0bc0941aa576829b96"
   },
   {
-    "path": "shared-assets/pdv-47.png",
-    "bytes": 28035,
-    "sha256": "13a966de7e827e37c006fbd71c9de08ff8501075581aff6b1e7e743b31b738a6"
+    "path": "shared-assets/p1-energy-coal-mass.png",
+    "bytes": 33235,
+    "sha256": "5080f51740d33b62489fd835b323d47191cb5ca64fcd2e9c20e0e026f59c4a95"
+  },
+  {
+    "path": "shared-assets/p1-energy-coal-routes.png",
+    "bytes": 54496,
+    "sha256": "9b29e1f85f7d6eaffbe2e13431fa3d30340d7314b1598f10e8a8cf4f44bb629b"
+  },
+  {
+    "path": "shared-assets/p1-materials-cobalt-chain.png",
+    "bytes": 115348,
+    "sha256": "e2eee5a950713c3b35ad1e162bf6e0224bf4fed4041b035c47a0d7141df63eb3"
+  },
+  {
+    "path": "shared-assets/p1-materials-cobalt-data.png",
+    "bytes": 72047,
+    "sha256": "282ce2140d6ed9268f7860a47b2966169dded4d652935a51fee37d5fcedd45aa"
+  },
+  {
+    "path": "shared-assets/p1-materials-nickel-chain.png",
+    "bytes": 117460,
+    "sha256": "3fa4f899b8ccb5c1731737ad49de07c47e9a9829f5a7d14f866a9c5a5bb3c806"
+  },
+  {
+    "path": "shared-assets/p1-materials-nickel-data.png",
+    "bytes": 75875,
+    "sha256": "bae37b16548b647d67d0abf39eacfdf53da59b25beb74dc4fb65b0dbffabe41b"
   }
 ]

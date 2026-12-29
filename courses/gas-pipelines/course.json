@@ -3,7 +3,7 @@
   "title": "Gas pipelines",
   "description": "Compression sustains flow along pipelines. Connections and direction constrain destinations.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4271,
+  "estimatedMinutes": 21,
+  "wordCount": 4066,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Gas pipelines",
       "markdown": "courses/gas-pipelines/lessons/001.md",
       "sourceIds": [
-        "source-gas-pipelines-001",
-        "source-gas-pipelines-001-reading-1"
+        "source-gas-pipelines-001-p1-1",
+        "source-gas-pipelines-001-p1-2",
+        "source-gas-pipelines-001-p1-3",
+        "source-gas-pipelines-001-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -77,8 +79,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/gas-pipelines/lessons/004.md",
       "sourceIds": [
-        "source-gas-pipelines-004",
-        "source-gas-pipelines-004-reading-1"
+        "source-gas-pipelines-004-p1-1",
+        "source-gas-pipelines-004-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -96,7 +98,11 @@
   "assets": [
     "shared-assets/pdv-3.png",
     "shared-assets/audit-europe-flow.png",
-    "shared-assets/audit-europe-refill.png"
+    "shared-assets/audit-europe-refill.png",
+    "shared-assets/p1-energy-pipeline-network.png",
+    "shared-assets/p1-energy-pipeline-balance.png",
+    "shared-assets/p1-energy-lng-chain.png",
+    "shared-assets/p1-energy-lng-energy.png"
   ],
   "sources": "courses/gas-pipelines/sources.json",
   "quizzes": "courses/gas-pipelines/quizzes.json",

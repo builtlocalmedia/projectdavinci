@@ -3,7 +3,7 @@
   "title": "Liquefied natural gas",
   "description": "Cooling natural gas to about −162°C makes ocean transport practical. Terminals return it to gas.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4022,
+  "estimatedMinutes": 20,
+  "wordCount": 3870,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/liquefied-natural-gas/lessons/001.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-001",
-        "source-liquefied-natural-gas-001-reading-1"
+        "source-liquefied-natural-gas-001-p1-1",
+        "source-liquefied-natural-gas-001-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -46,8 +46,10 @@
       "title": "Natural gas production",
       "markdown": "courses/liquefied-natural-gas/lessons/002.md",
       "sourceIds": [
-        "source-liquefied-natural-gas-002",
-        "source-liquefied-natural-gas-002-reading-1"
+        "source-liquefied-natural-gas-002-p1-1",
+        "source-liquefied-natural-gas-002-p1-2",
+        "source-liquefied-natural-gas-002-p1-3",
+        "source-liquefied-natural-gas-002-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -97,7 +99,11 @@
     "shared-assets/pdv-20.png",
     "shared-assets/pdv-2000.png",
     "shared-assets/audit-europe-flow.png",
-    "shared-assets/audit-europe-refill.png"
+    "shared-assets/audit-europe-refill.png",
+    "shared-assets/p1-energy-lng-chain.png",
+    "shared-assets/p1-energy-lng-energy.png",
+    "shared-assets/p1-energy-gas-production.png",
+    "shared-assets/p1-energy-gas-heating.png"
   ],
   "sources": "courses/liquefied-natural-gas/sources.json",
   "quizzes": "courses/liquefied-natural-gas/quizzes.json",

@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/oil-refining/course.json",
-    "bytes": 3035,
-    "sha256": "219171f43fc56c2638ba5a018af9f4d7e39451e37d3f9f548fb5d6676635eaa5"
+    "bytes": 3473,
+    "sha256": "f1418c54650b348df9843781f11b693dea1c0ce92fb3a5e8a08367a54fea6e6e"
   },
   {
     "path": "courses/oil-refining/lessons/001.md",
-    "bytes": 7306,
-    "sha256": "eacdfa2176f676358fa9bc36db4666a981829ddb7b7d0584d6b826b32a42a8d0"
+    "bytes": 7193,
+    "sha256": "394dad143f45b1f4baf155145020da55ca18a8455a910cfe83e0d1f4c88b221c"
   },
   {
     "path": "courses/oil-refining/lessons/002.md",
-    "bytes": 6531,
-    "sha256": "0c88f0040adfddcf38e63381fb41b6145a9419344a320c444f58871a479cb289"
+    "bytes": 6472,
+    "sha256": "1e8f1fd19d7decf7d56278ee4f57d257f57dac19eab4f5397735450cf2e7c7ea"
   },
   {
     "path": "courses/oil-refining/lessons/003.md",
-    "bytes": 6186,
-    "sha256": "8307c0c491735f56bd1c9b3639ad097fec806ff7c4b567aaaad916fb7b979cb5"
+    "bytes": 7266,
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2"
   },
   {
     "path": "courses/oil-refining/lessons/004.md",
@@ -31,13 +31,38 @@
   },
   {
     "path": "courses/oil-refining/sources.json",
-    "bytes": 1731,
-    "sha256": "2cab0abd3123a16433554c67f30ba5c91d197f852dff796fd64027c9773a6fff"
+    "bytes": 2868,
+    "sha256": "c1d00c14211daa2dd4032b62d2c1002f76f19b7e9972d04a1a8c097cde1d140e"
   },
   {
-    "path": "shared-assets/pdv-35.png",
-    "bytes": 26406,
-    "sha256": "e763a9c2c39c6d522d70f780a6bfc9a3fdc3e6dc7a580853a344f9329a1ea264"
+    "path": "shared-assets/p1-energy-benchmark-cost.png",
+    "bytes": 32132,
+    "sha256": "22d6cba9303101ebfd473dfeff35f2a5085ed0eca58080dfbe60112f6f755d58"
+  },
+  {
+    "path": "shared-assets/p1-energy-benchmark-links.png",
+    "bytes": 41212,
+    "sha256": "011c72eb03142e22ae93869b4b5e4ba373e39a168a6f58479da926ddf95cc5e8"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-balance.png",
+    "bytes": 38132,
+    "sha256": "1994d20c41daae269ea50b0309c9eb2223f6dbc0bc7650d0b3d5d211fa111c2a"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-chain.png",
+    "bytes": 44486,
+    "sha256": "e5519ec9787146eb1fc84b2c718f0c78eb15896cdb1a18cab3098138aadf0be8"
+  },
+  {
+    "path": "shared-assets/p1-energy-refining-margin.png",
+    "bytes": 44360,
+    "sha256": "ed3301f5acacc26a30a0e8ef4ee96bf56a77f087b38661f6dd9cb23f34541edc"
+  },
+  {
+    "path": "shared-assets/p1-energy-refining-process.png",
+    "bytes": 46200,
+    "sha256": "787866ece0b58b709a95dd2bb280957a5a06becb328e712426c479a3a43a12fc"
   },
   {
     "path": "shared-assets/pdv-4.png",

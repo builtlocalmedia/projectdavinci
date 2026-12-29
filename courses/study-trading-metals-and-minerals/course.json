@@ -3,7 +3,7 @@
   "title": "Trading metals and minerals",
   "description": "Connect metal prices to ore grades, power costs, exchange delivery and industrial substitution.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-commodities"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 7,
   "lessonCount": 7,
-  "estimatedMinutes": 35,
-  "wordCount": 6948,
+  "estimatedMinutes": 29,
+  "wordCount": 5794,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -81,8 +81,9 @@
       "title": "London Metal Exchange",
       "markdown": "courses/study-trading-metals-and-minerals/lessons/001.md",
       "sourceIds": [
-        "source-study-trading-metals-and-minerals-001-1",
-        "source-study-trading-metals-and-minerals-001-2"
+        "source-study-trading-metals-and-minerals-001-p1-1",
+        "source-study-trading-metals-and-minerals-001-p1-2",
+        "source-study-trading-metals-and-minerals-001-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-trading-metals-and-minerals",
@@ -96,7 +97,8 @@
       "title": "Copper extraction",
       "markdown": "courses/study-trading-metals-and-minerals/lessons/002.md",
       "sourceIds": [
-        "source-study-trading-metals-and-minerals-002-1"
+        "source-study-trading-metals-and-minerals-002-p1-1",
+        "source-study-trading-metals-and-minerals-002-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-trading-metals-and-minerals",
@@ -110,7 +112,9 @@
       "title": "Gold as an investment",
       "markdown": "courses/study-trading-metals-and-minerals/lessons/003.md",
       "sourceIds": [
-        "source-study-trading-metals-and-minerals-003-1"
+        "source-study-trading-metals-and-minerals-003-p1-1",
+        "source-study-trading-metals-and-minerals-003-p1-2",
+        "source-study-trading-metals-and-minerals-003-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-trading-metals-and-minerals",
@@ -124,7 +128,7 @@
       "title": "Silver as an investment",
       "markdown": "courses/study-trading-metals-and-minerals/lessons/004.md",
       "sourceIds": [
-        "source-study-trading-metals-and-minerals-004-1"
+        "source-study-trading-metals-and-minerals-004-p1-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-trading-metals-and-minerals",
@@ -138,7 +142,9 @@
       "title": "Uranium market",
       "markdown": "courses/study-trading-metals-and-minerals/lessons/005.md",
       "sourceIds": [
-        "source-study-trading-metals-and-minerals-005-1"
+        "source-study-trading-metals-and-minerals-005-p1-1",
+        "source-study-trading-metals-and-minerals-005-p1-2",
+        "source-study-trading-metals-and-minerals-005-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-trading-metals-and-minerals",
@@ -152,7 +158,8 @@
       "title": "Aluminium smelting",
       "markdown": "courses/study-trading-metals-and-minerals/lessons/006.md",
       "sourceIds": [
-        "source-study-trading-metals-and-minerals-006-1"
+        "source-study-trading-metals-and-minerals-006-p1-1",
+        "source-study-trading-metals-and-minerals-006-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-trading-metals-and-minerals",
@@ -166,7 +173,7 @@
       "title": "Iron ore",
       "markdown": "courses/study-trading-metals-and-minerals/lessons/007.md",
       "sourceIds": [
-        "source-study-trading-metals-and-minerals-007-1"
+        "source-study-trading-metals-and-minerals-007-p1-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-trading-metals-and-minerals",
@@ -181,8 +188,20 @@
     "course-study-grain-storage-and-the-merchant-house"
   ],
   "assets": [
-    "shared-assets/desk-9-1.png",
-    "shared-assets/desk-9-5.png"
+    "shared-assets/p1-merchant-lme-delivery.png",
+    "shared-assets/p1-merchant-lme-basis.png",
+    "shared-assets/p1-merchant-copper-route.png",
+    "shared-assets/p1-merchant-copper-yield.png",
+    "shared-assets/p1-merchant-gold-regimes.png",
+    "shared-assets/p1-merchant-gold-carry.png",
+    "shared-assets/p1-merchant-silver-uses.png",
+    "shared-assets/p1-merchant-silver-supply.png",
+    "shared-assets/p1-merchant-uranium-chain.png",
+    "shared-assets/p1-merchant-uranium-price.png",
+    "shared-assets/p1-merchant-aluminium-process.png",
+    "shared-assets/p1-merchant-aluminium-power.png",
+    "shared-assets/p1-merchant-iron-route.png",
+    "shared-assets/p1-merchant-iron-content.png"
   ],
   "sources": "courses/study-trading-metals-and-minerals/sources.json",
   "quizzes": "courses/study-trading-metals-and-minerals/quizzes.json",

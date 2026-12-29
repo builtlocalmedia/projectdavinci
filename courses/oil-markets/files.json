@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/oil-markets/course.json",
-    "bytes": 2971,
-    "sha256": "292a4a91105a2bf30579304991f66b103d886251b4958fd93463fc86a3671315"
+    "bytes": 3486,
+    "sha256": "13f3cf23d549e0b2b085a00f96e7aaacbc88c8eedda69b1e8b9b565346e250a0"
   },
   {
     "path": "courses/oil-markets/lessons/001.md",
-    "bytes": 6186,
-    "sha256": "8307c0c491735f56bd1c9b3639ad097fec806ff7c4b567aaaad916fb7b979cb5"
+    "bytes": 7266,
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2"
   },
   {
     "path": "courses/oil-markets/lessons/002.md",
-    "bytes": 6175,
-    "sha256": "16b0664d47bf0e42bbba374587b0f4c86639d943407c730cbe97cfffcc779109"
+    "bytes": 7801,
+    "sha256": "a3e707b207963a7d742914accb0fe67fc40c9dc8b96c96e727869c5d6f41b111"
   },
   {
     "path": "courses/oil-markets/lessons/003.md",
-    "bytes": 6531,
-    "sha256": "0c88f0040adfddcf38e63381fb41b6145a9419344a320c444f58871a479cb289"
+    "bytes": 6472,
+    "sha256": "1e8f1fd19d7decf7d56278ee4f57d257f57dac19eab4f5397735450cf2e7c7ea"
   },
   {
     "path": "courses/oil-markets/lessons/004.md",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/oil-markets/sources.json",
-    "bytes": 1836,
-    "sha256": "8e550c0e72bccf35d04a518190d7ecd2b65ed85793df3e885ea26b6ad1f6f3a4"
+    "bytes": 3160,
+    "sha256": "2aa3ac8d397376a1b3ea7d65ccafa6ef51b17c674ef273451cb8f5413ed7e41f"
+  },
+  {
+    "path": "shared-assets/p1-energy-benchmark-cost.png",
+    "bytes": 32132,
+    "sha256": "22d6cba9303101ebfd473dfeff35f2a5085ed0eca58080dfbe60112f6f755d58"
+  },
+  {
+    "path": "shared-assets/p1-energy-benchmark-links.png",
+    "bytes": 41212,
+    "sha256": "011c72eb03142e22ae93869b4b5e4ba373e39a168a6f58479da926ddf95cc5e8"
+  },
+  {
+    "path": "shared-assets/p1-energy-extraction-recovery.png",
+    "bytes": 36979,
+    "sha256": "90a39fd74975786f27fb113bbeba2d3ef7b822a4747b220d647c23506fa09bfc"
+  },
+  {
+    "path": "shared-assets/p1-energy-extraction-reservoir.png",
+    "bytes": 39078,
+    "sha256": "b458fa557c682858763624c349e6298bf95c08523203e4e5b090fc8c5f8f1f5c"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-balance.png",
+    "bytes": 38132,
+    "sha256": "1994d20c41daae269ea50b0309c9eb2223f6dbc0bc7650d0b3d5d211fa111c2a"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-chain.png",
+    "bytes": 44486,
+    "sha256": "e5519ec9787146eb1fc84b2c718f0c78eb15896cdb1a18cab3098138aadf0be8"
   }
 ]

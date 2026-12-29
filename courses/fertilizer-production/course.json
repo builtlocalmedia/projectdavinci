@@ -3,7 +3,7 @@
   "title": "Fertilizer production",
   "description": "Fertilizer supplies nitrogen, phosphorus and potassium through different industrial pathways.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4021,
+  "estimatedMinutes": 20,
+  "wordCount": 3859,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Potash",
       "markdown": "courses/fertilizer-production/lessons/003.md",
       "sourceIds": [
-        "source-fertilizer-production-003",
-        "source-fertilizer-production-003-reading-1"
+        "source-fertilizer-production-003-p1-1",
+        "source-fertilizer-production-003-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-potash",
@@ -76,8 +76,8 @@
       "title": "Phosphate rock",
       "markdown": "courses/fertilizer-production/lessons/004.md",
       "sourceIds": [
-        "source-fertilizer-production-004",
-        "source-fertilizer-production-004-reading-1"
+        "source-fertilizer-production-004-p1-1",
+        "source-fertilizer-production-004-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-phosphate-rock",
@@ -92,7 +92,12 @@
     "course-haber-bosch-process",
     "course-natural-gas-and-food-security"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-materials-potash-chain.png",
+    "shared-assets/p1-materials-potash-data.png",
+    "shared-assets/p1-materials-phosphate-rock-chain.png",
+    "shared-assets/p1-materials-phosphate-rock-data.png"
+  ],
   "sources": "courses/fertilizer-production/sources.json",
   "quizzes": "courses/fertilizer-production/quizzes.json",
   "guideId": "discipline-food-water"

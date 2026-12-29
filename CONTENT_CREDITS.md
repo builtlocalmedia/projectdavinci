@@ -58,3 +58,7 @@ Four canonical lessons are replaced with original instructional prose, 17 origin
 ## Power Grids final editorial and integration audit • catalog 1.9.0
 
 Eleven canonical cross-disciplinary readings are original PDV prose. All 22 `audit-*.png` teaching figures are original; [render.py](examples/power-final-audit/render.py) reproduces them. Figure inputs are invented except for the dated EIA 2025 uranium delivery origin shares (2026 report), which are attributed in the figure and lesson. The [retired source archive](examples/power-final-audit/retired-sources.json) preserves original IDs, labels, and revision URLs. No global shared artwork is deleted. Untouched readings retain their attribution. See the [final audit](POWER_GRIDS_FINAL_AUDIT.md).
+
+## Edition 1.10.0 — Priority 1
+
+The 120 shared `p1-*.png` files are original conceptual teaching charts and diagrams produced for Project Da Vinci. Data-based figures cite their sources and observation periods; worked examples are explicitly hypothetical. All visual material is local and reproducible using the renderers in `examples/priority1-energy`, `examples/priority1-materials`, `examples/priority1-desk` and `examples/priority1-metals-grain`. Source record history is retained in `examples/priority1-integration/retired-sources.json`. Refer to [Priority 1 modernization](PRIORITY1_MODERNIZATION.md) for scope and verification limits.

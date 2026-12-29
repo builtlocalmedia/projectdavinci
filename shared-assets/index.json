@@ -1873,5 +1873,605 @@
     "path": "shared-assets/audit-uranium-origin.png",
     "bytes": 76724,
     "sha256": "8ce6e973509e27801349c40cfbd396475936b5201309c5018de9c41308368714"
+  },
+  {
+    "path": "shared-assets/p1-desk-01-chain.png",
+    "bytes": 54818,
+    "sha256": "458f202f229ce8c11b779cecab216ec626466e056d5a99458df7a8f672b7099c"
+  },
+  {
+    "path": "shared-assets/p1-desk-01-economics.png",
+    "bytes": 45149,
+    "sha256": "b7f49dd7f1df062a94773ff18bc8ce52cbb086159e69dbd759692dda41d60f31"
+  },
+  {
+    "path": "shared-assets/p1-desk-02-clearing.png",
+    "bytes": 62720,
+    "sha256": "35da65eb76034d66d5a5f51f39a5eb74b19ca3b8046d484bf21213e2f0e72cba"
+  },
+  {
+    "path": "shared-assets/p1-desk-02-payoff.png",
+    "bytes": 48646,
+    "sha256": "ab0c16068732f81415f8e64facfe8180e9431a76c17fe1ed07886560de4beb6e"
+  },
+  {
+    "path": "shared-assets/p1-desk-03-chain.png",
+    "bytes": 52474,
+    "sha256": "b995b8cb9cb8ea8f00680a978dac978d2a68cd3fd2dd2d5552512548830928e7"
+  },
+  {
+    "path": "shared-assets/p1-desk-03-routes.png",
+    "bytes": 54802,
+    "sha256": "1aa0c149ce0a373a590aa29e209b18918a7fffac6fdc3e6269f96c5055325889"
+  },
+  {
+    "path": "shared-assets/p1-desk-04-prices.png",
+    "bytes": 43408,
+    "sha256": "14e1a05af3f12c42672392e439e69253ed8711c1f5bd8b97d712361ede9035e1"
+  },
+  {
+    "path": "shared-assets/p1-desk-04-timing.png",
+    "bytes": 55665,
+    "sha256": "3dd041db5bd6f0f0575318239843a29eb6c171bad33ee9b8fa79ea4663c18c2a"
+  },
+  {
+    "path": "shared-assets/p1-desk-05-carry.png",
+    "bytes": 48365,
+    "sha256": "127f1314039ca7022d7a1dd87e1031f5ffab71c0f4a104cff3d3a9f77cf02fdd"
+  },
+  {
+    "path": "shared-assets/p1-desk-05-curve.png",
+    "bytes": 38210,
+    "sha256": "69ef22f1282ef6ee5a262bcffe9b686c0ca3460084d19e87be75bee1372919ff"
+  },
+  {
+    "path": "shared-assets/p1-desk-06-curve.png",
+    "bytes": 40631,
+    "sha256": "75083041ce86ef5f98522b82bf03164c7d4983b31eb220f17018b247d4b04b2d"
+  },
+  {
+    "path": "shared-assets/p1-desk-06-decision.png",
+    "bytes": 41829,
+    "sha256": "638c867a944a4d5ff3c8f14fdb9c30c8dbe0cb848d6070624f693580e18c0397"
+  },
+  {
+    "path": "shared-assets/p1-desk-07-cost.png",
+    "bytes": 46918,
+    "sha256": "a9a345e9095ff1159a03558740ba5a880c498f14087342d24c5e6a9c0efe29d2"
+  },
+  {
+    "path": "shared-assets/p1-desk-07-sensitivity.png",
+    "bytes": 42965,
+    "sha256": "304e9194411447b3395f38d5c2e1768d2d230727bcad734602142993d8f7108e"
+  },
+  {
+    "path": "shared-assets/p1-desk-08-exposure.png",
+    "bytes": 54639,
+    "sha256": "8fb5e4b6354ae7022875d3f677c17682023d62f5074ee6b7e8abcc6bd64620bd"
+  },
+  {
+    "path": "shared-assets/p1-desk-08-hedge.png",
+    "bytes": 44840,
+    "sha256": "3dfe7c1a85f3d691763ba69c7f5d8f330bada21a08d17e9a1647c2e33c5d9c52"
+  },
+  {
+    "path": "shared-assets/p1-desk-09-basis.png",
+    "bytes": 37597,
+    "sha256": "d78d53f172a3b7adfc0ebd54f6039c60ff1c8286619c24e92e13c84cfbf3453e"
+  },
+  {
+    "path": "shared-assets/p1-desk-09-realization.png",
+    "bytes": 43237,
+    "sha256": "92654f0d592e808e9e96fbc92e02392e81072c5dc910a37a61c2e5dded65ad35"
+  },
+  {
+    "path": "shared-assets/p1-desk-10-cash.png",
+    "bytes": 44515,
+    "sha256": "d80b94458687fc3f42fd18a874e34afb3b0ff4d2d541b4311ed8315515c393d1"
+  },
+  {
+    "path": "shared-assets/p1-desk-10-value.png",
+    "bytes": 37914,
+    "sha256": "e800e04da839f48be8f170ee854a76592eb45da901b3da5a3fc1e37bf664f4a3"
+  },
+  {
+    "path": "shared-assets/p1-desk-11-chain.png",
+    "bytes": 56086,
+    "sha256": "8cb7b7a7983736341a1dd66a62dfa6179c6875775ff8e62c10996ec316a3f436"
+  },
+  {
+    "path": "shared-assets/p1-desk-11-inventory.png",
+    "bytes": 45357,
+    "sha256": "ad5377918938bd703fe17f5cce4a3943e4d23b3b4399ed047902ecae4dc95571"
+  },
+  {
+    "path": "shared-assets/p1-desk-12-2011.png",
+    "bytes": 38852,
+    "sha256": "f27d2a60ed418b6d928d25492c5df353767569648f29ca77108da97eb6a9dd76"
+  },
+  {
+    "path": "shared-assets/p1-desk-12-netbacks.png",
+    "bytes": 42910,
+    "sha256": "5d84b404809821c7ed1f4dcaf2e8e4fba25dbcc118851762e4a895edd5144625"
+  },
+  {
+    "path": "shared-assets/p1-desk-13-cargo.png",
+    "bytes": 45014,
+    "sha256": "6cc8ca71ef3225e496f3feda060354b85392cfcd2c94cbeee3fd1bef9a0b51a5"
+  },
+  {
+    "path": "shared-assets/p1-desk-13-complex.png",
+    "bytes": 72831,
+    "sha256": "72955c132d421b590c088ccea580ed3224da50a53ca81e82407842de034801a0"
+  },
+  {
+    "path": "shared-assets/p1-desk-14-crack.png",
+    "bytes": 45206,
+    "sha256": "6fe744b562562faac95ede3914b798277a50f11b922c55920ae4920332dbd986"
+  },
+  {
+    "path": "shared-assets/p1-desk-14-process.png",
+    "bytes": 52383,
+    "sha256": "1f08e8655aff10d20824b9ea1e580d27116a120c368f1e8fd815c50989fcad67"
+  },
+  {
+    "path": "shared-assets/p1-desk-15-basis.png",
+    "bytes": 41106,
+    "sha256": "9d58fd8dd85ee797914c3cae235bc7a98053d89b06b897b7cd5375cf702534ca"
+  },
+  {
+    "path": "shared-assets/p1-desk-15-network.png",
+    "bytes": 53497,
+    "sha256": "4e3a9a806d906fd2f472af8fbc8aa77924d12a7721d311e4399ba6fd3b77ce55"
+  },
+  {
+    "path": "shared-assets/p1-desk-16-chain.png",
+    "bytes": 59327,
+    "sha256": "83a88925eef58507b60e5716a87e57f02dec1b49bfe5e2a46d1743d00a6b115a"
+  },
+  {
+    "path": "shared-assets/p1-desk-16-netbacks.png",
+    "bytes": 52815,
+    "sha256": "52641e4f59650b99d324b095a22498a9837784bcaeabcfe1dac81c7ed2a1b3ff"
+  },
+  {
+    "path": "shared-assets/p1-desk-17-classes.png",
+    "bytes": 52535,
+    "sha256": "efbbb2ea123a13ff650a3faf5146628ee84a8f152e11b639be45caa04f1f347d"
+  },
+  {
+    "path": "shared-assets/p1-desk-17-weights.png",
+    "bytes": 39065,
+    "sha256": "412bf8877e9616f4a71c7d9fa723791799aa548fa5416e04a2aa6814999acce8"
+  },
+  {
+    "path": "shared-assets/p1-desk-18-ffa.png",
+    "bytes": 46068,
+    "sha256": "3b9fd88c12fe4f1c7923020a90b23ab65a658aa4cd048ff2b36351e971353709"
+  },
+  {
+    "path": "shared-assets/p1-desk-18-ledgers.png",
+    "bytes": 56657,
+    "sha256": "eb5ca76dfc7e2c93c7936f1b6990afdc421faf76a1919fe976aa1c537bad40ff"
+  },
+  {
+    "path": "shared-assets/p1-desk-19-charters.png",
+    "bytes": 58672,
+    "sha256": "7afec61c5ec500109beebbbf759582ae3510628e94039c9710954201dfe542da"
+  },
+  {
+    "path": "shared-assets/p1-desk-19-tce.png",
+    "bytes": 45095,
+    "sha256": "a9d6af1f1338fdb2bfc381703103213193cbc261c17d20455778c0623e2ed53f"
+  },
+  {
+    "path": "shared-assets/p1-energy-benchmark-cost.png",
+    "bytes": 32132,
+    "sha256": "22d6cba9303101ebfd473dfeff35f2a5085ed0eca58080dfbe60112f6f755d58"
+  },
+  {
+    "path": "shared-assets/p1-energy-benchmark-links.png",
+    "bytes": 41212,
+    "sha256": "011c72eb03142e22ae93869b4b5e4ba373e39a168a6f58479da926ddf95cc5e8"
+  },
+  {
+    "path": "shared-assets/p1-energy-coal-mass.png",
+    "bytes": 33235,
+    "sha256": "5080f51740d33b62489fd835b323d47191cb5ca64fcd2e9c20e0e026f59c4a95"
+  },
+  {
+    "path": "shared-assets/p1-energy-coal-routes.png",
+    "bytes": 54496,
+    "sha256": "9b29e1f85f7d6eaffbe2e13431fa3d30340d7314b1598f10e8a8cf4f44bb629b"
+  },
+  {
+    "path": "shared-assets/p1-energy-extraction-recovery.png",
+    "bytes": 36979,
+    "sha256": "90a39fd74975786f27fb113bbeba2d3ef7b822a4747b220d647c23506fa09bfc"
+  },
+  {
+    "path": "shared-assets/p1-energy-extraction-reservoir.png",
+    "bytes": 39078,
+    "sha256": "b458fa557c682858763624c349e6298bf95c08523203e4e5b090fc8c5f8f1f5c"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-heating.png",
+    "bytes": 35112,
+    "sha256": "41d5f32acf6a910d89f03b7fe020d92ed6aadb8ac1aa7074771eb193ef93f57e"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-production.png",
+    "bytes": 45664,
+    "sha256": "7077cc628ff2fdac10d7584acb2cfe8c5c53c739e14ba6ea71d919ce3409ba6a"
+  },
+  {
+    "path": "shared-assets/p1-energy-hydrogen-cost.png",
+    "bytes": 44385,
+    "sha256": "847d64beff0c88c154835566cf074dce83f5f933da423cccfc3c286b336826ce"
+  },
+  {
+    "path": "shared-assets/p1-energy-hydrogen-pathways.png",
+    "bytes": 43593,
+    "sha256": "7d58a76b8036104dd0c4bc46002e22a144dd942bfb5012aa7b4ed5687c5e518f"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-chain.png",
+    "bytes": 49407,
+    "sha256": "1c5ef8638e2780f29b2a7d10cec0ca0fe910e65cb08be51915d9521595ca8960"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-energy.png",
+    "bytes": 31367,
+    "sha256": "12e642567dfe93a3f909119af1f3aee4d1777be6d47d04a4cd40027c8f4c77e3"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-balance.png",
+    "bytes": 38132,
+    "sha256": "1994d20c41daae269ea50b0309c9eb2223f6dbc0bc7650d0b3d5d211fa111c2a"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-chain.png",
+    "bytes": 44486,
+    "sha256": "e5519ec9787146eb1fc84b2c718f0c78eb15896cdb1a18cab3098138aadf0be8"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-cuts.png",
+    "bytes": 32617,
+    "sha256": "f921d927b19609cb7f447566dbc1dbba0fd6df289835f00d521ecd715bdff3e7"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-mechanism.png",
+    "bytes": 48335,
+    "sha256": "1b3901ddbeaf0304a9ee10e1e5f53f6f2a4e6a82a42eccdb61e038fd9a3f3bf0"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-balance.png",
+    "bytes": 34018,
+    "sha256": "bd257d17a067098c6f53352aca1a5d020f15faefe4aef4b6db79ae2b3b3d4a2d"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-network.png",
+    "bytes": 43593,
+    "sha256": "88b3f999c0729ed26f4e3676eeb006d31c9c3a4b4af0d43d1498dc5f2456b415"
+  },
+  {
+    "path": "shared-assets/p1-energy-refining-margin.png",
+    "bytes": 44360,
+    "sha256": "ed3301f5acacc26a30a0e8ef4ee96bf56a77f087b38661f6dd9cb23f34541edc"
+  },
+  {
+    "path": "shared-assets/p1-energy-refining-process.png",
+    "bytes": 46200,
+    "sha256": "787866ece0b58b709a95dd2bb280957a5a06becb328e712426c479a3a43a12fc"
+  },
+  {
+    "path": "shared-assets/p1-energy-shale-geology.png",
+    "bytes": 39908,
+    "sha256": "646f4a85bcb41eddbef661a7bf488a780393ec4b13f103054415d6bec6955144"
+  },
+  {
+    "path": "shared-assets/p1-energy-shale-treadmill.png",
+    "bytes": 36043,
+    "sha256": "ec1cddf02231c2bbe81fc1178ac5debb83a5c012cafc57fabb1632858ea1d381"
+  },
+  {
+    "path": "shared-assets/p1-energy-spr-delivery.png",
+    "bytes": 44891,
+    "sha256": "4b1cbf2b7abd3b7f75f71627f1a3e188d54a697a9934459347deee81fa03db90"
+  },
+  {
+    "path": "shared-assets/p1-energy-spr-duration.png",
+    "bytes": 40628,
+    "sha256": "43ac2e22ced9615e44d2b5b4caecc1538df6c821215a04a8ce55584d6235fcba"
+  },
+  {
+    "path": "shared-assets/p1-energy-water-cycle.png",
+    "bytes": 52090,
+    "sha256": "baebadb97a07cff6c069fd2ece7b115adf3a91e2c03683babe0c76bb9565962c"
+  },
+  {
+    "path": "shared-assets/p1-energy-water-timing.png",
+    "bytes": 37966,
+    "sha256": "1d02951100ec32280d64533664cc31c761a377db9ead79f113386026055aeeb0"
+  },
+  {
+    "path": "shared-assets/p1-materials-cobalt-chain.png",
+    "bytes": 115348,
+    "sha256": "e2eee5a950713c3b35ad1e162bf6e0224bf4fed4041b035c47a0d7141df63eb3"
+  },
+  {
+    "path": "shared-assets/p1-materials-cobalt-data.png",
+    "bytes": 72047,
+    "sha256": "282ce2140d6ed9268f7860a47b2966169dded4d652935a51fee37d5fcedd45aa"
+  },
+  {
+    "path": "shared-assets/p1-materials-gallium-chain.png",
+    "bytes": 125235,
+    "sha256": "704e0d5312e3fa63e3ddf6f97ccf79b7b435570fe432cefba780894153b531ad"
+  },
+  {
+    "path": "shared-assets/p1-materials-gallium-data.png",
+    "bytes": 70143,
+    "sha256": "00babf0bc95e470f659aaaf9113179a094473b6bc811f5324b87cbd246977a47"
+  },
+  {
+    "path": "shared-assets/p1-materials-germanium-chain.png",
+    "bytes": 128262,
+    "sha256": "209a8104e24809c45cea3d58ef3706759c5a524bffb9aea7d16b594273adc970"
+  },
+  {
+    "path": "shared-assets/p1-materials-germanium-data.png",
+    "bytes": 90249,
+    "sha256": "87c3bd7314bf6aa2e322e191cbc96f164cce65aa71fc8e505f2f6661f3628fe7"
+  },
+  {
+    "path": "shared-assets/p1-materials-graphite-chain.png",
+    "bytes": 128109,
+    "sha256": "77ef5883dc5888810e633667e082dfe8d6537167d28d52f897b51b010a83af40"
+  },
+  {
+    "path": "shared-assets/p1-materials-graphite-data.png",
+    "bytes": 79870,
+    "sha256": "7788e628b3708f4db8ac1f1260cf07e8a00e1392e0b3186b791b9cbfb10f229d"
+  },
+  {
+    "path": "shared-assets/p1-materials-helium-chain.png",
+    "bytes": 105811,
+    "sha256": "b9aef813e7faca59c806605413d26e2877cb1533bca10bb738e9515e6c84f98a"
+  },
+  {
+    "path": "shared-assets/p1-materials-helium-data.png",
+    "bytes": 72420,
+    "sha256": "ced65342560aa9be7a60bfe1c495cc9716fb34f5ac9a9958a4ca925178d5fdc5"
+  },
+  {
+    "path": "shared-assets/p1-materials-high-purity-quartz-chain.png",
+    "bytes": 116002,
+    "sha256": "30dfadcb3c799c8991c4138af533dadf77a8da278a4f405ba55738fe8a0f225f"
+  },
+  {
+    "path": "shared-assets/p1-materials-high-purity-quartz-data.png",
+    "bytes": 74759,
+    "sha256": "89e8481449ab3fe81ee3a21fdbaf6ea631517c8b8d5e71ae1945817d63e4cbdf"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-chain.png",
+    "bytes": 116860,
+    "sha256": "32173f194324b4969a703ab6e58047309c73bee34fdf0bc02a439f3b4475f77d"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-data.png",
+    "bytes": 66375,
+    "sha256": "1a2ae2b88b68da5b7b1aea85074c1018d2683884b3c06502185ff542617606a7"
+  },
+  {
+    "path": "shared-assets/p1-materials-neon-gas-chain.png",
+    "bytes": 114230,
+    "sha256": "0f3f18c3bc9301a293921f4d2d382b10de4e428f415136efcbc45a49e965d824"
+  },
+  {
+    "path": "shared-assets/p1-materials-neon-gas-data.png",
+    "bytes": 60956,
+    "sha256": "6d861991e78e53948152a3f6d58721dbdc0d95f9dc66ffbf04339c6a86cb4efd"
+  },
+  {
+    "path": "shared-assets/p1-materials-nickel-chain.png",
+    "bytes": 117460,
+    "sha256": "3fa4f899b8ccb5c1731737ad49de07c47e9a9829f5a7d14f866a9c5a5bb3c806"
+  },
+  {
+    "path": "shared-assets/p1-materials-nickel-data.png",
+    "bytes": 75875,
+    "sha256": "bae37b16548b647d67d0abf39eacfdf53da59b25beb74dc4fb65b0dbffabe41b"
+  },
+  {
+    "path": "shared-assets/p1-materials-phosphate-rock-chain.png",
+    "bytes": 108286,
+    "sha256": "5e157c1d3f9a5c7bb926bf7742c519ca20e9ab972c4f45069fe20f7694da5fdc"
+  },
+  {
+    "path": "shared-assets/p1-materials-phosphate-rock-data.png",
+    "bytes": 70685,
+    "sha256": "8116b98f6238fbf78b3350f29119c921c28a1b3279355e46f1f2d2723ba642f4"
+  },
+  {
+    "path": "shared-assets/p1-materials-potash-chain.png",
+    "bytes": 117276,
+    "sha256": "2754b19487dcdcbdba7942dcac28e71f82611432fdecf37a199e3a933ff8fb01"
+  },
+  {
+    "path": "shared-assets/p1-materials-potash-data.png",
+    "bytes": 67386,
+    "sha256": "94bce813b594bdf13cf9949fd36aca9f4d8d5d64348b38caf9c27ac0ef79e38b"
+  },
+  {
+    "path": "shared-assets/p1-materials-rare-earths-chain.png",
+    "bytes": 109633,
+    "sha256": "a8b6b8f3528576757b91129414656a44527a5e1912d0cae636637e4f51f62649"
+  },
+  {
+    "path": "shared-assets/p1-materials-rare-earths-data.png",
+    "bytes": 71700,
+    "sha256": "514cb267b9b9cc3d9870f38a1fb11a5b17e39ab9fd107d93fe1a25671c211df7"
+  },
+  {
+    "path": "shared-assets/p1-materials-titanium-chain.png",
+    "bytes": 106512,
+    "sha256": "e835d861964fb027b70c5fac38ec6a0257a5d3b72fac685bb03a00dbc0d690d1"
+  },
+  {
+    "path": "shared-assets/p1-materials-titanium-data.png",
+    "bytes": 70900,
+    "sha256": "6ae80c1fbcc5364bef694821caeb820b287963f56e7f45eec42ce7adcaf64b0b"
+  },
+  {
+    "path": "shared-assets/p1-merchant-aluminium-power.png",
+    "bytes": 67734,
+    "sha256": "f26948dd9fb27697ad8a67ecc9b2790143bc4718de666a39f441c7ab8a080576"
+  },
+  {
+    "path": "shared-assets/p1-merchant-aluminium-process.png",
+    "bytes": 89454,
+    "sha256": "f7cda2ffa98d664fc11e8fe06a7503f434db05ddb4d167ca7a1ad500ad1b6fce"
+  },
+  {
+    "path": "shared-assets/p1-merchant-boom-capacity.png",
+    "bytes": 81993,
+    "sha256": "eb4ce124e30678b1a09a0d679cd65b91423ffb45c03541998a42d6a3c49b0ef7"
+  },
+  {
+    "path": "shared-assets/p1-merchant-boom-timeline.png",
+    "bytes": 105663,
+    "sha256": "8dec2a0d23688acd2fd1512fdd92d365ff2cb6cf5a890cae108215ef50b95bda"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cargill-chain.png",
+    "bytes": 97719,
+    "sha256": "86c2c12a6ef873b998159646c9b2f9ba57e143d4258f320a539da97c538cd940"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cargill-floor.png",
+    "bytes": 69505,
+    "sha256": "44800e1bf652eb9308933a9a4576e5538d7de6f5b7e17c894811b6fb02f13f03"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cbot-hedge.png",
+    "bytes": 66988,
+    "sha256": "b73fab56a44f0c4dcc94c14aa0d9853f7f8c163f0de33eaad06ce1a8b5866048"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cbot-history.png",
+    "bytes": 108016,
+    "sha256": "2e570dcb14b8cd549c29d99092f61a4f76022695d76382273b6ff7c33ac39d1a"
+  },
+  {
+    "path": "shared-assets/p1-merchant-copper-route.png",
+    "bytes": 93875,
+    "sha256": "ae06d22609e96e8b4af7dc4b717d56c11198408cec044b54efa49dd4c34e121d"
+  },
+  {
+    "path": "shared-assets/p1-merchant-copper-yield.png",
+    "bytes": 68044,
+    "sha256": "9d9db1847c79d271937f4f7da11857dbc9c23403e47264f75bc64e44cd81c4d0"
+  },
+  {
+    "path": "shared-assets/p1-merchant-elevator-flow.png",
+    "bytes": 101362,
+    "sha256": "0a9dcfffb62c49f70f11c5161a9b9e0ff5d8f818b68caed0f404599934f25010"
+  },
+  {
+    "path": "shared-assets/p1-merchant-elevator-shrink.png",
+    "bytes": 62565,
+    "sha256": "56c66941c50a39146e46f259e12fc5d59b2ba06708615dd9c94bae9f4b470c35"
+  },
+  {
+    "path": "shared-assets/p1-merchant-glencore-metrics.png",
+    "bytes": 58277,
+    "sha256": "761eb6d4b91722638aefefda94f38a3040a815b394ac04f493be25a21a116978"
+  },
+  {
+    "path": "shared-assets/p1-merchant-glencore-segments.png",
+    "bytes": 106275,
+    "sha256": "1b98143f1993eb4a87e7421edd7c0668d39e10c7415ee4696b2827bb7cf48e01"
+  },
+  {
+    "path": "shared-assets/p1-merchant-gold-carry.png",
+    "bytes": 63125,
+    "sha256": "6a39bcc165b4b63ed2caf9a469adf78d0c2bcd8455e67620ee149098303d41a4"
+  },
+  {
+    "path": "shared-assets/p1-merchant-gold-regimes.png",
+    "bytes": 106145,
+    "sha256": "af926aeb9e0ca9dcd13305332ff0634e907812be33c8ef198bc5c5988e4aeaef"
+  },
+  {
+    "path": "shared-assets/p1-merchant-grain-balance.png",
+    "bytes": 86905,
+    "sha256": "2afd7806d5713167a0eaa1530a1524a2812b1ad42d2545c8d8c62b5ebb72bae2"
+  },
+  {
+    "path": "shared-assets/p1-merchant-grain-stocks.png",
+    "bytes": 52725,
+    "sha256": "ed2f020c9e8d2cae495b7a643d2ee2a321082206b6822e0c82190d03beaa88ab"
+  },
+  {
+    "path": "shared-assets/p1-merchant-iron-content.png",
+    "bytes": 70839,
+    "sha256": "e308dc3b1959b01c3a07cc8cb4daf6f738fd07ee047f376c0ee2813278d79a20"
+  },
+  {
+    "path": "shared-assets/p1-merchant-iron-route.png",
+    "bytes": 101688,
+    "sha256": "1c1185cccb9a4245cd087f2d1ebb26258355fa0158fb0e6d243caf2741c622c7"
+  },
+  {
+    "path": "shared-assets/p1-merchant-lme-basis.png",
+    "bytes": 55398,
+    "sha256": "c430a7ae33066520e88a962f1740b02eebb79356ef1b6a3412d5f5be070d3986"
+  },
+  {
+    "path": "shared-assets/p1-merchant-lme-delivery.png",
+    "bytes": 102962,
+    "sha256": "870023cbdfeb85ab1fbb94ea5fdcb90a12525df0e82c7d66f05b75a9c95bc0d4"
+  },
+  {
+    "path": "shared-assets/p1-merchant-silver-supply.png",
+    "bytes": 103215,
+    "sha256": "ffa34cb4559b66ba8a52afbd636055cf475949b76fd82724ee8826029ff7d011"
+  },
+  {
+    "path": "shared-assets/p1-merchant-silver-uses.png",
+    "bytes": 82616,
+    "sha256": "e4cf5c5ac20f0cd39e7ef48120d3e6f92f522ef50773ff8787b92580551593af"
+  },
+  {
+    "path": "shared-assets/p1-merchant-trafigura-finance.png",
+    "bytes": 95945,
+    "sha256": "5901abe4bd0969c60271eb62a97d0195f75a3dbcf5cdce1022bb972cdde8b404"
+  },
+  {
+    "path": "shared-assets/p1-merchant-trafigura-profit.png",
+    "bytes": 56295,
+    "sha256": "a0657d420e01780183155c3e43e1843ff46c91924a1ef776212258aa98af62ad"
+  },
+  {
+    "path": "shared-assets/p1-merchant-uranium-chain.png",
+    "bytes": 101822,
+    "sha256": "450cb18156d8efc2332997c0c9616b710ba7970e2a08dce9754b4dd477f67914"
+  },
+  {
+    "path": "shared-assets/p1-merchant-uranium-price.png",
+    "bytes": 66285,
+    "sha256": "1e31aa6e00ed4b7e5c47da772e87bdbc77c4bcb9c4deae25a1753da7b6070133"
+  },
+  {
+    "path": "shared-assets/p1-merchant-vitol-flow.png",
+    "bytes": 106518,
+    "sha256": "8b06fac61cd09910c32db06461b3a66f6e100e810fd27c1b23f8219c1de6b9ac"
+  },
+  {
+    "path": "shared-assets/p1-merchant-vitol-volume.png",
+    "bytes": 55465,
+    "sha256": "8111f6e9d96e7e8e7607a776c8a9373096f58160e76bdd728859454056275fe0"
   }
 ]

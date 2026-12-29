@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/asteroid-mining/course.json",
-    "bytes": 3047,
-    "sha256": "786ff395b31f681b78548b68364d56195dd29358802b32fd08bac01b77e4a2e7"
+    "bytes": 3198,
+    "sha256": "53afd3c2bc583fd8a9e8e373ef15478cc2b6ae2578f2f8a54aa9ebddbbc81e94"
   },
   {
     "path": "courses/asteroid-mining/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/asteroid-mining/lessons/004.md",
-    "bytes": 6186,
-    "sha256": "8307c0c491735f56bd1c9b3639ad097fec806ff7c4b567aaaad916fb7b979cb5"
+    "bytes": 7266,
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2"
   },
   {
     "path": "courses/asteroid-mining/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/asteroid-mining/sources.json",
-    "bytes": 1852,
-    "sha256": "a5bd218beb825dd5c003cbd4c10b4333cf16f808aa1708aaac61327a0c589f13"
+    "bytes": 2136,
+    "sha256": "d53d6ed3e4954b32ae8fe917b64adb51b2c047961ea224f3690bdde21d6f302d"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-balance.png",
+    "bytes": 38132,
+    "sha256": "1994d20c41daae269ea50b0309c9eb2223f6dbc0bc7650d0b3d5d211fa111c2a"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-chain.png",
+    "bytes": 44486,
+    "sha256": "e5519ec9787146eb1fc84b2c718f0c78eb15896cdb1a18cab3098138aadf0be8"
   }
 ]

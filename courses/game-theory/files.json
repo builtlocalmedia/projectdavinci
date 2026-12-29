@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/game-theory/course.json",
-    "bytes": 3055,
-    "sha256": "e1fa40648ab935ec237ca708521226fc0f8838ec510f44871c00a0e674a3095c"
+    "bytes": 3191,
+    "sha256": "59ae3e5cd5f16e4c044f37dcf20d4be4ef8a5d9ac5b5563f137c3c5b30e87cda"
   },
   {
     "path": "courses/game-theory/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/game-theory/lessons/004.md",
-    "bytes": 6634,
-    "sha256": "ca9f1be7505117cc96e7782e9ad399dcfedeca57268e27cf179bb4cf66f38f97"
+    "bytes": 6831,
+    "sha256": "2a1f82f234b45818fdcb3cc6e089af4d0de99de9b3d3776f750aed85b89fdf79"
   },
   {
     "path": "courses/game-theory/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/game-theory/sources.json",
-    "bytes": 1796,
-    "sha256": "a63f8cdec12b6db4f1f37c20b78258f859d04e64a4884033b215fc4af4bffcc9"
+    "bytes": 2093,
+    "sha256": "684e482ce94aa36dadab6f0ee3596ba79379fa3b9bf9a04921b3f962f63c30f4"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-cuts.png",
+    "bytes": 32617,
+    "sha256": "f921d927b19609cb7f447566dbc1dbba0fd6df289835f00d521ecd715bdff3e7"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-mechanism.png",
+    "bytes": 48335,
+    "sha256": "1b3901ddbeaf0304a9ee10e1e5f53f6f2a4e6a82a42eccdb61e038fd9a3f3bf0"
   }
 ]

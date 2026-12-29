@@ -3,7 +3,7 @@
   "title": "Photolithography",
   "description": "Patterned light changes resist chemistry so selected areas can be processed.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3836,
+  "estimatedMinutes": 19,
+  "wordCount": 3793,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,8 @@
       "title": "Neon gas",
       "markdown": "courses/photolithography/lessons/004.md",
       "sourceIds": [
-        "source-photolithography-004",
-        "source-photolithography-004-reading-1"
+        "source-photolithography-004-p1-1",
+        "source-photolithography-004-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-neon-gas",
@@ -92,7 +92,10 @@
     "course-chip-fabrication",
     "course-process-nodes"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-materials-neon-gas-chain.png",
+    "shared-assets/p1-materials-neon-gas-data.png"
+  ],
   "sources": "courses/photolithography/sources.json",
   "quizzes": "courses/photolithography/quizzes.json",
   "guideId": "discipline-semiconductors"

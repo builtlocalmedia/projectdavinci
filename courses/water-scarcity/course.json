@@ -3,7 +3,7 @@
   "title": "Water scarcity",
   "description": "Availability varies by location, season, quality and access.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4083,
+  "wordCount": 4141,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,11 @@
       "title": "Freshwater geopolitics",
       "markdown": "courses/water-scarcity/lessons/004.md",
       "sourceIds": [
-        "source-water-scarcity-004",
-        "source-water-scarcity-004-reading-1"
+        "source-water-scarcity-004-p1-1",
+        "source-water-scarcity-004-p1-2",
+        "source-water-scarcity-004-p1-3",
+        "source-water-scarcity-004-p1-4",
+        "source-water-scarcity-004-p1-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-freshwater-geopolitics",
@@ -92,7 +95,10 @@
     "course-container-ship-economics",
     "course-us-freight-rail"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-energy-water-cycle.png",
+    "shared-assets/p1-energy-water-timing.png"
+  ],
   "sources": "courses/water-scarcity/sources.json",
   "quizzes": "courses/water-scarcity/quizzes.json",
   "guideId": "discipline-food-water"

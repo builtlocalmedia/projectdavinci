@@ -1,8 +1,14 @@
 [
   {
-    "id": "source-helium-001",
-    "label": "pubs.usgs.gov",
-    "url": "https://pubs.usgs.gov/publication/sir20255021/full",
+    "id": "source-helium-001-p1-1",
+    "label": "USGS Mineral Commodity Summaries 2026 — Helium and Rare Gases, imports and facility developments",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=101",
+    "lessonId": "lesson-helium-001"
+  },
+  {
+    "id": "source-helium-001-p1-2",
+    "label": "US Department of Energy, DOE Explains — Superconductivity",
+    "url": "https://www.energy.gov/science/doe-explainssuperconductivity",
     "lessonId": "lesson-helium-001"
   },
   {
@@ -12,28 +18,16 @@
     "lessonId": "lesson-helium-002"
   },
   {
-    "id": "source-helium-003",
-    "label": "www.transportation.gov",
-    "url": "https://www.transportation.gov/sites/dot.gov/files/2022-03/EO%2014017%20-%20DOT%20Sectoral%20Supply%20Chain%20Assessment%20-%20Freight%20and%20Logistics_FINAL_508.pdf#page=43",
-    "lessonId": "lesson-helium-003"
-  },
-  {
-    "id": "source-helium-004",
-    "label": "efis.psc.mo.gov",
-    "url": "https://efis.psc.mo.gov/Document/Display/896941#page=6",
-    "lessonId": "lesson-helium-004"
-  },
-  {
-    "id": "source-helium-001-reading-1",
-    "label": "Wikipedia contributors · Helium (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389311509",
-    "lessonId": "lesson-helium-001"
-  },
-  {
     "id": "source-helium-002-reading-1",
     "label": "Wikipedia contributors · Semiconductor device fabrication (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1391297509",
     "lessonId": "lesson-helium-002"
+  },
+  {
+    "id": "source-helium-003",
+    "label": "www.transportation.gov",
+    "url": "https://www.transportation.gov/sites/dot.gov/files/2022-03/EO%2014017%20-%20DOT%20Sectoral%20Supply%20Chain%20Assessment%20-%20Freight%20and%20Logistics_FINAL_508.pdf#page=43",
+    "lessonId": "lesson-helium-003"
   },
   {
     "id": "source-helium-003-reading-1",
@@ -42,9 +36,27 @@
     "lessonId": "lesson-helium-003"
   },
   {
-    "id": "source-helium-004-reading-1",
-    "label": "Wikipedia contributors · Natural gas (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392355106",
+    "id": "source-helium-004-p1-1",
+    "label": "EIA: Natural gas fundamentals and processing",
+    "url": "https://www.eia.gov/energyexplained/natural-gas/",
+    "lessonId": "lesson-helium-004"
+  },
+  {
+    "id": "source-helium-004-p1-2",
+    "label": "EIA: Natural gas delivery and treatment",
+    "url": "https://www.eia.gov/energyexplained/natural-gas/delivery-and-storage.php",
+    "lessonId": "lesson-helium-004"
+  },
+  {
+    "id": "source-helium-004-p1-3",
+    "label": "EIA: US LNG export development, 2016–2026 retrospective",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67224",
+    "lessonId": "lesson-helium-004"
+  },
+  {
+    "id": "source-helium-004-p1-4",
+    "label": "EIA: Natural gas calorific content and energy price conversion",
+    "url": "https://www.eia.gov/tools/faqs/faq.php?id=45&t=8",
     "lessonId": "lesson-helium-004"
   }
 ]

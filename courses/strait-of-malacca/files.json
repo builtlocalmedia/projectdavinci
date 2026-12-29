@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/strait-of-malacca/course.json",
-    "bytes": 3317,
-    "sha256": "aa8f7f970d5292f8558317135cc46ef8b4f7ee7279eba21a735f835a682ddeaa"
+    "bytes": 3471,
+    "sha256": "5e40d6bd456cd3c2e76abd4506c6aaeeb5df1902e23d7c0f2617da911a68b324"
   },
   {
     "path": "courses/strait-of-malacca/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/strait-of-malacca/lessons/004.md",
-    "bytes": 6330,
-    "sha256": "3f39fcb399978cb69527282c19e991492fdf1e50d536d024194a113bf95e7da0"
+    "bytes": 6835,
+    "sha256": "254878f435e2dd1cb69da862141bbb1b3525d0d8802e0e4a4ed839d84f7575c2"
   },
   {
     "path": "courses/strait-of-malacca/quizzes.json",
@@ -31,8 +31,18 @@
   },
   {
     "path": "courses/strait-of-malacca/sources.json",
-    "bytes": 2253,
-    "sha256": "2ff854ab2784af2cebc00f9aa4e7c25298afd95897e8b2ca242c43c064892be8"
+    "bytes": 2799,
+    "sha256": "6cb9d80936038a5fbaf163362d158212a47ea58b49135c0165b358ac1c98af89"
+  },
+  {
+    "path": "shared-assets/p1-energy-spr-delivery.png",
+    "bytes": 44891,
+    "sha256": "4b1cbf2b7abd3b7f75f71627f1a3e188d54a697a9934459347deee81fa03db90"
+  },
+  {
+    "path": "shared-assets/p1-energy-spr-duration.png",
+    "bytes": 40628,
+    "sha256": "43ac2e22ced9615e44d2b5b4caecc1538df6c821215a04a8ce55584d6235fcba"
   },
   {
     "path": "shared-assets/pdv-2.png",
@@ -48,10 +58,5 @@
     "path": "shared-assets/pdv-2100.png",
     "bytes": 69944,
     "sha256": "ad2a966fc5981a56a091ab64a3af01b806d49e680f37ee5a9f7670d5425d9970"
-  },
-  {
-    "path": "shared-assets/pdv-38.png",
-    "bytes": 27406,
-    "sha256": "8fa3ef75d742e93197bc9f1688e3c00d32c3ee849ec0c27eb1510c6480d94f38"
   }
 ]

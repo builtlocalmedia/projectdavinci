@@ -3,7 +3,7 @@
   "title": "Chip export controls",
   "description": "Controls may target equipment, performance levels, destinations or end users.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4135,
+  "wordCount": 4126,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,9 @@
       "title": "Rare earths",
       "markdown": "courses/chip-export-controls/lessons/004.md",
       "sourceIds": [
-        "source-chip-export-controls-004",
-        "source-chip-export-controls-004-reading-1"
+        "source-chip-export-controls-004-p1-1",
+        "source-chip-export-controls-004-p1-2",
+        "source-chip-export-controls-004-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-rare-earths",
@@ -93,7 +94,10 @@
     "course-supply-chain-resilience",
     "course-robotics-and-automation"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-materials-rare-earths-chain.png",
+    "shared-assets/p1-materials-rare-earths-data.png"
+  ],
   "sources": "courses/chip-export-controls/sources.json",
   "quizzes": "courses/chip-export-controls/quizzes.json",
   "guideId": "discipline-semiconductors"

@@ -3,7 +3,7 @@
   "title": "The physical commodity desk",
   "description": "Price a physical cargo, reconcile a hedge and explain why a profitable position can run short of cash.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-commodities"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/desk-7-0.png",
   "chapterCount": 10,
   "lessonCount": 10,
-  "estimatedMinutes": 54,
-  "wordCount": 10675,
+  "estimatedMinutes": 48,
+  "wordCount": 9458,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -102,9 +102,10 @@
       "title": "Commodity market",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/001.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-001-1",
-        "source-study-the-physical-commodity-desk-001-2",
-        "source-study-the-physical-commodity-desk-001-3"
+        "source-study-the-physical-commodity-desk-001-p1-1",
+        "source-study-the-physical-commodity-desk-001-p1-2",
+        "source-study-the-physical-commodity-desk-001-p1-3",
+        "source-study-the-physical-commodity-desk-001-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -118,9 +119,9 @@
       "title": "Futures contract",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/002.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-002-1",
-        "source-study-the-physical-commodity-desk-002-2",
-        "source-study-the-physical-commodity-desk-002-3"
+        "source-study-the-physical-commodity-desk-002-p1-1",
+        "source-study-the-physical-commodity-desk-002-p1-2",
+        "source-study-the-physical-commodity-desk-002-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -135,9 +136,8 @@
       "markdown": "courses/study-the-physical-commodity-desk/lessons/003.md",
       "sourceIds": [
         "source-study-the-physical-commodity-desk-003-1",
-        "source-study-the-physical-commodity-desk-003-2",
-        "source-study-the-physical-commodity-desk-003-3",
-        "source-study-the-physical-commodity-desk-003-4"
+        "source-study-the-physical-commodity-desk-003-p1-2",
+        "source-study-the-physical-commodity-desk-003-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -151,9 +151,9 @@
       "title": "Forward contract",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/004.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-004-1",
-        "source-study-the-physical-commodity-desk-004-2",
-        "source-study-the-physical-commodity-desk-004-3"
+        "source-study-the-physical-commodity-desk-004-p1-1",
+        "source-study-the-physical-commodity-desk-004-p1-2",
+        "source-study-the-physical-commodity-desk-004-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -167,9 +167,8 @@
       "title": "Contango",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/005.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-005-1",
-        "source-study-the-physical-commodity-desk-005-2",
-        "source-study-the-physical-commodity-desk-005-3"
+        "source-study-the-physical-commodity-desk-005-p1-1",
+        "source-study-the-physical-commodity-desk-005-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -183,11 +182,8 @@
       "title": "Backwardation and the value of inventory",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/006.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-006-1",
-        "source-study-the-physical-commodity-desk-006-2",
-        "source-study-the-physical-commodity-desk-006-3",
-        "source-study-the-physical-commodity-desk-006-4",
-        "source-study-the-physical-commodity-desk-006-5"
+        "source-study-the-physical-commodity-desk-006-p1-1",
+        "source-study-the-physical-commodity-desk-006-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -201,11 +197,8 @@
       "title": "Cost of carry",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/007.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-007-1",
-        "source-study-the-physical-commodity-desk-007-2",
-        "source-study-the-physical-commodity-desk-007-3",
-        "source-study-the-physical-commodity-desk-007-4",
-        "source-study-the-physical-commodity-desk-007-5"
+        "source-study-the-physical-commodity-desk-007-p1-1",
+        "source-study-the-physical-commodity-desk-007-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -219,9 +212,8 @@
       "title": "Hedge (finance)",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/008.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-008-1",
-        "source-study-the-physical-commodity-desk-008-2",
-        "source-study-the-physical-commodity-desk-008-3"
+        "source-study-the-physical-commodity-desk-008-p1-1",
+        "source-study-the-physical-commodity-desk-008-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -235,10 +227,9 @@
       "title": "Basis risk and the local cash bid",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/009.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-009-1",
-        "source-study-the-physical-commodity-desk-009-2",
-        "source-study-the-physical-commodity-desk-009-3",
-        "source-study-the-physical-commodity-desk-009-4"
+        "source-study-the-physical-commodity-desk-009-p1-1",
+        "source-study-the-physical-commodity-desk-009-p1-2",
+        "source-study-the-physical-commodity-desk-009-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -252,9 +243,8 @@
       "title": "Margin (finance)",
       "markdown": "courses/study-the-physical-commodity-desk/lessons/010.md",
       "sourceIds": [
-        "source-study-the-physical-commodity-desk-010-1",
-        "source-study-the-physical-commodity-desk-010-2",
-        "source-study-the-physical-commodity-desk-010-3"
+        "source-study-the-physical-commodity-desk-010-p1-1",
+        "source-study-the-physical-commodity-desk-010-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-physical-commodity-desk",
@@ -269,10 +259,26 @@
   ],
   "assets": [
     "shared-assets/desk-7-0.png",
-    "shared-assets/desk-7-1.png",
-    "shared-assets/desk-7-4.png",
-    "shared-assets/desk-7-5.png",
-    "shared-assets/desk-7-8.png"
+    "shared-assets/p1-desk-01-chain.png",
+    "shared-assets/p1-desk-01-economics.png",
+    "shared-assets/p1-desk-02-clearing.png",
+    "shared-assets/p1-desk-02-payoff.png",
+    "shared-assets/p1-desk-03-chain.png",
+    "shared-assets/p1-desk-03-routes.png",
+    "shared-assets/p1-desk-04-timing.png",
+    "shared-assets/p1-desk-04-prices.png",
+    "shared-assets/p1-desk-05-curve.png",
+    "shared-assets/p1-desk-05-carry.png",
+    "shared-assets/p1-desk-06-curve.png",
+    "shared-assets/p1-desk-06-decision.png",
+    "shared-assets/p1-desk-07-cost.png",
+    "shared-assets/p1-desk-07-sensitivity.png",
+    "shared-assets/p1-desk-08-exposure.png",
+    "shared-assets/p1-desk-08-hedge.png",
+    "shared-assets/p1-desk-09-basis.png",
+    "shared-assets/p1-desk-09-realization.png",
+    "shared-assets/p1-desk-10-value.png",
+    "shared-assets/p1-desk-10-cash.png"
   ],
   "sources": "courses/study-the-physical-commodity-desk/sources.json",
   "quizzes": "courses/study-the-physical-commodity-desk/quizzes.json",

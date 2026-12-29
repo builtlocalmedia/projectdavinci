@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/potash/course.json",
-    "bytes": 3004,
-    "sha256": "ca11b58a5c998ced4cf5e6ecfe6655416076950b1844424cc891e938e6be9855"
+    "bytes": 3107,
+    "sha256": "b2df3032aa2cd65fd95baeb2ec9098b305db9e35395618f01ce49a2ce720e7ca"
   },
   {
     "path": "courses/potash/lessons/001.md",
-    "bytes": 6224,
-    "sha256": "19e6dcad0a7f5aa0c5101430923d174e9588341a68c26d2b84250e400a084f97"
+    "bytes": 6364,
+    "sha256": "88eb124a8c46f553130b48b2aad56b502579727dc4b32774d39f4d541b88266c"
   },
   {
     "path": "courses/potash/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/potash/sources.json",
-    "bytes": 1705,
-    "sha256": "82d4b661bbad3500f9cc095a88f4577c950bf4a172d8d645615e42ed5967fedb"
+    "bytes": 1866,
+    "sha256": "23296c7f5b4ad7015d63ebd7463a7e3f3c963635a1768ef0cee6fefc7fa9d505"
+  },
+  {
+    "path": "shared-assets/p1-materials-potash-chain.png",
+    "bytes": 117276,
+    "sha256": "2754b19487dcdcbdba7942dcac28e71f82611432fdecf37a199e3a933ff8fb01"
+  },
+  {
+    "path": "shared-assets/p1-materials-potash-data.png",
+    "bytes": 67386,
+    "sha256": "94bce813b594bdf13cf9949fd36aca9f4d8d5d64348b38caf9c27ac0ef79e38b"
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/rare-earths/course.json",
-    "bytes": 3206,
-    "sha256": "b2c0fc6810a9c2378550bb2b46c80f42f38b5228fe3d001b60ab8ce49a1dd230"
+    "bytes": 3358,
+    "sha256": "12d8e906b857e92e390b5ac3ac0522bc07f640481ca750260b4d15cabd22395b"
   },
   {
     "path": "courses/rare-earths/lessons/001.md",
-    "bytes": 6533,
-    "sha256": "82fefd00ff1d6298648192b5aaf8978b18ef2fc6b5a6fbb311fcaf0b4f87b32b"
+    "bytes": 7226,
+    "sha256": "8255dc4b71cb7d5e6caac8b60b1c3eadbb6cb760594f571bd8eb0661fb4bad15"
   },
   {
     "path": "courses/rare-earths/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/rare-earths/sources.json",
-    "bytes": 2244,
-    "sha256": "6bf93993723c8f70cbd5b22e218047d3ae13c2dafc8b87f6ea91bf37b7d5d81f"
+    "bytes": 2673,
+    "sha256": "379e3057a65be70890be0bfadb282d1df5f8e678165fc8fa686e497b367fcc0e"
+  },
+  {
+    "path": "shared-assets/p1-materials-rare-earths-chain.png",
+    "bytes": 109633,
+    "sha256": "a8b6b8f3528576757b91129414656a44527a5e1912d0cae636637e4f51f62649"
+  },
+  {
+    "path": "shared-assets/p1-materials-rare-earths-data.png",
+    "bytes": 71700,
+    "sha256": "514cb267b9b9cc3d9870f38a1fb11a5b17e39ab9fd107d93fe1a25671c211df7"
   }
 ]

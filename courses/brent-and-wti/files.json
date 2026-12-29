@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/brent-and-wti/course.json",
-    "bytes": 3009,
-    "sha256": "599b1541d96cf711754e9928eaa85b405583c1b86408fc607f8002d251cea04b"
+    "bytes": 3527,
+    "sha256": "3214ee1ede1ebc9bf373956877d5d5d2d3ad25a9b137873aa5738b6ba116e6a5"
   },
   {
     "path": "courses/brent-and-wti/lessons/001.md",
-    "bytes": 6531,
-    "sha256": "0c88f0040adfddcf38e63381fb41b6145a9419344a320c444f58871a479cb289"
+    "bytes": 6472,
+    "sha256": "1e8f1fd19d7decf7d56278ee4f57d257f57dac19eab4f5397735450cf2e7c7ea"
   },
   {
     "path": "courses/brent-and-wti/lessons/002.md",
-    "bytes": 6186,
-    "sha256": "8307c0c491735f56bd1c9b3639ad097fec806ff7c4b567aaaad916fb7b979cb5"
+    "bytes": 7266,
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2"
   },
   {
     "path": "courses/brent-and-wti/lessons/003.md",
-    "bytes": 6593,
-    "sha256": "2764f4e7784621261a2b3699a8e7f22861c1b725eff0f7efea51e58905976e6c"
+    "bytes": 7079,
+    "sha256": "d6f0f6f48dcc73b46e0179048fbef8a883b6b178f60f1f6f2cb5f3abebde697f"
   },
   {
     "path": "courses/brent-and-wti/lessons/004.md",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/brent-and-wti/sources.json",
-    "bytes": 1785,
-    "sha256": "b286d45a765142131ddf61fb42b5c635034fcd47c7ac524174ca1b6762942846"
+    "bytes": 3130,
+    "sha256": "c79a05eb6836a8f7b75b37a094baed22a6727df2f90ac7ae3c64f3825e49e090"
+  },
+  {
+    "path": "shared-assets/p1-energy-benchmark-cost.png",
+    "bytes": 32132,
+    "sha256": "22d6cba9303101ebfd473dfeff35f2a5085ed0eca58080dfbe60112f6f755d58"
+  },
+  {
+    "path": "shared-assets/p1-energy-benchmark-links.png",
+    "bytes": 41212,
+    "sha256": "011c72eb03142e22ae93869b4b5e4ba373e39a168a6f58479da926ddf95cc5e8"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-balance.png",
+    "bytes": 38132,
+    "sha256": "1994d20c41daae269ea50b0309c9eb2223f6dbc0bc7650d0b3d5d211fa111c2a"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-chain.png",
+    "bytes": 44486,
+    "sha256": "e5519ec9787146eb1fc84b2c718f0c78eb15896cdb1a18cab3098138aadf0be8"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-balance.png",
+    "bytes": 34018,
+    "sha256": "bd257d17a067098c6f53352aca1a5d020f15faefe4aef4b6db79ae2b3b3d4a2d"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-network.png",
+    "bytes": 43593,
+    "sha256": "88b3f999c0729ed26f4e3676eeb006d31c9c3a4b4af0d43d1498dc5f2456b415"
   }
 ]

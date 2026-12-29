@@ -3,7 +3,7 @@
   "title": "Asteroid mining",
   "description": "Resource estimates based on terrestrial prices omit extraction, transport and demand effects.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-space"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4003,
+  "wordCount": 4095,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,9 @@
       "title": "Oil markets",
       "markdown": "courses/asteroid-mining/lessons/004.md",
       "sourceIds": [
-        "source-asteroid-mining-004",
-        "source-asteroid-mining-004-reading-1"
+        "source-asteroid-mining-004-p1-1",
+        "source-asteroid-mining-004-p1-2",
+        "source-asteroid-mining-004-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -92,7 +93,10 @@
     "course-planetary-defense",
     "course-space-solar-power"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-energy-oil-market-chain.png",
+    "shared-assets/p1-energy-oil-market-balance.png"
+  ],
   "sources": "courses/asteroid-mining/sources.json",
   "quizzes": "courses/asteroid-mining/quizzes.json",
   "guideId": "discipline-space"

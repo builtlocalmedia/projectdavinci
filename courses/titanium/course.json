@@ -3,7 +3,7 @@
   "title": "Titanium",
   "description": "Titanium ore has pigment and metal pathways. Aerospace requires qualified metal products.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3983,
+  "wordCount": 3871,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Titanium",
       "markdown": "courses/titanium/lessons/001.md",
       "sourceIds": [
-        "source-titanium-001",
-        "source-titanium-001-reading-1"
+        "source-titanium-001-p1-1",
+        "source-titanium-001-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-titanium",
@@ -92,7 +92,10 @@
     "course-copper",
     "course-lithium"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-materials-titanium-chain.png",
+    "shared-assets/p1-materials-titanium-data.png"
+  ],
   "sources": "courses/titanium/sources.json",
   "quizzes": "courses/titanium/quizzes.json",
   "guideId": "discipline-critical-materials"

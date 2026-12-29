@@ -3,7 +3,7 @@
   "title": "European energy security",
   "description": "European storage shifts gas from summer to winter while imports replenish it.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4247,
+  "estimatedMinutes": 21,
+  "wordCount": 4042,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,10 @@
       "title": "Gas pipelines",
       "markdown": "courses/european-energy-security/lessons/002.md",
       "sourceIds": [
-        "source-european-energy-security-002",
-        "source-european-energy-security-002-reading-1"
+        "source-european-energy-security-002-p1-1",
+        "source-european-energy-security-002-p1-2",
+        "source-european-energy-security-002-p1-3",
+        "source-european-energy-security-002-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -62,8 +64,8 @@
       "title": "Liquefied natural gas",
       "markdown": "courses/european-energy-security/lessons/003.md",
       "sourceIds": [
-        "source-european-energy-security-003",
-        "source-european-energy-security-003-reading-1"
+        "source-european-energy-security-003-p1-1",
+        "source-european-energy-security-003-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-liquefied-natural-gas",
@@ -99,7 +101,11 @@
     "shared-assets/wave3-market-primary-stack.png",
     "shared-assets/wave3-market-primary-network.png",
     "shared-assets/audit-europe-flow.png",
-    "shared-assets/audit-europe-refill.png"
+    "shared-assets/audit-europe-refill.png",
+    "shared-assets/p1-energy-pipeline-network.png",
+    "shared-assets/p1-energy-pipeline-balance.png",
+    "shared-assets/p1-energy-lng-chain.png",
+    "shared-assets/p1-energy-lng-energy.png"
   ],
   "sources": "courses/european-energy-security/sources.json",
   "quizzes": "courses/european-energy-security/quizzes.json",

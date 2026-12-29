@@ -3,7 +3,7 @@
   "title": "Silicon wafers",
   "description": "Crystal growth, slicing and polishing prepare a flat substrate.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-semiconductors"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4253,
+  "estimatedMinutes": 21,
+  "wordCount": 4159,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,9 +46,8 @@
       "title": "High purity quartz",
       "markdown": "courses/silicon-wafers/lessons/002.md",
       "sourceIds": [
-        "source-silicon-wafers-002",
-        "source-silicon-wafers-002-reading-1",
-        "source-silicon-wafers-002-reading-2"
+        "source-silicon-wafers-002-p1-1",
+        "source-silicon-wafers-002-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-high-purity-quartz",
@@ -96,7 +95,9 @@
   ],
   "assets": [
     "shared-assets/pdv-133.png",
-    "shared-assets/pdv-138.png"
+    "shared-assets/pdv-138.png",
+    "shared-assets/p1-materials-high-purity-quartz-chain.png",
+    "shared-assets/p1-materials-high-purity-quartz-data.png"
   ],
   "sources": "courses/silicon-wafers/sources.json",
   "quizzes": "courses/silicon-wafers/quizzes.json",

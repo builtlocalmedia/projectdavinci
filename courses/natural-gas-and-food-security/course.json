@@ -3,7 +3,7 @@
   "title": "Natural gas and food security",
   "description": "Natural gas commonly provides both energy and hydrogen feedstock for ammonia production.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3858,
+  "wordCount": 3855,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,10 @@
       "title": "Natural gas production",
       "markdown": "courses/natural-gas-and-food-security/lessons/002.md",
       "sourceIds": [
-        "source-natural-gas-and-food-security-002",
-        "source-natural-gas-and-food-security-002-reading-1"
+        "source-natural-gas-and-food-security-002-p1-1",
+        "source-natural-gas-and-food-security-002-p1-2",
+        "source-natural-gas-and-food-security-002-p1-3",
+        "source-natural-gas-and-food-security-002-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -92,7 +94,10 @@
     "course-haber-bosch-process",
     "course-fertilizer-production"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-energy-gas-production.png",
+    "shared-assets/p1-energy-gas-heating.png"
+  ],
   "sources": "courses/natural-gas-and-food-security/sources.json",
   "quizzes": "courses/natural-gas-and-food-security/quizzes.json",
   "guideId": "discipline-food-water"

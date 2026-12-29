@@ -1,0 +1,22 @@
+# Metals, grain and merchant house — source and teaching review
+29 December 2026. The 15 canonical chapters are newly authored; 30 original PNGs use invented calculated examples or clearly labelled dated public figures. The figures can be rebuilt with `python examples/priority1-metals-grain/render.py`. Full contact sheets were inspected; the clipped smaller-crop label and effective-price wording were corrected. No third-party art was copied.
+
+| Chapter | Checked evidence and contextual limitations |
+|---|---|
+| Metals 1 | LME copper specification: Grade A, 25 tonnes, USD/t, daily/weekly/monthly prompts; March 8, 2022 suspension notice is a direct historical record, not an account of all causes or parties. Benchmark versus local price is fictional. |
+| Metals 2 | USGS MCS 2026 copper commodity entry distinguishes mine and refined output; sulfide and oxide routes are qualitative overviews. Recovery, grade decline and concentrate examples use invented inputs and neglect other losses unless noted. |
+| Metals 3 | Federal Reserve History, August 1971 convertibility suspension; FRED DFII10 is a market measure of real yield, not a prediction of gold prices. Income and currency examples invented. |
+| Metals 4 | USGS MCS 2026 silver, pp. 176–177; US 2025 end-use estimates 25/19/18/15/14/6/3%, 4 primary silver mines and 31 by/co-product operations. US estimates are not global market data. |
+| Metals 5 | EIA uranium marketing Table 7 revised 2025: all material types spot 5,998 thousand lb at $75.83; long-term 40,854 at $55.91; total 46,852 at $58.46; $76.01 specific to U3O8 row. Table 8 newly signed contracts is a different measure. Portfolio example fictional, excludes downstream services. |
+| Metals 6 | DOE aluminum production energy theoretical study (historical technical explanation, not current performance); USGS MCS bauxite/aluminum. Electricity and emissions figures fictional. Direct process and purchased-electricity emissions treated separately. |
+| Metals 7 | USGS MCS 2026 iron ore pp. 112–113, approximately 98% of US usable iron ore products used in steelmaking. Grade, moisture, dry/wet price and freight figures illustrative. |
+| Grain 1 | CME history of Midwest grain commerce, 1848 CBOT, 1865 standardized futures; current margin/settlement mechanisms generalized, not a current contract rulebook. Basis assumptions illustrative. |
+| Grain 2 | University of Minnesota Extension wheat and barley storage, temperature/moisture migration and aeration guidance. Conceptual mechanism, not an operating procedure or specific safe-storage prescription. |
+| Grain 3 | USDA ERS Feed Grains Database supply and demand accounting and documentation. Hypothetical marketing year, stocks-to-use denominator explicit; delivered freight examples invented. |
+| Grain 4 | Cargill 2025 company impact report p. 3, 1865 Iowa warehouse; company-reported value chain, not an endorsement or audited comparative profitability claim. |
+| Grain 5 | Glencore 2025 preliminary results: group adjusted EBITDA $13.5bn, industrial $9.9bn, marketing adjusted EBIT $2.9bn and net funding $39.4bn. Non-IFRS adjustments and EBIT/EBITDA not interchangeable. Corporate timeline 2011 listing and 2013 Xstrata merger. DOJ 2022 guilty pleas. |
+| Grain 6 | Trafigura 2026 annual results (8 December 2026), FY ending September 30, $330.8bn/$8.3bn 2026 revenue/net profit and $240.3bn/$2.7bn 2025. 2026 financing prospectus group history, private ownership; DOJ March 2024 legal resolution. |
+| Grain 7 | Vitol 2025 volumes and review, self-reported 2024 and 2025 crude/product delivered flows 7.2 and 8.0 mbpd, turnover $343bn and refining capacity 1.2 mbpd in 2025, 60th anniversary in 2026. DOJ December 2020 US affiliate resolution. Volumes are not upstream production. |
+| Grain 8 | World Bank oil supply management historical overview, China/India supercycle discussion, October 2014 Commodity Markets Outlook. Selected price landmarks, no continuous series or annual average asserted; other commodity cycles differ. |
+
+Source excerpts were opened for key dated quantitative and historical claims; supplemental technical explanations are established physical/commercial mechanisms and selected institutional references. No live-price claims or individual investment advice. Not an external subject-matter expert review. Worked numeric checks are in the integration checker; financial results are company-reported, and not necessarily comparable across firms.

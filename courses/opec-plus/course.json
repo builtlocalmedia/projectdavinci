@@ -3,7 +3,7 @@
   "title": "OPEC plus",
   "description": "OPEC+ coordinates production targets among participating exporters.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4025,
+  "wordCount": 4031,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "OPEC plus",
       "markdown": "courses/opec-plus/lessons/001.md",
       "sourceIds": [
-        "source-opec-plus-001",
-        "source-opec-plus-001-reading-1"
+        "source-opec-plus-001-p1-1",
+        "source-opec-plus-001-p1-2",
+        "source-opec-plus-001-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-opec-plus",
@@ -46,8 +47,9 @@
       "title": "Oil markets",
       "markdown": "courses/opec-plus/lessons/002.md",
       "sourceIds": [
-        "source-opec-plus-002",
-        "source-opec-plus-002-reading-1"
+        "source-opec-plus-002-p1-1",
+        "source-opec-plus-002-p1-2",
+        "source-opec-plus-002-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -61,8 +63,10 @@
       "title": "Strategic petroleum reserves",
       "markdown": "courses/opec-plus/lessons/003.md",
       "sourceIds": [
-        "source-opec-plus-003",
-        "source-opec-plus-003-reading-1"
+        "source-opec-plus-003-p1-1",
+        "source-opec-plus-003-p1-2",
+        "source-opec-plus-003-p1-3",
+        "source-opec-plus-003-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strategic-petroleum-reserves",
@@ -93,7 +97,12 @@
     "course-sovereign-wealth-funds"
   ],
   "assets": [
-    "shared-assets/pdv-38.png"
+    "shared-assets/p1-energy-opec-mechanism.png",
+    "shared-assets/p1-energy-opec-cuts.png",
+    "shared-assets/p1-energy-oil-market-chain.png",
+    "shared-assets/p1-energy-oil-market-balance.png",
+    "shared-assets/p1-energy-spr-duration.png",
+    "shared-assets/p1-energy-spr-delivery.png"
   ],
   "sources": "courses/opec-plus/sources.json",
   "quizzes": "courses/opec-plus/quizzes.json",

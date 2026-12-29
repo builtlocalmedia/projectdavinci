@@ -3,7 +3,7 @@
   "title": "Grain, storage and the merchant house",
   "description": "Follow harvests into storage and study how commodity merchants earn, finance and protect a spread.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-commodities"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 41,
-  "wordCount": 8003,
+  "estimatedMinutes": 32,
+  "wordCount": 6225,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,9 +88,8 @@
       "title": "Chicago Board of Trade",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/001.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-001-1",
-        "source-study-grain-storage-and-the-merchant-house-001-2",
-        "source-study-grain-storage-and-the-merchant-house-001-3"
+        "source-study-grain-storage-and-the-merchant-house-001-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-001-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -104,8 +103,8 @@
       "title": "Grain elevator",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/002.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-002-1",
-        "source-study-grain-storage-and-the-merchant-house-002-2"
+        "source-study-grain-storage-and-the-merchant-house-002-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-002-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -119,8 +118,8 @@
       "title": "Grain trade",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/003.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-003-1",
-        "source-study-grain-storage-and-the-merchant-house-003-2"
+        "source-study-grain-storage-and-the-merchant-house-003-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-003-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -134,8 +133,8 @@
       "title": "Cargill",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/004.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-004-1",
-        "source-study-grain-storage-and-the-merchant-house-004-2"
+        "source-study-grain-storage-and-the-merchant-house-004-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-004-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -149,8 +148,10 @@
       "title": "Glencore",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/005.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-005-1",
-        "source-study-grain-storage-and-the-merchant-house-005-2"
+        "source-study-grain-storage-and-the-merchant-house-005-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-005-p1-2",
+        "source-study-grain-storage-and-the-merchant-house-005-p1-3",
+        "source-study-grain-storage-and-the-merchant-house-005-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -164,8 +165,10 @@
       "title": "Trafigura",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/006.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-006-1",
-        "source-study-grain-storage-and-the-merchant-house-006-2"
+        "source-study-grain-storage-and-the-merchant-house-006-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-006-p1-2",
+        "source-study-grain-storage-and-the-merchant-house-006-p1-3",
+        "source-study-grain-storage-and-the-merchant-house-006-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -179,8 +182,8 @@
       "title": "Vitol",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/007.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-007-1",
-        "source-study-grain-storage-and-the-merchant-house-007-2"
+        "source-study-grain-storage-and-the-merchant-house-007-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-007-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -194,8 +197,9 @@
       "title": "2000s commodities boom",
       "markdown": "courses/study-grain-storage-and-the-merchant-house/lessons/008.md",
       "sourceIds": [
-        "source-study-grain-storage-and-the-merchant-house-008-1",
-        "source-study-grain-storage-and-the-merchant-house-008-2"
+        "source-study-grain-storage-and-the-merchant-house-008-p1-1",
+        "source-study-grain-storage-and-the-merchant-house-008-p1-2",
+        "source-study-grain-storage-and-the-merchant-house-008-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-grain-storage-and-the-merchant-house",
@@ -209,7 +213,22 @@
     "course-study-trading-metals-and-minerals"
   ],
   "assets": [
-    "shared-assets/desk-10-2.png"
+    "shared-assets/p1-merchant-cbot-history.png",
+    "shared-assets/p1-merchant-cbot-hedge.png",
+    "shared-assets/p1-merchant-elevator-flow.png",
+    "shared-assets/p1-merchant-elevator-shrink.png",
+    "shared-assets/p1-merchant-grain-balance.png",
+    "shared-assets/p1-merchant-grain-stocks.png",
+    "shared-assets/p1-merchant-cargill-chain.png",
+    "shared-assets/p1-merchant-cargill-floor.png",
+    "shared-assets/p1-merchant-glencore-segments.png",
+    "shared-assets/p1-merchant-glencore-metrics.png",
+    "shared-assets/p1-merchant-trafigura-finance.png",
+    "shared-assets/p1-merchant-trafigura-profit.png",
+    "shared-assets/p1-merchant-vitol-flow.png",
+    "shared-assets/p1-merchant-vitol-volume.png",
+    "shared-assets/p1-merchant-boom-timeline.png",
+    "shared-assets/p1-merchant-boom-capacity.png"
   ],
   "sources": "courses/study-grain-storage-and-the-merchant-house/sources.json",
   "quizzes": "courses/study-grain-storage-and-the-merchant-house/quizzes.json",

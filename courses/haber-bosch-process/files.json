@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/haber-bosch-process/course.json",
-    "bytes": 3259,
-    "sha256": "de1de3f6aeb8e736943642b6479af8d11acae2bd38b7c98b47e6a39adc6e3b70"
+    "bytes": 3648,
+    "sha256": "83f785dd96fbf65666b71b202369a8d88c305d5dba45046200a5522150a5edf7"
   },
   {
     "path": "courses/haber-bosch-process/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/haber-bosch-process/lessons/002.md",
-    "bytes": 6310,
-    "sha256": "3d26df494b5b5a99b296df8eadac03b4c243d350853b3297810e4dcb04b5f536"
+    "bytes": 6796,
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4"
   },
   {
     "path": "courses/haber-bosch-process/lessons/003.md",
-    "bytes": 6828,
-    "sha256": "d07eef67d68ada0c265d0335f6bedc73c14b5d6d91183fb0378f3c8f63be3c98"
+    "bytes": 7070,
+    "sha256": "dbcfa94a8f708967f7340685427675c9198754e4ef36a1860479c17593ad441f"
   },
   {
     "path": "courses/haber-bosch-process/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/haber-bosch-process/sources.json",
-    "bytes": 1979,
-    "sha256": "5a04d6d960c03a81196ee040445505366e68cc93a21762b35ecc497c61dd6f18"
+    "bytes": 3102,
+    "sha256": "5ef7b484cb8a261344f650fde1a11bbebc943f33432901b5c17085f9a902b765"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-heating.png",
+    "bytes": 35112,
+    "sha256": "41d5f32acf6a910d89f03b7fe020d92ed6aadb8ac1aa7074771eb193ef93f57e"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-production.png",
+    "bytes": 45664,
+    "sha256": "7077cc628ff2fdac10d7584acb2cfe8c5c53c739e14ba6ea71d919ce3409ba6a"
+  },
+  {
+    "path": "shared-assets/p1-energy-hydrogen-cost.png",
+    "bytes": 44385,
+    "sha256": "847d64beff0c88c154835566cf074dce83f5f933da423cccfc3c286b336826ce"
+  },
+  {
+    "path": "shared-assets/p1-energy-hydrogen-pathways.png",
+    "bytes": 43593,
+    "sha256": "7d58a76b8036104dd0c4bc46002e22a144dd942bfb5012aa7b4ed5687c5e518f"
   }
 ]

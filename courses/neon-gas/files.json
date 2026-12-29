@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/neon-gas/course.json",
-    "bytes": 3043,
-    "sha256": "e19f9cecb2c91df6084319ee5a0449ffbe65bf1898f13247e919a7b37eaea357"
+    "bytes": 3150,
+    "sha256": "fc7bf19d0ff8fbdd4deb04646e0ef55c4de38891038adf2feb508cceb36a5de1"
   },
   {
     "path": "courses/neon-gas/lessons/001.md",
-    "bytes": 5993,
-    "sha256": "3c64bef304c9716a64986a16e2fe75f3b97f1e1dbabcc2799a5178e3da4f50be"
+    "bytes": 6624,
+    "sha256": "ac85fdb42bcc2342c917720a47a226b9e0176f5b259f383d0ce337a2b42dcc01"
   },
   {
     "path": "courses/neon-gas/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/neon-gas/sources.json",
-    "bytes": 2202,
-    "sha256": "7970e1f0523c4fc7838f70b080737ab515a8f5468c3e61e5eb7260344762a973"
+    "bytes": 2330,
+    "sha256": "789a2245fc00c09c38245f1d4a201f60e71a11f89432fd24b0d16299979d65d3"
+  },
+  {
+    "path": "shared-assets/p1-materials-neon-gas-chain.png",
+    "bytes": 114230,
+    "sha256": "0f3f18c3bc9301a293921f4d2d382b10de4e428f415136efcbc45a49e965d824"
+  },
+  {
+    "path": "shared-assets/p1-materials-neon-gas-data.png",
+    "bytes": 60956,
+    "sha256": "6d861991e78e53948152a3f6d58721dbdc0d95f9dc66ffbf04339c6a86cb4efd"
   }
 ]

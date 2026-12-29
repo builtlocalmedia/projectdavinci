@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/materials-science/course.json",
-    "bytes": 3219,
-    "sha256": "5eace939948d41e9d43760a207f4c15fd52bc463e0a4c48254918ec3b4f444c3"
+    "bytes": 3326,
+    "sha256": "47fdd82ff37f3c801de054c8a2f6b214c783eea9fe9068f7d00470cb218eb302"
   },
   {
     "path": "courses/materials-science/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/materials-science/lessons/003.md",
-    "bytes": 6697,
-    "sha256": "bf7853ca1399325f761a284195a961716b1ff04b2909798ee0e932dc0ba70302"
+    "bytes": 6621,
+    "sha256": "63c0f4fffe33196a56d79e39caee2d27003442187eb3d7cd88bae4a41c06ffd5"
   },
   {
     "path": "courses/materials-science/lessons/004.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/materials-science/sources.json",
-    "bytes": 1828,
-    "sha256": "1e00e8f58ee884430b9f4c4a8353210156329de23d1bf46d6b7332b6ffdbc292"
+    "bytes": 1885,
+    "sha256": "36f78e8f12fffc2456161631a33d4e09ea28b0331abd3cbd3117758a18b6d0ae"
+  },
+  {
+    "path": "shared-assets/p1-materials-titanium-chain.png",
+    "bytes": 106512,
+    "sha256": "e835d861964fb027b70c5fac38ec6a0257a5d3b72fac685bb03a00dbc0d690d1"
+  },
+  {
+    "path": "shared-assets/p1-materials-titanium-data.png",
+    "bytes": 70900,
+    "sha256": "6ae80c1fbcc5364bef694821caeb820b287963f56e7f45eec42ce7adcaf64b0b"
   }
 ]

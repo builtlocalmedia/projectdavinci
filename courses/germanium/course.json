@@ -3,7 +3,7 @@
   "title": "Germanium",
   "description": "Germanium recovered from some zinc streams contributes to optical fibers and infrared optics.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4170,
+  "wordCount": 4030,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Germanium",
       "markdown": "courses/germanium/lessons/001.md",
       "sourceIds": [
-        "source-germanium-001",
-        "source-germanium-001-reading-1"
+        "source-germanium-001-p1-1",
+        "source-germanium-001-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-germanium",
@@ -93,7 +93,10 @@
     "course-uranium",
     "course-graphite"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-materials-germanium-chain.png",
+    "shared-assets/p1-materials-germanium-data.png"
+  ],
   "sources": "courses/germanium/sources.json",
   "quizzes": "courses/germanium/quizzes.json",
   "guideId": "discipline-critical-materials"

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/photolithography/course.json",
-    "bytes": 3075,
-    "sha256": "b86c7bdfa685357543b7b962dfd58138f775c3be6c9e65401364df15cda72616"
+    "bytes": 3182,
+    "sha256": "2f4a14878abd35b5f2951cc7b2707b2c446defa697197cc4d1ce330462f8ca7e"
   },
   {
     "path": "courses/photolithography/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/photolithography/lessons/004.md",
-    "bytes": 5993,
-    "sha256": "3c64bef304c9716a64986a16e2fe75f3b97f1e1dbabcc2799a5178e3da4f50be"
+    "bytes": 6624,
+    "sha256": "ac85fdb42bcc2342c917720a47a226b9e0176f5b259f383d0ce337a2b42dcc01"
   },
   {
     "path": "courses/photolithography/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/photolithography/sources.json",
-    "bytes": 1908,
-    "sha256": "48fca0410103e1637c855b0d66d74c601a9e26112411c6ce25c6252a024be661"
+    "bytes": 2036,
+    "sha256": "7256747f11a1bfc77e211cf3266ba536a22e30138a4692f71e8b39dc0e63f6d1"
+  },
+  {
+    "path": "shared-assets/p1-materials-neon-gas-chain.png",
+    "bytes": 114230,
+    "sha256": "0f3f18c3bc9301a293921f4d2d382b10de4e428f415136efcbc45a49e965d824"
+  },
+  {
+    "path": "shared-assets/p1-materials-neon-gas-data.png",
+    "bytes": 60956,
+    "sha256": "6d861991e78e53948152a3f6d58721dbdc0d95f9dc66ffbf04339c6a86cb4efd"
   }
 ]

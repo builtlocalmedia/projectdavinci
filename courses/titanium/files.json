@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/titanium/course.json",
-    "bytes": 3020,
-    "sha256": "107ee13adeb84cd5cfd4493b888404d6ae157c24eaf3c8c49b05368e5137a47e"
+    "bytes": 3127,
+    "sha256": "b198d9ecb25b8cefe36813ca72457d27decb135353b20534d1987b9d1ba2c301"
   },
   {
     "path": "courses/titanium/lessons/001.md",
-    "bytes": 6697,
-    "sha256": "bf7853ca1399325f761a284195a961716b1ff04b2909798ee0e932dc0ba70302"
+    "bytes": 6621,
+    "sha256": "63c0f4fffe33196a56d79e39caee2d27003442187eb3d7cd88bae4a41c06ffd5"
   },
   {
     "path": "courses/titanium/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/titanium/sources.json",
-    "bytes": 1823,
-    "sha256": "cf5adbb2a2a6ae10e9d344fded4e3b29d29620c3f177a7c931a9415a0037f806"
+    "bytes": 1880,
+    "sha256": "111c25440c1eb6806bbf69ae2d278f7a33b10139df44a8895261a9b861df24ac"
+  },
+  {
+    "path": "shared-assets/p1-materials-titanium-chain.png",
+    "bytes": 106512,
+    "sha256": "e835d861964fb027b70c5fac38ec6a0257a5d3b72fac685bb03a00dbc0d690d1"
+  },
+  {
+    "path": "shared-assets/p1-materials-titanium-data.png",
+    "bytes": 70900,
+    "sha256": "6ae80c1fbcc5364bef694821caeb820b287963f56e7f45eec42ce7adcaf64b0b"
   }
 ]

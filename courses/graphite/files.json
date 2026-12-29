@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/graphite/course.json",
-    "bytes": 3210,
-    "sha256": "0538148f310dd4cedcc3ac51267e5e146b6a034879b727e9be2de7f593381d50"
+    "bytes": 3458,
+    "sha256": "2fe145a4615f7532a89d4241361f383ed00452cdec25da99e31f888b277fc94b"
   },
   {
     "path": "courses/graphite/lessons/001.md",
-    "bytes": 6398,
-    "sha256": "7df9bcdd6cec05412244f3c83d9434c7289aa0c7c699a63847066b997c088ece"
+    "bytes": 6749,
+    "sha256": "fcc38ba391da69825eebbce8b0ca1d07c9c1b11cc1e52b702cb4104915490a8a"
   },
   {
     "path": "courses/graphite/lessons/002.md",
-    "bytes": 6400,
-    "sha256": "f5d30a030ebdd44989ca8afc80e248f8f29a9d9050b0f5b992fd73de5a458854"
+    "bytes": 7575,
+    "sha256": "7c42853c4677e2f6747b8335de3bd26144d7c0103aa700e4694ac0c71df5ed79"
   },
   {
     "path": "courses/graphite/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/graphite/sources.json",
-    "bytes": 2463,
-    "sha256": "70093c2383730994658c447485fd05ce1d498b33c9e1463d9d84ff05f57d33e4"
+    "bytes": 3163,
+    "sha256": "45e30b86e1a3609ffcf33164f1083ef04ce386ae51bf5cf37b26f885a785af16"
   },
   {
     "path": "shared-assets/audit-battery-cycle.png",
@@ -45,8 +45,23 @@
     "sha256": "609dbf5712a25c12c7597438a2e48ea972796bdd8da78a0bc0941aa576829b96"
   },
   {
-    "path": "shared-assets/pdv-47.png",
-    "bytes": 28035,
-    "sha256": "13a966de7e827e37c006fbd71c9de08ff8501075581aff6b1e7e743b31b738a6"
+    "path": "shared-assets/p1-materials-graphite-chain.png",
+    "bytes": 128109,
+    "sha256": "77ef5883dc5888810e633667e082dfe8d6537167d28d52f897b51b010a83af40"
+  },
+  {
+    "path": "shared-assets/p1-materials-graphite-data.png",
+    "bytes": 79870,
+    "sha256": "7788e628b3708f4db8ac1f1260cf07e8a00e1392e0b3186b791b9cbfb10f229d"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-chain.png",
+    "bytes": 116860,
+    "sha256": "32173f194324b4969a703ab6e58047309c73bee34fdf0bc02a439f3b4475f77d"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-data.png",
+    "bytes": 66375,
+    "sha256": "1a2ae2b88b68da5b7b1aea85074c1018d2683884b3c06502185ff542617606a7"
   }
 ]

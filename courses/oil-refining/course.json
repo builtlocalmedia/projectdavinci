@@ -3,7 +3,7 @@
   "title": "Oil refining",
   "description": "Distillation separates fractions by boiling range. Conversion units turn heavy streams into lighter products.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4403,
+  "estimatedMinutes": 22,
+  "wordCount": 4256,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Oil refining",
       "markdown": "courses/oil-refining/lessons/001.md",
       "sourceIds": [
-        "source-oil-refining-001",
-        "source-oil-refining-001-reading-1"
+        "source-oil-refining-001-p1-1",
+        "source-oil-refining-001-p1-2",
+        "source-oil-refining-001-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-refining",
@@ -46,8 +47,10 @@
       "title": "Brent and WTI",
       "markdown": "courses/oil-refining/lessons/002.md",
       "sourceIds": [
-        "source-oil-refining-002",
-        "source-oil-refining-002-reading-1"
+        "source-oil-refining-002-p1-1",
+        "source-oil-refining-002-p1-2",
+        "source-oil-refining-002-p1-3",
+        "source-oil-refining-002-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-brent-and-wti",
@@ -61,8 +64,9 @@
       "title": "Oil markets",
       "markdown": "courses/oil-refining/lessons/003.md",
       "sourceIds": [
-        "source-oil-refining-003",
-        "source-oil-refining-003-reading-1"
+        "source-oil-refining-003-p1-1",
+        "source-oil-refining-003-p1-2",
+        "source-oil-refining-003-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -93,8 +97,13 @@
     "course-black-start"
   ],
   "assets": [
-    "shared-assets/pdv-35.png",
-    "shared-assets/pdv-4.png"
+    "shared-assets/pdv-4.png",
+    "shared-assets/p1-energy-refining-process.png",
+    "shared-assets/p1-energy-refining-margin.png",
+    "shared-assets/p1-energy-benchmark-links.png",
+    "shared-assets/p1-energy-benchmark-cost.png",
+    "shared-assets/p1-energy-oil-market-chain.png",
+    "shared-assets/p1-energy-oil-market-balance.png"
   ],
   "sources": "courses/oil-refining/sources.json",
   "quizzes": "courses/oil-refining/quizzes.json",

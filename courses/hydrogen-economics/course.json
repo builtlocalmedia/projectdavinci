@@ -3,7 +3,7 @@
   "title": "Hydrogen economics",
   "description": "Electrolysis converts electricity into hydrogen. Compression and transport add costs.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4021,
+  "estimatedMinutes": 20,
+  "wordCount": 3979,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Hydrogen economics",
       "markdown": "courses/hydrogen-economics/lessons/001.md",
       "sourceIds": [
-        "source-hydrogen-economics-001",
-        "source-hydrogen-economics-001-reading-1"
+        "source-hydrogen-economics-001-p1-1",
+        "source-hydrogen-economics-001-p1-2",
+        "source-hydrogen-economics-001-p1-3",
+        "source-hydrogen-economics-001-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-hydrogen-economics",
@@ -46,8 +48,10 @@
       "title": "Natural gas production",
       "markdown": "courses/hydrogen-economics/lessons/002.md",
       "sourceIds": [
-        "source-hydrogen-economics-002",
-        "source-hydrogen-economics-002-reading-1"
+        "source-hydrogen-economics-002-p1-1",
+        "source-hydrogen-economics-002-p1-2",
+        "source-hydrogen-economics-002-p1-3",
+        "source-hydrogen-economics-002-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -94,7 +98,11 @@
   ],
   "assets": [
     "shared-assets/audit-renewable-cost.png",
-    "shared-assets/audit-renewable-value.png"
+    "shared-assets/audit-renewable-value.png",
+    "shared-assets/p1-energy-hydrogen-pathways.png",
+    "shared-assets/p1-energy-hydrogen-cost.png",
+    "shared-assets/p1-energy-gas-production.png",
+    "shared-assets/p1-energy-gas-heating.png"
   ],
   "sources": "courses/hydrogen-economics/sources.json",
   "quizzes": "courses/hydrogen-economics/quizzes.json",

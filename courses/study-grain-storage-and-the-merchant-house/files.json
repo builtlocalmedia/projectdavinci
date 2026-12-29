@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/course.json",
-    "bytes": 7822,
-    "sha256": "16b5159479f254169562194016223ac77abb0ff03bfb6b3d4b7315a9324594f6"
+    "bytes": 8941,
+    "sha256": "db5d8ca2514c8208f3ca49601b35665da79a46fb774aab864e5fecba4f17646c"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/001.md",
-    "bytes": 6404,
-    "sha256": "c5d239c9b456ae52b96a9eb2875b1ccf41a1f3ddce6187b62d9530fce7d1377a"
+    "bytes": 5257,
+    "sha256": "80518bf2c3e2e6aed27db2d797022159ef559aa2133dbfd453a60748d6560796"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/002.md",
-    "bytes": 5805,
-    "sha256": "e011d9142076769073e37193c5db8f76d0446a7dc8233a32a4fc71dbc79e5254"
+    "bytes": 5488,
+    "sha256": "08a3b87f3dae27bcfa7e42b7923f99eafe8f377920eb722deeffc5f637d37f24"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/003.md",
-    "bytes": 6557,
-    "sha256": "0c1a98448da0a4534a49bf0b2974fae4ad17e920976b1b52a9f6ec2c53a17f3b"
+    "bytes": 5413,
+    "sha256": "eff1d4aa3a7e761bd8089a07e43b7df16bf80bb8115a21a092562443d5f29b7b"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/004.md",
-    "bytes": 6032,
-    "sha256": "e6271d07fdb3901b1900a927619b9d044e243db87f5ff35bc6b6da08a8c218aa"
+    "bytes": 5570,
+    "sha256": "17344ef10c870a103c0f49c76986e9149e51d5b27851a4321464296be4123d64"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/005.md",
-    "bytes": 6409,
-    "sha256": "7d17de8001fa7df011931fac942363d4060298c7f7e53d92035de645694c5474"
+    "bytes": 5535,
+    "sha256": "6e6601c097ac8818709f1eb93e6a7342cff29e2dff32b34eee6ceb6fe68ad828"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/006.md",
-    "bytes": 6365,
-    "sha256": "3f12d402fe136599bd21e0afa05ccac048d524cb3d4273862971e0f66091af0d"
+    "bytes": 5624,
+    "sha256": "45194c79f0e38390d83aebca1c6958e68b7d70b99f6df8eeff76e9bc89c083d7"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/007.md",
-    "bytes": 6750,
-    "sha256": "99b6d872b140b4c9983537f45c5ac912d5e819b828f1382e545d991414ae0556"
+    "bytes": 5518,
+    "sha256": "c2cf65fe850d82503930b939cb2b5e521122b4e2ac2bedcb5dd4b54c2d141c01"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/lessons/008.md",
-    "bytes": 6139,
-    "sha256": "46e0b4d656eb08ccdd77059d9dc7ee876a8e5db6fa314c4f2524718a0d5fcb2f"
+    "bytes": 6234,
+    "sha256": "32121280bb0a5b421fe30498aadf7a5cf0a22bd2ec05580bb641d7d5e1b37de8"
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/quizzes.json",
@@ -51,12 +51,87 @@
   },
   {
     "path": "courses/study-grain-storage-and-the-merchant-house/sources.json",
-    "bytes": 4856,
-    "sha256": "de1f5b2b0b5a3f25c239becc6d93d57efcdbff84ea98d5211819b6a2f0c25d82"
+    "bytes": 6884,
+    "sha256": "1a616a3a0e909c149aad39cd852be55ac37390f7475d759a05dd94989e1557b9"
   },
   {
-    "path": "shared-assets/desk-10-2.png",
-    "bytes": 27308,
-    "sha256": "7bcb82053c1419ab17221c61d3057020d091fe164df2f129723000d1ece3dc7c"
+    "path": "shared-assets/p1-merchant-boom-capacity.png",
+    "bytes": 81993,
+    "sha256": "eb4ce124e30678b1a09a0d679cd65b91423ffb45c03541998a42d6a3c49b0ef7"
+  },
+  {
+    "path": "shared-assets/p1-merchant-boom-timeline.png",
+    "bytes": 105663,
+    "sha256": "8dec2a0d23688acd2fd1512fdd92d365ff2cb6cf5a890cae108215ef50b95bda"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cargill-chain.png",
+    "bytes": 97719,
+    "sha256": "86c2c12a6ef873b998159646c9b2f9ba57e143d4258f320a539da97c538cd940"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cargill-floor.png",
+    "bytes": 69505,
+    "sha256": "44800e1bf652eb9308933a9a4576e5538d7de6f5b7e17c894811b6fb02f13f03"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cbot-hedge.png",
+    "bytes": 66988,
+    "sha256": "b73fab56a44f0c4dcc94c14aa0d9853f7f8c163f0de33eaad06ce1a8b5866048"
+  },
+  {
+    "path": "shared-assets/p1-merchant-cbot-history.png",
+    "bytes": 108016,
+    "sha256": "2e570dcb14b8cd549c29d99092f61a4f76022695d76382273b6ff7c33ac39d1a"
+  },
+  {
+    "path": "shared-assets/p1-merchant-elevator-flow.png",
+    "bytes": 101362,
+    "sha256": "0a9dcfffb62c49f70f11c5161a9b9e0ff5d8f818b68caed0f404599934f25010"
+  },
+  {
+    "path": "shared-assets/p1-merchant-elevator-shrink.png",
+    "bytes": 62565,
+    "sha256": "56c66941c50a39146e46f259e12fc5d59b2ba06708615dd9c94bae9f4b470c35"
+  },
+  {
+    "path": "shared-assets/p1-merchant-glencore-metrics.png",
+    "bytes": 58277,
+    "sha256": "761eb6d4b91722638aefefda94f38a3040a815b394ac04f493be25a21a116978"
+  },
+  {
+    "path": "shared-assets/p1-merchant-glencore-segments.png",
+    "bytes": 106275,
+    "sha256": "1b98143f1993eb4a87e7421edd7c0668d39e10c7415ee4696b2827bb7cf48e01"
+  },
+  {
+    "path": "shared-assets/p1-merchant-grain-balance.png",
+    "bytes": 86905,
+    "sha256": "2afd7806d5713167a0eaa1530a1524a2812b1ad42d2545c8d8c62b5ebb72bae2"
+  },
+  {
+    "path": "shared-assets/p1-merchant-grain-stocks.png",
+    "bytes": 52725,
+    "sha256": "ed2f020c9e8d2cae495b7a643d2ee2a321082206b6822e0c82190d03beaa88ab"
+  },
+  {
+    "path": "shared-assets/p1-merchant-trafigura-finance.png",
+    "bytes": 95945,
+    "sha256": "5901abe4bd0969c60271eb62a97d0195f75a3dbcf5cdce1022bb972cdde8b404"
+  },
+  {
+    "path": "shared-assets/p1-merchant-trafigura-profit.png",
+    "bytes": 56295,
+    "sha256": "a0657d420e01780183155c3e43e1843ff46c91924a1ef776212258aa98af62ad"
+  },
+  {
+    "path": "shared-assets/p1-merchant-vitol-flow.png",
+    "bytes": 106518,
+    "sha256": "8b06fac61cd09910c32db06461b3a66f6e100e810fd27c1b23f8219c1de6b9ac"
+  },
+  {
+    "path": "shared-assets/p1-merchant-vitol-volume.png",
+    "bytes": 55465,
+    "sha256": "8111f6e9d96e7e8e7607a776c8a9373096f58160e76bdd728859454056275fe0"
   }
 ]

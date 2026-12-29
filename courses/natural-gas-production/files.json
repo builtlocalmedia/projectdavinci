@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/natural-gas-production/course.json",
-    "bytes": 3292,
-    "sha256": "eb94bf7ffb2cfb36c088caa7bff781789573d1e96e91e26fb38c44856a9344d4"
+    "bytes": 3786,
+    "sha256": "60328d4c635f192164ed5d87a7873c2858b06cfcd1056a7869cc353809c6890d"
   },
   {
     "path": "courses/natural-gas-production/lessons/001.md",
-    "bytes": 6310,
-    "sha256": "3d26df494b5b5a99b296df8eadac03b4c243d350853b3297810e4dcb04b5f536"
+    "bytes": 6796,
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4"
   },
   {
     "path": "courses/natural-gas-production/lessons/002.md",
-    "bytes": 6593,
-    "sha256": "2764f4e7784621261a2b3699a8e7f22861c1b725eff0f7efea51e58905976e6c"
+    "bytes": 7079,
+    "sha256": "d6f0f6f48dcc73b46e0179048fbef8a883b6b178f60f1f6f2cb5f3abebde697f"
   },
   {
     "path": "courses/natural-gas-production/lessons/003.md",
-    "bytes": 6712,
-    "sha256": "e8b001b0bc69a567246894ed122093c15ffe31e2174b908d386220952c8c069e"
+    "bytes": 6296,
+    "sha256": "f7ef462f74d15e99e43ac08f299beeda6eab6719ee97b82647511990d1aef6a2"
   },
   {
     "path": "courses/natural-gas-production/lessons/004.md",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/natural-gas-production/sources.json",
-    "bytes": 1980,
-    "sha256": "2eee78c87d3ff06ccf9e1880df47683e8ce57fd6f8b3970d4da4986a2f747bd8"
+    "bytes": 3117,
+    "sha256": "829b247c54fb2ea280acc81752296b7938d828ae352eebf5eb8abbfc4e879962"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-heating.png",
+    "bytes": 35112,
+    "sha256": "41d5f32acf6a910d89f03b7fe020d92ed6aadb8ac1aa7074771eb193ef93f57e"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-production.png",
+    "bytes": 45664,
+    "sha256": "7077cc628ff2fdac10d7584acb2cfe8c5c53c739e14ba6ea71d919ce3409ba6a"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-chain.png",
+    "bytes": 49407,
+    "sha256": "1c5ef8638e2780f29b2a7d10cec0ca0fe910e65cb08be51915d9521595ca8960"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-energy.png",
+    "bytes": 31367,
+    "sha256": "12e642567dfe93a3f909119af1f3aee4d1777be6d47d04a4cd40027c8f4c77e3"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-balance.png",
+    "bytes": 34018,
+    "sha256": "bd257d17a067098c6f53352aca1a5d020f15faefe4aef4b6db79ae2b3b3d4a2d"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-network.png",
+    "bytes": 43593,
+    "sha256": "88b3f999c0729ed26f4e3676eeb006d31c9c3a4b4af0d43d1498dc5f2456b415"
   }
 ]

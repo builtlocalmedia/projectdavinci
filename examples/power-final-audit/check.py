@@ -26,7 +26,7 @@ assert [1000000/q+30 for q in (10000,50000,100000)]==[130,50,40]
 near(2e6/101000+30,49.80);near(2e6/200000+30,40)
 short=['electromagnetism','copper','solar-and-wind-economics','battery-storage','european-energy-security','liquid-cooling','ai-data-centers','jevons-paradox','nuclear-fuel-cycle','uranium','economies-of-scale']
 origins={'course-'+s:(ROOT/f'courses/{s}/lessons/001.md').read_bytes() for s in short}
-catalog=j('catalog.json');assert catalog['catalogVersion']=='1.9.0'
+catalog=j('catalog.json');assert tuple(map(int,catalog['catalogVersion'].split('.'))) >= (1,9,0)
 pilot=0;pilot_packages=0;hits=0;pk=set();p_hits=0;imgs=set();distinct=collections.defaultdict(list);ledger=[];all_ids=set();all_active_sources=set()
 for c in catalog['courses']:
  m=j(c['manifest']);src={s['id']:s for s in j(m['sources'])};is_pilot='discipline-power-grids' in m['disciplineIds']

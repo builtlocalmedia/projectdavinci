@@ -3,7 +3,7 @@
   "title": "Potash",
   "description": "Potash supplies potassium for crops. Bulk shipments rely on economical rail and port access.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4188,
+  "wordCount": 4105,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Potash",
       "markdown": "courses/potash/lessons/001.md",
       "sourceIds": [
-        "source-potash-001",
-        "source-potash-001-reading-1"
+        "source-potash-001-p1-1",
+        "source-potash-001-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-potash",
@@ -92,7 +92,10 @@
     "course-neon-gas",
     "course-titanium"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-materials-potash-chain.png",
+    "shared-assets/p1-materials-potash-data.png"
+  ],
   "sources": "courses/potash/sources.json",
   "quizzes": "courses/potash/quizzes.json",
   "guideId": "discipline-critical-materials"

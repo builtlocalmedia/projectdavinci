@@ -3,7 +3,7 @@
   "title": "Nickel",
   "description": "Stainless steel and batteries use nickel in different processed forms.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4037,
+  "estimatedMinutes": 20,
+  "wordCount": 3992,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Nickel",
       "markdown": "courses/nickel/lessons/001.md",
       "sourceIds": [
-        "source-nickel-001",
-        "source-nickel-001-reading-1"
+        "source-nickel-001-p1-1",
+        "source-nickel-001-p1-2",
+        "source-nickel-001-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nickel",
@@ -46,8 +47,10 @@
       "title": "Cobalt",
       "markdown": "courses/nickel/lessons/002.md",
       "sourceIds": [
-        "source-nickel-002",
-        "source-nickel-002-reading-1"
+        "source-nickel-002-p1-1",
+        "source-nickel-002-p1-2",
+        "source-nickel-002-p1-3",
+        "source-nickel-002-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cobalt",
@@ -78,8 +81,8 @@
       "title": "Coal and industry",
       "markdown": "courses/nickel/lessons/004.md",
       "sourceIds": [
-        "source-nickel-004",
-        "source-nickel-004-reading-1"
+        "source-nickel-004-p1-1",
+        "source-nickel-004-p1-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-coal-and-industry",
@@ -95,9 +98,14 @@
     "course-germanium"
   ],
   "assets": [
-    "shared-assets/pdv-47.png",
     "shared-assets/audit-battery-duration.png",
-    "shared-assets/audit-battery-cycle.png"
+    "shared-assets/audit-battery-cycle.png",
+    "shared-assets/p1-materials-nickel-chain.png",
+    "shared-assets/p1-materials-nickel-data.png",
+    "shared-assets/p1-materials-cobalt-chain.png",
+    "shared-assets/p1-materials-cobalt-data.png",
+    "shared-assets/p1-energy-coal-routes.png",
+    "shared-assets/p1-energy-coal-mass.png"
   ],
   "sources": "courses/nickel/sources.json",
   "quizzes": "courses/nickel/quizzes.json",

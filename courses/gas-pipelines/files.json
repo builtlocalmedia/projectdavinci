@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/gas-pipelines/course.json",
-    "bytes": 3211,
-    "sha256": "993b42afec5cf22e0b0eeac688a12143b7ed0524cf65eaf5faa736926c4700db"
+    "bytes": 3488,
+    "sha256": "c1920725e7a21257dca06dcadd4bb959deb59f998565f6fef26982422f1f3daa"
   },
   {
     "path": "courses/gas-pipelines/lessons/001.md",
-    "bytes": 6593,
-    "sha256": "2764f4e7784621261a2b3699a8e7f22861c1b725eff0f7efea51e58905976e6c"
+    "bytes": 7079,
+    "sha256": "d6f0f6f48dcc73b46e0179048fbef8a883b6b178f60f1f6f2cb5f3abebde697f"
   },
   {
     "path": "courses/gas-pipelines/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/gas-pipelines/lessons/004.md",
-    "bytes": 6712,
-    "sha256": "e8b001b0bc69a567246894ed122093c15ffe31e2174b908d386220952c8c069e"
+    "bytes": 6296,
+    "sha256": "f7ef462f74d15e99e43ac08f299beeda6eab6719ee97b82647511990d1aef6a2"
   },
   {
     "path": "courses/gas-pipelines/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/gas-pipelines/sources.json",
-    "bytes": 2170,
-    "sha256": "06cbc0d06a852833a5f41c04aa598e8ddf4d08bd183e27eee32809677c6caaf4"
+    "bytes": 2732,
+    "sha256": "c9021f835bc528b91bb1678c7b8962812d6fb698544ab8850de1a943d0bd1aae"
   },
   {
     "path": "shared-assets/audit-europe-flow.png",
@@ -43,6 +43,26 @@
     "path": "shared-assets/audit-europe-refill.png",
     "bytes": 64240,
     "sha256": "2088e5be06852e388928100097622da9e6d206702097c1c5a36a6ea276700660"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-chain.png",
+    "bytes": 49407,
+    "sha256": "1c5ef8638e2780f29b2a7d10cec0ca0fe910e65cb08be51915d9521595ca8960"
+  },
+  {
+    "path": "shared-assets/p1-energy-lng-energy.png",
+    "bytes": 31367,
+    "sha256": "12e642567dfe93a3f909119af1f3aee4d1777be6d47d04a4cd40027c8f4c77e3"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-balance.png",
+    "bytes": 34018,
+    "sha256": "bd257d17a067098c6f53352aca1a5d020f15faefe4aef4b6db79ae2b3b3d4a2d"
+  },
+  {
+    "path": "shared-assets/p1-energy-pipeline-network.png",
+    "bytes": 43593,
+    "sha256": "88b3f999c0729ed26f4e3676eeb006d31c9c3a4b4af0d43d1498dc5f2456b415"
   },
   {
     "path": "shared-assets/pdv-3.png",

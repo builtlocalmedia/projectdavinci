@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/helium/course.json",
-    "bytes": 2988,
-    "sha256": "502ac134621d1bc8b550ba99a631fef0161af6ab43d8796156769ee9152d0d1e"
+    "bytes": 3256,
+    "sha256": "a48218dfceffd32c79899ee11319b9ac65d60a26dd030da301cc30355ddd4b06"
   },
   {
     "path": "courses/helium/lessons/001.md",
-    "bytes": 6624,
-    "sha256": "8a10d71e81dc84998ee0fbb754f49538243a2150a9a9b4efc537cc6eb0e6313c"
+    "bytes": 6690,
+    "sha256": "5b524101e1f832c7d37242ee9163c744f33ddd9081fbd0c52e7e916f61b465ac"
   },
   {
     "path": "courses/helium/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/helium/lessons/004.md",
-    "bytes": 6310,
-    "sha256": "3d26df494b5b5a99b296df8eadac03b4c243d350853b3297810e4dcb04b5f536"
+    "bytes": 6796,
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4"
   },
   {
     "path": "courses/helium/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/helium/sources.json",
-    "bytes": 1755,
-    "sha256": "133e0b8836ce69ffcb58cd16c0de3a95e62923b6b8dcfe72d526ec669b1cc09c"
+    "bytes": 2346,
+    "sha256": "552d99e4cb5a554a874ff606012fba56ba1911e9e8ec5b097b35f95b818b422f"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-heating.png",
+    "bytes": 35112,
+    "sha256": "41d5f32acf6a910d89f03b7fe020d92ed6aadb8ac1aa7074771eb193ef93f57e"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-production.png",
+    "bytes": 45664,
+    "sha256": "7077cc628ff2fdac10d7584acb2cfe8c5c53c739e14ba6ea71d919ce3409ba6a"
+  },
+  {
+    "path": "shared-assets/p1-materials-helium-chain.png",
+    "bytes": 105811,
+    "sha256": "b9aef813e7faca59c806605413d26e2877cb1533bca10bb738e9515e6c84f98a"
+  },
+  {
+    "path": "shared-assets/p1-materials-helium-data.png",
+    "bytes": 72420,
+    "sha256": "ced65342560aa9be7a60bfe1c495cc9716fb34f5ac9a9958a4ca925178d5fdc5"
   }
 ]

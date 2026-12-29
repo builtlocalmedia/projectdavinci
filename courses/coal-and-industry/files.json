@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/coal-and-industry/course.json",
-    "bytes": 3167,
-    "sha256": "4be42ed90efe38707f76c94b47c16fec1556e08f7e89110aad933b3e2ab6cee1"
+    "bytes": 3261,
+    "sha256": "cc5be9b1387478fb5c137fed7ee9fc442e0d3f49173ba99b6830f336a450b94d"
   },
   {
     "path": "courses/coal-and-industry/lessons/001.md",
-    "bytes": 5955,
-    "sha256": "e54dbc69a7f9dc5d1d55817262d6ec7535c7607a183f2ac8ece7138d25c7e9ef"
+    "bytes": 6548,
+    "sha256": "52d355c0f326b67ca1d5ca34ca638917df4ecc911c01864faf575c257424a6ed"
   },
   {
     "path": "courses/coal-and-industry/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/coal-and-industry/sources.json",
-    "bytes": 2027,
-    "sha256": "a38a367d70e469bd1d059a11a3b8e1bb065ad7fa28e65a8359bfb21fab169dfd"
+    "bytes": 1988,
+    "sha256": "1595765c968d15dae9373b79ee216253e8a94af751e3198a751c8d4be3db515a"
+  },
+  {
+    "path": "shared-assets/p1-energy-coal-mass.png",
+    "bytes": 33235,
+    "sha256": "5080f51740d33b62489fd835b323d47191cb5ca64fcd2e9c20e0e026f59c4a95"
+  },
+  {
+    "path": "shared-assets/p1-energy-coal-routes.png",
+    "bytes": 54496,
+    "sha256": "9b29e1f85f7d6eaffbe2e13431fa3d30340d7314b1598f10e8a8cf4f44bb629b"
   }
 ]

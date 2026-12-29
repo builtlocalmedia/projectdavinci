@@ -1,58 +1,58 @@
 [
   {
     "path": "courses/study-the-physical-commodity-desk/course.json",
-    "bytes": 9907,
-    "sha256": "585b90fe37a6bfc037382e5f4c0dac2da2ea5bd811ebf54126eb500895c1d68d"
+    "bytes": 10132,
+    "sha256": "b87ec8b898413c6a418c1c15a08eb5a640e5ebf39139db47da9ca62fff03d28f"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/001.md",
-    "bytes": 7634,
-    "sha256": "c20fe2c207488b53784cb219ad572e02dab23fe425f497484bdce5d6eec67c40"
+    "bytes": 7256,
+    "sha256": "b3ec41404bed6553cc61adb3cecd73c459391b636ba0512e6efc5d92c4954042"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/002.md",
-    "bytes": 6611,
-    "sha256": "99efdb8a2cc84066432e149112fcad24457d303b207f849864ad817ffbb2c706"
+    "bytes": 6479,
+    "sha256": "64d3e8966a81ae8edb6dee9aa9af77436f8e5ef9393da4d3a167e783ada85db6"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/003.md",
-    "bytes": 6720,
-    "sha256": "c1f459caaf6665c312279ab7a701dea708e6e5f04e68df90690561acab59d244"
+    "bytes": 6357,
+    "sha256": "b29bbc8d425826395a15916399888364ea6b29641e80604d1787983dc2b95204"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/004.md",
-    "bytes": 6300,
-    "sha256": "d4d9f6bad18cc6310810dcf120d9afd2b377c019abade142293bec1a5a5a8b90"
+    "bytes": 6655,
+    "sha256": "39369747400f866b4407bef801226c69c66d89869dfb20e411038a92ba033003"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/005.md",
-    "bytes": 6306,
-    "sha256": "d6a14ceee9c642a834dc3d8eeb427747a90179a58f78f428df3f6e85964d441f"
+    "bytes": 5743,
+    "sha256": "573b7cb3e13204b88a969a07f4376c2f957ab0e283869f6b6cfb31ed52763b46"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/006.md",
-    "bytes": 7082,
-    "sha256": "790e7763c740984649dc647aae7553c1fe0a7af4614dedc83dc30fa46280bfc4"
+    "bytes": 5913,
+    "sha256": "98b94c0b003b5bfbdda8da71393f32809d5cdf962e5b568dc9e87806e59d0747"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/007.md",
-    "bytes": 7330,
-    "sha256": "f6c93f2bec33dba506eef3cbfdc6e6e895403ea9ae341203b9b418f735f75fa3"
+    "bytes": 6185,
+    "sha256": "b21f32b873ca52d456e0d2c5f5c5946fd6ac22647871a5e1ad504721d439c85f"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/008.md",
-    "bytes": 6241,
-    "sha256": "5a69b936faf0efc1a1b1df23ce9ae7da655a67c42eeddad3a1e96cf637fc6e7b"
+    "bytes": 5913,
+    "sha256": "ad145949d0247acaad7830684c31931d6298bc90c3795b749645d96960747c2d"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/009.md",
-    "bytes": 6873,
-    "sha256": "5cb9627f5f27ba276b0222ab96fb8d94a20783bbb213bd82c1c0c4345e10fed2"
+    "bytes": 5899,
+    "sha256": "6bca21d0099afc531070f5f48878524cdee7c41ad92c49eacfd7b5f8a00575c2"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/lessons/010.md",
-    "bytes": 6124,
-    "sha256": "48ef36b7cfc7e7eb03db73c40bc5506a45984f89c87b279d8e465b33551efe33"
+    "bytes": 6409,
+    "sha256": "94b2a51966d36f4f54b69cb82b4f6b7122cc0bb7b11af95e826880ac31fbdd32"
   },
   {
     "path": "courses/study-the-physical-commodity-desk/quizzes.json",
@@ -61,8 +61,8 @@
   },
   {
     "path": "courses/study-the-physical-commodity-desk/sources.json",
-    "bytes": 9667,
-    "sha256": "18e2e878f69324b6b05d3d7f24ef1f30ad121dd7d07ae3be91ccc4f5c08a12e2"
+    "bytes": 7850,
+    "sha256": "b3adc339a93d7ff75f075ebb94a20374367056131fa29c19c0ff8fa5a2ea5ae6"
   },
   {
     "path": "shared-assets/desk-7-0.png",
@@ -70,23 +70,103 @@
     "sha256": "bc2afa8aa64d6bdd51494d39944675d99cce9be76413338a3ad97cd8b6f1a535"
   },
   {
-    "path": "shared-assets/desk-7-1.png",
-    "bytes": 22504,
-    "sha256": "09be702d209771f9b7316f06afca2dcb7266b3242791a0bc906d16350549495c"
+    "path": "shared-assets/p1-desk-01-chain.png",
+    "bytes": 54818,
+    "sha256": "458f202f229ce8c11b779cecab216ec626466e056d5a99458df7a8f672b7099c"
   },
   {
-    "path": "shared-assets/desk-7-4.png",
-    "bytes": 27755,
-    "sha256": "afbfce4110f79eb0136c466d40d516bea68b57c07313d892881d40562e531141"
+    "path": "shared-assets/p1-desk-01-economics.png",
+    "bytes": 45149,
+    "sha256": "b7f49dd7f1df062a94773ff18bc8ce52cbb086159e69dbd759692dda41d60f31"
   },
   {
-    "path": "shared-assets/desk-7-5.png",
-    "bytes": 32542,
-    "sha256": "eeffefc6fe307a406b779110d246fe594ca1aed710ad0cb96140e23c8ad8010c"
+    "path": "shared-assets/p1-desk-02-clearing.png",
+    "bytes": 62720,
+    "sha256": "35da65eb76034d66d5a5f51f39a5eb74b19ca3b8046d484bf21213e2f0e72cba"
   },
   {
-    "path": "shared-assets/desk-7-8.png",
-    "bytes": 25516,
-    "sha256": "888a36ab7aec1c541811a1f4c2a2044b754d1515ccbd6126608af818f1017d6b"
+    "path": "shared-assets/p1-desk-02-payoff.png",
+    "bytes": 48646,
+    "sha256": "ab0c16068732f81415f8e64facfe8180e9431a76c17fe1ed07886560de4beb6e"
+  },
+  {
+    "path": "shared-assets/p1-desk-03-chain.png",
+    "bytes": 52474,
+    "sha256": "b995b8cb9cb8ea8f00680a978dac978d2a68cd3fd2dd2d5552512548830928e7"
+  },
+  {
+    "path": "shared-assets/p1-desk-03-routes.png",
+    "bytes": 54802,
+    "sha256": "1aa0c149ce0a373a590aa29e209b18918a7fffac6fdc3e6269f96c5055325889"
+  },
+  {
+    "path": "shared-assets/p1-desk-04-prices.png",
+    "bytes": 43408,
+    "sha256": "14e1a05af3f12c42672392e439e69253ed8711c1f5bd8b97d712361ede9035e1"
+  },
+  {
+    "path": "shared-assets/p1-desk-04-timing.png",
+    "bytes": 55665,
+    "sha256": "3dd041db5bd6f0f0575318239843a29eb6c171bad33ee9b8fa79ea4663c18c2a"
+  },
+  {
+    "path": "shared-assets/p1-desk-05-carry.png",
+    "bytes": 48365,
+    "sha256": "127f1314039ca7022d7a1dd87e1031f5ffab71c0f4a104cff3d3a9f77cf02fdd"
+  },
+  {
+    "path": "shared-assets/p1-desk-05-curve.png",
+    "bytes": 38210,
+    "sha256": "69ef22f1282ef6ee5a262bcffe9b686c0ca3460084d19e87be75bee1372919ff"
+  },
+  {
+    "path": "shared-assets/p1-desk-06-curve.png",
+    "bytes": 40631,
+    "sha256": "75083041ce86ef5f98522b82bf03164c7d4983b31eb220f17018b247d4b04b2d"
+  },
+  {
+    "path": "shared-assets/p1-desk-06-decision.png",
+    "bytes": 41829,
+    "sha256": "638c867a944a4d5ff3c8f14fdb9c30c8dbe0cb848d6070624f693580e18c0397"
+  },
+  {
+    "path": "shared-assets/p1-desk-07-cost.png",
+    "bytes": 46918,
+    "sha256": "a9a345e9095ff1159a03558740ba5a880c498f14087342d24c5e6a9c0efe29d2"
+  },
+  {
+    "path": "shared-assets/p1-desk-07-sensitivity.png",
+    "bytes": 42965,
+    "sha256": "304e9194411447b3395f38d5c2e1768d2d230727bcad734602142993d8f7108e"
+  },
+  {
+    "path": "shared-assets/p1-desk-08-exposure.png",
+    "bytes": 54639,
+    "sha256": "8fb5e4b6354ae7022875d3f677c17682023d62f5074ee6b7e8abcc6bd64620bd"
+  },
+  {
+    "path": "shared-assets/p1-desk-08-hedge.png",
+    "bytes": 44840,
+    "sha256": "3dfe7c1a85f3d691763ba69c7f5d8f330bada21a08d17e9a1647c2e33c5d9c52"
+  },
+  {
+    "path": "shared-assets/p1-desk-09-basis.png",
+    "bytes": 37597,
+    "sha256": "d78d53f172a3b7adfc0ebd54f6039c60ff1c8286619c24e92e13c84cfbf3453e"
+  },
+  {
+    "path": "shared-assets/p1-desk-09-realization.png",
+    "bytes": 43237,
+    "sha256": "92654f0d592e808e9e96fbc92e02392e81072c5dc910a37a61c2e5dded65ad35"
+  },
+  {
+    "path": "shared-assets/p1-desk-10-cash.png",
+    "bytes": 44515,
+    "sha256": "d80b94458687fc3f42fd18a874e34afb3b0ff4d2d541b4311ed8315515c393d1"
+  },
+  {
+    "path": "shared-assets/p1-desk-10-value.png",
+    "bytes": 37914,
+    "sha256": "e800e04da839f48be8f170ee854a76592eb45da901b3da5a3fc1e37bf664f4a3"
   }
 ]

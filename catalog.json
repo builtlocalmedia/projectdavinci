@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.9.0",
-  "lastUpdated": "2026-12-29T19:16:19.355+00:00",
+  "catalogVersion": "1.10.0",
+  "lastUpdated": "2026-12-29T19:43:17.111+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -167,7 +167,7 @@
       "title": "Russia",
       "description": "Russian oil can travel by tanker to new buyers more readily than pipeline gas confined to existing connections.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -178,15 +178,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4272,
+      "wordCount": 4216,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic13",
       "manifest": "courses/russia/course.json",
       "fileIndex": "courses/russia/files.json",
-      "downloadBytes": 255390,
-      "sha256": "4ed68f887e75d1e247f4bd26b4ed6663a3d1786d0f4a3f1af41a10dd12bedeb0"
+      "downloadBytes": 334521,
+      "sha256": "993d71e235114d4ec5a898f51e2117b717ab7227c778df2554b62e214cd299b4"
     },
     {
       "id": "course-cuba",
@@ -323,7 +323,7 @@
       "title": "Middle East",
       "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -333,23 +333,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4126,
+      "estimatedMinutes": 20,
+      "wordCount": 3977,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic19",
       "manifest": "courses/middle-east/course.json",
       "fileIndex": "courses/middle-east/files.json",
-      "downloadBytes": 177593,
-      "sha256": "a3b3387df7ee1d0476133afe2e7847caac7fb1297058244dec0ea2427a7c0078"
+      "downloadBytes": 258381,
+      "sha256": "03aa721a52f3215ed70a6cbe6debcc3d18cfd210e685f55b8168ebd5685b71ab"
     },
     {
       "id": "course-india",
       "title": "India",
       "description": "India straddles routes between the Gulf and East Asia while importing much of its crude.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -360,15 +360,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4259,
+      "wordCount": 4351,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic20",
       "manifest": "courses/india/course.json",
       "fileIndex": "courses/india/files.json",
-      "downloadBytes": 185232,
-      "sha256": "f61e780574d83dc3d318de7edfca90ef0ee4b51f941542f216748b1a72d73aa9"
+      "downloadBytes": 269675,
+      "sha256": "f9e4cb2ac90022551b589602a6bde35225b8adbeed00bd7eb15b13805e898478"
     },
     {
       "id": "course-africa",
@@ -453,7 +453,7 @@
       "title": "Greenland",
       "description": "Greenland’s location matters for North Atlantic access and polar observation. Mineral extraction also requires power, ports and local consent.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -464,15 +464,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3867,
+      "wordCount": 3858,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic24",
       "manifest": "courses/greenland/course.json",
       "fileIndex": "courses/greenland/files.json",
-      "downloadBytes": 163593,
-      "sha256": "a6f7491e266b070116871af5e23dfadd8cee1a63a4ef7c329e9397d240fd9c89"
+      "downloadBytes": 346540,
+      "sha256": "1c24ac79960e8842fefd935c443e826279cbf4c4cb0b27eb87a5e67afae37668"
     },
     {
       "id": "course-global-shipping",
@@ -609,7 +609,7 @@
       "title": "Strait of Hormuz",
       "description": "Gulf oil and LNG leave through a narrow passage. Only some crude has pipeline alternatives.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -619,23 +619,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4115,
+      "estimatedMinutes": 20,
+      "wordCount": 3966,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic30",
       "manifest": "courses/strait-of-hormuz/course.json",
       "fileIndex": "courses/strait-of-hormuz/files.json",
-      "downloadBytes": 117239,
-      "sha256": "0e38f39a5585b3fd6802f571de7fb3a509dd0a3ac196ba14d4be6d373bef6ce6"
+      "downloadBytes": 198027,
+      "sha256": "9dcb457277a1e27645437ec876553b1c4971c01289e659840257f7704961333d"
     },
     {
       "id": "course-strait-of-malacca",
       "title": "Strait of Malacca",
       "description": "Malacca links the Indian Ocean to East Asian markets via Singapore. Diversion adds sea days.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -646,15 +646,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4336,
+      "wordCount": 4292,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic31",
       "manifest": "courses/strait-of-malacca/course.json",
       "fileIndex": "courses/strait-of-malacca/files.json",
-      "downloadBytes": 212177,
-      "sha256": "12f5e0c6b682dd433ee0e8ee218aabb771d4006619e6f4204c154cd925c3a95e"
+      "downloadBytes": 271677,
+      "sha256": "11a0ecdd6a6d39dfdc88a0ae03a8ec9af23f5d6a33072e47b8f99cdda36584e2"
     },
     {
       "id": "course-suez-canal",
@@ -947,7 +947,7 @@
       "title": "Oil markets",
       "description": "Oil prices reflect the marginal barrel available at a particular place and date.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -957,23 +957,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3973,
+      "estimatedMinutes": 21,
+      "wordCount": 4101,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic43",
       "manifest": "courses/oil-markets/course.json",
       "fileIndex": "courses/oil-markets/files.json",
-      "downloadBytes": 31080,
-      "sha256": "8515e528a47399bc553893b1e97572cba66b5cf123f722531800b12e9e0d2f48"
+      "downloadBytes": 268611,
+      "sha256": "c38be7b10b506290a98b373ae8edce608fdfb953ceca84240e5d32c44e7f1fe1"
     },
     {
       "id": "course-oil-extraction",
       "title": "Oil extraction",
       "description": "Reservoir pressure and rock permeability govern flow. Production typically declines over time.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -984,22 +984,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4112,
+      "wordCount": 4064,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic44",
       "manifest": "courses/oil-extraction/course.json",
       "fileIndex": "courses/oil-extraction/files.json",
-      "downloadBytes": 33173,
-      "sha256": "bce8d6cd318dde0f15dd7a68f344a414184db10407ed6bdee85c4557ca4398b8"
+      "downloadBytes": 270783,
+      "sha256": "05c5048aee801e3bfd6ba1047df4b6e7842bfe65e4785208f571f098518524ff"
     },
     {
       "id": "course-oil-refining",
       "title": "Oil refining",
       "description": "Distillation separates fractions by boiling range. Conversion units turn heavy streams into lighter products.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1009,23 +1009,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4403,
+      "estimatedMinutes": 22,
+      "wordCount": 4256,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic45",
       "manifest": "courses/oil-refining/course.json",
       "fileIndex": "courses/oil-refining/files.json",
-      "downloadBytes": 124867,
-      "sha256": "dd296a553131083dd5753acd518d2dbd3d230373ad2ef9069a09597955885d8d"
+      "downloadBytes": 348334,
+      "sha256": "dfe157c8d50599e623a74ba205fe5adb71235adf2cdec5e34e1655f41a4acdd9"
     },
     {
       "id": "course-brent-and-wti",
       "title": "Brent and WTI",
       "description": "Brent reflects seaborne pricing. WTI futures connect to delivery at Cushing, Oklahoma.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1036,22 +1036,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4168,
+      "wordCount": 4115,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic46",
       "manifest": "courses/brent-and-wti/course.json",
       "fileIndex": "courses/brent-and-wti/files.json",
-      "downloadBytes": 31976,
-      "sha256": "1d4ac40a4b4b5dc08b7f88540a762a25caffdcebc4c2250ead88f8287965c889"
+      "downloadBytes": 269938,
+      "sha256": "947715e6e389f153726ced5830c058c8f318175b964fdf5c9271771b01ca49a3"
     },
     {
       "id": "course-opec-plus",
       "title": "OPEC plus",
       "description": "OPEC+ coordinates production targets among participating exporters.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1062,22 +1062,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4025,
+      "wordCount": 4031,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic47",
       "manifest": "courses/opec-plus/course.json",
       "fileIndex": "courses/opec-plus/files.json",
-      "downloadBytes": 59514,
-      "sha256": "fd43da5687d4f8874d242ccd803ef13d82361975cbb68028e96fb0bfc9d28ca5"
+      "downloadBytes": 285326,
+      "sha256": "ee822ca7e5f2c74393d798a9c06255e1b7e161c0ec784381bc74e6a7655b7cbc"
     },
     {
       "id": "course-strategic-petroleum-reserves",
       "title": "Strategic petroleum reserves",
       "description": "Public crude stocks bridge temporary disruptions through releases to refiners.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1088,22 +1088,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4093,
+      "wordCount": 4141,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic48",
       "manifest": "courses/strategic-petroleum-reserves/course.json",
       "fileIndex": "courses/strategic-petroleum-reserves/files.json",
-      "downloadBytes": 144746,
-      "sha256": "5492a8ded051a420dc3673f0dbff4042a54746dbdb007f77ae9a1e8db2c85eda"
+      "downloadBytes": 288824,
+      "sha256": "13b164938ad7749892620d063e0fcc8bcd4aa68d6aef6372ab2263af0468de3a"
     },
     {
       "id": "course-us-shale",
       "title": "US shale",
       "description": "Horizontal wells access long stretches of tight rock. Early production can decline rapidly.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1114,22 +1114,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4089,
+      "wordCount": 4038,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic49",
       "manifest": "courses/us-shale/course.json",
       "fileIndex": "courses/us-shale/files.json",
-      "downloadBytes": 32137,
-      "sha256": "83e66d079d9d6e2b6341722549c630bfbfd1f9247ea9ce5ff196eb955873ff50"
+      "downloadBytes": 351904,
+      "sha256": "f01e8481881400c83e84646bfb5f229a44a34f177d4133f24dcd3679acf2c707"
     },
     {
       "id": "course-natural-gas-production",
       "title": "Natural gas production",
       "description": "Gas may come from dedicated wells or alongside oil. Processing removes liquids and impurities.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1139,23 +1139,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3989,
+      "estimatedMinutes": 19,
+      "wordCount": 3781,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic50",
       "manifest": "courses/natural-gas-production/course.json",
       "fileIndex": "courses/natural-gas-production/files.json",
-      "downloadBytes": 32013,
-      "sha256": "42a606e7c667b4df3a54777745aa4e7567432111403e090b6b9a633c8081dbf2"
+      "downloadBytes": 274361,
+      "sha256": "cc00843ba689c5fea6c6da6c4496cfb4bd70dbc5e396d51f9aeaa1a53d9ea39d"
     },
     {
       "id": "course-liquefied-natural-gas",
       "title": "Liquefied natural gas",
       "description": "Cooling natural gas to about −162°C makes ocean transport practical. Terminals return it to gas.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1165,23 +1165,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4022,
+      "estimatedMinutes": 20,
+      "wordCount": 3870,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic51",
       "manifest": "courses/liquefied-natural-gas/course.json",
       "fileIndex": "courses/liquefied-natural-gas/files.json",
-      "downloadBytes": 278821,
-      "sha256": "27f51e0ae48a746be7e3edb3530d30390dc5bd4a539f84b9416031827f337a0d"
+      "downloadBytes": 441934,
+      "sha256": "d57af153e9cd717b9be620dc6a68553ee27443bb70484786c728c7f2fdd2a34e"
     },
     {
       "id": "course-gas-pipelines",
       "title": "Gas pipelines",
       "description": "Compression sustains flow along pipelines. Connections and direction constrain destinations.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1191,23 +1191,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4271,
+      "estimatedMinutes": 21,
+      "wordCount": 4066,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic52",
       "manifest": "courses/gas-pipelines/course.json",
       "fileIndex": "courses/gas-pipelines/files.json",
-      "downloadBytes": 255236,
-      "sha256": "0b717734ebcec14d4525cacc254b43afd122868e44c31839a3bf60c3a7692402"
+      "downloadBytes": 415197,
+      "sha256": "1555486fb19fc50bb9ef098b6b0fa65a7dc411a0ba7f050f82ed98caa8e07c88"
     },
     {
       "id": "course-european-energy-security",
       "title": "European energy security",
       "description": "European storage shifts gas from summer to winter while imports replenish it.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1217,16 +1217,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4247,
+      "estimatedMinutes": 21,
+      "wordCount": 4042,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic53",
       "manifest": "courses/european-energy-security/course.json",
       "fileIndex": "courses/european-energy-security/files.json",
-      "downloadBytes": 333076,
-      "sha256": "6614e9f091f4e2b30be0638d9c33e1870ac33fa1e765eeeb0adf0c5fbb0cf32a"
+      "downloadBytes": 493103,
+      "sha256": "b4c52237060e41d19142432859f9f793cbbe07da638d13e7852fd8a5190f0a75"
     },
     {
       "id": "course-nuclear-fuel-cycle",
@@ -1259,7 +1259,7 @@
       "title": "Coal and industry",
       "description": "Coking coal supplies carbon and structural support in conventional blast furnaces.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1270,15 +1270,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3992,
+      "wordCount": 3930,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic55",
       "manifest": "courses/coal-and-industry/course.json",
       "fileIndex": "courses/coal-and-industry/files.json",
-      "downloadBytes": 31950,
-      "sha256": "8af14dbc0af28e3eba67412bee3746de35d107541982feab939faa7a14f50997"
+      "downloadBytes": 120657,
+      "sha256": "10bc7e97412f1fdc062281edcc6a8cc7101df5269a8b2b06270fc9d651b25641"
     },
     {
       "id": "course-solar-and-wind-economics",
@@ -1311,7 +1311,7 @@
       "title": "Battery storage",
       "description": "Battery power measures instantaneous output. Energy measures duration.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1322,22 +1322,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4055,
+      "wordCount": 4066,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic57",
       "manifest": "courses/battery-storage/course.json",
       "fileIndex": "courses/battery-storage/files.json",
-      "downloadBytes": 347559,
-      "sha256": "e54e072d6e1578b10a18addcde22b36934f4437a40b6a4c5de24b7833e5b5b76"
+      "downloadBytes": 713786,
+      "sha256": "a3363ced4644c279c3ebde08df7e0d83d209b442bd75307feb36c013c19d2710"
     },
     {
       "id": "course-hydrogen-economics",
       "title": "Hydrogen economics",
       "description": "Electrolysis converts electricity into hydrogen. Compression and transport add costs.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1347,23 +1347,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4021,
+      "estimatedMinutes": 20,
+      "wordCount": 3979,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic58",
       "manifest": "courses/hydrogen-economics/course.json",
       "fileIndex": "courses/hydrogen-economics/files.json",
-      "downloadBytes": 165524,
-      "sha256": "d2e9132dac42802db1cf1ccee7f1a1f7e3a0a13066e688c7ceda6d725a70f504"
+      "downloadBytes": 337175,
+      "sha256": "7717063e74661be04953302c56ece05b6ef1855fc7badd1a6e4ab1d4e8ae2152"
     },
     {
       "id": "course-freshwater-geopolitics",
       "title": "Freshwater geopolitics",
       "description": "Upstream storage changes downstream timing even if annual river flow barely changes.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1374,15 +1374,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4244,
+      "wordCount": 4302,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic59",
       "manifest": "courses/freshwater-geopolitics/course.json",
       "fileIndex": "courses/freshwater-geopolitics/files.json",
-      "downloadBytes": 165288,
-      "sha256": "8a92a6813505a33027fb44c433ed4ad6c64d3283a4034e3b6a545ecd82235268"
+      "downloadBytes": 257735,
+      "sha256": "036eaa899eb5791f8c0c47b6a0b22725e6157587f0e79e89cdfb5dae5f34d115"
     },
     {
       "id": "course-copper",
@@ -1415,7 +1415,7 @@
       "title": "Lithium",
       "description": "Brines and hard rock feed conversion plants that produce battery chemicals.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1426,22 +1426,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4033,
+      "wordCount": 4044,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic61",
       "manifest": "courses/lithium/course.json",
       "fileIndex": "courses/lithium/files.json",
-      "downloadBytes": 213272,
-      "sha256": "f3c26e9caa2bb640ddd6852ac049f2f41bf53c700280321c1e5072bf1e37027d"
+      "downloadBytes": 579451,
+      "sha256": "ec995d17479bab8180345e6b5623a9181f3ec24a2273798e8fed0561a5731b75"
     },
     {
       "id": "course-cobalt",
       "title": "Cobalt",
       "description": "Cobalt helps stabilize certain battery cathodes. Much production accompanies copper or nickel.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1451,23 +1451,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3986,
+      "estimatedMinutes": 21,
+      "wordCount": 4059,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic62",
       "manifest": "courses/cobalt/course.json",
       "fileIndex": "courses/cobalt/files.json",
-      "downloadBytes": 31746,
-      "sha256": "4b20ad16f449aa4b21cd2fd1b3e15cb04648116cc27474f7d4069c6d941e2c10"
+      "downloadBytes": 601240,
+      "sha256": "adc1775b5577093a96162bf2983c5b12adeb84ba1cff9164c55a40ee1a32e974"
     },
     {
       "id": "course-nickel",
       "title": "Nickel",
       "description": "Stainless steel and batteries use nickel in different processed forms.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1477,23 +1477,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4037,
+      "estimatedMinutes": 20,
+      "wordCount": 3992,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic63",
       "manifest": "courses/nickel/course.json",
       "fileIndex": "courses/nickel/files.json",
-      "downloadBytes": 211990,
-      "sha256": "1770844b9290ec75c5c68c4f30e61f7a96bc57b80a2bf807d8c3e0acf8978f87"
+      "downloadBytes": 656686,
+      "sha256": "7c7081a463bd19d1328b4c5734dec8567d49e56192cb34c2e95fc02da6f35e58"
     },
     {
       "id": "course-rare-earths",
       "title": "Rare earths",
       "description": "Closely related elements require difficult separation. Neodymium and praseodymium feed powerful magnets.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1504,22 +1504,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3954,
+      "wordCount": 3945,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic64",
       "manifest": "courses/rare-earths/course.json",
       "fileIndex": "courses/rare-earths/files.json",
-      "downloadBytes": 33399,
-      "sha256": "4d0fd456d35f6a3b5b564332b28990f1b60c33eb53b33842492218242a571cda"
+      "downloadBytes": 216354,
+      "sha256": "6ac63e19e7048f9283dea7516878f8f68d658ca4e5bda425ca5c7f4f3ed9606d"
     },
     {
       "id": "course-gallium",
       "title": "Gallium",
       "description": "Gallium is largely recovered during processing of other ores. Gallium nitride supports high-power electronics.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1530,22 +1530,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3920,
+      "wordCount": 3812,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic65",
       "manifest": "courses/gallium/course.json",
       "fileIndex": "courses/gallium/files.json",
-      "downloadBytes": 32806,
-      "sha256": "a089f25da94e15a23e3ba68850687c2c4487ec97a1d7d99fd2ab0ce3898c4ed1"
+      "downloadBytes": 228622,
+      "sha256": "e6a732e66bf2ff41140909a52eee14012f604dea4d5505d15c722b0fba8a8f33"
     },
     {
       "id": "course-germanium",
       "title": "Germanium",
       "description": "Germanium recovered from some zinc streams contributes to optical fibers and infrared optics.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1556,22 +1556,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4170,
+      "wordCount": 4030,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic66",
       "manifest": "courses/germanium/course.json",
       "fileIndex": "courses/germanium/files.json",
-      "downloadBytes": 34273,
-      "sha256": "45acf4208af9cb5b339f69038c3acdf0ac3a03134724a2516156cacc54b86af1"
+      "downloadBytes": 252723,
+      "sha256": "87600eb28f0cd4e03927f29a8e56748fa356673f260f1b3f26e403193c3892d5"
     },
     {
       "id": "course-helium",
       "title": "Helium",
       "description": "Helium occurs in recoverable concentrations in certain gas fields. Its low boiling point enables cryogenic cooling.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1581,16 +1581,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4056,
+      "estimatedMinutes": 20,
+      "wordCount": 3959,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic67",
       "manifest": "courses/helium/course.json",
       "fileIndex": "courses/helium/files.json",
-      "downloadBytes": 32554,
-      "sha256": "44312570fe05f7efca53b5290a233e1a162e31def543827047f4ab6be5853e06"
+      "downloadBytes": 293643,
+      "sha256": "f49e090195a56c10ee4020132f6d456a9377d1de622cc5cf286c13da1e34bdc7"
     },
     {
       "id": "course-uranium",
@@ -1623,7 +1623,7 @@
       "title": "Graphite",
       "description": "Graphite stores lithium in many battery anodes. Both natural and synthetic routes require processing.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1634,22 +1634,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4001,
+      "wordCount": 4012,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic69",
       "manifest": "courses/graphite/course.json",
       "fileIndex": "courses/graphite/files.json",
-      "downloadBytes": 213129,
-      "sha256": "d9ad6540f6320e9b66b5cd0fe1589312be57e5304b8f3d189a7ea22d1c2d67ab"
+      "downloadBytes": 579314,
+      "sha256": "3c717bd04fc8b1068fe59ca89bff6122e81d0abd2917e16daa46869c1815e704"
     },
     {
       "id": "course-potash",
       "title": "Potash",
       "description": "Potash supplies potassium for crops. Bulk shipments rely on economical rail and port access.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1660,22 +1660,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4188,
+      "wordCount": 4105,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic70",
       "manifest": "courses/potash/course.json",
       "fileIndex": "courses/potash/files.json",
-      "downloadBytes": 32829,
-      "sha256": "91c3fbbaa0c233fd014e76a7391fc45378916d033a09d55084c9e883243e5768"
+      "downloadBytes": 218233,
+      "sha256": "4a2bfd19df09618fbad27c20ecd8ac5ef2c837f54a38e1785b52183ead1830e8"
     },
     {
       "id": "course-phosphate-rock",
       "title": "Phosphate rock",
       "description": "Phosphate rock supplies phosphorus for fertilizer. Soil nutrient reserves vary widely.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1685,23 +1685,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4019,
+      "estimatedMinutes": 20,
+      "wordCount": 3940,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic71",
       "manifest": "courses/phosphate-rock/course.json",
       "fileIndex": "courses/phosphate-rock/files.json",
-      "downloadBytes": 62715,
-      "sha256": "320885cad58202c365fd8bfb6adc8edcd0d03b54dc4a3713d103d8cac0a7190e"
+      "downloadBytes": 242114,
+      "sha256": "879a1cad55bfd012a745c7822495a0075ffbcba1ba13fa1d869bdb6c6c522b49"
     },
     {
       "id": "course-neon-gas",
       "title": "Neon gas",
       "description": "Neon from air separation serves some lithography laser gas mixtures.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1711,23 +1711,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3810,
+      "estimatedMinutes": 19,
+      "wordCount": 3767,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic72",
       "manifest": "courses/neon-gas/course.json",
       "fileIndex": "courses/neon-gas/files.json",
-      "downloadBytes": 31322,
-      "sha256": "c1743e3ce50976e016e7ee9215cb3e289648fed01351f8c9030cac3a5145c975"
+      "downloadBytes": 207716,
+      "sha256": "6fff7b8b12199a5199b781a463b5483f35a1a9c511d749151825e9f339e4ebbb"
     },
     {
       "id": "course-titanium",
       "title": "Titanium",
       "description": "Titanium ore has pigment and metal pathways. Aerospace requires qualified metal products.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1738,22 +1738,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3983,
+      "wordCount": 3871,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic73",
       "manifest": "courses/titanium/course.json",
       "fileIndex": "courses/titanium/files.json",
-      "downloadBytes": 32565,
-      "sha256": "22465bdc347518fb6bd2f078bff3b551616670bb5cda90464d2fa98ed9c133ae"
+      "downloadBytes": 210407,
+      "sha256": "73a7da6f02593f7cac4edd2a7a38b45030030f285190a14ba832f3b06941809b"
     },
     {
       "id": "course-high-purity-quartz",
       "title": "High purity quartz",
       "description": "Very pure quartz supports crucibles used in silicon crystal growth.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-critical-materials"
       ],
@@ -1763,16 +1763,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4253,
+      "estimatedMinutes": 21,
+      "wordCount": 4159,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic74",
       "manifest": "courses/high-purity-quartz/course.json",
       "fileIndex": "courses/high-purity-quartz/files.json",
-      "downloadBytes": 93490,
-      "sha256": "4162e2e2fcced6d4e35e5c2b5c608a3ac4469ba4d2200fd67948eb4370920605"
+      "downloadBytes": 284419,
+      "sha256": "a80437ac2ced8ecf15750e42a80f9025dd863631bb578b7c19e47ff64827926d"
     },
     {
       "id": "course-electricity-basics",
@@ -3521,7 +3521,7 @@
       "title": "Semiconductor physics",
       "description": "Doping changes populations of mobile carriers. Electric fields can control conduction.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3531,23 +3531,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4045,
+      "estimatedMinutes": 20,
+      "wordCount": 3937,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic142",
       "manifest": "courses/semiconductor-physics/course.json",
       "fileIndex": "courses/semiconductor-physics/files.json",
-      "downloadBytes": 59135,
-      "sha256": "2bf76de3c66d4d4a64bb39692aeebb8ce6acbccb5b1cace9039330641beebd43"
+      "downloadBytes": 254949,
+      "sha256": "a99eb52ccc2de96c90377e6b8e269002bd66a92add0b40bdd92ecf2713faebf7"
     },
     {
       "id": "course-silicon-wafers",
       "title": "Silicon wafers",
       "description": "Crystal growth, slicing and polishing prepare a flat substrate.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3557,23 +3557,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4253,
+      "estimatedMinutes": 21,
+      "wordCount": 4159,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic143",
       "manifest": "courses/silicon-wafers/course.json",
       "fileIndex": "courses/silicon-wafers/files.json",
-      "downloadBytes": 93240,
-      "sha256": "7deeabfb52f5996f6bde5df58bd5c38bb8d5bb96209a5d3df089ca89cec96442"
+      "downloadBytes": 284181,
+      "sha256": "b28721ae0ca61d14ba13d788ac3d1cff7a8e921ebafdb34ae843d7317f22af37"
     },
     {
       "id": "course-photolithography",
       "title": "Photolithography",
       "description": "Patterned light changes resist chemistry so selected areas can be processed.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3583,16 +3583,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3836,
+      "estimatedMinutes": 19,
+      "wordCount": 3793,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic144",
       "manifest": "courses/photolithography/course.json",
       "fileIndex": "courses/photolithography/files.json",
-      "downloadBytes": 31452,
-      "sha256": "814c4db26004f7e10f5f76172ae3424cad9b6644315a480d2a1f133b963f30a8"
+      "downloadBytes": 207846,
+      "sha256": "b1d3b1cff16eaecb434c3634c4d03f41936eec3e0037f0ac9b74672aa13e4ae9"
     },
     {
       "id": "course-asml-euv",
@@ -3911,7 +3911,7 @@
       "title": "Chip export controls",
       "description": "Controls may target equipment, performance levels, destinations or end users.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-semiconductors"
       ],
@@ -3922,15 +3922,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4135,
+      "wordCount": 4126,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic157",
       "manifest": "courses/chip-export-controls/course.json",
       "fileIndex": "courses/chip-export-controls/files.json",
-      "downloadBytes": 34973,
-      "sha256": "5c6aa841b477cabe00862dea29c089995833a17a0487c501f32acdb412ccdad4"
+      "downloadBytes": 217955,
+      "sha256": "56d8d02c59947145c55a2b83b6ae7ab71f4c07d9c84da29840a1ce7c3899e8e1"
     },
     {
       "id": "course-moores-law",
@@ -4093,7 +4093,7 @@
       "title": "Inflation and deflation",
       "description": "Inflation measures change in a broad price index. Disinflation means prices rise more slowly, while deflation means they fall.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4103,16 +4103,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3940,
+      "estimatedMinutes": 21,
+      "wordCount": 4032,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic164",
       "manifest": "courses/inflation-and-deflation/course.json",
       "fileIndex": "courses/inflation-and-deflation/files.json",
-      "downloadBytes": 32437,
-      "sha256": "dc9c9a52f6a3d299baf739db7834baabbe85169060e49f675389ddf720647914"
+      "downloadBytes": 116936,
+      "sha256": "ec3d7969bcc82b22f275efc0152c2f745ab083ef7b1d1e850a725989aa011249"
     },
     {
       "id": "course-treasury-bonds",
@@ -4197,7 +4197,7 @@
       "title": "Petrodollar",
       "description": "Dollar-priced oil generates dollar receipts. Exporters can spend them or invest across currencies.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4208,15 +4208,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4084,
+      "wordCount": 4176,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic168",
       "manifest": "courses/petrodollar/course.json",
       "fileIndex": "courses/petrodollar/files.json",
-      "downloadBytes": 32082,
-      "sha256": "d411af2f372afb96f1c40cfed351845f3a418af7d8c4253095680028390791c9"
+      "downloadBytes": 116545,
+      "sha256": "f772a341f9f15cf9d09b15baff37c39675213cb0827dc378051e34d918cd701b"
     },
     {
       "id": "course-foreign-exchange",
@@ -4405,7 +4405,7 @@
       "title": "Sovereign wealth funds",
       "description": "State-owned portfolios may stabilize budgets or save resource income for future generations.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4416,15 +4416,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4052,
+      "wordCount": 4144,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic176",
       "manifest": "courses/sovereign-wealth-funds/course.json",
       "fileIndex": "courses/sovereign-wealth-funds/files.json",
-      "downloadBytes": 33062,
-      "sha256": "c7e65222c4892b2c1d0cbaae225221553007e4dddf99447f594236b97ab52bdd"
+      "downloadBytes": 117558,
+      "sha256": "dcb29604f77e573c64d630e6c175146aaf5f9d98c5fbc037b24f68844ca07edb"
     },
     {
       "id": "course-private-equity",
@@ -5809,7 +5809,7 @@
       "title": "Industrial Revolution",
       "description": "Fossil energy, mechanization and factory organization expanded output per worker in key sectors.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5820,15 +5820,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3951,
+      "wordCount": 3889,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic230",
       "manifest": "courses/industrial-revolution/course.json",
       "fileIndex": "courses/industrial-revolution/files.json",
-      "downloadBytes": 32136,
-      "sha256": "3ca747b34f4ffbdb7ca01f4bfce355f1bb185d7c3dc06196e0582c838659fc1a"
+      "downloadBytes": 120843,
+      "sha256": "8911e74fd06bb8d42c7a1ee6f7e30f73c500fc5e907f00e0d3bb2cb5b7299cd5"
     },
     {
       "id": "course-british-empire",
@@ -6485,7 +6485,7 @@
       "title": "Materials science",
       "description": "Composition and processing shape microstructure, which affects bulk properties.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6495,16 +6495,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3849,
+      "estimatedMinutes": 19,
+      "wordCount": 3737,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic256",
       "manifest": "courses/materials-science/course.json",
       "fileIndex": "courses/materials-science/files.json",
-      "downloadBytes": 32726,
-      "sha256": "02895893becee324428b5d950bc5ee272459654fc23cbb3c31708d4489316937"
+      "downloadBytes": 210568,
+      "sha256": "8e8c672a27ca5cdc20d32f238b236b1b0e76d194d7912c7e004e7d75932ade71"
     },
     {
       "id": "course-robotics-and-automation",
@@ -6797,7 +6797,7 @@
       "title": "Asteroid mining",
       "description": "Resource estimates based on terrestrial prices omit extraction, transport and demand effects.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6808,15 +6808,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4003,
+      "wordCount": 4095,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic268",
       "manifest": "courses/asteroid-mining/course.json",
       "fileIndex": "courses/asteroid-mining/files.json",
-      "downloadBytes": 32306,
-      "sha256": "05e35483b77fc7030a02173346e590a09a408eed88f8f268f12180e14f46c9b3"
+      "downloadBytes": 116781,
+      "sha256": "3ccee3a3c5b388dda22547e054466372f2090d616bb84d9e9527240e9a139cc9"
     },
     {
       "id": "course-space-debris",
@@ -7031,7 +7031,7 @@
       "title": "Fertilizer production",
       "description": "Fertilizer supplies nitrogen, phosphorus and potassium through different industrial pathways.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7041,23 +7041,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4021,
+      "estimatedMinutes": 20,
+      "wordCount": 3859,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic277",
       "manifest": "courses/fertilizer-production/course.json",
       "fileIndex": "courses/fertilizer-production/files.json",
-      "downloadBytes": 33453,
-      "sha256": "7ca977a6ebf1c80981fcb608b283bcea04d2f97274b9547cb2a2fd5674c6b9b2"
+      "downloadBytes": 398256,
+      "sha256": "953d2be9969362b42554531ed0b8fbb2c9e4fce85a63479f32365f06bf10924b"
     },
     {
       "id": "course-haber-bosch-process",
       "title": "Haber Bosch process",
       "description": "Industrial ammonia synthesis combines atmospheric nitrogen with hydrogen using energy and a catalyst.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7068,22 +7068,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3920,
+      "wordCount": 3878,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic278",
       "manifest": "courses/haber-bosch-process/course.json",
       "fileIndex": "courses/haber-bosch-process/files.json",
-      "downloadBytes": 32014,
-      "sha256": "7c29762df83940ebec68efd113fdd8c140c1df88216792872d876388ce1b189d"
+      "downloadBytes": 203679,
+      "sha256": "c2c3dab85cc1375ec885509999585406c1aa2af8f7756690cb97a646d3873753"
     },
     {
       "id": "course-natural-gas-and-food-security",
       "title": "Natural gas and food security",
       "description": "Natural gas commonly provides both energy and hydrogen feedstock for ammonia production.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7094,15 +7094,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3858,
+      "wordCount": 3855,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic279",
       "manifest": "courses/natural-gas-and-food-security/course.json",
       "fileIndex": "courses/natural-gas-and-food-security/files.json",
-      "downloadBytes": 31986,
-      "sha256": "3226c26f2c99fa0d637911c02aa82fcc5846b2b7e93ff992290232d33087fbad"
+      "downloadBytes": 114361,
+      "sha256": "40337965e8752398521d5a6b897813b56372d1ef6b2f7b0c589e3014d5143978"
     },
     {
       "id": "course-agricultural-supply-chains",
@@ -7187,7 +7187,7 @@
       "title": "Water scarcity",
       "description": "Availability varies by location, season, quality and access.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7198,15 +7198,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4083,
+      "wordCount": 4141,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic283",
       "manifest": "courses/water-scarcity/course.json",
       "fileIndex": "courses/water-scarcity/files.json",
-      "downloadBytes": 32902,
-      "sha256": "1d172af4946b9a402e5f144bd48df0b422bd9c75ddb659e27b135564c74d81ec"
+      "downloadBytes": 125279,
+      "sha256": "cec1f3fb21cc3f5d73d06ae32dc86eb94b904c773a79b282f8c92ae7f39c1d30"
     },
     {
       "id": "course-aquifer-depletion",
@@ -7265,7 +7265,7 @@
       "title": "Transboundary river disputes",
       "description": "Shared basins link upstream choices with downstream farms and cities.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7275,16 +7275,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4167,
+      "estimatedMinutes": 22,
+      "wordCount": 4225,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic286",
       "manifest": "courses/transboundary-river-disputes/course.json",
       "fileIndex": "courses/transboundary-river-disputes/files.json",
-      "downloadBytes": 80737,
-      "sha256": "2d785c5a251c60e4ef02e1da3f5768b84d0a9a0e00af75ec7ee6d0717e297e04"
+      "downloadBytes": 173238,
+      "sha256": "4b9bf6d732b0896f1bc0e4bc290408645543a0125b09264b24e21b0a427a434a"
     },
     {
       "id": "course-nile-water-politics",
@@ -8227,7 +8227,7 @@
       "title": "Game theory",
       "description": "A player’s best choice depends on others’ choices. A Nash equilibrium leaves no unilateral improvement.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8238,15 +8238,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3954,
+      "wordCount": 3912,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic323",
       "manifest": "courses/game-theory/course.json",
       "fileIndex": "courses/game-theory/files.json",
-      "downloadBytes": 32152,
-      "sha256": "bc2c9376d95df0120b1777244b2af43b98c3b13f9b914a694a88fae3ba8cfc92"
+      "downloadBytes": 114065,
+      "sha256": "1d394095bae91b21baceb7a9f0af98de7abc23ab18deee7d4c63b4bfac547e87"
     },
     {
       "id": "course-complex-systems",
@@ -8383,7 +8383,7 @@
       "title": "Resource curse",
       "description": "Resource revenue can intensify patronage, volatility and competition for rents.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8394,15 +8394,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4030,
+      "wordCount": 4155,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic329",
       "manifest": "courses/resource-curse/course.json",
       "fileIndex": "courses/resource-curse/files.json",
-      "downloadBytes": 32702,
-      "sha256": "4fb65579ff351b6cd90821e6d941a2ba1e814562dc72c9b5f9a9df9c93d0b0d1"
+      "downloadBytes": 111482,
+      "sha256": "515ff669a833dfae0e5ec619dc49ff76c40ba1676f64414f6b49e5e16aedea3d"
     },
     {
       "id": "course-dutch-disease",
@@ -10489,7 +10489,7 @@
       "title": "The physical commodity desk",
       "description": "Price a physical cargo, reconcile a hedge and explain why a profitable position can run short of cash.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-commodities"
       ],
@@ -10499,23 +10499,23 @@
       "cover": "shared-assets/desk-7-0.png",
       "chapterCount": 10,
       "lessonCount": 10,
-      "estimatedMinutes": 54,
-      "wordCount": 10675,
+      "estimatedMinutes": 48,
+      "wordCount": 9458,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-the-physical-commodity-desk/course.json",
       "fileIndex": "courses/study-the-physical-commodity-desk/files.json",
-      "sha256": "94bfd8f2b6795ac6543036e28e741c5ce9e1460b5480b2e688989c2423f20aa7",
-      "downloadBytes": 225973
+      "sha256": "fa83e08253169fa07f7098762dbdcd7e46736b3fe2b9a993bcc4e38e3466837f",
+      "downloadBytes": 1053614
     },
     {
       "id": "course-study-crude-gas-and-the-price-of-distance",
       "title": "Crude, gas and the price of distance",
       "description": "Value refinery output, compare LNG destinations and evaluate a freight hedge against an actual fixture.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-commodities"
       ],
@@ -10525,23 +10525,23 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 46,
-      "wordCount": 9175,
+      "estimatedMinutes": 41,
+      "wordCount": 8100,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-crude-gas-and-the-price-of-distance/course.json",
       "fileIndex": "courses/study-crude-gas-and-the-price-of-distance/files.json",
-      "sha256": "181ec8448131368c0918e2116488d29030dd201bbc2d53f56c7f21abf9eefe6b",
-      "downloadBytes": 156156
+      "sha256": "8714653a17ac925c2ed6d4364109f3397cc2e5a0a665c9f268c9f9042373b651",
+      "downloadBytes": 980964
     },
     {
       "id": "course-study-trading-metals-and-minerals",
       "title": "Trading metals and minerals",
       "description": "Connect metal prices to ore grades, power costs, exchange delivery and industrial substitution.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-commodities"
       ],
@@ -10551,23 +10551,23 @@
       "cover": null,
       "chapterCount": 7,
       "lessonCount": 7,
-      "estimatedMinutes": 35,
-      "wordCount": 6948,
+      "estimatedMinutes": 29,
+      "wordCount": 5794,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-trading-metals-and-minerals/course.json",
       "fileIndex": "courses/study-trading-metals-and-minerals/files.json",
-      "sha256": "6fd6ac38c9d9ba1fc51ce9808e9cd766aaa795be669501ca3cdc1b52fcc38faa",
-      "downloadBytes": 98766
+      "sha256": "20264d146ecea18ebd82495aa8f526bb71024da861a36d78ba172adf070f604a",
+      "downloadBytes": 1228943
     },
     {
       "id": "course-study-grain-storage-and-the-merchant-house",
       "title": "Grain, storage and the merchant house",
       "description": "Follow harvests into storage and study how commodity merchants earn, finance and protect a spread.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-commodities"
       ],
@@ -10577,16 +10577,16 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 41,
-      "wordCount": 8003,
+      "estimatedMinutes": 32,
+      "wordCount": 6225,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-grain-storage-and-the-merchant-house/course.json",
       "fileIndex": "courses/study-grain-storage-and-the-merchant-house/files.json",
-      "sha256": "d216a54fd18f38d499b934e15f0f665c6d820bee2e393cb36455d663b86345fb",
-      "downloadBytes": 92686
+      "sha256": "daec155047d2866667942906fafeb92c01b2b021e0de6c798153675adbb308f2",
+      "downloadBytes": 1377482
     },
     {
       "id": "course-study-borrowing-against-a-home",

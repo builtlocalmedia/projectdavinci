@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/gallium/course.json",
-    "bytes": 3092,
-    "sha256": "8b7e21c4e4d5ce65235d0b9cecae64ec75a31dadce2b4b87f3d9d23894126494"
+    "bytes": 3197,
+    "sha256": "ec60c07f26bb99db5dd53a09b35ec1b67570570a7758e0a5bbdcf8120ed251b4"
   },
   {
     "path": "courses/gallium/lessons/001.md",
-    "bytes": 6850,
-    "sha256": "9972310358b342825f75efcd37a3b3a310ef0df5c261b6744bb1368ae5ae73fe"
+    "bytes": 6665,
+    "sha256": "b2aca3d75da564487a80639fef356825dac64961bdee9c93f6ed976ce410341c"
   },
   {
     "path": "courses/gallium/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/gallium/sources.json",
-    "bytes": 2252,
-    "sha256": "218754ee9e1a8a45ab8daa557bb4a74082fa9c4fba4ce71f88c3b87f335e6c32"
+    "bytes": 2430,
+    "sha256": "3690d0b9dde63753cdfdaf21b13c588cee11c80df95c9448dc866b03e60a7177"
+  },
+  {
+    "path": "shared-assets/p1-materials-gallium-chain.png",
+    "bytes": 125235,
+    "sha256": "704e0d5312e3fa63e3ddf6f97ccf79b7b435570fe432cefba780894153b531ad"
+  },
+  {
+    "path": "shared-assets/p1-materials-gallium-data.png",
+    "bytes": 70143,
+    "sha256": "00babf0bc95e470f659aaaf9113179a094473b6bc811f5324b87cbd246977a47"
   }
 ]

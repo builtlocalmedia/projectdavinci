@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/hydrogen-economics/course.json",
-    "bytes": 3274,
-    "sha256": "f55022b609d63b92cfc9da54e74cd3b196c569193ea0776009808d6e3fb70ccc"
+    "bytes": 3657,
+    "sha256": "3e02a932f92f6de25e5cc9a50dc657535dbcf9fd4b45be2924430594d3c74c82"
   },
   {
     "path": "courses/hydrogen-economics/lessons/001.md",
-    "bytes": 6828,
-    "sha256": "d07eef67d68ada0c265d0335f6bedc73c14b5d6d91183fb0378f3c8f63be3c98"
+    "bytes": 7070,
+    "sha256": "dbcfa94a8f708967f7340685427675c9198754e4ef36a1860479c17593ad441f"
   },
   {
     "path": "courses/hydrogen-economics/lessons/002.md",
-    "bytes": 6310,
-    "sha256": "3d26df494b5b5a99b296df8eadac03b4c243d350853b3297810e4dcb04b5f536"
+    "bytes": 6796,
+    "sha256": "e06092771f40667a3f06a75bd50c260f66711d717917ee491396a8e8c59f61a4"
   },
   {
     "path": "courses/hydrogen-economics/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/hydrogen-economics/sources.json",
-    "bytes": 2025,
-    "sha256": "9716029d335fde3cd57dbb5f1a50f663d82bee0d5abdc4cf95664ce443110e09"
+    "bytes": 3140,
+    "sha256": "12930a140aa77d1d7ffd688a919bd438981c5a584b8f3ff1d143ec0af90cac0d"
   },
   {
     "path": "shared-assets/audit-renewable-cost.png",
@@ -43,5 +43,25 @@
     "path": "shared-assets/audit-renewable-value.png",
     "bytes": 64548,
     "sha256": "3651de4ed3d4abd8a87c194a952779d1771a92a1ae193560a7492353c427690a"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-heating.png",
+    "bytes": 35112,
+    "sha256": "41d5f32acf6a910d89f03b7fe020d92ed6aadb8ac1aa7074771eb193ef93f57e"
+  },
+  {
+    "path": "shared-assets/p1-energy-gas-production.png",
+    "bytes": 45664,
+    "sha256": "7077cc628ff2fdac10d7584acb2cfe8c5c53c739e14ba6ea71d919ce3409ba6a"
+  },
+  {
+    "path": "shared-assets/p1-energy-hydrogen-cost.png",
+    "bytes": 44385,
+    "sha256": "847d64beff0c88c154835566cf074dce83f5f933da423cccfc3c286b336826ce"
+  },
+  {
+    "path": "shared-assets/p1-energy-hydrogen-pathways.png",
+    "bytes": 43593,
+    "sha256": "7d58a76b8036104dd0c4bc46002e22a144dd942bfb5012aa7b4ed5687c5e518f"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "US shale",
   "description": "Horizontal wells access long stretches of tight rock. Early production can decline rapidly.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4089,
+  "wordCount": 4038,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,11 @@
       "title": "US shale",
       "markdown": "courses/us-shale/lessons/001.md",
       "sourceIds": [
-        "source-us-shale-001",
-        "source-us-shale-001-reading-1",
-        "source-us-shale-001-reading-2"
+        "source-us-shale-001-p1-1",
+        "source-us-shale-001-p1-2",
+        "source-us-shale-001-p1-3",
+        "source-us-shale-001-p1-4",
+        "source-us-shale-001-p1-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-shale",
@@ -47,8 +49,10 @@
       "title": "Oil extraction",
       "markdown": "courses/us-shale/lessons/002.md",
       "sourceIds": [
-        "source-us-shale-002",
-        "source-us-shale-002-reading-1"
+        "source-us-shale-002-p1-1",
+        "source-us-shale-002-p1-2",
+        "source-us-shale-002-p1-3",
+        "source-us-shale-002-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-extraction",
@@ -62,8 +66,10 @@
       "title": "Natural gas production",
       "markdown": "courses/us-shale/lessons/003.md",
       "sourceIds": [
-        "source-us-shale-003",
-        "source-us-shale-003-reading-1"
+        "source-us-shale-003-p1-1",
+        "source-us-shale-003-p1-2",
+        "source-us-shale-003-p1-3",
+        "source-us-shale-003-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-natural-gas-production",
@@ -77,8 +83,9 @@
       "title": "OPEC plus",
       "markdown": "courses/us-shale/lessons/004.md",
       "sourceIds": [
-        "source-us-shale-004",
-        "source-us-shale-004-reading-1"
+        "source-us-shale-004-p1-1",
+        "source-us-shale-004-p1-2",
+        "source-us-shale-004-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-opec-plus",
@@ -93,7 +100,16 @@
     "course-opec-plus",
     "course-sovereign-wealth-funds"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-energy-shale-geology.png",
+    "shared-assets/p1-energy-shale-treadmill.png",
+    "shared-assets/p1-energy-extraction-reservoir.png",
+    "shared-assets/p1-energy-extraction-recovery.png",
+    "shared-assets/p1-energy-gas-production.png",
+    "shared-assets/p1-energy-gas-heating.png",
+    "shared-assets/p1-energy-opec-mechanism.png",
+    "shared-assets/p1-energy-opec-cuts.png"
+  ],
   "sources": "courses/us-shale/sources.json",
   "quizzes": "courses/us-shale/quizzes.json",
   "guideId": "discipline-energy"

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/petrodollar/course.json",
-    "bytes": 3098,
-    "sha256": "c6d916f4a610db8ec74ced5c9ea441789b19456b2aab58c87f99e84a2e38ceeb"
+    "bytes": 3245,
+    "sha256": "15333793008bf2e972f121b8783b1f82cee08f59c8db7f1eb6029000511bd7e9"
   },
   {
     "path": "courses/petrodollar/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/petrodollar/lessons/002.md",
-    "bytes": 6186,
-    "sha256": "8307c0c491735f56bd1c9b3639ad097fec806ff7c4b567aaaad916fb7b979cb5"
+    "bytes": 7266,
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2"
   },
   {
     "path": "courses/petrodollar/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/petrodollar/sources.json",
-    "bytes": 2063,
-    "sha256": "93ba9233ac7b1003f9e1149ec319c81bdc33afaf195fe05a6d587eb9e666d82c"
+    "bytes": 2339,
+    "sha256": "962e7494d4c00eb21540227ae52df4293173774648ad2529064aac434cb99db9"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-balance.png",
+    "bytes": 38132,
+    "sha256": "1994d20c41daae269ea50b0309c9eb2223f6dbc0bc7650d0b3d5d211fa111c2a"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-chain.png",
+    "bytes": 44486,
+    "sha256": "e5519ec9787146eb1fc84b2c718f0c78eb15896cdb1a18cab3098138aadf0be8"
   }
 ]

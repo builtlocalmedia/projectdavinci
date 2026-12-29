@@ -1,8 +1,20 @@
 [
   {
-    "id": "source-rare-earths-001",
-    "label": "www.usgs.gov",
-    "url": "https://www.usgs.gov/centers/national-minerals-information-center/rare-earths-statistics-and-information",
+    "id": "source-rare-earths-001-p1-1",
+    "label": "USGS Mineral Commodity Summaries 2026 — Rare Earths: estimates and definitions",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+    "lessonId": "lesson-rare-earths-001"
+  },
+  {
+    "id": "source-rare-earths-001-p1-2",
+    "label": "International Energy Agency, Global Critical Minerals Outlook 2025 — Rare Earth Elements",
+    "url": "https://www.iea.org/reports/rare-earth-elements-2025",
+    "lessonId": "lesson-rare-earths-001"
+  },
+  {
+    "id": "source-rare-earths-001-p1-3",
+    "label": "US Department of Energy — Neodymium Magnets Supply Chain report: element separation and magnet manufacture",
+    "url": "https://www.energy.gov/sites/default/files/2024-12/Neodymium%2520Magnets%2520Supply%2520Chain%2520Report%2520-%2520Final%5B1%5D.pdf#page=24",
     "lessonId": "lesson-rare-earths-001"
   },
   {
@@ -12,28 +24,16 @@
     "lessonId": "lesson-rare-earths-002"
   },
   {
-    "id": "source-rare-earths-003",
-    "label": "constitution.congress.gov",
-    "url": "https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf#page=359",
-    "lessonId": "lesson-rare-earths-003"
-  },
-  {
-    "id": "source-rare-earths-004",
-    "label": "robotics.gatech.edu",
-    "url": "https://robotics.gatech.edu/research/science-robotics",
-    "lessonId": "lesson-rare-earths-004"
-  },
-  {
-    "id": "source-rare-earths-001-reading-1",
-    "label": "Wikipedia contributors · Rare-earth element (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392561983",
-    "lessonId": "lesson-rare-earths-001"
-  },
-  {
     "id": "source-rare-earths-002-reading-1",
     "label": "Wikipedia contributors · Supply chain resilience (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1391618310",
     "lessonId": "lesson-rare-earths-002"
+  },
+  {
+    "id": "source-rare-earths-003",
+    "label": "constitution.congress.gov",
+    "url": "https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf#page=359",
+    "lessonId": "lesson-rare-earths-003"
   },
   {
     "id": "source-rare-earths-003-reading-1",
@@ -46,6 +46,12 @@
     "label": "Wikipedia contributors · Semiconductor industry in China (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392794285",
     "lessonId": "lesson-rare-earths-003"
+  },
+  {
+    "id": "source-rare-earths-004",
+    "label": "robotics.gatech.edu",
+    "url": "https://robotics.gatech.edu/research/science-robotics",
+    "lessonId": "lesson-rare-earths-004"
   },
   {
     "id": "source-rare-earths-004-reading-1",

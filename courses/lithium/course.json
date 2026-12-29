@@ -3,7 +3,7 @@
   "title": "Lithium",
   "description": "Brines and hard rock feed conversion plants that produce battery chemicals.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-critical-materials"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4033,
+  "wordCount": 4044,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Lithium",
       "markdown": "courses/lithium/lessons/001.md",
       "sourceIds": [
-        "source-lithium-001",
-        "source-lithium-001-reading-1"
+        "source-lithium-001-p1-1",
+        "source-lithium-001-p1-2",
+        "source-lithium-001-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-lithium",
@@ -63,8 +64,9 @@
       "title": "Graphite",
       "markdown": "courses/lithium/lessons/003.md",
       "sourceIds": [
-        "source-lithium-003",
-        "source-lithium-003-reading-1"
+        "source-lithium-003-p1-1",
+        "source-lithium-003-p1-2",
+        "source-lithium-003-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-graphite",
@@ -95,9 +97,12 @@
     "course-rare-earths"
   ],
   "assets": [
-    "shared-assets/pdv-47.png",
     "shared-assets/audit-battery-duration.png",
-    "shared-assets/audit-battery-cycle.png"
+    "shared-assets/audit-battery-cycle.png",
+    "shared-assets/p1-materials-lithium-chain.png",
+    "shared-assets/p1-materials-lithium-data.png",
+    "shared-assets/p1-materials-graphite-chain.png",
+    "shared-assets/p1-materials-graphite-data.png"
   ],
   "sources": "courses/lithium/sources.json",
   "quizzes": "courses/lithium/quizzes.json",

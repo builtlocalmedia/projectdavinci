@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/germanium/course.json",
-    "bytes": 3061,
-    "sha256": "831c0b1e32248b391c40f0d23a40780fcd21a8312c5ff79e498186fbc469022f"
+    "bytes": 3170,
+    "sha256": "b717e077fb0c6d7378d970dc7b676f0b827e002425b81638ef26e0e2492c5dbb"
   },
   {
     "path": "courses/germanium/lessons/001.md",
-    "bytes": 7210,
-    "sha256": "f8b6f4ffbb0d6f3fd64f6ee61152c6868c468a2b03f19d6db19aa12c491cb84a"
+    "bytes": 6656,
+    "sha256": "801d3be39b6752018d9fed842f4dfb4b2bb2d68bc1f97bbe3989d19f43c804d5"
   },
   {
     "path": "courses/germanium/lessons/002.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/germanium/sources.json",
-    "bytes": 2169,
-    "sha256": "7393edb23b42ca7ca4c2e844324c01af96a22034faba7666c56ecdb3b56664cc"
+    "bytes": 2209,
+    "sha256": "300d1300e1bb0ad12068b4f55278fd003b9731a3a3a6c0afd4eecb22119bf6b4"
+  },
+  {
+    "path": "shared-assets/p1-materials-germanium-chain.png",
+    "bytes": 128262,
+    "sha256": "209a8104e24809c45cea3d58ef3706759c5a524bffb9aea7d16b594273adc970"
+  },
+  {
+    "path": "shared-assets/p1-materials-germanium-data.png",
+    "bytes": 90249,
+    "sha256": "87c3bd7314bf6aa2e322e191cbc96f164cce65aa71fc8e505f2f6661f3628fe7"
   }
 ]

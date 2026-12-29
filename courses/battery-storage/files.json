@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/battery-storage/course.json",
-    "bytes": 3437,
-    "sha256": "dc6d64a4844ec34e1392d48ed9f15d9957a1deca6a73ee6dcc051d602f183663"
+    "bytes": 3699,
+    "sha256": "1f0ea9332702831f33025aef84f32690829147357b017fb7bd14d8903c11c53a"
   },
   {
     "path": "courses/battery-storage/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/battery-storage/lessons/003.md",
-    "bytes": 6400,
-    "sha256": "f5d30a030ebdd44989ca8afc80e248f8f29a9d9050b0f5b992fd73de5a458854"
+    "bytes": 7575,
+    "sha256": "7c42853c4677e2f6747b8335de3bd26144d7c0103aa700e4694ac0c71df5ed79"
   },
   {
     "path": "courses/battery-storage/lessons/004.md",
-    "bytes": 6398,
-    "sha256": "7df9bcdd6cec05412244f3c83d9434c7289aa0c7c699a63847066b997c088ece"
+    "bytes": 6749,
+    "sha256": "fcc38ba391da69825eebbce8b0ca1d07c9c1b11cc1e52b702cb4104915490a8a"
   },
   {
     "path": "courses/battery-storage/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/battery-storage/sources.json",
-    "bytes": 2765,
-    "sha256": "1205c51e2f159c708135be4851babab4439e9c6fd8179b83eefa6ba2c84659be"
+    "bytes": 3493,
+    "sha256": "618d06b82dfb47409ab4f3402d319a9f338225b1adeea20b5a6464b1a9a4eb32"
   },
   {
     "path": "shared-assets/audit-battery-cycle.png",
@@ -45,9 +45,24 @@
     "sha256": "609dbf5712a25c12c7597438a2e48ea972796bdd8da78a0bc0941aa576829b96"
   },
   {
-    "path": "shared-assets/pdv-47.png",
-    "bytes": 28035,
-    "sha256": "13a966de7e827e37c006fbd71c9de08ff8501075581aff6b1e7e743b31b738a6"
+    "path": "shared-assets/p1-materials-graphite-chain.png",
+    "bytes": 128109,
+    "sha256": "77ef5883dc5888810e633667e082dfe8d6537167d28d52f897b51b010a83af40"
+  },
+  {
+    "path": "shared-assets/p1-materials-graphite-data.png",
+    "bytes": 79870,
+    "sha256": "7788e628b3708f4db8ac1f1260cf07e8a00e1392e0b3186b791b9cbfb10f229d"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-chain.png",
+    "bytes": 116860,
+    "sha256": "32173f194324b4969a703ab6e58047309c73bee34fdf0bc02a439f3b4475f77d"
+  },
+  {
+    "path": "shared-assets/p1-materials-lithium-data.png",
+    "bytes": 66375,
+    "sha256": "1a2ae2b88b68da5b7b1aea85074c1018d2683884b3c06502185ff542617606a7"
   },
   {
     "path": "shared-assets/wave2-baseload-day.png",

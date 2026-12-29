@@ -3,7 +3,7 @@
   "title": "Brent and WTI",
   "description": "Brent reflects seaborne pricing. WTI futures connect to delivery at Cushing, Oklahoma.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4168,
+  "wordCount": 4115,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Brent and WTI",
       "markdown": "courses/brent-and-wti/lessons/001.md",
       "sourceIds": [
-        "source-brent-and-wti-001",
-        "source-brent-and-wti-001-reading-1"
+        "source-brent-and-wti-001-p1-1",
+        "source-brent-and-wti-001-p1-2",
+        "source-brent-and-wti-001-p1-3",
+        "source-brent-and-wti-001-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-brent-and-wti",
@@ -46,8 +48,9 @@
       "title": "Oil markets",
       "markdown": "courses/brent-and-wti/lessons/002.md",
       "sourceIds": [
-        "source-brent-and-wti-002",
-        "source-brent-and-wti-002-reading-1"
+        "source-brent-and-wti-002-p1-1",
+        "source-brent-and-wti-002-p1-2",
+        "source-brent-and-wti-002-p1-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-oil-markets",
@@ -61,8 +64,10 @@
       "title": "Gas pipelines",
       "markdown": "courses/brent-and-wti/lessons/003.md",
       "sourceIds": [
-        "source-brent-and-wti-003",
-        "source-brent-and-wti-003-reading-1"
+        "source-brent-and-wti-003-p1-1",
+        "source-brent-and-wti-003-p1-2",
+        "source-brent-and-wti-003-p1-3",
+        "source-brent-and-wti-003-p1-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gas-pipelines",
@@ -92,7 +97,14 @@
     "course-strategic-petroleum-reserves",
     "course-us-shale"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p1-energy-benchmark-links.png",
+    "shared-assets/p1-energy-benchmark-cost.png",
+    "shared-assets/p1-energy-oil-market-chain.png",
+    "shared-assets/p1-energy-oil-market-balance.png",
+    "shared-assets/p1-energy-pipeline-network.png",
+    "shared-assets/p1-energy-pipeline-balance.png"
+  ],
   "sources": "courses/brent-and-wti/sources.json",
   "quizzes": "courses/brent-and-wti/quizzes.json",
   "guideId": "discipline-energy"

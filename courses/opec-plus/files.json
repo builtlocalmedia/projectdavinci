@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/opec-plus/course.json",
-    "bytes": 2947,
-    "sha256": "936fafe07b54b7ea8132e8043c7290c649d5746dd71b3dc31ecfdf2132674e51"
+    "bytes": 3360,
+    "sha256": "70dfeb236a5db86561c1c796707cae1005894efb18d753888175ab421c40399f"
   },
   {
     "path": "courses/opec-plus/lessons/001.md",
-    "bytes": 6634,
-    "sha256": "ca9f1be7505117cc96e7782e9ad399dcfedeca57268e27cf179bb4cf66f38f97"
+    "bytes": 6831,
+    "sha256": "2a1f82f234b45818fdcb3cc6e089af4d0de99de9b3d3776f750aed85b89fdf79"
   },
   {
     "path": "courses/opec-plus/lessons/002.md",
-    "bytes": 6186,
-    "sha256": "8307c0c491735f56bd1c9b3639ad097fec806ff7c4b567aaaad916fb7b979cb5"
+    "bytes": 7266,
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2"
   },
   {
     "path": "courses/opec-plus/lessons/003.md",
-    "bytes": 6330,
-    "sha256": "3f39fcb399978cb69527282c19e991492fdf1e50d536d024194a113bf95e7da0"
+    "bytes": 6835,
+    "sha256": "254878f435e2dd1cb69da862141bbb1b3525d0d8802e0e4a4ed839d84f7575c2"
   },
   {
     "path": "courses/opec-plus/lessons/004.md",
@@ -31,12 +31,37 @@
   },
   {
     "path": "courses/opec-plus/sources.json",
-    "bytes": 1705,
-    "sha256": "535c96272ac16963181279719c9b80439a561e8b8b9ecc85725e4cd11aeef76c"
+    "bytes": 2784,
+    "sha256": "3fa0e0d902800603f927b2dd2e5d4840746cf771c74a4593c44e045a0310d161"
   },
   {
-    "path": "shared-assets/pdv-38.png",
-    "bytes": 27406,
-    "sha256": "8fa3ef75d742e93197bc9f1688e3c00d32c3ee849ec0c27eb1510c6480d94f38"
+    "path": "shared-assets/p1-energy-oil-market-balance.png",
+    "bytes": 38132,
+    "sha256": "1994d20c41daae269ea50b0309c9eb2223f6dbc0bc7650d0b3d5d211fa111c2a"
+  },
+  {
+    "path": "shared-assets/p1-energy-oil-market-chain.png",
+    "bytes": 44486,
+    "sha256": "e5519ec9787146eb1fc84b2c718f0c78eb15896cdb1a18cab3098138aadf0be8"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-cuts.png",
+    "bytes": 32617,
+    "sha256": "f921d927b19609cb7f447566dbc1dbba0fd6df289835f00d521ecd715bdff3e7"
+  },
+  {
+    "path": "shared-assets/p1-energy-opec-mechanism.png",
+    "bytes": 48335,
+    "sha256": "1b3901ddbeaf0304a9ee10e1e5f53f6f2a4e6a82a42eccdb61e038fd9a3f3bf0"
+  },
+  {
+    "path": "shared-assets/p1-energy-spr-delivery.png",
+    "bytes": 44891,
+    "sha256": "4b1cbf2b7abd3b7f75f71627f1a3e188d54a697a9934459347deee81fa03db90"
+  },
+  {
+    "path": "shared-assets/p1-energy-spr-duration.png",
+    "bytes": 40628,
+    "sha256": "43ac2e22ced9615e44d2b5b4caecc1538df6c821215a04a8ce55584d6235fcba"
   }
 ]

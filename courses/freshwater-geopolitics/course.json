@@ -3,7 +3,7 @@
   "title": "Freshwater geopolitics",
   "description": "Upstream storage changes downstream timing even if annual river flow barely changes.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4244,
+  "wordCount": 4302,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "Freshwater geopolitics",
       "markdown": "courses/freshwater-geopolitics/lessons/001.md",
       "sourceIds": [
-        "source-freshwater-geopolitics-001",
-        "source-freshwater-geopolitics-001-reading-1"
+        "source-freshwater-geopolitics-001-p1-1",
+        "source-freshwater-geopolitics-001-p1-2",
+        "source-freshwater-geopolitics-001-p1-3",
+        "source-freshwater-geopolitics-001-p1-4",
+        "source-freshwater-geopolitics-001-p1-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-freshwater-geopolitics",
@@ -95,7 +98,9 @@
   ],
   "assets": [
     "shared-assets/pdv-277.png",
-    "shared-assets/pdv-8.png"
+    "shared-assets/pdv-8.png",
+    "shared-assets/p1-energy-water-cycle.png",
+    "shared-assets/p1-energy-water-timing.png"
   ],
   "sources": "courses/freshwater-geopolitics/sources.json",
   "quizzes": "courses/freshwater-geopolitics/quizzes.json",
