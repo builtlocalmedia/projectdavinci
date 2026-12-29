@@ -88,5 +88,83 @@
     "label": "Netherlands - Market Overview",
     "url": "https://www.trade.gov/country-commercial-guides/netherlands-market-overview",
     "lessonId": "lesson-atlas-netherlands-005"
+  },
+  {
+    "id": "source-atlas-netherlands-003-reference",
+    "lessonId": "lesson-atlas-netherlands-003",
+    "label": "World Factbook • Netherlands • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/nl.json"
+  },
+  {
+    "id": "source-atlas-netherlands-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-netherlands-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=NLD"
+  },
+  {
+    "id": "source-atlas-netherlands-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-netherlands-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NLD"
+  },
+  {
+    "id": "source-atlas-netherlands-004-reference",
+    "lessonId": "lesson-atlas-netherlands-004",
+    "label": "World Factbook • Netherlands • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/nl.json"
+  },
+  {
+    "id": "source-atlas-netherlands-004-nv-ind-manf-zs",
+    "lessonId": "lesson-atlas-netherlands-004",
+    "label": "World Bank WDI • Manufacturing’s share of GDP",
+    "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=NLD"
+  },
+  {
+    "id": "source-atlas-netherlands-005-reference",
+    "lessonId": "lesson-atlas-netherlands-005",
+    "label": "World Factbook • Netherlands • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/nl.json"
+  },
+  {
+    "id": "source-atlas-netherlands-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-netherlands-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=NLD"
+  },
+  {
+    "id": "source-atlas-netherlands-006-reference",
+    "lessonId": "lesson-atlas-netherlands-006",
+    "label": "World Factbook • Netherlands • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/nl.json"
+  },
+  {
+    "id": "source-atlas-netherlands-006-ms-mil-xpnd-gd-zs",
+    "lessonId": "lesson-atlas-netherlands-006",
+    "label": "World Bank WDI • Military expenditure as a share of GDP",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=NLD"
+  },
+  {
+    "id": "source-atlas-netherlands-006-event-1",
+    "lessonId": "lesson-atlas-netherlands-006",
+    "label": "New Dutch PM Jetten faces uphill task as minority government installed",
+    "url": "https://www.reuters.com/world/new-dutch-pm-jetten-faces-uphill-task-minority-government-installed-2026-02-23/"
+  },
+  {
+    "id": "source-atlas-netherlands-006-event-2",
+    "lessonId": "lesson-atlas-netherlands-006",
+    "label": "7 lawmakers quit Geert Wilders' far-right party in stunning setback for Dutch anti-Islam firebrand",
+    "url": "https://apnews.com/article/e567e9c4712b002a944c68c5867be4c8"
+  },
+  {
+    "id": "source-atlas-netherlands-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-netherlands-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NLD"
+  },
+  {
+    "id": "source-atlas-netherlands-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-netherlands-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NLD"
   }
 ]

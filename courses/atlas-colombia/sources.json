@@ -70,5 +70,83 @@
     "label": "Colombia - Market Overview",
     "url": "https://www.trade.gov/country-commercial-guides/colombia-market-overview",
     "lessonId": "lesson-atlas-colombia-005"
+  },
+  {
+    "id": "source-atlas-colombia-003-reference",
+    "lessonId": "lesson-atlas-colombia-003",
+    "label": "World Factbook • Colombia • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/co.json"
+  },
+  {
+    "id": "source-atlas-colombia-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-colombia-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=COL"
+  },
+  {
+    "id": "source-atlas-colombia-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-colombia-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=COL"
+  },
+  {
+    "id": "source-atlas-colombia-004-reference",
+    "lessonId": "lesson-atlas-colombia-004",
+    "label": "World Factbook • Colombia • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/co.json"
+  },
+  {
+    "id": "source-atlas-colombia-004-nv-ind-manf-zs",
+    "lessonId": "lesson-atlas-colombia-004",
+    "label": "World Bank WDI • Manufacturing’s share of GDP",
+    "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=COL"
+  },
+  {
+    "id": "source-atlas-colombia-005-reference",
+    "lessonId": "lesson-atlas-colombia-005",
+    "label": "World Factbook • Colombia • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/co.json"
+  },
+  {
+    "id": "source-atlas-colombia-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-colombia-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=COL"
+  },
+  {
+    "id": "source-atlas-colombia-006-reference",
+    "lessonId": "lesson-atlas-colombia-006",
+    "label": "World Factbook • Colombia • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/co.json"
+  },
+  {
+    "id": "source-atlas-colombia-006-ms-mil-xpnd-gd-zs",
+    "lessonId": "lesson-atlas-colombia-006",
+    "label": "World Bank WDI • Military expenditure as a share of GDP",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=COL"
+  },
+  {
+    "id": "source-atlas-colombia-006-event-1",
+    "lessonId": "lesson-atlas-colombia-006",
+    "label": "Colombian right-wing candidate De La Espriella wins tight presidential race",
+    "url": "https://www.reuters.com/world/americas/colombia-votes-runoff-pitting-leftist-reformer-against-law-and-order-newcomer-2026-06-21/"
+  },
+  {
+    "id": "source-atlas-colombia-006-event-2",
+    "lessonId": "lesson-atlas-colombia-006",
+    "label": "New Colombia president pledges robust fight against crime, fiscal austerity in maiden speech By Reuters",
+    "url": "https://www.investing.com/news/commodities-news/de-la-espriella-to-take-office-as-colombia-president-on-pledges-of-security-crackdown-4845932?ampMode=1"
+  },
+  {
+    "id": "source-atlas-colombia-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-colombia-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=COL"
+  },
+  {
+    "id": "source-atlas-colombia-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-colombia-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=COL"
   }
 ]

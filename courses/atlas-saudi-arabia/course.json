@@ -3,7 +3,7 @@
   "title": "Saudi Arabia · Country profile",
   "description": "How did oil change what Saudi Arabia could afford to build? Saudi Arabia occupies much of the Arabian Peninsula.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-25.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5871,
+  "estimatedMinutes": 35,
+  "wordCount": 6891,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-saudi-arabia-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-saudi-arabia-006"
       ]
@@ -106,7 +106,10 @@
       "markdown": "courses/atlas-saudi-arabia/lessons/003.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-003-1",
-        "source-atlas-saudi-arabia-003-2"
+        "source-atlas-saudi-arabia-003-2",
+        "source-atlas-saudi-arabia-003-reference",
+        "source-atlas-saudi-arabia-003-sp-pop-65up-to-zs",
+        "source-atlas-saudi-arabia-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",
@@ -121,7 +124,9 @@
       "markdown": "courses/atlas-saudi-arabia/lessons/004.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-004-1",
-        "source-atlas-saudi-arabia-004-2"
+        "source-atlas-saudi-arabia-004-2",
+        "source-atlas-saudi-arabia-004-reference",
+        "source-atlas-saudi-arabia-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",
@@ -137,7 +142,9 @@
       "sourceIds": [
         "source-atlas-saudi-arabia-005-1",
         "source-atlas-saudi-arabia-005-2",
-        "source-atlas-saudi-arabia-005-market"
+        "source-atlas-saudi-arabia-005-market",
+        "source-atlas-saudi-arabia-005-reference",
+        "source-atlas-saudi-arabia-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",
@@ -148,11 +155,17 @@
     },
     {
       "id": "lesson-atlas-saudi-arabia-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-saudi-arabia/lessons/006.md",
       "sourceIds": [
         "source-atlas-saudi-arabia-006-1",
-        "source-atlas-saudi-arabia-006-2"
+        "source-atlas-saudi-arabia-006-2",
+        "source-atlas-saudi-arabia-006-reference",
+        "source-atlas-saudi-arabia-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-saudi-arabia-006-event-1",
+        "source-atlas-saudi-arabia-006-event-2",
+        "source-atlas-saudi-arabia-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-saudi-arabia-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-saudi-arabia",

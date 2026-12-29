@@ -70,5 +70,83 @@
     "label": "Argentina Overview: Development news, research, data | World Bank",
     "url": "https://www.worldbank.org/en/Country/argentina/overview",
     "lessonId": "lesson-atlas-argentina-005"
+  },
+  {
+    "id": "source-atlas-argentina-003-reference",
+    "lessonId": "lesson-atlas-argentina-003",
+    "label": "World Factbook • Argentina • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ar.json"
+  },
+  {
+    "id": "source-atlas-argentina-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-argentina-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=ARG"
+  },
+  {
+    "id": "source-atlas-argentina-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-argentina-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ARG"
+  },
+  {
+    "id": "source-atlas-argentina-004-reference",
+    "lessonId": "lesson-atlas-argentina-004",
+    "label": "World Factbook • Argentina • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ar.json"
+  },
+  {
+    "id": "source-atlas-argentina-004-nv-ind-manf-zs",
+    "lessonId": "lesson-atlas-argentina-004",
+    "label": "World Bank WDI • Manufacturing’s share of GDP",
+    "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=ARG"
+  },
+  {
+    "id": "source-atlas-argentina-005-reference",
+    "lessonId": "lesson-atlas-argentina-005",
+    "label": "World Factbook • Argentina • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ar.json"
+  },
+  {
+    "id": "source-atlas-argentina-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-argentina-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=ARG"
+  },
+  {
+    "id": "source-atlas-argentina-006-reference",
+    "lessonId": "lesson-atlas-argentina-006",
+    "label": "World Factbook • Argentina • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ar.json"
+  },
+  {
+    "id": "source-atlas-argentina-006-ms-mil-xpnd-gd-zs",
+    "lessonId": "lesson-atlas-argentina-006",
+    "label": "World Bank WDI • Military expenditure as a share of GDP",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=ARG"
+  },
+  {
+    "id": "source-atlas-argentina-006-event-1",
+    "lessonId": "lesson-atlas-argentina-006",
+    "label": "World Bank Group: New Country Partnership Framework Promotes Private Sector-Led Growth in Argentina",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/09/world-bank-country-partnership-framework-argentina"
+  },
+  {
+    "id": "source-atlas-argentina-006-event-2",
+    "lessonId": "lesson-atlas-argentina-006",
+    "label": "Argentina and US sign a major trade deal to slash tariffs and boost a political alliance",
+    "url": "https://apnews.com/article/f3a96730dbf2e03cb8f2bbec41443ef8"
+  },
+  {
+    "id": "source-atlas-argentina-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-argentina-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ARG"
+  },
+  {
+    "id": "source-atlas-argentina-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-argentina-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ARG"
   }
 ]

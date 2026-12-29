@@ -3,7 +3,7 @@
   "title": "Ethiopia · Country profile",
   "description": "How does a highland nation reach the world after losing its coastline? Ethiopia rises from the lowlands of the Horn of Africa into a highland interior where farming communities and kingdoms developed over centuries.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-44.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5840,
+  "estimatedMinutes": 34,
+  "wordCount": 6780,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-ethiopia-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-ethiopia-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-ethiopia/lessons/003.md",
       "sourceIds": [
         "source-atlas-ethiopia-003-1",
-        "source-atlas-ethiopia-003-2"
+        "source-atlas-ethiopia-003-2",
+        "source-atlas-ethiopia-003-reference",
+        "source-atlas-ethiopia-003-sp-pop-65up-to-zs",
+        "source-atlas-ethiopia-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ethiopia",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-ethiopia/lessons/004.md",
       "sourceIds": [
         "source-atlas-ethiopia-004-1",
-        "source-atlas-ethiopia-004-2"
+        "source-atlas-ethiopia-004-2",
+        "source-atlas-ethiopia-004-reference",
+        "source-atlas-ethiopia-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ethiopia",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-ethiopia-005-1",
         "source-atlas-ethiopia-005-2",
-        "source-atlas-ethiopia-005-market"
+        "source-atlas-ethiopia-005-market",
+        "source-atlas-ethiopia-005-reference",
+        "source-atlas-ethiopia-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ethiopia",
@@ -147,11 +154,17 @@
     },
     {
       "id": "lesson-atlas-ethiopia-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-ethiopia/lessons/006.md",
       "sourceIds": [
         "source-atlas-ethiopia-006-1",
-        "source-atlas-ethiopia-006-2"
+        "source-atlas-ethiopia-006-2",
+        "source-atlas-ethiopia-006-reference",
+        "source-atlas-ethiopia-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-ethiopia-006-event-1",
+        "source-atlas-ethiopia-006-event-2",
+        "source-atlas-ethiopia-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-ethiopia-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ethiopia",

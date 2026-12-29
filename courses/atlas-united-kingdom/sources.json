@@ -70,5 +70,83 @@
     "label": "United Kingdom - Market Overview",
     "url": "https://www.trade.gov/knowledge-product/united-kingdom-market-overview",
     "lessonId": "lesson-atlas-united-kingdom-005"
+  },
+  {
+    "id": "source-atlas-united-kingdom-003-reference",
+    "lessonId": "lesson-atlas-united-kingdom-003",
+    "label": "World Factbook • United Kingdom • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/uk.json"
+  },
+  {
+    "id": "source-atlas-united-kingdom-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-united-kingdom-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=GBR"
+  },
+  {
+    "id": "source-atlas-united-kingdom-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-united-kingdom-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GBR"
+  },
+  {
+    "id": "source-atlas-united-kingdom-004-reference",
+    "lessonId": "lesson-atlas-united-kingdom-004",
+    "label": "World Factbook • United Kingdom • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/uk.json"
+  },
+  {
+    "id": "source-atlas-united-kingdom-004-nv-ind-manf-zs",
+    "lessonId": "lesson-atlas-united-kingdom-004",
+    "label": "World Bank WDI • Manufacturing’s share of GDP",
+    "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=GBR"
+  },
+  {
+    "id": "source-atlas-united-kingdom-005-reference",
+    "lessonId": "lesson-atlas-united-kingdom-005",
+    "label": "World Factbook • United Kingdom • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/uk.json"
+  },
+  {
+    "id": "source-atlas-united-kingdom-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-united-kingdom-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=GBR"
+  },
+  {
+    "id": "source-atlas-united-kingdom-006-reference",
+    "lessonId": "lesson-atlas-united-kingdom-006",
+    "label": "World Factbook • United Kingdom • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/uk.json"
+  },
+  {
+    "id": "source-atlas-united-kingdom-006-ms-mil-xpnd-gd-zs",
+    "lessonId": "lesson-atlas-united-kingdom-006",
+    "label": "World Bank WDI • Military expenditure as a share of GDP",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=GBR"
+  },
+  {
+    "id": "source-atlas-united-kingdom-006-event-1",
+    "lessonId": "lesson-atlas-united-kingdom-006",
+    "label": "What to know about British elections that hammered Starmer's Labour Party",
+    "url": "https://apnews.com/article/eb11ff39b1b74bbaf9f4ef6abfd60f64"
+  },
+  {
+    "id": "source-atlas-united-kingdom-006-event-2",
+    "lessonId": "lesson-atlas-united-kingdom-006",
+    "label": "A divided kingdom: pro-independence parties surge across Britain",
+    "url": "https://www.reuters.com/world/uk/divided-kingdom-pro-independence-parties-surge-across-britain-2026-05-08/"
+  },
+  {
+    "id": "source-atlas-united-kingdom-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-united-kingdom-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GBR"
+  },
+  {
+    "id": "source-atlas-united-kingdom-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-united-kingdom-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GBR"
   }
 ]

@@ -29,3 +29,11 @@ The six-hour power case, CSV and Python example use invented data. The figures d
 ## Edition 1.4.0
 
 The five courses listed in [the edition guide](EDITION_1_4.md) contain original PDV prose and illustrations. All 24 pdv14 PNG files were drawn for this library and can travel with the readings. The Georgia comparison and CSV use US Census Bureau Vintage 2024 county estimates. The Hawaiʻi lesson uses published statistics from DBEDT Table 1. Resources link to external publications. No third-party images or articles were copied into these packages.
+
+## Country profile expansion • 1.4.2
+
+The reference lists for industries, resources, institutions and goods trade use the public-domain CIA World Factbook, preserved by the [Factbook JSON archive](https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b) under [CC0](https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/LICENSE.md). Entries are selected, reformatted and dated where available. Institutions are historical descriptions, not assertions that a chamber was sitting or its membership unchanged in December 2026.
+
+Indicator comparisons were calculated from the World Bank’s World Development Indicators, December 2026 snapshot. Individual indicator links provide upstream credits and methodologies, including SIPRI for military expenditure. Data are rounded and may be revised. See [World Bank data terms](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Illustrative shocks and forward scenarios are original teaching examples, not World Bank forecasts.
+
+Recent developments are a dated editorial selection. The two event references in each final reading follow the order of the two items. The introductory comparisons and new analysis supplement earlier reading selections, whose attribution and revision dates are retained.

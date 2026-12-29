@@ -3,7 +3,7 @@
   "title": "South Korea · Country profile",
   "description": "How did South Korea transform itself from a war-torn nation into one of the world’s most advanced industrial economies? When fighting in the Korean War halted in 1953, much of South Korea lay in ruins.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-34.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 31,
-  "wordCount": 6016,
+  "estimatedMinutes": 36,
+  "wordCount": 7093,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-south-korea-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-south-korea-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-south-korea/lessons/003.md",
       "sourceIds": [
         "source-atlas-south-korea-003-1",
-        "source-atlas-south-korea-003-2"
+        "source-atlas-south-korea-003-2",
+        "source-atlas-south-korea-003-reference",
+        "source-atlas-south-korea-003-sp-pop-65up-to-zs",
+        "source-atlas-south-korea-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-south-korea",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-south-korea/lessons/004.md",
       "sourceIds": [
         "source-atlas-south-korea-004-1",
-        "source-atlas-south-korea-004-2"
+        "source-atlas-south-korea-004-2",
+        "source-atlas-south-korea-004-reference",
+        "source-atlas-south-korea-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-south-korea",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-south-korea-005-1",
         "source-atlas-south-korea-005-2",
-        "source-atlas-south-korea-005-market"
+        "source-atlas-south-korea-005-market",
+        "source-atlas-south-korea-005-reference",
+        "source-atlas-south-korea-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-south-korea",
@@ -147,11 +154,17 @@
     },
     {
       "id": "lesson-atlas-south-korea-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-south-korea/lessons/006.md",
       "sourceIds": [
         "source-atlas-south-korea-006-1",
-        "source-atlas-south-korea-006-2"
+        "source-atlas-south-korea-006-2",
+        "source-atlas-south-korea-006-reference",
+        "source-atlas-south-korea-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-south-korea-006-event-1",
+        "source-atlas-south-korea-006-event-2",
+        "source-atlas-south-korea-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-south-korea-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-south-korea",

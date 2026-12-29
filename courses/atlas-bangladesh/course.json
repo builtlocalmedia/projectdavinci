@@ -3,7 +3,7 @@
   "title": "Bangladesh · Country profile",
   "description": "How did a country built by rivers become a global center of clothing production? Bangladesh lies where great rivers descending from the Himalayas spread across a low plain before reaching the Bay of Bengal.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-42.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5935,
+  "estimatedMinutes": 35,
+  "wordCount": 6986,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-bangladesh-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-bangladesh-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-bangladesh/lessons/003.md",
       "sourceIds": [
         "source-atlas-bangladesh-003-1",
-        "source-atlas-bangladesh-003-2"
+        "source-atlas-bangladesh-003-2",
+        "source-atlas-bangladesh-003-reference",
+        "source-atlas-bangladesh-003-sp-pop-65up-to-zs",
+        "source-atlas-bangladesh-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-bangladesh",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-bangladesh/lessons/004.md",
       "sourceIds": [
         "source-atlas-bangladesh-004-1",
-        "source-atlas-bangladesh-004-2"
+        "source-atlas-bangladesh-004-2",
+        "source-atlas-bangladesh-004-reference",
+        "source-atlas-bangladesh-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-bangladesh",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-bangladesh-005-1",
         "source-atlas-bangladesh-005-2",
-        "source-atlas-bangladesh-005-market"
+        "source-atlas-bangladesh-005-market",
+        "source-atlas-bangladesh-005-reference",
+        "source-atlas-bangladesh-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-bangladesh",
@@ -147,11 +154,17 @@
     },
     {
       "id": "lesson-atlas-bangladesh-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-bangladesh/lessons/006.md",
       "sourceIds": [
         "source-atlas-bangladesh-006-1",
-        "source-atlas-bangladesh-006-2"
+        "source-atlas-bangladesh-006-2",
+        "source-atlas-bangladesh-006-reference",
+        "source-atlas-bangladesh-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-bangladesh-006-event-1",
+        "source-atlas-bangladesh-006-event-2",
+        "source-atlas-bangladesh-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-bangladesh-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-bangladesh",

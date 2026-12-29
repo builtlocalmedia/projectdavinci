@@ -3,7 +3,7 @@
   "title": "Qatar · Country profile",
   "description": "How did a small peninsula become a major supplier of energy to distant countries? Qatar is a small peninsula extending from Arabia into the Persian Gulf.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-27.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5966,
+  "estimatedMinutes": 35,
+  "wordCount": 6949,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-qatar-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-qatar-006"
       ]
@@ -106,7 +106,10 @@
       "markdown": "courses/atlas-qatar/lessons/003.md",
       "sourceIds": [
         "source-atlas-qatar-003-1",
-        "source-atlas-qatar-003-2"
+        "source-atlas-qatar-003-2",
+        "source-atlas-qatar-003-reference",
+        "source-atlas-qatar-003-sp-pop-65up-to-zs",
+        "source-atlas-qatar-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",
@@ -121,7 +124,9 @@
       "markdown": "courses/atlas-qatar/lessons/004.md",
       "sourceIds": [
         "source-atlas-qatar-004-1",
-        "source-atlas-qatar-004-2"
+        "source-atlas-qatar-004-2",
+        "source-atlas-qatar-004-reference",
+        "source-atlas-qatar-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",
@@ -137,7 +142,9 @@
       "sourceIds": [
         "source-atlas-qatar-005-1",
         "source-atlas-qatar-005-2",
-        "source-atlas-qatar-005-market"
+        "source-atlas-qatar-005-market",
+        "source-atlas-qatar-005-reference",
+        "source-atlas-qatar-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",
@@ -148,11 +155,17 @@
     },
     {
       "id": "lesson-atlas-qatar-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-qatar/lessons/006.md",
       "sourceIds": [
         "source-atlas-qatar-006-1",
-        "source-atlas-qatar-006-2"
+        "source-atlas-qatar-006-2",
+        "source-atlas-qatar-006-reference",
+        "source-atlas-qatar-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-qatar-006-event-1",
+        "source-atlas-qatar-006-event-2",
+        "source-atlas-qatar-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-qatar-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-qatar",

@@ -3,7 +3,7 @@
   "title": "Iran · Country profile",
   "description": "How can a country with enormous natural gas fields struggle to keep homes and factories supplied? Iran occupies a high plateau between the Caspian Sea and the Persian Gulf.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-23.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5855,
+  "estimatedMinutes": 35,
+  "wordCount": 6847,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-iran-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-iran-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-iran/lessons/003.md",
       "sourceIds": [
         "source-atlas-iran-003-1",
-        "source-atlas-iran-003-2"
+        "source-atlas-iran-003-2",
+        "source-atlas-iran-003-reference",
+        "source-atlas-iran-003-sp-pop-65up-to-zs",
+        "source-atlas-iran-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-iran",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-iran/lessons/004.md",
       "sourceIds": [
         "source-atlas-iran-004-1",
-        "source-atlas-iran-004-2"
+        "source-atlas-iran-004-2",
+        "source-atlas-iran-004-reference",
+        "source-atlas-iran-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-iran",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-iran-005-1",
         "source-atlas-iran-005-2",
-        "source-atlas-iran-005-market"
+        "source-atlas-iran-005-market",
+        "source-atlas-iran-005-reference",
+        "source-atlas-iran-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-iran",
@@ -146,11 +153,17 @@
     },
     {
       "id": "lesson-atlas-iran-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-iran/lessons/006.md",
       "sourceIds": [
         "source-atlas-iran-006-1",
-        "source-atlas-iran-006-2"
+        "source-atlas-iran-006-2",
+        "source-atlas-iran-006-reference",
+        "source-atlas-iran-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-iran-006-event-1",
+        "source-atlas-iran-006-event-2",
+        "source-atlas-iran-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-iran-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-iran",

@@ -3,7 +3,7 @@
   "title": "Greece · Country profile",
   "description": "How did a mountainous country of islands and peninsulas become a global shipping power? Greece lies at the southern end of the Balkan Peninsula, where mountain ridges give way to sheltered bays and islands spread across the Aegean.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-57.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5877,
+  "estimatedMinutes": 35,
+  "wordCount": 6917,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-greece-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-greece-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-greece/lessons/003.md",
       "sourceIds": [
         "source-atlas-greece-003-1",
-        "source-atlas-greece-003-2"
+        "source-atlas-greece-003-2",
+        "source-atlas-greece-003-reference",
+        "source-atlas-greece-003-sp-pop-65up-to-zs",
+        "source-atlas-greece-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-greece/lessons/004.md",
       "sourceIds": [
         "source-atlas-greece-004-1",
-        "source-atlas-greece-004-2"
+        "source-atlas-greece-004-2",
+        "source-atlas-greece-004-reference",
+        "source-atlas-greece-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-greece-005-1",
         "source-atlas-greece-005-2",
-        "source-atlas-greece-005-market"
+        "source-atlas-greece-005-market",
+        "source-atlas-greece-005-reference",
+        "source-atlas-greece-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",
@@ -146,11 +153,17 @@
     },
     {
       "id": "lesson-atlas-greece-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-greece/lessons/006.md",
       "sourceIds": [
         "source-atlas-greece-006-1",
-        "source-atlas-greece-006-2"
+        "source-atlas-greece-006-2",
+        "source-atlas-greece-006-reference",
+        "source-atlas-greece-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-greece-006-event-1",
+        "source-atlas-greece-006-event-2",
+        "source-atlas-greece-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-greece-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-greece",

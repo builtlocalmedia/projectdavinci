@@ -3,7 +3,7 @@
   "title": "Cuba · Country profile",
   "description": "How has an island at the heart of Caribbean trade adapted to repeated economic upheavals? Cuba is a long Caribbean island between Florida, Mexico and the approaches to the Atlantic.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-3.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5951,
+  "estimatedMinutes": 35,
+  "wordCount": 6920,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-cuba-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-cuba-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-cuba/lessons/003.md",
       "sourceIds": [
         "source-atlas-cuba-003-1",
-        "source-atlas-cuba-003-2"
+        "source-atlas-cuba-003-2",
+        "source-atlas-cuba-003-reference",
+        "source-atlas-cuba-003-sp-pop-65up-to-zs",
+        "source-atlas-cuba-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-cuba",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-cuba/lessons/004.md",
       "sourceIds": [
         "source-atlas-cuba-004-1",
-        "source-atlas-cuba-004-2"
+        "source-atlas-cuba-004-2",
+        "source-atlas-cuba-004-reference",
+        "source-atlas-cuba-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-cuba",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-cuba-005-1",
         "source-atlas-cuba-005-2",
-        "source-atlas-cuba-005-market"
+        "source-atlas-cuba-005-market",
+        "source-atlas-cuba-005-reference",
+        "source-atlas-cuba-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-cuba",
@@ -147,11 +154,16 @@
     },
     {
       "id": "lesson-atlas-cuba-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-cuba/lessons/006.md",
       "sourceIds": [
         "source-atlas-cuba-006-1",
-        "source-atlas-cuba-006-2"
+        "source-atlas-cuba-006-2",
+        "source-atlas-cuba-006-reference",
+        "source-atlas-cuba-006-event-1",
+        "source-atlas-cuba-006-event-2",
+        "source-atlas-cuba-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-cuba-006-sl-uem-totl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-cuba",

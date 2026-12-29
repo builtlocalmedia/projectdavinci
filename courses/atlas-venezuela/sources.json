@@ -82,5 +82,71 @@
     "label": "Venezuela, RB | Data",
     "url": "https://data.worldbank.org/country/venezuela",
     "lessonId": "lesson-atlas-venezuela-005"
+  },
+  {
+    "id": "source-atlas-venezuela-003-reference",
+    "lessonId": "lesson-atlas-venezuela-003",
+    "label": "World Factbook • Venezuela • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ve.json"
+  },
+  {
+    "id": "source-atlas-venezuela-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-venezuela-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=VEN"
+  },
+  {
+    "id": "source-atlas-venezuela-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-venezuela-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VEN"
+  },
+  {
+    "id": "source-atlas-venezuela-004-reference",
+    "lessonId": "lesson-atlas-venezuela-004",
+    "label": "World Factbook • Venezuela • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ve.json"
+  },
+  {
+    "id": "source-atlas-venezuela-005-reference",
+    "lessonId": "lesson-atlas-venezuela-005",
+    "label": "World Factbook • Venezuela • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ve.json"
+  },
+  {
+    "id": "source-atlas-venezuela-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-venezuela-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=VEN"
+  },
+  {
+    "id": "source-atlas-venezuela-006-reference",
+    "lessonId": "lesson-atlas-venezuela-006",
+    "label": "World Factbook • Venezuela • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ve.json"
+  },
+  {
+    "id": "source-atlas-venezuela-006-event-1",
+    "lessonId": "lesson-atlas-venezuela-006",
+    "label": "Delcy Rodríguez becomes Venezuela's interim president after Maduro's ouster",
+    "url": "https://apnews.com/article/b352b5af17deb0ab78684b8398045179"
+  },
+  {
+    "id": "source-atlas-venezuela-006-event-2",
+    "lessonId": "lesson-atlas-venezuela-006",
+    "label": "Venezuela’s Rodriguez promises elections in transition to ’full democracy’ By Reuters",
+    "url": "https://www.investing.com/news/economy-news/venezuelas-rodriguez-promises-elections-to-transition-to-full-democracy-4914239"
+  },
+  {
+    "id": "source-atlas-venezuela-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-venezuela-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=VEN"
+  },
+  {
+    "id": "source-atlas-venezuela-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-venezuela-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=VEN"
   }
 ]

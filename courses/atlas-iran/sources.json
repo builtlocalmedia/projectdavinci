@@ -70,5 +70,83 @@
     "label": "Islamic Republic of Iran | World Bank Group",
     "url": "https://www.worldbank.org/ext/en/country/iran",
     "lessonId": "lesson-atlas-iran-005"
+  },
+  {
+    "id": "source-atlas-iran-003-reference",
+    "lessonId": "lesson-atlas-iran-003",
+    "label": "World Factbook • Iran • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ir.json"
+  },
+  {
+    "id": "source-atlas-iran-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-iran-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=IRN"
+  },
+  {
+    "id": "source-atlas-iran-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-iran-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IRN"
+  },
+  {
+    "id": "source-atlas-iran-004-reference",
+    "lessonId": "lesson-atlas-iran-004",
+    "label": "World Factbook • Iran • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ir.json"
+  },
+  {
+    "id": "source-atlas-iran-004-nv-ind-manf-zs",
+    "lessonId": "lesson-atlas-iran-004",
+    "label": "World Bank WDI • Manufacturing’s share of GDP",
+    "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=IRN"
+  },
+  {
+    "id": "source-atlas-iran-005-reference",
+    "lessonId": "lesson-atlas-iran-005",
+    "label": "World Factbook • Iran • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ir.json"
+  },
+  {
+    "id": "source-atlas-iran-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-iran-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=IRN"
+  },
+  {
+    "id": "source-atlas-iran-006-reference",
+    "lessonId": "lesson-atlas-iran-006",
+    "label": "World Factbook • Iran • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ir.json"
+  },
+  {
+    "id": "source-atlas-iran-006-ms-mil-xpnd-gd-zs",
+    "lessonId": "lesson-atlas-iran-006",
+    "label": "World Bank WDI • Military expenditure as a share of GDP",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=IRN"
+  },
+  {
+    "id": "source-atlas-iran-006-event-1",
+    "lessonId": "lesson-atlas-iran-006",
+    "label": "Iran's currency hits a new record low as war erodes the country's economic stability",
+    "url": "https://apnews.com/article/91de6619aca2e1a9a32757166eae98d0"
+  },
+  {
+    "id": "source-atlas-iran-006-event-2",
+    "lessonId": "lesson-atlas-iran-006",
+    "label": "War weighs on Iran's economy as US intensifies sanctions",
+    "url": "https://www.reuters.com/world/asia-pacific/war-weighs-irans-economy-us-intensifies-sanctions-2026-08-29/"
+  },
+  {
+    "id": "source-atlas-iran-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-iran-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IRN"
+  },
+  {
+    "id": "source-atlas-iran-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-iran-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IRN"
   }
 ]

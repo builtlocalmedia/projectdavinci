@@ -3,7 +3,7 @@
   "title": "Israel · Country profile",
   "description": "How did finding gas beneath the Mediterranean change Israel’s place in the region? Israel lies on the eastern Mediterranean, with a densely settled coastal plain, inland hills and the arid Negev to the south.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-24.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5903,
+  "estimatedMinutes": 35,
+  "wordCount": 6917,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-israel-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-israel-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-israel/lessons/003.md",
       "sourceIds": [
         "source-atlas-israel-003-1",
-        "source-atlas-israel-003-2"
+        "source-atlas-israel-003-2",
+        "source-atlas-israel-003-reference",
+        "source-atlas-israel-003-sp-pop-65up-to-zs",
+        "source-atlas-israel-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-israel",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-israel/lessons/004.md",
       "sourceIds": [
         "source-atlas-israel-004-1",
-        "source-atlas-israel-004-2"
+        "source-atlas-israel-004-2",
+        "source-atlas-israel-004-reference",
+        "source-atlas-israel-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-israel",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-israel-005-1",
         "source-atlas-israel-005-2",
-        "source-atlas-israel-005-market"
+        "source-atlas-israel-005-market",
+        "source-atlas-israel-005-reference",
+        "source-atlas-israel-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-israel",
@@ -146,11 +153,17 @@
     },
     {
       "id": "lesson-atlas-israel-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-israel/lessons/006.md",
       "sourceIds": [
         "source-atlas-israel-006-1",
-        "source-atlas-israel-006-2"
+        "source-atlas-israel-006-2",
+        "source-atlas-israel-006-reference",
+        "source-atlas-israel-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-israel-006-event-1",
+        "source-atlas-israel-006-event-2",
+        "source-atlas-israel-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-israel-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-israel",

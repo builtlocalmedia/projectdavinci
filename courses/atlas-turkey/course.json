@@ -3,7 +3,7 @@
   "title": "Turkey · Country profile",
   "description": "How did a city spanning two continents come to influence an entire sea? Turkey spans Anatolia and a smaller part of southeastern Europe.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-21.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5729,
+  "estimatedMinutes": 34,
+  "wordCount": 6769,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-turkey-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-turkey-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-turkey/lessons/003.md",
       "sourceIds": [
         "source-atlas-turkey-003-1",
-        "source-atlas-turkey-003-2"
+        "source-atlas-turkey-003-2",
+        "source-atlas-turkey-003-reference",
+        "source-atlas-turkey-003-sp-pop-65up-to-zs",
+        "source-atlas-turkey-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-turkey",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-turkey/lessons/004.md",
       "sourceIds": [
         "source-atlas-turkey-004-1",
-        "source-atlas-turkey-004-2"
+        "source-atlas-turkey-004-2",
+        "source-atlas-turkey-004-reference",
+        "source-atlas-turkey-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-turkey",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-turkey-005-1",
         "source-atlas-turkey-005-2",
-        "source-atlas-turkey-005-market"
+        "source-atlas-turkey-005-market",
+        "source-atlas-turkey-005-reference",
+        "source-atlas-turkey-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-turkey",
@@ -147,11 +154,17 @@
     },
     {
       "id": "lesson-atlas-turkey-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-turkey/lessons/006.md",
       "sourceIds": [
         "source-atlas-turkey-006-1",
-        "source-atlas-turkey-006-2"
+        "source-atlas-turkey-006-2",
+        "source-atlas-turkey-006-reference",
+        "source-atlas-turkey-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-turkey-006-event-1",
+        "source-atlas-turkey-006-event-2",
+        "source-atlas-turkey-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-turkey-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-turkey",

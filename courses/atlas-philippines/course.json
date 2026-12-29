@@ -3,7 +3,7 @@
   "title": "Philippines · Country profile",
   "description": "How do Filipinos working overseas shape life back home? The Philippines is an archipelago in the western Pacific.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-38.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5799,
+  "estimatedMinutes": 34,
+  "wordCount": 6769,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-philippines-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-philippines-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-philippines/lessons/003.md",
       "sourceIds": [
         "source-atlas-philippines-003-1",
-        "source-atlas-philippines-003-2"
+        "source-atlas-philippines-003-2",
+        "source-atlas-philippines-003-reference",
+        "source-atlas-philippines-003-sp-pop-65up-to-zs",
+        "source-atlas-philippines-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-philippines",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-philippines/lessons/004.md",
       "sourceIds": [
         "source-atlas-philippines-004-1",
-        "source-atlas-philippines-004-2"
+        "source-atlas-philippines-004-2",
+        "source-atlas-philippines-004-reference",
+        "source-atlas-philippines-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-philippines",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-philippines-005-1",
         "source-atlas-philippines-005-2",
-        "source-atlas-philippines-005-market"
+        "source-atlas-philippines-005-market",
+        "source-atlas-philippines-005-reference",
+        "source-atlas-philippines-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-philippines",
@@ -146,11 +153,17 @@
     },
     {
       "id": "lesson-atlas-philippines-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-philippines/lessons/006.md",
       "sourceIds": [
         "source-atlas-philippines-006-1",
-        "source-atlas-philippines-006-2"
+        "source-atlas-philippines-006-2",
+        "source-atlas-philippines-006-reference",
+        "source-atlas-philippines-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-philippines-006-event-1",
+        "source-atlas-philippines-006-event-2",
+        "source-atlas-philippines-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-philippines-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-philippines",

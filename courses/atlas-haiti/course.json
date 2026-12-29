@@ -3,7 +3,7 @@
   "title": "Haiti · Country profile",
   "description": "How did two countries sharing one Caribbean island follow such different paths? Haiti occupies the mountainous western portion of Hispaniola.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-4.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5891,
+  "estimatedMinutes": 35,
+  "wordCount": 6865,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-haiti-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-haiti-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-haiti/lessons/003.md",
       "sourceIds": [
         "source-atlas-haiti-003-1",
-        "source-atlas-haiti-003-2"
+        "source-atlas-haiti-003-2",
+        "source-atlas-haiti-003-reference",
+        "source-atlas-haiti-003-sp-pop-65up-to-zs",
+        "source-atlas-haiti-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-haiti",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-haiti/lessons/004.md",
       "sourceIds": [
         "source-atlas-haiti-004-1",
-        "source-atlas-haiti-004-2"
+        "source-atlas-haiti-004-2",
+        "source-atlas-haiti-004-reference",
+        "source-atlas-haiti-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-haiti",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-haiti-005-1",
         "source-atlas-haiti-005-2",
-        "source-atlas-haiti-005-market"
+        "source-atlas-haiti-005-market",
+        "source-atlas-haiti-005-reference",
+        "source-atlas-haiti-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-haiti",
@@ -146,11 +153,17 @@
     },
     {
       "id": "lesson-atlas-haiti-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-haiti/lessons/006.md",
       "sourceIds": [
         "source-atlas-haiti-006-1",
-        "source-atlas-haiti-006-2"
+        "source-atlas-haiti-006-2",
+        "source-atlas-haiti-006-reference",
+        "source-atlas-haiti-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-haiti-006-event-1",
+        "source-atlas-haiti-006-event-2",
+        "source-atlas-haiti-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-haiti-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-haiti",

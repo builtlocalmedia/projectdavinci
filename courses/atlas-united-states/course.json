@@ -3,7 +3,7 @@
   "title": "United States · Country profile",
   "description": "How did the American interior gain access to world markets? Between the Rocky Mountains and the Appalachians lies a vast network of rivers draining toward the Gulf Coast.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-0.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5900,
+  "estimatedMinutes": 35,
+  "wordCount": 6971,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-united-states-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-united-states-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-united-states/lessons/003.md",
       "sourceIds": [
         "source-atlas-united-states-003-1",
-        "source-atlas-united-states-003-2"
+        "source-atlas-united-states-003-2",
+        "source-atlas-united-states-003-reference",
+        "source-atlas-united-states-003-sp-pop-65up-to-zs",
+        "source-atlas-united-states-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-united-states",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-united-states/lessons/004.md",
       "sourceIds": [
         "source-atlas-united-states-004-1",
-        "source-atlas-united-states-004-2"
+        "source-atlas-united-states-004-2",
+        "source-atlas-united-states-004-reference",
+        "source-atlas-united-states-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-united-states",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-united-states-005-1",
         "source-atlas-united-states-005-2",
-        "source-atlas-united-states-005-market"
+        "source-atlas-united-states-005-market",
+        "source-atlas-united-states-005-reference",
+        "source-atlas-united-states-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-united-states",
@@ -147,11 +154,17 @@
     },
     {
       "id": "lesson-atlas-united-states-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-united-states/lessons/006.md",
       "sourceIds": [
         "source-atlas-united-states-006-1",
-        "source-atlas-united-states-006-2"
+        "source-atlas-united-states-006-2",
+        "source-atlas-united-states-006-reference",
+        "source-atlas-united-states-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-united-states-006-event-1",
+        "source-atlas-united-states-006-event-2",
+        "source-atlas-united-states-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-united-states-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-united-states",

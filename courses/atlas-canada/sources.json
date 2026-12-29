@@ -76,5 +76,83 @@
     "label": "Canada - Market Overview",
     "url": "https://www.trade.gov/knowledge-product/canada-market-overview",
     "lessonId": "lesson-atlas-canada-005"
+  },
+  {
+    "id": "source-atlas-canada-003-reference",
+    "lessonId": "lesson-atlas-canada-003",
+    "label": "World Factbook • Canada • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/ca.json"
+  },
+  {
+    "id": "source-atlas-canada-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-canada-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-canada-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-004-reference",
+    "lessonId": "lesson-atlas-canada-004",
+    "label": "World Factbook • Canada • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/ca.json"
+  },
+  {
+    "id": "source-atlas-canada-004-nv-ind-manf-zs",
+    "lessonId": "lesson-atlas-canada-004",
+    "label": "World Bank WDI • Manufacturing’s share of GDP",
+    "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-005-reference",
+    "lessonId": "lesson-atlas-canada-005",
+    "label": "World Factbook • Canada • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/ca.json"
+  },
+  {
+    "id": "source-atlas-canada-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-canada-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-006-reference",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "World Factbook • Canada • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/ca.json"
+  },
+  {
+    "id": "source-atlas-canada-006-ms-mil-xpnd-gd-zs",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "World Bank WDI • Military expenditure as a share of GDP",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-006-event-1",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "Carney clinches majority government in Canadian special elections",
+    "url": "https://www.reuters.com/world/americas/canadas-carney-set-win-majority-government-special-elections-2026-04-13/"
+  },
+  {
+    "id": "source-atlas-canada-006-event-2",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion",
+    "url": "https://www.reuters.com/world/americas/canadas-budget-deficit-over-first-seven-months-202627-c1097-billion-2026-12-24/"
+  },
+  {
+    "id": "source-atlas-canada-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CAN"
   }
 ]

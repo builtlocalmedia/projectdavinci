@@ -3,7 +3,7 @@
   "title": "Netherlands · Country profile",
   "description": "How did a small country at the mouths of Europe’s rivers become a giant of trade? The Netherlands lies at the mouths of great rivers flowing into the North Sea.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-52.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5991,
+  "estimatedMinutes": 35,
+  "wordCount": 6992,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-netherlands-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-netherlands-006"
       ]
@@ -106,7 +106,10 @@
       "markdown": "courses/atlas-netherlands/lessons/003.md",
       "sourceIds": [
         "source-atlas-netherlands-003-1",
-        "source-atlas-netherlands-003-2"
+        "source-atlas-netherlands-003-2",
+        "source-atlas-netherlands-003-reference",
+        "source-atlas-netherlands-003-sp-pop-65up-to-zs",
+        "source-atlas-netherlands-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-netherlands",
@@ -121,7 +124,9 @@
       "markdown": "courses/atlas-netherlands/lessons/004.md",
       "sourceIds": [
         "source-atlas-netherlands-004-1",
-        "source-atlas-netherlands-004-2"
+        "source-atlas-netherlands-004-2",
+        "source-atlas-netherlands-004-reference",
+        "source-atlas-netherlands-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-netherlands",
@@ -138,7 +143,9 @@
         "source-atlas-netherlands-005-1",
         "source-atlas-netherlands-005-2",
         "source-atlas-netherlands-005-3",
-        "source-atlas-netherlands-005-market"
+        "source-atlas-netherlands-005-market",
+        "source-atlas-netherlands-005-reference",
+        "source-atlas-netherlands-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-netherlands",
@@ -149,11 +156,17 @@
     },
     {
       "id": "lesson-atlas-netherlands-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-netherlands/lessons/006.md",
       "sourceIds": [
         "source-atlas-netherlands-006-1",
-        "source-atlas-netherlands-006-2"
+        "source-atlas-netherlands-006-2",
+        "source-atlas-netherlands-006-reference",
+        "source-atlas-netherlands-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-netherlands-006-event-1",
+        "source-atlas-netherlands-006-event-2",
+        "source-atlas-netherlands-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-netherlands-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-netherlands",

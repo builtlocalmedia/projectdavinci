@@ -3,7 +3,7 @@
   "title": "Panama · Country profile",
   "description": "Why does the journey between two oceans depend on rain? Panama forms the narrow land bridge joining Central and South America.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-51.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5806,
+  "estimatedMinutes": 34,
+  "wordCount": 6792,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-panama-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-panama-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-panama/lessons/003.md",
       "sourceIds": [
         "source-atlas-panama-003-1",
-        "source-atlas-panama-003-2"
+        "source-atlas-panama-003-2",
+        "source-atlas-panama-003-reference",
+        "source-atlas-panama-003-sp-pop-65up-to-zs",
+        "source-atlas-panama-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-panama",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-panama/lessons/004.md",
       "sourceIds": [
         "source-atlas-panama-004-1",
-        "source-atlas-panama-004-2"
+        "source-atlas-panama-004-2",
+        "source-atlas-panama-004-reference",
+        "source-atlas-panama-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-panama",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-panama-005-1",
         "source-atlas-panama-005-2",
-        "source-atlas-panama-005-market"
+        "source-atlas-panama-005-market",
+        "source-atlas-panama-005-reference",
+        "source-atlas-panama-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-panama",
@@ -147,12 +154,18 @@
     },
     {
       "id": "lesson-atlas-panama-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-panama/lessons/006.md",
       "sourceIds": [
         "source-atlas-panama-006-1",
         "source-atlas-panama-006-2",
-        "source-atlas-panama-006-3"
+        "source-atlas-panama-006-3",
+        "source-atlas-panama-006-reference",
+        "source-atlas-panama-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-panama-006-event-1",
+        "source-atlas-panama-006-event-2",
+        "source-atlas-panama-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-panama-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-panama",

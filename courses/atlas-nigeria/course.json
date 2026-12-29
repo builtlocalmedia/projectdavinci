@@ -3,7 +3,7 @@
   "title": "Nigeria · Country profile",
   "description": "How can an oil-producing country still depend on imported fuel? Nigeria stretches from the Gulf of Guinea through the valleys of the Niger and Benue into the drier north.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-43.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5981,
+  "estimatedMinutes": 35,
+  "wordCount": 6990,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-nigeria-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-nigeria-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-nigeria/lessons/003.md",
       "sourceIds": [
         "source-atlas-nigeria-003-1",
-        "source-atlas-nigeria-003-2"
+        "source-atlas-nigeria-003-2",
+        "source-atlas-nigeria-003-reference",
+        "source-atlas-nigeria-003-sp-pop-65up-to-zs",
+        "source-atlas-nigeria-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-nigeria",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-nigeria/lessons/004.md",
       "sourceIds": [
         "source-atlas-nigeria-004-1",
-        "source-atlas-nigeria-004-2"
+        "source-atlas-nigeria-004-2",
+        "source-atlas-nigeria-004-reference",
+        "source-atlas-nigeria-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-nigeria",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-nigeria-005-1",
         "source-atlas-nigeria-005-2",
-        "source-atlas-nigeria-005-market"
+        "source-atlas-nigeria-005-market",
+        "source-atlas-nigeria-005-reference",
+        "source-atlas-nigeria-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-nigeria",
@@ -146,12 +153,18 @@
     },
     {
       "id": "lesson-atlas-nigeria-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-nigeria/lessons/006.md",
       "sourceIds": [
         "source-atlas-nigeria-006-1",
         "source-atlas-nigeria-006-2",
-        "source-atlas-nigeria-006-3"
+        "source-atlas-nigeria-006-3",
+        "source-atlas-nigeria-006-reference",
+        "source-atlas-nigeria-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-nigeria-006-event-1",
+        "source-atlas-nigeria-006-event-2",
+        "source-atlas-nigeria-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-nigeria-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-nigeria",

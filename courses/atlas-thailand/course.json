@@ -3,7 +3,7 @@
   "title": "Thailand · Country profile",
   "description": "How did flooding in Thailand interrupt production on other continents? Thailand’s central plain follows the Chao Phraya River toward Bangkok and the Gulf of Thailand.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-58.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 31,
-  "wordCount": 6057,
+  "estimatedMinutes": 36,
+  "wordCount": 7094,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-thailand-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-thailand-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-thailand/lessons/003.md",
       "sourceIds": [
         "source-atlas-thailand-003-1",
-        "source-atlas-thailand-003-2"
+        "source-atlas-thailand-003-2",
+        "source-atlas-thailand-003-reference",
+        "source-atlas-thailand-003-sp-pop-65up-to-zs",
+        "source-atlas-thailand-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-thailand",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-thailand/lessons/004.md",
       "sourceIds": [
         "source-atlas-thailand-004-1",
-        "source-atlas-thailand-004-2"
+        "source-atlas-thailand-004-2",
+        "source-atlas-thailand-004-reference",
+        "source-atlas-thailand-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-thailand",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-thailand-005-1",
         "source-atlas-thailand-005-2",
-        "source-atlas-thailand-005-market"
+        "source-atlas-thailand-005-market",
+        "source-atlas-thailand-005-reference",
+        "source-atlas-thailand-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-thailand",
@@ -147,13 +154,19 @@
     },
     {
       "id": "lesson-atlas-thailand-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-thailand/lessons/006.md",
       "sourceIds": [
         "source-atlas-thailand-006-1",
         "source-atlas-thailand-006-2",
         "source-atlas-thailand-006-3",
-        "source-atlas-thailand-006-4"
+        "source-atlas-thailand-006-4",
+        "source-atlas-thailand-006-reference",
+        "source-atlas-thailand-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-thailand-006-event-1",
+        "source-atlas-thailand-006-event-2",
+        "source-atlas-thailand-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-thailand-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-thailand",

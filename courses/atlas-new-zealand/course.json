@@ -3,7 +3,7 @@
   "title": "New Zealand · Country profile",
   "description": "How did farmers in the South Pacific find customers on the other side of the world? New Zealand lies in the southwestern Pacific, separated from Australia by the Tasman Sea.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-50.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5957,
+  "estimatedMinutes": 35,
+  "wordCount": 6942,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-new-zealand-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-new-zealand-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-new-zealand/lessons/003.md",
       "sourceIds": [
         "source-atlas-new-zealand-003-1",
-        "source-atlas-new-zealand-003-2"
+        "source-atlas-new-zealand-003-2",
+        "source-atlas-new-zealand-003-reference",
+        "source-atlas-new-zealand-003-sp-pop-65up-to-zs",
+        "source-atlas-new-zealand-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-new-zealand",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-new-zealand/lessons/004.md",
       "sourceIds": [
         "source-atlas-new-zealand-004-1",
-        "source-atlas-new-zealand-004-2"
+        "source-atlas-new-zealand-004-2",
+        "source-atlas-new-zealand-004-reference",
+        "source-atlas-new-zealand-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-new-zealand",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-new-zealand-005-1",
         "source-atlas-new-zealand-005-2",
-        "source-atlas-new-zealand-005-market"
+        "source-atlas-new-zealand-005-market",
+        "source-atlas-new-zealand-005-reference",
+        "source-atlas-new-zealand-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-new-zealand",
@@ -147,11 +154,17 @@
     },
     {
       "id": "lesson-atlas-new-zealand-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-new-zealand/lessons/006.md",
       "sourceIds": [
         "source-atlas-new-zealand-006-1",
-        "source-atlas-new-zealand-006-2"
+        "source-atlas-new-zealand-006-2",
+        "source-atlas-new-zealand-006-reference",
+        "source-atlas-new-zealand-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-new-zealand-006-event-1",
+        "source-atlas-new-zealand-006-event-2",
+        "source-atlas-new-zealand-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-new-zealand-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-new-zealand",

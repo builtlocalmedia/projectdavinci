@@ -3,7 +3,7 @@
   "title": "Jamaica · Country profile",
   "description": "How did one Caribbean island build livelihoods around beaches and an aluminum ore? Jamaica rises steeply from the Caribbean south of Cuba.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-6.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5873,
+  "estimatedMinutes": 35,
+  "wordCount": 6836,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-jamaica-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-jamaica-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-jamaica/lessons/003.md",
       "sourceIds": [
         "source-atlas-jamaica-003-1",
-        "source-atlas-jamaica-003-2"
+        "source-atlas-jamaica-003-2",
+        "source-atlas-jamaica-003-reference",
+        "source-atlas-jamaica-003-sp-pop-65up-to-zs",
+        "source-atlas-jamaica-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-jamaica/lessons/004.md",
       "sourceIds": [
         "source-atlas-jamaica-004-1",
-        "source-atlas-jamaica-004-2"
+        "source-atlas-jamaica-004-2",
+        "source-atlas-jamaica-004-reference",
+        "source-atlas-jamaica-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-jamaica-005-1",
         "source-atlas-jamaica-005-2",
-        "source-atlas-jamaica-005-market"
+        "source-atlas-jamaica-005-market",
+        "source-atlas-jamaica-005-reference",
+        "source-atlas-jamaica-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",
@@ -147,13 +154,19 @@
     },
     {
       "id": "lesson-atlas-jamaica-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-jamaica/lessons/006.md",
       "sourceIds": [
         "source-atlas-jamaica-006-1",
         "source-atlas-jamaica-006-2",
         "source-atlas-jamaica-006-3",
-        "source-atlas-jamaica-006-4"
+        "source-atlas-jamaica-006-4",
+        "source-atlas-jamaica-006-reference",
+        "source-atlas-jamaica-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-jamaica-006-event-1",
+        "source-atlas-jamaica-006-event-2",
+        "source-atlas-jamaica-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-jamaica-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-jamaica",

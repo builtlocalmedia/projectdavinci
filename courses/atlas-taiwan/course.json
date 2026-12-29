@@ -3,7 +3,7 @@
   "title": "Taiwan · Country profile",
   "description": "How did an island off the coast of China become central to the world’s electronics? Taiwan lies off the southeastern coast of mainland China.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-31.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5785,
+  "estimatedMinutes": 33,
+  "wordCount": 6488,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-taiwan-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-taiwan-006"
       ]
@@ -104,7 +104,8 @@
       "markdown": "courses/atlas-taiwan/lessons/003.md",
       "sourceIds": [
         "source-atlas-taiwan-003-1",
-        "source-atlas-taiwan-003-2"
+        "source-atlas-taiwan-003-2",
+        "source-atlas-taiwan-003-reference"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",
@@ -119,7 +120,8 @@
       "markdown": "courses/atlas-taiwan/lessons/004.md",
       "sourceIds": [
         "source-atlas-taiwan-004-1",
-        "source-atlas-taiwan-004-2"
+        "source-atlas-taiwan-004-2",
+        "source-atlas-taiwan-004-reference"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",
@@ -135,7 +137,8 @@
       "sourceIds": [
         "source-atlas-taiwan-005-1",
         "source-atlas-taiwan-005-2",
-        "source-atlas-taiwan-005-market"
+        "source-atlas-taiwan-005-market",
+        "source-atlas-taiwan-005-reference"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",
@@ -146,11 +149,14 @@
     },
     {
       "id": "lesson-atlas-taiwan-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-taiwan/lessons/006.md",
       "sourceIds": [
         "source-atlas-taiwan-006-1",
-        "source-atlas-taiwan-006-2"
+        "source-atlas-taiwan-006-2",
+        "source-atlas-taiwan-006-reference",
+        "source-atlas-taiwan-006-event-1",
+        "source-atlas-taiwan-006-event-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-taiwan",

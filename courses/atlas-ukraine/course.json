@@ -3,7 +3,7 @@
   "title": "Ukraine · Country profile",
   "description": "How does access to the Black Sea shape life on farms far inland? Ukraine stretches from the Carpathian Mountains across fertile plains toward the Black Sea.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-19.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5845,
+  "estimatedMinutes": 35,
+  "wordCount": 6854,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-ukraine-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-ukraine-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-ukraine/lessons/003.md",
       "sourceIds": [
         "source-atlas-ukraine-003-1",
-        "source-atlas-ukraine-003-2"
+        "source-atlas-ukraine-003-2",
+        "source-atlas-ukraine-003-reference",
+        "source-atlas-ukraine-003-sp-pop-65up-to-zs",
+        "source-atlas-ukraine-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ukraine",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-ukraine/lessons/004.md",
       "sourceIds": [
         "source-atlas-ukraine-004-1",
-        "source-atlas-ukraine-004-2"
+        "source-atlas-ukraine-004-2",
+        "source-atlas-ukraine-004-reference",
+        "source-atlas-ukraine-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ukraine",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-ukraine-005-1",
         "source-atlas-ukraine-005-2",
-        "source-atlas-ukraine-005-market"
+        "source-atlas-ukraine-005-market",
+        "source-atlas-ukraine-005-reference",
+        "source-atlas-ukraine-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ukraine",
@@ -146,11 +153,17 @@
     },
     {
       "id": "lesson-atlas-ukraine-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-ukraine/lessons/006.md",
       "sourceIds": [
         "source-atlas-ukraine-006-1",
-        "source-atlas-ukraine-006-2"
+        "source-atlas-ukraine-006-2",
+        "source-atlas-ukraine-006-reference",
+        "source-atlas-ukraine-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-ukraine-006-event-1",
+        "source-atlas-ukraine-006-event-2",
+        "source-atlas-ukraine-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-ukraine-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-ukraine",

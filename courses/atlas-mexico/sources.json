@@ -76,5 +76,83 @@
     "label": "Mexico | World Bank",
     "url": "https://www.worldbank.org/ext/en/country/mexico",
     "lessonId": "lesson-atlas-mexico-005"
+  },
+  {
+    "id": "source-atlas-mexico-003-reference",
+    "lessonId": "lesson-atlas-mexico-003",
+    "label": "World Factbook • Mexico • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/mx.json"
+  },
+  {
+    "id": "source-atlas-mexico-003-sp-pop-65up-to-zs",
+    "lessonId": "lesson-atlas-mexico-003",
+    "label": "World Bank WDI • The share of residents aged 65 or older",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=MEX"
+  },
+  {
+    "id": "source-atlas-mexico-003-sp-urb-totl-in-zs",
+    "lessonId": "lesson-atlas-mexico-003",
+    "label": "World Bank WDI • The urban share of the population",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MEX"
+  },
+  {
+    "id": "source-atlas-mexico-004-reference",
+    "lessonId": "lesson-atlas-mexico-004",
+    "label": "World Factbook • Mexico • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/mx.json"
+  },
+  {
+    "id": "source-atlas-mexico-004-nv-ind-manf-zs",
+    "lessonId": "lesson-atlas-mexico-004",
+    "label": "World Bank WDI • Manufacturing’s share of GDP",
+    "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=MEX"
+  },
+  {
+    "id": "source-atlas-mexico-005-reference",
+    "lessonId": "lesson-atlas-mexico-005",
+    "label": "World Factbook • Mexico • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/mx.json"
+  },
+  {
+    "id": "source-atlas-mexico-005-ag-lnd-arbl-zs",
+    "lessonId": "lesson-atlas-mexico-005",
+    "label": "World Bank WDI • Arable land as a share of land area",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=MEX"
+  },
+  {
+    "id": "source-atlas-mexico-006-reference",
+    "lessonId": "lesson-atlas-mexico-006",
+    "label": "World Factbook • Mexico • archived reference data (individual dates vary)",
+    "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/mx.json"
+  },
+  {
+    "id": "source-atlas-mexico-006-ms-mil-xpnd-gd-zs",
+    "lessonId": "lesson-atlas-mexico-006",
+    "label": "World Bank WDI • Military expenditure as a share of GDP",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=MEX"
+  },
+  {
+    "id": "source-atlas-mexico-006-event-1",
+    "lessonId": "lesson-atlas-mexico-006",
+    "label": "Mexico's president promises 'Plan B' after congressional defeat of electoral reforms",
+    "url": "https://apnews.com/article/c7e2c6687d3beda30d2a319c72ee1976"
+  },
+  {
+    "id": "source-atlas-mexico-006-event-2",
+    "lessonId": "lesson-atlas-mexico-006",
+    "label": "Mexico lawmakers camp inside electoral authority, nationwide protests planned",
+    "url": "https://www.reuters.com/world/americas/mexico-lawmakers-camp-inside-electoral-authority-nationwide-protests-planned-2026-12-02/"
+  },
+  {
+    "id": "source-atlas-mexico-006-ny-gdp-mktp-kd-zg",
+    "lessonId": "lesson-atlas-mexico-006",
+    "label": "World Bank WDI • Real GDP growth",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MEX"
+  },
+  {
+    "id": "source-atlas-mexico-006-fp-cpi-totl-zg",
+    "lessonId": "lesson-atlas-mexico-006",
+    "label": "World Bank WDI • Consumer price inflation",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MEX"
   }
 ]

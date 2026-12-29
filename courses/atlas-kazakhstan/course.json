@@ -3,7 +3,7 @@
   "title": "Kazakhstan · Country profile",
   "description": "How does a country at the heart of Eurasia sell oil across an ocean it cannot reach? Kazakhstan stretches across the Eurasian steppe between Russia and China.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-22.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 29,
-  "wordCount": 5800,
+  "estimatedMinutes": 35,
+  "wordCount": 6817,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-kazakhstan-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-kazakhstan-006"
       ]
@@ -105,7 +105,10 @@
       "markdown": "courses/atlas-kazakhstan/lessons/003.md",
       "sourceIds": [
         "source-atlas-kazakhstan-003-1",
-        "source-atlas-kazakhstan-003-2"
+        "source-atlas-kazakhstan-003-2",
+        "source-atlas-kazakhstan-003-reference",
+        "source-atlas-kazakhstan-003-sp-pop-65up-to-zs",
+        "source-atlas-kazakhstan-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",
@@ -120,7 +123,9 @@
       "markdown": "courses/atlas-kazakhstan/lessons/004.md",
       "sourceIds": [
         "source-atlas-kazakhstan-004-1",
-        "source-atlas-kazakhstan-004-2"
+        "source-atlas-kazakhstan-004-2",
+        "source-atlas-kazakhstan-004-reference",
+        "source-atlas-kazakhstan-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",
@@ -136,7 +141,9 @@
       "sourceIds": [
         "source-atlas-kazakhstan-005-1",
         "source-atlas-kazakhstan-005-2",
-        "source-atlas-kazakhstan-005-market"
+        "source-atlas-kazakhstan-005-market",
+        "source-atlas-kazakhstan-005-reference",
+        "source-atlas-kazakhstan-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",
@@ -147,11 +154,17 @@
     },
     {
       "id": "lesson-atlas-kazakhstan-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-kazakhstan/lessons/006.md",
       "sourceIds": [
         "source-atlas-kazakhstan-006-1",
-        "source-atlas-kazakhstan-006-2"
+        "source-atlas-kazakhstan-006-2",
+        "source-atlas-kazakhstan-006-reference",
+        "source-atlas-kazakhstan-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-kazakhstan-006-event-1",
+        "source-atlas-kazakhstan-006-event-2",
+        "source-atlas-kazakhstan-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-kazakhstan-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-kazakhstan",

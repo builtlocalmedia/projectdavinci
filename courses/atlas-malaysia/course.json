@@ -3,7 +3,7 @@
   "title": "Malaysia · Country profile",
   "description": "How did a trading island off Malaysia become part of the global chip industry? Malaysia has two main regions separated by the South China Sea.",
   "kind": "course",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-39.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 30,
-  "wordCount": 5935,
+  "estimatedMinutes": 35,
+  "wordCount": 6981,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,7 +62,7 @@
     },
     {
       "id": "chapter-atlas-malaysia-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "lessonIds": [
         "lesson-atlas-malaysia-006"
       ]
@@ -104,7 +104,10 @@
       "markdown": "courses/atlas-malaysia/lessons/003.md",
       "sourceIds": [
         "source-atlas-malaysia-003-1",
-        "source-atlas-malaysia-003-2"
+        "source-atlas-malaysia-003-2",
+        "source-atlas-malaysia-003-reference",
+        "source-atlas-malaysia-003-sp-pop-65up-to-zs",
+        "source-atlas-malaysia-003-sp-urb-totl-in-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
@@ -119,7 +122,9 @@
       "markdown": "courses/atlas-malaysia/lessons/004.md",
       "sourceIds": [
         "source-atlas-malaysia-004-1",
-        "source-atlas-malaysia-004-2"
+        "source-atlas-malaysia-004-2",
+        "source-atlas-malaysia-004-reference",
+        "source-atlas-malaysia-004-nv-ind-manf-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
@@ -135,7 +140,9 @@
       "sourceIds": [
         "source-atlas-malaysia-005-1",
         "source-atlas-malaysia-005-2",
-        "source-atlas-malaysia-005-market"
+        "source-atlas-malaysia-005-market",
+        "source-atlas-malaysia-005-reference",
+        "source-atlas-malaysia-005-ag-lnd-arbl-zs"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
@@ -146,11 +153,17 @@
     },
     {
       "id": "lesson-atlas-malaysia-006",
-      "title": "Geopolitics, defense and the future",
+      "title": "Geopolitics, defense, recent developments and outlook",
       "markdown": "courses/atlas-malaysia/lessons/006.md",
       "sourceIds": [
         "source-atlas-malaysia-006-1",
-        "source-atlas-malaysia-006-2"
+        "source-atlas-malaysia-006-2",
+        "source-atlas-malaysia-006-reference",
+        "source-atlas-malaysia-006-ms-mil-xpnd-gd-zs",
+        "source-atlas-malaysia-006-event-1",
+        "source-atlas-malaysia-006-event-2",
+        "source-atlas-malaysia-006-ny-gdp-mktp-kd-zg",
+        "source-atlas-malaysia-006-fp-cpi-totl-zg"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-malaysia",
