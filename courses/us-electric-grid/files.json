@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/us-electric-grid/course.json",
-    "bytes": 3876,
-    "sha256": "f51cc6ac200cf5e8e09d7799ccb84c2271dffaf514d21ebe736b38a2b8ddf22e"
+    "bytes": 4009,
+    "sha256": "57bc009a66d089f850b9e2c5ec1c829bd6b8e9ee9719ecb0555548c3fe10e883"
   },
   {
     "path": "courses/us-electric-grid/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/us-electric-grid/lessons/003.md",
-    "bytes": 6878,
-    "sha256": "7354b7b1a9ce46123f81104ab95cbb94e3871b7a150c28406e7ea09eea692ccf"
+    "bytes": 7710,
+    "sha256": "2a751cc074f4a7869df7ea7bf5b10f16f704d3f9a0e6f895d8db8de87b6408c5"
   },
   {
     "path": "courses/us-electric-grid/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/us-electric-grid/sources.json",
-    "bytes": 4067,
-    "sha256": "68dd37f6a210b9d92ffdfb2b080976b17505ba2a4399a6bc20b247b0b57cb7a8"
+    "bytes": 4441,
+    "sha256": "4870515444d60348bd31c8ab4b97fb09b1f04838f4f5fb56e8fff238616e0a3f"
   },
   {
     "path": "shared-assets/wave1-grid-path.png",
@@ -63,5 +63,15 @@
     "path": "shared-assets/wave2-cascade-paths.png",
     "bytes": 62078,
     "sha256": "9f73e9d023e9b0a73ae698647c3e908b63d00706b5b18be49ddca44f1b91d9d2"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00a.png",
+    "bytes": 126031,
+    "sha256": "a375cf1a0a41ac4fc6d2705606f38019f5e95291f5b407e678760b0c58817dd6"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00b.png",
+    "bytes": 105792,
+    "sha256": "29105bf2e24b1940126fbbfaf30a7dcdb0c2aa3b0d26f554531f5b0d71990286"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Wholesale power and settlement",
   "description": "Reconcile a two-settlement bill, explain congestion and separate energy from other grid products.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 8,
   "lessonCount": 8,
   "estimatedMinutes": 42,
-  "wordCount": 8305,
+  "wordCount": 8317,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,9 +88,9 @@
       "title": "Electricity market",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/001.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-001-1",
-        "source-study-wholesale-power-and-settlement-001-2",
-        "source-study-wholesale-power-and-settlement-001-3"
+        "source-study-wholesale-power-and-settlement-001-wave3-1",
+        "source-study-wholesale-power-and-settlement-001-wave3-2",
+        "source-study-wholesale-power-and-settlement-001-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -104,10 +104,11 @@
       "title": "Electricity pricing",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/002.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-002-1",
-        "source-study-wholesale-power-and-settlement-002-2",
-        "source-study-wholesale-power-and-settlement-002-3",
-        "source-study-wholesale-power-and-settlement-002-4"
+        "source-study-wholesale-power-and-settlement-002-wave3-1",
+        "source-study-wholesale-power-and-settlement-002-wave3-2",
+        "source-study-wholesale-power-and-settlement-002-wave3-3",
+        "source-study-wholesale-power-and-settlement-002-wave3-4",
+        "source-study-wholesale-power-and-settlement-002-wave3-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -121,9 +122,9 @@
       "title": "Marginal cost",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/003.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-003-1",
-        "source-study-wholesale-power-and-settlement-003-2",
-        "source-study-wholesale-power-and-settlement-003-3"
+        "source-study-wholesale-power-and-settlement-003-wave3-1",
+        "source-study-wholesale-power-and-settlement-003-wave3-2",
+        "source-study-wholesale-power-and-settlement-003-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -137,9 +138,10 @@
       "title": "Ancillary services (electric power)",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/004.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-004-1",
-        "source-study-wholesale-power-and-settlement-004-2",
-        "source-study-wholesale-power-and-settlement-004-3"
+        "source-study-wholesale-power-and-settlement-004-wave3-1",
+        "source-study-wholesale-power-and-settlement-004-wave3-2",
+        "source-study-wholesale-power-and-settlement-004-wave3-3",
+        "source-study-wholesale-power-and-settlement-004-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -153,9 +155,9 @@
       "title": "Negative pricing",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/005.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-005-1",
-        "source-study-wholesale-power-and-settlement-005-2",
-        "source-study-wholesale-power-and-settlement-005-3"
+        "source-study-wholesale-power-and-settlement-005-wave3-1",
+        "source-study-wholesale-power-and-settlement-005-wave3-2",
+        "source-study-wholesale-power-and-settlement-005-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -169,9 +171,9 @@
       "title": "Capacity market",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/006.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-006-1",
-        "source-study-wholesale-power-and-settlement-006-2",
-        "source-study-wholesale-power-and-settlement-006-3"
+        "source-study-wholesale-power-and-settlement-006-wave3-1",
+        "source-study-wholesale-power-and-settlement-006-wave3-2",
+        "source-study-wholesale-power-and-settlement-006-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -185,9 +187,9 @@
       "title": "Power purchase agreement",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/007.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-007-1",
-        "source-study-wholesale-power-and-settlement-007-2",
-        "source-study-wholesale-power-and-settlement-007-3"
+        "source-study-wholesale-power-and-settlement-007-wave3-1",
+        "source-study-wholesale-power-and-settlement-007-wave3-2",
+        "source-study-wholesale-power-and-settlement-007-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -201,9 +203,9 @@
       "title": "Electricity generation",
       "markdown": "courses/study-wholesale-power-and-settlement/lessons/008.md",
       "sourceIds": [
-        "source-study-wholesale-power-and-settlement-008-1",
-        "source-study-wholesale-power-and-settlement-008-2",
-        "source-study-wholesale-power-and-settlement-008-3"
+        "source-study-wholesale-power-and-settlement-008-wave3-1",
+        "source-study-wholesale-power-and-settlement-008-wave3-2",
+        "source-study-wholesale-power-and-settlement-008-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-wholesale-power-and-settlement",
@@ -218,7 +220,23 @@
     "course-study-hedging-on-the-power-desk"
   ],
   "assets": [
-    "shared-assets/desk-29-0.png"
+    "shared-assets/desk-29-0.png",
+    "shared-assets/wave3-market-settlement-timeline.png",
+    "shared-assets/wave3-market-settlement-ledger.png",
+    "shared-assets/wave3-market-pricing-components.png",
+    "shared-assets/wave3-market-pricing-retail.png",
+    "shared-assets/wave3-market-marginal-heat.png",
+    "shared-assets/wave3-market-marginal-surplus.png",
+    "shared-assets/wave3-market-ancillary-jobs.png",
+    "shared-assets/wave3-market-ancillary-opportunity.png",
+    "shared-assets/wave3-market-negative-restart.png",
+    "shared-assets/wave3-market-negative-offers.png",
+    "shared-assets/wave3-market-capacity-timeline.png",
+    "shared-assets/wave3-market-capacity-ledger.png",
+    "shared-assets/wave3-market-ppa-structure.png",
+    "shared-assets/wave3-market-ppa-cash.png",
+    "shared-assets/wave3-market-block-timeline.png",
+    "shared-assets/wave3-market-block-demand.png"
   ],
   "sources": "courses/study-wholesale-power-and-settlement/sources.json",
   "quizzes": "courses/study-wholesale-power-and-settlement/quizzes.json",

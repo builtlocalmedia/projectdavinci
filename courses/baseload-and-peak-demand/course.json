@@ -3,7 +3,7 @@
   "title": "Baseload and peak demand",
   "description": "Baseload describes persistent minimum demand. Peak capacity must cover rare high hours.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4264,
+  "estimatedMinutes": 23,
+  "wordCount": 4413,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,10 @@
       "title": "Power markets",
       "markdown": "courses/baseload-and-peak-demand/lessons/002.md",
       "sourceIds": [
-        "source-baseload-and-peak-demand-002",
-        "source-baseload-and-peak-demand-002-reading-1"
+        "source-baseload-and-peak-demand-002-wave3-1",
+        "source-baseload-and-peak-demand-002-wave3-2",
+        "source-baseload-and-peak-demand-002-wave3-3",
+        "source-baseload-and-peak-demand-002-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",
@@ -96,7 +98,9 @@
   "assets": [
     "shared-assets/pdv-47.png",
     "shared-assets/wave2-baseload-day.png",
-    "shared-assets/wave2-baseload-duration.png"
+    "shared-assets/wave2-baseload-duration.png",
+    "shared-assets/wave3-market-primary-stack.png",
+    "shared-assets/wave3-market-primary-network.png"
   ],
   "sources": "courses/baseload-and-peak-demand/sources.json",
   "quizzes": "courses/baseload-and-peak-demand/quizzes.json",

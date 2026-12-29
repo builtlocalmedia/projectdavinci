@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/hvdc/course.json",
-    "bytes": 3287,
-    "sha256": "0de06f71f3b40fd819fe1691859a5614ff281c50997508676f428d46478d5f1b"
+    "bytes": 3408,
+    "sha256": "601d939bea0ef4f5e0abf42e39df81ddce8868358e1025bf378f4019c81663fd"
   },
   {
     "path": "courses/hvdc/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/hvdc/lessons/003.md",
-    "bytes": 6878,
-    "sha256": "7354b7b1a9ce46123f81104ab95cbb94e3871b7a150c28406e7ea09eea692ccf"
+    "bytes": 7710,
+    "sha256": "2a751cc074f4a7869df7ea7bf5b10f16f704d3f9a0e6f895d8db8de87b6408c5"
   },
   {
     "path": "courses/hvdc/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/hvdc/sources.json",
-    "bytes": 3244,
-    "sha256": "229ae524c1afee76f63201d1f095f91ec021a1ed36b122a548927d7fde1ba77b"
+    "bytes": 3594,
+    "sha256": "983611a16b2a99afb58829b946736ec17d7ce603b1b02ceaf8d3b286ebcc82ab"
   },
   {
     "path": "shared-assets/wave1-ac-dc.png",
@@ -48,5 +48,15 @@
     "path": "shared-assets/wave1-hvdc.png",
     "bytes": 83786,
     "sha256": "bc4336820e36f18eef4cf675da08cead45d73e8bcb7380384c2bf63d9e5a78a0"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00a.png",
+    "bytes": 126031,
+    "sha256": "a375cf1a0a41ac4fc6d2705606f38019f5e95291f5b407e678760b0c58817dd6"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00b.png",
+    "bytes": 105792,
+    "sha256": "29105bf2e24b1940126fbbfaf30a7dcdb0c2aa3b0d26f554531f5b0d71990286"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Power forecasting and market analytics",
   "description": "Build and test a forecast with weather, calendar information and historical operating data.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 45,
-  "wordCount": 8843,
+  "estimatedMinutes": 41,
+  "wordCount": 8142,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,9 +95,9 @@
       "title": "Load forecasting from hourly profiles",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/001.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-001-1",
-        "source-study-power-forecasting-and-market-analytics-001-2",
-        "source-study-power-forecasting-and-market-analytics-001-3"
+        "source-study-power-forecasting-and-market-analytics-001-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-001-wave3-2",
+        "source-study-power-forecasting-and-market-analytics-001-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -111,8 +111,8 @@
       "title": "Electricity price forecasting",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/002.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-002-1",
-        "source-study-power-forecasting-and-market-analytics-002-2"
+        "source-study-power-forecasting-and-market-analytics-002-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-002-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -126,9 +126,8 @@
       "title": "Heating degree day",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/003.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-003-1",
-        "source-study-power-forecasting-and-market-analytics-003-2",
-        "source-study-power-forecasting-and-market-analytics-003-3"
+        "source-study-power-forecasting-and-market-analytics-003-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-003-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -142,8 +141,9 @@
       "title": "Wind power forecasting",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/004.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-004-1",
-        "source-study-power-forecasting-and-market-analytics-004-2"
+        "source-study-power-forecasting-and-market-analytics-004-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-004-wave3-2",
+        "source-study-power-forecasting-and-market-analytics-004-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -157,8 +157,9 @@
       "title": "Time series",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/005.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-005-1",
-        "source-study-power-forecasting-and-market-analytics-005-2"
+        "source-study-power-forecasting-and-market-analytics-005-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-005-wave3-2",
+        "source-study-power-forecasting-and-market-analytics-005-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -172,8 +173,9 @@
       "title": "Linear regression",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/006.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-006-1",
-        "source-study-power-forecasting-and-market-analytics-006-2"
+        "source-study-power-forecasting-and-market-analytics-006-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-006-wave3-2",
+        "source-study-power-forecasting-and-market-analytics-006-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -187,8 +189,9 @@
       "title": "Monte Carlo method",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/007.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-007-1",
-        "source-study-power-forecasting-and-market-analytics-007-2"
+        "source-study-power-forecasting-and-market-analytics-007-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-007-wave3-2",
+        "source-study-power-forecasting-and-market-analytics-007-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -202,9 +205,8 @@
       "title": "Backtesting",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/008.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-008-1",
-        "source-study-power-forecasting-and-market-analytics-008-2",
-        "source-study-power-forecasting-and-market-analytics-008-3"
+        "source-study-power-forecasting-and-market-analytics-008-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-008-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -218,8 +220,8 @@
       "title": "2021 Texas power crisis",
       "markdown": "courses/study-power-forecasting-and-market-analytics/lessons/009.md",
       "sourceIds": [
-        "source-study-power-forecasting-and-market-analytics-009-1",
-        "source-study-power-forecasting-and-market-analytics-009-2"
+        "source-study-power-forecasting-and-market-analytics-009-wave3-1",
+        "source-study-power-forecasting-and-market-analytics-009-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-forecasting-and-market-analytics",
@@ -233,7 +235,25 @@
     "course-study-hedging-on-the-power-desk"
   ],
   "assets": [
-    "shared-assets/desk-31-2.png"
+    "shared-assets/desk-31-2.png",
+    "shared-assets/wave3-forecast-01-profile.png",
+    "shared-assets/wave3-forecast-01-clock.png",
+    "shared-assets/wave3-forecast-02-stack.png",
+    "shared-assets/wave3-forecast-02-scenarios.png",
+    "shared-assets/wave3-forecast-03-degree.png",
+    "shared-assets/wave3-forecast-03-load.png",
+    "shared-assets/wave3-forecast-04-curve.png",
+    "shared-assets/wave3-forecast-04-uncert.png",
+    "shared-assets/wave3-forecast-05-pattern.png",
+    "shared-assets/wave3-forecast-05-series.png",
+    "shared-assets/wave3-forecast-06-regression.png",
+    "shared-assets/wave3-forecast-06-residual.png",
+    "shared-assets/wave3-forecast-07-distributions.png",
+    "shared-assets/wave3-forecast-07-intervals.png",
+    "shared-assets/wave3-forecast-08-origins.png",
+    "shared-assets/wave3-forecast-08-errors.png",
+    "shared-assets/wave3-forecast-09-causal.png",
+    "shared-assets/wave3-forecast-09-balance.png"
   ],
   "sources": "courses/study-power-forecasting-and-market-analytics/sources.json",
   "quizzes": "courses/study-power-forecasting-and-market-analytics/quizzes.json",

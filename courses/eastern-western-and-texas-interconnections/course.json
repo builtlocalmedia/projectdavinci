@@ -3,7 +3,7 @@
   "title": "Eastern Western and Texas interconnections",
   "description": "Most contiguous US demand lies within three large synchronous regions. Controlled links exchange limited power across boundaries.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4215,
+  "estimatedMinutes": 23,
+  "wordCount": 4417,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Eastern Western and Texas interconnections",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/001.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-001",
-        "source-eastern-western-and-texas-interconnections-001-reading-1"
+        "source-eastern-western-and-texas-interconnections-001-wave3-1",
+        "source-eastern-western-and-texas-interconnections-001-wave3-2",
+        "source-eastern-western-and-texas-interconnections-001-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-eastern-western-and-texas-interconnections",
@@ -81,8 +82,10 @@
       "title": "Power markets",
       "markdown": "courses/eastern-western-and-texas-interconnections/lessons/004.md",
       "sourceIds": [
-        "source-eastern-western-and-texas-interconnections-004",
-        "source-eastern-western-and-texas-interconnections-004-reading-1"
+        "source-eastern-western-and-texas-interconnections-004-wave3-1",
+        "source-eastern-western-and-texas-interconnections-004-wave3-2",
+        "source-eastern-western-and-texas-interconnections-004-wave3-3",
+        "source-eastern-western-and-texas-interconnections-004-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",
@@ -101,7 +104,11 @@
     "shared-assets/wave1-grid-path.png",
     "shared-assets/wave1-hvdc-crossover.png",
     "shared-assets/wave1-hvdc.png",
-    "shared-assets/wave1-interconnections.png"
+    "shared-assets/wave1-interconnections.png",
+    "shared-assets/wave3-inst-00a.png",
+    "shared-assets/wave3-inst-00b.png",
+    "shared-assets/wave3-market-primary-stack.png",
+    "shared-assets/wave3-market-primary-network.png"
   ],
   "sources": "courses/eastern-western-and-texas-interconnections/sources.json",
   "quizzes": "courses/eastern-western-and-texas-interconnections/quizzes.json",

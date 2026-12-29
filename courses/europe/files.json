@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/europe/course.json",
-    "bytes": 3048,
-    "sha256": "57a0439a0c2a026b2270545b9745ed92edbcab583263a5ff8d3b6eed4de021d5"
+    "bytes": 3234,
+    "sha256": "4b845af8aa1f6c3a57c03fbf5875ca59b1466b33c71e1f2bca1872af3fd2c300"
   },
   {
     "path": "courses/europe/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/europe/lessons/003.md",
-    "bytes": 6957,
-    "sha256": "e7fc73140ee7a2b9cd2fdbb63f6fcfdd656ecab9155cb24cdf05c2c6538826db"
+    "bytes": 7592,
+    "sha256": "015ed5af3b57d52c57678831f5e84ebd67e58f5314531a50b73d5985a74e9305"
   },
   {
     "path": "courses/europe/lessons/004.md",
@@ -31,12 +31,22 @@
   },
   {
     "path": "courses/europe/sources.json",
-    "bytes": 2140,
-    "sha256": "6e9588276b64348a40a1d7c4d4c6e1ad315f86085db4b1dd6c1970b9bd91aede"
+    "bytes": 2877,
+    "sha256": "28dc92fe735ca791b31148d80a56e3aca049aa47b548180ac30841290feab56d"
   },
   {
     "path": "shared-assets/pdv-8.png",
     "bytes": 84415,
     "sha256": "85d3aac9fb8f081e249f6767ef938a35c0ecb3238858e78e7ed01f146a3f3515"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-network.png",
+    "bytes": 60533,
+    "sha256": "2512153680c2b9ffab7e4fdb5f80f3f12e03b279dc67339b0bb42bcacc526a48"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-stack.png",
+    "bytes": 75523,
+    "sha256": "fc9908513bad54a3bece33a9195ebbdfea7bca4b898a2a86c7d28a598d3948a8"
   }
 ]

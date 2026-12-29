@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/desalination/course.json",
-    "bytes": 3029,
-    "sha256": "d6408e7319cdc927c086a4df41a50e92614e71c9647c13a5036eb43416c5b45c"
+    "bytes": 3229,
+    "sha256": "e42a17b27f61e684d6a27b0be00c4f7c5510aae3adb573e281692b63f62c08e2"
   },
   {
     "path": "courses/desalination/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/desalination/lessons/004.md",
-    "bytes": 6957,
-    "sha256": "e7fc73140ee7a2b9cd2fdbb63f6fcfdd656ecab9155cb24cdf05c2c6538826db"
+    "bytes": 7592,
+    "sha256": "015ed5af3b57d52c57678831f5e84ebd67e58f5314531a50b73d5985a74e9305"
   },
   {
     "path": "courses/desalination/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/desalination/sources.json",
-    "bytes": 1785,
-    "sha256": "cd043c0c5c9b67086f052f6ec115c11130893f0a277de5cd9b2e6ed81bac5c9e"
+    "bytes": 2546,
+    "sha256": "9f2a467a897c916ab9b01e4ecc3618e9afe1355f198c79a8a6ead06f221ce1b2"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-network.png",
+    "bytes": 60533,
+    "sha256": "2512153680c2b9ffab7e4fdb5f80f3f12e03b279dc67339b0bb42bcacc526a48"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-stack.png",
+    "bytes": 75523,
+    "sha256": "fc9908513bad54a3bece33a9195ebbdfea7bca4b898a2a86c7d28a598d3948a8"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Hedging on the power desk",
   "description": "Work through spark spreads, contracts, collateral and losses under stress.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/desk-30-0.png",
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 46,
-  "wordCount": 9052,
+  "estimatedMinutes": 45,
+  "wordCount": 8867,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,9 +95,8 @@
       "title": "Spark spread",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/001.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-001-1",
-        "source-study-hedging-on-the-power-desk-001-2",
-        "source-study-hedging-on-the-power-desk-001-3"
+        "source-study-hedging-on-the-power-desk-001-wave3-1",
+        "source-study-hedging-on-the-power-desk-001-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -111,9 +110,8 @@
       "title": "Electricity derivatives and settlement",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/002.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-002-1",
-        "source-study-hedging-on-the-power-desk-002-2",
-        "source-study-hedging-on-the-power-desk-002-3"
+        "source-study-hedging-on-the-power-desk-002-wave3-1",
+        "source-study-hedging-on-the-power-desk-002-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -127,9 +125,9 @@
       "title": "Forward price",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/003.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-003-1",
-        "source-study-hedging-on-the-power-desk-003-2",
-        "source-study-hedging-on-the-power-desk-003-3"
+        "source-study-hedging-on-the-power-desk-003-wave3-1",
+        "source-study-hedging-on-the-power-desk-003-wave3-2",
+        "source-study-hedging-on-the-power-desk-003-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -143,8 +141,8 @@
       "title": "Swap (finance)",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/004.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-004-1",
-        "source-study-hedging-on-the-power-desk-004-2"
+        "source-study-hedging-on-the-power-desk-004-wave3-1",
+        "source-study-hedging-on-the-power-desk-004-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -158,9 +156,8 @@
       "title": "Weather derivative",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/005.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-005-1",
-        "source-study-hedging-on-the-power-desk-005-2",
-        "source-study-hedging-on-the-power-desk-005-3"
+        "source-study-hedging-on-the-power-desk-005-wave3-1",
+        "source-study-hedging-on-the-power-desk-005-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -174,8 +171,8 @@
       "title": "Value at risk",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/006.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-006-1",
-        "source-study-hedging-on-the-power-desk-006-2"
+        "source-study-hedging-on-the-power-desk-006-wave3-1",
+        "source-study-hedging-on-the-power-desk-006-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -189,9 +186,8 @@
       "title": "Counterparty risk",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/007.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-007-1",
-        "source-study-hedging-on-the-power-desk-007-2",
-        "source-study-hedging-on-the-power-desk-007-3"
+        "source-study-hedging-on-the-power-desk-007-wave3-1",
+        "source-study-hedging-on-the-power-desk-007-wave3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -205,9 +201,9 @@
       "title": "Market manipulation",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/008.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-008-1",
-        "source-study-hedging-on-the-power-desk-008-2",
-        "source-study-hedging-on-the-power-desk-008-3"
+        "source-study-hedging-on-the-power-desk-008-wave3-1",
+        "source-study-hedging-on-the-power-desk-008-wave3-2",
+        "source-study-hedging-on-the-power-desk-008-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -221,9 +217,9 @@
       "title": "Collateral (finance)",
       "markdown": "courses/study-hedging-on-the-power-desk/lessons/009.md",
       "sourceIds": [
-        "source-study-hedging-on-the-power-desk-009-1",
-        "source-study-hedging-on-the-power-desk-009-2",
-        "source-study-hedging-on-the-power-desk-009-3"
+        "source-study-hedging-on-the-power-desk-009-wave3-1",
+        "source-study-hedging-on-the-power-desk-009-wave3-2",
+        "source-study-hedging-on-the-power-desk-009-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-hedging-on-the-power-desk",
@@ -238,7 +234,25 @@
     "course-study-power-forecasting-and-market-analytics"
   ],
   "assets": [
-    "shared-assets/desk-30-0.png"
+    "shared-assets/desk-30-0.png",
+    "shared-assets/wave3-hedge-01-margin.png",
+    "shared-assets/wave3-hedge-01-efficiency.png",
+    "shared-assets/wave3-hedge-02-ledgers.png",
+    "shared-assets/wave3-hedge-02-settlement.png",
+    "shared-assets/wave3-hedge-03-curve.png",
+    "shared-assets/wave3-hedge-03-mtm.png",
+    "shared-assets/wave3-hedge-04-legs.png",
+    "shared-assets/wave3-hedge-04-residual.png",
+    "shared-assets/wave3-hedge-05-cdd.png",
+    "shared-assets/wave3-hedge-05-offset.png",
+    "shared-assets/wave3-hedge-06-var.png",
+    "shared-assets/wave3-hedge-06-tail.png",
+    "shared-assets/wave3-hedge-07-exposure.png",
+    "shared-assets/wave3-hedge-07-netting.png",
+    "shared-assets/wave3-hedge-08-integrity.png",
+    "shared-assets/wave3-hedge-08-timeline.png",
+    "shared-assets/wave3-hedge-09-cash.png",
+    "shared-assets/wave3-hedge-09-haircut.png"
   ],
   "sources": "courses/study-hedging-on-the-power-desk/sources.json",
   "quizzes": "courses/study-hedging-on-the-power-desk/quizzes.json",

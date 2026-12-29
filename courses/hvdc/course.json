@@ -3,7 +3,7 @@
   "title": "HVDC",
   "description": "High voltage DC requires expensive converter terminals but avoids AC cable charging current.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4316,
+  "wordCount": 4369,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -67,8 +67,9 @@
       "title": "Eastern Western and Texas interconnections",
       "markdown": "courses/hvdc/lessons/003.md",
       "sourceIds": [
-        "source-hvdc-003",
-        "source-hvdc-003-reading-1"
+        "source-hvdc-003-wave3-1",
+        "source-hvdc-003-wave3-2",
+        "source-hvdc-003-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-eastern-western-and-texas-interconnections",
@@ -101,7 +102,9 @@
   "assets": [
     "shared-assets/wave1-ac-dc.png",
     "shared-assets/wave1-hvdc-crossover.png",
-    "shared-assets/wave1-hvdc.png"
+    "shared-assets/wave1-hvdc.png",
+    "shared-assets/wave3-inst-00a.png",
+    "shared-assets/wave3-inst-00b.png"
   ],
   "sources": "courses/hvdc/sources.json",
   "quizzes": "courses/hvdc/quizzes.json",

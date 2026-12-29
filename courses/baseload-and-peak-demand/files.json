@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/baseload-and-peak-demand/course.json",
-    "bytes": 3503,
-    "sha256": "1216d88b7bb2ef86a0ff214a0070fef125163bc49d86b7bc42052e9c0efed983"
+    "bytes": 3725,
+    "sha256": "fc0a24a707d837a3b9030a342d2c569786eb9dbe806c47755691e5b16e236354"
   },
   {
     "path": "courses/baseload-and-peak-demand/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/baseload-and-peak-demand/lessons/002.md",
-    "bytes": 6957,
-    "sha256": "e7fc73140ee7a2b9cd2fdbb63f6fcfdd656ecab9155cb24cdf05c2c6538826db"
+    "bytes": 7592,
+    "sha256": "015ed5af3b57d52c57678831f5e84ebd67e58f5314531a50b73d5985a74e9305"
   },
   {
     "path": "courses/baseload-and-peak-demand/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/baseload-and-peak-demand/sources.json",
-    "bytes": 2311,
-    "sha256": "572facb9ef75d07771d9143b0b6f0d17983c8eabd0dc7b85a421d956ba86fadb"
+    "bytes": 3120,
+    "sha256": "3ec702f7da2dfc17422f7e5aad1e3ee725998136ea2b7948f4b286c39a6f43cf"
   },
   {
     "path": "shared-assets/pdv-47.png",
@@ -48,5 +48,15 @@
     "path": "shared-assets/wave2-baseload-duration.png",
     "bytes": 69095,
     "sha256": "9fbd6f4adb9a92d47d8d0d2d5ff6fcab03516194aed29ffeba3b931771127004"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-network.png",
+    "bytes": 60533,
+    "sha256": "2512153680c2b9ffab7e4fdb5f80f3f12e03b279dc67339b0bb42bcacc526a48"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-stack.png",
+    "bytes": 75523,
+    "sha256": "fc9908513bad54a3bece33a9195ebbdfea7bca4b898a2a86c7d28a598d3948a8"
   }
 ]

@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-hedging-on-the-power-desk/course.json",
-    "bytes": 8281,
-    "sha256": "e09fc294476defbfe557b232ef53fd725a7182deb2341cc056899e01d43514ff"
+    "bytes": 9033,
+    "sha256": "1ce2912c536891bc563cd7d1d61d3bd3e19f96641353c8b53eabe52feaddbc4c"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/001.md",
-    "bytes": 6712,
-    "sha256": "68eab6db3a568c6710a0df651f96203384a885efb80c46d3f439cfb1ad828cb0"
+    "bytes": 6518,
+    "sha256": "7112371aa9d1738744513ad9e4f5145f77abeeac57e8251a6b1be21f63c5876d"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/002.md",
-    "bytes": 6812,
-    "sha256": "718986318e441eabde051b362baabfd58b109c56d6b3d349ac7519de942afff3"
+    "bytes": 6808,
+    "sha256": "428a7ce10c3fcb7abd22f4d969d0efd737779a57a333c8ee3631030671e03d0e"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/003.md",
-    "bytes": 6080,
-    "sha256": "304468903c862ff0f55c9524f5311327b8c776071575485a30c7ea49bc1819a0"
+    "bytes": 6616,
+    "sha256": "be1f86108bb3e670ffb4000d0e0b66ac919851c2fc2325be77fbe85f40a03dc9"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/004.md",
-    "bytes": 6224,
-    "sha256": "48b70e1ca6cdd4ee357db67df6ff951a046b37e3947c6d41ca796321fbe35dbb"
+    "bytes": 6040,
+    "sha256": "988b464af20a72827e7da0b631266cab7b0a5fff172b63df95eb7cb671bf79cf"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/005.md",
-    "bytes": 6611,
-    "sha256": "aac60176b3fafae7a62b0ce423b2e96802568d5e82c17f157f4f205a2eade300"
+    "bytes": 6402,
+    "sha256": "73eacaac9947adfbbe6b17b8399892e790ee452a8a88637ac60532dc6cbe86dd"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/006.md",
-    "bytes": 6037,
-    "sha256": "99a9336b82b893c69b1b5ce7d621b75dcf179d953d9aa02e55595d5167b6169e"
+    "bytes": 6479,
+    "sha256": "1f9de972be1a5dbc5a45e0aeb7d64817f5244962363558b60cecb20939b9a798"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/007.md",
-    "bytes": 6415,
-    "sha256": "ac70c9b7f94c5d8c8fbf4510d5507d161876a75563478771e62bb2cb85f489d5"
+    "bytes": 6694,
+    "sha256": "25a14eddd855936127d96e0407ec2105b2c2083f4764d00cce76c4ba637e9826"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/008.md",
-    "bytes": 6925,
-    "sha256": "06d97569ad9643332501964d049a16c329bf616a7343b26191acfe3da58f5cb2"
+    "bytes": 7323,
+    "sha256": "20493dda3541c5b8cd71d03d844d003f2f116d786c3ac56cc707f661d11180fe"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/lessons/009.md",
-    "bytes": 6522,
-    "sha256": "a35dd5ff522354f22a64dec8be7ee278d3790a71524c61d150f5707d9a00207f"
+    "bytes": 7399,
+    "sha256": "a4f8ae6afc64c3842107197c78251dfd732bd284660e8eb10ff7aba8becf63cf"
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/quizzes.json",
@@ -56,12 +56,102 @@
   },
   {
     "path": "courses/study-hedging-on-the-power-desk/sources.json",
-    "bytes": 6030,
-    "sha256": "cadafbd28ac889942542c787763deaa4380df5f56f2843cded465af39250b930"
+    "bytes": 7019,
+    "sha256": "b4b40fc239745e81d16cf05b8cee35109d6a583c869f6cbf6d23e0d0c45a7ba8"
   },
   {
     "path": "shared-assets/desk-30-0.png",
     "bytes": 26438,
     "sha256": "bef9bc4b0865d569d197b5a006b9e7ae0e0cc3b5d784c6f9991b1eadc3505097"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-01-efficiency.png",
+    "bytes": 125415,
+    "sha256": "36a9ed778f607adbb211a1319da39fe2a8acf0b8c90f8506b71d39bf7f2600e4"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-01-margin.png",
+    "bytes": 82449,
+    "sha256": "b057c32a02efebdfcb8a069548822de83e829a7c638d96c8e4b12e32ba706fb9"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-02-ledgers.png",
+    "bytes": 99619,
+    "sha256": "68c14e2233ecf5390e43bcf589641a49018b20718d23f191acf2cdbccea01e5a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-02-settlement.png",
+    "bytes": 98052,
+    "sha256": "c005cadef04bd4f89f01034312c21f6d6e78eeed744c9ef252e3b6135ef7cae6"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-03-curve.png",
+    "bytes": 92979,
+    "sha256": "11314a90f4dea85913a416a8c94fd494b099f7bcb88141b05c6efa4a5153f85a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-03-mtm.png",
+    "bytes": 97336,
+    "sha256": "9ad58d249fdb317ff8fd32f8dc3b2e9471fa669a528c1e288ca8be06ab2a10a1"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-04-legs.png",
+    "bytes": 94855,
+    "sha256": "9500e3e4f10d8fb82a7beb603f393120adfa43bb9e486048f1fe8571b5a24901"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-04-residual.png",
+    "bytes": 87834,
+    "sha256": "b61fffe6cea54138121e4910ff8d5dd842a28d35ba18a373da0254429df6051c"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-05-cdd.png",
+    "bytes": 90725,
+    "sha256": "76a5d389a314b13806d7765447045a258ab2661559097d8824bd6e7cb4f1370f"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-05-offset.png",
+    "bytes": 100627,
+    "sha256": "6b4f59f7bdf7f7792679fbf639871268c252a3d19e2dd3e0feebf258e29c640f"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-06-tail.png",
+    "bytes": 101374,
+    "sha256": "e3b872aaaa610bbcffeaf3093238992bd22f29faf785bd8ca4b82fb966e7687d"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-06-var.png",
+    "bytes": 83159,
+    "sha256": "38aa367ff465355723cad87aaa6745d1ffb8a350ecbcbeae6261d8b43376059a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-07-exposure.png",
+    "bytes": 106349,
+    "sha256": "3fb6eb17a040d8dc0833f723d986a311887e3d5bf7ff5c7d661d76e75280091a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-07-netting.png",
+    "bytes": 97593,
+    "sha256": "b618fc756837101feaf10d2463d34d3d216dd4a3618155db5358654c002c6ab6"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-08-integrity.png",
+    "bytes": 105847,
+    "sha256": "6bb7506bbefaa281343d5781e9f64d4127050bb53285f4f16cacaae9c33a8d28"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-08-timeline.png",
+    "bytes": 120901,
+    "sha256": "4ebd65511169f4a8cba2f106c0a98a13055dbf5f61992625b6e63962b7a6c570"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-09-cash.png",
+    "bytes": 108853,
+    "sha256": "f8995699b7c104ae1bf145d31aaa5ba8800703cb8f4130a7d7cdd491b623d6d9"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-09-haircut.png",
+    "bytes": 100513,
+    "sha256": "1dee8fe3cbdd4d5009bcc356369e085be0a9e81c622633cb800d89eced124e38"
   }
 ]

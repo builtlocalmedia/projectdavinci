@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.6.0",
-  "lastUpdated": "2026-12-29T15:48:01.133+00:00",
+  "catalogVersion": "1.7.0",
+  "lastUpdated": "2026-12-29T18:16:46.437+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -297,7 +297,7 @@
       "title": "Europe",
       "description": "Europe combines a large common market with national differences in energy systems.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -308,15 +308,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4210,
+      "wordCount": 4359,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic18",
       "manifest": "courses/europe/course.json",
       "fileIndex": "courses/europe/files.json",
-      "downloadBytes": 118380,
-      "sha256": "d75284a9d51f4407f0cb0c11c31c896738f7095015a98f0a6ee07a8fc1e70d35"
+      "downloadBytes": 256336,
+      "sha256": "8255f7d5d18e47367ce1596ef5d699f361d532930c32b11d6f3e2dbde5024031"
     },
     {
       "id": "course-middle-east",
@@ -1207,7 +1207,7 @@
       "title": "European energy security",
       "description": "European storage shifts gas from summer to winter while imports replenish it.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1217,16 +1217,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4122,
+      "estimatedMinutes": 22,
+      "wordCount": 4271,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic53",
       "manifest": "courses/european-energy-security/course.json",
       "fileIndex": "courses/european-energy-security/files.json",
-      "downloadBytes": 33312,
-      "sha256": "336038d34355fb13b2201df5513a1d1ea61d64a38f1c195f5c0fae619c88c182"
+      "downloadBytes": 171378,
+      "sha256": "28b440c71cbe949e64225c8df78da9ff6798818c7be9483b64d76005b8301b25"
     },
     {
       "id": "course-nuclear-fuel-cycle",
@@ -1285,7 +1285,7 @@
       "title": "Solar and wind economics",
       "description": "Wind and solar have low operating fuel costs but weather-dependent output.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1295,16 +1295,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4264,
+      "estimatedMinutes": 23,
+      "wordCount": 4413,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic56",
       "manifest": "courses/solar-and-wind-economics/course.json",
       "fileIndex": "courses/solar-and-wind-economics/files.json",
-      "downloadBytes": 196644,
-      "sha256": "8671dad0c6294e1810037861591b9512a29bb9b4ff5defc2a762dc8a17c1275a"
+      "downloadBytes": 334708,
+      "sha256": "7319b29bdf03d7b907a0769a97e256af8fbe423d00a14f8149c1c1d26d08fcd9"
     },
     {
       "id": "course-battery-storage",
@@ -1935,7 +1935,7 @@
       "title": "HVDC",
       "description": "High voltage DC requires expensive converter terminals but avoids AC cable charging current.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1946,22 +1946,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4316,
+      "wordCount": 4369,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic81",
       "manifest": "courses/hvdc/course.json",
       "fileIndex": "courses/hvdc/files.json",
-      "downloadBytes": 310902,
-      "sha256": "f845dd7125434a2fd7919be47de29fa96824537dd690996d8204ad3cc704a3c2"
+      "downloadBytes": 544346,
+      "sha256": "583f57d879461190d4f36a215b51926c89c14589ad5a990fa8a24e45d361f41f"
     },
     {
       "id": "course-us-electric-grid",
       "title": "US electric grid",
       "description": "Generators feed transmission, substations reduce voltage and distribution delivers locally.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1971,23 +1971,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4354,
+      "estimatedMinutes": 23,
+      "wordCount": 4407,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic82",
       "manifest": "courses/us-electric-grid/course.json",
       "fileIndex": "courses/us-electric-grid/files.json",
-      "downloadBytes": 545520,
-      "sha256": "f2a2dc0b1dbcc302f960ad3f8e7fae5d1060f3bcabc1a00aa9d4941d79f306d5"
+      "downloadBytes": 779000,
+      "sha256": "6445ab4278ec1ab5e0ac958a2aea3b81e8a86b1d7da8c3d52859d3dc4e876b1b"
     },
     {
       "id": "course-eastern-western-and-texas-interconnections",
       "title": "Eastern Western and Texas interconnections",
       "description": "Most contiguous US demand lies within three large synchronous regions. Controlled links exchange limited power across boundaries.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1997,16 +1997,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4215,
+      "estimatedMinutes": 23,
+      "wordCount": 4417,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic83",
       "manifest": "courses/eastern-western-and-texas-interconnections/course.json",
       "fileIndex": "courses/eastern-western-and-texas-interconnections/files.json",
-      "downloadBytes": 405428,
-      "sha256": "ab1ac39f5a3fc6b2c77e9cb8e4ea05a837ac89a2773b0e669ba55848b1dee9d2"
+      "downloadBytes": 777158,
+      "sha256": "1c706e935188d699c66830f2d94633472982759cbafac66385dda648d1d4abbc"
     },
     {
       "id": "course-frequency-synchronization",
@@ -2039,7 +2039,7 @@
       "title": "Baseload and peak demand",
       "description": "Baseload describes persistent minimum demand. Peak capacity must cover rare high hours.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2049,23 +2049,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4264,
+      "estimatedMinutes": 23,
+      "wordCount": 4413,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic85",
       "manifest": "courses/baseload-and-peak-demand/course.json",
       "fileIndex": "courses/baseload-and-peak-demand/files.json",
-      "downloadBytes": 196670,
-      "sha256": "9f60f7e90f1b4a5ff13f4384577732c3592f66067fe19d3fa9e7db72c35358d1"
+      "downloadBytes": 334734,
+      "sha256": "05c5adbce49d64fbb048bb780b778db2b4e55d0c6f1ac2e33a2942ccd43338d3"
     },
     {
       "id": "course-power-markets",
       "title": "Power markets",
       "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2075,16 +2075,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4136,
+      "estimatedMinutes": 22,
+      "wordCount": 4285,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic86",
       "manifest": "courses/power-markets/course.json",
       "fileIndex": "courses/power-markets/files.json",
-      "downloadBytes": 318433,
-      "sha256": "69fbaef041f9363f3c31a3d93ef7d3927c2c25e8302fcf9e2a892208a828343c"
+      "downloadBytes": 456431,
+      "sha256": "8670311621056ba715ab71dd026f883ccc20f33e41855c70c9d4412c09075e98"
     },
     {
       "id": "course-grid-inertia",
@@ -7239,7 +7239,7 @@
       "title": "Desalination",
       "description": "Reverse osmosis uses pressure to separate freshwater from saline feed.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7250,15 +7250,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4019,
+      "wordCount": 4168,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic285",
       "manifest": "courses/desalination/course.json",
       "fileIndex": "courses/desalination/files.json",
-      "downloadBytes": 32578,
-      "sha256": "4a2aee881d16a20e7dd9affd1ccb90ca2a66df9bd324f0163d497a23eae3c0ac"
+      "downloadBytes": 170572,
+      "sha256": "5d16f3daf5613b7014ff5f8ea37707b5685d4db920cfd73e02ae93e1b26ff82c"
     },
     {
       "id": "course-transboundary-river-disputes",
@@ -11035,7 +11035,7 @@
       "title": "Who runs the US grid",
       "description": "Compare major organized markets with bilateral trading in the Southeast.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11045,23 +11045,23 @@
       "cover": null,
       "chapterCount": 11,
       "lessonCount": 11,
-      "estimatedMinutes": 55,
-      "wordCount": 10937,
+      "estimatedMinutes": 54,
+      "wordCount": 10656,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-who-runs-the-us-grid/course.json",
       "fileIndex": "courses/study-who-runs-the-us-grid/files.json",
-      "sha256": "0b7762610ef3ba8b690916bae7d21b4c7728ccf4e8065b282b6dee72b9b354db",
-      "downloadBytes": 91966
+      "sha256": "e10e054ef102f5908aba4cfa69e65130d287e191d98de0a7ab1d7bf1f16332ae",
+      "downloadBytes": 2328568
     },
     {
       "id": "course-study-wholesale-power-and-settlement",
       "title": "Wholesale power and settlement",
       "description": "Reconcile a two-settlement bill, explain congestion and separate energy from other grid products.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11072,22 +11072,22 @@
       "chapterCount": 8,
       "lessonCount": 8,
       "estimatedMinutes": 42,
-      "wordCount": 8305,
+      "wordCount": 8317,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-wholesale-power-and-settlement/course.json",
       "fileIndex": "courses/study-wholesale-power-and-settlement/files.json",
-      "sha256": "84a2b85d5c822d59c5415bb3cb12e251c2e5ff5112c69fd54990a4892cd616a4",
-      "downloadBytes": 92772
+      "sha256": "b9ee9b9124ff1b927065b4687070a5f105cd7b6bfbe14aa9abcfa81cbcdb24c1",
+      "downloadBytes": 1416997
     },
     {
       "id": "course-study-hedging-on-the-power-desk",
       "title": "Hedging on the power desk",
       "description": "Work through spark spreads, contracts, collateral and losses under stress.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11097,23 +11097,23 @@
       "cover": "shared-assets/desk-30-0.png",
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 46,
-      "wordCount": 9052,
+      "estimatedMinutes": 45,
+      "wordCount": 8867,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-hedging-on-the-power-desk/course.json",
       "fileIndex": "courses/study-hedging-on-the-power-desk/files.json",
-      "sha256": "fdd6f5005cc7de6c6509d6fa4a119143047c13d754c0ff7a455945612f938537",
-      "downloadBytes": 101384
+      "sha256": "9fee6d7b8f8b126dec46ccef1813d626b8b328fe7f5eadd7486bf8a06d6e631e",
+      "downloadBytes": 1902528
     },
     {
       "id": "course-study-power-forecasting-and-market-analytics",
       "title": "Power forecasting and market analytics",
       "description": "Build and test a forecast with weather, calendar information and historical operating data.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11123,16 +11123,16 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 45,
-      "wordCount": 8843,
+      "estimatedMinutes": 41,
+      "wordCount": 8142,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-power-forecasting-and-market-analytics/course.json",
       "fileIndex": "courses/study-power-forecasting-and-market-analytics/files.json",
-      "sha256": "406e8ee0683e0629499440085830104a671856de4853e3855b34a061d1e4c123",
-      "downloadBytes": 96298
+      "sha256": "dd12448235a3f62ffffdbcb7ce98c04b3271a0e3177dfcf23ef9923adfd2f98c",
+      "downloadBytes": 1514024
     },
     {
       "id": "course-study-how-a-city-earns-its-location",
@@ -11451,7 +11451,7 @@
       "title": "Six hours on a power desk",
       "description": "Reconcile a $31,958 bill, isolate two kinds of exposure and reproduce each interval in Python. A fictional case in eight parts.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11461,16 +11461,16 @@
       "cover": "shared-assets/desk-load.png",
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 36,
-      "wordCount": 7048,
+      "estimatedMinutes": 37,
+      "wordCount": 7236,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/power-desk-six-hours/course.json",
       "fileIndex": "courses/power-desk-six-hours/files.json",
-      "sha256": "b5dc4c71c550dcd15f9ae4e0040b8211803ce91587d1c12ee2eee9ed404f9ff4",
-      "downloadBytes": 162110
+      "sha256": "61902eb1dacf46bf2478fc77a9d071d542e4c6751c03056dd1070456c05f7d2b",
+      "downloadBytes": 954963
     },
     {
       "id": "course-strategic-foresight-and-forecasting",

@@ -1228,5 +1228,455 @@
     "path": "shared-assets/wave2-sync-phase.png",
     "bytes": 100415,
     "sha256": "f5251afd47cb4f444361cd587b72201bb33e53e74ca5a986f884fcc5f5867911"
+  },
+  {
+    "path": "shared-assets/wave3-desk-01-position.png",
+    "bytes": 52669,
+    "sha256": "ff3951ea31e6d329ad23407da363bbbc1c31b817569b3d0bdbce204af16699de"
+  },
+  {
+    "path": "shared-assets/wave3-desk-02-cash.png",
+    "bytes": 64010,
+    "sha256": "6bcc815501ee2f1d53a46bea0c4a97668879a95efc24375928792ef0f498036d"
+  },
+  {
+    "path": "shared-assets/wave3-desk-03-product.png",
+    "bytes": 63269,
+    "sha256": "6782eee7309531fa3dd10f7f6bfe374692cee16d67260f6edf450c0e339674d0"
+  },
+  {
+    "path": "shared-assets/wave3-desk-04-cost.png",
+    "bytes": 63274,
+    "sha256": "415aae38b12e2b1ee7b8961814aa153c5ff416690509c7d1e9cbaca87028e7e2"
+  },
+  {
+    "path": "shared-assets/wave3-desk-04-shape.png",
+    "bytes": 89272,
+    "sha256": "11aa690d906de4aab205a3afc6ff8c5b9573eb323d24d32a65ea5e0c404ac6b0"
+  },
+  {
+    "path": "shared-assets/wave3-desk-05-spread.png",
+    "bytes": 89031,
+    "sha256": "c5845d7a0b2f0a95a12c5c580dc8ec8ef9f1061ec2f5061a5f886bc7e40d78c9"
+  },
+  {
+    "path": "shared-assets/wave3-desk-06-mismatch.png",
+    "bytes": 52029,
+    "sha256": "6c28f09d15d58fbbe46aa749fbb6c6a30058fd745f5f2c71954740e0582aa8ef"
+  },
+  {
+    "path": "shared-assets/wave3-desk-06-right.png",
+    "bytes": 64521,
+    "sha256": "42779115658789f9be21db09b2b128592d53d7303646e252d1f4f71bb228ea5a"
+  },
+  {
+    "path": "shared-assets/wave3-desk-07-ledger.png",
+    "bytes": 57452,
+    "sha256": "7c519baddbe6c8c27d8e237c80278f6318cd6c6be4f47fc42a4c6a3f70bb9f6e"
+  },
+  {
+    "path": "shared-assets/wave3-desk-07-validation.png",
+    "bytes": 61019,
+    "sha256": "61b8f9ab2d94c59a5542ef5773e3d1fb4ab36b2affdc36c28d606aae8f86afe8"
+  },
+  {
+    "path": "shared-assets/wave3-desk-08-bridges.png",
+    "bytes": 76776,
+    "sha256": "5179b939eb6eac76c6f65eadbf65f091a9385c2b3f79a7725da0641d1711ea55"
+  },
+  {
+    "path": "shared-assets/wave3-desk-08-invoice.png",
+    "bytes": 55300,
+    "sha256": "008357a7bdce61ab0031064462996acdbb62a9602cb9d6ee0e4b5efb136d9e4d"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-01-clock.png",
+    "bytes": 86129,
+    "sha256": "88bbe758fc9d10577debfc87934ff6b4f66581ee19b4ec2324f6bb5e5a575816"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-01-profile.png",
+    "bytes": 96274,
+    "sha256": "fb4d259d58bf3771e53c02321fc058a66df94ee689b8ddb0ea4b243ead6c5e9a"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-02-scenarios.png",
+    "bytes": 75864,
+    "sha256": "06a029ce144d0bab589efca50909694884e9f6b0ba0daeff8d634a9276977c3c"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-02-stack.png",
+    "bytes": 71690,
+    "sha256": "fb9e9d26b5608d3bd9353b7eb6aa31aad1e1b517d6e954e63cd8fb96286027c7"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-03-degree.png",
+    "bytes": 82334,
+    "sha256": "a84e5452f715364a6079f319856555fb7f962e0a581a794d6b42d8bea7991bfc"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-03-load.png",
+    "bytes": 91608,
+    "sha256": "c1ae601e2abeac80bb0a89db921902db6e6e73a847c68487365e6b33e2d4f254"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-04-curve.png",
+    "bytes": 75463,
+    "sha256": "7a17d469b432576377c16df15e5694b8af7df665c0ef6ed1fe1bcdf509788b48"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-04-uncert.png",
+    "bytes": 58034,
+    "sha256": "477d15369976f7052410c919220483c8708d96cbf3db97d24df298becddb61a4"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-05-pattern.png",
+    "bytes": 87310,
+    "sha256": "01657d88ab53c2f51decdc7622c2c12c308a9d538a10bf1f09d397c977c42aa5"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-05-series.png",
+    "bytes": 87457,
+    "sha256": "1c6bf6807c29cbfd0e44f14d25b431c8104b8da82f213b49be682179ea0719c1"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-06-regression.png",
+    "bytes": 81869,
+    "sha256": "6bc8765aa2ba5b396d41f5fc4dd6920e2ba206241a0e7b52abe02723dba92ebc"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-06-residual.png",
+    "bytes": 42420,
+    "sha256": "ab35bd1901fb06e4a9456a00ac0d6f147dbedd0a2da96afa63dd0dd6106fc729"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-07-distributions.png",
+    "bytes": 111689,
+    "sha256": "4c26c97e31bea902e827ba237cb93ce68860dbd3b66a04d8d26347ce995a7002"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-07-intervals.png",
+    "bytes": 54338,
+    "sha256": "346cf09e70a0b1f9f1b9dc38604add94f06e9ad37ffde12d236bdbe8b1f0aa04"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-08-errors.png",
+    "bytes": 109532,
+    "sha256": "eb0f055a40c2a113ab65625feafcebad6d3f7b0a2129d3e3c9c904e8da2c2623"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-08-origins.png",
+    "bytes": 58097,
+    "sha256": "1b97899e1820c107e393184dd3283a50f14925d7fff1ac7b862053a8d524ab8b"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-09-balance.png",
+    "bytes": 69946,
+    "sha256": "6eb7f02ae8fdb158006031caf668de2ba954728b53719e19f09e1b4ff99b2278"
+  },
+  {
+    "path": "shared-assets/wave3-forecast-09-causal.png",
+    "bytes": 77273,
+    "sha256": "973904c98185f904f9e0b3696309f6a3ee4bd9330254805ebcbe9c5444e24aac"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-01-efficiency.png",
+    "bytes": 125415,
+    "sha256": "36a9ed778f607adbb211a1319da39fe2a8acf0b8c90f8506b71d39bf7f2600e4"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-01-margin.png",
+    "bytes": 82449,
+    "sha256": "b057c32a02efebdfcb8a069548822de83e829a7c638d96c8e4b12e32ba706fb9"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-02-ledgers.png",
+    "bytes": 99619,
+    "sha256": "68c14e2233ecf5390e43bcf589641a49018b20718d23f191acf2cdbccea01e5a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-02-settlement.png",
+    "bytes": 98052,
+    "sha256": "c005cadef04bd4f89f01034312c21f6d6e78eeed744c9ef252e3b6135ef7cae6"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-03-curve.png",
+    "bytes": 92979,
+    "sha256": "11314a90f4dea85913a416a8c94fd494b099f7bcb88141b05c6efa4a5153f85a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-03-mtm.png",
+    "bytes": 97336,
+    "sha256": "9ad58d249fdb317ff8fd32f8dc3b2e9471fa669a528c1e288ca8be06ab2a10a1"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-04-legs.png",
+    "bytes": 94855,
+    "sha256": "9500e3e4f10d8fb82a7beb603f393120adfa43bb9e486048f1fe8571b5a24901"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-04-residual.png",
+    "bytes": 87834,
+    "sha256": "b61fffe6cea54138121e4910ff8d5dd842a28d35ba18a373da0254429df6051c"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-05-cdd.png",
+    "bytes": 90725,
+    "sha256": "76a5d389a314b13806d7765447045a258ab2661559097d8824bd6e7cb4f1370f"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-05-offset.png",
+    "bytes": 100627,
+    "sha256": "6b4f59f7bdf7f7792679fbf639871268c252a3d19e2dd3e0feebf258e29c640f"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-06-tail.png",
+    "bytes": 101374,
+    "sha256": "e3b872aaaa610bbcffeaf3093238992bd22f29faf785bd8ca4b82fb966e7687d"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-06-var.png",
+    "bytes": 83159,
+    "sha256": "38aa367ff465355723cad87aaa6745d1ffb8a350ecbcbeae6261d8b43376059a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-07-exposure.png",
+    "bytes": 106349,
+    "sha256": "3fb6eb17a040d8dc0833f723d986a311887e3d5bf7ff5c7d661d76e75280091a"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-07-netting.png",
+    "bytes": 97593,
+    "sha256": "b618fc756837101feaf10d2463d34d3d216dd4a3618155db5358654c002c6ab6"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-08-integrity.png",
+    "bytes": 105847,
+    "sha256": "6bb7506bbefaa281343d5781e9f64d4127050bb53285f4f16cacaae9c33a8d28"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-08-timeline.png",
+    "bytes": 120901,
+    "sha256": "4ebd65511169f4a8cba2f106c0a98a13055dbf5f61992625b6e63962b7a6c570"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-09-cash.png",
+    "bytes": 108853,
+    "sha256": "f8995699b7c104ae1bf145d31aaa5ba8800703cb8f4130a7d7cdd491b623d6d9"
+  },
+  {
+    "path": "shared-assets/wave3-hedge-09-haircut.png",
+    "bytes": 100513,
+    "sha256": "1dee8fe3cbdd4d5009bcc356369e085be0a9e81c622633cb800d89eced124e38"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00a.png",
+    "bytes": 126031,
+    "sha256": "a375cf1a0a41ac4fc6d2705606f38019f5e95291f5b407e678760b0c58817dd6"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00b.png",
+    "bytes": 105792,
+    "sha256": "29105bf2e24b1940126fbbfaf30a7dcdb0c2aa3b0d26f554531f5b0d71990286"
+  },
+  {
+    "path": "shared-assets/wave3-inst-01a.png",
+    "bytes": 125929,
+    "sha256": "233a4cb6fc5e8d4757c5af330b54e38af67f8825ce3acd1c4eee1f1139c19030"
+  },
+  {
+    "path": "shared-assets/wave3-inst-01b.png",
+    "bytes": 88442,
+    "sha256": "c0a2c3afa1c5473e49ed049571f2ff8b96a2f86eaa4eabf1651b8f83a8d52d78"
+  },
+  {
+    "path": "shared-assets/wave3-inst-02a.png",
+    "bytes": 117505,
+    "sha256": "d609d98111db3b4da8f28f07cbd31e8243abce8560e6e70061f186964762531f"
+  },
+  {
+    "path": "shared-assets/wave3-inst-02b.png",
+    "bytes": 80459,
+    "sha256": "242ab372d358d5d546b907c5a1200396b03d3d9307952763d14d38e86a6fae35"
+  },
+  {
+    "path": "shared-assets/wave3-inst-03a.png",
+    "bytes": 113573,
+    "sha256": "d22ddb29c9035fce005bf93123bcb406739d1e4c26ce6a8febf13d62790b1fba"
+  },
+  {
+    "path": "shared-assets/wave3-inst-03b.png",
+    "bytes": 91618,
+    "sha256": "7b6276205988357988cfea1cca2e628a2dac0df0b3e1bdb6d390ffe1f501d20d"
+  },
+  {
+    "path": "shared-assets/wave3-inst-04a.png",
+    "bytes": 108826,
+    "sha256": "5ce4e12c16cfe5e240175f62c981db8148568aae98ff210c2aaa76bb7a7a1e7b"
+  },
+  {
+    "path": "shared-assets/wave3-inst-04b.png",
+    "bytes": 89796,
+    "sha256": "e55e227fb2f8fb4d0c1e5e0d832cb51b728eece53de15127e358036672e52940"
+  },
+  {
+    "path": "shared-assets/wave3-inst-05a.png",
+    "bytes": 104436,
+    "sha256": "74fa46917cae47d375670ed9f78c2efd7017db5346033296f6a1bd9e762ef4b4"
+  },
+  {
+    "path": "shared-assets/wave3-inst-05b.png",
+    "bytes": 100303,
+    "sha256": "3a41763a0bfc2799000e58f01ce48177810346dcc09ba3ef7b0531df5d0de410"
+  },
+  {
+    "path": "shared-assets/wave3-inst-06a.png",
+    "bytes": 98103,
+    "sha256": "ebedc97f39e93a5b8be389bd26c0580d4cda99f7e4a7f65d2cd8b31ddf6ee2e0"
+  },
+  {
+    "path": "shared-assets/wave3-inst-06b.png",
+    "bytes": 85311,
+    "sha256": "dd5885a2ffde81ed426b5a6ca292f2fea4e1893757a68a860f6afb15934de514"
+  },
+  {
+    "path": "shared-assets/wave3-inst-07a.png",
+    "bytes": 115767,
+    "sha256": "41a83f7283e252c89735e216b3b14f6fa8a3d16c2a19f6ddd3e5d5416181020d"
+  },
+  {
+    "path": "shared-assets/wave3-inst-07b.png",
+    "bytes": 110521,
+    "sha256": "355ba454d1c73c59195d427b9cb397b819ff584a6ae644f841a860e6240ebdd4"
+  },
+  {
+    "path": "shared-assets/wave3-inst-08a.png",
+    "bytes": 107048,
+    "sha256": "1f16f783ba562a6878ff1d1f9fadf6844e60afb243d58557b0e5f7bf8a75bd9a"
+  },
+  {
+    "path": "shared-assets/wave3-inst-08b.png",
+    "bytes": 75895,
+    "sha256": "3fd7e0f0d2bd9ca534b9da837148f5577280fc00b6f5bd6fc2b84c6ed74c09bc"
+  },
+  {
+    "path": "shared-assets/wave3-inst-09a.png",
+    "bytes": 125812,
+    "sha256": "97951bad6134280255a3a48094a7862f3c7f8741c15189f78b8a2c17b833b463"
+  },
+  {
+    "path": "shared-assets/wave3-inst-09b.png",
+    "bytes": 73795,
+    "sha256": "0ff40f1e5b048da8a8148e02fcb1b1f8cfaa5e7d50c2d1c8b5dfe4d5ccce90b1"
+  },
+  {
+    "path": "shared-assets/wave3-inst-10a.png",
+    "bytes": 88969,
+    "sha256": "e565c92371bb6c97df3e3fda87c9253a99cad932ed9bb1a5c653a16d1e133495"
+  },
+  {
+    "path": "shared-assets/wave3-inst-10b.png",
+    "bytes": 109089,
+    "sha256": "596173c4f83170303ee3efb4e649463d9daff3641b3e10740bacce4a02106a25"
+  },
+  {
+    "path": "shared-assets/wave3-inst-11a.png",
+    "bytes": 99962,
+    "sha256": "28cc88847d52efdc8ce610e44d3137fc9b8173e8773dcc5736ba41dca12ec27c"
+  },
+  {
+    "path": "shared-assets/wave3-inst-11b.png",
+    "bytes": 108761,
+    "sha256": "7194be250cf4cb4eeab904c1f67d8715dd39cd0689e354045a8dd59c947ec6e2"
+  },
+  {
+    "path": "shared-assets/wave3-market-ancillary-jobs.png",
+    "bytes": 95238,
+    "sha256": "9d8dd87fae3f66081af0a8605dde101a5bc3dd1adacd1bc8eeb8be7cd8cae631"
+  },
+  {
+    "path": "shared-assets/wave3-market-ancillary-opportunity.png",
+    "bytes": 70249,
+    "sha256": "9bf8d775ed91c19418b7070f69a6ab1be9a869cd7d5fd05ca87d5e3964e854ad"
+  },
+  {
+    "path": "shared-assets/wave3-market-block-demand.png",
+    "bytes": 61174,
+    "sha256": "9cd76c4f43562f27c18542349fbf0badf8666a2cff989be51c76728d2d539c58"
+  },
+  {
+    "path": "shared-assets/wave3-market-block-timeline.png",
+    "bytes": 58241,
+    "sha256": "8eb0b0c96dbe28abf92dff5b00cbf9bd42a2608ac89385749150bf236c4f84b0"
+  },
+  {
+    "path": "shared-assets/wave3-market-capacity-ledger.png",
+    "bytes": 73365,
+    "sha256": "fd619d99a24a0a0bc216debf70d3b904fdff60a3e4d802a9f9396ba804870acc"
+  },
+  {
+    "path": "shared-assets/wave3-market-capacity-timeline.png",
+    "bytes": 95282,
+    "sha256": "7978f499e7e991d83fb4916983e59d0aff2e86d3e82131fec3d6be01b9ed714b"
+  },
+  {
+    "path": "shared-assets/wave3-market-marginal-heat.png",
+    "bytes": 93507,
+    "sha256": "25c11cf98e36e6e0a59ee22a2311306667a10252208ebb8be9eda1551aa97e95"
+  },
+  {
+    "path": "shared-assets/wave3-market-marginal-surplus.png",
+    "bytes": 108790,
+    "sha256": "7b16dc1841486315568ecdcdb7587a1d8a9e89dcc52e28dc53dfdd0d06ab9800"
+  },
+  {
+    "path": "shared-assets/wave3-market-negative-offers.png",
+    "bytes": 72810,
+    "sha256": "f9e3bad95ba795ad6f9862af85b09ae3b09125551456d47482e4c76535b0d5d4"
+  },
+  {
+    "path": "shared-assets/wave3-market-negative-restart.png",
+    "bytes": 98473,
+    "sha256": "c6af8cd2d653789a2b6abba1d10edf71e56133f9c3423fb08403c1ee30b163d9"
+  },
+  {
+    "path": "shared-assets/wave3-market-ppa-cash.png",
+    "bytes": 85855,
+    "sha256": "0fc2be54a676545a381b2ac310cf68a43065856f53e392f4e196b87ac3391dd3"
+  },
+  {
+    "path": "shared-assets/wave3-market-ppa-structure.png",
+    "bytes": 83807,
+    "sha256": "aae09b70a765bc0987a441c4641eef2a0ab6b4b2ed3c19c309dbd80ae3e62e80"
+  },
+  {
+    "path": "shared-assets/wave3-market-pricing-components.png",
+    "bytes": 63379,
+    "sha256": "f30d36ebde8ca6cef8db22995356c268a4764c17cda56161bca9316eb5db1e33"
+  },
+  {
+    "path": "shared-assets/wave3-market-pricing-retail.png",
+    "bytes": 86304,
+    "sha256": "50570c5360901d91f19bda1f26df99315e963446502a87bf65a76c40ff6715b8"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-network.png",
+    "bytes": 60533,
+    "sha256": "2512153680c2b9ffab7e4fdb5f80f3f12e03b279dc67339b0bb42bcacc526a48"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-stack.png",
+    "bytes": 75523,
+    "sha256": "fc9908513bad54a3bece33a9195ebbdfea7bca4b898a2a86c7d28a598d3948a8"
+  },
+  {
+    "path": "shared-assets/wave3-market-settlement-ledger.png",
+    "bytes": 79302,
+    "sha256": "d169431ecb9a4cfba258db69a1df0a12214ea60322af3296f6989d7ac516c360"
+  },
+  {
+    "path": "shared-assets/wave3-market-settlement-timeline.png",
+    "bytes": 91929,
+    "sha256": "7a71182d330cbebb1d9b5f2142afcc1ef881fdebf97f68937b4234ecbc36e4f5"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "US electric grid",
   "description": "Generators feed transmission, substations reduce voltage and distribution delivers locally.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4354,
+  "estimatedMinutes": 23,
+  "wordCount": 4407,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -66,8 +66,9 @@
       "title": "Eastern Western and Texas interconnections",
       "markdown": "courses/us-electric-grid/lessons/003.md",
       "sourceIds": [
-        "source-us-electric-grid-003",
-        "source-us-electric-grid-003-reading-1"
+        "source-us-electric-grid-003-wave3-1",
+        "source-us-electric-grid-003-wave3-2",
+        "source-us-electric-grid-003-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-eastern-western-and-texas-interconnections",
@@ -105,7 +106,9 @@
     "shared-assets/wave1-substation.png",
     "shared-assets/wave1-transformer.png",
     "shared-assets/wave2-cascade-chain.png",
-    "shared-assets/wave2-cascade-paths.png"
+    "shared-assets/wave2-cascade-paths.png",
+    "shared-assets/wave3-inst-00a.png",
+    "shared-assets/wave3-inst-00b.png"
   ],
   "sources": "courses/us-electric-grid/sources.json",
   "quizzes": "courses/us-electric-grid/quizzes.json",

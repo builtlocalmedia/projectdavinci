@@ -3,7 +3,7 @@
   "title": "European energy security",
   "description": "European storage shifts gas from summer to winter while imports replenish it.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4122,
+  "estimatedMinutes": 22,
+  "wordCount": 4271,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,10 @@
       "title": "Power markets",
       "markdown": "courses/european-energy-security/lessons/004.md",
       "sourceIds": [
-        "source-european-energy-security-004",
-        "source-european-energy-security-004-reading-1"
+        "source-european-energy-security-004-wave3-1",
+        "source-european-energy-security-004-wave3-2",
+        "source-european-energy-security-004-wave3-3",
+        "source-european-energy-security-004-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",
@@ -92,7 +94,10 @@
     "course-gas-pipelines",
     "course-liquefied-natural-gas"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave3-market-primary-stack.png",
+    "shared-assets/wave3-market-primary-network.png"
+  ],
   "sources": "courses/european-energy-security/sources.json",
   "quizzes": "courses/european-energy-security/quizzes.json",
   "guideId": "discipline-energy"

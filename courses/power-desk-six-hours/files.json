@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/power-desk-six-hours/course.json",
-    "bytes": 6987,
-    "sha256": "ea79e30834c72158894682e3939b8cf5d9bdc105088e89a3909539140ac5e2a1"
+    "bytes": 7544,
+    "sha256": "36d31f910915c69bf30b2400808a377d05a3ffc47fe688634d1824d04e7685f3"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/001.md",
-    "bytes": 5954,
-    "sha256": "5d8c1343e53beff0b61b0773140dd53287c4a7dc142ec796f263f4cba9ada642"
+    "bytes": 6094,
+    "sha256": "46d4bd20b63938d60b1287d61a8bb61d26544a704bf40a336af956507f89d51b"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/002.md",
-    "bytes": 5388,
-    "sha256": "c3c7c6eb2bda6f65e2de8f886709eb696acaac2319ba12224516a0c5fe8bffe5"
+    "bytes": 5515,
+    "sha256": "cf6b1e349c2916576f810fef9826b50ccee6d77edb7d0d53327808acc09de726"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/003.md",
-    "bytes": 5467,
-    "sha256": "2918fa558ec62f201da1a91d62aa932755ff6f0350ffe35dacb0bd4682895240"
+    "bytes": 5615,
+    "sha256": "df1ae89fafb26fd388c17f9fa3f83205db9bbee383f8aebce5d593b0733626fe"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/004.md",
-    "bytes": 5558,
-    "sha256": "3525ef44a180ef0d63714d460d7d2ac7269ef3de8672dc06c6f95b33f48dec2e"
+    "bytes": 6012,
+    "sha256": "46f3b17d08ba3209111ab886ea5ca0cb9ffeaffd62466e1e02b635af6d19b77c"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/005.md",
-    "bytes": 5619,
-    "sha256": "069a023578ff20baa1d7193f679fd2ccaae068b575bf43e07837ed8f51c12f36"
+    "bytes": 5743,
+    "sha256": "d0acc982b7aeeae4cfc7ef89c77656655eadf69b741f266ace00c4f616c4ddd0"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/006.md",
-    "bytes": 5473,
-    "sha256": "dd4ef656996798f891186fdabb08f8808f33aaf94f9a12154096be93fb631784"
+    "bytes": 5718,
+    "sha256": "fb0cca6a3276b7d971a6227e655288b925b512f898ae33dd0d558dfcb868d600"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/007.md",
-    "bytes": 5679,
-    "sha256": "3a91917c611562ad571d494aa2ff354ed5be9df81c0c14036c002962e164e204"
+    "bytes": 5908,
+    "sha256": "f49d533ee1115f9abfd063b9feea447a5d57ddb98827cf5511c3355dec906051"
   },
   {
     "path": "courses/power-desk-six-hours/lessons/008.md",
-    "bytes": 5573,
-    "sha256": "afc774269973b47683894836e22c8884c009d320c6f126b1dcdb167bc5b70484"
+    "bytes": 5807,
+    "sha256": "c2a01c0c9d54ef7404203ce982c26bf9abbb27327ed99e5be21f0a231d25ca24"
   },
   {
     "path": "courses/power-desk-six-hours/quizzes.json",
@@ -73,5 +73,65 @@
     "path": "shared-assets/desk-timing.png",
     "bytes": 22274,
     "sha256": "69fe1629e98635161e6e828a26f029e45da9f694f58a057a9069221c06d40a6d"
+  },
+  {
+    "path": "shared-assets/wave3-desk-01-position.png",
+    "bytes": 52669,
+    "sha256": "ff3951ea31e6d329ad23407da363bbbc1c31b817569b3d0bdbce204af16699de"
+  },
+  {
+    "path": "shared-assets/wave3-desk-02-cash.png",
+    "bytes": 64010,
+    "sha256": "6bcc815501ee2f1d53a46bea0c4a97668879a95efc24375928792ef0f498036d"
+  },
+  {
+    "path": "shared-assets/wave3-desk-03-product.png",
+    "bytes": 63269,
+    "sha256": "6782eee7309531fa3dd10f7f6bfe374692cee16d67260f6edf450c0e339674d0"
+  },
+  {
+    "path": "shared-assets/wave3-desk-04-cost.png",
+    "bytes": 63274,
+    "sha256": "415aae38b12e2b1ee7b8961814aa153c5ff416690509c7d1e9cbaca87028e7e2"
+  },
+  {
+    "path": "shared-assets/wave3-desk-04-shape.png",
+    "bytes": 89272,
+    "sha256": "11aa690d906de4aab205a3afc6ff8c5b9573eb323d24d32a65ea5e0c404ac6b0"
+  },
+  {
+    "path": "shared-assets/wave3-desk-05-spread.png",
+    "bytes": 89031,
+    "sha256": "c5845d7a0b2f0a95a12c5c580dc8ec8ef9f1061ec2f5061a5f886bc7e40d78c9"
+  },
+  {
+    "path": "shared-assets/wave3-desk-06-mismatch.png",
+    "bytes": 52029,
+    "sha256": "6c28f09d15d58fbbe46aa749fbb6c6a30058fd745f5f2c71954740e0582aa8ef"
+  },
+  {
+    "path": "shared-assets/wave3-desk-06-right.png",
+    "bytes": 64521,
+    "sha256": "42779115658789f9be21db09b2b128592d53d7303646e252d1f4f71bb228ea5a"
+  },
+  {
+    "path": "shared-assets/wave3-desk-07-ledger.png",
+    "bytes": 57452,
+    "sha256": "7c519baddbe6c8c27d8e237c80278f6318cd6c6be4f47fc42a4c6a3f70bb9f6e"
+  },
+  {
+    "path": "shared-assets/wave3-desk-07-validation.png",
+    "bytes": 61019,
+    "sha256": "61b8f9ab2d94c59a5542ef5773e3d1fb4ab36b2affdc36c28d606aae8f86afe8"
+  },
+  {
+    "path": "shared-assets/wave3-desk-08-bridges.png",
+    "bytes": 76776,
+    "sha256": "5179b939eb6eac76c6f65eadbf65f091a9385c2b3f79a7725da0641d1711ea55"
+  },
+  {
+    "path": "shared-assets/wave3-desk-08-invoice.png",
+    "bytes": 55300,
+    "sha256": "008357a7bdce61ab0031064462996acdbb62a9602cb9d6ee0e4b5efb136d9e4d"
   }
 ]

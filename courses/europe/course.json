@@ -3,7 +3,7 @@
   "title": "Europe",
   "description": "Europe combines a large common market with national differences in energy systems.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4210,
+  "wordCount": 4359,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,10 @@
       "title": "Power markets",
       "markdown": "courses/europe/lessons/003.md",
       "sourceIds": [
-        "source-europe-003",
-        "source-europe-003-reading-1"
+        "source-europe-003-wave3-1",
+        "source-europe-003-wave3-2",
+        "source-europe-003-wave3-3",
+        "source-europe-003-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",
@@ -95,7 +97,9 @@
     "course-european-energy-security"
   ],
   "assets": [
-    "shared-assets/pdv-8.png"
+    "shared-assets/pdv-8.png",
+    "shared-assets/wave3-market-primary-stack.png",
+    "shared-assets/wave3-market-primary-network.png"
   ],
   "sources": "courses/europe/sources.json",
   "quizzes": "courses/europe/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Who runs the US grid",
   "description": "Compare major organized markets with bilateral trading in the Southeast.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 11,
   "lessonCount": 11,
-  "estimatedMinutes": 55,
-  "wordCount": 10937,
+  "estimatedMinutes": 54,
+  "wordCount": 10656,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -109,8 +109,10 @@
       "title": "Federal Energy Regulatory Commission",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/001.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-001-1",
-        "source-study-who-runs-the-us-grid-001-2"
+        "source-study-who-runs-the-us-grid-001-wave3-1",
+        "source-study-who-runs-the-us-grid-001-wave3-2",
+        "source-study-who-runs-the-us-grid-001-wave3-3",
+        "source-study-who-runs-the-us-grid-001-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -124,9 +126,11 @@
       "title": "North American Electric Reliability Corporation",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/002.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-002-1",
-        "source-study-who-runs-the-us-grid-002-2",
-        "source-study-who-runs-the-us-grid-002-3"
+        "source-study-who-runs-the-us-grid-002-wave3-1",
+        "source-study-who-runs-the-us-grid-002-wave3-2",
+        "source-study-who-runs-the-us-grid-002-wave3-3",
+        "source-study-who-runs-the-us-grid-002-wave3-4",
+        "source-study-who-runs-the-us-grid-002-wave3-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -140,8 +144,9 @@
       "title": "Regional transmission organization (North America)",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/003.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-003-1",
-        "source-study-who-runs-the-us-grid-003-2"
+        "source-study-who-runs-the-us-grid-003-wave3-1",
+        "source-study-who-runs-the-us-grid-003-wave3-2",
+        "source-study-who-runs-the-us-grid-003-wave3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -155,8 +160,10 @@
       "title": "Electric Reliability Council of Texas",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/004.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-004-1",
-        "source-study-who-runs-the-us-grid-004-2"
+        "source-study-who-runs-the-us-grid-004-wave3-1",
+        "source-study-who-runs-the-us-grid-004-wave3-2",
+        "source-study-who-runs-the-us-grid-004-wave3-3",
+        "source-study-who-runs-the-us-grid-004-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -170,8 +177,11 @@
       "title": "PJM Interconnection",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/005.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-005-1",
-        "source-study-who-runs-the-us-grid-005-2"
+        "source-study-who-runs-the-us-grid-005-wave3-1",
+        "source-study-who-runs-the-us-grid-005-wave3-2",
+        "source-study-who-runs-the-us-grid-005-wave3-3",
+        "source-study-who-runs-the-us-grid-005-wave3-4",
+        "source-study-who-runs-the-us-grid-005-wave3-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -185,8 +195,10 @@
       "title": "Midcontinent Independent System Operator",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/006.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-006-1",
-        "source-study-who-runs-the-us-grid-006-2"
+        "source-study-who-runs-the-us-grid-006-wave3-1",
+        "source-study-who-runs-the-us-grid-006-wave3-2",
+        "source-study-who-runs-the-us-grid-006-wave3-3",
+        "source-study-who-runs-the-us-grid-006-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -200,9 +212,10 @@
       "title": "California Independent System Operator",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/007.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-007-1",
-        "source-study-who-runs-the-us-grid-007-2",
-        "source-study-who-runs-the-us-grid-007-3"
+        "source-study-who-runs-the-us-grid-007-wave3-1",
+        "source-study-who-runs-the-us-grid-007-wave3-2",
+        "source-study-who-runs-the-us-grid-007-wave3-3",
+        "source-study-who-runs-the-us-grid-007-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -216,8 +229,10 @@
       "title": "New York Independent System Operator",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/008.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-008-1",
-        "source-study-who-runs-the-us-grid-008-2"
+        "source-study-who-runs-the-us-grid-008-wave3-1",
+        "source-study-who-runs-the-us-grid-008-wave3-2",
+        "source-study-who-runs-the-us-grid-008-wave3-3",
+        "source-study-who-runs-the-us-grid-008-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -231,9 +246,10 @@
       "title": "ISO New England",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/009.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-009-1",
-        "source-study-who-runs-the-us-grid-009-2",
-        "source-study-who-runs-the-us-grid-009-3"
+        "source-study-who-runs-the-us-grid-009-wave3-1",
+        "source-study-who-runs-the-us-grid-009-wave3-2",
+        "source-study-who-runs-the-us-grid-009-wave3-3",
+        "source-study-who-runs-the-us-grid-009-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -247,9 +263,10 @@
       "title": "Southwest Power Pool",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/010.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-010-1",
-        "source-study-who-runs-the-us-grid-010-2",
-        "source-study-who-runs-the-us-grid-010-3"
+        "source-study-who-runs-the-us-grid-010-wave3-1",
+        "source-study-who-runs-the-us-grid-010-wave3-2",
+        "source-study-who-runs-the-us-grid-010-wave3-3",
+        "source-study-who-runs-the-us-grid-010-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -263,8 +280,12 @@
       "title": "Southern Company",
       "markdown": "courses/study-who-runs-the-us-grid/lessons/011.md",
       "sourceIds": [
-        "source-study-who-runs-the-us-grid-011-1",
-        "source-study-who-runs-the-us-grid-011-2"
+        "source-study-who-runs-the-us-grid-011-wave3-1",
+        "source-study-who-runs-the-us-grid-011-wave3-2",
+        "source-study-who-runs-the-us-grid-011-wave3-3",
+        "source-study-who-runs-the-us-grid-011-wave3-4",
+        "source-study-who-runs-the-us-grid-011-wave3-5",
+        "source-study-who-runs-the-us-grid-011-wave3-6"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-runs-the-us-grid",
@@ -278,7 +299,30 @@
     "course-study-operating-a-synchronized-system",
     "course-study-wholesale-power-and-settlement"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave3-inst-01a.png",
+    "shared-assets/wave3-inst-01b.png",
+    "shared-assets/wave3-inst-02a.png",
+    "shared-assets/wave3-inst-02b.png",
+    "shared-assets/wave3-inst-03a.png",
+    "shared-assets/wave3-inst-03b.png",
+    "shared-assets/wave3-inst-04a.png",
+    "shared-assets/wave3-inst-04b.png",
+    "shared-assets/wave3-inst-05a.png",
+    "shared-assets/wave3-inst-05b.png",
+    "shared-assets/wave3-inst-06a.png",
+    "shared-assets/wave3-inst-06b.png",
+    "shared-assets/wave3-inst-07a.png",
+    "shared-assets/wave3-inst-07b.png",
+    "shared-assets/wave3-inst-08a.png",
+    "shared-assets/wave3-inst-08b.png",
+    "shared-assets/wave3-inst-09a.png",
+    "shared-assets/wave3-inst-09b.png",
+    "shared-assets/wave3-inst-10a.png",
+    "shared-assets/wave3-inst-10b.png",
+    "shared-assets/wave3-inst-11a.png",
+    "shared-assets/wave3-inst-11b.png"
+  ],
   "sources": "courses/study-who-runs-the-us-grid/sources.json",
   "quizzes": "courses/study-who-runs-the-us-grid/quizzes.json",
   "guideId": "discipline-power-grids"

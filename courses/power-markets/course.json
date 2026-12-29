@@ -3,7 +3,7 @@
   "title": "Power markets",
   "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4136,
+  "estimatedMinutes": 22,
+  "wordCount": 4285,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Power markets",
       "markdown": "courses/power-markets/lessons/001.md",
       "sourceIds": [
-        "source-power-markets-001",
-        "source-power-markets-001-reading-1"
+        "source-power-markets-001-wave3-1",
+        "source-power-markets-001-wave3-2",
+        "source-power-markets-001-wave3-3",
+        "source-power-markets-001-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",
@@ -101,7 +103,9 @@
     "shared-assets/wave1-parallel-paths.png",
     "shared-assets/wave1-transmission-loss.png",
     "shared-assets/wave2-baseload-day.png",
-    "shared-assets/wave2-baseload-duration.png"
+    "shared-assets/wave2-baseload-duration.png",
+    "shared-assets/wave3-market-primary-stack.png",
+    "shared-assets/wave3-market-primary-network.png"
   ],
   "sources": "courses/power-markets/sources.json",
   "quizzes": "courses/power-markets/quizzes.json",

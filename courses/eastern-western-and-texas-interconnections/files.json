@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/eastern-western-and-texas-interconnections/course.json",
-    "bytes": 4304,
-    "sha256": "d840c75a80a30c5c42ce68b7bace0f9a55fc0d924a787fc153627f68d52d451a"
+    "bytes": 4721,
+    "sha256": "fd6660af27999d4767933f5b0f0b22858a846d2e719efe1e36994b46e1c8e948"
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/lessons/001.md",
-    "bytes": 6878,
-    "sha256": "7354b7b1a9ce46123f81104ab95cbb94e3871b7a150c28406e7ea09eea692ccf"
+    "bytes": 7710,
+    "sha256": "2a751cc074f4a7869df7ea7bf5b10f16f704d3f9a0e6f895d8db8de87b6408c5"
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/lessons/004.md",
-    "bytes": 6957,
-    "sha256": "e7fc73140ee7a2b9cd2fdbb63f6fcfdd656ecab9155cb24cdf05c2c6538826db"
+    "bytes": 7592,
+    "sha256": "015ed5af3b57d52c57678831f5e84ebd67e58f5314531a50b73d5985a74e9305"
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/eastern-western-and-texas-interconnections/sources.json",
-    "bytes": 3911,
-    "sha256": "6f4a2a74d333f346050954bb71a87e7633e38773663f89b599410ff8ffd31896"
+    "bytes": 5218,
+    "sha256": "8d20d26fe710752feb133b3858fd57f9559a0a6394c5614039ed3ac13f3d99be"
   },
   {
     "path": "shared-assets/wave1-grid-path.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/wave1-interconnections.png",
     "bytes": 71858,
     "sha256": "e6688417c0115336e9bb2177b2c182d497e3864dfbf7cc445f257b85bf1b2db9"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00a.png",
+    "bytes": 126031,
+    "sha256": "a375cf1a0a41ac4fc6d2705606f38019f5e95291f5b407e678760b0c58817dd6"
+  },
+  {
+    "path": "shared-assets/wave3-inst-00b.png",
+    "bytes": 105792,
+    "sha256": "29105bf2e24b1940126fbbfaf30a7dcdb0c2aa3b0d26f554531f5b0d71990286"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-network.png",
+    "bytes": 60533,
+    "sha256": "2512153680c2b9ffab7e4fdb5f80f3f12e03b279dc67339b0bb42bcacc526a48"
+  },
+  {
+    "path": "shared-assets/wave3-market-primary-stack.png",
+    "bytes": 75523,
+    "sha256": "fc9908513bad54a3bece33a9195ebbdfea7bca4b898a2a86c7d28a598d3948a8"
   }
 ]

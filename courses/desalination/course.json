@@ -3,7 +3,7 @@
   "title": "Desalination",
   "description": "Reverse osmosis uses pressure to separate freshwater from saline feed.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4019,
+  "wordCount": 4168,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,10 @@
       "title": "Power markets",
       "markdown": "courses/desalination/lessons/004.md",
       "sourceIds": [
-        "source-desalination-004",
-        "source-desalination-004-reading-1"
+        "source-desalination-004-wave3-1",
+        "source-desalination-004-wave3-2",
+        "source-desalination-004-wave3-3",
+        "source-desalination-004-wave3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-power-markets",
@@ -92,7 +94,10 @@
     "course-nile-water-politics",
     "course-agricultural-automation"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave3-market-primary-stack.png",
+    "shared-assets/wave3-market-primary-network.png"
+  ],
   "sources": "courses/desalination/sources.json",
   "quizzes": "courses/desalination/quizzes.json",
   "guideId": "discipline-food-water"

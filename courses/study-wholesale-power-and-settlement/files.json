@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-wholesale-power-and-settlement/course.json",
-    "bytes": 8055,
-    "sha256": "c94e3bd66466d7e70268d8c5e342d47f792e75865e9477b3b084608df8751b60"
+    "bytes": 9205,
+    "sha256": "d2fa750009890fd3f1ca0ccd125a151f69b036166fe0893f1e1bf20d8409eb49"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/001.md",
-    "bytes": 7693,
-    "sha256": "7d36c87c72993da61969450eda6fcccf1dd88aca46724bb22bac2293e6a4783b"
+    "bytes": 6781,
+    "sha256": "98121413cb8904538492ca84c6c80a583ffb5f163530f42634615b33e468b4e3"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/002.md",
-    "bytes": 7403,
-    "sha256": "50a8570567f89a60b97a0eb520ed4a7a8221535a5970aa0f8d427afb214e4d33"
+    "bytes": 7419,
+    "sha256": "a66168cbeb426c92d8885a7f198f9df2aa7f127615c4632c6ab02315aca50574"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/003.md",
-    "bytes": 6608,
-    "sha256": "840cea947d81fa38abbb2836b4363a4212dc842113604ad8aa3a012d618fab86"
+    "bytes": 6660,
+    "sha256": "82de8e7b8d67e96f4dfb5c1d35721b4a2594adbe95e4629073514bcc8438b4ab"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/004.md",
-    "bytes": 7038,
-    "sha256": "71ed09c0a3fd0341c62af70dc3f5cdf8205459d4e69f9307eb10a45c785a9ace"
+    "bytes": 6934,
+    "sha256": "48887e66388a8b0eff747bad0aee875a5399c30a3f9a43c6068bb02e3bfa057c"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/005.md",
-    "bytes": 6365,
-    "sha256": "6c2d62a4aa7e1a7c738c54b530fc9b7effc73e1c9353b7d6a6d7e502606eb2ab"
+    "bytes": 7007,
+    "sha256": "6a5e723fb226fc8e4cc22f87bdce9c6d8b06902a6ba90067cb64646fd09877de"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/006.md",
-    "bytes": 6371,
-    "sha256": "a2e29450a796a65748fb994375255eb6bb24888617633724785cdddff7dd7376"
+    "bytes": 7107,
+    "sha256": "f501309636ea5e9b127e429b6b5769260be17f8403451589b456265fe9f72374"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/007.md",
-    "bytes": 6451,
-    "sha256": "e9180ab0315cff375c8a17399a5a34b46a023da21779d3f69565511ab3f61486"
+    "bytes": 6952,
+    "sha256": "2ed8a431acd39819440b50f52cb5fb2eec3dbdbce17b10c4719a68d8d9d87641"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/lessons/008.md",
-    "bytes": 6809,
-    "sha256": "73bfa2c7f35500618951286b7d6eafe58c051b7771c429fe1ef92d0d97d7519f"
+    "bytes": 6869,
+    "sha256": "b87feef86e64f437bbe8396fc862d58b92e0393ab585226c4f1e29d314a4ee75"
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/quizzes.json",
@@ -51,12 +51,92 @@
   },
   {
     "path": "courses/study-wholesale-power-and-settlement/sources.json",
-    "bytes": 6824,
-    "sha256": "860ba2a2ac35b3639a323e684f2adaa681b1aa0bca80eee48f6fd7831e1309ac"
+    "bytes": 8448,
+    "sha256": "3c3002c3d40cf88a210c49e704bb4bb274d1d654fa0f646083a43244a3bf9157"
   },
   {
     "path": "shared-assets/desk-29-0.png",
     "bytes": 20982,
     "sha256": "765be2e57ca86873ee836eaa13cb0222beca5ceeff83e19dce1e1abb69f359ae"
+  },
+  {
+    "path": "shared-assets/wave3-market-ancillary-jobs.png",
+    "bytes": 95238,
+    "sha256": "9d8dd87fae3f66081af0a8605dde101a5bc3dd1adacd1bc8eeb8be7cd8cae631"
+  },
+  {
+    "path": "shared-assets/wave3-market-ancillary-opportunity.png",
+    "bytes": 70249,
+    "sha256": "9bf8d775ed91c19418b7070f69a6ab1be9a869cd7d5fd05ca87d5e3964e854ad"
+  },
+  {
+    "path": "shared-assets/wave3-market-block-demand.png",
+    "bytes": 61174,
+    "sha256": "9cd76c4f43562f27c18542349fbf0badf8666a2cff989be51c76728d2d539c58"
+  },
+  {
+    "path": "shared-assets/wave3-market-block-timeline.png",
+    "bytes": 58241,
+    "sha256": "8eb0b0c96dbe28abf92dff5b00cbf9bd42a2608ac89385749150bf236c4f84b0"
+  },
+  {
+    "path": "shared-assets/wave3-market-capacity-ledger.png",
+    "bytes": 73365,
+    "sha256": "fd619d99a24a0a0bc216debf70d3b904fdff60a3e4d802a9f9396ba804870acc"
+  },
+  {
+    "path": "shared-assets/wave3-market-capacity-timeline.png",
+    "bytes": 95282,
+    "sha256": "7978f499e7e991d83fb4916983e59d0aff2e86d3e82131fec3d6be01b9ed714b"
+  },
+  {
+    "path": "shared-assets/wave3-market-marginal-heat.png",
+    "bytes": 93507,
+    "sha256": "25c11cf98e36e6e0a59ee22a2311306667a10252208ebb8be9eda1551aa97e95"
+  },
+  {
+    "path": "shared-assets/wave3-market-marginal-surplus.png",
+    "bytes": 108790,
+    "sha256": "7b16dc1841486315568ecdcdb7587a1d8a9e89dcc52e28dc53dfdd0d06ab9800"
+  },
+  {
+    "path": "shared-assets/wave3-market-negative-offers.png",
+    "bytes": 72810,
+    "sha256": "f9e3bad95ba795ad6f9862af85b09ae3b09125551456d47482e4c76535b0d5d4"
+  },
+  {
+    "path": "shared-assets/wave3-market-negative-restart.png",
+    "bytes": 98473,
+    "sha256": "c6af8cd2d653789a2b6abba1d10edf71e56133f9c3423fb08403c1ee30b163d9"
+  },
+  {
+    "path": "shared-assets/wave3-market-ppa-cash.png",
+    "bytes": 85855,
+    "sha256": "0fc2be54a676545a381b2ac310cf68a43065856f53e392f4e196b87ac3391dd3"
+  },
+  {
+    "path": "shared-assets/wave3-market-ppa-structure.png",
+    "bytes": 83807,
+    "sha256": "aae09b70a765bc0987a441c4641eef2a0ab6b4b2ed3c19c309dbd80ae3e62e80"
+  },
+  {
+    "path": "shared-assets/wave3-market-pricing-components.png",
+    "bytes": 63379,
+    "sha256": "f30d36ebde8ca6cef8db22995356c268a4764c17cda56161bca9316eb5db1e33"
+  },
+  {
+    "path": "shared-assets/wave3-market-pricing-retail.png",
+    "bytes": 86304,
+    "sha256": "50570c5360901d91f19bda1f26df99315e963446502a87bf65a76c40ff6715b8"
+  },
+  {
+    "path": "shared-assets/wave3-market-settlement-ledger.png",
+    "bytes": 79302,
+    "sha256": "d169431ecb9a4cfba258db69a1df0a12214ea60322af3296f6989d7ac516c360"
+  },
+  {
+    "path": "shared-assets/wave3-market-settlement-timeline.png",
+    "bytes": 91929,
+    "sha256": "7a71182d330cbebb1d9b5f2142afcc1ef881fdebf97f68937b4234ecbc36e4f5"
   }
 ]
