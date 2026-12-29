@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/complex-systems/course.json",
-    "bytes": 3178,
-    "sha256": "b9f1dc207cf797058ace292b2aa9cca575351e5e6f1f94bedf396c735ad990ed"
+    "bytes": 3372,
+    "sha256": "6eac97492be81e99f4f9b4d863a05af209ab02a0a33a459bfee0155d61bcc292"
   },
   {
     "path": "courses/complex-systems/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/complex-systems/lessons/004.md",
-    "bytes": 6359,
-    "sha256": "5d25c0dbc546e66c85e198f70c01341ee19da57b4b397e929b93ac173664ebcb"
+    "bytes": 7966,
+    "sha256": "e28ddca019ad0856e701c494bc7ca9a0dd1b117afc00e906aaf28a7bcd26b9e1"
   },
   {
     "path": "courses/complex-systems/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/complex-systems/sources.json",
-    "bytes": 2078,
-    "sha256": "5d4d95d52ca13a2b04ff45c97e2ca312bd11765940d916ff6af72de7e359a202"
+    "bytes": 2864,
+    "sha256": "9de69df3bf31bca6285d410ca33640530f5f4badf7fe0d9be64f78e54b210427"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-chain.png",
+    "bytes": 74594,
+    "sha256": "a5af18d50f46e876b7834e00fa667699cd990bf47d3b654acccb03f14f85148b"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-paths.png",
+    "bytes": 62078,
+    "sha256": "9f73e9d023e9b0a73ae698647c3e908b63d00706b5b18be49ddca44f1b91d9d2"
   }
 ]

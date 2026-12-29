@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-operating-a-synchronized-system/course.json",
-    "bytes": 8397,
-    "sha256": "1cb272ba431f78180aaa42bfc3ba8ab8d8b4117483b8a59b0c26825b8907fe8b"
+    "bytes": 10434,
+    "sha256": "17a4636514dfdf805d885036738ef7da0928046117b761b5922364deb8315993"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/001.md",
-    "bytes": 6419,
-    "sha256": "a7cf09d347b4cb640690ba996fee0c3fbb143e434d4e4a286c56a13dfa112604"
+    "bytes": 7699,
+    "sha256": "176db28120e6a7ec9976168086e42d2d8a4e71a3ac5aeb92d08c245d2bfa0828"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/002.md",
-    "bytes": 6579,
-    "sha256": "e6ca3d91f082c7dccf4e02dc8c9e005d0a45412587a5119ad46d42123913233d"
+    "bytes": 7293,
+    "sha256": "f5f07986689fcbd50d5a194ee1a6bce83b09aab966b361ae4c89968236221dd5"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/003.md",
-    "bytes": 6815,
-    "sha256": "031c70a16604bf831085e9ec321850f41fcc2c6437358a371040fc66add10f9c"
+    "bytes": 7063,
+    "sha256": "fbb8808c684eb7476927f0ef244163cf754f6df2ec74e8f8adb31724c78c237c"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/004.md",
-    "bytes": 6484,
-    "sha256": "4024da334f1242edfd1d8837f9f7b40ba4cb195a3ff3ff595fd43ec853ac20c6"
+    "bytes": 7655,
+    "sha256": "4f868cf88c70592c3cc9fd8ad75934f51500a4fcb2469aa91c24e0d1b866adf1"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/005.md",
-    "bytes": 6351,
-    "sha256": "33740f2b9c58e26178851cb024c777bae0ece0e31325562019c3dc8238d2ad20"
+    "bytes": 7658,
+    "sha256": "8e7164918dc3a7f15b3c3e9dc4c72fc6f5625a3648de8b5c7647ca5501011836"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/006.md",
-    "bytes": 6111,
-    "sha256": "75d95d60d65b578ee8eb3b11a1751ec2dfac6984e92227cfaaadbc20307cd0ad"
+    "bytes": 6426,
+    "sha256": "3249049883b7df0b7509c91b6d98bbf67f896562b9885626292527cd9381a8ae"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/007.md",
-    "bytes": 6131,
-    "sha256": "ad294c3e0effa88c86bd075280e00e3bd41338d2dbd96a9f350175709ef010d3"
+    "bytes": 7480,
+    "sha256": "c95511854fbfba5694fc1860dd8dbefd2be111f5d892d0c2ab2e8da83cff712f"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/008.md",
-    "bytes": 6552,
-    "sha256": "b380d3ea652ce4187c2ee3f5133d46a6890790481660f626a97296f01ca64244"
+    "bytes": 7102,
+    "sha256": "74b218541f3511fdd012fa49cb46e12ee60f431cdb431617ebe8673cf5ce8ea7"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/lessons/009.md",
-    "bytes": 6497,
-    "sha256": "7bd0242745cc73b293687c887e0f94c3f7c1acd7ef45d610378e8b32b0cdab29"
+    "bytes": 7550,
+    "sha256": "704894e56a3e0a9ff1b6087fd5321cfbc4466c5ac3a01c29c925231c77c1e611"
   },
   {
     "path": "courses/study-operating-a-synchronized-system/quizzes.json",
@@ -56,7 +56,97 @@
   },
   {
     "path": "courses/study-operating-a-synchronized-system/sources.json",
-    "bytes": 4930,
-    "sha256": "e601f47e6bf6ebdf1f51534e3989d492115df25f0ae46195442cd2f85e54b191"
+    "bytes": 11745,
+    "sha256": "b7c785e75c01c1d5bf3eed5645c55eb8b7c34f0d14e189ecff48d5b1e638d6ca"
+  },
+  {
+    "path": "shared-assets/wave2-operate-ace.png",
+    "bytes": 50677,
+    "sha256": "866b12e203c38756e0fa1e8ddee88c799b07858c188ad9f003cf002039b2c0a3"
+  },
+  {
+    "path": "shared-assets/wave2-operate-baseline.png",
+    "bytes": 65981,
+    "sha256": "ffdf7351fb29a81cc8446cedec296524e2e4217588c99f933f416441d0ca0d48"
+  },
+  {
+    "path": "shared-assets/wave2-operate-distribution.png",
+    "bytes": 60158,
+    "sha256": "27636b7b5131a92197067cb056c803f43ffc0fb4db091307fa4cfef84b5eb2ee"
+  },
+  {
+    "path": "shared-assets/wave2-operate-diversity.png",
+    "bytes": 76877,
+    "sha256": "b487eefd29a6cfe0a4ca279740821f5f145b3b53cf42a3847e7081071e71700c"
+  },
+  {
+    "path": "shared-assets/wave2-operate-error.png",
+    "bytes": 82599,
+    "sha256": "a89bda68774926c14374116c924387168e4c5e745a8c078d896933542c2e34e2"
+  },
+  {
+    "path": "shared-assets/wave2-operate-frequency-response.png",
+    "bytes": 82995,
+    "sha256": "af4bb8f1e65cc413fc307631758497fdf73d96ca903b2826d98902e3ea94afe2"
+  },
+  {
+    "path": "shared-assets/wave2-operate-inertia.png",
+    "bytes": 103317,
+    "sha256": "ed920a314efa18babbf35de8fe6f6951b4bb5f82ad5a79f6ebafdc95ab5efe51"
+  },
+  {
+    "path": "shared-assets/wave2-operate-netload.png",
+    "bytes": 57920,
+    "sha256": "b426b8f976e63a40f339e6c0f07b27b79db1ebe911d9aada2442567927a52292"
+  },
+  {
+    "path": "shared-assets/wave2-operate-parallel.png",
+    "bytes": 69331,
+    "sha256": "8e8023165b55c85dd997ec756a0188d5be3f05c3c0a0f15d1f6c1aa9104a5a97"
+  },
+  {
+    "path": "shared-assets/wave2-operate-profiles.png",
+    "bytes": 94192,
+    "sha256": "e9597aabf9a9544f10cc5958d2445c5b0dc2ce144f2954af451f46824e831675"
+  },
+  {
+    "path": "shared-assets/wave2-operate-reserve.png",
+    "bytes": 79111,
+    "sha256": "8401fc2443ee6e7029b46271f0e38f9d1e005a6226c68f31a1328dc51b6922e8"
+  },
+  {
+    "path": "shared-assets/wave2-operate-restoration.png",
+    "bytes": 56324,
+    "sha256": "7c3b2d5714293764dc574a03528d0a2a10b68cc3e63b1d6ea2c15bc7572776c0"
+  },
+  {
+    "path": "shared-assets/wave2-operate-shift.png",
+    "bytes": 72987,
+    "sha256": "564b02eaee4c0c7c2e91c27b8e9394f52e7acf525ff2e3177b7d7003a5d213f8"
+  },
+  {
+    "path": "shared-assets/wave2-operate-soc.png",
+    "bytes": 82746,
+    "sha256": "71f78ca7c580fa51a023a229619cb81e256c0109d9d3c7c270e191a636b84c53"
+  },
+  {
+    "path": "shared-assets/wave2-operate-storage-load.png",
+    "bytes": 61493,
+    "sha256": "fcfecd5ad5abc9eb8d633e20ec0dc156e8a2d98b7c2c52ff5db18908bb4da9f5"
+  },
+  {
+    "path": "shared-assets/wave2-operate-sync.png",
+    "bytes": 72699,
+    "sha256": "d9ff68bbb076623c5671505458b1fbab0d5f54da90302ed9101902eacf80682d"
+  },
+  {
+    "path": "shared-assets/wave2-operate-voltage-loss.png",
+    "bytes": 60297,
+    "sha256": "052158d36d44a0e2c590012e8287766c22cb4e597edac99802f4dc93ee6f7b10"
+  },
+  {
+    "path": "shared-assets/wave2-operate-voltdrop.png",
+    "bytes": 75844,
+    "sha256": "35888a6171beb8b846c469032f0adcc6899a78977d87d20f529f0214df7426aa"
   }
 ]

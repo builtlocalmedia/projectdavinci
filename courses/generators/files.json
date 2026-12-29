@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/generators/course.json",
-    "bytes": 3374,
-    "sha256": "7e4534818816347edad8cb2276b83257a693e52327da5a34017458eac9c2a141"
+    "bytes": 3696,
+    "sha256": "0241027e59ffef67db0020c15cd41f992462ac9ef173f86cc028353486061056"
   },
   {
     "path": "courses/generators/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/generators/lessons/003.md",
-    "bytes": 6260,
-    "sha256": "49107cd06f03469e37c4845951935abbe5ccfdcaec3947ba146b8d2b8d91319f"
+    "bytes": 7205,
+    "sha256": "fee2c58501d2260b31ebe924e2009cc69831c3fd1717b5a59173f190fa96cb2d"
   },
   {
     "path": "courses/generators/lessons/004.md",
-    "bytes": 7161,
-    "sha256": "bc06541e3058d2c4981a434ef3088d6189ddd79746aed2acdd02a3b410ad236e"
+    "bytes": 7590,
+    "sha256": "12d6ef019e104ae0ced986588a09bc9dec23aac895a42664be4e25cab0ccaeba"
   },
   {
     "path": "courses/generators/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/generators/sources.json",
-    "bytes": 3190,
-    "sha256": "ed2b5f43800452ba6985aa2e2311c371f60879deb1374415cbec235f6803e8bd"
+    "bytes": 3958,
+    "sha256": "a903203c6200992c1c38e2c047212400be8783df79ee9654db97fa88dfcad9eb"
   },
   {
     "path": "shared-assets/pdv-74.png",
@@ -53,5 +53,30 @@
     "path": "shared-assets/wave1-generator.png",
     "bytes": 94744,
     "sha256": "ae718fa21f8f8ff96e93a53ac6b22953378ba63a3741a76dac822ece0e8c9bb3"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-energy.png",
+    "bytes": 87704,
+    "sha256": "926bfdaac263b3de93b5e3880808c8d0739bf27e61a77f07ca65bd912e7b492f"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-response.png",
+    "bytes": 78970,
+    "sha256": "ad1adccd27de58c2ae338381a631feb86470d8049f88d19d3687212abd8b202e"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-slope.png",
+    "bytes": 89775,
+    "sha256": "67e8439af54c12ff7d63efd5cf11499cb0862fc088039ed0d8c99034767a89ac"
+  },
+  {
+    "path": "shared-assets/wave2-sync-drift.png",
+    "bytes": 73955,
+    "sha256": "2643cf0e8f947ce9eae78218e8a8664e40606509f6467877d3264ab79c00fcf0"
+  },
+  {
+    "path": "shared-assets/wave2-sync-phase.png",
+    "bytes": 100415,
+    "sha256": "f5251afd47cb4f444361cd587b72201bb33e53e74ca5a986f884fcc5f5867911"
   }
 ]

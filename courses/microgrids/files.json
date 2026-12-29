@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/microgrids/course.json",
-    "bytes": 3168,
-    "sha256": "bd96cfc519a9e8e01af86cd3dfb3f0e5d814bb1f336b03ed5db577a1c5a68938"
+    "bytes": 3401,
+    "sha256": "ecfee7bf41f7362a3105fbedc19189e77ec69e1bd1ddee5c5221e6dc68d7d8e9"
   },
   {
     "path": "courses/microgrids/lessons/001.md",
-    "bytes": 6956,
-    "sha256": "b9d0354836e76a4ac324fbb2561438f0d8a991be19b1ba3d68ed36ebb68935d9"
+    "bytes": 7435,
+    "sha256": "c23175720763e9cee418ed1b4734effaf2f4a4ca3d9fd5ce6fba91aac636bdfd"
   },
   {
     "path": "courses/microgrids/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/microgrids/lessons/003.md",
-    "bytes": 6357,
-    "sha256": "e3a8f42a7d95c42596287309d938ed93745b767a6ed91491f6c1de286735d53b"
+    "bytes": 7198,
+    "sha256": "09b5c6e6a7834359cd875c72866d4bda21f26add273b8c2f029ba36eb9123900"
   },
   {
     "path": "courses/microgrids/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/microgrids/sources.json",
-    "bytes": 2619,
-    "sha256": "24cbf2a45afa1edf798e732159ec4b39b40c1539562a63de83b76a44520f9928"
+    "bytes": 3367,
+    "sha256": "d202f59826069f94d3a6e9228b4ca7d4dac6ec8e12baf35c287d4a29c24d2b2c"
   },
   {
     "path": "shared-assets/pdv-47.png",
@@ -43,5 +43,20 @@
     "path": "shared-assets/pdv-79.png",
     "bytes": 57912,
     "sha256": "a8105b7029fe79b257c01e9559bbfa732999ab41d2886620a24d98864ff45e69"
+  },
+  {
+    "path": "shared-assets/wave2-blackstart-path.png",
+    "bytes": 77621,
+    "sha256": "89a98068a10555c1a2084da19f9f4e2ebe56daf4f64895852db25a0265b2b8e2"
+  },
+  {
+    "path": "shared-assets/wave2-microgrid-energy.png",
+    "bytes": 63877,
+    "sha256": "3c1aa1f333ca07511e6db24e839d8dede8cafc13b2cf709a3af2457c84ebf284"
+  },
+  {
+    "path": "shared-assets/wave2-microgrid-modes.png",
+    "bytes": 89704,
+    "sha256": "bc4bb4dc20f05e1dcdfa6ee482b0501f396f86382ca5375ccac2ee09b77d72ac"
   }
 ]

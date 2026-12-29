@@ -3,7 +3,7 @@
   "title": "Power from fuel to busbar",
   "description": "Compare the machinery, input risks and operating constraints of generating plants.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 45,
-  "wordCount": 8833,
+  "estimatedMinutes": 49,
+  "wordCount": 9657,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,7 +95,9 @@
       "title": "Coal-fired power station",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/001.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-001-1"
+        "source-study-power-from-fuel-to-busbar-001-wave2-01",
+        "source-study-power-from-fuel-to-busbar-001-wave2-02",
+        "source-study-power-from-fuel-to-busbar-001-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -109,7 +111,11 @@
       "title": "Gas turbine",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/002.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-002-1"
+        "source-study-power-from-fuel-to-busbar-002-wave2-01",
+        "source-study-power-from-fuel-to-busbar-002-wave2-02",
+        "source-study-power-from-fuel-to-busbar-002-wave2-03",
+        "source-study-power-from-fuel-to-busbar-002-wave2-04",
+        "source-study-power-from-fuel-to-busbar-002-wave2-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -123,7 +129,9 @@
       "title": "Combined cycle power plant",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/003.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-003-1"
+        "source-study-power-from-fuel-to-busbar-003-wave2-01",
+        "source-study-power-from-fuel-to-busbar-003-wave2-02",
+        "source-study-power-from-fuel-to-busbar-003-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -137,7 +145,10 @@
       "title": "Nuclear power plant",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/004.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-004-1"
+        "source-study-power-from-fuel-to-busbar-004-wave2-01",
+        "source-study-power-from-fuel-to-busbar-004-wave2-02",
+        "source-study-power-from-fuel-to-busbar-004-wave2-03",
+        "source-study-power-from-fuel-to-busbar-004-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -151,7 +162,10 @@
       "title": "Hydroelectricity",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/005.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-005-1"
+        "source-study-power-from-fuel-to-busbar-005-wave2-01",
+        "source-study-power-from-fuel-to-busbar-005-wave2-02",
+        "source-study-power-from-fuel-to-busbar-005-wave2-03",
+        "source-study-power-from-fuel-to-busbar-005-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -165,7 +179,11 @@
       "title": "Photovoltaic power station",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/006.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-006-1"
+        "source-study-power-from-fuel-to-busbar-006-wave2-01",
+        "source-study-power-from-fuel-to-busbar-006-wave2-02",
+        "source-study-power-from-fuel-to-busbar-006-wave2-03",
+        "source-study-power-from-fuel-to-busbar-006-wave2-04",
+        "source-study-power-from-fuel-to-busbar-006-wave2-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -179,7 +197,9 @@
       "title": "Wind farm",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/007.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-007-1"
+        "source-study-power-from-fuel-to-busbar-007-wave2-01",
+        "source-study-power-from-fuel-to-busbar-007-wave2-02",
+        "source-study-power-from-fuel-to-busbar-007-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -193,7 +213,8 @@
       "title": "Geothermal power",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/008.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-008-1"
+        "source-study-power-from-fuel-to-busbar-008-wave2-01",
+        "source-study-power-from-fuel-to-busbar-008-wave2-02"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -207,7 +228,9 @@
       "title": "Pumped-storage hydroelectricity",
       "markdown": "courses/study-power-from-fuel-to-busbar/lessons/009.md",
       "sourceIds": [
-        "source-study-power-from-fuel-to-busbar-009-1"
+        "source-study-power-from-fuel-to-busbar-009-wave2-01",
+        "source-study-power-from-fuel-to-busbar-009-wave2-02",
+        "source-study-power-from-fuel-to-busbar-009-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-power-from-fuel-to-busbar",
@@ -221,7 +244,26 @@
     "course-study-circuit-theory-for-the-trading-desk",
     "course-study-dispatch-and-the-cost-of-a-megawatt"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave2-fuel-coal-balance.png",
+    "shared-assets/wave2-fuel-coal-cycle.png",
+    "shared-assets/wave2-fuel-combined-balance.png",
+    "shared-assets/wave2-fuel-combined-cycle.png",
+    "shared-assets/wave2-fuel-gas-cycle.png",
+    "shared-assets/wave2-fuel-gas-derating.png",
+    "shared-assets/wave2-fuel-geothermal-balance.png",
+    "shared-assets/wave2-fuel-geothermal-types.png",
+    "shared-assets/wave2-fuel-hydro-head.png",
+    "shared-assets/wave2-fuel-hydro-headloss.png",
+    "shared-assets/wave2-fuel-nuclear-loops.png",
+    "shared-assets/wave2-fuel-nuclear-outage.png",
+    "shared-assets/wave2-fuel-solar-clipping.png",
+    "shared-assets/wave2-fuel-solar-path.png",
+    "shared-assets/wave2-fuel-storage-economics.png",
+    "shared-assets/wave2-fuel-storage-loop.png",
+    "shared-assets/wave2-fuel-wind-curve.png",
+    "shared-assets/wave2-fuel-wind-path.png"
+  ],
   "sources": "courses/study-power-from-fuel-to-busbar/sources.json",
   "quizzes": "courses/study-power-from-fuel-to-busbar/quizzes.json",
   "guideId": "discipline-power-grids"

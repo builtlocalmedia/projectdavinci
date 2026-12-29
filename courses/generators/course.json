@@ -3,7 +3,7 @@
   "title": "Generators",
   "description": "Changing magnetic flux through windings induces voltage.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4368,
+  "estimatedMinutes": 23,
+  "wordCount": 4491,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -65,8 +65,9 @@
       "title": "Frequency synchronization",
       "markdown": "courses/generators/lessons/003.md",
       "sourceIds": [
-        "source-generators-003",
-        "source-generators-003-reading-1"
+        "source-generators-003-wave2-01",
+        "source-generators-003-wave2-02",
+        "source-generators-003-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frequency-synchronization",
@@ -80,9 +81,10 @@
       "title": "Grid inertia",
       "markdown": "courses/generators/lessons/004.md",
       "sourceIds": [
-        "source-generators-004",
-        "source-generators-004-reading-1",
-        "source-generators-004-reading-2"
+        "source-generators-004-wave2-01",
+        "source-generators-004-wave2-02",
+        "source-generators-004-wave2-03",
+        "source-generators-004-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grid-inertia",
@@ -101,7 +103,12 @@
     "shared-assets/pdv-74.png",
     "shared-assets/wave1-duty-cycle.png",
     "shared-assets/wave1-electric-circuit.png",
-    "shared-assets/wave1-generator.png"
+    "shared-assets/wave1-generator.png",
+    "shared-assets/wave2-inertia-energy.png",
+    "shared-assets/wave2-inertia-response.png",
+    "shared-assets/wave2-inertia-slope.png",
+    "shared-assets/wave2-sync-drift.png",
+    "shared-assets/wave2-sync-phase.png"
   ],
   "sources": "courses/generators/sources.json",
   "quizzes": "courses/generators/quizzes.json",

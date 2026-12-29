@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.5.0",
-  "lastUpdated": "2026-12-29T14:09:20.967+00:00",
+  "catalogVersion": "1.6.0",
+  "lastUpdated": "2026-12-29T15:48:01.133+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -1285,7 +1285,7 @@
       "title": "Solar and wind economics",
       "description": "Wind and solar have low operating fuel costs but weather-dependent output.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1296,22 +1296,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4260,
+      "wordCount": 4264,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic56",
       "manifest": "courses/solar-and-wind-economics/course.json",
       "fileIndex": "courses/solar-and-wind-economics/files.json",
-      "downloadBytes": 62499,
-      "sha256": "745747544463e6fcd8507629218285ac7c0eded3edcb542bf081c2c8b1313883"
+      "downloadBytes": 196644,
+      "sha256": "8671dad0c6294e1810037861591b9512a29bb9b4ff5defc2a762dc8a17c1275a"
     },
     {
       "id": "course-battery-storage",
       "title": "Battery storage",
       "description": "Battery power measures instantaneous output. Energy measures duration.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-energy"
       ],
@@ -1322,15 +1322,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4132,
+      "wordCount": 4136,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic57",
       "manifest": "courses/battery-storage/course.json",
       "fileIndex": "courses/battery-storage/files.json",
-      "downloadBytes": 61080,
-      "sha256": "33992fe8026f5329fe58b5dd7959fa78446fafefbe3e7ff088c1b0125ae87ef0"
+      "downloadBytes": 195225,
+      "sha256": "45f1d949831786da05e3c337d47fe6cb4ff91f6a62fee5f58062ee2d7b11a84a"
     },
     {
       "id": "course-hydrogen-economics",
@@ -1805,7 +1805,7 @@
       "title": "Generators",
       "description": "Changing magnetic flux through windings induces voltage.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1815,16 +1815,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4368,
+      "estimatedMinutes": 23,
+      "wordCount": 4491,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic76",
       "manifest": "courses/generators/course.json",
       "fileIndex": "courses/generators/files.json",
-      "downloadBytes": 317363,
-      "sha256": "916956a43a3aa8a8b32366ffc0b6b847ebcbfa33844aa7a43d300be783d64f3b"
+      "downloadBytes": 751460,
+      "sha256": "01dad433978850b06355bf9ebd8d8cd1c316f63fb04f09b692a1102f72fc8dc2"
     },
     {
       "id": "course-ac-and-dc",
@@ -1961,7 +1961,7 @@
       "title": "US electric grid",
       "description": "Generators feed transmission, substations reduce voltage and distribution delivers locally.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -1972,15 +1972,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4278,
+      "wordCount": 4354,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic82",
       "manifest": "courses/us-electric-grid/course.json",
       "fileIndex": "courses/us-electric-grid/files.json",
-      "downloadBytes": 405931,
-      "sha256": "06bc4f380873d63b2d6b6fd92e186661a608031ebb9458c18594e02d793704ce"
+      "downloadBytes": 545520,
+      "sha256": "f2a2dc0b1dbcc302f960ad3f8e7fae5d1060f3bcabc1a00aa9d4941d79f306d5"
     },
     {
       "id": "course-eastern-western-and-texas-interconnections",
@@ -2013,7 +2013,7 @@
       "title": "Frequency synchronization",
       "description": "Within a synchronous region, rotating generators share nominal frequency. A generation deficit initially slows machines.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2023,23 +2023,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4176,
+      "estimatedMinutes": 22,
+      "wordCount": 4375,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic84",
       "manifest": "courses/frequency-synchronization/course.json",
       "fileIndex": "courses/frequency-synchronization/files.json",
-      "downloadBytes": 187363,
-      "sha256": "6d45b0cdb2408f272d183cb17b1fe8dea88341d99c674670feea5db99cabac68"
+      "downloadBytes": 761193,
+      "sha256": "4d4cb96ba7d5e907bee71dc92e676eec993b042246c8128731b75a7417ed1f8f"
     },
     {
       "id": "course-baseload-and-peak-demand",
       "title": "Baseload and peak demand",
       "description": "Baseload describes persistent minimum demand. Peak capacity must cover rare high hours.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2050,22 +2050,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4260,
+      "wordCount": 4264,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic85",
       "manifest": "courses/baseload-and-peak-demand/course.json",
       "fileIndex": "courses/baseload-and-peak-demand/files.json",
-      "downloadBytes": 62525,
-      "sha256": "725f0d1e8e8d55089999ce046301f49c584921495800ca36e4a56d87b6061ece"
+      "downloadBytes": 196670,
+      "sha256": "9f60f7e90f1b4a5ff13f4384577732c3592f66067fe19d3fa9e7db72c35358d1"
     },
     {
       "id": "course-power-markets",
       "title": "Power markets",
       "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2076,22 +2076,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4132,
+      "wordCount": 4136,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic86",
       "manifest": "courses/power-markets/course.json",
       "fileIndex": "courses/power-markets/files.json",
-      "downloadBytes": 184288,
-      "sha256": "93c03e6fc0b13a13a45c05cc6d57a9ffdfe7866d21921e4acaabdcb7416db003"
+      "downloadBytes": 318433,
+      "sha256": "69fbaef041f9363f3c31a3d93ef7d3927c2c25e8302fcf9e2a892208a828343c"
     },
     {
       "id": "course-grid-inertia",
       "title": "Grid inertia",
       "description": "Rotating mass temporarily supplies energy as speed falls.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2101,23 +2101,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4220,
+      "estimatedMinutes": 23,
+      "wordCount": 4419,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic87",
       "manifest": "courses/grid-inertia/course.json",
       "fileIndex": "courses/grid-inertia/files.json",
-      "downloadBytes": 119487,
-      "sha256": "60cc7089a0651b2ec4ce37d04f87926d3f0981a6443c570c952ce0478829ebb3"
+      "downloadBytes": 693161,
+      "sha256": "8acc29b5c17536138f81e0138b6ea762e3b8894014b394262271951fd6b9e8fb"
     },
     {
       "id": "course-cascading-blackouts",
       "title": "Cascading blackouts",
       "description": "When a line disconnects, power redistributes through remaining paths according to network physics.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2127,23 +2127,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4019,
+      "estimatedMinutes": 22,
+      "wordCount": 4321,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic88",
       "manifest": "courses/cascading-blackouts/course.json",
       "fileIndex": "courses/cascading-blackouts/files.json",
-      "downloadBytes": 149638,
-      "sha256": "38ac21edafb1913999df6aa29c8d8a3f7bb7dc21be879309e26ae88aab39c1e9"
+      "downloadBytes": 802506,
+      "sha256": "cb44b381d83de62f698213fb6b2ccf8982465440d54c56cf97d0f29caf547137"
     },
     {
       "id": "course-black-start",
       "title": "Black start",
       "description": "Black-start resources can begin without outside grid power and energize other plants.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2153,16 +2153,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4125,
+      "estimatedMinutes": 22,
+      "wordCount": 4318,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic89",
       "manifest": "courses/black-start/course.json",
       "fileIndex": "courses/black-start/files.json",
-      "downloadBytes": 187119,
-      "sha256": "1394589c6b667017f41b68899f530f38fe8c46fefbb19dd4dc462c89929c9770"
+      "downloadBytes": 560683,
+      "sha256": "2f9a91efc7442b9604020fd7edddb8a0f0c6c982fd49b54194f5727d559ac7b2"
     },
     {
       "id": "course-transformer-shortages",
@@ -2195,7 +2195,7 @@
       "title": "Data center power distribution",
       "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2206,22 +2206,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4245,
+      "wordCount": 4259,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic91",
       "manifest": "courses/data-center-power-distribution/course.json",
       "fileIndex": "courses/data-center-power-distribution/files.json",
-      "downloadBytes": 35679,
-      "sha256": "9a60922ccb8dccb1c5e8c8c3ab6a403ba93d46becfc3457f07e3efb064be7c0d"
+      "downloadBytes": 190657,
+      "sha256": "39314968339320dea500d8bdb1177761f73b920cda16672aff3ce54d491f1e3d"
     },
     {
       "id": "course-ai-electricity-demand",
       "title": "AI electricity demand",
       "description": "Multiply average IT power by facility overhead ratio and operating hours.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2232,15 +2232,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4194,
+      "wordCount": 4198,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic92",
       "manifest": "courses/ai-electricity-demand/course.json",
       "fileIndex": "courses/ai-electricity-demand/files.json",
-      "downloadBytes": 70981,
-      "sha256": "567b8cee7d7a1e00fdb3b111cf3e59af40e96ab3b4c9d2eab22e0a1159d8c29c"
+      "downloadBytes": 205126,
+      "sha256": "bcc839beb876faa449e2d10d9e7b85edfb887fa15587af3b87f8698ab0baad89"
     },
     {
       "id": "course-small-modular-reactors",
@@ -2273,7 +2273,7 @@
       "title": "Microgrids",
       "description": "A microgrid can balance local resources and loads when disconnected if designed for islanding.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -2284,15 +2284,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4221,
+      "wordCount": 4338,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic94",
       "manifest": "courses/microgrids/course.json",
       "fileIndex": "courses/microgrids/files.json",
-      "downloadBytes": 120418,
-      "sha256": "3e042c72530b5d192b155b5a95b17288447c34af0a7f9875fe1535a25bc03e9f"
+      "downloadBytes": 354417,
+      "sha256": "9228c1815d4939f4694e030026ca11b60504abc7474331502b419add36b79d8f"
     },
     {
       "id": "course-ai-history",
@@ -8253,7 +8253,7 @@
       "title": "Complex systems",
       "description": "Local interactions and feedback generate system-level patterns.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8264,15 +8264,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4063,
+      "wordCount": 4139,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic324",
       "manifest": "courses/complex-systems/course.json",
       "fileIndex": "courses/complex-systems/files.json",
-      "downloadBytes": 33040,
-      "sha256": "33186e95a21863cf2449a3200378ca311d07a4ea9a08dc02d0d284a96ff11180"
+      "downloadBytes": 172625,
+      "sha256": "f083a5cf91c583d6b613d8bc7e7d0b4c313cf326bf77bffa904cf431ef68aaed"
     },
     {
       "id": "course-butterfly-effect",
@@ -10957,7 +10957,7 @@
       "title": "Power from fuel to busbar",
       "description": "Compare the machinery, input risks and operating constraints of generating plants.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -10967,23 +10967,23 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 45,
-      "wordCount": 8833,
+      "estimatedMinutes": 49,
+      "wordCount": 9657,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-power-from-fuel-to-busbar/course.json",
       "fileIndex": "courses/study-power-from-fuel-to-busbar/files.json",
-      "sha256": "91cde219cadc0530b7a58c81938c53c97f9040950fe7d10aea1c9e6ff1abf61f",
-      "downloadBytes": 68397
+      "sha256": "0e21ad2c762f101029781e6407d31bc716c39eafcad23cb727a892f7cc1f6be7",
+      "downloadBytes": 1282753
     },
     {
       "id": "course-study-dispatch-and-the-cost-of-a-megawatt",
       "title": "Dispatch and the cost of a megawatt",
       "description": "Estimate which generating unit can serve the next increment of demand and what committing it costs.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -10993,23 +10993,23 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 42,
-      "wordCount": 8214,
+      "estimatedMinutes": 46,
+      "wordCount": 9130,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-dispatch-and-the-cost-of-a-megawatt/course.json",
       "fileIndex": "courses/study-dispatch-and-the-cost-of-a-megawatt/files.json",
-      "sha256": "fe49c9b1f5e0ded5dd54eb930be530710b8eb8d74a3ff1647db97f2767acba02",
-      "downloadBytes": 89407
+      "sha256": "2454d43e36e4561cd0c1ff3f6c04c8695814ab285d94fd0dc7be6bae170848e3",
+      "downloadBytes": 1462439
     },
     {
       "id": "course-study-operating-a-synchronized-system",
       "title": "Operating a synchronized system",
       "description": "Connect grid frequency, voltage, reserves and variable generation to the work of an operator.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-power-grids"
       ],
@@ -11019,16 +11019,16 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 44,
-      "wordCount": 8719,
+      "estimatedMinutes": 48,
+      "wordCount": 9538,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-operating-a-synchronized-system/course.json",
       "fileIndex": "courses/study-operating-a-synchronized-system/files.json",
-      "sha256": "31f1ecf351174c933801c76fc9c28a36d4e90ffc2b16e49dd001780b9e7b6c07",
-      "downloadBytes": 73482
+      "sha256": "dff404b5c4f7e12a3cd2e443966d30109950aaf27d6dd2304bdd4408e3bc1690",
+      "downloadBytes": 1398863
     },
     {
       "id": "course-study-who-runs-the-us-grid",

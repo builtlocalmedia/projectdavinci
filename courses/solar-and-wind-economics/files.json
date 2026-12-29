@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/solar-and-wind-economics/course.json",
-    "bytes": 3377,
-    "sha256": "8ea2a3fe8bd9df8c6ffbd365be6bb1d011a6da1981b0ed1199900d4049fade9d"
+    "bytes": 3477,
+    "sha256": "5d8a288fdce2cc7885ab16c0876e2ed06a5d6c84999bbf2d1ebdd9a989314b46"
   },
   {
     "path": "courses/solar-and-wind-economics/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/solar-and-wind-economics/lessons/002.md",
-    "bytes": 6499,
-    "sha256": "9b6abdaae1e5ea0ab327c165d9e1530a8d2ea3311b95dd06f34686d93fb6dcb5"
+    "bytes": 6604,
+    "sha256": "f5123c22a483502328d7a8ddeeb444fd27d8321e76720f71c8eaa7a2d77897e1"
   },
   {
     "path": "courses/solar-and-wind-economics/lessons/003.md",
@@ -31,12 +31,22 @@
   },
   {
     "path": "courses/solar-and-wind-economics/sources.json",
-    "bytes": 2312,
-    "sha256": "b19988e32dc0f898e69e7ba41192531dd1f3ede436d8ec5a40cda0d7492b27a9"
+    "bytes": 2311,
+    "sha256": "f3e0697bf2520f88f913290353a9d588819544d198720f9540b43e5d08814c58"
   },
   {
     "path": "shared-assets/pdv-47.png",
     "bytes": 28035,
     "sha256": "13a966de7e827e37c006fbd71c9de08ff8501075581aff6b1e7e743b31b738a6"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-day.png",
+    "bytes": 64517,
+    "sha256": "7b169795cef68ad9db523aee638adae16d9f64cec9495de43761c5a0af10f3bb"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-duration.png",
+    "bytes": 69095,
+    "sha256": "9fbd6f4adb9a92d47d8d0d2d5ff6fcab03516194aed29ffeba3b931771127004"
   }
 ]

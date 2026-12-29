@@ -3,7 +3,7 @@
   "title": "Black start",
   "description": "Black-start resources can begin without outside grid power and energize other plants.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4125,
+  "estimatedMinutes": 22,
+  "wordCount": 4318,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -34,7 +34,8 @@
         "source-black-start-001",
         "source-black-start-001-reading-1",
         "source-black-start-001-reading-2",
-        "source-black-start-001-reading-3"
+        "source-black-start-001-reading-3",
+        "source-black-start-001-wave2-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-start",
@@ -48,8 +49,10 @@
       "title": "Cascading blackouts",
       "markdown": "courses/black-start/lessons/002.md",
       "sourceIds": [
-        "source-black-start-002",
-        "source-black-start-002-reading-1"
+        "source-black-start-002-wave2-01",
+        "source-black-start-002-wave2-02",
+        "source-black-start-002-wave2-03",
+        "source-black-start-002-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",
@@ -79,9 +82,10 @@
       "title": "Microgrids",
       "markdown": "courses/black-start/lessons/004.md",
       "sourceIds": [
-        "source-black-start-004",
-        "source-black-start-004-reading-1",
-        "source-black-start-004-reading-2"
+        "source-black-start-004-wave2-01",
+        "source-black-start-004-wave2-02",
+        "source-black-start-004-wave2-03",
+        "source-black-start-004-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-microgrids",
@@ -98,7 +102,12 @@
   ],
   "assets": [
     "shared-assets/pdv-79.png",
-    "shared-assets/wave1-generator.png"
+    "shared-assets/wave1-generator.png",
+    "shared-assets/wave2-blackstart-path.png",
+    "shared-assets/wave2-cascade-chain.png",
+    "shared-assets/wave2-cascade-paths.png",
+    "shared-assets/wave2-microgrid-energy.png",
+    "shared-assets/wave2-microgrid-modes.png"
   ],
   "sources": "courses/black-start/sources.json",
   "quizzes": "courses/black-start/quizzes.json",

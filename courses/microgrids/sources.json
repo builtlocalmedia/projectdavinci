@@ -1,11 +1,5 @@
 [
   {
-    "id": "source-microgrids-001",
-    "label": "climate.mit.edu",
-    "url": "https://climate.mit.edu/explainers/microgrids",
-    "lessonId": "lesson-microgrids-001"
-  },
-  {
     "id": "source-microgrids-002",
     "label": "understand-energy.stanford.edu",
     "url": "https://understand-energy.stanford.edu/tools/energy-storage",
@@ -13,7 +7,7 @@
   },
   {
     "id": "source-microgrids-003",
-    "label": "www.nlr.gov",
+    "label": "National Laboratory of the Rockies, Black Start",
     "url": "https://www.nlr.gov/grid/black-start",
     "lessonId": "lesson-microgrids-003"
   },
@@ -22,18 +16,6 @@
     "label": "www.gatech.edu",
     "url": "https://www.gatech.edu/news/2026/04/17/researchers-survey-challenges-integrating-wind-and-solar-power-grids",
     "lessonId": "lesson-microgrids-004"
-  },
-  {
-    "id": "source-microgrids-001-reading-1",
-    "label": "Wikipedia contributors · Microgrid (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389726434",
-    "lessonId": "lesson-microgrids-001"
-  },
-  {
-    "id": "source-microgrids-001-reading-2",
-    "label": "Wikipedia contributors · Grid energy storage (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389724064",
-    "lessonId": "lesson-microgrids-001"
   },
   {
     "id": "source-microgrids-002-reading-1",
@@ -64,5 +46,35 @@
     "label": "Wikipedia contributors · Cost of electricity by source (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392861912",
     "lessonId": "lesson-microgrids-004"
+  },
+  {
+    "id": "source-microgrids-001-wave2-01",
+    "label": "DOE, Microgrid Systems",
+    "url": "https://www.energy.gov/oe/microgrid-systems",
+    "lessonId": "lesson-microgrids-001"
+  },
+  {
+    "id": "source-microgrids-001-wave2-02",
+    "label": "DOE, Solar Integration: Distributed Energy Resources and Microgrids Basics",
+    "url": "https://www.energy.gov/cmei/systems/solar-integration-distributed-energy-resources-and-microgrids-basics",
+    "lessonId": "lesson-microgrids-001"
+  },
+  {
+    "id": "source-microgrids-001-wave2-03",
+    "label": "DOE Federal Energy Management Program, Islanding a Microgrid (October 2021)",
+    "url": "https://www.energy.gov/cmei/femp/articles/islanding-microgrid",
+    "lessonId": "lesson-microgrids-001"
+  },
+  {
+    "id": "source-microgrids-001-wave2-04",
+    "label": "DOE, Solar Integration: Inverters and Grid Services Basics",
+    "url": "https://www.energy.gov/cmei/systems/solar-integration-inverters-and-grid-services-basics",
+    "lessonId": "lesson-microgrids-001"
+  },
+  {
+    "id": "source-microgrids-003-wave2-05",
+    "label": "Reuters, Cuba slowly starts restoring power after island-wide blackout (October 19, 2024)",
+    "url": "https://www.reuters.com/world/americas/cuba-implements-emergency-measures-millions-go-without-electricity-2024-10-18/",
+    "lessonId": "lesson-microgrids-003"
   }
 ]

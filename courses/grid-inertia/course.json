@@ -3,7 +3,7 @@
   "title": "Grid inertia",
   "description": "Rotating mass temporarily supplies energy as speed falls.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4220,
+  "estimatedMinutes": 23,
+  "wordCount": 4419,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,10 @@
       "title": "Grid inertia",
       "markdown": "courses/grid-inertia/lessons/001.md",
       "sourceIds": [
-        "source-grid-inertia-001",
-        "source-grid-inertia-001-reading-1",
-        "source-grid-inertia-001-reading-2"
+        "source-grid-inertia-001-wave2-01",
+        "source-grid-inertia-001-wave2-02",
+        "source-grid-inertia-001-wave2-03",
+        "source-grid-inertia-001-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grid-inertia",
@@ -47,8 +48,9 @@
       "title": "Frequency synchronization",
       "markdown": "courses/grid-inertia/lessons/002.md",
       "sourceIds": [
-        "source-grid-inertia-002",
-        "source-grid-inertia-002-reading-1"
+        "source-grid-inertia-002-wave2-01",
+        "source-grid-inertia-002-wave2-02",
+        "source-grid-inertia-002-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frequency-synchronization",
@@ -62,8 +64,10 @@
       "title": "Cascading blackouts",
       "markdown": "courses/grid-inertia/lessons/003.md",
       "sourceIds": [
-        "source-grid-inertia-003",
-        "source-grid-inertia-003-reading-1"
+        "source-grid-inertia-003-wave2-01",
+        "source-grid-inertia-003-wave2-02",
+        "source-grid-inertia-003-wave2-03",
+        "source-grid-inertia-003-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",
@@ -94,8 +98,15 @@
     "course-transformer-shortages"
   ],
   "assets": [
+    "shared-assets/pdv-47.png",
     "shared-assets/pdv-74.png",
-    "shared-assets/pdv-47.png"
+    "shared-assets/wave2-cascade-chain.png",
+    "shared-assets/wave2-cascade-paths.png",
+    "shared-assets/wave2-inertia-energy.png",
+    "shared-assets/wave2-inertia-response.png",
+    "shared-assets/wave2-inertia-slope.png",
+    "shared-assets/wave2-sync-drift.png",
+    "shared-assets/wave2-sync-phase.png"
   ],
   "sources": "courses/grid-inertia/sources.json",
   "quizzes": "courses/grid-inertia/quizzes.json",

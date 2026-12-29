@@ -3,7 +3,7 @@
   "title": "Dispatch and the cost of a megawatt",
   "description": "Estimate which generating unit can serve the next increment of demand and what committing it costs.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 42,
-  "wordCount": 8214,
+  "estimatedMinutes": 46,
+  "wordCount": 9130,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,9 +88,11 @@
       "title": "Thermal efficiency",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/001.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-001-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-001-2",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-001-3"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-wave2-02",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-wave2-03",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-wave2-04",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-001-wave2-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -104,8 +106,9 @@
       "title": "Capacity factor",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/002.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-002-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-002-2"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-002-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-002-wave2-02",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-002-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -119,9 +122,9 @@
       "title": "Peak load",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/003.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-003-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-003-2",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-003-3"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-003-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-003-wave2-02",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-003-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -135,8 +138,9 @@
       "title": "Peaking power plant",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/004.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-004-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-004-2"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-004-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-004-wave2-02",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-004-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -150,9 +154,9 @@
       "title": "Economic dispatch",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/005.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-005-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-005-2",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-005-3"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-005-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-005-wave2-02",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-005-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -166,9 +170,8 @@
       "title": "Unit commitment problem in electrical power production",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/006.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-006-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-006-2",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-006-3"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-006-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-006-wave2-02"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -182,9 +185,8 @@
       "title": "Load balancing (electrical power)",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/007.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-007-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-007-2",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-007-3"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-007-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-007-wave2-02"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -198,9 +200,9 @@
       "title": "Operating reserve",
       "markdown": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/008.md",
       "sourceIds": [
-        "source-study-dispatch-and-the-cost-of-a-megawatt-008-1",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-008-2",
-        "source-study-dispatch-and-the-cost-of-a-megawatt-008-3"
+        "source-study-dispatch-and-the-cost-of-a-megawatt-008-wave2-01",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-008-wave2-02",
+        "source-study-dispatch-and-the-cost-of-a-megawatt-008-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-dispatch-and-the-cost-of-a-megawatt",
@@ -215,7 +217,23 @@
     "course-study-operating-a-synchronized-system"
   ],
   "assets": [
-    "shared-assets/desk-26-2.png"
+    "shared-assets/desk-26-2.png",
+    "shared-assets/wave2-dispatch-balance-response.png",
+    "shared-assets/wave2-dispatch-balancing-layers.png",
+    "shared-assets/wave2-dispatch-commitment.png",
+    "shared-assets/wave2-dispatch-cycles.png",
+    "shared-assets/wave2-dispatch-fleet-factor.png",
+    "shared-assets/wave2-dispatch-heat-cost.png",
+    "shared-assets/wave2-dispatch-minimum.png",
+    "shared-assets/wave2-dispatch-net-load.png",
+    "shared-assets/wave2-dispatch-peaker-block.png",
+    "shared-assets/wave2-dispatch-peaker-crossing.png",
+    "shared-assets/wave2-dispatch-ramp.png",
+    "shared-assets/wave2-dispatch-reserve-cost.png",
+    "shared-assets/wave2-dispatch-reserve-response.png",
+    "shared-assets/wave2-dispatch-same-factor.png",
+    "shared-assets/wave2-dispatch-schedule.png",
+    "shared-assets/wave2-dispatch-stack.png"
   ],
   "sources": "courses/study-dispatch-and-the-cost-of-a-megawatt/sources.json",
   "quizzes": "courses/study-dispatch-and-the-cost-of-a-megawatt/quizzes.json",

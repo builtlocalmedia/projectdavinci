@@ -1,6 +1,6 @@
 # PDV lesson and curriculum editorial standard
 
-Version 1.0.0 · Adopted 29 December 2026
+Version 1.1.0 · Adopted 29 December 2026; visual teaching preference refined after Wave 1
 
 This is the general instructional-quality standard for Project Da Vinci (PDV). Apply it to new lessons, courses, substantive revisions and editorial modernization. It supplements [CONTENT_AUTHORING.md](CONTENT_AUTHORING.md), [IOS_INTEGRATION.md](IOS_INTEGRATION.md), [CONTENT_CREDITS.md](CONTENT_CREDITS.md) and the repository schemas; it does not change the content contract. Specialized standards add requirements for their own content types. Track work in the [Curriculum Quality Register](CURRICULUM_QUALITY_REGISTER.md).
 
@@ -80,7 +80,7 @@ A reviewer must verify figures and mechanisms separately from prose quality. For
 
 ## 5. Visual teaching standard
 
-Use graphics when seeing a relationship communicates it more effectively than prose. There is no universal image quota. A technical system may require several distinct diagrams; an argument in philosophy may require none. Record the rationale when a reviewer finds no visual necessary.
+Use graphics when seeing a relationship communicates it more effectively than prose. For technical and quantitative lessons, normally aim for at least two distinct explanatory graphics placed at the relevant points in the narrative, as requested after Wave 1. Add further visuals when they communicate a different step, mechanism or comparison. This is a preference, not a universal image quota; do not add redundant images just to meet a number. A technical system may require several distinct diagrams; an argument in philosophy may require none. Record the rationale when a reviewer finds no visual necessary.
 
 Select a graphic for its specific explanatory job: system cutaway, flow diagram, balance-sheet movement, geographic map, timeline, comparison chart, labeled equation, historical artifact or scenario visualization. Place it adjacent to the text it explains, and refer to the mechanism rather than adding decoration.
 

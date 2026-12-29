@@ -1,0 +1,17 @@
+{
+  "label": "Fictional Middle Georgia balancing-area-scale teaching scenario; not actual Georgia utility/load/price data",
+  "periods": [
+    {"startHour":0,"endHour":4,"grossMW":220,"windMW":40,"solarMW":0},
+    {"startHour":4,"endHour":8,"grossMW":240,"windMW":40,"solarMW":20},
+    {"startHour":8,"endHour":12,"grossMW":300,"windMW":40,"solarMW":100},
+    {"startHour":12,"endHour":16,"grossMW":320,"windMW":40,"solarMW":80},
+    {"startHour":16,"endHour":20,"grossMW":380,"windMW":40,"solarMW":0},
+    {"startHour":20,"endHour":24,"grossMW":280,"windMW":40,"solarMW":0}
+  ],
+  "fleet": [
+    {"unit":"Coal","maxMW":150,"heatRateMMBtuPerMWh":10,"fuelDollarsPerMMBtu":2.5,"variableNonFuelDollarsPerMWh":5},
+    {"unit":"Combined cycle","maxMW":150,"heatRateMMBtuPerMWh":7.5,"fuelDollarsPerMMBtu":5,"variableNonFuelDollarsPerMWh":7.5},
+    {"unit":"Simple-cycle gas","maxMW":100,"heatRateMMBtuPerMWh":12,"fuelDollarsPerMMBtu":5,"variableNonFuelDollarsPerMWh":5}
+  ],
+  "assumptions": "Four-hour flat average blocks; power and energy at net delivery basis; no losses, imports, outages, storage or minimum generation in baseline simplified merit-order calculation. Wind and solar given as available and dispatched. Different studies in the lessons modify named assumptions. These are not actual tariffs, market prices, facility ratings or hour-by-hour operational limits."
+}

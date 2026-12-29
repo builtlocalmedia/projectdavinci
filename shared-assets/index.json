@@ -908,5 +908,325 @@
     "path": "shared-assets/wave1-wye-delta.png",
     "bytes": 90983,
     "sha256": "0b6b9deba63bb3c893ad884e704f5b1a24ae536b56a2266f1553c60bba1337fb"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-day.png",
+    "bytes": 64517,
+    "sha256": "7b169795cef68ad9db523aee638adae16d9f64cec9495de43761c5a0af10f3bb"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-duration.png",
+    "bytes": 69095,
+    "sha256": "9fbd6f4adb9a92d47d8d0d2d5ff6fcab03516194aed29ffeba3b931771127004"
+  },
+  {
+    "path": "shared-assets/wave2-blackstart-path.png",
+    "bytes": 77621,
+    "sha256": "89a98068a10555c1a2084da19f9f4e2ebe56daf4f64895852db25a0265b2b8e2"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-chain.png",
+    "bytes": 74594,
+    "sha256": "a5af18d50f46e876b7834e00fa667699cd990bf47d3b654acccb03f14f85148b"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-paths.png",
+    "bytes": 62078,
+    "sha256": "9f73e9d023e9b0a73ae698647c3e908b63d00706b5b18be49ddca44f1b91d9d2"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-balance-response.png",
+    "bytes": 95755,
+    "sha256": "e664ece8bc4c17c5d4c87c9d401d51a20cee17f2cd890baca4fb02503e973d59"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-balancing-layers.png",
+    "bytes": 108191,
+    "sha256": "32c9b2f849d93dd80916eb276b54bf34415b9c3e734c7f3e3dbf9e5fa3f60ba7"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-commitment.png",
+    "bytes": 78524,
+    "sha256": "33ad7e8d725fa8708c26dac76b6fb32d2e2ae16e596cf96fdf476e96f20b88a6"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-cycles.png",
+    "bytes": 87881,
+    "sha256": "dbf04d46cc12f4dcbee265134dc77624bd33b2e3bcf281e0de1e78dc9d64af74"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-fleet-factor.png",
+    "bytes": 77591,
+    "sha256": "ade26e273d2285d82a976dde44458e1aa3e5435e26532bdc26735e47a6817b07"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-heat-cost.png",
+    "bytes": 87894,
+    "sha256": "3acafe3b562d4d347b1477be6a6be44ff5640233fae121e70cb5f386bea181c5"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-minimum.png",
+    "bytes": 79535,
+    "sha256": "cd26139afc4c86a0c7dcdb4d571c6dfa7242b4e41ad95c50e998d820c937bcb2"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-net-load.png",
+    "bytes": 80880,
+    "sha256": "9e24327c8f724ef45eaa3d4922a40de68ddbcf3edbd357068fa108ad227a824b"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-peaker-block.png",
+    "bytes": 83698,
+    "sha256": "6210e990b968e8e0b5d96db1623b9ba5f501254493f0cf27321ce6e76a89ec10"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-peaker-crossing.png",
+    "bytes": 96760,
+    "sha256": "68646f107261c23227ee3df5ce710a56ef39e6a124c065ea0686b72ba78e8798"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-ramp.png",
+    "bytes": 81211,
+    "sha256": "f0a3248a0d0ffdbb38bacc6b4b00df030d9783bab07c36b0995f620cb9108776"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-reserve-cost.png",
+    "bytes": 88871,
+    "sha256": "fd26768bc9a509a9dd331161cfefabb08eca813627d7c9107c5512736c7a5d8c"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-reserve-response.png",
+    "bytes": 91321,
+    "sha256": "5342c667265b76ea239cdfe011691594a0bb156ffe1ac8c142dc743c89404ca2"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-same-factor.png",
+    "bytes": 64611,
+    "sha256": "b491434f1cc0dfe6f4a4ad2dfe6c5f03bf7276d141d19c759d234cca5daa83b8"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-schedule.png",
+    "bytes": 62221,
+    "sha256": "499c61c0ea4b761d11916f6abe3b3042013ca78fb8422855ffff15ab654800ec"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-stack.png",
+    "bytes": 94493,
+    "sha256": "95cb07adc8b35cd5cd6ef89cc29c550c2b948d683269fb221f399f26827f8dc0"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-coal-balance.png",
+    "bytes": 66987,
+    "sha256": "60b9990ccac25d65d98777fe0ee044566efc27720affe4117869d0c97c9c285f"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-coal-cycle.png",
+    "bytes": 64754,
+    "sha256": "8a51fb73d125b7830715c2960670c0e10bc8c13a892a53383269e610c91742be"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-combined-balance.png",
+    "bytes": 67117,
+    "sha256": "f6bab27133a4198198e51c412dd680b530a04b582804f26326cdcd1ee46358b7"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-combined-cycle.png",
+    "bytes": 69365,
+    "sha256": "872ad2c03b1b4817179b2e120856b66a104002c642f77fe6295d3897017852de"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-gas-cycle.png",
+    "bytes": 61793,
+    "sha256": "4158068c34cb4ca9f9e4c293ca6fe9a152b2ddacefce18bcec313bbcf142d2dc"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-gas-derating.png",
+    "bytes": 61737,
+    "sha256": "6422e9dafad267a9671bed342eeb05fde9eabb74d48d8730307d800daedf20ab"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-geothermal-balance.png",
+    "bytes": 58088,
+    "sha256": "d50d2fc467d7cdf74ebfb8f2c4bf68311c2859dc4760730b212ef032e2a16147"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-geothermal-types.png",
+    "bytes": 76866,
+    "sha256": "8be5371dab4a29bbfac13830b70c96d7f551d0b24740f77e900cbd16b4091d92"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-hydro-head.png",
+    "bytes": 50217,
+    "sha256": "6a7a5ae310e51ce3812fc877748e3223c236c566494b86fa0b5fb404fd31e8fa"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-hydro-headloss.png",
+    "bytes": 46090,
+    "sha256": "05a736679902865c9196d1bb276fe7b29d7027f8d50e88de1ff1b58251e794b9"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-nuclear-loops.png",
+    "bytes": 79892,
+    "sha256": "bb9290f4fe5aedad7cd5c0cc0b5f8ac67ea18d3fe86be93a58573ae1e29c6b01"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-nuclear-outage.png",
+    "bytes": 68051,
+    "sha256": "c3e5967271217920cd3b9ec6ee0d70cfb4cd3626d55906b1791068b8951218f9"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-solar-clipping.png",
+    "bytes": 64614,
+    "sha256": "bc6ab1f1d0cf076a820386246f27ffd66df1a125c0521714aef976089dd5b8c1"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-solar-path.png",
+    "bytes": 62198,
+    "sha256": "9f546f6214572f0e13cef54ce683da32e0923929ccd2e5e712272ce30ae1c6be"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-storage-economics.png",
+    "bytes": 94329,
+    "sha256": "3ffad97ad46ee2cb4dc0b6f29aba1c38638efb6fa7373399fc6ed369b22f8678"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-storage-loop.png",
+    "bytes": 67471,
+    "sha256": "b5f7462c5477fae401e3967495e01f020378368bc89ff68c30e278c86b6997dd"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-wind-curve.png",
+    "bytes": 70822,
+    "sha256": "775b37d716832d17ee353716b750d8844924c41a37075ec3cbaecc6715c01a4e"
+  },
+  {
+    "path": "shared-assets/wave2-fuel-wind-path.png",
+    "bytes": 62624,
+    "sha256": "83f2ae6560bb136e7921666470eb0a63e81c3a2d9b6fdca093c2da401587495c"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-energy.png",
+    "bytes": 87704,
+    "sha256": "926bfdaac263b3de93b5e3880808c8d0739bf27e61a77f07ca65bd912e7b492f"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-response.png",
+    "bytes": 78970,
+    "sha256": "ad1adccd27de58c2ae338381a631feb86470d8049f88d19d3687212abd8b202e"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-slope.png",
+    "bytes": 89775,
+    "sha256": "67e8439af54c12ff7d63efd5cf11499cb0862fc088039ed0d8c99034767a89ac"
+  },
+  {
+    "path": "shared-assets/wave2-microgrid-energy.png",
+    "bytes": 63877,
+    "sha256": "3c1aa1f333ca07511e6db24e839d8dede8cafc13b2cf709a3af2457c84ebf284"
+  },
+  {
+    "path": "shared-assets/wave2-microgrid-modes.png",
+    "bytes": 89704,
+    "sha256": "bc4bb4dc20f05e1dcdfa6ee482b0501f396f86382ca5375ccac2ee09b77d72ac"
+  },
+  {
+    "path": "shared-assets/wave2-operate-ace.png",
+    "bytes": 50677,
+    "sha256": "866b12e203c38756e0fa1e8ddee88c799b07858c188ad9f003cf002039b2c0a3"
+  },
+  {
+    "path": "shared-assets/wave2-operate-baseline.png",
+    "bytes": 65981,
+    "sha256": "ffdf7351fb29a81cc8446cedec296524e2e4217588c99f933f416441d0ca0d48"
+  },
+  {
+    "path": "shared-assets/wave2-operate-distribution.png",
+    "bytes": 60158,
+    "sha256": "27636b7b5131a92197067cb056c803f43ffc0fb4db091307fa4cfef84b5eb2ee"
+  },
+  {
+    "path": "shared-assets/wave2-operate-diversity.png",
+    "bytes": 76877,
+    "sha256": "b487eefd29a6cfe0a4ca279740821f5f145b3b53cf42a3847e7081071e71700c"
+  },
+  {
+    "path": "shared-assets/wave2-operate-error.png",
+    "bytes": 82599,
+    "sha256": "a89bda68774926c14374116c924387168e4c5e745a8c078d896933542c2e34e2"
+  },
+  {
+    "path": "shared-assets/wave2-operate-frequency-response.png",
+    "bytes": 82995,
+    "sha256": "af4bb8f1e65cc413fc307631758497fdf73d96ca903b2826d98902e3ea94afe2"
+  },
+  {
+    "path": "shared-assets/wave2-operate-inertia.png",
+    "bytes": 103317,
+    "sha256": "ed920a314efa18babbf35de8fe6f6951b4bb5f82ad5a79f6ebafdc95ab5efe51"
+  },
+  {
+    "path": "shared-assets/wave2-operate-netload.png",
+    "bytes": 57920,
+    "sha256": "b426b8f976e63a40f339e6c0f07b27b79db1ebe911d9aada2442567927a52292"
+  },
+  {
+    "path": "shared-assets/wave2-operate-parallel.png",
+    "bytes": 69331,
+    "sha256": "8e8023165b55c85dd997ec756a0188d5be3f05c3c0a0f15d1f6c1aa9104a5a97"
+  },
+  {
+    "path": "shared-assets/wave2-operate-profiles.png",
+    "bytes": 94192,
+    "sha256": "e9597aabf9a9544f10cc5958d2445c5b0dc2ce144f2954af451f46824e831675"
+  },
+  {
+    "path": "shared-assets/wave2-operate-reserve.png",
+    "bytes": 79111,
+    "sha256": "8401fc2443ee6e7029b46271f0e38f9d1e005a6226c68f31a1328dc51b6922e8"
+  },
+  {
+    "path": "shared-assets/wave2-operate-restoration.png",
+    "bytes": 56324,
+    "sha256": "7c3b2d5714293764dc574a03528d0a2a10b68cc3e63b1d6ea2c15bc7572776c0"
+  },
+  {
+    "path": "shared-assets/wave2-operate-shift.png",
+    "bytes": 72987,
+    "sha256": "564b02eaee4c0c7c2e91c27b8e9394f52e7acf525ff2e3177b7d7003a5d213f8"
+  },
+  {
+    "path": "shared-assets/wave2-operate-soc.png",
+    "bytes": 82746,
+    "sha256": "71f78ca7c580fa51a023a229619cb81e256c0109d9d3c7c270e191a636b84c53"
+  },
+  {
+    "path": "shared-assets/wave2-operate-storage-load.png",
+    "bytes": 61493,
+    "sha256": "fcfecd5ad5abc9eb8d633e20ec0dc156e8a2d98b7c2c52ff5db18908bb4da9f5"
+  },
+  {
+    "path": "shared-assets/wave2-operate-sync.png",
+    "bytes": 72699,
+    "sha256": "d9ff68bbb076623c5671505458b1fbab0d5f54da90302ed9101902eacf80682d"
+  },
+  {
+    "path": "shared-assets/wave2-operate-voltage-loss.png",
+    "bytes": 60297,
+    "sha256": "052158d36d44a0e2c590012e8287766c22cb4e597edac99802f4dc93ee6f7b10"
+  },
+  {
+    "path": "shared-assets/wave2-operate-voltdrop.png",
+    "bytes": 75844,
+    "sha256": "35888a6171beb8b846c469032f0adcc6899a78977d87d20f529f0214df7426aa"
+  },
+  {
+    "path": "shared-assets/wave2-sync-drift.png",
+    "bytes": 73955,
+    "sha256": "2643cf0e8f947ce9eae78218e8a8664e40606509f6467877d3264ab79c00fcf0"
+  },
+  {
+    "path": "shared-assets/wave2-sync-phase.png",
+    "bytes": 100415,
+    "sha256": "f5251afd47cb4f444361cd587b72201bb33e53e74ca5a986f884fcc5f5867911"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Solar and wind economics",
   "description": "Wind and solar have low operating fuel costs but weather-dependent output.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4260,
+  "wordCount": 4264,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,9 +46,9 @@
       "title": "Baseload and peak demand",
       "markdown": "courses/solar-and-wind-economics/lessons/002.md",
       "sourceIds": [
-        "source-solar-and-wind-economics-002",
-        "source-solar-and-wind-economics-002-reading-1",
-        "source-solar-and-wind-economics-002-reading-2"
+        "source-solar-and-wind-economics-002-wave2-01",
+        "source-solar-and-wind-economics-002-wave2-02",
+        "source-solar-and-wind-economics-002-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-baseload-and-peak-demand",
@@ -94,7 +94,9 @@
     "course-freshwater-geopolitics"
   ],
   "assets": [
-    "shared-assets/pdv-47.png"
+    "shared-assets/pdv-47.png",
+    "shared-assets/wave2-baseload-day.png",
+    "shared-assets/wave2-baseload-duration.png"
   ],
   "sources": "courses/solar-and-wind-economics/sources.json",
   "quizzes": "courses/solar-and-wind-economics/quizzes.json",

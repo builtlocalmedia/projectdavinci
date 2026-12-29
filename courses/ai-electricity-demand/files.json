@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/ai-electricity-demand/course.json",
-    "bytes": 3347,
-    "sha256": "ffa782be2123c05c53fa57732254986965892d4e350840c59210cf765f42d15a"
+    "bytes": 3447,
+    "sha256": "72d8deade253f6618e2e946a94bcf351987891037cc1100477bfa4c8d8478332"
   },
   {
     "path": "courses/ai-electricity-demand/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/ai-electricity-demand/lessons/003.md",
-    "bytes": 6499,
-    "sha256": "9b6abdaae1e5ea0ab327c165d9e1530a8d2ea3311b95dd06f34686d93fb6dcb5"
+    "bytes": 6604,
+    "sha256": "f5123c22a483502328d7a8ddeeb444fd27d8321e76720f71c8eaa7a2d77897e1"
   },
   {
     "path": "courses/ai-electricity-demand/lessons/004.md",
@@ -31,12 +31,22 @@
   },
   {
     "path": "courses/ai-electricity-demand/sources.json",
-    "bytes": 2227,
-    "sha256": "a4eac2d63628946eceb39e8542c3e8e5272b985a7f50d32706c8367549772604"
+    "bytes": 2226,
+    "sha256": "6c3bde90301abb4c23b7997dfa552564b241762bc43cbab9828a45031e6a72c8"
   },
   {
     "path": "shared-assets/pdv-324.png",
     "bytes": 36894,
     "sha256": "100b0d37f04c0edb7ed82e75d641e2980f95c09a4cd618146d051d9d85e64203"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-day.png",
+    "bytes": 64517,
+    "sha256": "7b169795cef68ad9db523aee638adae16d9f64cec9495de43761c5a0af10f3bb"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-duration.png",
+    "bytes": 69095,
+    "sha256": "9fbd6f4adb9a92d47d8d0d2d5ff6fcab03516194aed29ffeba3b931771127004"
   }
 ]

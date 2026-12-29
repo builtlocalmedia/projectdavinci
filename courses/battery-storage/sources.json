@@ -6,12 +6,6 @@
     "lessonId": "lesson-battery-storage-001"
   },
   {
-    "id": "source-battery-storage-002",
-    "label": "www.irena.org",
-    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2015/IRENA_Baseload_to_Peak_2015.pdf#page=5",
-    "lessonId": "lesson-battery-storage-002"
-  },
-  {
     "id": "source-battery-storage-003",
     "label": "pubs.usgs.gov",
     "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf#page=1",
@@ -30,18 +24,6 @@
     "lessonId": "lesson-battery-storage-001"
   },
   {
-    "id": "source-battery-storage-002-reading-1",
-    "label": "Wikipedia contributors · Base load (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390582762",
-    "lessonId": "lesson-battery-storage-002"
-  },
-  {
-    "id": "source-battery-storage-002-reading-2",
-    "label": "Wikipedia contributors · Load-following power plant (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1340342627",
-    "lessonId": "lesson-battery-storage-002"
-  },
-  {
     "id": "source-battery-storage-003-reading-1",
     "label": "Wikipedia contributors · Lithium (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1391270815",
@@ -52,5 +34,23 @@
     "label": "Wikipedia contributors · Graphite (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392815360",
     "lessonId": "lesson-battery-storage-004"
+  },
+  {
+    "id": "source-battery-storage-002-wave2-01",
+    "label": "US EIA, As solar capacity grows, duck curves are getting deeper in California (June 21, 2023)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=56880",
+    "lessonId": "lesson-battery-storage-002"
+  },
+  {
+    "id": "source-battery-storage-002-wave2-02",
+    "label": "US EIA, Electricity explained",
+    "url": "https://www.eia.gov/energyexplained/electricity/",
+    "lessonId": "lesson-battery-storage-002"
+  },
+  {
+    "id": "source-battery-storage-002-wave2-03",
+    "label": "NREL, Inertia and the Power Grid: A Guide Without the Spin (2020)",
+    "url": "https://www.nrel.gov/docs/fy20osti/73856.pdf",
+    "lessonId": "lesson-battery-storage-002"
   }
 ]

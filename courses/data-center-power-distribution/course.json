@@ -3,7 +3,7 @@
   "title": "Data center power distribution",
   "description": "A facility combines utility feeds, conversion, backup and rack distribution.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4245,
+  "wordCount": 4259,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,9 +76,10 @@
       "title": "Microgrids",
       "markdown": "courses/data-center-power-distribution/lessons/004.md",
       "sourceIds": [
-        "source-data-center-power-distribution-004",
-        "source-data-center-power-distribution-004-reading-1",
-        "source-data-center-power-distribution-004-reading-2"
+        "source-data-center-power-distribution-004-wave2-01",
+        "source-data-center-power-distribution-004-wave2-02",
+        "source-data-center-power-distribution-004-wave2-03",
+        "source-data-center-power-distribution-004-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-microgrids",
@@ -93,7 +94,10 @@
     "course-small-modular-reactors",
     "course-microgrids"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave2-microgrid-energy.png",
+    "shared-assets/wave2-microgrid-modes.png"
+  ],
   "sources": "courses/data-center-power-distribution/sources.json",
   "quizzes": "courses/data-center-power-distribution/quizzes.json",
   "guideId": "discipline-power-grids"

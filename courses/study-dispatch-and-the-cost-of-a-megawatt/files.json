@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/course.json",
-    "bytes": 8235,
-    "sha256": "2034fd6c2fd6afa8ea5f27e4f9692a24f9cf9511e18c22a73d690f01939c3a7a"
+    "bytes": 9358,
+    "sha256": "ed8fc55933f19f05f67d9588d775b9ea2d56ba5a5bac125f6024b72653169b4f"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/001.md",
-    "bytes": 6002,
-    "sha256": "a7ed318feccd859d459009f5c646853e51c0b904f301bf7a18fa5b29ba09c44b"
+    "bytes": 7953,
+    "sha256": "960343593f732ec966bdade6331f3f84c4cc5ecb859f69463c1ae2983f277db8"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/002.md",
-    "bytes": 6539,
-    "sha256": "12a571f4a5869fcecb5a64c13572fe50946b485fdbfccce3f3a78c08dcdc35cf"
+    "bytes": 6976,
+    "sha256": "92548deaae25c6b690beeaf26fdebeb111ce10f146b84f50529843fe497fddde"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/003.md",
-    "bytes": 6701,
-    "sha256": "d28edfcdc831d3a39e1b957ff795bd8a3d8c306437656f5018fc3e3415fd350b"
+    "bytes": 6942,
+    "sha256": "21e8376b04836055084fde831d237b87f8961f66f2b18db3399db81c72a8373b"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/004.md",
-    "bytes": 6237,
-    "sha256": "88349272799d2fbfde1607a04c0912d4d951742618c171c31f09c93ffbfc0999"
+    "bytes": 7164,
+    "sha256": "c74ef9bf4d54041734db92b54babd005f66cf7f65a49a65723d3ad7ac156b79a"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/005.md",
-    "bytes": 6720,
-    "sha256": "b4b4f3df427a4d41c90627ba8934511fdc7cc645a38e801db63cb636d3bbe373"
+    "bytes": 6966,
+    "sha256": "2bd03c314306555028804300876251ed509e09bb19ea368e5b3b610ae0b70c80"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/006.md",
-    "bytes": 6692,
-    "sha256": "a95cc8348963c5cfa12ed0be99c436bec78d000b0c9f8b5565eee15121bcb997"
+    "bytes": 7446,
+    "sha256": "7b3eabdbcb668de7f3ebcdf7b8214c8e2ef57551741332642f72e2db41927e8d"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/007.md",
-    "bytes": 7417,
-    "sha256": "0ef06f551d59ba93f08c63383837596d9b98c55b78f04452f5b6171d6dd81645"
+    "bytes": 7852,
+    "sha256": "911bc846a1b38eb5b7e137a3a9fd43f1674d5ad11c11a846779db4e4ccfb5123"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/lessons/008.md",
-    "bytes": 6394,
-    "sha256": "2a0a4c8a10a6e0ac7e448ab4efadc4248daf1f3891ef5404778fbcf9b2b94a0d"
+    "bytes": 7951,
+    "sha256": "cb9f10ff939c408e45f66d9340dc4d18165bf96572ea92940989433768ca5123"
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/quizzes.json",
@@ -51,12 +51,92 @@
   },
   {
     "path": "courses/study-dispatch-and-the-cost-of-a-megawatt/sources.json",
-    "bytes": 5804,
-    "sha256": "a0ef63d36eeb4e0f9deb3bb0432d1ef051ec9d0b08fd5f2809774b92e013ae7d"
+    "bytes": 9016,
+    "sha256": "4d54f15a018871faf826cd0dfcd9c423cb749b1978cce608b9f143c9bc9c963e"
   },
   {
     "path": "shared-assets/desk-26-2.png",
     "bytes": 20438,
     "sha256": "0209e2a8ba61ea40e89ea33f5d77d0eb8d6fd7ea5f4cf3f66c9e2d9a2d0aa605"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-balance-response.png",
+    "bytes": 95755,
+    "sha256": "e664ece8bc4c17c5d4c87c9d401d51a20cee17f2cd890baca4fb02503e973d59"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-balancing-layers.png",
+    "bytes": 108191,
+    "sha256": "32c9b2f849d93dd80916eb276b54bf34415b9c3e734c7f3e3dbf9e5fa3f60ba7"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-commitment.png",
+    "bytes": 78524,
+    "sha256": "33ad7e8d725fa8708c26dac76b6fb32d2e2ae16e596cf96fdf476e96f20b88a6"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-cycles.png",
+    "bytes": 87881,
+    "sha256": "dbf04d46cc12f4dcbee265134dc77624bd33b2e3bcf281e0de1e78dc9d64af74"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-fleet-factor.png",
+    "bytes": 77591,
+    "sha256": "ade26e273d2285d82a976dde44458e1aa3e5435e26532bdc26735e47a6817b07"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-heat-cost.png",
+    "bytes": 87894,
+    "sha256": "3acafe3b562d4d347b1477be6a6be44ff5640233fae121e70cb5f386bea181c5"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-minimum.png",
+    "bytes": 79535,
+    "sha256": "cd26139afc4c86a0c7dcdb4d571c6dfa7242b4e41ad95c50e998d820c937bcb2"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-net-load.png",
+    "bytes": 80880,
+    "sha256": "9e24327c8f724ef45eaa3d4922a40de68ddbcf3edbd357068fa108ad227a824b"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-peaker-block.png",
+    "bytes": 83698,
+    "sha256": "6210e990b968e8e0b5d96db1623b9ba5f501254493f0cf27321ce6e76a89ec10"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-peaker-crossing.png",
+    "bytes": 96760,
+    "sha256": "68646f107261c23227ee3df5ce710a56ef39e6a124c065ea0686b72ba78e8798"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-ramp.png",
+    "bytes": 81211,
+    "sha256": "f0a3248a0d0ffdbb38bacc6b4b00df030d9783bab07c36b0995f620cb9108776"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-reserve-cost.png",
+    "bytes": 88871,
+    "sha256": "fd26768bc9a509a9dd331161cfefabb08eca813627d7c9107c5512736c7a5d8c"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-reserve-response.png",
+    "bytes": 91321,
+    "sha256": "5342c667265b76ea239cdfe011691594a0bb156ffe1ac8c142dc743c89404ca2"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-same-factor.png",
+    "bytes": 64611,
+    "sha256": "b491434f1cc0dfe6f4a4ad2dfe6c5f03bf7276d141d19c759d234cca5daa83b8"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-schedule.png",
+    "bytes": 62221,
+    "sha256": "499c61c0ea4b761d11916f6abe3b3042013ca78fb8422855ffff15ab654800ec"
+  },
+  {
+    "path": "shared-assets/wave2-dispatch-stack.png",
+    "bytes": 94493,
+    "sha256": "95cb07adc8b35cd5cd6ef89cc29c550c2b948d683269fb221f399f26827f8dc0"
   }
 ]

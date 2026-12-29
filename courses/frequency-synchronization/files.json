@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/frequency-synchronization/course.json",
-    "bytes": 3546,
-    "sha256": "bc1048be3e98b40912bd048926f3f6ccaeaffcd19aad2afab11d6bf0462895d6"
+    "bytes": 4110,
+    "sha256": "8bd892735f864d781f0a8185d8495c302d42465ca90b63e9b4a66539d86053e4"
   },
   {
     "path": "courses/frequency-synchronization/lessons/001.md",
-    "bytes": 6260,
-    "sha256": "49107cd06f03469e37c4845951935abbe5ccfdcaec3947ba146b8d2b8d91319f"
+    "bytes": 7205,
+    "sha256": "fee2c58501d2260b31ebe924e2009cc69831c3fd1717b5a59173f190fa96cb2d"
   },
   {
     "path": "courses/frequency-synchronization/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/frequency-synchronization/lessons/003.md",
-    "bytes": 7161,
-    "sha256": "bc06541e3058d2c4981a434ef3088d6189ddd79746aed2acdd02a3b410ad236e"
+    "bytes": 7590,
+    "sha256": "12d6ef019e104ae0ced986588a09bc9dec23aac895a42664be4e25cab0ccaeba"
   },
   {
     "path": "courses/frequency-synchronization/lessons/004.md",
-    "bytes": 6359,
-    "sha256": "5d25c0dbc546e66c85e198f70c01341ee19da57b4b397e929b93ac173664ebcb"
+    "bytes": 7966,
+    "sha256": "e28ddca019ad0856e701c494bc7ca9a0dd1b117afc00e906aaf28a7bcd26b9e1"
   },
   {
     "path": "courses/frequency-synchronization/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/frequency-synchronization/sources.json",
-    "bytes": 2609,
-    "sha256": "dd8c45fc2c5a2ac727429fde8a8a972450b94a3635f40a1908a7ac4613e2c9eb"
+    "bytes": 4263,
+    "sha256": "be8063df4a1f33fa3bb982dfc36b1de3fa70a11b25cfca3cd3faa1344b358c9e"
   },
   {
     "path": "shared-assets/pdv-74.png",
@@ -43,5 +43,40 @@
     "path": "shared-assets/wave1-generator.png",
     "bytes": 94744,
     "sha256": "ae718fa21f8f8ff96e93a53ac6b22953378ba63a3741a76dac822ece0e8c9bb3"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-chain.png",
+    "bytes": 74594,
+    "sha256": "a5af18d50f46e876b7834e00fa667699cd990bf47d3b654acccb03f14f85148b"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-paths.png",
+    "bytes": 62078,
+    "sha256": "9f73e9d023e9b0a73ae698647c3e908b63d00706b5b18be49ddca44f1b91d9d2"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-energy.png",
+    "bytes": 87704,
+    "sha256": "926bfdaac263b3de93b5e3880808c8d0739bf27e61a77f07ca65bd912e7b492f"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-response.png",
+    "bytes": 78970,
+    "sha256": "ad1adccd27de58c2ae338381a631feb86470d8049f88d19d3687212abd8b202e"
+  },
+  {
+    "path": "shared-assets/wave2-inertia-slope.png",
+    "bytes": 89775,
+    "sha256": "67e8439af54c12ff7d63efd5cf11499cb0862fc088039ed0d8c99034767a89ac"
+  },
+  {
+    "path": "shared-assets/wave2-sync-drift.png",
+    "bytes": 73955,
+    "sha256": "2643cf0e8f947ce9eae78218e8a8664e40606509f6467877d3264ab79c00fcf0"
+  },
+  {
+    "path": "shared-assets/wave2-sync-phase.png",
+    "bytes": 100415,
+    "sha256": "f5251afd47cb4f444361cd587b72201bb33e53e74ca5a986f884fcc5f5867911"
   }
 ]

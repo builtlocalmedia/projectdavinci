@@ -1,35 +1,5 @@
 [
   {
-    "id": "source-generators-003",
-    "label": "www.ferc.gov",
-    "url": "https://www.ferc.gov/sites/default/files/2020-04/reliability-primer.pdf#page=23",
-    "lessonId": "lesson-generators-003"
-  },
-  {
-    "id": "source-generators-004",
-    "label": "www.nrel.gov",
-    "url": "https://www.nrel.gov/docs/fy20osti/73856.pdf#page=10",
-    "lessonId": "lesson-generators-004"
-  },
-  {
-    "id": "source-generators-003-reading-1",
-    "label": "Wikipedia contributors · Synchronization (alternating current) (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1356374301",
-    "lessonId": "lesson-generators-003"
-  },
-  {
-    "id": "source-generators-004-reading-1",
-    "label": "Wikipedia contributors · Inertial response (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1308676941",
-    "lessonId": "lesson-generators-004"
-  },
-  {
-    "id": "source-generators-004-reading-2",
-    "label": "Wikipedia contributors · Synchronous condenser (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1379415197",
-    "lessonId": "lesson-generators-004"
-  },
-  {
     "id": "source-generators-001-wave1-01",
     "label": "Royal Institution — Michael Faraday's ring-coil apparatus, August 1831",
     "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus",
@@ -76,5 +46,47 @@
     "label": "U.S. Energy Information Administration — How electricity is delivered",
     "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
     "lessonId": "lesson-generators-002"
+  },
+  {
+    "id": "source-generators-003-wave2-01",
+    "label": "NREL, Inertia and the Power Grid: A Guide Without the Spin (2020), section 2",
+    "url": "https://nrel.gov/docs/fy20osti/73856.pdf#page=10",
+    "lessonId": "lesson-generators-003"
+  },
+  {
+    "id": "source-generators-003-wave2-02",
+    "label": "EPRI Power Systems Dynamics Tutorial, synchronizing variables",
+    "url": "https://www.pjm.com/-/media/DotCom/training/nerc-certifications/gen-exam-materials-20251006/other-resources/epri-power-system-dynamics-tutorial.pdf#page=139",
+    "lessonId": "lesson-generators-003"
+  },
+  {
+    "id": "source-generators-003-wave2-03",
+    "label": "DOE, Connecting the Country with HVDC",
+    "url": "https://www.energy.gov/oe/articles/connecting-country-hvdc",
+    "lessonId": "lesson-generators-003"
+  },
+  {
+    "id": "source-generators-004-wave2-01",
+    "label": "NREL, Inertia and the Power Grid: A Guide Without the Spin (2020)",
+    "url": "https://www.nrel.gov/docs/fy20osti/73856.pdf",
+    "lessonId": "lesson-generators-004"
+  },
+  {
+    "id": "source-generators-004-wave2-02",
+    "label": "NREL and University of Texas, Understanding Inertial and Frequency Response of Wind Power Plants",
+    "url": "https://www.nrel.gov/docs/fy12osti/55335.pdf",
+    "lessonId": "lesson-generators-004"
+  },
+  {
+    "id": "source-generators-004-wave2-03",
+    "label": "EPRI, Power Systems Dynamics Tutorial",
+    "url": "https://www.pjm.com/-/media/DotCom/training/nerc-certifications/gen-exam-materials-20251006/other-resources/epri-power-system-dynamics-tutorial.pdf",
+    "lessonId": "lesson-generators-004"
+  },
+  {
+    "id": "source-generators-004-wave2-04",
+    "label": "DOE, Solar Integration: Inverters and Grid Services Basics",
+    "url": "https://www.energy.gov/cmei/systems/solar-integration-inverters-and-grid-services-basics",
+    "lessonId": "lesson-generators-004"
   }
 ]

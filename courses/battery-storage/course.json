@@ -3,7 +3,7 @@
   "title": "Battery storage",
   "description": "Battery power measures instantaneous output. Energy measures duration.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-energy"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4132,
+  "wordCount": 4136,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,9 +46,9 @@
       "title": "Baseload and peak demand",
       "markdown": "courses/battery-storage/lessons/002.md",
       "sourceIds": [
-        "source-battery-storage-002",
-        "source-battery-storage-002-reading-1",
-        "source-battery-storage-002-reading-2"
+        "source-battery-storage-002-wave2-01",
+        "source-battery-storage-002-wave2-02",
+        "source-battery-storage-002-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-baseload-and-peak-demand",
@@ -94,7 +94,9 @@
     "course-oil-markets"
   ],
   "assets": [
-    "shared-assets/pdv-47.png"
+    "shared-assets/pdv-47.png",
+    "shared-assets/wave2-baseload-day.png",
+    "shared-assets/wave2-baseload-duration.png"
   ],
   "sources": "courses/battery-storage/sources.json",
   "quizzes": "courses/battery-storage/quizzes.json",

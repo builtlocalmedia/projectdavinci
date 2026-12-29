@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/us-electric-grid/course.json",
-    "bytes": 3682,
-    "sha256": "e45d32de20dd067e838d2d839a8600b35f883a91c7912e51c24b887078cc74c0"
+    "bytes": 3876,
+    "sha256": "f51cc6ac200cf5e8e09d7799ccb84c2271dffaf514d21ebe736b38a2b8ddf22e"
   },
   {
     "path": "courses/us-electric-grid/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/us-electric-grid/lessons/004.md",
-    "bytes": 6359,
-    "sha256": "5d25c0dbc546e66c85e198f70c01341ee19da57b4b397e929b93ac173664ebcb"
+    "bytes": 7966,
+    "sha256": "e28ddca019ad0856e701c494bc7ca9a0dd1b117afc00e906aaf28a7bcd26b9e1"
   },
   {
     "path": "courses/us-electric-grid/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/us-electric-grid/sources.json",
-    "bytes": 3277,
-    "sha256": "d5e7babd3382eeb69a0515f9c025c837e277b9508088892c37b8b956a3bd2c3e"
+    "bytes": 4067,
+    "sha256": "68dd37f6a210b9d92ffdfb2b080976b17505ba2a4399a6bc20b247b0b57cb7a8"
   },
   {
     "path": "shared-assets/wave1-grid-path.png",
@@ -53,5 +53,15 @@
     "path": "shared-assets/wave1-transformer.png",
     "bytes": 87497,
     "sha256": "42cf6a6343f8efd78343379a09bb378c02485d1695672f3471eaf729390e4b66"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-chain.png",
+    "bytes": 74594,
+    "sha256": "a5af18d50f46e876b7834e00fa667699cd990bf47d3b654acccb03f14f85148b"
+  },
+  {
+    "path": "shared-assets/wave2-cascade-paths.png",
+    "bytes": 62078,
+    "sha256": "9f73e9d023e9b0a73ae698647c3e908b63d00706b5b18be49ddca44f1b91d9d2"
   }
 ]

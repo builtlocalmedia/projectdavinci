@@ -3,7 +3,7 @@
   "title": "Operating a synchronized system",
   "description": "Connect grid frequency, voltage, reserves and variable generation to the work of an operator.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 44,
-  "wordCount": 8719,
+  "estimatedMinutes": 48,
+  "wordCount": 9538,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,8 +95,10 @@
       "title": "Electric power distribution",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/001.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-001-1",
-        "source-study-operating-a-synchronized-system-001-2"
+        "source-study-operating-a-synchronized-system-001-wave2-01",
+        "source-study-operating-a-synchronized-system-001-wave2-02",
+        "source-study-operating-a-synchronized-system-001-wave2-03",
+        "source-study-operating-a-synchronized-system-001-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -110,8 +112,11 @@
       "title": "Electric power transmission",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/002.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-002-1",
-        "source-study-operating-a-synchronized-system-002-2"
+        "source-study-operating-a-synchronized-system-002-wave2-01",
+        "source-study-operating-a-synchronized-system-002-wave2-02",
+        "source-study-operating-a-synchronized-system-002-wave2-03",
+        "source-study-operating-a-synchronized-system-002-wave2-04",
+        "source-study-operating-a-synchronized-system-002-wave2-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -125,8 +130,9 @@
       "title": "Voltage regulation",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/003.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-003-1",
-        "source-study-operating-a-synchronized-system-003-2"
+        "source-study-operating-a-synchronized-system-003-wave2-01",
+        "source-study-operating-a-synchronized-system-003-wave2-02",
+        "source-study-operating-a-synchronized-system-003-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -140,9 +146,9 @@
       "title": "Automatic generation control",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/004.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-004-1",
-        "source-study-operating-a-synchronized-system-004-2",
-        "source-study-operating-a-synchronized-system-004-3"
+        "source-study-operating-a-synchronized-system-004-wave2-01",
+        "source-study-operating-a-synchronized-system-004-wave2-02",
+        "source-study-operating-a-synchronized-system-004-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -156,8 +162,11 @@
       "title": "Wide area synchronous grid",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/005.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-005-1",
-        "source-study-operating-a-synchronized-system-005-2"
+        "source-study-operating-a-synchronized-system-005-wave2-01",
+        "source-study-operating-a-synchronized-system-005-wave2-02",
+        "source-study-operating-a-synchronized-system-005-wave2-03",
+        "source-study-operating-a-synchronized-system-005-wave2-04",
+        "source-study-operating-a-synchronized-system-005-wave2-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -171,8 +180,8 @@
       "title": "Grid energy storage",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/006.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-006-1",
-        "source-study-operating-a-synchronized-system-006-2"
+        "source-study-operating-a-synchronized-system-006-wave2-01",
+        "source-study-operating-a-synchronized-system-006-wave2-02"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -186,8 +195,11 @@
       "title": "Variable renewable energy",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/007.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-007-1",
-        "source-study-operating-a-synchronized-system-007-2"
+        "source-study-operating-a-synchronized-system-007-wave2-01",
+        "source-study-operating-a-synchronized-system-007-wave2-02",
+        "source-study-operating-a-synchronized-system-007-wave2-03",
+        "source-study-operating-a-synchronized-system-007-wave2-04",
+        "source-study-operating-a-synchronized-system-007-wave2-05"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -201,8 +213,9 @@
       "title": "Demand response",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/008.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-008-1",
-        "source-study-operating-a-synchronized-system-008-2"
+        "source-study-operating-a-synchronized-system-008-wave2-01",
+        "source-study-operating-a-synchronized-system-008-wave2-02",
+        "source-study-operating-a-synchronized-system-008-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -216,8 +229,10 @@
       "title": "Intermittent energy source",
       "markdown": "courses/study-operating-a-synchronized-system/lessons/009.md",
       "sourceIds": [
-        "source-study-operating-a-synchronized-system-009-1",
-        "source-study-operating-a-synchronized-system-009-2"
+        "source-study-operating-a-synchronized-system-009-wave2-01",
+        "source-study-operating-a-synchronized-system-009-wave2-02",
+        "source-study-operating-a-synchronized-system-009-wave2-03",
+        "source-study-operating-a-synchronized-system-009-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-operating-a-synchronized-system",
@@ -231,7 +246,26 @@
     "course-study-dispatch-and-the-cost-of-a-megawatt",
     "course-study-who-runs-the-us-grid"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave2-operate-ace.png",
+    "shared-assets/wave2-operate-baseline.png",
+    "shared-assets/wave2-operate-distribution.png",
+    "shared-assets/wave2-operate-diversity.png",
+    "shared-assets/wave2-operate-error.png",
+    "shared-assets/wave2-operate-frequency-response.png",
+    "shared-assets/wave2-operate-inertia.png",
+    "shared-assets/wave2-operate-netload.png",
+    "shared-assets/wave2-operate-parallel.png",
+    "shared-assets/wave2-operate-profiles.png",
+    "shared-assets/wave2-operate-reserve.png",
+    "shared-assets/wave2-operate-restoration.png",
+    "shared-assets/wave2-operate-shift.png",
+    "shared-assets/wave2-operate-soc.png",
+    "shared-assets/wave2-operate-storage-load.png",
+    "shared-assets/wave2-operate-sync.png",
+    "shared-assets/wave2-operate-voltage-loss.png",
+    "shared-assets/wave2-operate-voltdrop.png"
+  ],
   "sources": "courses/study-operating-a-synchronized-system/sources.json",
   "quizzes": "courses/study-operating-a-synchronized-system/quizzes.json",
   "guideId": "discipline-power-grids"

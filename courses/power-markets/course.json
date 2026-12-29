@@ -3,7 +3,7 @@
   "title": "Power markets",
   "description": "In many organized markets the marginal accepted offer helps set location-specific prices.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4132,
+  "wordCount": 4136,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,9 +46,9 @@
       "title": "Baseload and peak demand",
       "markdown": "courses/power-markets/lessons/002.md",
       "sourceIds": [
-        "source-power-markets-002",
-        "source-power-markets-002-reading-1",
-        "source-power-markets-002-reading-2"
+        "source-power-markets-002-wave2-01",
+        "source-power-markets-002-wave2-02",
+        "source-power-markets-002-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-baseload-and-peak-demand",
@@ -99,7 +99,9 @@
   "assets": [
     "shared-assets/pdv-70.png",
     "shared-assets/wave1-parallel-paths.png",
-    "shared-assets/wave1-transmission-loss.png"
+    "shared-assets/wave1-transmission-loss.png",
+    "shared-assets/wave2-baseload-day.png",
+    "shared-assets/wave2-baseload-duration.png"
   ],
   "sources": "courses/power-markets/sources.json",
   "quizzes": "courses/power-markets/quizzes.json",

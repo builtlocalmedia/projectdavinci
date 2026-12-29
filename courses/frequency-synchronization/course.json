@@ -3,7 +3,7 @@
   "title": "Frequency synchronization",
   "description": "Within a synchronous region, rotating generators share nominal frequency. A generation deficit initially slows machines.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4176,
+  "estimatedMinutes": 22,
+  "wordCount": 4375,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Frequency synchronization",
       "markdown": "courses/frequency-synchronization/lessons/001.md",
       "sourceIds": [
-        "source-frequency-synchronization-001",
-        "source-frequency-synchronization-001-reading-1"
+        "source-frequency-synchronization-001-wave2-01",
+        "source-frequency-synchronization-001-wave2-02",
+        "source-frequency-synchronization-001-wave2-03"
       ],
       "thumbnail": null,
       "originalCourseId": "course-frequency-synchronization",
@@ -62,9 +63,10 @@
       "title": "Grid inertia",
       "markdown": "courses/frequency-synchronization/lessons/003.md",
       "sourceIds": [
-        "source-frequency-synchronization-003",
-        "source-frequency-synchronization-003-reading-1",
-        "source-frequency-synchronization-003-reading-2"
+        "source-frequency-synchronization-003-wave2-01",
+        "source-frequency-synchronization-003-wave2-02",
+        "source-frequency-synchronization-003-wave2-03",
+        "source-frequency-synchronization-003-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grid-inertia",
@@ -78,8 +80,10 @@
       "title": "Cascading blackouts",
       "markdown": "courses/frequency-synchronization/lessons/004.md",
       "sourceIds": [
-        "source-frequency-synchronization-004",
-        "source-frequency-synchronization-004-reading-1"
+        "source-frequency-synchronization-004-wave2-01",
+        "source-frequency-synchronization-004-wave2-02",
+        "source-frequency-synchronization-004-wave2-03",
+        "source-frequency-synchronization-004-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",
@@ -96,7 +100,14 @@
   ],
   "assets": [
     "shared-assets/pdv-74.png",
-    "shared-assets/wave1-generator.png"
+    "shared-assets/wave1-generator.png",
+    "shared-assets/wave2-cascade-chain.png",
+    "shared-assets/wave2-cascade-paths.png",
+    "shared-assets/wave2-inertia-energy.png",
+    "shared-assets/wave2-inertia-response.png",
+    "shared-assets/wave2-inertia-slope.png",
+    "shared-assets/wave2-sync-drift.png",
+    "shared-assets/wave2-sync-phase.png"
   ],
   "sources": "courses/frequency-synchronization/sources.json",
   "quizzes": "courses/frequency-synchronization/quizzes.json",

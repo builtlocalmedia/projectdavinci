@@ -3,7 +3,7 @@
   "title": "Complex systems",
   "description": "Local interactions and feedback generate system-level patterns.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4063,
+  "wordCount": 4139,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,10 @@
       "title": "Cascading blackouts",
       "markdown": "courses/complex-systems/lessons/004.md",
       "sourceIds": [
-        "source-complex-systems-004",
-        "source-complex-systems-004-reading-1"
+        "source-complex-systems-004-wave2-01",
+        "source-complex-systems-004-wave2-02",
+        "source-complex-systems-004-wave2-03",
+        "source-complex-systems-004-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",
@@ -93,7 +95,10 @@
     "course-second-order-thinking",
     "course-bayesian-reasoning"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/wave2-cascade-chain.png",
+    "shared-assets/wave2-cascade-paths.png"
+  ],
   "sources": "courses/complex-systems/sources.json",
   "quizzes": "courses/complex-systems/quizzes.json",
   "guideId": "discipline-mental-models"

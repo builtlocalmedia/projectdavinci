@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/power-markets/course.json",
-    "bytes": 3426,
-    "sha256": "3afc3f8a0c037fd8160b963358025c09cc05490bd88a1c3b805de341c9ed0c5f"
+    "bytes": 3526,
+    "sha256": "dfaa1645c537870af0c7faea3fb9330c01027f63450ad51279d2c11dc0cd3782"
   },
   {
     "path": "courses/power-markets/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/power-markets/lessons/002.md",
-    "bytes": 6499,
-    "sha256": "9b6abdaae1e5ea0ab327c165d9e1530a8d2ea3311b95dd06f34686d93fb6dcb5"
+    "bytes": 6604,
+    "sha256": "f5123c22a483502328d7a8ddeeb444fd27d8321e76720f71c8eaa7a2d77897e1"
   },
   {
     "path": "courses/power-markets/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/power-markets/sources.json",
-    "bytes": 2847,
-    "sha256": "56a6d5a3ce224cf481d01b9ad6e19cb8a967b52eeeb4707402d1127b833d7b81"
+    "bytes": 2846,
+    "sha256": "a611722826508a7e7e3e2cc401c6ee2485ad7a593e0b7e6c669834fc3f4971d1"
   },
   {
     "path": "shared-assets/pdv-70.png",
@@ -48,5 +48,15 @@
     "path": "shared-assets/wave1-transmission-loss.png",
     "bytes": 69095,
     "sha256": "b128a151ed2920aff0111e935721f7556021232dc86457c704346034544463b0"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-day.png",
+    "bytes": 64517,
+    "sha256": "7b169795cef68ad9db523aee638adae16d9f64cec9495de43761c5a0af10f3bb"
+  },
+  {
+    "path": "shared-assets/wave2-baseload-duration.png",
+    "bytes": 69095,
+    "sha256": "9fbd6f4adb9a92d47d8d0d2d5ff6fcab03516194aed29ffeba3b931771127004"
   }
 ]

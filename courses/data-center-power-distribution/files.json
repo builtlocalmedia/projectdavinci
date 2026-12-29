@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/data-center-power-distribution/course.json",
-    "bytes": 3506,
-    "sha256": "3342be07940d9592cc4a7ea2b15a989045a733a5c90f7524304a5eabf60f2c4f"
+    "bytes": 3672,
+    "sha256": "cd7f67534728dbdcc7c9f36358d07eaa4ad89066df82a095b115c6cfe5cf4be1"
   },
   {
     "path": "courses/data-center-power-distribution/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/data-center-power-distribution/lessons/004.md",
-    "bytes": 6956,
-    "sha256": "b9d0354836e76a4ac324fbb2561438f0d8a991be19b1ba3d68ed36ebb68935d9"
+    "bytes": 7435,
+    "sha256": "c23175720763e9cee418ed1b4734effaf2f4a4ca3d9fd5ce6fba91aac636bdfd"
   },
   {
     "path": "courses/data-center-power-distribution/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/data-center-power-distribution/sources.json",
-    "bytes": 2620,
-    "sha256": "6a9855d0c92d098eed32018572a667cc140f39a67dbfaee4b76b6e26674c5992"
+    "bytes": 3041,
+    "sha256": "37c2ac4866d4cb0a128905a709facff993469e87bc130a1cd7b3bd410ed1681c"
+  },
+  {
+    "path": "shared-assets/wave2-microgrid-energy.png",
+    "bytes": 63877,
+    "sha256": "3c1aa1f333ca07511e6db24e839d8dede8cafc13b2cf709a3af2457c84ebf284"
+  },
+  {
+    "path": "shared-assets/wave2-microgrid-modes.png",
+    "bytes": 89704,
+    "sha256": "bc4bb4dc20f05e1dcdfa6ee482b0501f396f86382ca5375ccac2ee09b77d72ac"
   }
 ]

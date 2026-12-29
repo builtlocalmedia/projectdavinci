@@ -3,7 +3,7 @@
   "title": "US electric grid",
   "description": "Generators feed transmission, substations reduce voltage and distribution delivers locally.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-power-grids"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4278,
+  "wordCount": 4354,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -81,8 +81,10 @@
       "title": "Cascading blackouts",
       "markdown": "courses/us-electric-grid/lessons/004.md",
       "sourceIds": [
-        "source-us-electric-grid-004",
-        "source-us-electric-grid-004-reading-1"
+        "source-us-electric-grid-004-wave2-01",
+        "source-us-electric-grid-004-wave2-02",
+        "source-us-electric-grid-004-wave2-03",
+        "source-us-electric-grid-004-wave2-04"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cascading-blackouts",
@@ -101,7 +103,9 @@
     "shared-assets/wave1-grid-path.png",
     "shared-assets/wave1-interconnections.png",
     "shared-assets/wave1-substation.png",
-    "shared-assets/wave1-transformer.png"
+    "shared-assets/wave1-transformer.png",
+    "shared-assets/wave2-cascade-chain.png",
+    "shared-assets/wave2-cascade-paths.png"
   ],
   "sources": "courses/us-electric-grid/sources.json",
   "quizzes": "courses/us-electric-grid/quizzes.json",
