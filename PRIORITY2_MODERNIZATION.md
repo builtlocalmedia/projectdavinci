@@ -40,4 +40,4 @@ All 140 original diagrams and charts were produced for PDV and visually inspecte
 
 Passed locally: full content validator (26 disciplines, 443 subjects, 446 packages, 2,096 lessons, 701 shared assets); all 2,096 reading layouts; Priority 2 reconciliation, body/resource parity, stable IDs and manifest order; four track calculations and visual-reference checks; Power Grids Waves 1–4 and final audit; both Priority 1 audits; commodity desk, original Power Desk settlement and Edition 1.4 examples. No changes to Atlas packages, paths, disciplines or schema.
 
-Publication evidence will be appended after remote Git tree verification.
+**Publication verified:** GitHub main resolved to [3ed8108](https://github.com/builtlocalmedia/projectdavinci/commit/3ed8108eef227394a8bfa4d2d0ff4efb1e61574e). The remote tree `625d8f5a681ae1e4aa032cbc4a4abe91778747fa` exactly matched the locally validated staged release. All 140 binary blob hashes matched local files. Verified using the authorized GitHub data API; native client and local web cache behavior remain untested.
