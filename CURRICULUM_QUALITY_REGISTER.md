@@ -2,7 +2,7 @@
 
 Standard: [PDV lesson standard v1.0.0](PDV_LESSON_STANDARD.md) · Initialized 29 December 2026
 
-This editorial ledger tracks packages against the new instructional standard, independently of app progress or publication status. Baseline: catalog 1.4.5, [commit 313b3d1](https://github.com/builtlocalmedia/projectdavinci/commit/313b3d19c86b53bb4f0021b2a37fdd137157e71a). 386 packages and 1,736 lesson entries (which include reused readings) are in scope. Specialized atlas packages use their separate modernization workflow. Do not infer compliance from publication, a previous style review, or a passing schema validator. All gate states start unreviewed; this is not an assessment of existing lesson quality.
+This editorial ledger tracks packages against the new instructional standard, independently of app progress or publication status. Baseline: catalog 1.4.5, [commit 313b3d1](https://github.com/builtlocalmedia/projectdavinci/commit/313b3d19c86b53bb4f0021b2a37fdd137157e71a). 386 packages and 1,736 lesson entries (which include reused readings) are in scope. Specialized atlas packages use their separate modernization workflow. Do not infer compliance from publication, a previous style review, or a passing schema validator. At initialization all gate states were unreviewed; later updates below record evidence and progress, not an assessment of overall existing lesson quality.
 
 ## How to maintain the register
 
@@ -16,7 +16,7 @@ This editorial ledger tracks packages against the new instructional standard, in
 
 ## Pilot sequence
 
-Power Grids is the nominated first discipline. The pilot audit and production have not started under this register. Do not mark reference examples as reviewed just because they are linked in the standard.
+Power Grids is the nominated first discipline. The [Phase 2 pilot audit and modernization plan](POWER_GRIDS_MODERNIZATION_PLAN.md) inventories all 29 packages and 160 lesson entries at the pinned catalog 1.4.5 snapshot. Scope work is underway (W), with targeted factual/technical verification begun on selected packages. Production and full gate reviews have not begun. Do not mark reference examples as reviewed just because they are linked in the standard.
 
 ## Baseline register
 
@@ -112,35 +112,35 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 
 | Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [course-electricity-basics](courses/electricity-basics/course.json) | Electricity basics | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-generators](courses/generators/course.json) | Generators | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-ac-and-dc](courses/ac-and-dc/course.json) | AC and DC | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-three-phase-power](courses/three-phase-power/course.json) | Three phase power | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-transformers-and-substations](courses/transformers-and-substations/course.json) | Transformers and substations | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-high-voltage-transmission](courses/high-voltage-transmission/course.json) | High voltage transmission | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-hvdc](courses/hvdc/course.json) | HVDC | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-us-electric-grid](courses/us-electric-grid/course.json) | US electric grid | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-eastern-western-and-texas-interconnections](courses/eastern-western-and-texas-interconnections/course.json) | Eastern Western and Texas interconnections | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-frequency-synchronization](courses/frequency-synchronization/course.json) | Frequency synchronization | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-baseload-and-peak-demand](courses/baseload-and-peak-demand/course.json) | Baseload and peak demand | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-power-markets](courses/power-markets/course.json) | Power markets | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-grid-inertia](courses/grid-inertia/course.json) | Grid inertia | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-cascading-blackouts](courses/cascading-blackouts/course.json) | Cascading blackouts | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-black-start](courses/black-start/course.json) | Black start | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-transformer-shortages](courses/transformer-shortages/course.json) | Transformer shortages | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-data-center-power-distribution](courses/data-center-power-distribution/course.json) | Data center power distribution | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-ai-electricity-demand](courses/ai-electricity-demand/course.json) | AI electricity demand | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-small-modular-reactors](courses/small-modular-reactors/course.json) | Small modular reactors | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-microgrids](courses/microgrids/course.json) | Microgrids | 1.3.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-circuit-theory-for-the-trading-desk](courses/study-circuit-theory-for-the-trading-desk/course.json) | Circuit theory for the trading desk | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-power-from-fuel-to-busbar](courses/study-power-from-fuel-to-busbar/course.json) | Power from fuel to busbar | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-dispatch-and-the-cost-of-a-megawatt](courses/study-dispatch-and-the-cost-of-a-megawatt/course.json) | Dispatch and the cost of a megawatt | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-operating-a-synchronized-system](courses/study-operating-a-synchronized-system/course.json) | Operating a synchronized system | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-who-runs-the-us-grid](courses/study-who-runs-the-us-grid/course.json) | Who runs the US grid | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-wholesale-power-and-settlement](courses/study-wholesale-power-and-settlement/course.json) | Wholesale power and settlement | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-hedging-on-the-power-desk](courses/study-hedging-on-the-power-desk/course.json) | Hedging on the power desk | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-study-power-forecasting-and-market-analytics](courses/study-power-forecasting-and-market-analytics/course.json) | Power forecasting and market analytics | 1.0.0 | U | U | U | U | U | U | U | U | — |
-| [course-power-desk-six-hours](courses/power-desk-six-hours/course.json) | Six hours on a power desk | 1.0.0 | U | U | U | U | U | U | U | U | — |
+| [course-electricity-basics](courses/electricity-basics/course.json) | Electricity basics | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-generators](courses/generators/course.json) | Generators | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-ac-and-dc](courses/ac-and-dc/course.json) | AC and DC | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-three-phase-power](courses/three-phase-power/course.json) | Three phase power | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-transformers-and-substations](courses/transformers-and-substations/course.json) | Transformers and substations | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-high-voltage-transmission](courses/high-voltage-transmission/course.json) | High voltage transmission | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-hvdc](courses/hvdc/course.json) | HVDC | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-us-electric-grid](courses/us-electric-grid/course.json) | US electric grid | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-eastern-western-and-texas-interconnections](courses/eastern-western-and-texas-interconnections/course.json) | Eastern Western and Texas interconnections | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-frequency-synchronization](courses/frequency-synchronization/course.json) | Frequency synchronization | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-baseload-and-peak-demand](courses/baseload-and-peak-demand/course.json) | Baseload and peak demand | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-power-markets](courses/power-markets/course.json) | Power markets | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-grid-inertia](courses/grid-inertia/course.json) | Grid inertia | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-cascading-blackouts](courses/cascading-blackouts/course.json) | Cascading blackouts | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-black-start](courses/black-start/course.json) | Black start | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-transformer-shortages](courses/transformer-shortages/course.json) | Transformer shortages | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-data-center-power-distribution](courses/data-center-power-distribution/course.json) | Data center power distribution | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-ai-electricity-demand](courses/ai-electricity-demand/course.json) | AI electricity demand | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-small-modular-reactors](courses/small-modular-reactors/course.json) | Small modular reactors | 1.3.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-microgrids](courses/microgrids/course.json) | Microgrids | 1.3.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-circuit-theory-for-the-trading-desk](courses/study-circuit-theory-for-the-trading-desk/course.json) | Circuit theory for the trading desk | 1.0.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-power-from-fuel-to-busbar](courses/study-power-from-fuel-to-busbar/course.json) | Power from fuel to busbar | 1.0.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-dispatch-and-the-cost-of-a-megawatt](courses/study-dispatch-and-the-cost-of-a-megawatt/course.json) | Dispatch and the cost of a megawatt | 1.0.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-operating-a-synchronized-system](courses/study-operating-a-synchronized-system/course.json) | Operating a synchronized system | 1.0.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-who-runs-the-us-grid](courses/study-who-runs-the-us-grid/course.json) | Who runs the US grid | 1.0.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-wholesale-power-and-settlement](courses/study-wholesale-power-and-settlement/course.json) | Wholesale power and settlement | 1.0.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-hedging-on-the-power-desk](courses/study-hedging-on-the-power-desk/course.json) | Hedging on the power desk | 1.0.0 | W | U | U | U | U | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-study-power-forecasting-and-market-analytics](courses/study-power-forecasting-and-market-analytics/course.json) | Power forecasting and market analytics | 1.0.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
+| [course-power-desk-six-hours](courses/power-desk-six-hours/course.json) | Six hours on a power desk | 1.0.0 | W | U | U | U | W | U | U | U | [Pilot audit](POWER_GRIDS_MODERNIZATION_PLAN.md) |
 
 ### Artificial intelligence (46)
 
