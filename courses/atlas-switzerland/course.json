@@ -3,7 +3,7 @@
   "title": "Switzerland · Country profile",
   "description": "How did landlocked Switzerland gain a route to the North Sea? Switzerland occupies part of the Alps and the plateau between the mountains and the Jura.",
   "kind": "course",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "disciplineIds": [
     "discipline-atlas"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/atlas-18.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 35,
-  "wordCount": 6809,
+  "estimatedMinutes": 36,
+  "wordCount": 7005,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -164,7 +164,9 @@
         "source-atlas-switzerland-006-event-1",
         "source-atlas-switzerland-006-event-2",
         "source-atlas-switzerland-006-ny-gdp-mktp-kd-zg",
-        "source-atlas-switzerland-006-fp-cpi-totl-zg"
+        "source-atlas-switzerland-006-fp-cpi-totl-zg",
+        "source-atlas-switzerland-006-exposure",
+        "source-atlas-switzerland-006-risk-12"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atlas-switzerland",

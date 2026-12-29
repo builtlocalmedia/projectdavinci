@@ -154,5 +154,17 @@
     "lessonId": "lesson-atlas-switzerland-006",
     "label": "World Bank WDI • Consumer price inflation",
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CHE"
+  },
+  {
+    "id": "source-atlas-switzerland-006-exposure",
+    "lessonId": "lesson-atlas-switzerland-006",
+    "label": "World Bank • Exports of goods and services",
+    "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CHE"
+  },
+  {
+    "id": "source-atlas-switzerland-006-risk-12",
+    "lessonId": "lesson-atlas-switzerland-006",
+    "label": "FINMA • Credit Suisse merger and liquidity support",
+    "url": "https://www.finma.ch/en/news/2023/03/20230319-mm-cs-ubs/"
   }
 ]

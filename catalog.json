@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.4.2",
-  "lastUpdated": "2026-12-29T04:01:59.218+00:00",
+  "catalogVersion": "1.4.3",
+  "lastUpdated": "2026-12-29T04:17:09.858+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -8747,7 +8747,7 @@
       "title": "United States · Country profile",
       "description": "How did the American interior gain access to world markets? Between the Rocky Mountains and the Appalachians lies a vast network of rivers draining toward the Gulf Coast.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8757,23 +8757,23 @@
       "cover": "shared-assets/atlas-0.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6971,
+      "estimatedMinutes": 36,
+      "wordCount": 7149,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-united-states/course.json",
       "fileIndex": "courses/atlas-united-states/files.json",
-      "sha256": "aad76198c5037d11ed166e8ff63f398b94d86470896c28f8ff3865737898fc3d",
-      "downloadBytes": 111630
+      "sha256": "a1edbd6b0a856014c35c7e80cd4b170545d3df33bb1295fed6dca28a9bd1208c",
+      "downloadBytes": 113122
     },
     {
       "id": "course-atlas-canada",
       "title": "Canada · Country profile",
       "description": "Why does a country that stretches thousands of miles from east to west trade so heavily north and south? Canada is the second-largest country on Earth by total area.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8783,23 +8783,23 @@
       "cover": "shared-assets/atlas-1.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7137,
+      "estimatedMinutes": 39,
+      "wordCount": 7649,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-canada/course.json",
       "fileIndex": "courses/atlas-canada/files.json",
-      "sha256": "640e74b4560ae551623438c833cf3036ed9aaa5bdb83ce4ab81a1f8415ff4088",
-      "downloadBytes": 145994
+      "sha256": "8eed89d768b94c10fa0404e4274b59b5176588a349833e47f01afd74ca652ef6",
+      "downloadBytes": 151043
     },
     {
       "id": "course-atlas-mexico",
       "title": "Mexico · Country profile",
       "description": "How did Mexico’s factories become so closely connected to those of the United States? Mexico lies between the United States and Central America, with a high central plateau and coastlines on two oceans.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8809,23 +8809,23 @@
       "cover": "shared-assets/atlas-2.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6907,
+      "estimatedMinutes": 36,
+      "wordCount": 7081,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-mexico/course.json",
       "fileIndex": "courses/atlas-mexico/files.json",
-      "sha256": "aa34283bbf6b1329f0193a2803e863961122f989729e86aec1945252e2a9c322",
-      "downloadBytes": 107608
+      "sha256": "c34537c6b20ad8d6eca9d69bb37f19aef83544d673aad5736223389497b453a9",
+      "downloadBytes": 108992
     },
     {
       "id": "course-atlas-cuba",
       "title": "Cuba · Country profile",
       "description": "How has an island at the heart of Caribbean trade adapted to repeated economic upheavals? Cuba is a long Caribbean island between Florida, Mexico and the approaches to the Atlantic.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8835,23 +8835,23 @@
       "cover": "shared-assets/atlas-3.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6920,
+      "estimatedMinutes": 36,
+      "wordCount": 7107,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-cuba/course.json",
       "fileIndex": "courses/atlas-cuba/files.json",
-      "sha256": "f619b832872504b7e782dbc41feb1d4327b2f4ce25edb3529d555f1654d462d6",
-      "downloadBytes": 97970
+      "sha256": "d1888c46d196865c6a85edc48e6cc81717d37f5df4f44cd5ec7b3141a0ff64e3",
+      "downloadBytes": 99456
     },
     {
       "id": "course-atlas-haiti",
       "title": "Haiti · Country profile",
       "description": "How did two countries sharing one Caribbean island follow such different paths? Haiti occupies the mountainous western portion of Hispaniola.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8861,23 +8861,23 @@
       "cover": "shared-assets/atlas-4.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6865,
+      "estimatedMinutes": 36,
+      "wordCount": 7033,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-haiti/course.json",
       "fileIndex": "courses/atlas-haiti/files.json",
-      "sha256": "919fa7aebfd455ec1ba786d490d0cb57e52a5f6bdd23f5cd19034a9675bccfe6",
-      "downloadBytes": 90962
+      "sha256": "eaaa7e9c27386bd7d06cbbacc0008b1ee0bcc6f9bdf47bc33a5ff046bd6f45cb",
+      "downloadBytes": 92381
     },
     {
       "id": "course-atlas-dominican-republic",
       "title": "Dominican Republic · Country profile",
       "description": "How did a Caribbean sugar economy become a destination for millions of travelers? The Dominican Republic occupies the eastern portion of Hispaniola, sharing the island with Haiti.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8887,23 +8887,23 @@
       "cover": "shared-assets/atlas-5.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7162,
+      "estimatedMinutes": 37,
+      "wordCount": 7333,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-dominican-republic/course.json",
       "fileIndex": "courses/atlas-dominican-republic/files.json",
-      "sha256": "fbae2af4df0a827472758b6100b5058777a4f82000bb65ef8b2d4d197097b269",
-      "downloadBytes": 99534
+      "sha256": "b83f48b0d45bb06bb866e65fc02d291955003028fa356106febf14c2138ff875",
+      "downloadBytes": 100991
     },
     {
       "id": "course-atlas-jamaica",
       "title": "Jamaica · Country profile",
       "description": "How did one Caribbean island build livelihoods around beaches and an aluminum ore? Jamaica rises steeply from the Caribbean south of Cuba.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8913,23 +8913,23 @@
       "cover": "shared-assets/atlas-6.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6836,
+      "estimatedMinutes": 36,
+      "wordCount": 7007,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-jamaica/course.json",
       "fileIndex": "courses/atlas-jamaica/files.json",
-      "sha256": "80869350229d9e898fd0dddbc93b3f9a830e04d08cef9601613b83a4ee0a7fe8",
-      "downloadBytes": 81233
+      "sha256": "89e7c754a10e0177b507d52913220f51ca742b0200df7765044cc017f2308c96",
+      "downloadBytes": 82658
     },
     {
       "id": "course-atlas-brazil",
       "title": "Brazil · Country profile",
       "description": "How did Brazil turn its vast interior into a source of food for the world? Brazil stretches from the Amazon basin to the grasslands bordering Uruguay.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8939,23 +8939,23 @@
       "cover": "shared-assets/atlas-7.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6901,
+      "estimatedMinutes": 36,
+      "wordCount": 7073,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-brazil/course.json",
       "fileIndex": "courses/atlas-brazil/files.json",
-      "sha256": "40977b8816d13d30a7e727b6a6b421a0e49ef7c26e0f61c1e1974c7ecc012204",
-      "downloadBytes": 103241
+      "sha256": "d5e381aa89152ad15e3b77e4cd4c8a3ad1e75c3e4b96716af1c1e6f950a1a5b8",
+      "downloadBytes": 104666
     },
     {
       "id": "course-atlas-argentina",
       "title": "Argentina · Country profile",
       "description": "How did a country famous for feeding the world come to struggle for dollars? South of Brazil, Argentina stretches from subtropical forests to the windswept plains of Patagonia.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8965,23 +8965,23 @@
       "cover": "shared-assets/atlas-8.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6953,
+      "estimatedMinutes": 36,
+      "wordCount": 7128,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-argentina/course.json",
       "fileIndex": "courses/atlas-argentina/files.json",
-      "sha256": "e5549683a23d29496111c5334cd0193a9eb760e350934040b28bdb3ba6d4bb37",
-      "downloadBytes": 94001
+      "sha256": "3e90f9c248b73fdfb35d9e6278efbfaa92b88770ed833bfcf60b9c93a21fa8e8",
+      "downloadBytes": 95411
     },
     {
       "id": "course-atlas-venezuela",
       "title": "Venezuela · Country profile",
       "description": "Why have vast oil deposits failed to guarantee prosperity for Venezuelans? Venezuela faces the Caribbean from the northern edge of South America.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -8991,23 +8991,23 @@
       "cover": "shared-assets/atlas-9.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6900,
+      "estimatedMinutes": 36,
+      "wordCount": 7080,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-venezuela/course.json",
       "fileIndex": "courses/atlas-venezuela/files.json",
-      "sha256": "cabb6f8f47e858f59d5e158e16771c136102054cc0e4e6294c9713f764120a0e",
-      "downloadBytes": 111209
+      "sha256": "be970ee144db4f81ed5ffa82a8af9c2a24470c8aa718d9436e6bb35cacafbd70",
+      "downloadBytes": 112709
     },
     {
       "id": "course-atlas-chile",
       "title": "Chile · Country profile",
       "description": "How did one of Earth’s driest deserts become central to the electrical age? Chile follows the Pacific coast of South America in a long strip between the ocean and the Andes.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9017,23 +9017,23 @@
       "cover": "shared-assets/atlas-10.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6821,
+      "estimatedMinutes": 36,
+      "wordCount": 7008,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-chile/course.json",
       "fileIndex": "courses/atlas-chile/files.json",
-      "sha256": "195b72eaf0fea453ffea7c340e43e792f48b3ed8da978853f1175a69f164eac4",
-      "downloadBytes": 89768
+      "sha256": "fbe0f3f78b551bb94d74a352dcfc5dfd4518c3c87ac1193573dbac29f4f5f625",
+      "downloadBytes": 91236
     },
     {
       "id": "course-atlas-colombia",
       "title": "Colombia · Country profile",
       "description": "Why is it so difficult to cross a country with access to two oceans? Colombia occupies the northwestern corner of South America, with shores on both the Caribbean and the Pacific.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9043,23 +9043,23 @@
       "cover": "shared-assets/atlas-11.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6871,
+      "estimatedMinutes": 36,
+      "wordCount": 7037,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-colombia/course.json",
       "fileIndex": "courses/atlas-colombia/files.json",
-      "sha256": "891c3e74d4dea4cef1b29a4d0d895f6bb463ae14717e90f8a671d03a8e04d1f2",
-      "downloadBytes": 112633
+      "sha256": "a5d8e976a49c87cd6225defdd8d35e49bb73d3112fe652fddb7e2aa0ebc3e518",
+      "downloadBytes": 113987
     },
     {
       "id": "course-atlas-guyana",
       "title": "Guyana · Country profile",
       "description": "What happens when an agricultural country strikes oil at sea? Guyana sits on South America’s Atlantic coast between Venezuela and Suriname.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9069,23 +9069,23 @@
       "cover": "shared-assets/atlas-12.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6946,
+      "estimatedMinutes": 36,
+      "wordCount": 7112,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-guyana/course.json",
       "fileIndex": "courses/atlas-guyana/files.json",
-      "sha256": "732ffe6bafd6daf0e0185809b92d76ef47cf00ef7946edf82aae787264be1f20",
-      "downloadBytes": 101142
+      "sha256": "3f43c26219b003bd11402d2d9b501e6960e954b71783d036d7df104280149f96",
+      "downloadBytes": 102490
     },
     {
       "id": "course-atlas-germany",
       "title": "Germany · Country profile",
       "description": "How did a river become so important to one of the world’s great manufacturing economies? Germany occupies the heart of northern Europe.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9096,22 +9096,22 @@
       "chapterCount": 6,
       "lessonCount": 6,
       "estimatedMinutes": 37,
-      "wordCount": 7215,
+      "wordCount": 7391,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-germany/course.json",
       "fileIndex": "courses/atlas-germany/files.json",
-      "sha256": "63b44d0b71c9cf2aa5e9e622b21eaf676a318fe98980e9c7354dc963adb23c8b",
-      "downloadBytes": 134123
+      "sha256": "714c0e2e7b0a20c3daf8f8161277c36482678af2da289e89a1db35b017c0175f",
+      "downloadBytes": 135533
     },
     {
       "id": "course-atlas-france",
       "title": "France · Country profile",
       "description": "How did France’s search for energy security reshape its place in Europe? France opens onto the Atlantic, the English Channel and the Mediterranean.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9121,23 +9121,23 @@
       "cover": "shared-assets/atlas-14.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7013,
+      "estimatedMinutes": 37,
+      "wordCount": 7211,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-france/course.json",
       "fileIndex": "courses/atlas-france/files.json",
-      "sha256": "285c058670c8fce74fba177b78695ebb37088bb70ce3f32e58d63e119f9c1501",
-      "downloadBytes": 122315
+      "sha256": "19fc60b3cebf2c4bb7bcdcdf55ea02b202e585777bcf9e27d72a517ad6564837",
+      "downloadBytes": 124268
     },
     {
       "id": "course-atlas-united-kingdom",
       "title": "United Kingdom · Country profile",
       "description": "How did a birthplace of industrialization become a major exporter of services? The United Kingdom brings together England, Scotland, Wales and Northern Ireland.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9147,23 +9147,23 @@
       "cover": "shared-assets/atlas-15.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7048,
+      "estimatedMinutes": 37,
+      "wordCount": 7224,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-united-kingdom/course.json",
       "fileIndex": "courses/atlas-united-kingdom/files.json",
-      "sha256": "0216bdc096a8c69d9b5aa0590dc609884a1dfc231923ea1b2ae3e9f405856caa",
-      "downloadBytes": 123807
+      "sha256": "4611912394715716ef4af1c8d015e1d9f1bb6e9d69f3c2289cd3cef221cacd26",
+      "downloadBytes": 125253
     },
     {
       "id": "course-atlas-poland",
       "title": "Poland · Country profile",
       "description": "How has Poland’s position between powerful neighbors shaped its opportunities and its security? Poland lies on the broad plain between Germany and the lands farther east, with the Baltic Sea to its north and mountains along its southern edge.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9173,23 +9173,23 @@
       "cover": "shared-assets/atlas-16.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6959,
+      "estimatedMinutes": 36,
+      "wordCount": 7134,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-poland/course.json",
       "fileIndex": "courses/atlas-poland/files.json",
-      "sha256": "c9403d1a0e036f96f24d07db8994a9cde9a9e15c679807f00593ac142b980407",
-      "downloadBytes": 111158
+      "sha256": "30e7900659d0ebabe6b0b54f12b59fe1b23c0582737ba2a6c015b7958950b119",
+      "downloadBytes": 112578
     },
     {
       "id": "course-atlas-norway",
       "title": "Norway · Country profile",
       "description": "How can wealth from oil outlast the wells that produced it? Norway follows the mountainous Atlantic edge of Scandinavia.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9199,23 +9199,23 @@
       "cover": "shared-assets/atlas-17.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 34,
-      "wordCount": 6749,
+      "estimatedMinutes": 35,
+      "wordCount": 6911,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-norway/course.json",
       "fileIndex": "courses/atlas-norway/files.json",
-      "sha256": "3f60985af7c1e3ee12a1dab2f9d99826ebe12fe52662cde891ad8fd0c604cc7c",
-      "downloadBytes": 121404
+      "sha256": "0dc05dc7dcbbe01fa729709817c13985939bde1d126f782a5bcdd9a80c29932d",
+      "downloadBytes": 122755
     },
     {
       "id": "course-atlas-switzerland",
       "title": "Switzerland · Country profile",
       "description": "How did landlocked Switzerland gain a route to the North Sea? Switzerland occupies part of the Alps and the plateau between the mountains and the Jura.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9225,23 +9225,23 @@
       "cover": "shared-assets/atlas-18.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6809,
+      "estimatedMinutes": 36,
+      "wordCount": 7005,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-switzerland/course.json",
       "fileIndex": "courses/atlas-switzerland/files.json",
-      "sha256": "8504a9d9d7d0430e4729b0a1cdb4abbf48a03ddbf154be5c549f8c4fc9e300b1",
-      "downloadBytes": 96323
+      "sha256": "b5e5d5806ea40b29ccc869a393b1e6d353934e435278563c777f32d234ed6448",
+      "downloadBytes": 98215
     },
     {
       "id": "course-atlas-ukraine",
       "title": "Ukraine · Country profile",
       "description": "How does access to the Black Sea shape life on farms far inland? Ukraine stretches from the Carpathian Mountains across fertile plains toward the Black Sea.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9251,23 +9251,23 @@
       "cover": "shared-assets/atlas-19.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6854,
+      "estimatedMinutes": 36,
+      "wordCount": 7050,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-ukraine/course.json",
       "fileIndex": "courses/atlas-ukraine/files.json",
-      "sha256": "dc04fa42bc491ceee3bf32808f48c4782fd6262f33889055fe1830bb39d1e111",
-      "downloadBytes": 108728
+      "sha256": "96440491199aae3b22378e40f3941984897dacddd488fc70673f237dddc8a037",
+      "downloadBytes": 110644
     },
     {
       "id": "course-atlas-russia",
       "title": "Russia · Country profile",
       "description": "How has Russia’s immense size shaped its ability to sell energy? Russia spans northern Eurasia from the Baltic region to the Pacific.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9277,23 +9277,23 @@
       "cover": "shared-assets/atlas-20.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7020,
+      "estimatedMinutes": 37,
+      "wordCount": 7204,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-russia/course.json",
       "fileIndex": "courses/atlas-russia/files.json",
-      "sha256": "1485df3c42d53ce45094d66e4979b427ea1b7f1d87f22443f0069e5473d5b4c8",
-      "downloadBytes": 151658
+      "sha256": "ee655a3c4b4101b6f8f950a963282a4e9d8f25948ff7cc4dea375f068910ad38",
+      "downloadBytes": 153115
     },
     {
       "id": "course-atlas-turkey",
       "title": "Turkey · Country profile",
       "description": "How did a city spanning two continents come to influence an entire sea? Turkey spans Anatolia and a smaller part of southeastern Europe.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9303,23 +9303,23 @@
       "cover": "shared-assets/atlas-21.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 34,
-      "wordCount": 6769,
+      "estimatedMinutes": 35,
+      "wordCount": 6944,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-turkey/course.json",
       "fileIndex": "courses/atlas-turkey/files.json",
-      "sha256": "6534e3a76abc3fef8874429bdf30885bca839ee3e6d01478e7f4593046fc4043",
-      "downloadBytes": 123830
+      "sha256": "c01e63e6f092d552ac74b2fb3ecbd90526ff49ebf8018cc53557b0eead45d6a6",
+      "downloadBytes": 125256
     },
     {
       "id": "course-atlas-kazakhstan",
       "title": "Kazakhstan · Country profile",
       "description": "How does a country at the heart of Eurasia sell oil across an ocean it cannot reach? Kazakhstan stretches across the Eurasian steppe between Russia and China.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9330,22 +9330,22 @@
       "chapterCount": 6,
       "lessonCount": 6,
       "estimatedMinutes": 35,
-      "wordCount": 6817,
+      "wordCount": 6979,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-kazakhstan/course.json",
       "fileIndex": "courses/atlas-kazakhstan/files.json",
-      "sha256": "ec99aff1e980e22f7e759d86b9413ad9ef2c613ea3763f0ee89e7f0fe9577cdc",
-      "downloadBytes": 113382
+      "sha256": "a0efe45dd8399b11d38ca7bd6dd1752ce762661e3dca8e5f2cf6d5277b9b55e2",
+      "downloadBytes": 114744
     },
     {
       "id": "course-atlas-iran",
       "title": "Iran · Country profile",
       "description": "How can a country with enormous natural gas fields struggle to keep homes and factories supplied? Iran occupies a high plateau between the Caspian Sea and the Persian Gulf.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9355,23 +9355,23 @@
       "cover": "shared-assets/atlas-23.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6847,
+      "estimatedMinutes": 36,
+      "wordCount": 7012,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-iran/course.json",
       "fileIndex": "courses/atlas-iran/files.json",
-      "sha256": "c33471fa820ea17f691408808cd4b1e0bf1e65c5833c26a9ea65daba6feacce8",
-      "downloadBytes": 128257
+      "sha256": "2f8d83e64a2ea26153fe459fab09993c88a427e9b1962280c9a01b39bee00d50",
+      "downloadBytes": 129637
     },
     {
       "id": "course-atlas-israel",
       "title": "Israel · Country profile",
       "description": "How did finding gas beneath the Mediterranean change Israel’s place in the region? Israel lies on the eastern Mediterranean, with a densely settled coastal plain, inland hills and the arid Negev to the south.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9381,23 +9381,23 @@
       "cover": "shared-assets/atlas-24.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6917,
+      "estimatedMinutes": 36,
+      "wordCount": 7091,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-israel/course.json",
       "fileIndex": "courses/atlas-israel/files.json",
-      "sha256": "9d8d2fb44fcf8606c06227c6dc2a66c33e04fe04bd76b99f75af5938d738eeaa",
-      "downloadBytes": 95884
+      "sha256": "23f2c7f2488a6ccd74a9e809c26383f94ec083d81a1bf8fd3659e6bffbe91d31",
+      "downloadBytes": 97341
     },
     {
       "id": "course-atlas-saudi-arabia",
       "title": "Saudi Arabia · Country profile",
       "description": "How did oil change what Saudi Arabia could afford to build? Saudi Arabia occupies much of the Arabian Peninsula.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9407,23 +9407,23 @@
       "cover": "shared-assets/atlas-25.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6891,
+      "estimatedMinutes": 36,
+      "wordCount": 7057,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-saudi-arabia/course.json",
       "fileIndex": "courses/atlas-saudi-arabia/files.json",
-      "sha256": "19f894496558a5af15e7401388f6d466f0320f541efc250dab3b634cc388acba",
-      "downloadBytes": 112659
+      "sha256": "a88731956467cb7a43c51c91c42dbabde63a0582b418ed20c3fba75668eb3c5f",
+      "downloadBytes": 114068
     },
     {
       "id": "course-atlas-united-arab-emirates",
       "title": "United Arab Emirates · Country profile",
       "description": "How did neighboring emirates build different economies within one country? The United Arab Emirates brings together seven emirates on the Arabian Peninsula.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9433,23 +9433,23 @@
       "cover": "shared-assets/atlas-26.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 34,
-      "wordCount": 6775,
+      "estimatedMinutes": 35,
+      "wordCount": 6932,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-united-arab-emirates/course.json",
       "fileIndex": "courses/atlas-united-arab-emirates/files.json",
-      "sha256": "fd42ac5f55b55fb72f592fb2b518da3dbd1fc14ee99e1b1966410262cc8e6479",
-      "downloadBytes": 97059
+      "sha256": "6bdab27df0e59255b35e96ff39aabe4070eb5004b8f5e1f4c29d3257ad549210",
+      "downloadBytes": 98444
     },
     {
       "id": "course-atlas-qatar",
       "title": "Qatar · Country profile",
       "description": "How did a small peninsula become a major supplier of energy to distant countries? Qatar is a small peninsula extending from Arabia into the Persian Gulf.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9459,23 +9459,23 @@
       "cover": "shared-assets/atlas-27.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6949,
+      "estimatedMinutes": 36,
+      "wordCount": 7121,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-qatar/course.json",
       "fileIndex": "courses/atlas-qatar/files.json",
-      "sha256": "f5ca4a044bfa48ccfdf674b28ff419ad7e08dec9e94b9e2038fcf5f5e3216b75",
-      "downloadBytes": 82369
+      "sha256": "6a2e08709e1ede31cc909a9c3402a345f22c4db9261458149cc23968b2d8d4ef",
+      "downloadBytes": 83752
     },
     {
       "id": "course-atlas-iraq",
       "title": "Iraq · Country profile",
       "description": "Why can a country rich in oil struggle to keep the lights on? The Tigris and Euphrates cross Iraq on their way toward the Persian Gulf.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9485,23 +9485,23 @@
       "cover": "shared-assets/atlas-28.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6843,
+      "estimatedMinutes": 36,
+      "wordCount": 7010,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-iraq/course.json",
       "fileIndex": "courses/atlas-iraq/files.json",
-      "sha256": "fe7da9f66d722723b2e11a1538e201799fb9534766913ddf0f7e09570a74c682",
-      "downloadBytes": 103468
+      "sha256": "dad139bd5e81483bd62df5e7a2a71daab2e57d2fa30b6e2860bef8a769af6c55",
+      "downloadBytes": 104852
     },
     {
       "id": "course-atlas-egypt",
       "title": "Egypt · Country profile",
       "description": "How did two waterways come to play such different roles in Egypt’s fortunes? Most of Egypt is desert.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9511,23 +9511,23 @@
       "cover": "shared-assets/atlas-29.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6966,
+      "estimatedMinutes": 36,
+      "wordCount": 7158,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-egypt/course.json",
       "fileIndex": "courses/atlas-egypt/files.json",
-      "sha256": "9de5bce93fe20a9f562b96a865220269293cd6ef6195c3839cd8e3b8547483e3",
-      "downloadBytes": 95216
+      "sha256": "b5a0f7d8a2899aa7e7381113b661f073bc45f68019c5461000761120428830a2",
+      "downloadBytes": 97042
     },
     {
       "id": "course-atlas-china",
       "title": "China · Country profile",
       "description": "How did China become the workshop of the world, and how much of each sale stays there? China’s eastern plains face the Pacific, while mountains and deserts separate much of the interior from the coast.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9537,23 +9537,23 @@
       "cover": "shared-assets/atlas-30.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7132,
+      "estimatedMinutes": 37,
+      "wordCount": 7332,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-china/course.json",
       "fileIndex": "courses/atlas-china/files.json",
-      "sha256": "cd1533094a1e28033bf8051c1b3ed203002d9dbcc2d3e7db85107c87df5dbd41",
-      "downloadBytes": 139738
+      "sha256": "dc73a91eda94d20e24a3d953854efd54313069ba131319091c249b52a6082eb0",
+      "downloadBytes": 141624
     },
     {
       "id": "course-atlas-taiwan",
       "title": "Taiwan · Country profile",
       "description": "How did an island off the coast of China become central to the world’s electronics? Taiwan lies off the southeastern coast of mainland China.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9563,23 +9563,23 @@
       "cover": "shared-assets/atlas-31.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 33,
-      "wordCount": 6488,
+      "estimatedMinutes": 34,
+      "wordCount": 6620,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-taiwan/course.json",
       "fileIndex": "courses/atlas-taiwan/files.json",
-      "sha256": "c8341a48beac3fc29bb1d41eff251086497cbdad906bb3d672ea3545c59bc89c",
-      "downloadBytes": 79929
+      "sha256": "1861330c4a38d8b49eb6f274d5d2dce735e41f0ed8d95c125d81238ec7214043",
+      "downloadBytes": 81229
     },
     {
       "id": "course-atlas-japan",
       "title": "Japan · Country profile",
       "description": "How did a mountainous island nation become an industrial power with so little domestic fuel? Japan is a mountainous island chain off the eastern coast of Asia.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9589,23 +9589,23 @@
       "cover": "shared-assets/atlas-32.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6971,
+      "estimatedMinutes": 36,
+      "wordCount": 7163,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-japan/course.json",
       "fileIndex": "courses/atlas-japan/files.json",
-      "sha256": "ee705f7bbadb3d2602fca712cb8245772a5b7328a181f29caa7008b476fcafe5",
-      "downloadBytes": 102739
+      "sha256": "9c047d9522b49043aea100c558ac5b6bb7dc063d6d2c5a706f8d30d018d3705c",
+      "downloadBytes": 104538
     },
     {
       "id": "course-atlas-north-korea",
       "title": "North Korea · Country profile",
       "description": "What can we learn about North Korea when so little information leaves the country? North Korea occupies the northern part of the Korean Peninsula, bordering China, Russia and South Korea.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9616,22 +9616,22 @@
       "chapterCount": 6,
       "lessonCount": 6,
       "estimatedMinutes": 35,
-      "wordCount": 6874,
+      "wordCount": 6990,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-north-korea/course.json",
       "fileIndex": "courses/atlas-north-korea/files.json",
-      "sha256": "192b101a6432920718fcda3f4aea8c9e261a455546a891627902a4f4536a3db4",
-      "downloadBytes": 95276
+      "sha256": "347721c58d7621134473993152d33ef07ee93164ae96a694dbae9a201fe724c7",
+      "downloadBytes": 96321
     },
     {
       "id": "course-atlas-south-korea",
       "title": "South Korea · Country profile",
       "description": "How did South Korea transform itself from a war-torn nation into one of the world’s most advanced industrial economies? When fighting in the Korean War halted in 1953, much of South Korea lay in ruins.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9641,23 +9641,23 @@
       "cover": "shared-assets/atlas-34.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7093,
+      "estimatedMinutes": 37,
+      "wordCount": 7272,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-south-korea/course.json",
       "fileIndex": "courses/atlas-south-korea/files.json",
-      "sha256": "6bf154bd50a1aa95edb066e981a6c27dee1ce7c603dededeeb330e67427e267a",
-      "downloadBytes": 110241
+      "sha256": "e2c6f215e52e5e7534751616dda25fb72457039b1811a9ea4ce418016a971800",
+      "downloadBytes": 111693
     },
     {
       "id": "course-atlas-singapore",
       "title": "Singapore · Country profile",
       "description": "How did a small island with few natural resources become a hub of world trade? Singapore occupies a small island at the southern end of the Malay Peninsula.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9667,23 +9667,23 @@
       "cover": "shared-assets/atlas-35.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6861,
+      "estimatedMinutes": 36,
+      "wordCount": 7061,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-singapore/course.json",
       "fileIndex": "courses/atlas-singapore/files.json",
-      "sha256": "aec10b1aaf220c88bc71f4881be53a9503952aed76396d3879bd2a804c7c6156",
-      "downloadBytes": 94516
+      "sha256": "b5126ad3f6992f197f3bfe331ea0db495582b9e2344c55d1ea682b3eef12ad48",
+      "downloadBytes": 96133
     },
     {
       "id": "course-atlas-vietnam",
       "title": "Vietnam · Country profile",
       "description": "How did Vietnam’s farming regions become part of global manufacturing? Vietnam follows a long coastline between the Red River delta in the north and the Mekong delta in the south.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9693,23 +9693,23 @@
       "cover": "shared-assets/atlas-36.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6906,
+      "estimatedMinutes": 36,
+      "wordCount": 7104,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-vietnam/course.json",
       "fileIndex": "courses/atlas-vietnam/files.json",
-      "sha256": "f9f83d7a8c23c2f9216e3c7ee4f09284c1d9d2cb1802ab960ba092e145699858",
-      "downloadBytes": 129679
+      "sha256": "6095c5fe2d9b684503f46d65ff98ef9616f56869118ad8792781d8ea21ccc60d",
+      "downloadBytes": 131698
     },
     {
       "id": "course-atlas-indonesia",
       "title": "Indonesia · Country profile",
       "description": "What holds a country of thousands of islands together? Indonesia spans an island chain between the Indian and Pacific oceans.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9719,23 +9719,23 @@
       "cover": "shared-assets/atlas-37.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 34,
-      "wordCount": 6773,
+      "estimatedMinutes": 35,
+      "wordCount": 6939,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-indonesia/course.json",
       "fileIndex": "courses/atlas-indonesia/files.json",
-      "sha256": "7c7798a5afed8138e79b456f2b38825a7c9f23785e96b28e87b501d251afd085",
-      "downloadBytes": 133417
+      "sha256": "b2073e22150c7bbbfb8df16c51b2362ce7efa1b93ff30e52e8051e02de103c57",
+      "downloadBytes": 134774
     },
     {
       "id": "course-atlas-philippines",
       "title": "Philippines · Country profile",
       "description": "How do Filipinos working overseas shape life back home? The Philippines is an archipelago in the western Pacific.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9745,23 +9745,23 @@
       "cover": "shared-assets/atlas-38.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 34,
-      "wordCount": 6769,
+      "estimatedMinutes": 35,
+      "wordCount": 6939,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-philippines/course.json",
       "fileIndex": "courses/atlas-philippines/files.json",
-      "sha256": "59d1ad9f4d6a60ecd76e2791e68b82f4b9cf508bbb4a34d4f9b11f63146da232",
-      "downloadBytes": 116005
+      "sha256": "5185a7abf97c4e233c041971e79609f208eb13d9e870d2f004d61373ee070fa3",
+      "downloadBytes": 117466
     },
     {
       "id": "course-atlas-malaysia",
       "title": "Malaysia · Country profile",
       "description": "How did a trading island off Malaysia become part of the global chip industry? Malaysia has two main regions separated by the South China Sea.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9771,23 +9771,23 @@
       "cover": "shared-assets/atlas-39.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6981,
+      "estimatedMinutes": 36,
+      "wordCount": 7156,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-malaysia/course.json",
       "fileIndex": "courses/atlas-malaysia/files.json",
-      "sha256": "a0c2518f57e1e1c87fd71da9432ec4f2d028ba2bb4992616dddad8e0c3b658da",
-      "downloadBytes": 122584
+      "sha256": "5c3e8284c57f57f0796ed6e08d8da012afdc14a22ae3e2126df5d686c1a152fb",
+      "downloadBytes": 124011
     },
     {
       "id": "course-atlas-india",
       "title": "India · Country profile",
       "description": "How did India become a major exporter of work that can travel without a ship? The Himalayas rise along India’s north, the Ganges plain stretches eastward, and a broad peninsula reaches into the Indian Ocean.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9797,23 +9797,23 @@
       "cover": "shared-assets/atlas-40.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7045,
+      "estimatedMinutes": 37,
+      "wordCount": 7222,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-india/course.json",
       "fileIndex": "courses/atlas-india/files.json",
-      "sha256": "060c4787d307a2fe89c5588f10b2fcaa097834968a4c0315cc8e35ac0a3ee053",
-      "downloadBytes": 140430
+      "sha256": "532f2c49392473f4754728ebcf1bd5b95edc0c58ebc480ff51d87647f755dc59",
+      "downloadBytes": 141839
     },
     {
       "id": "course-atlas-pakistan",
       "title": "Pakistan · Country profile",
       "description": "How does water from the mountains connect Pakistani farmers to clothing stores abroad? The Indus River runs from mountain country in the north toward the Arabian Sea.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9823,23 +9823,23 @@
       "cover": "shared-assets/atlas-41.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7110,
+      "estimatedMinutes": 37,
+      "wordCount": 7302,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-pakistan/course.json",
       "fileIndex": "courses/atlas-pakistan/files.json",
-      "sha256": "df40c50f290aaef93c86a9f736cb3cb5512914e09c58b2327ef29224c5ec7858",
-      "downloadBytes": 116537
+      "sha256": "3b6a58c8a1c52c363fef076ffd259ef91074d5c1ad6991b1ec141bf5370a88b8",
+      "downloadBytes": 118444
     },
     {
       "id": "course-atlas-bangladesh",
       "title": "Bangladesh · Country profile",
       "description": "How did a country built by rivers become a global center of clothing production? Bangladesh lies where great rivers descending from the Himalayas spread across a low plain before reaching the Bay of Bengal.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9849,23 +9849,23 @@
       "cover": "shared-assets/atlas-42.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6986,
+      "estimatedMinutes": 36,
+      "wordCount": 7153,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-bangladesh/course.json",
       "fileIndex": "courses/atlas-bangladesh/files.json",
-      "sha256": "7e9310495195739cda27ecad8ebb8f3341ba13d1e05ea8c1f43e7615abd16969",
-      "downloadBytes": 105772
+      "sha256": "3bed84545e1d9d2c9ec64cac73a1ed31eff9f88aa6c6ab47d562e2cf87c17173",
+      "downloadBytes": 107179
     },
     {
       "id": "course-atlas-nigeria",
       "title": "Nigeria · Country profile",
       "description": "How can an oil-producing country still depend on imported fuel? Nigeria stretches from the Gulf of Guinea through the valleys of the Niger and Benue into the drier north.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9875,23 +9875,23 @@
       "cover": "shared-assets/atlas-43.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6990,
+      "estimatedMinutes": 36,
+      "wordCount": 7154,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-nigeria/course.json",
       "fileIndex": "courses/atlas-nigeria/files.json",
-      "sha256": "e741bdf2dc39549955e0fc987909c5943f1651ac926525e8da1ca2b26f10c33c",
-      "downloadBytes": 107127
+      "sha256": "c44c17e8e4501dfadfeae2cc4b4ea84f31b932f727b04d6bf97f3c5fb74db20d",
+      "downloadBytes": 108492
     },
     {
       "id": "course-atlas-ethiopia",
       "title": "Ethiopia · Country profile",
       "description": "How does a highland nation reach the world after losing its coastline? Ethiopia rises from the lowlands of the Horn of Africa into a highland interior where farming communities and kingdoms developed over centuries.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9901,23 +9901,23 @@
       "cover": "shared-assets/atlas-44.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 34,
-      "wordCount": 6780,
+      "estimatedMinutes": 35,
+      "wordCount": 6954,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-ethiopia/course.json",
       "fileIndex": "courses/atlas-ethiopia/files.json",
-      "sha256": "e4f1fc7fb858e23820a1cc49bec948a1915d030b9d149b257d69d830ec57aa35",
-      "downloadBytes": 103010
+      "sha256": "625c422a3623eb5a67b259393a70785da2c3027234448f9d1a24d5f0ffaaee65",
+      "downloadBytes": 104493
     },
     {
       "id": "course-atlas-south-africa",
       "title": "South Africa · Country profile",
       "description": "How did mineral discoveries reshape South Africa, and what still stands between its mines and the world? South Africa wraps around the southern tip of the continent.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9927,23 +9927,23 @@
       "cover": "shared-assets/atlas-45.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6882,
+      "estimatedMinutes": 36,
+      "wordCount": 7076,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-south-africa/course.json",
       "fileIndex": "courses/atlas-south-africa/files.json",
-      "sha256": "11678cfb4592401f4509ec30f6e8139977cde673e6a86f71005abe59add38f42",
-      "downloadBytes": 85818
+      "sha256": "d4d22ce6bcd857d4cf7ec3eb26d5f6596809e2fcdedbb07c4102d42abf92e273",
+      "downloadBytes": 87849
     },
     {
       "id": "course-atlas-kenya",
       "title": "Kenya · Country profile",
       "description": "How did a port on Kenya’s coast become a gateway for inland Africa? Kenya rises from the Indian Ocean coast to a highland interior crossed by the Great Rift Valley.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9954,22 +9954,22 @@
       "chapterCount": 6,
       "lessonCount": 6,
       "estimatedMinutes": 36,
-      "wordCount": 7029,
+      "wordCount": 7200,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-kenya/course.json",
       "fileIndex": "courses/atlas-kenya/files.json",
-      "sha256": "6af10a7fea56394d90415e0668f04a26e1549aded466ff658760d40af8cbe14f",
-      "downloadBytes": 96646
+      "sha256": "dd2a82c4f9f202e0425962404c418c472f0c898cceca15683e4749b5951aa328",
+      "downloadBytes": 98063
     },
     {
       "id": "course-atlas-democratic-republic-of-the-congo",
       "title": "Democratic Republic of the Congo · Country profile",
       "description": "Why do some of Congo’s richest mining towns look beyond their own borders to reach the sea? The Democratic Republic of the Congo occupies much of central Africa’s immense Congo River basin.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -9979,23 +9979,23 @@
       "cover": "shared-assets/atlas-47.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7162,
+      "estimatedMinutes": 37,
+      "wordCount": 7344,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-democratic-republic-of-the-congo/course.json",
       "fileIndex": "courses/atlas-democratic-republic-of-the-congo/files.json",
-      "sha256": "869e49c314ba70cc94e1d31a184d014621251da46f5039e2414aa8f1599ff106",
-      "downloadBytes": 121276
+      "sha256": "bac12d4d80029b38ce331565675c2463567820b5946835e2b4bab10a06ecff3d",
+      "downloadBytes": 122826
     },
     {
       "id": "course-atlas-morocco",
       "title": "Morocco · Country profile",
       "description": "How did a narrow stretch of sea help Morocco build a car industry? Morocco occupies Africa’s northwestern corner, where the Atlantic meets the Mediterranean.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10005,23 +10005,23 @@
       "cover": "shared-assets/atlas-48.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6945,
+      "estimatedMinutes": 36,
+      "wordCount": 7123,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-morocco/course.json",
       "fileIndex": "courses/atlas-morocco/files.json",
-      "sha256": "d7ea1b77afab2851f9af8b3db395363127f4f26174461606ad063fc7f6323c73",
-      "downloadBytes": 97969
+      "sha256": "c9e2e9c62366fedb41d5544425414fe80bcd265533b9975d235bc1469d0e0cbc",
+      "downloadBytes": 99404
     },
     {
       "id": "course-atlas-australia",
       "title": "Australia · Country profile",
       "description": "How did Australia’s remote western coast become so closely tied to East Asia? Australia occupies a continent between the Indian and Pacific oceans.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10031,23 +10031,23 @@
       "cover": "shared-assets/atlas-49.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6975,
+      "estimatedMinutes": 36,
+      "wordCount": 7149,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-australia/course.json",
       "fileIndex": "courses/atlas-australia/files.json",
-      "sha256": "5637fc79da66c13da256f89bcb57f94c2e419fa40347c105058d2db46b76c103",
-      "downloadBytes": 104210
+      "sha256": "8f27c01920e8910a1adee3a96233fde03e37bcd29fc0d1f2dde9ecaed056dc12",
+      "downloadBytes": 105641
     },
     {
       "id": "course-atlas-new-zealand",
       "title": "New Zealand · Country profile",
       "description": "How did farmers in the South Pacific find customers on the other side of the world? New Zealand lies in the southwestern Pacific, separated from Australia by the Tasman Sea.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10057,23 +10057,23 @@
       "cover": "shared-assets/atlas-50.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6942,
+      "estimatedMinutes": 36,
+      "wordCount": 7123,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-new-zealand/course.json",
       "fileIndex": "courses/atlas-new-zealand/files.json",
-      "sha256": "820a6f806ea8f13573cb153bf639c9cac8bfa657bd2d9499b009c7a10d031510",
-      "downloadBytes": 85747
+      "sha256": "13dc9a07d237209e885064e0e3c9b177c8cdb47fae6ede93c8fb3cc7d7dc9a29",
+      "downloadBytes": 87227
     },
     {
       "id": "course-atlas-panama",
       "title": "Panama · Country profile",
       "description": "Why does the journey between two oceans depend on rain? Panama forms the narrow land bridge joining Central and South America.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10083,23 +10083,23 @@
       "cover": "shared-assets/atlas-51.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 34,
-      "wordCount": 6792,
+      "estimatedMinutes": 35,
+      "wordCount": 6988,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-panama/course.json",
       "fileIndex": "courses/atlas-panama/files.json",
-      "sha256": "fb124d7627570c058be5e9a7b77f1ed6d491fd204d58cac551c62cca8f69e675",
-      "downloadBytes": 98164
+      "sha256": "0479f000adb2d1cb8de256ecff7f0a4be8ca814c369bd0ddac98e7ab4d5a3f00",
+      "downloadBytes": 100019
     },
     {
       "id": "course-atlas-netherlands",
       "title": "Netherlands · Country profile",
       "description": "How did a small country at the mouths of Europe’s rivers become a giant of trade? The Netherlands lies at the mouths of great rivers flowing into the North Sea.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10109,23 +10109,23 @@
       "cover": "shared-assets/atlas-52.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6992,
+      "estimatedMinutes": 36,
+      "wordCount": 7166,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-netherlands/course.json",
       "fileIndex": "courses/atlas-netherlands/files.json",
-      "sha256": "d9c26ab1c9130374cce249c65a31d1bbf78f69f67f157b55ecdef44825b5d182",
-      "downloadBytes": 152700
+      "sha256": "fd8985866cf78e667595153fe601c91b09421b552e70f818dc1f76136af79d9b",
+      "downloadBytes": 154099
     },
     {
       "id": "course-atlas-spain",
       "title": "Spain · Country profile",
       "description": "How does Spain make a living from sunshine in two very different ways? Spain occupies most of the Iberian Peninsula, where a high central plateau meets Atlantic and Mediterranean coastlines.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10135,23 +10135,23 @@
       "cover": "shared-assets/atlas-53.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6909,
+      "estimatedMinutes": 36,
+      "wordCount": 7085,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-spain/course.json",
       "fileIndex": "courses/atlas-spain/files.json",
-      "sha256": "e60b2d5a0349708a9ec2d6c6f90a49f3929d8a33b75ff5f3393d603feda2d75c",
-      "downloadBytes": 100594
+      "sha256": "e5b1c6330420ff002d27637a110a5f376f1d36c7a01c01e636c293fbe49a9c9f",
+      "downloadBytes": 102009
     },
     {
       "id": "course-atlas-italy",
       "title": "Italy · Country profile",
       "description": "How did towns of small workshops become global manufacturing centers? Italy extends from the Alps into the Mediterranean.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10162,22 +10162,22 @@
       "chapterCount": 6,
       "lessonCount": 6,
       "estimatedMinutes": 36,
-      "wordCount": 7021,
+      "wordCount": 7197,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-italy/course.json",
       "fileIndex": "courses/atlas-italy/files.json",
-      "sha256": "02f54a56c7d141742a8195504d2938bb5f7fc8381682e544045845807d78dea5",
-      "downloadBytes": 141510
+      "sha256": "0893029a25bb72aa193ae6a6c61e59b80f975df8c8792659bc9e94e7640354c5",
+      "downloadBytes": 142926
     },
     {
       "id": "course-atlas-sweden",
       "title": "Sweden · Country profile",
       "description": "How did Sweden connect the power of northern rivers to cities in the south? Sweden stretches from farmland close to Denmark to forests and rivers above the Arctic Circle.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10187,23 +10187,23 @@
       "cover": "shared-assets/atlas-55.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6964,
+      "estimatedMinutes": 36,
+      "wordCount": 7134,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-sweden/course.json",
       "fileIndex": "courses/atlas-sweden/files.json",
-      "sha256": "ffba4f0ef8f38205f62ee86470d694384a7e51aef726fb6a7faab52dbd524e9a",
-      "downloadBytes": 130273
+      "sha256": "82e9a48585def0ba7392de4c666713f92720d74bb6be10e45af9e645ef7021e3",
+      "downloadBytes": 131672
     },
     {
       "id": "course-atlas-finland",
       "title": "Finland · Country profile",
       "description": "How has Finland made a living between forests, a long land border and a winter sea? Finland lies between Sweden and Russia, with forests and lakes stretching north from the Baltic coast.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10213,23 +10213,23 @@
       "cover": "shared-assets/atlas-56.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6963,
+      "estimatedMinutes": 36,
+      "wordCount": 7143,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-finland/course.json",
       "fileIndex": "courses/atlas-finland/files.json",
-      "sha256": "2d5c3e5234ec38179f62306332cbd18dd44701aa4bf3d55e4b13ee97cce24c49",
-      "downloadBytes": 119528
+      "sha256": "99294d803677ae212e356927b3290a2592794c2701c1655597728d2c8b092b1f",
+      "downloadBytes": 120991
     },
     {
       "id": "course-atlas-greece",
       "title": "Greece · Country profile",
       "description": "How did a mountainous country of islands and peninsulas become a global shipping power? Greece lies at the southern end of the Balkan Peninsula, where mountain ridges give way to sheltered bays and islands spread across the Aegean.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10239,23 +10239,23 @@
       "cover": "shared-assets/atlas-57.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6917,
+      "estimatedMinutes": 36,
+      "wordCount": 7091,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-greece/course.json",
       "fileIndex": "courses/atlas-greece/files.json",
-      "sha256": "8ed639bbeea944b1fc2be5b62bbbd13aa159eacb60d8f52b81825227c020f105",
-      "downloadBytes": 122206
+      "sha256": "03edc6f54f3fbc6ee66571c88c3d79565b25348b63e2f5af7e3c713c336a9c52",
+      "downloadBytes": 123625
     },
     {
       "id": "course-atlas-thailand",
       "title": "Thailand · Country profile",
       "description": "How did flooding in Thailand interrupt production on other continents? Thailand’s central plain follows the Chao Phraya River toward Bangkok and the Gulf of Thailand.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10265,23 +10265,23 @@
       "cover": "shared-assets/atlas-58.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 36,
-      "wordCount": 7094,
+      "estimatedMinutes": 37,
+      "wordCount": 7292,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-thailand/course.json",
       "fileIndex": "courses/atlas-thailand/files.json",
-      "sha256": "5bce8dbe0314f028f3178d104e3fc4dbe881744f4fd35edb46881247e9e2bf78",
-      "downloadBytes": 122191
+      "sha256": "b0b12275332a7497c6917ab8251e627993cf3a4f1d926ea0830fc7e207ac6355",
+      "downloadBytes": 124200
     },
     {
       "id": "course-atlas-oman",
       "title": "Oman · Country profile",
       "description": "How did Oman’s position on the Arabian Sea shape its fortunes? Oman faces the Arabian Sea and the Gulf of Oman, with mountains separating coastal communities from a dry interior.",
       "kind": "course",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "disciplineIds": [
         "discipline-atlas"
       ],
@@ -10291,16 +10291,16 @@
       "cover": "shared-assets/atlas-59.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 35,
-      "wordCount": 6897,
+      "estimatedMinutes": 36,
+      "wordCount": 7060,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/atlas-oman/course.json",
       "fileIndex": "courses/atlas-oman/files.json",
-      "sha256": "92a4983936eb01c1dfe3dcf8cba9a7dcb4a62736b49da9f7cc57d148b2051989",
-      "downloadBytes": 96445
+      "sha256": "379d5f17c4c51f5043044790b6598adb9072fb471afc864842b39d7568716658",
+      "downloadBytes": 97770
     },
     {
       "id": "course-study-vacuum-tube-transportation",

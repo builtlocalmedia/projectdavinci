@@ -154,5 +154,17 @@
     "lessonId": "lesson-atlas-france-006",
     "label": "World Bank WDI • Consumer price inflation",
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=FRA"
+  },
+  {
+    "id": "source-atlas-france-006-exposure",
+    "lessonId": "lesson-atlas-france-006",
+    "label": "World Bank • Exports of goods and services",
+    "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=FRA"
+  },
+  {
+    "id": "source-atlas-france-006-risk-11",
+    "lessonId": "lesson-atlas-france-006",
+    "label": "RTE • French electricity system in 2022",
+    "url": "https://assets.rte-france.com/analyse-et-donnees/2023-08/Bilan%20%C3%A9lectrique%202022%20rapport%20GB_version_finale%20%282%29.pdf"
   }
 ]

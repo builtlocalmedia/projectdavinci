@@ -154,5 +154,35 @@
     "lessonId": "lesson-atlas-canada-006",
     "label": "World Bank WDI • Consumer price inflation",
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-006-exposure",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "World Bank • Exports of goods and services",
+    "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CAN"
+  },
+  {
+    "id": "source-atlas-canada-006-risk-0",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "OECD • Canadian housing and productivity",
+    "url": "https://www.oecd.org/en/topics/sub-issues/economic-surveys/canada-economic-snapshot.html"
+  },
+  {
+    "id": "source-atlas-canada-006-risk-1",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "Bank of Canada • Mortgage renewals and household finances",
+    "url": "https://www.bankofcanada.ca/publications/financial-stability-report/financial-stability-report-2026/households/"
+  },
+  {
+    "id": "source-atlas-canada-006-risk-2",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "Global Affairs Canada • Arctic communities and sovereignty",
+    "url": "https://international.canada.ca/en/global-affairs/campaigns/canada-arctic"
+  },
+  {
+    "id": "source-atlas-canada-006-risk-3",
+    "lessonId": "lesson-atlas-canada-006",
+    "label": "Canadian National • Grain transport after the 2021 floods",
+    "url": "https://www.cn.ca/-/media/files/your-industry/documents-grain/grain-plan/english/grainplan-update-2022-01-en.pdf"
   }
 ]

@@ -160,5 +160,17 @@
     "lessonId": "lesson-atlas-japan-006",
     "label": "World Bank WDI • Consumer price inflation",
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JPN"
+  },
+  {
+    "id": "source-atlas-japan-006-exposure",
+    "lessonId": "lesson-atlas-japan-006",
+    "label": "World Bank • Imports of goods and services",
+    "url": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=JPN"
+  },
+  {
+    "id": "source-atlas-japan-006-risk-6",
+    "lessonId": "lesson-atlas-japan-006",
+    "label": "EIA • Reactor restarts and gas imports",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=61386"
   }
 ]

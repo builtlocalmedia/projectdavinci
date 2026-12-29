@@ -154,5 +154,17 @@
     "lessonId": "lesson-atlas-china-006",
     "label": "World Bank WDI • Consumer price inflation",
     "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CHN"
+  },
+  {
+    "id": "source-atlas-china-006-exposure",
+    "lessonId": "lesson-atlas-china-006",
+    "label": "World Bank • Exports of goods and services",
+    "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CHN"
+  },
+  {
+    "id": "source-atlas-china-006-risk-13",
+    "lessonId": "lesson-atlas-china-006",
+    "label": "IMF • Asia-Pacific housing markets",
+    "url": "https://www.elibrary.imf.org/abstract/journals/087/2022/020/article-A001-en.xml"
   }
 ]
