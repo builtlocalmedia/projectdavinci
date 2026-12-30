@@ -1,8 +1,20 @@
 [
   {
-    "id": "source-orbital-regimes-001",
-    "label": "www.starcom.spaceforce.mil",
-    "url": "https://www.starcom.spaceforce.mil/Portals/2/Space%20Force%20Doctrine%20Document%201%20The%20Space%20Force%20Training%20Slides.pdf#page=31",
+    "id": "source-orbital-regimes-001-p4-1",
+    "label": "ESA — Types of orbits, orbital geometry, period and altitude",
+    "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "lessonId": "lesson-orbital-regimes-001"
+  },
+  {
+    "id": "source-orbital-regimes-001-p4-2",
+    "label": "NASA — Gravity and Mechanics: acceleration and Kepler's third law",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/",
+    "lessonId": "lesson-orbital-regimes-001"
+  },
+  {
+    "id": "source-orbital-regimes-001-p4-3",
+    "label": "BIPM — SI defining constants including exact vacuum light speed",
+    "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
     "lessonId": "lesson-orbital-regimes-001"
   },
   {
@@ -12,39 +24,51 @@
     "lessonId": "lesson-orbital-regimes-002"
   },
   {
-    "id": "source-orbital-regimes-003",
-    "label": "guides.loc.gov",
-    "url": "https://guides.loc.gov/telecommunications-industry/industry-sectors/satellite-telecom",
-    "lessonId": "lesson-orbital-regimes-003"
-  },
-  {
-    "id": "source-orbital-regimes-004",
-    "label": "www.nasa.gov",
-    "url": "https://www.nasa.gov/headquarters/library/find/bibliographies/space-debris/",
-    "lessonId": "lesson-orbital-regimes-004"
-  },
-  {
-    "id": "source-orbital-regimes-001-reading-1",
-    "label": "Wikipedia contributors · Geostationary orbit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390646252",
-    "lessonId": "lesson-orbital-regimes-001"
-  },
-  {
     "id": "source-orbital-regimes-002-reading-1",
     "label": "Wikipedia contributors · Orbital mechanics (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390559681",
     "lessonId": "lesson-orbital-regimes-002"
   },
   {
-    "id": "source-orbital-regimes-003-reading-1",
-    "label": "Wikipedia contributors · Communications satellite (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393402491",
+    "id": "source-orbital-regimes-003-p4-1",
+    "label": "NASA historical report, communications and navigation programs, Telstar and Syncom, page 40 of PDF",
+    "url": "https://ntrs.nasa.gov/api/citations/19680025203/downloads/19680025203.pdf?attachment=true",
     "lessonId": "lesson-orbital-regimes-003"
   },
   {
-    "id": "source-orbital-regimes-004-reading-1",
-    "label": "Wikipedia contributors · Space debris (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392123538",
+    "id": "source-orbital-regimes-003-p4-2",
+    "label": "ESA, Types of orbits, geostationary altitude and orbital characteristics",
+    "url": "https://www.esa.int/cs/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "lessonId": "lesson-orbital-regimes-003"
+  },
+  {
+    "id": "source-orbital-regimes-003-p4-3",
+    "label": "NASA, State-of-the-Art Small Spacecraft Technology, ground data systems, link budget section",
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/02/11.soa-ground-data-systems-2023.pdf",
+    "lessonId": "lesson-orbital-regimes-003"
+  },
+  {
+    "id": "source-orbital-regimes-004-p4-1",
+    "label": "ESA Space Debris User Portal — environment statistics, November 2026 update and MASTER-8 February 2026 size estimates",
+    "url": "https://sdup.esoc.esa.int/discosweb/statistics/",
+    "lessonId": "lesson-orbital-regimes-004"
+  },
+  {
+    "id": "source-orbital-regimes-004-p4-2",
+    "label": "ESA — 2026 Space Environment Report, data through end 2025",
+    "url": "https://www.esa.int/articles/esa-space-environment-report-2026",
+    "lessonId": "lesson-orbital-regimes-004"
+  },
+  {
+    "id": "source-orbital-regimes-004-p4-3",
+    "label": "NASA-STD-8719.14C — process for limiting orbital debris",
+    "url": "https://www.nasa.gov/wp-content/uploads/2018/01/process_for_limiting_orbital_debris.pdf",
+    "lessonId": "lesson-orbital-regimes-004"
+  },
+  {
+    "id": "source-orbital-regimes-004-p4-4",
+    "label": "United Nations — long-term sustainability guidelines, 2019",
+    "url": "https://www.unoosa.org/oosa/en/informationfor/media/2019-unis-os-518.html",
     "lessonId": "lesson-orbital-regimes-004"
   }
 ]

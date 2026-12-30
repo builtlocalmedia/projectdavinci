@@ -3,7 +3,7 @@
   "title": "LEO constellations",
   "description": "Lower satellites shorten propagation delay but move rapidly relative to users.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4115,
+  "estimatedMinutes": 20,
+  "wordCount": 3907,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "LEO constellations",
       "markdown": "courses/leo-constellations/lessons/001.md",
       "sourceIds": [
-        "source-leo-constellations-001",
-        "source-leo-constellations-001-reading-1"
+        "source-leo-constellations-001-p4-1",
+        "source-leo-constellations-001-p4-2",
+        "source-leo-constellations-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-leo-constellations",
@@ -46,8 +47,9 @@
       "title": "Satellite communications",
       "markdown": "courses/leo-constellations/lessons/002.md",
       "sourceIds": [
-        "source-leo-constellations-002",
-        "source-leo-constellations-002-reading-1"
+        "source-leo-constellations-002-p4-1",
+        "source-leo-constellations-002-p4-2",
+        "source-leo-constellations-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellite-communications",
@@ -61,8 +63,10 @@
       "title": "Satellites in orbit",
       "markdown": "courses/leo-constellations/lessons/003.md",
       "sourceIds": [
-        "source-leo-constellations-003",
-        "source-leo-constellations-003-reading-1"
+        "source-leo-constellations-003-p4-1",
+        "source-leo-constellations-003-p4-2",
+        "source-leo-constellations-003-p4-3",
+        "source-leo-constellations-003-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellites-in-orbit",
@@ -76,8 +80,10 @@
       "title": "Space debris",
       "markdown": "courses/leo-constellations/lessons/004.md",
       "sourceIds": [
-        "source-leo-constellations-004",
-        "source-leo-constellations-004-reading-1"
+        "source-leo-constellations-004-p4-1",
+        "source-leo-constellations-004-p4-2",
+        "source-leo-constellations-004-p4-3",
+        "source-leo-constellations-004-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-debris",
@@ -92,7 +98,16 @@
     "course-atomic-clocks",
     "course-spectrum-allocation"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-connect-leo-period.png",
+    "shared-assets/p4-connect-leo-routes.png",
+    "shared-assets/p4-connect-satellite-chain.png",
+    "shared-assets/p4-connect-satellite-delay.png",
+    "shared-assets/p4-sys-orbit-forces.png",
+    "shared-assets/p4-sys-orbit-gravity.png",
+    "shared-assets/p4-sys-debris-scale.png",
+    "shared-assets/p4-sys-debris-stock.png"
+  ],
   "sources": "courses/leo-constellations/sources.json",
   "quizzes": "courses/leo-constellations/quizzes.json",
   "guideId": "discipline-connectivity"

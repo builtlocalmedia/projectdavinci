@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/geography-of-power-short/course.json",
-    "bytes": 3496,
-    "sha256": "a98eed955e36695a9d4d214dcff665d63a87bd84168ccf0e392a5bc100bbd3e6"
+    "bytes": 3775,
+    "sha256": "4a8d9df9557631be259b1d970eea1a1e21591ba358faf1aab38a920d9e0cef9a"
   },
   {
     "path": "courses/geography-of-power-short/lessons/001.md",
-    "bytes": 7379,
-    "sha256": "3796eb8a131ce0fc96b593db7f55f7ad45a2dde053988d9c05acfe44eb79d393"
+    "bytes": 5365,
+    "sha256": "5dbe10827b865e37d08baecb0d52b9b08d2ec49652b8cf5e15b364fb5905150f"
   },
   {
     "path": "courses/geography-of-power-short/lessons/002.md",
-    "bytes": 7423,
-    "sha256": "a7b59e4e9c2100cdaa335e471a448932228e3f6155292572ddbb32193a1ccca1"
+    "bytes": 6152,
+    "sha256": "67fd368231176fa5f23b807e13f8b39d10a5d1e0edab1cc3c187391d3e720601"
   },
   {
     "path": "courses/geography-of-power-short/lessons/003.md",
-    "bytes": 6528,
-    "sha256": "4115b426eb8e80a4a2f3e1110b0b8e46457f0f50abdec6e0b22a45022e990eb5"
+    "bytes": 5835,
+    "sha256": "3edaac5330533b23cde4fef81037b9a3fdbffbea4d95da6c13b496e6e3184a1f"
   },
   {
     "path": "courses/geography-of-power-short/lessons/004.md",
-    "bytes": 7448,
-    "sha256": "4546c466bdbe810b026f11879bd7e572e06d4503238ec867369073ad88d7cab0"
+    "bytes": 5581,
+    "sha256": "8c764883344b06b6a03298ef360a862f2cbcafd8c7f37e780b0f684e2030304f"
   },
   {
     "path": "courses/geography-of-power-short/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/geography-of-power-short/sources.json",
-    "bytes": 3024,
-    "sha256": "4f5bc18798804fcc1d9e862f4056a173865c5e2d5e6254a8e1aa2aeb01ea1cc3"
+    "bytes": 2683,
+    "sha256": "a46eb74bb989c6e1c110e1a1c1911dd2bb80f3abd47fba5698ce013d9845f1ba"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-corridors.png",
+    "bytes": 78084,
+    "sha256": "580a696396c80262025abed5d8a713f50e03f311a3b41e360d5957e4486bb643"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-cost.png",
+    "bytes": 63784,
+    "sha256": "79cbd5219d6eea8b4f2a55c0f69f61848ed42d891576e7a132cd11057e387892"
+  },
+  {
+    "path": "shared-assets/p4-external-path-cost.png",
+    "bytes": 81988,
+    "sha256": "a0c744a13e502135f1efb117d808a683acc8b5a1dd5470209e3c01b7fbc326a5"
+  },
+  {
+    "path": "shared-assets/p4-external-path-feedback.png",
+    "bytes": 71946,
+    "sha256": "55c3bb678defc04aad01ee0da2c135220205c950a17f936bc029e11e0c7b3b8b"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-cost.png",
+    "bytes": 66842,
+    "sha256": "ef4df75165bdc23cd3bd5c3b61c1e4a5d16c3fef65e0f7a25e5124ec5f38be0c"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-system.png",
+    "bytes": 65989,
+    "sha256": "28bae0d8cc3f511131876dd6cfab8d03b7283536734c4f4e478f95dce7b4f805"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-network.png",
+    "bytes": 77451,
+    "sha256": "fc2d92f67544c574db671569eb201144b07bb58bd8c5aec12c250a4183c103a9"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-timeline.png",
+    "bytes": 67486,
+    "sha256": "9a9e5b55cfba045c7adc92132486a78ad37eb8c16388b7bba4b47c8960cb8109"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Atomic clocks",
   "description": "Atomic transitions provide frequency references. Timing networks distribute that reference to remote clocks.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 18,
-  "wordCount": 3575,
+  "estimatedMinutes": 19,
+  "wordCount": 3606,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Atomic clocks",
       "markdown": "courses/atomic-clocks/lessons/001.md",
       "sourceIds": [
-        "source-atomic-clocks-001",
-        "source-atomic-clocks-001-reading-1"
+        "source-atomic-clocks-001-p4-1",
+        "source-atomic-clocks-001-p4-2",
+        "source-atomic-clocks-001-p4-3",
+        "source-atomic-clocks-001-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -46,8 +48,9 @@
       "title": "GPS alternatives",
       "markdown": "courses/atomic-clocks/lessons/002.md",
       "sourceIds": [
-        "source-atomic-clocks-002",
-        "source-atomic-clocks-002-reading-1"
+        "source-atomic-clocks-002-p4-1",
+        "source-atomic-clocks-002-p4-2",
+        "source-atomic-clocks-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gps-alternatives",
@@ -61,8 +64,11 @@
       "title": "Nature of time",
       "markdown": "courses/atomic-clocks/lessons/003.md",
       "sourceIds": [
-        "source-atomic-clocks-003",
-        "source-atomic-clocks-003-reading-1"
+        "source-atomic-clocks-003-p4-1",
+        "source-atomic-clocks-003-p4-2",
+        "source-atomic-clocks-003-p4-3",
+        "source-atomic-clocks-003-p4-4",
+        "source-atomic-clocks-003-p4-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nature-of-time",
@@ -94,7 +100,13 @@
   ],
   "assets": [
     "shared-assets/p3-macro-financial-network-infrastructure-a.png",
-    "shared-assets/p3-macro-financial-network-infrastructure-b.png"
+    "shared-assets/p3-macro-financial-network-infrastructure-b.png",
+    "shared-assets/p4-connect-clock-loop.png",
+    "shared-assets/p4-connect-clock-asymmetry.png",
+    "shared-assets/p4-connect-gps-methods.png",
+    "shared-assets/p4-connect-gps-drift.png",
+    "shared-assets/p4-sys-time-standard.png",
+    "shared-assets/p4-sys-time-worldlines.png"
   ],
   "sources": "courses/atomic-clocks/sources.json",
   "quizzes": "courses/atomic-clocks/quizzes.json",

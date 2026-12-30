@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/marine-insurance-and-freight/course.json",
-    "bytes": 3942,
-    "sha256": "506909ce661e068e0d9b7fcb3694f9eaeb6114df62dde24a1712776df0f882a2"
+    "bytes": 4197,
+    "sha256": "9b921e5b8733c385cb37f68d90e81e796f4bb5930dca8645401e793ccd4c0c62"
   },
   {
     "path": "courses/marine-insurance-and-freight/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/marine-insurance-and-freight/lessons/002.md",
-    "bytes": 6645,
-    "sha256": "feadf7c4385a58cf3f4fc8e31267b90165befea9f2dd74fcb8750b4cd60d2c22"
+    "bytes": 6933,
+    "sha256": "9ba0981ba0d48368d6ff6645b65d506c020471470483712075326c336f6a4a1f"
   },
   {
     "path": "courses/marine-insurance-and-freight/lessons/003.md",
-    "bytes": 6264,
-    "sha256": "34589029060b6ef415b499e4ef2a584a4e865323d95facc9ca60949ee06be42b"
+    "bytes": 6062,
+    "sha256": "50c812b979173d32cfc549c370a35f2a567375d925ddc58747464a9e2444aa99"
   },
   {
     "path": "courses/marine-insurance-and-freight/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/marine-insurance-and-freight/sources.json",
-    "bytes": 3499,
-    "sha256": "d721c7d0c07dee16248caf956b03afb5ee2ec3b47d00d3a882b113baa3beafc6"
+    "bytes": 4423,
+    "sha256": "3935b21cc7167943a740483273a26377218b41d4a8e6f3ad8ea02bc34be01591"
   },
   {
     "path": "shared-assets/p1final-eng-marine-incoterms.png",
@@ -55,8 +55,23 @@
     "sha256": "4dc04a6ecacaf1e4fa54466632f665b9f2876dbea3aed4d543988f5af8a28482"
   },
   {
-    "path": "shared-assets/pdv-25.png",
-    "bytes": 44781,
-    "sha256": "6b8a5db39bfaed1d7acd263dbc9933e6009aa434ee288f49dec97780a69fb692"
+    "path": "shared-assets/p4-ship-bab-flow.png",
+    "bytes": 70389,
+    "sha256": "17e9f87f97c8248b40995af0cc67dd70e887a532c4fba72023632d694c65a071"
+  },
+  {
+    "path": "shared-assets/p4-ship-bab-map.png",
+    "bytes": 100455,
+    "sha256": "8529a1e10fe244391a408338ea35e3211b3ec5593d7734c58acddbe8e0c68b63"
+  },
+  {
+    "path": "shared-assets/p4-ship-flags-control.png",
+    "bytes": 91544,
+    "sha256": "847d779990c387a5db95013340272a55b1643885f018676d9820120d0124e091"
+  },
+  {
+    "path": "shared-assets/p4-ship-flags-roles.png",
+    "bytes": 102918,
+    "sha256": "53074ee705920554c43f072b7b2b8032e371267302e4009387768a3ddca50cc8"
   }
 ]

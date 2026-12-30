@@ -3,7 +3,7 @@
   "title": "Telecommunications sovereignty",
   "description": "Governments may seek domestic control over equipment, operations or standards.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3955,
+  "estimatedMinutes": 21,
+  "wordCount": 4008,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,9 @@
       "title": "Telecommunications sovereignty",
       "markdown": "courses/telecommunications-sovereignty/lessons/001.md",
       "sourceIds": [
-        "source-telecommunications-sovereignty-001",
-        "source-telecommunications-sovereignty-001-reading-1",
-        "source-telecommunications-sovereignty-001-reading-2"
+        "source-telecommunications-sovereignty-001-p4-1",
+        "source-telecommunications-sovereignty-001-p4-2",
+        "source-telecommunications-sovereignty-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecommunications-sovereignty",
@@ -62,9 +62,9 @@
       "title": "Internet fragmentation",
       "markdown": "courses/telecommunications-sovereignty/lessons/003.md",
       "sourceIds": [
-        "source-telecommunications-sovereignty-003",
-        "source-telecommunications-sovereignty-003-reading-1",
-        "source-telecommunications-sovereignty-003-reading-2"
+        "source-telecommunications-sovereignty-003-p4-1",
+        "source-telecommunications-sovereignty-003-p4-2",
+        "source-telecommunications-sovereignty-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-fragmentation",
@@ -99,7 +99,11 @@
     "shared-assets/p2-ext-sovereignty-lifecycle.png",
     "shared-assets/p2-ext-sovereignty-volume.png",
     "shared-assets/p2-infra-sovereign-ai-1.png",
-    "shared-assets/p2-infra-sovereign-ai-2.png"
+    "shared-assets/p2-infra-sovereign-ai-2.png",
+    "shared-assets/p4-connect-sovereignty-dimensions.png",
+    "shared-assets/p4-connect-sovereignty-transition.png",
+    "shared-assets/p4-connect-fragment-layers.png",
+    "shared-assets/p4-connect-fragment-pairs.png"
   ],
   "sources": "courses/telecommunications-sovereignty/sources.json",
   "quizzes": "courses/telecommunications-sovereignty/quizzes.json",

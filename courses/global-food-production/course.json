@@ -3,7 +3,7 @@
   "title": "Global food production",
   "description": "Food supply depends on harvested area, yield and losses through distribution.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4402,
+  "estimatedMinutes": 21,
+  "wordCount": 4162,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,8 +78,9 @@
       "title": "Water scarcity",
       "markdown": "courses/global-food-production/lessons/004.md",
       "sourceIds": [
-        "source-global-food-production-004",
-        "source-global-food-production-004-reading-1"
+        "source-global-food-production-004-p4-1",
+        "source-global-food-production-004-p4-2",
+        "source-global-food-production-004-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -99,7 +100,9 @@
     "shared-assets/p1final-food-production-volume.png",
     "shared-assets/p1final-food-production-balance.png",
     "shared-assets/p1final-food-econ-budget.png",
-    "shared-assets/p1final-food-econ-productivity.png"
+    "shared-assets/p1final-food-econ-productivity.png",
+    "shared-assets/p4-external-water-season.png",
+    "shared-assets/p4-external-water-recharge.png"
   ],
   "sources": "courses/global-food-production/sources.json",
   "quizzes": "courses/global-food-production/quizzes.json",

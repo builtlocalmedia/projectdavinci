@@ -3,7 +3,7 @@
   "title": "Agricultural supply chains",
   "description": "Harvests arrive seasonally while food demand persists year-round.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4063,
+  "estimatedMinutes": 20,
+  "wordCount": 3921,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,9 @@
       "title": "Ports",
       "markdown": "courses/agricultural-supply-chains/lessons/003.md",
       "sourceIds": [
-        "source-agricultural-supply-chains-003",
-        "source-agricultural-supply-chains-003-reading-1"
+        "source-agricultural-supply-chains-003-p4-1",
+        "source-agricultural-supply-chains-003-p4-2",
+        "source-agricultural-supply-chains-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -77,8 +78,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/agricultural-supply-chains/lessons/004.md",
       "sourceIds": [
-        "source-agricultural-supply-chains-004",
-        "source-agricultural-supply-chains-004-reading-1"
+        "source-agricultural-supply-chains-004-p4-1",
+        "source-agricultural-supply-chains-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -96,7 +97,11 @@
   "assets": [
     "shared-assets/pdv-270.png",
     "shared-assets/p1final-food-production-volume.png",
-    "shared-assets/p1final-food-production-balance.png"
+    "shared-assets/p1final-food-production-balance.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p4-sys-jit-pull.png",
+    "shared-assets/p4-sys-jit-buffer.png"
   ],
   "sources": "courses/agricultural-supply-chains/sources.json",
   "quizzes": "courses/agricultural-supply-chains/quizzes.json",

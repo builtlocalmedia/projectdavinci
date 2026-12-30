@@ -3,7 +3,7 @@
   "title": "Path dependence",
   "description": "Early decisions alter later switching costs through equipment, skills and compatible products.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4117,
+  "estimatedMinutes": 18,
+  "wordCount": 3519,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Path dependence",
       "markdown": "courses/path-dependence/lessons/001.md",
       "sourceIds": [
-        "source-path-dependence-001",
-        "source-path-dependence-001-reading-1"
+        "source-path-dependence-001-p4-1",
+        "source-path-dependence-001-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",
@@ -46,8 +46,8 @@
       "title": "US freight rail",
       "markdown": "courses/path-dependence/lessons/002.md",
       "sourceIds": [
-        "source-path-dependence-002",
-        "source-path-dependence-002-reading-1"
+        "source-path-dependence-002-p4-1",
+        "source-path-dependence-002-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-freight-rail",
@@ -61,8 +61,7 @@
       "title": "Network effects",
       "markdown": "courses/path-dependence/lessons/003.md",
       "sourceIds": [
-        "source-path-dependence-003",
-        "source-path-dependence-003-reading-1"
+        "source-path-dependence-003-p4-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-network-effects",
@@ -76,8 +75,9 @@
       "title": "Internet governance",
       "markdown": "courses/path-dependence/lessons/004.md",
       "sourceIds": [
-        "source-path-dependence-004",
-        "source-path-dependence-004-reading-1"
+        "source-path-dependence-004-p4-1",
+        "source-path-dependence-004-p4-2",
+        "source-path-dependence-004-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -92,7 +92,16 @@
     "course-chip-export-controls",
     "course-supply-chain-resilience"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-external-path-feedback.png",
+    "shared-assets/p4-external-path-cost.png",
+    "shared-assets/p4-sys-rail-chain.png",
+    "shared-assets/p4-sys-rail-dwell.png",
+    "shared-assets/p4-external-network-pairs.png",
+    "shared-assets/p4-external-network-interoperation.png",
+    "shared-assets/p4-connect-governance-roles.png",
+    "shared-assets/p4-connect-governance-history.png"
+  ],
   "sources": "courses/path-dependence/sources.json",
   "quizzes": "courses/path-dependence/quizzes.json",
   "guideId": "discipline-mental-models"

@@ -3,7 +3,7 @@
   "title": "Cloud infrastructure",
   "description": "Cloud infrastructure pools compute, networking and storage behind service interfaces.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3968,
+  "wordCount": 3917,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Cloud infrastructure",
       "markdown": "courses/cloud-infrastructure/lessons/001.md",
       "sourceIds": [
-        "source-cloud-infrastructure-001",
-        "source-cloud-infrastructure-001-reading-1"
+        "source-cloud-infrastructure-001-p4-1",
+        "source-cloud-infrastructure-001-p4-2",
+        "source-cloud-infrastructure-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cloud-infrastructure",
@@ -100,7 +101,9 @@
     "shared-assets/p2-infra-distributed-computing-1.png",
     "shared-assets/p2-infra-distributed-computing-2.png",
     "shared-assets/p2-ext-sovereignty-lifecycle.png",
-    "shared-assets/p2-ext-sovereignty-volume.png"
+    "shared-assets/p2-ext-sovereignty-volume.png",
+    "shared-assets/p4-sys-cloud-layers.png",
+    "shared-assets/p4-sys-cloud-availability.png"
   ],
   "sources": "courses/cloud-infrastructure/sources.json",
   "quizzes": "courses/cloud-infrastructure/quizzes.json",

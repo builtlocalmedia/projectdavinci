@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/water-scarcity/course.json",
-    "bytes": 3275,
-    "sha256": "a559dce40473e46a74bdf84441db6d74552e5ac30709bca7b2c4dd3052aca234"
+    "bytes": 3419,
+    "sha256": "a4d2c3f75c523e9401bb2fbfb35592cbf585b69bac21617a949ecc42a2958f0e"
   },
   {
     "path": "courses/water-scarcity/lessons/001.md",
-    "bytes": 6655,
-    "sha256": "ffacaa659834aeee2494d47beea9a52be69f9b3cba3f65737c685377663267f5"
+    "bytes": 5632,
+    "sha256": "36b762448476f906b013406de6e5bf48dfa72469038575a91b7dc536a99cda40"
   },
   {
     "path": "courses/water-scarcity/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/water-scarcity/sources.json",
-    "bytes": 2732,
-    "sha256": "2a6a8d33222b9158e21f2e5565a996621bc52249098c6a851306750ccd1ee637"
+    "bytes": 3057,
+    "sha256": "4c77bf93ae460c4cf260ed1186c8b849112a3b981ece9a92d4b0440e4f30f0b3"
   },
   {
     "path": "shared-assets/p1-energy-water-cycle.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/p1-energy-water-timing.png",
     "bytes": 37966,
     "sha256": "1d02951100ec32280d64533664cc31c761a377db9ead79f113386026055aeeb0"
+  },
+  {
+    "path": "shared-assets/p4-external-water-recharge.png",
+    "bytes": 71748,
+    "sha256": "ae3c81afc7a05f935f57ae636865b745bded66108ccbf3e4fa31528d28f03ed0"
+  },
+  {
+    "path": "shared-assets/p4-external-water-season.png",
+    "bytes": 70021,
+    "sha256": "fa68b9de93ae65f507bc7beb2097b9492f08501318a26641c720f81f8054dd1f"
   }
 ]

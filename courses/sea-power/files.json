@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/sea-power/course.json",
-    "bytes": 3049,
-    "sha256": "5211d8dc7091d0abaea31aa2bce5d75a0f7de391a4038fdd63c0f8e751374f43"
+    "bytes": 3193,
+    "sha256": "32d0ac84ed0860c97601d8edd283fb90575efd3c182c5d7181243b733d71c648"
   },
   {
     "path": "courses/sea-power/lessons/001.md",
-    "bytes": 6528,
-    "sha256": "4115b426eb8e80a4a2f3e1110b0b8e46457f0f50abdec6e0b22a45022e990eb5"
+    "bytes": 5835,
+    "sha256": "3edaac5330533b23cde4fef81037b9a3fdbffbea4d95da6c13b496e6e3184a1f"
   },
   {
     "path": "courses/sea-power/lessons/002.md",
-    "bytes": 7423,
-    "sha256": "a7b59e4e9c2100cdaa335e471a448932228e3f6155292572ddbb32193a1ccca1"
+    "bytes": 6152,
+    "sha256": "67fd368231176fa5f23b807e13f8b39d10a5d1e0edab1cc3c187391d3e720601"
   },
   {
     "path": "courses/sea-power/lessons/003.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/sea-power/sources.json",
-    "bytes": 2342,
-    "sha256": "50c2d00a3e801c96093edb854e5ee464041498048c537cb5f0a35f2120c32b74"
+    "bytes": 2189,
+    "sha256": "2c41504f1f44fb28032efe98f8cf4820bc354a958d0d2ab0b2a455de25ab8ec7"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-cost.png",
+    "bytes": 66842,
+    "sha256": "ef4df75165bdc23cd3bd5c3b61c1e4a5d16c3fef65e0f7a25e5124ec5f38be0c"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-system.png",
+    "bytes": 65989,
+    "sha256": "28bae0d8cc3f511131876dd6cfab8d03b7283536734c4f4e478f95dce7b4f805"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-network.png",
+    "bytes": 77451,
+    "sha256": "fc2d92f67544c574db671569eb201144b07bb58bd8c5aec12c250a4183c103a9"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-timeline.png",
+    "bytes": 67486,
+    "sha256": "9a9e5b55cfba045c7adc92132486a78ad37eb8c16388b7bba4b47c8960cb8109"
   }
 ]

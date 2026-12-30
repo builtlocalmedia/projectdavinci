@@ -1,38 +1,74 @@
 [
   {
-    "id": "source-atomic-clocks-001",
-    "label": "www.nist.gov",
+    "id": "source-atomic-clocks-001-p4-1",
+    "label": "NIST, SI Units — Time, definition of the second",
+    "url": "https://www.nist.gov/pml/owm/si-units-time",
+    "lessonId": "lesson-atomic-clocks-001"
+  },
+  {
+    "id": "source-atomic-clocks-001-p4-2",
+    "label": "NIST, How Do Atomic Clocks Work?, resonance and oscillator mechanism",
     "url": "https://www.nist.gov/atomic-clocks/how-do-atomic-clocks-work",
     "lessonId": "lesson-atomic-clocks-001"
   },
   {
-    "id": "source-atomic-clocks-001-reading-1",
-    "label": "Wikipedia contributors · Atomic clock (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392642530",
+    "id": "source-atomic-clocks-001-p4-3",
+    "label": "NIST, Practical Limitations of NTP Time Transfer, 2015",
+    "url": "https://www.nist.gov/publications/practical-limitations-ntp-time-transfer",
     "lessonId": "lesson-atomic-clocks-001"
   },
   {
-    "id": "source-atomic-clocks-002",
-    "label": "www.gps.gov",
-    "url": "https://www.gps.gov/sites/default/files/2025-07/gps_finalreport618.pdf#page=39",
+    "id": "source-atomic-clocks-001-p4-4",
+    "label": "NIST, Optical clock frequency ratios with uncertainty at or below 3.2 × 10⁻¹⁸, April 2026",
+    "url": "https://www.nist.gov/publications/optical-clock-frequency-ratios-uncertainty-32-10-18",
+    "lessonId": "lesson-atomic-clocks-001"
+  },
+  {
+    "id": "source-atomic-clocks-002-p4-1",
+    "label": "GPS.gov, GPS system architecture and civilian positioning, navigation and timing",
+    "url": "https://www.gps.gov/gps",
     "lessonId": "lesson-atomic-clocks-002"
   },
   {
-    "id": "source-atomic-clocks-002-reading-1",
-    "label": "Wikipedia contributors · Satellite navigation (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390222108",
+    "id": "source-atomic-clocks-002-p4-2",
+    "label": "ESA, What is satellite navigation?, international GNSS systems",
+    "url": "https://www.esa.int/cs/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/about-satellite-navigation",
     "lessonId": "lesson-atomic-clocks-002"
   },
   {
-    "id": "source-atomic-clocks-003",
-    "label": "www.bowdoin.edu",
-    "url": "https://www.bowdoin.edu/news/2023/03/bowdoins-naculich-discusses-the-nature-of-time-on-maine-public-radio.html",
+    "id": "source-atomic-clocks-002-p4-3",
+    "label": "U.S. Department of Transportation, Complementary PNT and GPS Backup Technologies Demonstration report release, January 2021",
+    "url": "https://www.transportation.gov/briefing-room/us-dot-releases-complementary-positioning-navigation-and-timing-pnt-and-gps-backup",
+    "lessonId": "lesson-atomic-clocks-002"
+  },
+  {
+    "id": "source-atomic-clocks-003-p4-1",
+    "label": "BIPM — official SI second definition",
+    "url": "https://www.bipm.org/en/si-base-units/second",
     "lessonId": "lesson-atomic-clocks-003"
   },
   {
-    "id": "source-atomic-clocks-003-reading-1",
-    "label": "Wikipedia contributors · Time in physics (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1391269789",
+    "id": "source-atomic-clocks-003-p4-2",
+    "label": "NIST — how time intervals are measured",
+    "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-second",
+    "lessonId": "lesson-atomic-clocks-003"
+  },
+  {
+    "id": "source-atomic-clocks-003-p4-3",
+    "label": "Max Planck Institute — Einstein Online, case of the traveling twins",
+    "url": "https://www.einstein-online.info/en/spotlight/Twins/",
+    "lessonId": "lesson-atomic-clocks-003"
+  },
+  {
+    "id": "source-atomic-clocks-003-p4-4",
+    "label": "NIST — how laboratories produce shared time and UTC",
+    "url": "https://www.nist.gov/atomic-clocks/how-do-we-know-what-time-it",
+    "lessonId": "lesson-atomic-clocks-003"
+  },
+  {
+    "id": "source-atomic-clocks-003-p4-5",
+    "label": "American Physical Society — equilibration and the statistical arrow of time (2019)",
+    "url": "https://physics.aps.org/articles/v12/123",
     "lessonId": "lesson-atomic-clocks-003"
   },
   {

@@ -3,7 +3,7 @@
   "title": "Fisheries",
   "description": "Fish stocks replenish biologically while harvest incentives operate vessel by vessel.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4380,
+  "wordCount": 4222,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/fisheries/lessons/002.md",
       "sourceIds": [
-        "source-fisheries-002",
-        "source-fisheries-002-reading-1"
+        "source-fisheries-002-p4-1",
+        "source-fisheries-002-p4-2",
+        "source-fisheries-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",
@@ -99,7 +100,9 @@
     "shared-assets/p1final-food-production-volume.png",
     "shared-assets/p1final-food-production-balance.png",
     "shared-assets/p1final-food-transboundary-account.png",
-    "shared-assets/p1final-food-transboundary-benefit.png"
+    "shared-assets/p1final-food-transboundary-benefit.png",
+    "shared-assets/p4-external-commons-incentive.png",
+    "shared-assets/p4-external-commons-stock.png"
   ],
   "sources": "courses/fisheries/sources.json",
   "quizzes": "courses/fisheries/quizzes.json",

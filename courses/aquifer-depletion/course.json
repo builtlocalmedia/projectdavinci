@@ -3,7 +3,7 @@
   "title": "Aquifer depletion",
   "description": "Groundwater reserves fall when withdrawals exceed recharge over time.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4045,
+  "estimatedMinutes": 19,
+  "wordCount": 3647,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Water scarcity",
       "markdown": "courses/aquifer-depletion/lessons/002.md",
       "sourceIds": [
-        "source-aquifer-depletion-002",
-        "source-aquifer-depletion-002-reading-1"
+        "source-aquifer-depletion-002-p4-1",
+        "source-aquifer-depletion-002-p4-2",
+        "source-aquifer-depletion-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -61,8 +62,9 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/aquifer-depletion/lessons/003.md",
       "sourceIds": [
-        "source-aquifer-depletion-003",
-        "source-aquifer-depletion-003-reading-1"
+        "source-aquifer-depletion-003-p4-1",
+        "source-aquifer-depletion-003-p4-2",
+        "source-aquifer-depletion-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",
@@ -92,7 +94,12 @@
     "course-transboundary-river-disputes",
     "course-nile-water-politics"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-external-water-season.png",
+    "shared-assets/p4-external-water-recharge.png",
+    "shared-assets/p4-external-commons-incentive.png",
+    "shared-assets/p4-external-commons-stock.png"
+  ],
   "sources": "courses/aquifer-depletion/sources.json",
   "quizzes": "courses/aquifer-depletion/quizzes.json",
   "guideId": "discipline-food-water"

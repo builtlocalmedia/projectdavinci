@@ -1,0 +1,822 @@
+[
+  {
+    "courseId": "course-geography-of-power-short",
+    "title": "Geography of power",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-united-states",
+    "title": "United States",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-china",
+    "title": "China",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 2,
+    "priority4": false
+  },
+  {
+    "courseId": "course-mexico",
+    "title": "Mexico",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": false
+  },
+  {
+    "courseId": "course-south-america",
+    "title": "South America",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-india",
+    "title": "India",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 2,
+    "priority4": false
+  },
+  {
+    "courseId": "course-africa",
+    "title": "Africa",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-arctic",
+    "title": "Arctic",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-taiwan",
+    "title": "Taiwan",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 2,
+    "priority4": false
+  },
+  {
+    "courseId": "course-global-shipping",
+    "title": "Global shipping",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-containerization",
+    "title": "Containerization",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-container-ship-economics",
+    "title": "Container ship economics",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-marine-insurance-and-freight",
+    "title": "Marine insurance and freight",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": true
+  },
+  {
+    "courseId": "course-shipping-lanes",
+    "title": "Shipping lanes",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-strait-of-malacca",
+    "title": "Strait of Malacca",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 2,
+    "priority4": true
+  },
+  {
+    "courseId": "course-suez-canal",
+    "title": "Suez Canal",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 2,
+    "priority4": true
+  },
+  {
+    "courseId": "course-panama-canal",
+    "title": "Panama Canal",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": true
+  },
+  {
+    "courseId": "course-turkish-straits",
+    "title": "Turkish Straits",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": true
+  },
+  {
+    "courseId": "course-bab-el-mandeb",
+    "title": "Bab el Mandeb",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 2,
+    "priority4": true
+  },
+  {
+    "courseId": "course-ports",
+    "title": "Ports",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-us-freight-rail",
+    "title": "US freight rail",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-air-cargo",
+    "title": "Air cargo",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-just-in-time-manufacturing",
+    "title": "Just in time manufacturing",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-supply-chain-resilience",
+    "title": "Supply chain resilience",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-nearshoring-and-reshoring",
+    "title": "Nearshoring and reshoring",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": true
+  },
+  {
+    "courseId": "course-flags-of-convenience",
+    "title": "Flags of convenience",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-military-logistics",
+    "title": "Military logistics",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-sea-power",
+    "title": "Sea power",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-aircraft-carriers",
+    "title": "Aircraft carriers",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-us-overseas-bases",
+    "title": "US overseas bases",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-space-security",
+    "title": "Space security",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-submarine-cables",
+    "title": "Submarine cables",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-cable-landing-stations",
+    "title": "Cable landing stations",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-internet-exchange-points",
+    "title": "Internet exchange points",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-internet-governance",
+    "title": "Internet governance",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-telecom-carriers",
+    "title": "Telecom carriers",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-satellite-communications",
+    "title": "Satellite communications",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-leo-constellations",
+    "title": "LEO constellations",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-gps-alternatives",
+    "title": "GPS alternatives",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-atomic-clocks",
+    "title": "Atomic clocks",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-spectrum-allocation",
+    "title": "Spectrum allocation",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-telecommunications-sovereignty",
+    "title": "Telecommunications sovereignty",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-internet-fragmentation",
+    "title": "Internet fragmentation",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-cloud-infrastructure",
+    "title": "Cloud infrastructure",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-data-sovereignty",
+    "title": "Data sovereignty",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-financial-network-infrastructure",
+    "title": "Financial network infrastructure",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": true
+  },
+  {
+    "courseId": "course-persian-empire",
+    "title": "Persian Empire",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-byzantine-empire",
+    "title": "Byzantine Empire",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": false
+  },
+  {
+    "courseId": "course-mongol-empire",
+    "title": "Mongol Empire",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-ottoman-empire",
+    "title": "Ottoman Empire",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": false
+  },
+  {
+    "courseId": "course-age-of-exploration",
+    "title": "Age of exploration",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-british-empire",
+    "title": "British Empire",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-general-and-special-relativity",
+    "title": "General and special relativity",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-nature-of-time",
+    "title": "Nature of time",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-jet-engines",
+    "title": "Jet engines",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-radar",
+    "title": "Radar",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-fiber-optics",
+    "title": "Fiber optics",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-megaprojects",
+    "title": "Megaprojects",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-orbital-mechanics",
+    "title": "Orbital mechanics",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-satellites-in-orbit",
+    "title": "Satellites in orbit",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-orbital-regimes",
+    "title": "Orbital regimes",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-china-space-program",
+    "title": "China space program",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-space-debris",
+    "title": "Space debris",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-global-food-production",
+    "title": "Global food production",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-grain-and-soybean-markets",
+    "title": "Grain and soybean markets",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-agricultural-supply-chains",
+    "title": "Agricultural supply chains",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-grain-exporters",
+    "title": "Grain exporters",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": false
+  },
+  {
+    "courseId": "course-ukrainian-agriculture",
+    "title": "Ukrainian agriculture",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 1,
+    "priority4": false
+  },
+  {
+    "courseId": "course-water-scarcity",
+    "title": "Water scarcity",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-aquifer-depletion",
+    "title": "Aquifer depletion",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-desalination",
+    "title": "Desalination",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-fisheries",
+    "title": "Fisheries",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-urbanization",
+    "title": "Urbanization",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-game-theory",
+    "title": "Game theory",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-butterfly-effect",
+    "title": "Butterfly effect",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-network-effects",
+    "title": "Network effects",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 3,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-tragedy-of-the-commons",
+    "title": "Tragedy of the commons",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-lindy-effect",
+    "title": "Lindy effect",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 2,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-black-swans",
+    "title": "Black swans",
+    "priorVersion": "1.6.0",
+    "version": "1.7.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-comparative-advantage",
+    "title": "Comparative advantage",
+    "priorVersion": "1.4.0",
+    "version": "1.5.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-economies-of-scale",
+    "title": "Economies of scale",
+    "priorVersion": "1.5.0",
+    "version": "1.6.0",
+    "rewrittenEntries": 1,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  },
+  {
+    "courseId": "course-path-dependence",
+    "title": "Path dependence",
+    "priorVersion": "1.3.0",
+    "version": "1.4.0",
+    "rewrittenEntries": 4,
+    "totalEntries": 4,
+    "prunedAssets": 0,
+    "priority4": false
+  }
+]

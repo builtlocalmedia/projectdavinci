@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/internet-exchange-points/course.json",
-    "bytes": 3391,
-    "sha256": "f09638729953f995221eefca3942b325df4e29626a142c334054bef610a64e9d"
+    "bytes": 3852,
+    "sha256": "b145d15736fc3072d5fd044b14c9343e9cbe6efe1ce0205d96eb1670e7a9fa87"
   },
   {
     "path": "courses/internet-exchange-points/lessons/001.md",
-    "bytes": 6700,
-    "sha256": "0151ff38da3a4941b87d89c9349e9cb61c2b72a46a05630acf08519cf2bd1e0b"
+    "bytes": 7343,
+    "sha256": "d319496de6406161a96373a95ed51acef417bf36e8acf83c2c402ce1ee0ce434"
   },
   {
     "path": "courses/internet-exchange-points/lessons/002.md",
-    "bytes": 7076,
-    "sha256": "a5dcafcfd238df834ad5bb47bf0c525bbb6ae7b9ccfdae24fb8acd6fb5f4b6b5"
+    "bytes": 7566,
+    "sha256": "42b56dd36d1b1013b201b5a09fc2641388238db93a211126d8c0dd1610eb1a4c"
   },
   {
     "path": "courses/internet-exchange-points/lessons/003.md",
-    "bytes": 7105,
-    "sha256": "72050f755d41b18b81e84adf5208123bcfd007f50e23cba5408dadaf9e3aab2c"
+    "bytes": 7804,
+    "sha256": "e7a40714fccfcb96c1d505ce5f1315baf5b6e4880acf9df88cf18ae4a3623e18"
   },
   {
     "path": "courses/internet-exchange-points/lessons/004.md",
-    "bytes": 6323,
-    "sha256": "2af3b6363ec7827101f6ba5af419f7bab8e77861729e26835b1675765c734f33"
+    "bytes": 5450,
+    "sha256": "c49913e194862e83e9edb0147330f82e37e9e443bdf79376eb1a2aebf8f891b9"
   },
   {
     "path": "courses/internet-exchange-points/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/internet-exchange-points/sources.json",
-    "bytes": 2276,
-    "sha256": "fe60d7f70f6b3a52f37226c5c46bcbb7b1c08bc265a42851088f6ad689affb2f"
+    "bytes": 2954,
+    "sha256": "0d16332282536f2c42567148928529335e60310d3c78c2dc0719956605c10d6b"
+  },
+  {
+    "path": "shared-assets/p4-connect-carrier-chain.png",
+    "bytes": 75689,
+    "sha256": "5eda4b20f68118501d4ac0fc43f9d94fa9ea740df29dc5d9c8fa78dd9fdcba98"
+  },
+  {
+    "path": "shared-assets/p4-connect-carrier-demand.png",
+    "bytes": 55620,
+    "sha256": "b8f7454ddb59bdcb7342dd8219b855c9f853369526b5bc3e7efb5ffae788ef46"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-history.png",
+    "bytes": 71128,
+    "sha256": "06bae4237d1ed4c9580b72811778e426df311e9c7798e16c98410a3a1cf928cb"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-roles.png",
+    "bytes": 95001,
+    "sha256": "b3b98832e717e669ec6ac16bd90543d9498fe0b8ec7c95ce77a16def05ce82ec"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-paths.png",
+    "bytes": 66203,
+    "sha256": "0f6a686b2c0c215e352ef53f56a2cd7d8dde6a9a799c337c4be46c2ae507b907"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-scale.png",
+    "bytes": 56771,
+    "sha256": "4a2339b0f47fc9e98984db68555292ebade5d3664ee46259f93b8d0e8eff3e50"
+  },
+  {
+    "path": "shared-assets/p4-external-network-interoperation.png",
+    "bytes": 63541,
+    "sha256": "f86a096ab9f5347100f1fec414b301de4f4d2884fc92abfdd1c8cf1b087a174f"
+  },
+  {
+    "path": "shared-assets/p4-external-network-pairs.png",
+    "bytes": 62766,
+    "sha256": "5cb07fd225d4bb9d89d588bfa0e3e011f3e20b633d920de0d7aa601c8542f8d0"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/orbital-mechanics/course.json",
-    "bytes": 3107,
-    "sha256": "8c61a538c1a22ee4787dab9e1fedba391d2862dfc3ec1ef9f1156ab9494d841a"
+    "bytes": 3427,
+    "sha256": "8468d936b866cef9f7e39763856ea93866c097dce2e44051812813835877c2f3"
   },
   {
     "path": "courses/orbital-mechanics/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/orbital-mechanics/lessons/003.md",
-    "bytes": 5992,
-    "sha256": "db1c85ae1249ddff986c43bd20a0e7f783c83cba8c4b79f12f36078e78d2dea6"
+    "bytes": 5514,
+    "sha256": "86c171236643799797d77b8ac3ab1ee4f201738513607080e1da76ad225bcacc"
   },
   {
     "path": "courses/orbital-mechanics/lessons/004.md",
-    "bytes": 6518,
-    "sha256": "c567c2f006c399ac1468e29e3a90e7be839543993ff9842b4bb13216f60b0bb7"
+    "bytes": 5971,
+    "sha256": "736e421eb310bb089129d53b7530842dfa509851e04288c03c8cfe011896be53"
   },
   {
     "path": "courses/orbital-mechanics/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/orbital-mechanics/sources.json",
-    "bytes": 2036,
-    "sha256": "cf4a2580c6e9155cafcebef9a420415cfdb13ecc060ffb86ebec61801515d075"
+    "bytes": 2828,
+    "sha256": "f61aa9baaf37a7103d01170b00531314eac347a2a9584e452797fa5108336e55"
+  },
+  {
+    "path": "shared-assets/p4-sys-orbit-forces.png",
+    "bytes": 71031,
+    "sha256": "466a3c9e70b79f8f31dc79b95b500d81fd4e62a2228f1af1f8cbc56f1a547f02"
+  },
+  {
+    "path": "shared-assets/p4-sys-orbit-gravity.png",
+    "bytes": 67123,
+    "sha256": "8d909ed61d30d7d4474694fcc9f680b643e9bdfef03c541214ad8ae8d8d24d5f"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-delay.png",
+    "bytes": 67544,
+    "sha256": "4b3e3e400bc3acf4f11eb094aa68f73cd41d6812e2c0a2ef4e795984e169aff1"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-rings.png",
+    "bytes": 110987,
+    "sha256": "4969839385eeb1a04f16c483fb7846b66924536c9312366dd6a944fe5615e051"
   }
 ]

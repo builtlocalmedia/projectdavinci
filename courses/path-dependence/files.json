@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/path-dependence/course.json",
-    "bytes": 3156,
-    "sha256": "2d08e36c25e835daaefb300e1aa1c52a6f6d6922e50d56e482bfe2bc34b8f9cf"
+    "bytes": 3561,
+    "sha256": "a28fa2dbfb95234943cfbed2f55e3a4d4684c1072f750c5efb9083f2d9de065d"
   },
   {
     "path": "courses/path-dependence/lessons/001.md",
-    "bytes": 7448,
-    "sha256": "4546c466bdbe810b026f11879bd7e572e06d4503238ec867369073ad88d7cab0"
+    "bytes": 5581,
+    "sha256": "8c764883344b06b6a03298ef360a862f2cbcafd8c7f37e780b0f684e2030304f"
   },
   {
     "path": "courses/path-dependence/lessons/002.md",
-    "bytes": 6361,
-    "sha256": "838524290d957e6e8283b585bc60691473869a8d3c6bfb3a3cc2fb5eb944294d"
+    "bytes": 6257,
+    "sha256": "4c446a53a9746a05ef77a9a8e51b4e9b71d6fa0788819075524484e53f44e3a2"
   },
   {
     "path": "courses/path-dependence/lessons/003.md",
-    "bytes": 6323,
-    "sha256": "2af3b6363ec7827101f6ba5af419f7bab8e77861729e26835b1675765c734f33"
+    "bytes": 5450,
+    "sha256": "c49913e194862e83e9edb0147330f82e37e9e443bdf79376eb1a2aebf8f891b9"
   },
   {
     "path": "courses/path-dependence/lessons/004.md",
-    "bytes": 7105,
-    "sha256": "72050f755d41b18b81e84adf5208123bcfd007f50e23cba5408dadaf9e3aab2c"
+    "bytes": 7804,
+    "sha256": "e7a40714fccfcb96c1d505ce5f1315baf5b6e4880acf9df88cf18ae4a3623e18"
   },
   {
     "path": "courses/path-dependence/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/path-dependence/sources.json",
-    "bytes": 1848,
-    "sha256": "068430a85f57c58d4ec5609400c16b94a7486237cf393daa900451adf9fcb810"
+    "bytes": 2247,
+    "sha256": "de0f9691e719dc865c32123a0035ca990fa919c23cf23893001016542ea03322"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-history.png",
+    "bytes": 71128,
+    "sha256": "06bae4237d1ed4c9580b72811778e426df311e9c7798e16c98410a3a1cf928cb"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-roles.png",
+    "bytes": 95001,
+    "sha256": "b3b98832e717e669ec6ac16bd90543d9498fe0b8ec7c95ce77a16def05ce82ec"
+  },
+  {
+    "path": "shared-assets/p4-external-network-interoperation.png",
+    "bytes": 63541,
+    "sha256": "f86a096ab9f5347100f1fec414b301de4f4d2884fc92abfdd1c8cf1b087a174f"
+  },
+  {
+    "path": "shared-assets/p4-external-network-pairs.png",
+    "bytes": 62766,
+    "sha256": "5cb07fd225d4bb9d89d588bfa0e3e011f3e20b633d920de0d7aa601c8542f8d0"
+  },
+  {
+    "path": "shared-assets/p4-external-path-cost.png",
+    "bytes": 81988,
+    "sha256": "a0c744a13e502135f1efb117d808a683acc8b5a1dd5470209e3c01b7fbc326a5"
+  },
+  {
+    "path": "shared-assets/p4-external-path-feedback.png",
+    "bytes": 71946,
+    "sha256": "55c3bb678defc04aad01ee0da2c135220205c950a17f936bc029e11e0c7b3b8b"
+  },
+  {
+    "path": "shared-assets/p4-sys-rail-chain.png",
+    "bytes": 65263,
+    "sha256": "055a62ff0d85b367d530226368fc660fddfdb26ca5ec7a48a874c198b04506c9"
+  },
+  {
+    "path": "shared-assets/p4-sys-rail-dwell.png",
+    "bytes": 64937,
+    "sha256": "a78437ccfecf8f1d5bdf86a6c147942fae752371af422beb63b96fc6bff4edad"
   }
 ]

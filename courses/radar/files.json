@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/radar/course.json",
-    "bytes": 3017,
-    "sha256": "62072799a234df12b2768563b131980b9b8b73b35d99428ffd8afd3853870a50"
+    "bytes": 3154,
+    "sha256": "c9c7be78477fddf4725c4b4a105925c0f62dadb8fb4ca88d9d0ac617e791d228"
   },
   {
     "path": "courses/radar/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/radar/lessons/004.md",
-    "bytes": 7128,
-    "sha256": "3f937ad0f77c0b5d3aed5b9a123660f321e5db937596e3cc7b725263a235f3a5"
+    "bytes": 7410,
+    "sha256": "3283761bdae71ca9aa4066dfae4329b2dd28a28d49311e6631568873e1814a78"
   },
   {
     "path": "courses/radar/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/radar/sources.json",
-    "bytes": 2047,
-    "sha256": "38eb282bf072c8035fb2559b913384b6c0a8fe01ba35bfe8a55fee5fd6ae940c"
+    "bytes": 2465,
+    "sha256": "c36e7ad1ae0077130964290a7519f4f3ec1d1499ba8d7637824cba4c06843c0f"
   },
   {
     "path": "shared-assets/audit-em-energy.png",
@@ -43,5 +43,15 @@
     "path": "shared-assets/audit-em-flux.png",
     "bytes": 87742,
     "sha256": "e3cfc3eebd3b6d4ce53e359140460da509dd6da7d28da66f0f99afcef14bc5ff"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-chain.png",
+    "bytes": 69313,
+    "sha256": "5c04b407809dab055cf08396132190ddbd271df3c24c593521b783607b6db8fc"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-delay.png",
+    "bytes": 55908,
+    "sha256": "6b04ff6475738bcde34e0d8bc90569752e6110828f196cb01edcc9bf878ff593"
   }
 ]

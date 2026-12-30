@@ -3,7 +3,7 @@
   "title": "Financial network infrastructure",
   "description": "Financial infrastructure links messaging, clearing and final settlement.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 15,
-  "wordCount": 2998,
+  "estimatedMinutes": 16,
+  "wordCount": 3029,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,10 @@
       "title": "Atomic clocks",
       "markdown": "courses/financial-network-infrastructure/lessons/003.md",
       "sourceIds": [
-        "source-financial-network-infrastructure-003",
-        "source-financial-network-infrastructure-003-reading-1"
+        "source-financial-network-infrastructure-003-p4-1",
+        "source-financial-network-infrastructure-003-p4-2",
+        "source-financial-network-infrastructure-003-p4-3",
+        "source-financial-network-infrastructure-003-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -98,7 +100,9 @@
     "shared-assets/p3-macro-swift-layers.png",
     "shared-assets/p3-macro-swift-net.png",
     "shared-assets/p3-macro-banking-crises-a.png",
-    "shared-assets/p3-macro-banking-crises-b.png"
+    "shared-assets/p3-macro-banking-crises-b.png",
+    "shared-assets/p4-connect-clock-loop.png",
+    "shared-assets/p4-connect-clock-asymmetry.png"
   ],
   "sources": "courses/financial-network-infrastructure/sources.json",
   "quizzes": "courses/financial-network-infrastructure/quizzes.json",

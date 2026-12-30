@@ -3,7 +3,7 @@
   "title": "Nature of time",
   "description": "Proper time is what a clock measures along its path through spacetime.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4087,
+  "estimatedMinutes": 20,
+  "wordCount": 3937,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "Nature of time",
       "markdown": "courses/nature-of-time/lessons/001.md",
       "sourceIds": [
-        "source-nature-of-time-001",
-        "source-nature-of-time-001-reading-1"
+        "source-nature-of-time-001-p4-1",
+        "source-nature-of-time-001-p4-2",
+        "source-nature-of-time-001-p4-3",
+        "source-nature-of-time-001-p4-4",
+        "source-nature-of-time-001-p4-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nature-of-time",
@@ -46,8 +49,11 @@
       "title": "General and special relativity",
       "markdown": "courses/nature-of-time/lessons/002.md",
       "sourceIds": [
-        "source-nature-of-time-002",
-        "source-nature-of-time-002-reading-1"
+        "source-nature-of-time-002-p4-1",
+        "source-nature-of-time-002-p4-2",
+        "source-nature-of-time-002-p4-3",
+        "source-nature-of-time-002-p4-4",
+        "source-nature-of-time-002-p4-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-general-and-special-relativity",
@@ -61,8 +67,10 @@
       "title": "Atomic clocks",
       "markdown": "courses/nature-of-time/lessons/003.md",
       "sourceIds": [
-        "source-nature-of-time-003",
-        "source-nature-of-time-003-reading-1"
+        "source-nature-of-time-003-p4-1",
+        "source-nature-of-time-003-p4-2",
+        "source-nature-of-time-003-p4-3",
+        "source-nature-of-time-003-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -92,7 +100,14 @@
     "course-jet-engines",
     "course-aerodynamics"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-sys-time-standard.png",
+    "shared-assets/p4-sys-time-worldlines.png",
+    "shared-assets/p4-sys-relativity-lightclock.png",
+    "shared-assets/p4-sys-relativity-gps.png",
+    "shared-assets/p4-connect-clock-loop.png",
+    "shared-assets/p4-connect-clock-asymmetry.png"
+  ],
   "sources": "courses/nature-of-time/sources.json",
   "quizzes": "courses/nature-of-time/quizzes.json",
   "guideId": "discipline-physics-engineering"

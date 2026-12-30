@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/aquifer-depletion/course.json",
-    "bytes": 3161,
-    "sha256": "a8d90c877c7af94789ae4148651416c2061e9512b0e59f88b2bd64c79fc83a63"
+    "bytes": 3461,
+    "sha256": "533cb9e719b352e8e4e43427412ac905b72a719730bee50defe41678f94b2281"
   },
   {
     "path": "courses/aquifer-depletion/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/aquifer-depletion/lessons/002.md",
-    "bytes": 6655,
-    "sha256": "ffacaa659834aeee2494d47beea9a52be69f9b3cba3f65737c685377663267f5"
+    "bytes": 5632,
+    "sha256": "36b762448476f906b013406de6e5bf48dfa72469038575a91b7dc536a99cda40"
   },
   {
     "path": "courses/aquifer-depletion/lessons/003.md",
-    "bytes": 6235,
-    "sha256": "24328bebd46a1382d7be5e81ccbc85a0861453e1e88923b92237435e31e4a2f6"
+    "bytes": 5954,
+    "sha256": "0304637e1b60a2c114a7e32f3e333b87a786cd15df9c9591c8e767181b7a886f"
   },
   {
     "path": "courses/aquifer-depletion/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/aquifer-depletion/sources.json",
-    "bytes": 1874,
-    "sha256": "7e00d1527a977ea20abca64745fbc4866f662f66d7106900e4b86a5c9e41fe09"
+    "bytes": 2534,
+    "sha256": "f75ad28600fa6eb4c453b5c83be79cf1349fa5cd19496589137445b13fea3ecc"
+  },
+  {
+    "path": "shared-assets/p4-external-commons-incentive.png",
+    "bytes": 59439,
+    "sha256": "495a3a28c4e510102922489dce5d48aaabe53c984a56e5b12c8d58ea05e17137"
+  },
+  {
+    "path": "shared-assets/p4-external-commons-stock.png",
+    "bytes": 61743,
+    "sha256": "9cb120fa6b7839c467242e97ca95ebe4e4ae458d94d5e1ddcfcb4eab436270c0"
+  },
+  {
+    "path": "shared-assets/p4-external-water-recharge.png",
+    "bytes": 71748,
+    "sha256": "ae3c81afc7a05f935f57ae636865b745bded66108ccbf3e4fa31528d28f03ed0"
+  },
+  {
+    "path": "shared-assets/p4-external-water-season.png",
+    "bytes": 70021,
+    "sha256": "fa68b9de93ae65f507bc7beb2097b9492f08501318a26641c720f81f8054dd1f"
   }
 ]

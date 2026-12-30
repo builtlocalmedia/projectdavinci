@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/leo-constellations/course.json",
-    "bytes": 3193,
-    "sha256": "db7d4828cf301c1cbc11a4163a10aec6e6a80f2bf5ae25828f45c363e2ef8c64"
+    "bytes": 3850,
+    "sha256": "759b1225c3aed71c8b2d219c089397a23ccc7d7b13f221f1ef0c3a4b50884109"
   },
   {
     "path": "courses/leo-constellations/lessons/001.md",
-    "bytes": 7666,
-    "sha256": "0a7a7b1bec2e2c843cde7bd75c5888ac4ffe2335eb67734efebe8bd8bd2d8417"
+    "bytes": 7345,
+    "sha256": "6981bedf51056f09c3f2b496bfc9dee2d5db46b35c42f950f6ea5801d2b30905"
   },
   {
     "path": "courses/leo-constellations/lessons/002.md",
-    "bytes": 7128,
-    "sha256": "3f937ad0f77c0b5d3aed5b9a123660f321e5db937596e3cc7b725263a235f3a5"
+    "bytes": 7410,
+    "sha256": "3283761bdae71ca9aa4066dfae4329b2dd28a28d49311e6631568873e1814a78"
   },
   {
     "path": "courses/leo-constellations/lessons/003.md",
-    "bytes": 5992,
-    "sha256": "db1c85ae1249ddff986c43bd20a0e7f783c83cba8c4b79f12f36078e78d2dea6"
+    "bytes": 5514,
+    "sha256": "86c171236643799797d77b8ac3ab1ee4f201738513607080e1da76ad225bcacc"
   },
   {
     "path": "courses/leo-constellations/lessons/004.md",
-    "bytes": 6402,
-    "sha256": "8c2974c7d7504eb89f20ced1802da76bffc4563f7024f6c66988a53709d29174"
+    "bytes": 7055,
+    "sha256": "ec5bdca12a08dd043071f3b6d91c95e2a87b6949bbbcc7682207fd65c65dba79"
   },
   {
     "path": "courses/leo-constellations/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/leo-constellations/sources.json",
-    "bytes": 1991,
-    "sha256": "ab4f3d49e4249b5e60feff82f5b048d2b652309098a4f35bf42f60556be97062"
+    "bytes": 3919,
+    "sha256": "7b9f1f6065783bfa74c3d03eebed6cd5185ca4a5ff6a3efdd8a5b3e1003b6ac4"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-period.png",
+    "bytes": 59573,
+    "sha256": "c1df1b8ee4204bbba618d1865fbda415f99c247439c26b90b5fbcf90fb43b141"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-routes.png",
+    "bytes": 83126,
+    "sha256": "8b931adc98a2815caa79edaf92c0212a2d9b9ec9f74d9ea436444de67e6701a0"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-chain.png",
+    "bytes": 69313,
+    "sha256": "5c04b407809dab055cf08396132190ddbd271df3c24c593521b783607b6db8fc"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-delay.png",
+    "bytes": 55908,
+    "sha256": "6b04ff6475738bcde34e0d8bc90569752e6110828f196cb01edcc9bf878ff593"
+  },
+  {
+    "path": "shared-assets/p4-sys-debris-scale.png",
+    "bytes": 72063,
+    "sha256": "59b7c3e09768eff3351b268d057f68d90e9871c99eeaff49e629ff210bd92988"
+  },
+  {
+    "path": "shared-assets/p4-sys-debris-stock.png",
+    "bytes": 80208,
+    "sha256": "61df4519e2a05d3efd8940e29ecc39b8dd6da547f21b91abcfb65e3160d49eb5"
+  },
+  {
+    "path": "shared-assets/p4-sys-orbit-forces.png",
+    "bytes": 71031,
+    "sha256": "466a3c9e70b79f8f31dc79b95b500d81fd4e62a2228f1af1f8cbc56f1a547f02"
+  },
+  {
+    "path": "shared-assets/p4-sys-orbit-gravity.png",
+    "bytes": 67123,
+    "sha256": "8d909ed61d30d7d4474694fcc9f680b643e9bdfef03c541214ad8ae8d8d24d5f"
   }
 ]

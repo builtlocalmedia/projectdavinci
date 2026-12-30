@@ -3,7 +3,7 @@
   "title": "Black swans",
   "description": "Rare, consequential surprises often acquire convincing explanations after the fact.",
   "kind": "short-course",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 19,
-  "wordCount": 3754,
+  "wordCount": 3627,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Black swans",
       "markdown": "courses/black-swans/lessons/001.md",
       "sourceIds": [
-        "source-black-swans-001",
-        "source-black-swans-001-reading-1"
+        "source-black-swans-001-p4-1",
+        "source-black-swans-001-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-swans",
@@ -99,7 +99,9 @@
     "shared-assets/p2-ext-butterfly-trajectories.png",
     "shared-assets/p2-ext-butterfly-error.png",
     "shared-assets/p3-macro-banking-crises-a.png",
-    "shared-assets/p3-macro-banking-crises-b.png"
+    "shared-assets/p3-macro-banking-crises-b.png",
+    "shared-assets/p4-external-swan-range.png",
+    "shared-assets/p4-external-swan-runway.png"
   ],
   "sources": "courses/black-swans/sources.json",
   "quizzes": "courses/black-swans/quizzes.json",

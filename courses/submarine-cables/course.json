@@ -3,7 +3,7 @@
   "title": "Submarine cables",
   "description": "Subsea optical fibers carry large data flows between continents. Repeaters compensate for loss along long spans.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4361,
+  "estimatedMinutes": 23,
+  "wordCount": 4407,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -65,9 +65,8 @@
       "title": "Cable landing stations",
       "markdown": "courses/submarine-cables/lessons/003.md",
       "sourceIds": [
-        "source-submarine-cables-003",
-        "source-submarine-cables-003-reading-1",
-        "source-submarine-cables-003-reading-2"
+        "source-submarine-cables-003-p4-1",
+        "source-submarine-cables-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cable-landing-stations",
@@ -81,9 +80,9 @@
       "title": "Telecom carriers",
       "markdown": "courses/submarine-cables/lessons/004.md",
       "sourceIds": [
-        "source-submarine-cables-004",
-        "source-submarine-cables-004-reading-1",
-        "source-submarine-cables-004-reading-2"
+        "source-submarine-cables-004-p4-1",
+        "source-submarine-cables-004-p4-2",
+        "source-submarine-cables-004-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecom-carriers",
@@ -102,7 +101,11 @@
     "shared-assets/p1final-semi-cables-system.png",
     "shared-assets/p1final-semi-cables-capacity.png",
     "shared-assets/p1final-semi-fiber-guide.png",
-    "shared-assets/p1final-semi-fiber-pulses.png"
+    "shared-assets/p1final-semi-fiber-pulses.png",
+    "shared-assets/p4-connect-landing-interface.png",
+    "shared-assets/p4-connect-landing-diversity.png",
+    "shared-assets/p4-connect-carrier-chain.png",
+    "shared-assets/p4-connect-carrier-demand.png"
   ],
   "sources": "courses/submarine-cables/sources.json",
   "quizzes": "courses/submarine-cables/quizzes.json",

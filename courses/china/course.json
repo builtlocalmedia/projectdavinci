@@ -3,7 +3,7 @@
   "title": "China",
   "description": "China’s coastal industrial clusters pair deep supplier networks with access to container routes.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4480,
+  "estimatedMinutes": 22,
+  "wordCount": 4257,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,9 @@
       "title": "Strait of Malacca",
       "markdown": "courses/china/lessons/002.md",
       "sourceIds": [
-        "source-china-002",
-        "source-china-002-reading-1"
+        "source-china-002-p4-1",
+        "source-china-002-p4-2",
+        "source-china-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-malacca",
@@ -96,12 +97,12 @@
     "course-north-korea"
   ],
   "assets": [
-    "shared-assets/pdv-21.png",
-    "shared-assets/pdv-2100.png",
     "shared-assets/p2-ext-china-timeline.png",
     "shared-assets/p2-ext-china-value.png",
     "shared-assets/p2-chip-china-chain.png",
-    "shared-assets/p2-chip-china-survey.png"
+    "shared-assets/p2-chip-china-survey.png",
+    "shared-assets/p4-ship-malacca-map.png",
+    "shared-assets/p4-ship-malacca-oil.png"
   ],
   "sources": "courses/china/sources.json",
   "quizzes": "courses/china/quizzes.json",

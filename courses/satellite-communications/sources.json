@@ -1,56 +1,80 @@
 [
   {
-    "id": "source-satellite-communications-001",
-    "label": "guides.loc.gov",
-    "url": "https://guides.loc.gov/telecommunications-industry/industry-sectors/satellite-telecom",
+    "id": "source-satellite-communications-001-p4-1",
+    "label": "NASA historical report, communications and navigation programs, Telstar and Syncom, page 40 of PDF",
+    "url": "https://ntrs.nasa.gov/api/citations/19680025203/downloads/19680025203.pdf?attachment=true",
     "lessonId": "lesson-satellite-communications-001"
   },
   {
-    "id": "source-satellite-communications-002",
-    "label": "itp.nyu.edu",
-    "url": "https://itp.nyu.edu/networks/explanations/low-earth-orbit-leo-satellite-constellations-and-their-role-in-internet-connectivity/",
-    "lessonId": "lesson-satellite-communications-002"
-  },
-  {
-    "id": "source-satellite-communications-003",
-    "label": "www.starcom.spaceforce.mil",
-    "url": "https://www.starcom.spaceforce.mil/Portals/2/Space%20Force%20Doctrine%20Document%201%20The%20Space%20Force%20Training%20Slides.pdf#page=31",
-    "lessonId": "lesson-satellite-communications-003"
-  },
-  {
-    "id": "source-satellite-communications-004",
-    "label": "www.gao.gov",
-    "url": "https://www.gao.gov/assets/870/869933.pdf#page=9",
-    "lessonId": "lesson-satellite-communications-004"
-  },
-  {
-    "id": "source-satellite-communications-001-reading-1",
-    "label": "Wikipedia contributors · Communications satellite (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393402491",
+    "id": "source-satellite-communications-001-p4-2",
+    "label": "ESA, Types of orbits, geostationary altitude and orbital characteristics",
+    "url": "https://www.esa.int/cs/articles/about-us/directorates/space-transportation/types-of-orbits",
     "lessonId": "lesson-satellite-communications-001"
   },
   {
-    "id": "source-satellite-communications-002-reading-1",
-    "label": "Wikipedia contributors · Satellite internet access (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393404895",
+    "id": "source-satellite-communications-001-p4-3",
+    "label": "NASA, State-of-the-Art Small Spacecraft Technology, ground data systems, link budget section",
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/02/11.soa-ground-data-systems-2023.pdf",
+    "lessonId": "lesson-satellite-communications-001"
+  },
+  {
+    "id": "source-satellite-communications-002-p4-1",
+    "label": "NASA, Synchronous Orbit, orbital period and altitude discussion",
+    "url": "https://pwg.gsfc.nasa.gov/Education/wsynch.html",
     "lessonId": "lesson-satellite-communications-002"
   },
   {
-    "id": "source-satellite-communications-003-reading-1",
-    "label": "Wikipedia contributors · Geostationary orbit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390646252",
+    "id": "source-satellite-communications-002-p4-2",
+    "label": "ESA, Types of orbits, LEO and GEO distinctions",
+    "url": "https://www.esa.int/cs/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "lessonId": "lesson-satellite-communications-002"
+  },
+  {
+    "id": "source-satellite-communications-002-p4-3",
+    "label": "ESA, Advanced laser technology on the way to space, Sentinel-1A and Alphasat inter-orbit link demonstration",
+    "url": "https://resilience.esa.int/archives/news/advanced-laser-technology-way-space",
+    "lessonId": "lesson-satellite-communications-002"
+  },
+  {
+    "id": "source-satellite-communications-003-p4-1",
+    "label": "ESA — Types of orbits, orbital geometry, period and altitude",
+    "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits",
     "lessonId": "lesson-satellite-communications-003"
   },
   {
-    "id": "source-satellite-communications-004-reading-1",
-    "label": "Wikipedia contributors · Frequency allocation (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393452707",
+    "id": "source-satellite-communications-003-p4-2",
+    "label": "NASA — Gravity and Mechanics: acceleration and Kepler's third law",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/",
+    "lessonId": "lesson-satellite-communications-003"
+  },
+  {
+    "id": "source-satellite-communications-003-p4-3",
+    "label": "BIPM — SI defining constants including exact vacuum light speed",
+    "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+    "lessonId": "lesson-satellite-communications-003"
+  },
+  {
+    "id": "source-satellite-communications-004-p4-1",
+    "label": "ITU, Handbook on National Spectrum Management, frequency assignment and licensing",
+    "url": "https://www.itu.int/en/ITU-R/seminars/rrs/2021-Americas/Preseminar%20web%20tutorial/ITU%20Manuales%20GE/ITU%20Handbook%20on%20National%20Spectrum%20Management-Ed%202015-E-PDF.pdf",
     "lessonId": "lesson-satellite-communications-004"
   },
   {
-    "id": "source-satellite-communications-004-reading-2",
-    "label": "Wikipedia contributors · Spectrum management (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393455177",
+    "id": "source-satellite-communications-004-p4-2",
+    "label": "ITU, World Radiocommunication Conference 2023 revisions to Radio Regulations",
+    "url": "https://www.itu.int/en/mediacentre/Pages/PR-2023-12-15-WRC23-closing-ceremony.aspx",
+    "lessonId": "lesson-satellite-communications-004"
+  },
+  {
+    "id": "source-satellite-communications-004-p4-3",
+    "label": "NTIA and FCC, 2022 memorandum on national spectrum management cooperation",
+    "url": "https://www.ntia.gov/files/ntia/publications/ntia-fcc-spectrum_mou-8.2022.pdf",
+    "lessonId": "lesson-satellite-communications-004"
+  },
+  {
+    "id": "source-satellite-communications-004-p4-4",
+    "label": "FCC, DA 24-915, historical overview of CBRS three-tier coordination, paragraph 2",
+    "url": "https://docs.fcc.gov/public/attachments/DA-24-915A1.pdf",
     "lessonId": "lesson-satellite-communications-004"
   }
 ]

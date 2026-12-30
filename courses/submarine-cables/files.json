@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/submarine-cables/course.json",
-    "bytes": 3734,
-    "sha256": "229b953106a75e5b9765df4c7ea57eaed21e5d72ae41124c60f913ef7c285946"
+    "bytes": 3889,
+    "sha256": "75a4ca4d167f489e776bf482f25fe71e24e64c2feada16fdf2013e872beebe60"
   },
   {
     "path": "courses/submarine-cables/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/submarine-cables/lessons/003.md",
-    "bytes": 6601,
-    "sha256": "4c1fbc788143dd212a9384a854e060c2fd69aed703806c0375b175ee87688517"
+    "bytes": 7781,
+    "sha256": "dabc225fbdca6f5863791ab43e2c5e42360c759dee60736bfe4bb392d500c8e2"
   },
   {
     "path": "courses/submarine-cables/lessons/004.md",
-    "bytes": 7076,
-    "sha256": "a5dcafcfd238df834ad5bb47bf0c525bbb6ae7b9ccfdae24fb8acd6fb5f4b6b5"
+    "bytes": 7566,
+    "sha256": "42b56dd36d1b1013b201b5a09fc2641388238db93a211126d8c0dd1610eb1a4c"
   },
   {
     "path": "courses/submarine-cables/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/submarine-cables/sources.json",
-    "bytes": 4145,
-    "sha256": "f54bf83251658605842143fd3be0ae919e9aa1bacffca1f0d64e63ec81be16af"
+    "bytes": 4082,
+    "sha256": "7b570696c2c0e0b7ffae816a614fd44bab06ded1043850abf4b5841ba8b40b8a"
   },
   {
     "path": "shared-assets/p1final-semi-cables-capacity.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1final-semi-fiber-pulses.png",
     "bytes": 97955,
     "sha256": "3a3f914533f41a2c9283399821e66ee2503f4d0687fcd526f3ca1fdcf2a730c0"
+  },
+  {
+    "path": "shared-assets/p4-connect-carrier-chain.png",
+    "bytes": 75689,
+    "sha256": "5eda4b20f68118501d4ac0fc43f9d94fa9ea740df29dc5d9c8fa78dd9fdcba98"
+  },
+  {
+    "path": "shared-assets/p4-connect-carrier-demand.png",
+    "bytes": 55620,
+    "sha256": "b8f7454ddb59bdcb7342dd8219b855c9f853369526b5bc3e7efb5ffae788ef46"
+  },
+  {
+    "path": "shared-assets/p4-connect-landing-diversity.png",
+    "bytes": 85125,
+    "sha256": "83b0020943e01283ff44b4d5f5bc0241e0f41e2faa318d6d044a66cc6a4feb23"
+  },
+  {
+    "path": "shared-assets/p4-connect-landing-interface.png",
+    "bytes": 67419,
+    "sha256": "9dfe95b7a1f2026a4de74ab480b127cee54e4703ad46a4fa5068db6380631f16"
   }
 ]

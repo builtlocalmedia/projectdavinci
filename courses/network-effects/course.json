@@ -3,7 +3,7 @@
   "title": "Network effects",
   "description": "A service gains value as more compatible participants join.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3813,
+  "estimatedMinutes": 17,
+  "wordCount": 3348,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,7 @@
       "title": "Network effects",
       "markdown": "courses/network-effects/lessons/001.md",
       "sourceIds": [
-        "source-network-effects-001",
-        "source-network-effects-001-reading-1"
+        "source-network-effects-001-p4-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-network-effects",
@@ -46,8 +45,9 @@
       "title": "Internet exchange points",
       "markdown": "courses/network-effects/lessons/002.md",
       "sourceIds": [
-        "source-network-effects-002",
-        "source-network-effects-002-reading-1"
+        "source-network-effects-002-p4-1",
+        "source-network-effects-002-p4-2",
+        "source-network-effects-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-exchange-points",
@@ -76,8 +76,8 @@
       "title": "Path dependence",
       "markdown": "courses/network-effects/lessons/004.md",
       "sourceIds": [
-        "source-network-effects-004",
-        "source-network-effects-004-reading-1"
+        "source-network-effects-004-p4-1",
+        "source-network-effects-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",
@@ -94,7 +94,13 @@
   ],
   "assets": [
     "shared-assets/p3-macro-swift-layers.png",
-    "shared-assets/p3-macro-swift-net.png"
+    "shared-assets/p3-macro-swift-net.png",
+    "shared-assets/p4-external-network-pairs.png",
+    "shared-assets/p4-external-network-interoperation.png",
+    "shared-assets/p4-connect-ixp-paths.png",
+    "shared-assets/p4-connect-ixp-scale.png",
+    "shared-assets/p4-external-path-feedback.png",
+    "shared-assets/p4-external-path-cost.png"
   ],
   "sources": "courses/network-effects/sources.json",
   "quizzes": "courses/network-effects/quizzes.json",

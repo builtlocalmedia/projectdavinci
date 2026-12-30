@@ -3,7 +3,7 @@
   "title": "Butterfly effect",
   "description": "Sensitive dependence means nearby initial states can diverge rapidly under deterministic rules.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 20,
-  "wordCount": 3937,
+  "wordCount": 3810,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,8 @@
       "title": "Black swans",
       "markdown": "courses/butterfly-effect/lessons/004.md",
       "sourceIds": [
-        "source-butterfly-effect-004",
-        "source-butterfly-effect-004-reading-1"
+        "source-butterfly-effect-004-p4-1",
+        "source-butterfly-effect-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-swans",
@@ -99,7 +99,9 @@
     "shared-assets/p2-ext-complex-loops.png",
     "shared-assets/p2-ext-complex-network.png",
     "shared-assets/p2-found-world-models-a.png",
-    "shared-assets/p2-found-world-models-b.png"
+    "shared-assets/p2-found-world-models-b.png",
+    "shared-assets/p4-external-swan-range.png",
+    "shared-assets/p4-external-swan-runway.png"
   ],
   "sources": "courses/butterfly-effect/sources.json",
   "quizzes": "courses/butterfly-effect/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Sea power",
   "description": "Sea power combines commercial shipping, ports, access agreements and naval protection.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4187,
+  "estimatedMinutes": 19,
+  "wordCount": 3700,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,8 @@
       "title": "Sea power",
       "markdown": "courses/sea-power/lessons/001.md",
       "sourceIds": [
-        "source-sea-power-001",
-        "source-sea-power-001-reading-1",
-        "source-sea-power-001-reading-2"
+        "source-sea-power-001-p4-1",
+        "source-sea-power-001-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",
@@ -47,9 +46,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/sea-power/lessons/002.md",
       "sourceIds": [
-        "source-sea-power-002",
-        "source-sea-power-002-reading-1",
-        "source-sea-power-002-reading-2"
+        "source-sea-power-002-p4-1",
+        "source-sea-power-002-p4-2",
+        "source-sea-power-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -94,7 +93,12 @@
     "course-submarines-and-deterrence",
     "course-air-superiority"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-external-sea-system.png",
+    "shared-assets/p4-external-sea-cost.png",
+    "shared-assets/p4-ship-lanes-network.png",
+    "shared-assets/p4-ship-lanes-timeline.png"
+  ],
   "sources": "courses/sea-power/sources.json",
   "quizzes": "courses/sea-power/quizzes.json",
   "guideId": "discipline-strategy"

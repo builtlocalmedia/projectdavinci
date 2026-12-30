@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/nature-of-time/course.json",
-    "bytes": 3128,
-    "sha256": "f1b92392258bdb949dd66963e746069f94897a2649797cff66696307fdf74a06"
+    "bytes": 3760,
+    "sha256": "ddbf32eecb7e414af857bb17c1166cfa67dfcf70baae6322e3c2031102345291"
   },
   {
     "path": "courses/nature-of-time/lessons/001.md",
-    "bytes": 6499,
-    "sha256": "7ec5fedfcfee64d028a8f50b2654e38a0694861ebe2f321122ae01f959a6b1f0"
+    "bytes": 6841,
+    "sha256": "72031bf038cfc210f35da5bc7534cbad4e8aa799f0e9a9013ccd4aeb0ef8fbdd"
   },
   {
     "path": "courses/nature-of-time/lessons/002.md",
-    "bytes": 7419,
-    "sha256": "b89bbb6aa166e52fbb9d96e259a2ec3b1fc7ffc2b20eeb509af07bacbf6ae022"
+    "bytes": 6562,
+    "sha256": "0853de88dd7c123a400c09065e039aa50443a8b2e90b98361785044c9905726c"
   },
   {
     "path": "courses/nature-of-time/lessons/003.md",
-    "bytes": 6665,
-    "sha256": "4309e7086a9bc8d30f03e97c27061cc33f153d39ea6b955affb3d6342e019512"
+    "bytes": 7643,
+    "sha256": "5b8e71b2873d8b93bd2d0804e018613136a32fdd4bd3b72702027328a9667da4"
   },
   {
     "path": "courses/nature-of-time/lessons/004.md",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/nature-of-time/sources.json",
-    "bytes": 1882,
-    "sha256": "7b3c5ac787ca8692ec25e27daa8895ceec8d58160ce380025ad10c5f70c32f5f"
+    "bytes": 4119,
+    "sha256": "35b976cec78171cd5dbd4598c036be392072c5b23503733a8cded378fd7b9f7d"
+  },
+  {
+    "path": "shared-assets/p4-connect-clock-asymmetry.png",
+    "bytes": 63078,
+    "sha256": "5678289a325557a39814776179094ad7d3d12dc4688d5e130cb93a66ff4c47c4"
+  },
+  {
+    "path": "shared-assets/p4-connect-clock-loop.png",
+    "bytes": 76944,
+    "sha256": "c169e3037cb74f24f4add85a31e7df17c2c756cb3e90d4119852ede7e658e93e"
+  },
+  {
+    "path": "shared-assets/p4-sys-relativity-gps.png",
+    "bytes": 63472,
+    "sha256": "cdf13fcaee323d6c1c2474c77bd07b523f405646821d81069e3f01052e12aeaa"
+  },
+  {
+    "path": "shared-assets/p4-sys-relativity-lightclock.png",
+    "bytes": 72314,
+    "sha256": "39afef73282ffa160f077f5c072812ca51c491aeb1571057735774f0fbfdf01f"
+  },
+  {
+    "path": "shared-assets/p4-sys-time-standard.png",
+    "bytes": 74630,
+    "sha256": "8702eaadefe4e14803493e95c2444cf714115f41f24da0cd53f214f68eab61b2"
+  },
+  {
+    "path": "shared-assets/p4-sys-time-worldlines.png",
+    "bytes": 98633,
+    "sha256": "3a498eddc23f7e9bff3d43f83e1d0bf059b93c88f75330dface3abdba2f6974c"
   }
 ]

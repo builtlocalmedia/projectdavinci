@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/cable-landing-stations/course.json",
-    "bytes": 3883,
-    "sha256": "0735dc39adcc51a549db58f06ec122203cbdf70849514d405661c8c0c9408960"
+    "bytes": 4078,
+    "sha256": "dbacc2275026b7673480fc9e74b9a26f80d9bce3ed43041aaba3138a80d13eb7"
   },
   {
     "path": "courses/cable-landing-stations/lessons/001.md",
-    "bytes": 6601,
-    "sha256": "4c1fbc788143dd212a9384a854e060c2fd69aed703806c0375b175ee87688517"
+    "bytes": 7781,
+    "sha256": "dabc225fbdca6f5863791ab43e2c5e42360c759dee60736bfe4bb392d500c8e2"
   },
   {
     "path": "courses/cable-landing-stations/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/cable-landing-stations/lessons/003.md",
-    "bytes": 6700,
-    "sha256": "0151ff38da3a4941b87d89c9349e9cb61c2b72a46a05630acf08519cf2bd1e0b"
+    "bytes": 7343,
+    "sha256": "d319496de6406161a96373a95ed51acef417bf36e8acf83c2c402ce1ee0ce434"
   },
   {
     "path": "courses/cable-landing-stations/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/cable-landing-stations/sources.json",
-    "bytes": 4381,
-    "sha256": "015359d7febbb21ecb133916f8a8a92dd61fe3ecfb9eb47ad217857b2445b46c"
+    "bytes": 4662,
+    "sha256": "d6f55d0bcbe3c85eacf6a1ecad2cac9270c0a81a7f80589b9e82a188c75ad5de"
   },
   {
     "path": "shared-assets/p1final-eng-chain-buffer.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1final-semi-cables-system.png",
     "bytes": 74107,
     "sha256": "072d5c90002a4f0c65b4a0e52bed6f363a8d015d98d821793ec6c942f4082228"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-paths.png",
+    "bytes": 66203,
+    "sha256": "0f6a686b2c0c215e352ef53f56a2cd7d8dde6a9a799c337c4be46c2ae507b907"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-scale.png",
+    "bytes": 56771,
+    "sha256": "4a2339b0f47fc9e98984db68555292ebade5d3664ee46259f93b8d0e8eff3e50"
+  },
+  {
+    "path": "shared-assets/p4-connect-landing-diversity.png",
+    "bytes": 85125,
+    "sha256": "83b0020943e01283ff44b4d5f5bc0241e0f41e2faa318d6d044a66cc6a4feb23"
+  },
+  {
+    "path": "shared-assets/p4-connect-landing-interface.png",
+    "bytes": 67419,
+    "sha256": "9dfe95b7a1f2026a4de74ab480b127cee54e4703ad46a4fa5068db6380631f16"
   }
 ]

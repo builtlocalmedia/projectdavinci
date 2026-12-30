@@ -3,7 +3,7 @@
   "title": "Containerization",
   "description": "Standard boxes transfer between ship, rail and truck without unpacking the contents.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4010,
+  "estimatedMinutes": 19,
+  "wordCount": 3730,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Containerization",
       "markdown": "courses/containerization/lessons/001.md",
       "sourceIds": [
-        "source-containerization-001",
-        "source-containerization-001-reading-1"
+        "source-containerization-001-p4-1",
+        "source-containerization-001-p4-2",
+        "source-containerization-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-containerization",
@@ -46,8 +47,9 @@
       "title": "Ports",
       "markdown": "courses/containerization/lessons/002.md",
       "sourceIds": [
-        "source-containerization-002",
-        "source-containerization-002-reading-1"
+        "source-containerization-002-p4-1",
+        "source-containerization-002-p4-2",
+        "source-containerization-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -61,8 +63,8 @@
       "title": "US freight rail",
       "markdown": "courses/containerization/lessons/003.md",
       "sourceIds": [
-        "source-containerization-003",
-        "source-containerization-003-reading-1"
+        "source-containerization-003-p4-1",
+        "source-containerization-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-freight-rail",
@@ -94,7 +96,13 @@
   ],
   "assets": [
     "shared-assets/audit-scale-cost.png",
-    "shared-assets/audit-scale-step.png"
+    "shared-assets/audit-scale-step.png",
+    "shared-assets/p4-ship-container-chain.png",
+    "shared-assets/p4-ship-container-teu.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p4-sys-rail-chain.png",
+    "shared-assets/p4-sys-rail-dwell.png"
   ],
   "sources": "courses/containerization/sources.json",
   "quizzes": "courses/containerization/quizzes.json",

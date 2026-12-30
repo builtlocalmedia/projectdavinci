@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/strait-of-malacca/course.json",
-    "bytes": 3576,
-    "sha256": "e18e1ecf949fdc3dd08e74af32eb27871db7d72c26766301eae647a1023efbb7"
+    "bytes": 3735,
+    "sha256": "5546927c996afd5e2464194e61b197144e069ffb143200f6c176fca7a22d78cd"
   },
   {
     "path": "courses/strait-of-malacca/lessons/001.md",
-    "bytes": 7239,
-    "sha256": "a6da461758aa9cd931f82cdba0cf0f3f39906e43e97d0edd4e81fc15cda04d41"
+    "bytes": 6258,
+    "sha256": "e6de27fa2db9fc2297ce41349a8b0fb43011c1a0bd64bdfe4725292dd4d97568"
   },
   {
     "path": "courses/strait-of-malacca/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/strait-of-malacca/lessons/003.md",
-    "bytes": 7423,
-    "sha256": "a7b59e4e9c2100cdaa335e471a448932228e3f6155292572ddbb32193a1ccca1"
+    "bytes": 6152,
+    "sha256": "67fd368231176fa5f23b807e13f8b39d10a5d1e0edab1cc3c187391d3e720601"
   },
   {
     "path": "courses/strait-of-malacca/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/strait-of-malacca/sources.json",
-    "bytes": 3053,
-    "sha256": "424b48594a02e7c32fa12de975837b131bf24c57597def7294dedaa0bb7e6f19"
+    "bytes": 3682,
+    "sha256": "b69ff674ed4f84e0b22dfb056d2ce6dd0cde1c05d18a8eb398118a2a139d7e47"
   },
   {
     "path": "shared-assets/p1-energy-spr-delivery.png",
@@ -55,13 +55,23 @@
     "sha256": "40669fc7bb05b190be50a03e489bcee36b1abf60d24c7c667a583d5d0ac61df1"
   },
   {
-    "path": "shared-assets/pdv-21.png",
-    "bytes": 28836,
-    "sha256": "2356d002b58a91455f5f639944577d1c8a322f131d2dc2f2767cc91bd395ebe6"
+    "path": "shared-assets/p4-ship-lanes-network.png",
+    "bytes": 77451,
+    "sha256": "fc2d92f67544c574db671569eb201144b07bb58bd8c5aec12c250a4183c103a9"
   },
   {
-    "path": "shared-assets/pdv-2100.png",
-    "bytes": 69944,
-    "sha256": "ad2a966fc5981a56a091ab64a3af01b806d49e680f37ee5a9f7670d5425d9970"
+    "path": "shared-assets/p4-ship-lanes-timeline.png",
+    "bytes": 67486,
+    "sha256": "9a9e5b55cfba045c7adc92132486a78ad37eb8c16388b7bba4b47c8960cb8109"
+  },
+  {
+    "path": "shared-assets/p4-ship-malacca-map.png",
+    "bytes": 118895,
+    "sha256": "44c8226781b8f0ae8bf1a9d9437bd2fcdcc4d83b364c6d0d8f69d1740ebaf0ce"
+  },
+  {
+    "path": "shared-assets/p4-ship-malacca-oil.png",
+    "bytes": 59131,
+    "sha256": "affe0b3d0638c0aec9d1a2c901abf231e426abc680b28367828f3c3251a7f822"
   }
 ]

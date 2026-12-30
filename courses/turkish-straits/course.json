@@ -3,7 +3,7 @@
   "title": "Turkish Straits",
   "description": "The Bosporus and Dardanelles connect Black Sea ports to the Mediterranean through the Sea of Marmara.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4138,
+  "estimatedMinutes": 19,
+  "wordCount": 3671,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,9 @@
       "title": "Turkish Straits",
       "markdown": "courses/turkish-straits/lessons/001.md",
       "sourceIds": [
-        "source-turkish-straits-001",
-        "source-turkish-straits-001-reading-1",
-        "source-turkish-straits-001-reading-2"
+        "source-turkish-straits-001-p4-1",
+        "source-turkish-straits-001-p4-2",
+        "source-turkish-straits-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-turkish-straits",
@@ -47,8 +47,10 @@
       "title": "Ukrainian agriculture",
       "markdown": "courses/turkish-straits/lessons/002.md",
       "sourceIds": [
-        "source-turkish-straits-002",
-        "source-turkish-straits-002-reading-1"
+        "source-turkish-straits-002-p4-1",
+        "source-turkish-straits-002-p4-2",
+        "source-turkish-straits-002-p4-3",
+        "source-turkish-straits-002-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ukrainian-agriculture",
@@ -62,9 +64,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/turkish-straits/lessons/003.md",
       "sourceIds": [
-        "source-turkish-straits-003",
-        "source-turkish-straits-003-reading-1",
-        "source-turkish-straits-003-reading-2"
+        "source-turkish-straits-003-p4-1",
+        "source-turkish-straits-003-p4-2",
+        "source-turkish-straits-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -96,9 +98,14 @@
     "course-us-freight-rail"
   ],
   "assets": [
-    "shared-assets/pdv-24.png",
     "shared-assets/p1final-root-russia-gas.png",
-    "shared-assets/p1final-root-russia-net.png"
+    "shared-assets/p1final-root-russia-net.png",
+    "shared-assets/p4-ship-turkish-map.png",
+    "shared-assets/p4-ship-turkish-flow.png",
+    "shared-assets/p4-external-ukraine-chain.png",
+    "shared-assets/p4-external-ukraine-price.png",
+    "shared-assets/p4-ship-lanes-network.png",
+    "shared-assets/p4-ship-lanes-timeline.png"
   ],
   "sources": "courses/turkish-straits/sources.json",
   "quizzes": "courses/turkish-straits/quizzes.json",

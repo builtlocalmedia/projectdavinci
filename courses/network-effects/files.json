@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/network-effects/course.json",
-    "bytes": 3221,
-    "sha256": "67c9365518e932ad9d8a63f4a55600b22054391487fa73cefab1f82a6093beae"
+    "bytes": 3522,
+    "sha256": "96fc4f97ddb141a00afe6a1ab9e9b0f24a8f69bc0d5823d26fa3621c64f96982"
   },
   {
     "path": "courses/network-effects/lessons/001.md",
-    "bytes": 6323,
-    "sha256": "2af3b6363ec7827101f6ba5af419f7bab8e77861729e26835b1675765c734f33"
+    "bytes": 5450,
+    "sha256": "c49913e194862e83e9edb0147330f82e37e9e443bdf79376eb1a2aebf8f891b9"
   },
   {
     "path": "courses/network-effects/lessons/002.md",
-    "bytes": 6700,
-    "sha256": "0151ff38da3a4941b87d89c9349e9cb61c2b72a46a05630acf08519cf2bd1e0b"
+    "bytes": 7343,
+    "sha256": "d319496de6406161a96373a95ed51acef417bf36e8acf83c2c402ce1ee0ce434"
   },
   {
     "path": "courses/network-effects/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/network-effects/lessons/004.md",
-    "bytes": 7448,
-    "sha256": "4546c466bdbe810b026f11879bd7e572e06d4503238ec867369073ad88d7cab0"
+    "bytes": 5581,
+    "sha256": "8c764883344b06b6a03298ef360a862f2cbcafd8c7f37e780b0f684e2030304f"
   },
   {
     "path": "courses/network-effects/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/network-effects/sources.json",
-    "bytes": 1864,
-    "sha256": "d680863999c598c28cd6171753d8e3a06e009086a4bad74926b4e45cb658806f"
+    "bytes": 2178,
+    "sha256": "1fc998482580b749fa410a12511d01eda85810057a992e45ed8db8257891525b"
   },
   {
     "path": "shared-assets/p3-macro-swift-layers.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p3-macro-swift-net.png",
     "bytes": 48008,
     "sha256": "f427435ba141640fab2536cf2adae00fd5609b8ff2b26109164b5633c01928b0"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-paths.png",
+    "bytes": 66203,
+    "sha256": "0f6a686b2c0c215e352ef53f56a2cd7d8dde6a9a799c337c4be46c2ae507b907"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-scale.png",
+    "bytes": 56771,
+    "sha256": "4a2339b0f47fc9e98984db68555292ebade5d3664ee46259f93b8d0e8eff3e50"
+  },
+  {
+    "path": "shared-assets/p4-external-network-interoperation.png",
+    "bytes": 63541,
+    "sha256": "f86a096ab9f5347100f1fec414b301de4f4d2884fc92abfdd1c8cf1b087a174f"
+  },
+  {
+    "path": "shared-assets/p4-external-network-pairs.png",
+    "bytes": 62766,
+    "sha256": "5cb07fd225d4bb9d89d588bfa0e3e011f3e20b633d920de0d7aa601c8542f8d0"
+  },
+  {
+    "path": "shared-assets/p4-external-path-cost.png",
+    "bytes": 81988,
+    "sha256": "a0c744a13e502135f1efb117d808a683acc8b5a1dd5470209e3c01b7fbc326a5"
+  },
+  {
+    "path": "shared-assets/p4-external-path-feedback.png",
+    "bytes": 71946,
+    "sha256": "55c3bb678defc04aad01ee0da2c135220205c950a17f936bc029e11e0c7b3b8b"
   }
 ]

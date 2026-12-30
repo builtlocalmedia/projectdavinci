@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/just-in-time-manufacturing/course.json",
-    "bytes": 3493,
-    "sha256": "84a6841f636e3678ced1c936bddf415db2681f6c19c47661860efe4e83136a61"
+    "bytes": 3817,
+    "sha256": "36489b4cde24c8225da10a8a5feb39a08d6c03a2d6a1188a4188f83c34d4e6fe"
   },
   {
     "path": "courses/just-in-time-manufacturing/lessons/001.md",
-    "bytes": 6182,
-    "sha256": "5112a046c28fb001b9d1bbbb531438a8f9c314a81112aaf0fa5e155f522582b1"
+    "bytes": 6294,
+    "sha256": "2be553f8e0f35c94db04692d69c03f5455f48d5c94346998da879bd8b486b8cf"
   },
   {
     "path": "courses/just-in-time-manufacturing/lessons/002.md",
-    "bytes": 6454,
-    "sha256": "dc1680bd19a84a96d53144843f8063ce6733c2f422deab2b64b6ded9340eaf0f"
+    "bytes": 6038,
+    "sha256": "5a7e76b20a651ec307f207cc3ae584b315f1d95ae3a570c229e900d3eeca5335"
   },
   {
     "path": "courses/just-in-time-manufacturing/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/just-in-time-manufacturing/lessons/004.md",
-    "bytes": 6351,
-    "sha256": "4904d8e98d3f094bf2c7f25714314f86011cdbfa7f8ae7c8fb214340140bab4d"
+    "bytes": 5906,
+    "sha256": "07b8b867bd640bdd8f6b296874337780fc171b68305d15e90b67500af64ed790"
   },
   {
     "path": "courses/just-in-time-manufacturing/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/just-in-time-manufacturing/sources.json",
-    "bytes": 2741,
-    "sha256": "78ef14324a1495556764766527c3f440a9f507177f354d6641ea10583d9f4260"
+    "bytes": 3431,
+    "sha256": "9e66aea6c2062fb5b930b68733d7617fc6276e4174cd714e4f9ddf69a2380fc2"
   },
   {
     "path": "shared-assets/p1final-eng-chain-buffer.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-eng-chain-network.png",
     "bytes": 84757,
     "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p4-external-swan-range.png",
+    "bytes": 84250,
+    "sha256": "f4cfa25d09f604f6e3960cf4ee09b9fdef848966d47516c4cdfbe65f3b8275bf"
+  },
+  {
+    "path": "shared-assets/p4-external-swan-runway.png",
+    "bytes": 56212,
+    "sha256": "20b704d1ccf72fb3544644f106504ecf46581c8a584f2c335642cbb3f100eb1f"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-dwell.png",
+    "bytes": 69298,
+    "sha256": "c933e5bb08a67f7f33522a18daa32f56773a85cde85d5a163d3a177d1363d041"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-flow.png",
+    "bytes": 72897,
+    "sha256": "85c6ba56fe2c7d5be16688518a0c79c417f866b5dafdea369965c5bc81be2387"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-buffer.png",
+    "bytes": 86637,
+    "sha256": "29ca3f0658975e58a48b182ee62661702549530f5ef16d3edb4c48967d274d42"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-pull.png",
+    "bytes": 66182,
+    "sha256": "3b56b7eed25736a65832f8bbe289f45a540147c16c235d7b9a16403879b0431d"
   }
 ]

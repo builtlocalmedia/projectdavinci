@@ -3,7 +3,7 @@
   "title": "US overseas bases",
   "description": "Overseas facilities shorten travel times and support sustained presence.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4148,
+  "estimatedMinutes": 20,
+  "wordCount": 3843,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,9 +78,8 @@
       "title": "Geography of power",
       "markdown": "courses/us-overseas-bases/lessons/004.md",
       "sourceIds": [
-        "source-us-overseas-bases-004",
-        "source-us-overseas-bases-004-reading-1",
-        "source-us-overseas-bases-004-reading-2"
+        "source-us-overseas-bases-004-p4-1",
+        "source-us-overseas-bases-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-geography-of-power-short",
@@ -95,7 +94,10 @@
     "course-economic-warfare",
     "course-hybrid-warfare"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-external-geography-corridors.png",
+    "shared-assets/p4-external-geography-cost.png"
+  ],
   "sources": "courses/us-overseas-bases/sources.json",
   "quizzes": "courses/us-overseas-bases/quizzes.json",
   "guideId": "discipline-strategy"

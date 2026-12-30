@@ -3,7 +3,7 @@
   "title": "Mexico",
   "description": "Mexican factories can replenish US plants by truck within a shared production system.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 18,
-  "wordCount": 3544,
+  "estimatedMinutes": 17,
+  "wordCount": 3333,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Mexico",
       "markdown": "courses/mexico/lessons/001.md",
       "sourceIds": [
-        "source-mexico-001",
-        "source-mexico-001-reading-1"
+        "source-mexico-001-p4-1",
+        "source-mexico-001-p4-2",
+        "source-mexico-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-mexico",
@@ -46,8 +47,8 @@
       "title": "Nearshoring and reshoring",
       "markdown": "courses/mexico/lessons/002.md",
       "sourceIds": [
-        "source-mexico-002",
-        "source-mexico-002-reading-1"
+        "source-mexico-002-p4-1",
+        "source-mexico-002-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nearshoring-and-reshoring",
@@ -61,8 +62,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/mexico/lessons/003.md",
       "sourceIds": [
-        "source-mexico-003",
-        "source-mexico-003-reading-1"
+        "source-mexico-003-p4-1",
+        "source-mexico-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -93,9 +94,14 @@
     "course-just-in-time-manufacturing"
   ],
   "assets": [
-    "shared-assets/pdv-6.png",
     "shared-assets/p3-macro-tariffs-a.png",
-    "shared-assets/p3-macro-tariffs-b.png"
+    "shared-assets/p3-macro-tariffs-b.png",
+    "shared-assets/p4-external-mexico-trade.png",
+    "shared-assets/p4-external-mexico-crossings.png",
+    "shared-assets/p4-sys-nearshore-inventory.png",
+    "shared-assets/p4-sys-nearshore-recurring.png",
+    "shared-assets/p4-sys-jit-pull.png",
+    "shared-assets/p4-sys-jit-buffer.png"
   ],
   "sources": "courses/mexico/sources.json",
   "quizzes": "courses/mexico/quizzes.json",

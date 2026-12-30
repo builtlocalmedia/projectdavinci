@@ -3,7 +3,7 @@
   "title": "Age of exploration",
   "description": "Ocean voyages connected markets through navigation, state finance, conquest and coerced labor.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 19,
-  "wordCount": 3657,
+  "estimatedMinutes": 18,
+  "wordCount": 3446,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,9 +61,8 @@
       "title": "Sea power",
       "markdown": "courses/age-of-exploration/lessons/003.md",
       "sourceIds": [
-        "source-age-of-exploration-003",
-        "source-age-of-exploration-003-reading-1",
-        "source-age-of-exploration-003-reading-2"
+        "source-age-of-exploration-003-p4-1",
+        "source-age-of-exploration-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",
@@ -94,7 +93,9 @@
   ],
   "assets": [
     "shared-assets/p3-macro-comparative-advantage-a.png",
-    "shared-assets/p3-macro-comparative-advantage-b.png"
+    "shared-assets/p3-macro-comparative-advantage-b.png",
+    "shared-assets/p4-external-sea-system.png",
+    "shared-assets/p4-external-sea-cost.png"
   ],
   "sources": "courses/age-of-exploration/sources.json",
   "quizzes": "courses/age-of-exploration/quizzes.json",

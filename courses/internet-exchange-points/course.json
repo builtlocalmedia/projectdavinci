@@ -3,7 +3,7 @@
   "title": "Internet exchange points",
   "description": "An IXP lets networks exchange traffic over shared infrastructure.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4082,
+  "estimatedMinutes": 20,
+  "wordCount": 3887,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Internet exchange points",
       "markdown": "courses/internet-exchange-points/lessons/001.md",
       "sourceIds": [
-        "source-internet-exchange-points-001",
-        "source-internet-exchange-points-001-reading-1"
+        "source-internet-exchange-points-001-p4-1",
+        "source-internet-exchange-points-001-p4-2",
+        "source-internet-exchange-points-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-exchange-points",
@@ -46,9 +47,9 @@
       "title": "Telecom carriers",
       "markdown": "courses/internet-exchange-points/lessons/002.md",
       "sourceIds": [
-        "source-internet-exchange-points-002",
-        "source-internet-exchange-points-002-reading-1",
-        "source-internet-exchange-points-002-reading-2"
+        "source-internet-exchange-points-002-p4-1",
+        "source-internet-exchange-points-002-p4-2",
+        "source-internet-exchange-points-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecom-carriers",
@@ -62,8 +63,9 @@
       "title": "Internet governance",
       "markdown": "courses/internet-exchange-points/lessons/003.md",
       "sourceIds": [
-        "source-internet-exchange-points-003",
-        "source-internet-exchange-points-003-reading-1"
+        "source-internet-exchange-points-003-p4-1",
+        "source-internet-exchange-points-003-p4-2",
+        "source-internet-exchange-points-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -77,8 +79,7 @@
       "title": "Network effects",
       "markdown": "courses/internet-exchange-points/lessons/004.md",
       "sourceIds": [
-        "source-internet-exchange-points-004",
-        "source-internet-exchange-points-004-reading-1"
+        "source-internet-exchange-points-004-p4-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-network-effects",
@@ -93,7 +94,16 @@
     "course-telecom-carriers",
     "course-satellite-communications"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-connect-ixp-paths.png",
+    "shared-assets/p4-connect-ixp-scale.png",
+    "shared-assets/p4-connect-carrier-chain.png",
+    "shared-assets/p4-connect-carrier-demand.png",
+    "shared-assets/p4-connect-governance-roles.png",
+    "shared-assets/p4-connect-governance-history.png",
+    "shared-assets/p4-external-network-pairs.png",
+    "shared-assets/p4-external-network-interoperation.png"
+  ],
   "sources": "courses/internet-exchange-points/sources.json",
   "quizzes": "courses/internet-exchange-points/quizzes.json",
   "guideId": "discipline-connectivity"

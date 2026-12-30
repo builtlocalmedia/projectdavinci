@@ -1,62 +1,68 @@
 [
   {
-    "id": "source-internet-governance-001",
-    "label": "www.internetsociety.org",
-    "url": "https://www.internetsociety.org/issues/Internet-governance/",
+    "id": "source-internet-governance-001-p4-1",
+    "label": "ICANN, IANA Stewardship Transition completed, 1 October 2016",
+    "url": "https://www.icann.org/en/announcements/details/stewardship-of-iana-functions-transitions-to-global-internet-community-as-contract-with-us-government-ends-1-10-2016-en",
     "lessonId": "lesson-internet-governance-001"
   },
   {
-    "id": "source-internet-governance-002",
-    "label": "www.internetsociety.org",
+    "id": "source-internet-governance-001-p4-2",
+    "label": "ICANN, Historic Moment: overview and principles of the IANA transition",
+    "url": "https://www.icann.org/stewardship-accountability",
+    "lessonId": "lesson-internet-governance-001"
+  },
+  {
+    "id": "source-internet-governance-001-p4-3",
+    "label": "IETF RFC 4271, Border Gateway Protocol and autonomous system routing",
+    "url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+    "lessonId": "lesson-internet-governance-001"
+  },
+  {
+    "id": "source-internet-governance-002-p4-1",
+    "label": "IETF RFC 1958, Architectural Principles of the Internet, 1996, section 2",
+    "url": "https://www.rfc-editor.org/pdfrfc/rfc1958.txt.pdf",
+    "lessonId": "lesson-internet-governance-002"
+  },
+  {
+    "id": "source-internet-governance-002-p4-2",
+    "label": "Internet Society, About the Internet Fragmentation Explainer",
     "url": "https://www.internetsociety.org/resources/internet-fragmentation/about-the-explainer/",
     "lessonId": "lesson-internet-governance-002"
   },
   {
-    "id": "source-internet-governance-003",
-    "label": "guides.loc.gov",
-    "url": "https://guides.loc.gov/telecommunications-industry/industry-sectors",
+    "id": "source-internet-governance-002-p4-3",
+    "label": "OHCHR, Internet shutdowns: trends, causes, legal implications and impacts on human rights, A/HRC/50/55, May 2022",
+    "url": "https://searchlibrary.ohchr.org/nanna/record/32085/files/2022-ShutDownReport.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+    "lessonId": "lesson-internet-governance-002"
+  },
+  {
+    "id": "source-internet-governance-003-p4-1",
+    "label": "European Commission, Cybersecurity of 5G networks: EU Toolbox of risk mitigating measures, January 2020",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/cybersecurity-5g-networks-eu-toolbox-risk-mitigating-measures",
     "lessonId": "lesson-internet-governance-003"
   },
   {
-    "id": "source-internet-governance-004",
-    "label": "www.uni-due.de",
-    "url": "https://www.uni-due.de/imperia/md/content/soziooekonomie/ifsowp36_graebner-radkowitschkapeller_2024.pdf#page=3",
+    "id": "source-internet-governance-003-p4-2",
+    "label": "European Commission, Communication on implementation of the 5G cybersecurity Toolbox, June 2023",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/communication-commission-implementation-5g-cybersecurity-toolbox",
+    "lessonId": "lesson-internet-governance-003"
+  },
+  {
+    "id": "source-internet-governance-003-p4-3",
+    "label": "NTIA, Public Wireless Supply Chain Innovation Fund, notice of funding opportunity 1, April 2023",
+    "url": "https://www.ntia.gov/sites/default/files/publications/cleared_no_metadata_pwscif_info_session_1_slides_04_24_2023_final_1.pdf",
+    "lessonId": "lesson-internet-governance-003"
+  },
+  {
+    "id": "source-internet-governance-004-p4-1",
+    "label": "NBER — Working Paper 7970, technological change, increasing returns and path dependence, pp. 41–43",
+    "url": "https://www.nber.org/system/files/working_papers/w7970/w7970.pdf",
     "lessonId": "lesson-internet-governance-004"
   },
   {
-    "id": "source-internet-governance-001-reading-1",
-    "label": "Wikipedia contributors · Internet governance (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392026859",
-    "lessonId": "lesson-internet-governance-001"
-  },
-  {
-    "id": "source-internet-governance-002-reading-1",
-    "label": "Wikipedia contributors · Splinternet (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1376705414",
-    "lessonId": "lesson-internet-governance-002"
-  },
-  {
-    "id": "source-internet-governance-002-reading-2",
-    "label": "Wikipedia contributors · Internet censorship (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389426580",
-    "lessonId": "lesson-internet-governance-002"
-  },
-  {
-    "id": "source-internet-governance-003-reading-1",
-    "label": "Wikipedia contributors · Technological sovereignty (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1377131517",
-    "lessonId": "lesson-internet-governance-003"
-  },
-  {
-    "id": "source-internet-governance-003-reading-2",
-    "label": "Wikipedia contributors · Data localization (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1359233822",
-    "lessonId": "lesson-internet-governance-003"
-  },
-  {
-    "id": "source-internet-governance-004-reading-1",
-    "label": "Wikipedia contributors · Path dependence (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392068384",
+    "id": "source-internet-governance-004-p4-2",
+    "label": "U.S. DOJ and FTC — 2023 Merger Guidelines, network effects and platform switching",
+    "url": "https://www.justice.gov/d9/2023-12/2023%20Merger%20Guidelines.pdf",
     "lessonId": "lesson-internet-governance-004"
   }
 ]

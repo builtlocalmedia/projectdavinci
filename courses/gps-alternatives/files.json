@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/gps-alternatives/course.json",
-    "bytes": 3211,
-    "sha256": "0c14b4fc3a38da4edb4068874218214bf7f0e22b5542a9ac1d16fb6232ecc2a3"
+    "bytes": 3961,
+    "sha256": "3c2069a7941852c21b6c5187fb30d061acf91594d441185d200666c4ffcac9da"
   },
   {
     "path": "courses/gps-alternatives/lessons/001.md",
-    "bytes": 6551,
-    "sha256": "117ead0f66a3bf7d559f4d5297ffbdb5495e1581bf64fd6e4eb9ff7d35dca3b2"
+    "bytes": 7394,
+    "sha256": "c6e60e842201517313e801cbae8f0c2e9a2163d199696c3e1d078d52b0bfb416"
   },
   {
     "path": "courses/gps-alternatives/lessons/002.md",
-    "bytes": 6665,
-    "sha256": "4309e7086a9bc8d30f03e97c27061cc33f153d39ea6b955affb3d6342e019512"
+    "bytes": 7643,
+    "sha256": "5b8e71b2873d8b93bd2d0804e018613136a32fdd4bd3b72702027328a9667da4"
   },
   {
     "path": "courses/gps-alternatives/lessons/003.md",
-    "bytes": 7419,
-    "sha256": "b89bbb6aa166e52fbb9d96e259a2ec3b1fc7ffc2b20eeb509af07bacbf6ae022"
+    "bytes": 6562,
+    "sha256": "0853de88dd7c123a400c09065e039aa50443a8b2e90b98361785044c9905726c"
   },
   {
     "path": "courses/gps-alternatives/lessons/004.md",
-    "bytes": 6664,
-    "sha256": "171d1d0d14344f703783f3c6aeb5831ff390df225504ebe36a4c7a5b8ddb0b39"
+    "bytes": 6851,
+    "sha256": "7508270aa15b31928ad750771eee607d136a8688e9b1dcb7e3055a1fa4a1bd3b"
   },
   {
     "path": "courses/gps-alternatives/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/gps-alternatives/sources.json",
-    "bytes": 1819,
-    "sha256": "4982cbc96b806691b1ca4890732c029b2ba79fdf35353de573c08391c0be85dd"
+    "bytes": 4575,
+    "sha256": "5338c56201079e38ee512d66dfda9ad6bf171b3e2800cb0e487daf2be218fca6"
+  },
+  {
+    "path": "shared-assets/p4-connect-clock-asymmetry.png",
+    "bytes": 63078,
+    "sha256": "5678289a325557a39814776179094ad7d3d12dc4688d5e130cb93a66ff4c47c4"
+  },
+  {
+    "path": "shared-assets/p4-connect-clock-loop.png",
+    "bytes": 76944,
+    "sha256": "c169e3037cb74f24f4add85a31e7df17c2c756cb3e90d4119852ede7e658e93e"
+  },
+  {
+    "path": "shared-assets/p4-connect-gps-drift.png",
+    "bytes": 57004,
+    "sha256": "e6c0b42cf822a8818819c59e4c80b19b01bd67d3482d900451b4289618b8d95d"
+  },
+  {
+    "path": "shared-assets/p4-connect-gps-methods.png",
+    "bytes": 85087,
+    "sha256": "fb332feea8d26569c56c205a33a20405c9ce46c491f7afec2503bcaf10492585"
+  },
+  {
+    "path": "shared-assets/p4-sys-relativity-gps.png",
+    "bytes": 63472,
+    "sha256": "cdf13fcaee323d6c1c2474c77bd07b523f405646821d81069e3f01052e12aeaa"
+  },
+  {
+    "path": "shared-assets/p4-sys-relativity-lightclock.png",
+    "bytes": 72314,
+    "sha256": "39afef73282ffa160f077f5c072812ca51c491aeb1571057735774f0fbfdf01f"
+  },
+  {
+    "path": "shared-assets/p4-sys-security-redundancy.png",
+    "bytes": 62089,
+    "sha256": "466469d31f672957eab7d6ca7058a41c095fccca36ee9b70c46754036fc2dce4"
+  },
+  {
+    "path": "shared-assets/p4-sys-security-services.png",
+    "bytes": 82937,
+    "sha256": "c0bcdb2d4c38f1430927b1d5cacf70b850d4e0e9fdb56bddcc577c68f6328fc3"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Geography of power",
   "description": "Distance becomes power when alternatives are costly. A port can charge more when inland producers lack another outlet.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4399,
+  "estimatedMinutes": 17,
+  "wordCount": 3265,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,8 @@
       "title": "Geography of power",
       "markdown": "courses/geography-of-power-short/lessons/001.md",
       "sourceIds": [
-        "source-geography-of-power-short-001",
-        "source-geography-of-power-short-001-reading-1",
-        "source-geography-of-power-short-001-reading-2"
+        "source-geography-of-power-short-001-p4-1",
+        "source-geography-of-power-short-001-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-geography-of-power-short",
@@ -47,9 +46,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/geography-of-power-short/lessons/002.md",
       "sourceIds": [
-        "source-geography-of-power-short-002",
-        "source-geography-of-power-short-002-reading-1",
-        "source-geography-of-power-short-002-reading-2"
+        "source-geography-of-power-short-002-p4-1",
+        "source-geography-of-power-short-002-p4-2",
+        "source-geography-of-power-short-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -63,9 +62,8 @@
       "title": "Sea power",
       "markdown": "courses/geography-of-power-short/lessons/003.md",
       "sourceIds": [
-        "source-geography-of-power-short-003",
-        "source-geography-of-power-short-003-reading-1",
-        "source-geography-of-power-short-003-reading-2"
+        "source-geography-of-power-short-003-p4-1",
+        "source-geography-of-power-short-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",
@@ -79,8 +77,8 @@
       "title": "Path dependence",
       "markdown": "courses/geography-of-power-short/lessons/004.md",
       "sourceIds": [
-        "source-geography-of-power-short-004",
-        "source-geography-of-power-short-004-reading-1"
+        "source-geography-of-power-short-004-p4-1",
+        "source-geography-of-power-short-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",
@@ -95,7 +93,16 @@
     "course-china",
     "course-russia"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-external-geography-corridors.png",
+    "shared-assets/p4-external-geography-cost.png",
+    "shared-assets/p4-ship-lanes-network.png",
+    "shared-assets/p4-ship-lanes-timeline.png",
+    "shared-assets/p4-external-sea-system.png",
+    "shared-assets/p4-external-sea-cost.png",
+    "shared-assets/p4-external-path-feedback.png",
+    "shared-assets/p4-external-path-cost.png"
+  ],
   "sources": "courses/geography-of-power-short/sources.json",
   "quizzes": "courses/geography-of-power-short/quizzes.json",
   "guideId": "discipline-geopolitics"

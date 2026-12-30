@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/jet-engines/course.json",
-    "bytes": 3470,
-    "sha256": "a976684ba3b2a35d3b525f2601525918d0def071d3724299cb00b9a3ef39fac4"
+    "bytes": 3558,
+    "sha256": "fea22e8edce68945c10052a092ec0dc247503513725f898f8570dc131046ecee"
   },
   {
     "path": "courses/jet-engines/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/jet-engines/lessons/004.md",
-    "bytes": 6195,
-    "sha256": "734f445048e4b68c99fb73e3bc0713f2b5b0e85f1c58f4ee0e9a4129b07e70a4"
+    "bytes": 6035,
+    "sha256": "4994437eefe75e2eeb3bf12badee3385b3dd2af130ce5d856eac8bc6d2d53f61"
   },
   {
     "path": "courses/jet-engines/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/jet-engines/sources.json",
-    "bytes": 3337,
-    "sha256": "30b5bb1c2a2029e9566ba45de855243056d0bede708673e5b682ec3bb95f6121"
+    "bytes": 3509,
+    "sha256": "3e653a433eadcb970459e7a1dc9062be54a8495bcab884c8efaeef5f3f35c96f"
   },
   {
     "path": "shared-assets/p1final-eng-jet-flow.png",
@@ -53,5 +53,15 @@
     "path": "shared-assets/p1final-eng-thermo-flow.png",
     "bytes": 74863,
     "sha256": "4fc12fa0a1c5fafe52e06bb744eed8d149c1cddac76011c0a610be9b03c2e153"
+  },
+  {
+    "path": "shared-assets/p4-sys-air-downtime.png",
+    "bytes": 65932,
+    "sha256": "f67826653260026e1f44b82c08377dfa2fdc1b18a2f00c027e360a85900d5437"
+  },
+  {
+    "path": "shared-assets/p4-sys-air-weight.png",
+    "bytes": 64244,
+    "sha256": "fdc29f877985643a96a295140b6cb7bd6a2f6d11f196121084d03a8c199f844b"
   }
 ]

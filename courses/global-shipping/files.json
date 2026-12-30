@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/global-shipping/course.json",
-    "bytes": 3224,
-    "sha256": "fe72b1060b82f4355eaeed8af0dbf03544e224b343a07a93a389e6f9d12863be"
+    "bytes": 3640,
+    "sha256": "67a3db65114429bcf3e3dd402c47ffc9c2c48e9598c526c44a1c09cd77debc68"
   },
   {
     "path": "courses/global-shipping/lessons/001.md",
-    "bytes": 6994,
-    "sha256": "3d717fa69213b63187a2923b99bdce171ace078cbeacb3eb14a88fcfbed3a07b"
+    "bytes": 6707,
+    "sha256": "eb0f57c5c2dce5fafd3dbbfa50e228294f3cc75947829ab9d6deadb72b47cca9"
   },
   {
     "path": "courses/global-shipping/lessons/002.md",
-    "bytes": 6611,
-    "sha256": "b5993aca721ca232504264a099254de564d43455f8a6d8bc2934d8237ae176be"
+    "bytes": 6606,
+    "sha256": "a454c97df66865e26106674fd55a75b372ae2ec56ff4cea3b17ec8a1f059cd15"
   },
   {
     "path": "courses/global-shipping/lessons/003.md",
-    "bytes": 7423,
-    "sha256": "a7b59e4e9c2100cdaa335e471a448932228e3f6155292572ddbb32193a1ccca1"
+    "bytes": 6152,
+    "sha256": "67fd368231176fa5f23b807e13f8b39d10a5d1e0edab1cc3c187391d3e720601"
   },
   {
     "path": "courses/global-shipping/lessons/004.md",
-    "bytes": 6528,
-    "sha256": "4115b426eb8e80a4a2f3e1110b0b8e46457f0f50abdec6e0b22a45022e990eb5"
+    "bytes": 5835,
+    "sha256": "3edaac5330533b23cde4fef81037b9a3fdbffbea4d95da6c13b496e6e3184a1f"
   },
   {
     "path": "courses/global-shipping/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/global-shipping/sources.json",
-    "bytes": 2473,
-    "sha256": "1e2528a7cab9b4897b320daa70ff6782a2be0d40cca0a90bf0a051b5e661a244"
+    "bytes": 3189,
+    "sha256": "b0ba4f785ef037be4c8148e8bf14688fc1ca43dcb7c73a18b2bb80516f664fa6"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-cost.png",
+    "bytes": 66842,
+    "sha256": "ef4df75165bdc23cd3bd5c3b61c1e4a5d16c3fef65e0f7a25e5124ec5f38be0c"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-system.png",
+    "bytes": 65989,
+    "sha256": "28bae0d8cc3f511131876dd6cfab8d03b7283536734c4f4e478f95dce7b4f805"
+  },
+  {
+    "path": "shared-assets/p4-ship-container-chain.png",
+    "bytes": 61326,
+    "sha256": "58d4038bdacbad785bf8f720e9f932de59df5552b0085894f343b08a21648879"
+  },
+  {
+    "path": "shared-assets/p4-ship-container-teu.png",
+    "bytes": 66081,
+    "sha256": "87af9a58d81b18d68bfa8890d02e809a669479e5887ea99846cd27ff82d593bb"
+  },
+  {
+    "path": "shared-assets/p4-ship-global-models.png",
+    "bytes": 100525,
+    "sha256": "8514320f81c929e9af1ab40b1df39fc655ed7be0aa6c27625e737d3c631d56cc"
+  },
+  {
+    "path": "shared-assets/p4-ship-global-tonmiles.png",
+    "bytes": 60210,
+    "sha256": "ad714f827ca427e0c288a29380e4929d2280daaaeb28a175847971aadb801e6f"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-network.png",
+    "bytes": 77451,
+    "sha256": "fc2d92f67544c574db671569eb201144b07bb58bd8c5aec12c250a4183c103a9"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-timeline.png",
+    "bytes": 67486,
+    "sha256": "9a9e5b55cfba045c7adc92132486a78ad37eb8c16388b7bba4b47c8960cb8109"
   }
 ]

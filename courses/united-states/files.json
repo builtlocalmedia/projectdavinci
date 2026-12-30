@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/united-states/course.json",
-    "bytes": 3389,
-    "sha256": "6abda25f3699c9eee6860d3e4f8a861838084565a52a72f69c0011784045c78e"
+    "bytes": 3538,
+    "sha256": "fe8bc3f382acc23fbff3e6ea111ecfe24b4f8bea60195af859ac4129474d48df"
   },
   {
     "path": "courses/united-states/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/united-states/lessons/002.md",
-    "bytes": 7379,
-    "sha256": "3796eb8a131ce0fc96b593db7f55f7ad45a2dde053988d9c05acfe44eb79d393"
+    "bytes": 5365,
+    "sha256": "5dbe10827b865e37d08baecb0d52b9b08d2ec49652b8cf5e15b364fb5905150f"
   },
   {
     "path": "courses/united-states/lessons/003.md",
-    "bytes": 6361,
-    "sha256": "838524290d957e6e8283b585bc60691473869a8d3c6bfb3a3cc2fb5eb944294d"
+    "bytes": 6257,
+    "sha256": "4c446a53a9746a05ef77a9a8e51b4e9b71d6fa0788819075524484e53f44e3a2"
   },
   {
     "path": "courses/united-states/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/united-states/sources.json",
-    "bytes": 2855,
-    "sha256": "434850d21c4ad96acb07391f22da39991ad0baf486e1d86bdb7257db29dd8e87"
+    "bytes": 2710,
+    "sha256": "5e9e6bcde05b34b06867428979a5b7f6150ba4dc5a1cde40a8dd4f361da0f135"
   },
   {
     "path": "shared-assets/p3-macro-reserve-cover.png",
@@ -43,6 +43,26 @@
     "path": "shared-assets/p3-macro-reserve-share.png",
     "bytes": 46692,
     "sha256": "0f58180b28917b270f302a26f33718f49ba34ab7a50307797cbd32ef95e7e604"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-corridors.png",
+    "bytes": 78084,
+    "sha256": "580a696396c80262025abed5d8a713f50e03f311a3b41e360d5957e4486bb643"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-cost.png",
+    "bytes": 63784,
+    "sha256": "79cbd5219d6eea8b4f2a55c0f69f61848ed42d891576e7a132cd11057e387892"
+  },
+  {
+    "path": "shared-assets/p4-sys-rail-chain.png",
+    "bytes": 65263,
+    "sha256": "055a62ff0d85b367d530226368fc660fddfdb26ca5ec7a48a874c198b04506c9"
+  },
+  {
+    "path": "shared-assets/p4-sys-rail-dwell.png",
+    "bytes": 64937,
+    "sha256": "a78437ccfecf8f1d5bdf86a6c147942fae752371af422beb63b96fc6bff4edad"
   },
   {
     "path": "shared-assets/pdv-1.png",

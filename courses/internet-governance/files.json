@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/internet-governance/course.json",
-    "bytes": 3394,
-    "sha256": "1b3f8f0dbcd23a48210dd0620b98cb52304bd9a4c1bd9199eba259ebd1db7c11"
+    "bytes": 3860,
+    "sha256": "489862e0ea9a2b2ca47291eba58e0e46b9f1a2083fa443469d5f6e61622c1ea2"
   },
   {
     "path": "courses/internet-governance/lessons/001.md",
-    "bytes": 7105,
-    "sha256": "72050f755d41b18b81e84adf5208123bcfd007f50e23cba5408dadaf9e3aab2c"
+    "bytes": 7804,
+    "sha256": "e7a40714fccfcb96c1d505ce5f1315baf5b6e4880acf9df88cf18ae4a3623e18"
   },
   {
     "path": "courses/internet-governance/lessons/002.md",
-    "bytes": 7124,
-    "sha256": "e29c73b6affc4db15ad0a405c58302c2e1f84c7d5eb77521f14b70b29a521b3b"
+    "bytes": 7832,
+    "sha256": "5d3572e89eb9bb0dd3ff54f66890a76b1d5a0d47160f435f3ac9db45c8f1b8e7"
   },
   {
     "path": "courses/internet-governance/lessons/003.md",
-    "bytes": 6869,
-    "sha256": "5cd6bf9d51623f3ef0ed091a05f80a060566038d070f472112575297f2996d38"
+    "bytes": 7963,
+    "sha256": "2bceaa692178c924f1fcf08656a960ccae04540897995ef86c6a2b63e6019959"
   },
   {
     "path": "courses/internet-governance/lessons/004.md",
-    "bytes": 7448,
-    "sha256": "4546c466bdbe810b026f11879bd7e572e06d4503238ec867369073ad88d7cab0"
+    "bytes": 5581,
+    "sha256": "8c764883344b06b6a03298ef360a862f2cbcafd8c7f37e780b0f684e2030304f"
   },
   {
     "path": "courses/internet-governance/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/internet-governance/sources.json",
-    "bytes": 2468,
-    "sha256": "6d927fdb5e72b6753ba95a6ba6eb8183efb9e25c66271aa62dee9a7a6e0cdd76"
+    "bytes": 3460,
+    "sha256": "3b5c764aa77e493ffdfdc0d6b5ecdb4be714f6e1acbff54c4d6bb7b1c40d4afa"
+  },
+  {
+    "path": "shared-assets/p4-connect-fragment-layers.png",
+    "bytes": 71314,
+    "sha256": "333ac67fb63cd87385405bac9eba1ed7289b266f74a722a5f30c253c6815c1a9"
+  },
+  {
+    "path": "shared-assets/p4-connect-fragment-pairs.png",
+    "bytes": 65041,
+    "sha256": "587f472d434b5b8bdfa5b8920a23a2b4a993c2cdc86afcbed0363c4800b51416"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-history.png",
+    "bytes": 71128,
+    "sha256": "06bae4237d1ed4c9580b72811778e426df311e9c7798e16c98410a3a1cf928cb"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-roles.png",
+    "bytes": 95001,
+    "sha256": "b3b98832e717e669ec6ac16bd90543d9498fe0b8ec7c95ce77a16def05ce82ec"
+  },
+  {
+    "path": "shared-assets/p4-connect-sovereignty-dimensions.png",
+    "bytes": 81299,
+    "sha256": "2911b65339f3a30449d6ce2db28fa66d51e5a139347fea357e04522d6c428eb7"
+  },
+  {
+    "path": "shared-assets/p4-connect-sovereignty-transition.png",
+    "bytes": 62625,
+    "sha256": "25ab6971ba69cc89815010cda76bc45b89cb25add58919d767db9f064caecf81"
+  },
+  {
+    "path": "shared-assets/p4-external-path-cost.png",
+    "bytes": 81988,
+    "sha256": "a0c744a13e502135f1efb117d808a683acc8b5a1dd5470209e3c01b7fbc326a5"
+  },
+  {
+    "path": "shared-assets/p4-external-path-feedback.png",
+    "bytes": 71946,
+    "sha256": "55c3bb678defc04aad01ee0da2c135220205c950a17f936bc029e11e0c7b3b8b"
   }
 ]

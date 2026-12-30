@@ -3,7 +3,7 @@
   "title": "India",
   "description": "India straddles routes between the Gulf and East Asia while importing much of its crude.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4324,
+  "estimatedMinutes": 21,
+  "wordCount": 4101,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -63,8 +63,9 @@
       "title": "Strait of Malacca",
       "markdown": "courses/india/lessons/003.md",
       "sourceIds": [
-        "source-india-003",
-        "source-india-003-reading-1"
+        "source-india-003-p4-1",
+        "source-india-003-p4-2",
+        "source-india-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-malacca",
@@ -97,12 +98,12 @@
   ],
   "assets": [
     "shared-assets/pdv-10.png",
-    "shared-assets/pdv-21.png",
-    "shared-assets/pdv-2100.png",
     "shared-assets/p1-energy-oil-market-chain.png",
     "shared-assets/p1-energy-oil-market-balance.png",
     "shared-assets/p1final-root-fx-chain.png",
-    "shared-assets/p1final-root-fx-margin.png"
+    "shared-assets/p1final-root-fx-margin.png",
+    "shared-assets/p4-ship-malacca-map.png",
+    "shared-assets/p4-ship-malacca-oil.png"
   ],
   "sources": "courses/india/sources.json",
   "quizzes": "courses/india/quizzes.json",

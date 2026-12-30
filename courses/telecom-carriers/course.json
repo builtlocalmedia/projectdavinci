@@ -3,7 +3,7 @@
   "title": "Telecom carriers",
   "description": "Transit provides broader reachability while peering exchanges agreed traffic between networks.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4248,
+  "estimatedMinutes": 21,
+  "wordCount": 4062,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,9 @@
       "title": "Telecom carriers",
       "markdown": "courses/telecom-carriers/lessons/001.md",
       "sourceIds": [
-        "source-telecom-carriers-001",
-        "source-telecom-carriers-001-reading-1",
-        "source-telecom-carriers-001-reading-2"
+        "source-telecom-carriers-001-p4-1",
+        "source-telecom-carriers-001-p4-2",
+        "source-telecom-carriers-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecom-carriers",
@@ -47,8 +47,9 @@
       "title": "Internet exchange points",
       "markdown": "courses/telecom-carriers/lessons/002.md",
       "sourceIds": [
-        "source-telecom-carriers-002",
-        "source-telecom-carriers-002-reading-1"
+        "source-telecom-carriers-002-p4-1",
+        "source-telecom-carriers-002-p4-2",
+        "source-telecom-carriers-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-exchange-points",
@@ -81,8 +82,7 @@
       "title": "Network effects",
       "markdown": "courses/telecom-carriers/lessons/004.md",
       "sourceIds": [
-        "source-telecom-carriers-004",
-        "source-telecom-carriers-004-reading-1"
+        "source-telecom-carriers-004-p4-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-network-effects",
@@ -99,7 +99,13 @@
   ],
   "assets": [
     "shared-assets/p1final-semi-cables-system.png",
-    "shared-assets/p1final-semi-cables-capacity.png"
+    "shared-assets/p1final-semi-cables-capacity.png",
+    "shared-assets/p4-connect-carrier-chain.png",
+    "shared-assets/p4-connect-carrier-demand.png",
+    "shared-assets/p4-connect-ixp-paths.png",
+    "shared-assets/p4-connect-ixp-scale.png",
+    "shared-assets/p4-external-network-pairs.png",
+    "shared-assets/p4-external-network-interoperation.png"
   ],
   "sources": "courses/telecom-carriers/sources.json",
   "quizzes": "courses/telecom-carriers/quizzes.json",

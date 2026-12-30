@@ -3,7 +3,7 @@
   "title": "US freight rail",
   "description": "US freight rail relies on privately operated networks, terminals and interchange agreements.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3935,
+  "estimatedMinutes": 19,
+  "wordCount": 3629,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "US freight rail",
       "markdown": "courses/us-freight-rail/lessons/001.md",
       "sourceIds": [
-        "source-us-freight-rail-001",
-        "source-us-freight-rail-001-reading-1"
+        "source-us-freight-rail-001-p4-1",
+        "source-us-freight-rail-001-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-freight-rail",
@@ -46,8 +46,9 @@
       "title": "Ports",
       "markdown": "courses/us-freight-rail/lessons/002.md",
       "sourceIds": [
-        "source-us-freight-rail-002",
-        "source-us-freight-rail-002-reading-1"
+        "source-us-freight-rail-002-p4-1",
+        "source-us-freight-rail-002-p4-2",
+        "source-us-freight-rail-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -61,8 +62,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/us-freight-rail/lessons/003.md",
       "sourceIds": [
-        "source-us-freight-rail-003",
-        "source-us-freight-rail-003-reading-1"
+        "source-us-freight-rail-003-p4-1",
+        "source-us-freight-rail-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -76,8 +77,8 @@
       "title": "Nearshoring and reshoring",
       "markdown": "courses/us-freight-rail/lessons/004.md",
       "sourceIds": [
-        "source-us-freight-rail-004",
-        "source-us-freight-rail-004-reading-1"
+        "source-us-freight-rail-004-p4-1",
+        "source-us-freight-rail-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nearshoring-and-reshoring",
@@ -92,7 +93,16 @@
     "course-nearshoring-and-reshoring",
     "course-just-in-time-manufacturing"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-sys-rail-chain.png",
+    "shared-assets/p4-sys-rail-dwell.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p4-sys-jit-pull.png",
+    "shared-assets/p4-sys-jit-buffer.png",
+    "shared-assets/p4-sys-nearshore-inventory.png",
+    "shared-assets/p4-sys-nearshore-recurring.png"
+  ],
   "sources": "courses/us-freight-rail/sources.json",
   "quizzes": "courses/us-freight-rail/quizzes.json",
   "guideId": "discipline-trade-logistics"

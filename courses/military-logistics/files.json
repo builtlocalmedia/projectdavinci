@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/military-logistics/course.json",
-    "bytes": 3224,
-    "sha256": "d337217aaee2c55b0b1c744282a5c65121ffefc03218601943b71a6d32d64a26"
+    "bytes": 3368,
+    "sha256": "9928b7df1596e96f73b2eb7036a670f75b6fb4d7bc40f2ead34d4ad3f9145a35"
   },
   {
     "path": "courses/military-logistics/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/military-logistics/lessons/002.md",
-    "bytes": 6994,
-    "sha256": "3d717fa69213b63187a2923b99bdce171ace078cbeacb3eb14a88fcfbed3a07b"
+    "bytes": 6707,
+    "sha256": "eb0f57c5c2dce5fafd3dbbfa50e228294f3cc75947829ab9d6deadb72b47cca9"
   },
   {
     "path": "courses/military-logistics/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/military-logistics/sources.json",
-    "bytes": 2125,
-    "sha256": "25a47f364e8ca305fa376d9cb100906518f2dc54a43bcaef5a37c668690f0aff"
+    "bytes": 2529,
+    "sha256": "39760280640eba4b59c024dec254a132098e17bcf154976a1cfe92e224fb4de2"
+  },
+  {
+    "path": "shared-assets/p4-ship-global-models.png",
+    "bytes": 100525,
+    "sha256": "8514320f81c929e9af1ab40b1df39fc655ed7be0aa6c27625e737d3c631d56cc"
+  },
+  {
+    "path": "shared-assets/p4-ship-global-tonmiles.png",
+    "bytes": 60210,
+    "sha256": "ad714f827ca427e0c288a29380e4929d2280daaaeb28a175847971aadb801e6f"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "South America",
   "description": "The Andes divide Pacific ports from much of the continent’s Atlantic drainage.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4143,
+  "wordCount": 4006,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Ports",
       "markdown": "courses/south-america/lessons/002.md",
       "sourceIds": [
-        "source-south-america-002",
-        "source-south-america-002-reading-1"
+        "source-south-america-002-p4-1",
+        "source-south-america-002-p4-2",
+        "source-south-america-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -99,7 +100,9 @@
     "shared-assets/pdv-7.png",
     "shared-assets/pdv-271.png",
     "shared-assets/p1final-root-curse-chain.png",
-    "shared-assets/p1final-root-curse-budget.png"
+    "shared-assets/p1final-root-curse-budget.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png"
   ],
   "sources": "courses/south-america/sources.json",
   "quizzes": "courses/south-america/quizzes.json",

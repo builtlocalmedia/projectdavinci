@@ -1,8 +1,26 @@
 [
   {
-    "id": "source-satellites-in-orbit-001",
-    "label": "solarsystem.nasa.gov",
-    "url": "https://solarsystem.nasa.gov/genesismission/educate/kitchen/resource/factsheets/SatellitesOrbit.pdf#page=1",
+    "id": "source-satellites-in-orbit-001-p4-1",
+    "label": "NASA — Gravity and Mechanics: acceleration in orbit and Kepler's laws",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/",
+    "lessonId": "lesson-satellites-in-orbit-001"
+  },
+  {
+    "id": "source-satellites-in-orbit-001-p4-2",
+    "label": "NASA — Gravity and Mechanics: astronaut freefall and apparent weight",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/",
+    "lessonId": "lesson-satellites-in-orbit-001"
+  },
+  {
+    "id": "source-satellites-in-orbit-001-p4-3",
+    "label": "NASA — what is microgravity?",
+    "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+    "lessonId": "lesson-satellites-in-orbit-001"
+  },
+  {
+    "id": "source-satellites-in-orbit-001-p4-4",
+    "label": "NASA JPL — astrodynamic parameters, Earth's gravitational parameter",
+    "url": "https://ssd.jpl.nasa.gov/astro_par.html",
     "lessonId": "lesson-satellites-in-orbit-001"
   },
   {
@@ -12,39 +30,45 @@
     "lessonId": "lesson-satellites-in-orbit-002"
   },
   {
-    "id": "source-satellites-in-orbit-003",
-    "label": "www.starcom.spaceforce.mil",
-    "url": "https://www.starcom.spaceforce.mil/Portals/2/Space%20Force%20Doctrine%20Document%201%20The%20Space%20Force%20Training%20Slides.pdf#page=31",
-    "lessonId": "lesson-satellites-in-orbit-003"
-  },
-  {
-    "id": "source-satellites-in-orbit-004",
-    "label": "itp.nyu.edu",
-    "url": "https://itp.nyu.edu/networks/explanations/low-earth-orbit-leo-satellite-constellations-and-their-role-in-internet-connectivity/",
-    "lessonId": "lesson-satellites-in-orbit-004"
-  },
-  {
-    "id": "source-satellites-in-orbit-001-reading-1",
-    "label": "Wikipedia contributors · Orbit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392432366",
-    "lessonId": "lesson-satellites-in-orbit-001"
-  },
-  {
     "id": "source-satellites-in-orbit-002-reading-1",
     "label": "Wikipedia contributors · Orbital mechanics (CC BY-SA 4.0)",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390559681",
     "lessonId": "lesson-satellites-in-orbit-002"
   },
   {
-    "id": "source-satellites-in-orbit-003-reading-1",
-    "label": "Wikipedia contributors · Geostationary orbit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390646252",
+    "id": "source-satellites-in-orbit-003-p4-1",
+    "label": "ESA — Types of orbits, orbital geometry, period and altitude",
+    "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits",
     "lessonId": "lesson-satellites-in-orbit-003"
   },
   {
-    "id": "source-satellites-in-orbit-004-reading-1",
-    "label": "Wikipedia contributors · Satellite internet access (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393404895",
+    "id": "source-satellites-in-orbit-003-p4-2",
+    "label": "NASA — Gravity and Mechanics: acceleration and Kepler's third law",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/",
+    "lessonId": "lesson-satellites-in-orbit-003"
+  },
+  {
+    "id": "source-satellites-in-orbit-003-p4-3",
+    "label": "BIPM — SI defining constants including exact vacuum light speed",
+    "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+    "lessonId": "lesson-satellites-in-orbit-003"
+  },
+  {
+    "id": "source-satellites-in-orbit-004-p4-1",
+    "label": "NASA, Synchronous Orbit, orbital period and altitude discussion",
+    "url": "https://pwg.gsfc.nasa.gov/Education/wsynch.html",
+    "lessonId": "lesson-satellites-in-orbit-004"
+  },
+  {
+    "id": "source-satellites-in-orbit-004-p4-2",
+    "label": "ESA, Types of orbits, LEO and GEO distinctions",
+    "url": "https://www.esa.int/cs/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "lessonId": "lesson-satellites-in-orbit-004"
+  },
+  {
+    "id": "source-satellites-in-orbit-004-p4-3",
+    "label": "ESA, Advanced laser technology on the way to space, Sentinel-1A and Alphasat inter-orbit link demonstration",
+    "url": "https://resilience.esa.int/archives/news/advanced-laser-technology-way-space",
     "lessonId": "lesson-satellites-in-orbit-004"
   }
 ]

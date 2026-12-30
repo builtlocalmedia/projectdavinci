@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/lindy-effect/course.json",
-    "bytes": 3203,
-    "sha256": "5cf0174a2e33ba2ca1c83650b69fec7509222b595af35181c2d63529c1554014"
+    "bytes": 3398,
+    "sha256": "1e20cb7b88a45b53d9537ef3bbba828936c2e9c36f9403ee6190c6c65087080a"
   },
   {
     "path": "courses/lindy-effect/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/lindy-effect/lessons/003.md",
-    "bytes": 6351,
-    "sha256": "4904d8e98d3f094bf2c7f25714314f86011cdbfa7f8ae7c8fb214340140bab4d"
+    "bytes": 5906,
+    "sha256": "07b8b867bd640bdd8f6b296874337780fc171b68305d15e90b67500af64ed790"
   },
   {
     "path": "courses/lindy-effect/lessons/004.md",
-    "bytes": 7448,
-    "sha256": "4546c466bdbe810b026f11879bd7e572e06d4503238ec867369073ad88d7cab0"
+    "bytes": 5581,
+    "sha256": "8c764883344b06b6a03298ef360a862f2cbcafd8c7f37e780b0f684e2030304f"
   },
   {
     "path": "courses/lindy-effect/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/lindy-effect/sources.json",
-    "bytes": 2073,
-    "sha256": "ca374366ab0e2da3bf2941c9df315e817a2e6fee924ef30c3034a9617e9b185f"
+    "bytes": 2229,
+    "sha256": "c808a2cf15a97efd7d549ff3f85c0b83b11acf08b00efb951de8e749ac449aa3"
   },
   {
     "path": "shared-assets/p2-ext-bayes-curve.png",
@@ -43,5 +43,25 @@
     "path": "shared-assets/p2-ext-bayes-tree.png",
     "bytes": 97812,
     "sha256": "5d92ac96e0108ac5ca479c357fcc18e1116299f0605936bce18787aba0de4fb3"
+  },
+  {
+    "path": "shared-assets/p4-external-path-cost.png",
+    "bytes": 81988,
+    "sha256": "a0c744a13e502135f1efb117d808a683acc8b5a1dd5470209e3c01b7fbc326a5"
+  },
+  {
+    "path": "shared-assets/p4-external-path-feedback.png",
+    "bytes": 71946,
+    "sha256": "55c3bb678defc04aad01ee0da2c135220205c950a17f936bc029e11e0c7b3b8b"
+  },
+  {
+    "path": "shared-assets/p4-external-swan-range.png",
+    "bytes": 84250,
+    "sha256": "f4cfa25d09f604f6e3960cf4ee09b9fdef848966d47516c4cdfbe65f3b8275bf"
+  },
+  {
+    "path": "shared-assets/p4-external-swan-runway.png",
+    "bytes": 56212,
+    "sha256": "20b704d1ccf72fb3544644f106504ecf46581c8a584f2c335642cbb3f100eb1f"
   }
 ]

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/bab-el-mandeb/course.json",
-    "bytes": 3416,
-    "sha256": "3591b4d0eafa368b0480d82b172c2ed59eb2bbee898b07ee260da3cf81a05d25"
+    "bytes": 3650,
+    "sha256": "089e281b22164a05e911e5caa7c91c7e1a234d01ef1c4f118f9323e9fd229387"
   },
   {
     "path": "courses/bab-el-mandeb/lessons/001.md",
-    "bytes": 6264,
-    "sha256": "34589029060b6ef415b499e4ef2a584a4e865323d95facc9ca60949ee06be42b"
+    "bytes": 6062,
+    "sha256": "50c812b979173d32cfc549c370a35f2a567375d925ddc58747464a9e2444aa99"
   },
   {
     "path": "courses/bab-el-mandeb/lessons/002.md",
-    "bytes": 6127,
-    "sha256": "074471ad91aa65d2bd0b0cda18aa578bc38d60001628fed166d3257d4e52ffaf"
+    "bytes": 6081,
+    "sha256": "a193fe26a66e4777af7cbafde78de9f5613cd16007c96b41d316adba1edd4c38"
   },
   {
     "path": "courses/bab-el-mandeb/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/bab-el-mandeb/lessons/004.md",
-    "bytes": 6528,
-    "sha256": "4115b426eb8e80a4a2f3e1110b0b8e46457f0f50abdec6e0b22a45022e990eb5"
+    "bytes": 5835,
+    "sha256": "3edaac5330533b23cde4fef81037b9a3fdbffbea4d95da6c13b496e6e3184a1f"
   },
   {
     "path": "courses/bab-el-mandeb/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/bab-el-mandeb/sources.json",
-    "bytes": 3398,
-    "sha256": "185f9710cb9555a3e238c95deb7438864e3c176e84f190ab59fb6551264e1f45"
+    "bytes": 4043,
+    "sha256": "d4f373c67bac4547a89614cc9dacd5f747d821410ad289643e81b79c92b55b6c"
   },
   {
     "path": "shared-assets/p1final-eng-marine-incoterms.png",
@@ -45,13 +45,33 @@
     "sha256": "f50761a5e0cc9d04f6b4057de333d19ec8a1c7297e39260bb2af2befeb24648a"
   },
   {
-    "path": "shared-assets/pdv-22.png",
-    "bytes": 44356,
-    "sha256": "bf8a74f5eed21f307641e4ea8ba1a306b8d25799dde6bce1e2a19a23f8ecd5bd"
+    "path": "shared-assets/p4-external-sea-cost.png",
+    "bytes": 66842,
+    "sha256": "ef4df75165bdc23cd3bd5c3b61c1e4a5d16c3fef65e0f7a25e5124ec5f38be0c"
   },
   {
-    "path": "shared-assets/pdv-25.png",
-    "bytes": 44781,
-    "sha256": "6b8a5db39bfaed1d7acd263dbc9933e6009aa434ee288f49dec97780a69fb692"
+    "path": "shared-assets/p4-external-sea-system.png",
+    "bytes": 65989,
+    "sha256": "28bae0d8cc3f511131876dd6cfab8d03b7283536734c4f4e478f95dce7b4f805"
+  },
+  {
+    "path": "shared-assets/p4-ship-bab-flow.png",
+    "bytes": 70389,
+    "sha256": "17e9f87f97c8248b40995af0cc67dd70e887a532c4fba72023632d694c65a071"
+  },
+  {
+    "path": "shared-assets/p4-ship-bab-map.png",
+    "bytes": 100455,
+    "sha256": "8529a1e10fe244391a408338ea35e3211b3ec5593d7734c58acddbe8e0c68b63"
+  },
+  {
+    "path": "shared-assets/p4-ship-suez-cost.png",
+    "bytes": 75808,
+    "sha256": "df6c72779527878e94ef1a3c94e2d972023cad12c494123261c0a3f2340f6b61"
+  },
+  {
+    "path": "shared-assets/p4-ship-suez-map.png",
+    "bytes": 113129,
+    "sha256": "ce4511bae4e472b97fcebd584e8381ea78fa31854d8ad2f93f04af631e90a589"
   }
 ]

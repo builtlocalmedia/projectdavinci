@@ -3,7 +3,7 @@
   "title": "Taiwan",
   "description": "Taiwan combines advanced fabrication, specialized suppliers and imported energy.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4301,
+  "estimatedMinutes": 21,
+  "wordCount": 4078,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -82,8 +82,9 @@
       "title": "Strait of Malacca",
       "markdown": "courses/taiwan/lessons/004.md",
       "sourceIds": [
-        "source-taiwan-004",
-        "source-taiwan-004-reading-1"
+        "source-taiwan-004-p4-1",
+        "source-taiwan-004-p4-2",
+        "source-taiwan-004-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-strait-of-malacca",
@@ -99,14 +100,14 @@
     "course-high-bandwidth-memory"
   ],
   "assets": [
-    "shared-assets/pdv-21.png",
-    "shared-assets/pdv-2100.png",
     "shared-assets/p2-ext-taiwan-timeline.png",
     "shared-assets/p2-ext-taiwan-wafer.png",
     "shared-assets/p2-chip-foundries-models.png",
     "shared-assets/p2-chip-foundries-intel-revenue.png",
     "shared-assets/p2-chip-packaging-wire-flip.png",
-    "shared-assets/p2-chip-packaging-2d3d.png"
+    "shared-assets/p2-chip-packaging-2d3d.png",
+    "shared-assets/p4-ship-malacca-map.png",
+    "shared-assets/p4-ship-malacca-oil.png"
   ],
   "sources": "courses/taiwan/sources.json",
   "quizzes": "courses/taiwan/quizzes.json",

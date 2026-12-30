@@ -1,0 +1,424 @@
+[
+  {
+    "key": "landing-interface",
+    "title": "The interface between ocean and land",
+    "subtitle": "Simplified functional chain; not an engineering drawing.",
+    "rows": [
+      [
+        "Submarine\noptical system",
+        "Landing-station\ntermination",
+        "Terrestrial\ntransport",
+        "Network\ninterconnection"
+      ]
+    ],
+    "footer": "Original PDV conceptual diagram \u2022 not to scale.",
+    "kind": "flow"
+  },
+  {
+    "key": "landing-diversity",
+    "title": "Two services are not necessarily independent",
+    "subtitle": "Illustrative logical relationships, not an actual network.",
+    "rows": [
+      [
+        "Alternative A\n100 Gbit/s",
+        "Alternative B\n100 Gbit/s",
+        "Combined demand\n120 Gbit/s"
+      ],
+      [
+        "If one service remains\n100 Gbit/s capacity",
+        "Unmet demand\n20 Gbit/s"
+      ]
+    ],
+    "footer": "Hypothetical capacity arithmetic; redundancy must be sized to demand.",
+    "kind": "cards"
+  },
+  {
+    "key": "ixp-paths",
+    "title": "Exchange traffic without unnecessary transit",
+    "subtitle": "Two simplified logical paths; policy decides the actual route.",
+    "rows": [
+      [
+        "ISP A",
+        "Upstream\ntransit",
+        "ISP B"
+      ],
+      [
+        "ISP A",
+        "Local exchange\nfabric",
+        "ISP B"
+      ]
+    ],
+    "footer": "Original PDV conceptual diagram \u2022 no actual network shown.",
+    "kind": "flow"
+  },
+  {
+    "key": "ixp-scale",
+    "title": "Shared infrastructure changes scaling",
+    "subtitle": "Illustrative ten-network model; single physical attachment per network.",
+    "labels": [
+      "Pairwise full mesh",
+      "Shared exchange"
+    ],
+    "series": [
+      [
+        "Connections or attachments",
+        [
+          45,
+          10
+        ]
+      ]
+    ],
+    "unit": "Number of connections",
+    "footer": "Hypothetical model: 10\u00d79\u00f72=45 pairwise links; 10 member attachments.",
+    "kind": "bar"
+  },
+  {
+    "key": "governance-roles",
+    "title": "Coordination is divided among institutions",
+    "subtitle": "Distinct functions, not a command hierarchy.",
+    "rows": [
+      [
+        "IETF\nProtocol specifications",
+        "IANA / ICANN\nUnique identifiers",
+        "RIRs\nNumber resources"
+      ],
+      [
+        "Network operators\nRouting and interconnection",
+        "Governments\nLaws and regulation",
+        "Internet services\nApps and content"
+      ]
+    ],
+    "footer": "Original PDV conceptual diagram; arrangements overlap.",
+    "kind": "cards"
+  },
+  {
+    "key": "governance-history",
+    "title": "A transition in identifier stewardship",
+    "subtitle": "The network continued to operate throughout institutional change.",
+    "rows": [
+      [
+        "1998\nPrivatization vision",
+        "2014\nNTIA requests\ntransition proposal",
+        "Oct 2016\nIANA contract\nexpires"
+      ]
+    ],
+    "footer": "Source: ICANN, transition statement, 1 October 2016.",
+    "kind": "flow"
+  },
+  {
+    "key": "carrier-chain",
+    "title": "A carrier connects several network layers",
+    "subtitle": "Ownership may change between layers.",
+    "rows": [
+      [
+        "User access\nFiber or radio",
+        "Aggregation\nand backhaul",
+        "Core transport\nLong-haul links",
+        "Interconnection\nOther networks"
+      ]
+    ],
+    "footer": "Original PDV conceptual diagram \u2022 no actual routes shown.",
+    "kind": "flow"
+  },
+  {
+    "key": "carrier-demand",
+    "title": "Shared transport is sized to traffic demand",
+    "subtitle": "Hypothetical 100 subscribers \u00d7 100 Mbit/s = 10 Gbit/s.",
+    "labels": [
+      "All plans at max",
+      "Busy-hour load",
+      "Shared transport",
+      "Higher offered load"
+    ],
+    "series": [
+      [
+        "Gbit/s",
+        [
+          10,
+          2,
+          5,
+          7
+        ]
+      ]
+    ],
+    "unit": "Gbit/s",
+    "footer": "Illustration only; actual networks and performance commitments differ.",
+    "kind": "bar"
+  },
+  {
+    "key": "satellite-chain",
+    "title": "A satellite is part of an end-to-end link",
+    "subtitle": "Conceptual communications path, not orbital geometry.",
+    "rows": [
+      [
+        "Ground terminal\nModulates data",
+        "Uplink\nRadio signal",
+        "Satellite payload\nRelays signal",
+        "Downlink\nGround gateway"
+      ]
+    ],
+    "footer": "Original PDV concept \u2022 not to scale.",
+    "kind": "flow"
+  },
+  {
+    "key": "satellite-delay",
+    "title": "Distance imposes a latency floor",
+    "subtitle": "Idealized two radio legs each direction; no processing or terrestrial network.",
+    "labels": [
+      "GEO 35,786 km",
+      "LEO example 550 km"
+    ],
+    "series": [
+      [
+        "Minimum round trip",
+        [
+          477.48,
+          7.34
+        ]
+      ]
+    ],
+    "unit": "Milliseconds",
+    "footer": "Arithmetic: 4 \u00d7 altitude \u00f7 light speed; actual route is longer.",
+    "kind": "bar"
+  },
+  {
+    "key": "leo-period",
+    "title": "Closer satellites circle Earth more often",
+    "subtitle": "Illustrative 550 km circular orbit and 23 h 56 min sidereal reference.",
+    "labels": [
+      "LEO orbit",
+      "GEO orbit"
+    ],
+    "series": [
+      [
+        "Period",
+        [
+          95.5,
+          1436
+        ]
+      ]
+    ],
+    "unit": "Minutes per orbit",
+    "footer": "LEO calculated from circular-orbit approximation; GEO is rounded sidereal period.",
+    "kind": "bar"
+  },
+  {
+    "key": "leo-routes",
+    "title": "Constellations can use different relay paths",
+    "subtitle": "Simplified connectivity alternatives, not a real system.",
+    "rows": [
+      [
+        "Terminal",
+        "Satellite",
+        "Gateway",
+        "Terrestrial\nnetwork"
+      ],
+      [
+        "Terminal",
+        "Satellite",
+        "Another\nsatellite",
+        "Gateway",
+        "Terrestrial\nnetwork"
+      ]
+    ],
+    "footer": "Original PDV conceptual diagram \u2022 links not to scale.",
+    "kind": "flow"
+  },
+  {
+    "key": "gps-methods",
+    "title": "Complementary methods solve different needs",
+    "subtitle": "Capabilities depend on implementation, coverage and uncertainty.",
+    "rows": [
+      [
+        "Multi-GNSS\nMore satellite signals",
+        "Augmentation\nCorrections and integrity"
+      ],
+      [
+        "Inertial motion\nRelative estimates drift",
+        "Terrestrial / local\nExternal references"
+      ]
+    ],
+    "footer": "Original PDV conceptual comparison; not a performance ranking.",
+    "kind": "cards"
+  },
+  {
+    "key": "gps-drift",
+    "title": "A constant acceleration bias compounds",
+    "subtitle": "Illustrative one-dimensional model: 0.001 m/s\u00b2 bias; correct starting state.",
+    "labels": [
+      "10 seconds",
+      "100 seconds",
+      "300 seconds"
+    ],
+    "series": [
+      [
+        "Position error",
+        [
+          0.05,
+          5,
+          45
+        ]
+      ]
+    ],
+    "unit": "Meters",
+    "footer": "Position error = \u00bd \u00d7 bias \u00d7 elapsed time\u00b2. Not a device specification.",
+    "kind": "bar"
+  },
+  {
+    "key": "clock-loop",
+    "title": "Atomic resonance stabilizes an oscillator",
+    "subtitle": "Conceptual feedback chain; actual instruments differ.",
+    "rows": [
+      [
+        "Oscillator\nElectromagnetic field",
+        "Atoms\nResonant response",
+        "Detector\nMeasure response",
+        "Controller\nCorrect frequency"
+      ]
+    ],
+    "footer": "Corrected oscillator cycles can be counted; original PDV conceptual model.",
+    "kind": "flow",
+    "feedback": true
+  },
+  {
+    "key": "clock-asymmetry",
+    "title": "Unequal delays create a time-transfer bias",
+    "subtitle": "Hypothetical clocks already synchronized; method assumes symmetric delay.",
+    "labels": [
+      "Client \u2192 server",
+      "Server \u2192 client",
+      "Assumed each leg",
+      "Offset magnitude"
+    ],
+    "series": [
+      [
+        "Delay or bias",
+        [
+          3,
+          1,
+          2,
+          1
+        ]
+      ]
+    ],
+    "unit": "Milliseconds",
+    "footer": "Offset magnitude = half of 3 ms \u2212 1 ms. Sign depends on convention.",
+    "kind": "bar"
+  },
+  {
+    "key": "spectrum-frequency",
+    "title": "Frequency changes free-space propagation loss",
+    "subtitle": "Relative to 1 GHz; fixed distance and equal antenna gains.",
+    "labels": [
+      "1 GHz",
+      "2 GHz",
+      "4 GHz"
+    ],
+    "series": [
+      [
+        "Added path loss",
+        [
+          0,
+          6.02,
+          12.04
+        ]
+      ]
+    ],
+    "unit": "Relative loss (dB)",
+    "footer": "Illustrative free-space model, not a measured coverage forecast.",
+    "kind": "bar"
+  },
+  {
+    "key": "spectrum-regimes",
+    "title": "Rights, sharing and service predictability",
+    "subtitle": "Three institutional approaches; legal details vary by country.",
+    "rows": [
+      [
+        "Exclusive license\nPredictable rights",
+        "Rule-authorized\nBroad access",
+        "Coordinated sharing\nAccess priorities"
+      ]
+    ],
+    "footer": "Original PDV conceptual comparison; not a ranking.",
+    "kind": "cards"
+  },
+  {
+    "key": "sovereignty-dimensions",
+    "title": "Control is a bundle of capabilities",
+    "subtitle": "Separate questions about who can make and implement decisions.",
+    "rows": [
+      [
+        "Ownership\nRights to assets",
+        "Operation\nStaff and management"
+      ],
+      [
+        "Supply ecosystem\nRepair and upgrades",
+        "Jurisdiction\nRules and authority"
+      ]
+    ],
+    "footer": "Original PDV conceptual model; dimensions overlap.",
+    "kind": "cards"
+  },
+  {
+    "key": "sovereignty-transition",
+    "title": "Transitions incur more than equipment cost",
+    "subtitle": "Hypothetical immediate vs staged migration; not a real carrier forecast.",
+    "labels": [
+      "Immediate total",
+      "Staged integration",
+      "Staged equipment",
+      "Staged support",
+      "Staged total"
+    ],
+    "series": [
+      [
+        "Cost",
+        [
+          100,
+          30,
+          50,
+          10,
+          90
+        ]
+      ]
+    ],
+    "unit": "USD million",
+    "footer": "Illustration excludes financing and uncertain service-transition costs.",
+    "kind": "bar"
+  },
+  {
+    "key": "fragment-layers",
+    "title": "An Internet service depends on distinct layers",
+    "subtitle": "A diverging user experience can have different causes.",
+    "rows": [
+      [
+        "Naming\nWhich resource?",
+        "Routing\nCan packets arrive?",
+        "Application\nWhat does service offer?"
+      ]
+    ],
+    "footer": "Original PDV conceptual model; differences are not automatically fragmentation.",
+    "kind": "flow"
+  },
+  {
+    "key": "fragment-pairs",
+    "title": "Interoperability increases possible pairings",
+    "subtitle": "Hypothetical 400 users or four isolated groups of 100 users.",
+    "labels": [
+      "One connected group",
+      "Four isolated groups"
+    ],
+    "series": [
+      [
+        "Possible unordered pairs",
+        [
+          79800,
+          19800
+        ]
+      ]
+    ],
+    "unit": "Number of user pairs",
+    "footer": "Pair count n(n\u22121)/2; illustrative potential, not actual traffic or value.",
+    "kind": "bar"
+  }
+]

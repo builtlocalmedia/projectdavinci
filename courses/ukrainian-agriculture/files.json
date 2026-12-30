@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/ukrainian-agriculture/course.json",
-    "bytes": 3765,
-    "sha256": "41595deeb7427638c0a7681597a20e13a9e89ed2168ba99f05e11a0a3e8c9690"
+    "bytes": 4019,
+    "sha256": "e6633023a0bb45e1d609a3645444729cc3cb4bc706413ca0e10b9faa17b44c61"
   },
   {
     "path": "courses/ukrainian-agriculture/lessons/001.md",
-    "bytes": 6043,
-    "sha256": "8b61183fc32b928cb28c56779398619cdbb09aa0d12d80a4eba1ee6515ec1fc7"
+    "bytes": 6055,
+    "sha256": "b9bd8dd332e88956ef2781db2a88d1f59612b507e8f470220a5c05d734e65d19"
   },
   {
     "path": "courses/ukrainian-agriculture/lessons/002.md",
-    "bytes": 6663,
-    "sha256": "2ba7e51c730e8ff766aabb56928ecd4d78caef6be6ffb2d78f445e3da2a3c3c1"
+    "bytes": 6231,
+    "sha256": "81b94cf4c5de252af632de4125f851cf0ab3b5be3ff2664c18d8ec7d4af1e04a"
   },
   {
     "path": "courses/ukrainian-agriculture/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/ukrainian-agriculture/sources.json",
-    "bytes": 3811,
-    "sha256": "4a11487578431c98243f4e3285f7bbb24fa5399401ade323e444027b20108029"
+    "bytes": 4625,
+    "sha256": "b6dc22baaf26dbbbfbddcec6f0872eecfaeb4e7f603c2bd2040a9bd87cd1280b"
   },
   {
     "path": "shared-assets/p1final-eng-marine-incoterms.png",
@@ -45,9 +45,24 @@
     "sha256": "f50761a5e0cc9d04f6b4057de333d19ec8a1c7297e39260bb2af2befeb24648a"
   },
   {
-    "path": "shared-assets/pdv-24.png",
-    "bytes": 58748,
-    "sha256": "14d5e292842f02c359cb36dc2de87a75c50c30bddae27fc0f9bd17fd72e9ffaa"
+    "path": "shared-assets/p4-external-ukraine-chain.png",
+    "bytes": 71634,
+    "sha256": "ed5e0da6d0bba13caeff73ce483d39bd5e31827dacc9002ef352ba519cf070fd"
+  },
+  {
+    "path": "shared-assets/p4-external-ukraine-price.png",
+    "bytes": 63364,
+    "sha256": "0770dee05ccb0477f575a7c504f9cdcfc0c4c674273fd06cd07426696f1d1506"
+  },
+  {
+    "path": "shared-assets/p4-ship-turkish-flow.png",
+    "bytes": 64010,
+    "sha256": "3c79d673586dfa28683b51060e22fa03a8159ef6b335521ddaa7fbd0f2e8c9f4"
+  },
+  {
+    "path": "shared-assets/p4-ship-turkish-map.png",
+    "bytes": 91844,
+    "sha256": "65e185114b5cbfac18985d0e13010d323106e51fdd6ab76ab4eaf0d594262d70"
   },
   {
     "path": "shared-assets/pdv-271.png",

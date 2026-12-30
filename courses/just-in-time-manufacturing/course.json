@@ -3,7 +3,7 @@
   "title": "Just in time manufacturing",
   "description": "Frequent deliveries reduce inventory and expose defects quickly.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4019,
+  "estimatedMinutes": 19,
+  "wordCount": 3750,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/just-in-time-manufacturing/lessons/001.md",
       "sourceIds": [
-        "source-just-in-time-manufacturing-001",
-        "source-just-in-time-manufacturing-001-reading-1"
+        "source-just-in-time-manufacturing-001-p4-1",
+        "source-just-in-time-manufacturing-001-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -46,8 +46,9 @@
       "title": "Ports",
       "markdown": "courses/just-in-time-manufacturing/lessons/002.md",
       "sourceIds": [
-        "source-just-in-time-manufacturing-002",
-        "source-just-in-time-manufacturing-002-reading-1"
+        "source-just-in-time-manufacturing-002-p4-1",
+        "source-just-in-time-manufacturing-002-p4-2",
+        "source-just-in-time-manufacturing-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -77,8 +78,8 @@
       "title": "Black swans",
       "markdown": "courses/just-in-time-manufacturing/lessons/004.md",
       "sourceIds": [
-        "source-just-in-time-manufacturing-004",
-        "source-just-in-time-manufacturing-004-reading-1"
+        "source-just-in-time-manufacturing-004-p4-1",
+        "source-just-in-time-manufacturing-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-swans",
@@ -95,7 +96,13 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-chain-network.png",
-    "shared-assets/p1final-eng-chain-buffer.png"
+    "shared-assets/p1final-eng-chain-buffer.png",
+    "shared-assets/p4-sys-jit-pull.png",
+    "shared-assets/p4-sys-jit-buffer.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p4-external-swan-range.png",
+    "shared-assets/p4-external-swan-runway.png"
   ],
   "sources": "courses/just-in-time-manufacturing/sources.json",
   "quizzes": "courses/just-in-time-manufacturing/quizzes.json",

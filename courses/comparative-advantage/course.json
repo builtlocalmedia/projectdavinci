@@ -3,7 +3,7 @@
   "title": "Comparative advantage",
   "description": "Opportunity cost measures what is forgone. Trade can help even if one producer is faster at everything.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 16,
-  "wordCount": 3033,
+  "estimatedMinutes": 15,
+  "wordCount": 2960,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -75,8 +75,8 @@
       "title": "Nearshoring and reshoring",
       "markdown": "courses/comparative-advantage/lessons/004.md",
       "sourceIds": [
-        "source-comparative-advantage-004",
-        "source-comparative-advantage-004-reading-1"
+        "source-comparative-advantage-004-p4-1",
+        "source-comparative-advantage-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nearshoring-and-reshoring",
@@ -97,7 +97,9 @@
     "shared-assets/p3-macro-trade-parts.png",
     "shared-assets/p3-macro-trade-saving.png",
     "shared-assets/p3-macro-tariffs-a.png",
-    "shared-assets/p3-macro-tariffs-b.png"
+    "shared-assets/p3-macro-tariffs-b.png",
+    "shared-assets/p4-sys-nearshore-inventory.png",
+    "shared-assets/p4-sys-nearshore-recurring.png"
   ],
   "sources": "courses/comparative-advantage/sources.json",
   "quizzes": "courses/comparative-advantage/quizzes.json",

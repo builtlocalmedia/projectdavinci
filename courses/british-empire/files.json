@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/british-empire/course.json",
-    "bytes": 3165,
-    "sha256": "ea6f49363bf3295e7a66c65890ff26e026facbea8d9156b37a60e62eb10bcdc3"
+    "bytes": 3214,
+    "sha256": "2e034ece010340e576934eb42e92a272ef5962108158b668b4ad667337af1cba"
   },
   {
     "path": "courses/british-empire/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/british-empire/lessons/002.md",
-    "bytes": 6528,
-    "sha256": "4115b426eb8e80a4a2f3e1110b0b8e46457f0f50abdec6e0b22a45022e990eb5"
+    "bytes": 5835,
+    "sha256": "3edaac5330533b23cde4fef81037b9a3fdbffbea4d95da6c13b496e6e3184a1f"
   },
   {
     "path": "courses/british-empire/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/british-empire/sources.json",
-    "bytes": 2138,
-    "sha256": "6d66aee9d45f898a4c7ab27f3978ddc956cfbff5e938590209f6d880d9e02cd7"
+    "bytes": 1888,
+    "sha256": "001cc56e969a128a5f2ac4d24a239b7ca6f66478b112c2eb7d9ffdaf92b1f3fb"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-cost.png",
+    "bytes": 66842,
+    "sha256": "ef4df75165bdc23cd3bd5c3b61c1e4a5d16c3fef65e0f7a25e5124ec5f38be0c"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-system.png",
+    "bytes": 65989,
+    "sha256": "28bae0d8cc3f511131876dd6cfab8d03b7283536734c4f4e478f95dce7b4f805"
   }
 ]

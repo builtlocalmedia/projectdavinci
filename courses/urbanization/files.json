@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/urbanization/course.json",
-    "bytes": 3037,
-    "sha256": "8cb36bb1b028a49d1e0d9aa42c59e96491cb06caea9325a6bd3365c516e3ed10"
+    "bytes": 3168,
+    "sha256": "4d5e6c64772f8f031c67f291404364467c51d04bbde0157c61305f8ea85d82c3"
   },
   {
     "path": "courses/urbanization/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/urbanization/lessons/004.md",
-    "bytes": 6454,
-    "sha256": "dc1680bd19a84a96d53144843f8063ce6733c2f422deab2b64b6ded9340eaf0f"
+    "bytes": 6038,
+    "sha256": "5a7e76b20a651ec307f207cc3ae584b315f1d95ae3a570c229e900d3eeca5335"
   },
   {
     "path": "courses/urbanization/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/urbanization/sources.json",
-    "bytes": 1977,
-    "sha256": "3d4499ead4fe8c9955650858425bbc156e347eed1103363b4908fb0611a06e05"
+    "bytes": 2377,
+    "sha256": "90526bf22b4757ae1b2e1bc8d786a403d038a134f3681025f14ba49a77979161"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-dwell.png",
+    "bytes": 69298,
+    "sha256": "c933e5bb08a67f7f33522a18daa32f56773a85cde85d5a163d3a177d1363d041"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-flow.png",
+    "bytes": 72897,
+    "sha256": "85c6ba56fe2c7d5be16688518a0c79c417f866b5dafdea369965c5bc81be2387"
   }
 ]

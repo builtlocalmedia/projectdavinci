@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/spectrum-allocation/course.json",
-    "bytes": 3333,
-    "sha256": "fa5c45c42eb8520fbc9c36b2fe0f03411ab278b6174c56416563f7180d6781cb"
+    "bytes": 3944,
+    "sha256": "95495d63060b21c405df890925d28d08b715b0fe4c64b847a7b9e46073216194"
   },
   {
     "path": "courses/spectrum-allocation/lessons/001.md",
-    "bytes": 6826,
-    "sha256": "63eab9029538dc8805d74d53ed53627f8e8229b2a101786d363aded463aa78bb"
+    "bytes": 7323,
+    "sha256": "a1212cee7ed8aa2ad556317599d67d1c882bfb5cddce82d5452412474787c831"
   },
   {
     "path": "courses/spectrum-allocation/lessons/002.md",
-    "bytes": 7128,
-    "sha256": "3f937ad0f77c0b5d3aed5b9a123660f321e5db937596e3cc7b725263a235f3a5"
+    "bytes": 7410,
+    "sha256": "3283761bdae71ca9aa4066dfae4329b2dd28a28d49311e6631568873e1814a78"
   },
   {
     "path": "courses/spectrum-allocation/lessons/003.md",
-    "bytes": 7105,
-    "sha256": "72050f755d41b18b81e84adf5208123bcfd007f50e23cba5408dadaf9e3aab2c"
+    "bytes": 7804,
+    "sha256": "e7a40714fccfcb96c1d505ce5f1315baf5b6e4880acf9df88cf18ae4a3623e18"
   },
   {
     "path": "courses/spectrum-allocation/lessons/004.md",
-    "bytes": 6235,
-    "sha256": "24328bebd46a1382d7be5e81ccbc85a0861453e1e88923b92237435e31e4a2f6"
+    "bytes": 5954,
+    "sha256": "0304637e1b60a2c114a7e32f3e333b87a786cd15df9c9591c8e767181b7a886f"
   },
   {
     "path": "courses/spectrum-allocation/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/spectrum-allocation/sources.json",
-    "bytes": 2174,
-    "sha256": "23cbecb1b5c820c2be8b7cf140b3283b4b23e1501e319448c732240cd082b055"
+    "bytes": 3902,
+    "sha256": "07065b873b42c4778a4e086ec2f0f70dbcb91667f2607e149ef7b0a6fe7f52fc"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-history.png",
+    "bytes": 71128,
+    "sha256": "06bae4237d1ed4c9580b72811778e426df311e9c7798e16c98410a3a1cf928cb"
+  },
+  {
+    "path": "shared-assets/p4-connect-governance-roles.png",
+    "bytes": 95001,
+    "sha256": "b3b98832e717e669ec6ac16bd90543d9498fe0b8ec7c95ce77a16def05ce82ec"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-chain.png",
+    "bytes": 69313,
+    "sha256": "5c04b407809dab055cf08396132190ddbd271df3c24c593521b783607b6db8fc"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-delay.png",
+    "bytes": 55908,
+    "sha256": "6b04ff6475738bcde34e0d8bc90569752e6110828f196cb01edcc9bf878ff593"
+  },
+  {
+    "path": "shared-assets/p4-connect-spectrum-frequency.png",
+    "bytes": 56009,
+    "sha256": "83cda4d7a3c09843f6bd71cde8879985a69a4b5abc5b84ed6ac1d255bc1dfc80"
+  },
+  {
+    "path": "shared-assets/p4-connect-spectrum-regimes.png",
+    "bytes": 71228,
+    "sha256": "4cdc63a7733d561a8c1bf27fd63eb62dcc969a7c5e9e499fafad231f8852ad91"
+  },
+  {
+    "path": "shared-assets/p4-external-commons-incentive.png",
+    "bytes": 59439,
+    "sha256": "495a3a28c4e510102922489dce5d48aaabe53c984a56e5b12c8d58ea05e17137"
+  },
+  {
+    "path": "shared-assets/p4-external-commons-stock.png",
+    "bytes": 61743,
+    "sha256": "9cb120fa6b7839c467242e97ca95ebe4e4ae458d94d5e1ddcfcb4eab436270c0"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/agricultural-supply-chains/course.json",
-    "bytes": 3569,
-    "sha256": "3b4816de9670bae9abde2e6883a68ea051854d46d2fcb4509062d4d1018c7c4d"
+    "bytes": 3796,
+    "sha256": "54a896bb7436533a19c01a102ca8ee1c93614e66683713e3f58841f6ca731be2"
   },
   {
     "path": "courses/agricultural-supply-chains/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/agricultural-supply-chains/lessons/003.md",
-    "bytes": 6454,
-    "sha256": "dc1680bd19a84a96d53144843f8063ce6733c2f422deab2b64b6ded9340eaf0f"
+    "bytes": 6038,
+    "sha256": "5a7e76b20a651ec307f207cc3ae584b315f1d95ae3a570c229e900d3eeca5335"
   },
   {
     "path": "courses/agricultural-supply-chains/lessons/004.md",
-    "bytes": 6182,
-    "sha256": "5112a046c28fb001b9d1bbbb531438a8f9c314a81112aaf0fa5e155f522582b1"
+    "bytes": 6294,
+    "sha256": "2be553f8e0f35c94db04692d69c03f5455f48d5c94346998da879bd8b486b8cf"
   },
   {
     "path": "courses/agricultural-supply-chains/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/agricultural-supply-chains/sources.json",
-    "bytes": 2610,
-    "sha256": "34cf72abb9dc8ef4552e89e2c7b3eb66139417d384f82d6eaf4cf9d9e58815cd"
+    "bytes": 3225,
+    "sha256": "d656b7a96dec075dd37bd86e66a98371ed517469a09167124bd4fb6714eb9861"
   },
   {
     "path": "shared-assets/p1final-food-production-balance.png",
@@ -43,6 +43,26 @@
     "path": "shared-assets/p1final-food-production-volume.png",
     "bytes": 74612,
     "sha256": "c525f59299d00035e8be8f6c78d3effe7fd27f19dbf63b632bcad7f6f659f51b"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-dwell.png",
+    "bytes": 69298,
+    "sha256": "c933e5bb08a67f7f33522a18daa32f56773a85cde85d5a163d3a177d1363d041"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-flow.png",
+    "bytes": 72897,
+    "sha256": "85c6ba56fe2c7d5be16688518a0c79c417f866b5dafdea369965c5bc81be2387"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-buffer.png",
+    "bytes": 86637,
+    "sha256": "29ca3f0658975e58a48b182ee62661702549530f5ef16d3edb4c48967d274d42"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-pull.png",
+    "bytes": 66182,
+    "sha256": "3b56b7eed25736a65832f8bbe289f45a540147c16c235d7b9a16403879b0431d"
   },
   {
     "path": "shared-assets/pdv-270.png",

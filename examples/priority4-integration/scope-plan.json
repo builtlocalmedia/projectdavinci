@@ -1,0 +1,1008 @@
+{
+  "baseline": "679954945dab747180b6b6ea005cbaafa36640d5",
+  "scopeCourseIds": [
+    "course-global-shipping",
+    "course-containerization",
+    "course-container-ship-economics",
+    "course-marine-insurance-and-freight",
+    "course-shipping-lanes",
+    "course-strait-of-hormuz",
+    "course-strait-of-malacca",
+    "course-suez-canal",
+    "course-panama-canal",
+    "course-turkish-straits",
+    "course-bab-el-mandeb",
+    "course-ports",
+    "course-us-freight-rail",
+    "course-air-cargo",
+    "course-just-in-time-manufacturing",
+    "course-supply-chain-resilience",
+    "course-nearshoring-and-reshoring",
+    "course-flags-of-convenience",
+    "course-submarine-cables",
+    "course-cable-landing-stations",
+    "course-internet-exchange-points",
+    "course-internet-governance",
+    "course-telecom-carriers",
+    "course-satellite-communications",
+    "course-leo-constellations",
+    "course-gps-alternatives",
+    "course-atomic-clocks",
+    "course-spectrum-allocation",
+    "course-telecommunications-sovereignty",
+    "course-internet-fragmentation",
+    "course-cloud-infrastructure",
+    "course-data-sovereignty",
+    "course-financial-network-infrastructure"
+  ],
+  "scopeEntries": [
+    {
+      "courseId": "course-global-shipping",
+      "lessonId": "lesson-global-shipping-001",
+      "origin": "course-global-shipping",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-global-shipping",
+      "lessonId": "lesson-global-shipping-002",
+      "origin": "course-containerization",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-global-shipping",
+      "lessonId": "lesson-global-shipping-003",
+      "origin": "course-shipping-lanes",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-global-shipping",
+      "lessonId": "lesson-global-shipping-004",
+      "origin": "course-sea-power",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-containerization",
+      "lessonId": "lesson-containerization-001",
+      "origin": "course-containerization",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-containerization",
+      "lessonId": "lesson-containerization-002",
+      "origin": "course-ports",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-containerization",
+      "lessonId": "lesson-containerization-003",
+      "origin": "course-us-freight-rail",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-containerization",
+      "lessonId": "lesson-containerization-004",
+      "origin": "course-economies-of-scale",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-container-ship-economics",
+      "lessonId": "lesson-container-ship-economics-001",
+      "origin": "course-container-ship-economics",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-container-ship-economics",
+      "lessonId": "lesson-container-ship-economics-002",
+      "origin": "course-global-shipping",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-container-ship-economics",
+      "lessonId": "lesson-container-ship-economics-003",
+      "origin": "course-marine-insurance-and-freight",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-container-ship-economics",
+      "lessonId": "lesson-container-ship-economics-004",
+      "origin": "course-economies-of-scale",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-marine-insurance-and-freight",
+      "lessonId": "lesson-marine-insurance-and-freight-001",
+      "origin": "course-marine-insurance-and-freight",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-marine-insurance-and-freight",
+      "lessonId": "lesson-marine-insurance-and-freight-002",
+      "origin": "course-flags-of-convenience",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-marine-insurance-and-freight",
+      "lessonId": "lesson-marine-insurance-and-freight-003",
+      "origin": "course-bab-el-mandeb",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-marine-insurance-and-freight",
+      "lessonId": "lesson-marine-insurance-and-freight-004",
+      "origin": "course-economic-sanctions",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-shipping-lanes",
+      "lessonId": "lesson-shipping-lanes-001",
+      "origin": "course-shipping-lanes",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-shipping-lanes",
+      "lessonId": "lesson-shipping-lanes-002",
+      "origin": "course-global-shipping",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-shipping-lanes",
+      "lessonId": "lesson-shipping-lanes-003",
+      "origin": "course-ports",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-shipping-lanes",
+      "lessonId": "lesson-shipping-lanes-004",
+      "origin": "course-geography-of-power-short",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-strait-of-hormuz",
+      "lessonId": "lesson-strait-of-hormuz-001",
+      "origin": "course-strait-of-hormuz",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-strait-of-hormuz",
+      "lessonId": "lesson-strait-of-hormuz-002",
+      "origin": "course-liquefied-natural-gas",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-strait-of-hormuz",
+      "lessonId": "lesson-strait-of-hormuz-003",
+      "origin": "course-marine-insurance-and-freight",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-strait-of-hormuz",
+      "lessonId": "lesson-strait-of-hormuz-004",
+      "origin": "course-inflation-and-deflation",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-strait-of-malacca",
+      "lessonId": "lesson-strait-of-malacca-001",
+      "origin": "course-strait-of-malacca",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-strait-of-malacca",
+      "lessonId": "lesson-strait-of-malacca-002",
+      "origin": "course-china",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-strait-of-malacca",
+      "lessonId": "lesson-strait-of-malacca-003",
+      "origin": "course-shipping-lanes",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-strait-of-malacca",
+      "lessonId": "lesson-strait-of-malacca-004",
+      "origin": "course-strategic-petroleum-reserves",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-suez-canal",
+      "lessonId": "lesson-suez-canal-001",
+      "origin": "course-suez-canal",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-suez-canal",
+      "lessonId": "lesson-suez-canal-002",
+      "origin": "course-bab-el-mandeb",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-suez-canal",
+      "lessonId": "lesson-suez-canal-003",
+      "origin": "course-container-ship-economics",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-suez-canal",
+      "lessonId": "lesson-suez-canal-004",
+      "origin": "course-marine-insurance-and-freight",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-panama-canal",
+      "lessonId": "lesson-panama-canal-001",
+      "origin": "course-panama-canal",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-panama-canal",
+      "lessonId": "lesson-panama-canal-002",
+      "origin": "course-water-scarcity",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-panama-canal",
+      "lessonId": "lesson-panama-canal-003",
+      "origin": "course-ports",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-panama-canal",
+      "lessonId": "lesson-panama-canal-004",
+      "origin": "course-shipping-lanes",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-turkish-straits",
+      "lessonId": "lesson-turkish-straits-001",
+      "origin": "course-turkish-straits",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-turkish-straits",
+      "lessonId": "lesson-turkish-straits-002",
+      "origin": "course-ukrainian-agriculture",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-turkish-straits",
+      "lessonId": "lesson-turkish-straits-003",
+      "origin": "course-shipping-lanes",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-turkish-straits",
+      "lessonId": "lesson-turkish-straits-004",
+      "origin": "course-russia",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-bab-el-mandeb",
+      "lessonId": "lesson-bab-el-mandeb-001",
+      "origin": "course-bab-el-mandeb",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-bab-el-mandeb",
+      "lessonId": "lesson-bab-el-mandeb-002",
+      "origin": "course-suez-canal",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-bab-el-mandeb",
+      "lessonId": "lesson-bab-el-mandeb-003",
+      "origin": "course-marine-insurance-and-freight",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-bab-el-mandeb",
+      "lessonId": "lesson-bab-el-mandeb-004",
+      "origin": "course-sea-power",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ports",
+      "lessonId": "lesson-ports-001",
+      "origin": "course-ports",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ports",
+      "lessonId": "lesson-ports-002",
+      "origin": "course-containerization",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ports",
+      "lessonId": "lesson-ports-003",
+      "origin": "course-us-freight-rail",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-ports",
+      "lessonId": "lesson-ports-004",
+      "origin": "course-complex-systems",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-us-freight-rail",
+      "lessonId": "lesson-us-freight-rail-001",
+      "origin": "course-us-freight-rail",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-us-freight-rail",
+      "lessonId": "lesson-us-freight-rail-002",
+      "origin": "course-ports",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-us-freight-rail",
+      "lessonId": "lesson-us-freight-rail-003",
+      "origin": "course-just-in-time-manufacturing",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-us-freight-rail",
+      "lessonId": "lesson-us-freight-rail-004",
+      "origin": "course-nearshoring-and-reshoring",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-air-cargo",
+      "lessonId": "lesson-air-cargo-001",
+      "origin": "course-air-cargo",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-air-cargo",
+      "lessonId": "lesson-air-cargo-002",
+      "origin": "course-just-in-time-manufacturing",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-air-cargo",
+      "lessonId": "lesson-air-cargo-003",
+      "origin": "course-supply-chain-resilience",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-air-cargo",
+      "lessonId": "lesson-air-cargo-004",
+      "origin": "course-hbm-manufacturing",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-just-in-time-manufacturing",
+      "lessonId": "lesson-just-in-time-manufacturing-001",
+      "origin": "course-just-in-time-manufacturing",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-just-in-time-manufacturing",
+      "lessonId": "lesson-just-in-time-manufacturing-002",
+      "origin": "course-ports",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-just-in-time-manufacturing",
+      "lessonId": "lesson-just-in-time-manufacturing-003",
+      "origin": "course-supply-chain-resilience",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-just-in-time-manufacturing",
+      "lessonId": "lesson-just-in-time-manufacturing-004",
+      "origin": "course-black-swans",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-supply-chain-resilience",
+      "lessonId": "lesson-supply-chain-resilience-001",
+      "origin": "course-supply-chain-resilience",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-supply-chain-resilience",
+      "lessonId": "lesson-supply-chain-resilience-002",
+      "origin": "course-just-in-time-manufacturing",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-supply-chain-resilience",
+      "lessonId": "lesson-supply-chain-resilience-003",
+      "origin": "course-nearshoring-and-reshoring",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-supply-chain-resilience",
+      "lessonId": "lesson-supply-chain-resilience-004",
+      "origin": "course-path-dependence",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-nearshoring-and-reshoring",
+      "lessonId": "lesson-nearshoring-and-reshoring-001",
+      "origin": "course-nearshoring-and-reshoring",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-nearshoring-and-reshoring",
+      "lessonId": "lesson-nearshoring-and-reshoring-002",
+      "origin": "course-mexico",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-nearshoring-and-reshoring",
+      "lessonId": "lesson-nearshoring-and-reshoring-003",
+      "origin": "course-tariffs",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-nearshoring-and-reshoring",
+      "lessonId": "lesson-nearshoring-and-reshoring-004",
+      "origin": "course-comparative-advantage",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-flags-of-convenience",
+      "lessonId": "lesson-flags-of-convenience-001",
+      "origin": "course-flags-of-convenience",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-flags-of-convenience",
+      "lessonId": "lesson-flags-of-convenience-002",
+      "origin": "course-marine-insurance-and-freight",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-flags-of-convenience",
+      "lessonId": "lesson-flags-of-convenience-003",
+      "origin": "course-sea-power",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-flags-of-convenience",
+      "lessonId": "lesson-flags-of-convenience-004",
+      "origin": "course-economic-sanctions",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-submarine-cables",
+      "lessonId": "lesson-submarine-cables-001",
+      "origin": "course-submarine-cables",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-submarine-cables",
+      "lessonId": "lesson-submarine-cables-002",
+      "origin": "course-fiber-optics",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-submarine-cables",
+      "lessonId": "lesson-submarine-cables-003",
+      "origin": "course-cable-landing-stations",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-submarine-cables",
+      "lessonId": "lesson-submarine-cables-004",
+      "origin": "course-telecom-carriers",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-cable-landing-stations",
+      "lessonId": "lesson-cable-landing-stations-001",
+      "origin": "course-cable-landing-stations",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-cable-landing-stations",
+      "lessonId": "lesson-cable-landing-stations-002",
+      "origin": "course-submarine-cables",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-cable-landing-stations",
+      "lessonId": "lesson-cable-landing-stations-003",
+      "origin": "course-internet-exchange-points",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-cable-landing-stations",
+      "lessonId": "lesson-cable-landing-stations-004",
+      "origin": "course-supply-chain-resilience",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-internet-exchange-points",
+      "lessonId": "lesson-internet-exchange-points-001",
+      "origin": "course-internet-exchange-points",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-exchange-points",
+      "lessonId": "lesson-internet-exchange-points-002",
+      "origin": "course-telecom-carriers",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-exchange-points",
+      "lessonId": "lesson-internet-exchange-points-003",
+      "origin": "course-internet-governance",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-exchange-points",
+      "lessonId": "lesson-internet-exchange-points-004",
+      "origin": "course-network-effects",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-governance",
+      "lessonId": "lesson-internet-governance-001",
+      "origin": "course-internet-governance",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-governance",
+      "lessonId": "lesson-internet-governance-002",
+      "origin": "course-internet-fragmentation",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-governance",
+      "lessonId": "lesson-internet-governance-003",
+      "origin": "course-telecommunications-sovereignty",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-governance",
+      "lessonId": "lesson-internet-governance-004",
+      "origin": "course-path-dependence",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-telecom-carriers",
+      "lessonId": "lesson-telecom-carriers-001",
+      "origin": "course-telecom-carriers",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-telecom-carriers",
+      "lessonId": "lesson-telecom-carriers-002",
+      "origin": "course-internet-exchange-points",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-telecom-carriers",
+      "lessonId": "lesson-telecom-carriers-003",
+      "origin": "course-submarine-cables",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-telecom-carriers",
+      "lessonId": "lesson-telecom-carriers-004",
+      "origin": "course-network-effects",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-satellite-communications",
+      "lessonId": "lesson-satellite-communications-001",
+      "origin": "course-satellite-communications",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-satellite-communications",
+      "lessonId": "lesson-satellite-communications-002",
+      "origin": "course-leo-constellations",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-satellite-communications",
+      "lessonId": "lesson-satellite-communications-003",
+      "origin": "course-orbital-regimes",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-satellite-communications",
+      "lessonId": "lesson-satellite-communications-004",
+      "origin": "course-spectrum-allocation",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-leo-constellations",
+      "lessonId": "lesson-leo-constellations-001",
+      "origin": "course-leo-constellations",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-leo-constellations",
+      "lessonId": "lesson-leo-constellations-002",
+      "origin": "course-satellite-communications",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-leo-constellations",
+      "lessonId": "lesson-leo-constellations-003",
+      "origin": "course-satellites-in-orbit",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-leo-constellations",
+      "lessonId": "lesson-leo-constellations-004",
+      "origin": "course-space-debris",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gps-alternatives",
+      "lessonId": "lesson-gps-alternatives-001",
+      "origin": "course-gps-alternatives",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gps-alternatives",
+      "lessonId": "lesson-gps-alternatives-002",
+      "origin": "course-atomic-clocks",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gps-alternatives",
+      "lessonId": "lesson-gps-alternatives-003",
+      "origin": "course-general-and-special-relativity",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-gps-alternatives",
+      "lessonId": "lesson-gps-alternatives-004",
+      "origin": "course-space-security",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-atomic-clocks",
+      "lessonId": "lesson-atomic-clocks-001",
+      "origin": "course-atomic-clocks",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-atomic-clocks",
+      "lessonId": "lesson-atomic-clocks-002",
+      "origin": "course-gps-alternatives",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-atomic-clocks",
+      "lessonId": "lesson-atomic-clocks-003",
+      "origin": "course-nature-of-time",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-atomic-clocks",
+      "lessonId": "lesson-atomic-clocks-004",
+      "origin": "course-financial-network-infrastructure",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-spectrum-allocation",
+      "lessonId": "lesson-spectrum-allocation-001",
+      "origin": "course-spectrum-allocation",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-spectrum-allocation",
+      "lessonId": "lesson-spectrum-allocation-002",
+      "origin": "course-satellite-communications",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-spectrum-allocation",
+      "lessonId": "lesson-spectrum-allocation-003",
+      "origin": "course-internet-governance",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-spectrum-allocation",
+      "lessonId": "lesson-spectrum-allocation-004",
+      "origin": "course-tragedy-of-the-commons",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-telecommunications-sovereignty",
+      "lessonId": "lesson-telecommunications-sovereignty-001",
+      "origin": "course-telecommunications-sovereignty",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-telecommunications-sovereignty",
+      "lessonId": "lesson-telecommunications-sovereignty-002",
+      "origin": "course-data-sovereignty",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-telecommunications-sovereignty",
+      "lessonId": "lesson-telecommunications-sovereignty-003",
+      "origin": "course-internet-fragmentation",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-telecommunications-sovereignty",
+      "lessonId": "lesson-telecommunications-sovereignty-004",
+      "origin": "course-sovereign-ai",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-internet-fragmentation",
+      "lessonId": "lesson-internet-fragmentation-001",
+      "origin": "course-internet-fragmentation",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-fragmentation",
+      "lessonId": "lesson-internet-fragmentation-002",
+      "origin": "course-internet-governance",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-fragmentation",
+      "lessonId": "lesson-internet-fragmentation-003",
+      "origin": "course-internet-exchange-points",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-internet-fragmentation",
+      "lessonId": "lesson-internet-fragmentation-004",
+      "origin": "course-telecommunications-sovereignty",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-cloud-infrastructure",
+      "lessonId": "lesson-cloud-infrastructure-001",
+      "origin": "course-cloud-infrastructure",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-cloud-infrastructure",
+      "lessonId": "lesson-cloud-infrastructure-002",
+      "origin": "course-distributed-computing",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-cloud-infrastructure",
+      "lessonId": "lesson-cloud-infrastructure-003",
+      "origin": "course-data-sovereignty",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-cloud-infrastructure",
+      "lessonId": "lesson-cloud-infrastructure-004",
+      "origin": "course-ai-data-centers",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-data-sovereignty",
+      "lessonId": "lesson-data-sovereignty-001",
+      "origin": "course-data-sovereignty",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-data-sovereignty",
+      "lessonId": "lesson-data-sovereignty-002",
+      "origin": "course-cloud-infrastructure",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-data-sovereignty",
+      "lessonId": "lesson-data-sovereignty-003",
+      "origin": "course-telecommunications-sovereignty",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-data-sovereignty",
+      "lessonId": "lesson-data-sovereignty-004",
+      "origin": "course-sovereign-ai",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-financial-network-infrastructure",
+      "lessonId": "lesson-financial-network-infrastructure-001",
+      "origin": "course-financial-network-infrastructure",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-financial-network-infrastructure",
+      "lessonId": "lesson-financial-network-infrastructure-002",
+      "origin": "course-swift-settlement",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-financial-network-infrastructure",
+      "lessonId": "lesson-financial-network-infrastructure-003",
+      "origin": "course-atomic-clocks",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-financial-network-infrastructure",
+      "lessonId": "lesson-financial-network-infrastructure-004",
+      "origin": "course-banking-crises",
+      "role": "connection",
+      "rewrite": false
+    }
+  ],
+  "origins": [
+    "course-air-cargo",
+    "course-atomic-clocks",
+    "course-bab-el-mandeb",
+    "course-black-swans",
+    "course-cable-landing-stations",
+    "course-cloud-infrastructure",
+    "course-container-ship-economics",
+    "course-containerization",
+    "course-flags-of-convenience",
+    "course-general-and-special-relativity",
+    "course-geography-of-power-short",
+    "course-global-shipping",
+    "course-gps-alternatives",
+    "course-internet-exchange-points",
+    "course-internet-fragmentation",
+    "course-internet-governance",
+    "course-just-in-time-manufacturing",
+    "course-leo-constellations",
+    "course-mexico",
+    "course-nature-of-time",
+    "course-nearshoring-and-reshoring",
+    "course-network-effects",
+    "course-orbital-regimes",
+    "course-panama-canal",
+    "course-path-dependence",
+    "course-ports",
+    "course-satellite-communications",
+    "course-satellites-in-orbit",
+    "course-sea-power",
+    "course-shipping-lanes",
+    "course-space-debris",
+    "course-space-security",
+    "course-spectrum-allocation",
+    "course-strait-of-malacca",
+    "course-suez-canal",
+    "course-telecom-carriers",
+    "course-telecommunications-sovereignty",
+    "course-tragedy-of-the-commons",
+    "course-turkish-straits",
+    "course-ukrainian-agriculture",
+    "course-us-freight-rail",
+    "course-water-scarcity"
+  ]
+}

@@ -3,7 +3,7 @@
   "title": "Ports",
   "description": "A terminal links berth, cranes, storage and gates in series.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3991,
+  "estimatedMinutes": 19,
+  "wordCount": 3711,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Ports",
       "markdown": "courses/ports/lessons/001.md",
       "sourceIds": [
-        "source-ports-001",
-        "source-ports-001-reading-1"
+        "source-ports-001-p4-1",
+        "source-ports-001-p4-2",
+        "source-ports-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -46,8 +47,9 @@
       "title": "Containerization",
       "markdown": "courses/ports/lessons/002.md",
       "sourceIds": [
-        "source-ports-002",
-        "source-ports-002-reading-1"
+        "source-ports-002-p4-1",
+        "source-ports-002-p4-2",
+        "source-ports-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-containerization",
@@ -61,8 +63,8 @@
       "title": "US freight rail",
       "markdown": "courses/ports/lessons/003.md",
       "sourceIds": [
-        "source-ports-003",
-        "source-ports-003-reading-1"
+        "source-ports-003-p4-1",
+        "source-ports-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-freight-rail",
@@ -94,7 +96,13 @@
   ],
   "assets": [
     "shared-assets/p2-ext-complex-loops.png",
-    "shared-assets/p2-ext-complex-network.png"
+    "shared-assets/p2-ext-complex-network.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p4-ship-container-chain.png",
+    "shared-assets/p4-ship-container-teu.png",
+    "shared-assets/p4-sys-rail-chain.png",
+    "shared-assets/p4-sys-rail-dwell.png"
   ],
   "sources": "courses/ports/sources.json",
   "quizzes": "courses/ports/quizzes.json",

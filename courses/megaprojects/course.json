@@ -3,7 +3,7 @@
   "title": "Megaprojects",
   "description": "Large projects coordinate interdependent contracts with uncertain durations.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-physics-engineering"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4019,
+  "estimatedMinutes": 20,
+  "wordCount": 3892,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,8 @@
       "title": "Black swans",
       "markdown": "courses/megaprojects/lessons/003.md",
       "sourceIds": [
-        "source-megaprojects-003",
-        "source-megaprojects-003-reading-1"
+        "source-megaprojects-003-p4-1",
+        "source-megaprojects-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-swans",
@@ -94,7 +94,10 @@
     "course-robotics-and-automation",
     "course-classical-mechanics"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-external-swan-range.png",
+    "shared-assets/p4-external-swan-runway.png"
+  ],
   "sources": "courses/megaprojects/sources.json",
   "quizzes": "courses/megaprojects/quizzes.json",
   "guideId": "discipline-physics-engineering"

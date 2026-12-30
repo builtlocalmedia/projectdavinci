@@ -3,7 +3,7 @@
   "title": "Desalination",
   "description": "Reverse osmosis uses pressure to separate freshwater from saline feed.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4388,
+  "estimatedMinutes": 21,
+  "wordCount": 4148,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,9 @@
       "title": "Water scarcity",
       "markdown": "courses/desalination/lessons/002.md",
       "sourceIds": [
-        "source-desalination-002",
-        "source-desalination-002-reading-1"
+        "source-desalination-002-p4-1",
+        "source-desalination-002-p4-2",
+        "source-desalination-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -100,7 +101,9 @@
     "shared-assets/wave3-market-primary-stack.png",
     "shared-assets/wave3-market-primary-network.png",
     "shared-assets/p1final-eng-thermo-flow.png",
-    "shared-assets/p1final-eng-thermo-carnot.png"
+    "shared-assets/p1final-eng-thermo-carnot.png",
+    "shared-assets/p4-external-water-season.png",
+    "shared-assets/p4-external-water-recharge.png"
   ],
   "sources": "courses/desalination/sources.json",
   "quizzes": "courses/desalination/quizzes.json",

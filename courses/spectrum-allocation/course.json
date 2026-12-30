@@ -3,7 +3,7 @@
   "title": "Spectrum allocation",
   "description": "Spectrum rules coordinate uses to limit interference across geography and frequency.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4117,
+  "estimatedMinutes": 20,
+  "wordCount": 3910,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,10 @@
       "title": "Spectrum allocation",
       "markdown": "courses/spectrum-allocation/lessons/001.md",
       "sourceIds": [
-        "source-spectrum-allocation-001",
-        "source-spectrum-allocation-001-reading-1",
-        "source-spectrum-allocation-001-reading-2"
+        "source-spectrum-allocation-001-p4-1",
+        "source-spectrum-allocation-001-p4-2",
+        "source-spectrum-allocation-001-p4-3",
+        "source-spectrum-allocation-001-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-spectrum-allocation",
@@ -47,8 +48,9 @@
       "title": "Satellite communications",
       "markdown": "courses/spectrum-allocation/lessons/002.md",
       "sourceIds": [
-        "source-spectrum-allocation-002",
-        "source-spectrum-allocation-002-reading-1"
+        "source-spectrum-allocation-002-p4-1",
+        "source-spectrum-allocation-002-p4-2",
+        "source-spectrum-allocation-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellite-communications",
@@ -62,8 +64,9 @@
       "title": "Internet governance",
       "markdown": "courses/spectrum-allocation/lessons/003.md",
       "sourceIds": [
-        "source-spectrum-allocation-003",
-        "source-spectrum-allocation-003-reading-1"
+        "source-spectrum-allocation-003-p4-1",
+        "source-spectrum-allocation-003-p4-2",
+        "source-spectrum-allocation-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -77,8 +80,9 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/spectrum-allocation/lessons/004.md",
       "sourceIds": [
-        "source-spectrum-allocation-004",
-        "source-spectrum-allocation-004-reading-1"
+        "source-spectrum-allocation-004-p4-1",
+        "source-spectrum-allocation-004-p4-2",
+        "source-spectrum-allocation-004-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",
@@ -93,7 +97,16 @@
     "course-internet-fragmentation",
     "course-cloud-infrastructure"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-connect-spectrum-frequency.png",
+    "shared-assets/p4-connect-spectrum-regimes.png",
+    "shared-assets/p4-connect-satellite-chain.png",
+    "shared-assets/p4-connect-satellite-delay.png",
+    "shared-assets/p4-connect-governance-roles.png",
+    "shared-assets/p4-connect-governance-history.png",
+    "shared-assets/p4-external-commons-incentive.png",
+    "shared-assets/p4-external-commons-stock.png"
+  ],
   "sources": "courses/spectrum-allocation/sources.json",
   "quizzes": "courses/spectrum-allocation/quizzes.json",
   "guideId": "discipline-connectivity"

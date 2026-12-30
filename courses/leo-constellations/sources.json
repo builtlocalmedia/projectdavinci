@@ -1,50 +1,86 @@
 [
   {
-    "id": "source-leo-constellations-001",
-    "label": "itp.nyu.edu",
-    "url": "https://itp.nyu.edu/networks/explanations/low-earth-orbit-leo-satellite-constellations-and-their-role-in-internet-connectivity/",
+    "id": "source-leo-constellations-001-p4-1",
+    "label": "NASA, Synchronous Orbit, orbital period and altitude discussion",
+    "url": "https://pwg.gsfc.nasa.gov/Education/wsynch.html",
     "lessonId": "lesson-leo-constellations-001"
   },
   {
-    "id": "source-leo-constellations-002",
-    "label": "guides.loc.gov",
-    "url": "https://guides.loc.gov/telecommunications-industry/industry-sectors/satellite-telecom",
+    "id": "source-leo-constellations-001-p4-2",
+    "label": "ESA, Types of orbits, LEO and GEO distinctions",
+    "url": "https://www.esa.int/cs/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "lessonId": "lesson-leo-constellations-001"
+  },
+  {
+    "id": "source-leo-constellations-001-p4-3",
+    "label": "ESA, Advanced laser technology on the way to space, Sentinel-1A and Alphasat inter-orbit link demonstration",
+    "url": "https://resilience.esa.int/archives/news/advanced-laser-technology-way-space",
+    "lessonId": "lesson-leo-constellations-001"
+  },
+  {
+    "id": "source-leo-constellations-002-p4-1",
+    "label": "NASA historical report, communications and navigation programs, Telstar and Syncom, page 40 of PDF",
+    "url": "https://ntrs.nasa.gov/api/citations/19680025203/downloads/19680025203.pdf?attachment=true",
     "lessonId": "lesson-leo-constellations-002"
   },
   {
-    "id": "source-leo-constellations-003",
-    "label": "solarsystem.nasa.gov",
-    "url": "https://solarsystem.nasa.gov/genesismission/educate/kitchen/resource/factsheets/SatellitesOrbit.pdf#page=1",
+    "id": "source-leo-constellations-002-p4-2",
+    "label": "ESA, Types of orbits, geostationary altitude and orbital characteristics",
+    "url": "https://www.esa.int/cs/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "lessonId": "lesson-leo-constellations-002"
+  },
+  {
+    "id": "source-leo-constellations-002-p4-3",
+    "label": "NASA, State-of-the-Art Small Spacecraft Technology, ground data systems, link budget section",
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/02/11.soa-ground-data-systems-2023.pdf",
+    "lessonId": "lesson-leo-constellations-002"
+  },
+  {
+    "id": "source-leo-constellations-003-p4-1",
+    "label": "NASA — Gravity and Mechanics: acceleration in orbit and Kepler's laws",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/",
     "lessonId": "lesson-leo-constellations-003"
   },
   {
-    "id": "source-leo-constellations-004",
-    "label": "www.nasa.gov",
-    "url": "https://www.nasa.gov/headquarters/library/find/bibliographies/space-debris/",
+    "id": "source-leo-constellations-003-p4-2",
+    "label": "NASA — Gravity and Mechanics: astronaut freefall and apparent weight",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/",
+    "lessonId": "lesson-leo-constellations-003"
+  },
+  {
+    "id": "source-leo-constellations-003-p4-3",
+    "label": "NASA — what is microgravity?",
+    "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+    "lessonId": "lesson-leo-constellations-003"
+  },
+  {
+    "id": "source-leo-constellations-003-p4-4",
+    "label": "NASA JPL — astrodynamic parameters, Earth's gravitational parameter",
+    "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+    "lessonId": "lesson-leo-constellations-003"
+  },
+  {
+    "id": "source-leo-constellations-004-p4-1",
+    "label": "ESA Space Debris User Portal — environment statistics, November 2026 update and MASTER-8 February 2026 size estimates",
+    "url": "https://sdup.esoc.esa.int/discosweb/statistics/",
     "lessonId": "lesson-leo-constellations-004"
   },
   {
-    "id": "source-leo-constellations-001-reading-1",
-    "label": "Wikipedia contributors · Satellite internet access (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393404895",
-    "lessonId": "lesson-leo-constellations-001"
+    "id": "source-leo-constellations-004-p4-2",
+    "label": "ESA — 2026 Space Environment Report, data through end 2025",
+    "url": "https://www.esa.int/articles/esa-space-environment-report-2026",
+    "lessonId": "lesson-leo-constellations-004"
   },
   {
-    "id": "source-leo-constellations-002-reading-1",
-    "label": "Wikipedia contributors · Communications satellite (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1393402491",
-    "lessonId": "lesson-leo-constellations-002"
+    "id": "source-leo-constellations-004-p4-3",
+    "label": "NASA-STD-8719.14C — process for limiting orbital debris",
+    "url": "https://www.nasa.gov/wp-content/uploads/2018/01/process_for_limiting_orbital_debris.pdf",
+    "lessonId": "lesson-leo-constellations-004"
   },
   {
-    "id": "source-leo-constellations-003-reading-1",
-    "label": "Wikipedia contributors · Orbit (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392432366",
-    "lessonId": "lesson-leo-constellations-003"
-  },
-  {
-    "id": "source-leo-constellations-004-reading-1",
-    "label": "Wikipedia contributors · Space debris (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392123538",
+    "id": "source-leo-constellations-004-p4-4",
+    "label": "United Nations — long-term sustainability guidelines, 2019",
+    "url": "https://www.unoosa.org/oosa/en/informationfor/media/2019-unis-os-518.html",
     "lessonId": "lesson-leo-constellations-004"
   }
 ]

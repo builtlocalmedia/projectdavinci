@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/ports/course.json",
-    "bytes": 2932,
-    "sha256": "ecc9cc53eb6074688a124b3100350fb851840c0769f09468e2c3a180e14273b2"
+    "bytes": 3269,
+    "sha256": "fcc9e9694785646de5731b05d872b9c47f28a3dc25ba579c25e4602d41f32926"
   },
   {
     "path": "courses/ports/lessons/001.md",
-    "bytes": 6454,
-    "sha256": "dc1680bd19a84a96d53144843f8063ce6733c2f422deab2b64b6ded9340eaf0f"
+    "bytes": 6038,
+    "sha256": "5a7e76b20a651ec307f207cc3ae584b315f1d95ae3a570c229e900d3eeca5335"
   },
   {
     "path": "courses/ports/lessons/002.md",
-    "bytes": 6611,
-    "sha256": "b5993aca721ca232504264a099254de564d43455f8a6d8bc2934d8237ae176be"
+    "bytes": 6606,
+    "sha256": "a454c97df66865e26106674fd55a75b372ae2ec56ff4cea3b17ec8a1f059cd15"
   },
   {
     "path": "courses/ports/lessons/003.md",
-    "bytes": 6361,
-    "sha256": "838524290d957e6e8283b585bc60691473869a8d3c6bfb3a3cc2fb5eb944294d"
+    "bytes": 6257,
+    "sha256": "4c446a53a9746a05ef77a9a8e51b4e9b71d6fa0788819075524484e53f44e3a2"
   },
   {
     "path": "courses/ports/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/ports/sources.json",
-    "bytes": 1739,
-    "sha256": "856f0c4ced1ccc560ee4e67d2f144ebb344a01087402828662867ab12f806137"
+    "bytes": 2660,
+    "sha256": "a9d06e87acdddcfa1d1f096b4552399d6040f891f1622a21e6c60b4d57cef81c"
   },
   {
     "path": "shared-assets/p2-ext-complex-loops.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p2-ext-complex-network.png",
     "bytes": 104509,
     "sha256": "40c6809907bd79c84c137c0522c0ef1dea55b5fd5cb8f1a9861dc5941f8951fd"
+  },
+  {
+    "path": "shared-assets/p4-ship-container-chain.png",
+    "bytes": 61326,
+    "sha256": "58d4038bdacbad785bf8f720e9f932de59df5552b0085894f343b08a21648879"
+  },
+  {
+    "path": "shared-assets/p4-ship-container-teu.png",
+    "bytes": 66081,
+    "sha256": "87af9a58d81b18d68bfa8890d02e809a669479e5887ea99846cd27ff82d593bb"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-dwell.png",
+    "bytes": 69298,
+    "sha256": "c933e5bb08a67f7f33522a18daa32f56773a85cde85d5a163d3a177d1363d041"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-flow.png",
+    "bytes": 72897,
+    "sha256": "85c6ba56fe2c7d5be16688518a0c79c417f866b5dafdea369965c5bc81be2387"
+  },
+  {
+    "path": "shared-assets/p4-sys-rail-chain.png",
+    "bytes": 65263,
+    "sha256": "055a62ff0d85b367d530226368fc660fddfdb26ca5ec7a48a874c198b04506c9"
+  },
+  {
+    "path": "shared-assets/p4-sys-rail-dwell.png",
+    "bytes": 64937,
+    "sha256": "a78437ccfecf8f1d5bdf86a6c147942fae752371af422beb63b96fc6bff4edad"
   }
 ]

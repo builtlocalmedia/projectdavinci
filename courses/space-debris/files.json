@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/space-debris/course.json",
-    "bytes": 3012,
-    "sha256": "4edf6d39f0107c569e21d68b004a6a708134260a1ae79c3eff3917b33b16712b"
+    "bytes": 3596,
+    "sha256": "5a2b124eacd10d1451c852b4418220740a3bcbfa58f3ac1755a59b5c94616615"
   },
   {
     "path": "courses/space-debris/lessons/001.md",
-    "bytes": 6402,
-    "sha256": "8c2974c7d7504eb89f20ced1802da76bffc4563f7024f6c66988a53709d29174"
+    "bytes": 7055,
+    "sha256": "ec5bdca12a08dd043071f3b6d91c95e2a87b6949bbbcc7682207fd65c65dba79"
   },
   {
     "path": "courses/space-debris/lessons/002.md",
-    "bytes": 6518,
-    "sha256": "c567c2f006c399ac1468e29e3a90e7be839543993ff9842b4bb13216f60b0bb7"
+    "bytes": 5971,
+    "sha256": "736e421eb310bb089129d53b7530842dfa509851e04288c03c8cfe011896be53"
   },
   {
     "path": "courses/space-debris/lessons/003.md",
-    "bytes": 7666,
-    "sha256": "0a7a7b1bec2e2c843cde7bd75c5888ac4ffe2335eb67734efebe8bd8bd2d8417"
+    "bytes": 7345,
+    "sha256": "6981bedf51056f09c3f2b496bfc9dee2d5db46b35c42f950f6ea5801d2b30905"
   },
   {
     "path": "courses/space-debris/lessons/004.md",
-    "bytes": 6235,
-    "sha256": "24328bebd46a1382d7be5e81ccbc85a0861453e1e88923b92237435e31e4a2f6"
+    "bytes": 5954,
+    "sha256": "0304637e1b60a2c114a7e32f3e333b87a786cd15df9c9591c8e767181b7a886f"
   },
   {
     "path": "courses/space-debris/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/space-debris/sources.json",
-    "bytes": 1947,
-    "sha256": "ab3426d112b029bca386dc0407fc3265b0dc1ef43c25ceca70593b0ee6e1fba0"
+    "bytes": 3442,
+    "sha256": "280b5a9409092b11ca0a0d1dccbc2859a64ad3295afdcffd5c48dfcf3bad22d2"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-period.png",
+    "bytes": 59573,
+    "sha256": "c1df1b8ee4204bbba618d1865fbda415f99c247439c26b90b5fbcf90fb43b141"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-routes.png",
+    "bytes": 83126,
+    "sha256": "8b931adc98a2815caa79edaf92c0212a2d9b9ec9f74d9ea436444de67e6701a0"
+  },
+  {
+    "path": "shared-assets/p4-external-commons-incentive.png",
+    "bytes": 59439,
+    "sha256": "495a3a28c4e510102922489dce5d48aaabe53c984a56e5b12c8d58ea05e17137"
+  },
+  {
+    "path": "shared-assets/p4-external-commons-stock.png",
+    "bytes": 61743,
+    "sha256": "9cb120fa6b7839c467242e97ca95ebe4e4ae458d94d5e1ddcfcb4eab436270c0"
+  },
+  {
+    "path": "shared-assets/p4-sys-debris-scale.png",
+    "bytes": 72063,
+    "sha256": "59b7c3e09768eff3351b268d057f68d90e9871c99eeaff49e629ff210bd92988"
+  },
+  {
+    "path": "shared-assets/p4-sys-debris-stock.png",
+    "bytes": 80208,
+    "sha256": "61df4519e2a05d3efd8940e29ecc39b8dd6da547f21b91abcfb65e3160d49eb5"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-delay.png",
+    "bytes": 67544,
+    "sha256": "4b3e3e400bc3acf4f11eb094aa68f73cd41d6812e2c0a2ef4e795984e169aff1"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-rings.png",
+    "bytes": 110987,
+    "sha256": "4969839385eeb1a04f16c483fb7846b66924536c9312366dd6a944fe5615e051"
   }
 ]

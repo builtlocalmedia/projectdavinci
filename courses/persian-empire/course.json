@@ -3,7 +3,7 @@
   "title": "Persian Empire",
   "description": "Achaemenid rulers governed through regional officials, tribute and communications across diverse communities.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4025,
+  "estimatedMinutes": 19,
+  "wordCount": 3720,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,9 +76,8 @@
       "title": "Geography of power",
       "markdown": "courses/persian-empire/lessons/004.md",
       "sourceIds": [
-        "source-persian-empire-004",
-        "source-persian-empire-004-reading-1",
-        "source-persian-empire-004-reading-2"
+        "source-persian-empire-004-p4-1",
+        "source-persian-empire-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-geography-of-power-short",
@@ -93,7 +92,10 @@
     "course-alexander-the-great",
     "course-roman-republic-and-empire"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-external-geography-corridors.png",
+    "shared-assets/p4-external-geography-cost.png"
+  ],
   "sources": "courses/persian-empire/sources.json",
   "quizzes": "courses/persian-empire/quizzes.json",
   "guideId": "discipline-world-history"

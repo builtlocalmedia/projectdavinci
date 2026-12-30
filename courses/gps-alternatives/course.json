@@ -3,7 +3,7 @@
   "title": "GPS alternatives",
   "description": "Other navigation constellations, inertial systems and terrestrial timing offer different forms of backup.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4026,
+  "estimatedMinutes": 20,
+  "wordCount": 3885,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "GPS alternatives",
       "markdown": "courses/gps-alternatives/lessons/001.md",
       "sourceIds": [
-        "source-gps-alternatives-001",
-        "source-gps-alternatives-001-reading-1"
+        "source-gps-alternatives-001-p4-1",
+        "source-gps-alternatives-001-p4-2",
+        "source-gps-alternatives-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-gps-alternatives",
@@ -46,8 +47,10 @@
       "title": "Atomic clocks",
       "markdown": "courses/gps-alternatives/lessons/002.md",
       "sourceIds": [
-        "source-gps-alternatives-002",
-        "source-gps-alternatives-002-reading-1"
+        "source-gps-alternatives-002-p4-1",
+        "source-gps-alternatives-002-p4-2",
+        "source-gps-alternatives-002-p4-3",
+        "source-gps-alternatives-002-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-atomic-clocks",
@@ -61,8 +64,11 @@
       "title": "General and special relativity",
       "markdown": "courses/gps-alternatives/lessons/003.md",
       "sourceIds": [
-        "source-gps-alternatives-003",
-        "source-gps-alternatives-003-reading-1"
+        "source-gps-alternatives-003-p4-1",
+        "source-gps-alternatives-003-p4-2",
+        "source-gps-alternatives-003-p4-3",
+        "source-gps-alternatives-003-p4-4",
+        "source-gps-alternatives-003-p4-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-general-and-special-relativity",
@@ -76,8 +82,10 @@
       "title": "Space security",
       "markdown": "courses/gps-alternatives/lessons/004.md",
       "sourceIds": [
-        "source-gps-alternatives-004",
-        "source-gps-alternatives-004-reading-1"
+        "source-gps-alternatives-004-p4-1",
+        "source-gps-alternatives-004-p4-2",
+        "source-gps-alternatives-004-p4-3",
+        "source-gps-alternatives-004-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-space-security",
@@ -92,7 +100,16 @@
     "course-spectrum-allocation",
     "course-telecommunications-sovereignty"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-connect-gps-methods.png",
+    "shared-assets/p4-connect-gps-drift.png",
+    "shared-assets/p4-connect-clock-loop.png",
+    "shared-assets/p4-connect-clock-asymmetry.png",
+    "shared-assets/p4-sys-relativity-lightclock.png",
+    "shared-assets/p4-sys-relativity-gps.png",
+    "shared-assets/p4-sys-security-services.png",
+    "shared-assets/p4-sys-security-redundancy.png"
+  ],
   "sources": "courses/gps-alternatives/sources.json",
   "quizzes": "courses/gps-alternatives/quizzes.json",
   "guideId": "discipline-connectivity"

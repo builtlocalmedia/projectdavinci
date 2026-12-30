@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.13.0",
-  "lastUpdated": "2026-12-30T04:04:27.918+00:00",
+  "catalogVersion": "1.14.0",
+  "lastUpdated": "2026-12-30T04:37:45.972+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -89,7 +89,7 @@
       "title": "Geography of power",
       "description": "Distance becomes power when alternatives are costly. A port can charge more when inland producers lack another outlet.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -99,23 +99,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4399,
+      "estimatedMinutes": 17,
+      "wordCount": 3265,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic10",
       "manifest": "courses/geography-of-power-short/course.json",
       "fileIndex": "courses/geography-of-power-short/files.json",
-      "downloadBytes": 36498,
-      "sha256": "86494b419d54315402bb0ec66a3a4a77ac6d93a677d6e1571752d82c589cea4f"
+      "downloadBytes": 605501,
+      "sha256": "876a10a74af74e432d8aac0b131bd94751e8434b09f6f54207a8e4aacc9914a4"
     },
     {
       "id": "course-united-states",
       "title": "United States",
       "description": "The Mississippi basin connects farms to ocean shipping. Two oceans raise the cost of foreign invasion while supporting maritime trade.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -125,23 +125,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4015,
+      "estimatedMinutes": 19,
+      "wordCount": 3619,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic11",
       "manifest": "courses/united-states/course.json",
       "fileIndex": "courses/united-states/files.json",
-      "downloadBytes": 192052,
-      "sha256": "f5be1974e96a701e837af807490ffe1b3dc11cd58d7353e722550692860c1f7f"
+      "downloadBytes": 462673,
+      "sha256": "d1baf9c848aee6af83b544b147cf97c068e857285a66b042118c514fc0ec6cd3"
     },
     {
       "id": "course-china",
       "title": "China",
       "description": "China’s coastal industrial clusters pair deep supplier networks with access to container routes.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -151,16 +151,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4480,
+      "estimatedMinutes": 22,
+      "wordCount": 4257,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic12",
       "manifest": "courses/china/course.json",
       "fileIndex": "courses/china/files.json",
-      "downloadBytes": 516935,
-      "sha256": "46404a127f326663c3ac1c2fcaaf4e66a2921fc2d0b2fb248f4430b365b33952"
+      "downloadBytes": 595800,
+      "sha256": "ffd2fd5af6bcdf1d51e74671b5a64c705e2d730f3ba2cc0913ddc95b2764d7df"
     },
     {
       "id": "course-russia",
@@ -245,7 +245,7 @@
       "title": "Mexico",
       "description": "Mexican factories can replenish US plants by truck within a shared production system.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -255,23 +255,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 18,
-      "wordCount": 3544,
+      "estimatedMinutes": 17,
+      "wordCount": 3333,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic16",
       "manifest": "courses/mexico/course.json",
       "fileIndex": "courses/mexico/files.json",
-      "downloadBytes": 216527,
-      "sha256": "068db69106dea598a4820337d96e1a476d45ee618129ce18307714fcad3fc792"
+      "downloadBytes": 555780,
+      "sha256": "60ae16062a9535a29be276ca5ad86549226294d70553188ff98c125976c3a21a"
     },
     {
       "id": "course-south-america",
       "title": "South America",
       "description": "The Andes divide Pacific ports from much of the continent’s Atlantic drainage.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -282,15 +282,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4143,
+      "wordCount": 4006,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic17",
       "manifest": "courses/south-america/course.json",
       "fileIndex": "courses/south-america/files.json",
-      "downloadBytes": 283565,
-      "sha256": "8973b89702e545027ddee0de816334ea16e6bd8111ee85276887bd2bcdd08b52"
+      "downloadBytes": 426201,
+      "sha256": "c20f36ccc3fafa06a5d038a14f092efcf4d2b3a9297788188810f30cad1cba67"
     },
     {
       "id": "course-europe",
@@ -349,7 +349,7 @@
       "title": "India",
       "description": "India straddles routes between the Gulf and East Asia while importing much of its crude.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -359,23 +359,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4324,
+      "estimatedMinutes": 21,
+      "wordCount": 4101,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic20",
       "manifest": "courses/india/course.json",
       "fileIndex": "courses/india/files.json",
-      "downloadBytes": 446141,
-      "sha256": "5511af5ccddd02e96c675a0406d2711d272ef0089ce8cd0917c629b21aabe782"
+      "downloadBytes": 525006,
+      "sha256": "d080005a1d08c0622009c3618d06b3f55b3a86ca6af84b9f80c91c695c09aa6c"
     },
     {
       "id": "course-africa",
       "title": "Africa",
       "description": "Landlocked African economies rely on neighbors’ ports and customs systems.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -385,23 +385,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4145,
+      "estimatedMinutes": 19,
+      "wordCount": 3768,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic21",
       "manifest": "courses/africa/course.json",
       "fileIndex": "courses/africa/files.json",
-      "downloadBytes": 88861,
-      "sha256": "75c7777b270baa680c0358c08cad2717cf5f588e5abc1b805f77f150feddf64d"
+      "downloadBytes": 373005,
+      "sha256": "a148de50bb05a6c6d360e0a12edc4d18f17db23dce1cf96ccee6b03653360522"
     },
     {
       "id": "course-arctic",
       "title": "Arctic",
       "description": "Seasonal sea ice changes route availability. Ice class, escort, insurance and rescue coverage determine usable capacity.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -411,23 +411,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4257,
+      "estimatedMinutes": 20,
+      "wordCount": 3981,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic22",
       "manifest": "courses/arctic/course.json",
       "fileIndex": "courses/arctic/files.json",
-      "downloadBytes": 327521,
-      "sha256": "0351e4cc245f4424b45ef2fd4a2e57a925559172531285620ea40a60fc5eda31"
+      "downloadBytes": 471695,
+      "sha256": "e5fd74eafe9b9012f0b976690ed0f47f2da27660189831eb1a3559aeae01f81b"
     },
     {
       "id": "course-taiwan",
       "title": "Taiwan",
       "description": "Taiwan combines advanced fabrication, specialized suppliers and imported energy.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -437,16 +437,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4301,
+      "estimatedMinutes": 21,
+      "wordCount": 4078,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic23",
       "manifest": "courses/taiwan/course.json",
       "fileIndex": "courses/taiwan/files.json",
-      "downloadBytes": 717139,
-      "sha256": "b173a7fe44ba732bf5ad240e24c070399d2757c76c2d0d20d1f27737b24a2672"
+      "downloadBytes": 796007,
+      "sha256": "b1a2b97e3b444fb90435f56580d51ad608cc7792ad87f868a54a7d9ac36ad394"
     },
     {
       "id": "course-greenland",
@@ -479,7 +479,7 @@
       "title": "Global shipping",
       "description": "Shipping lines sell scheduled slots, while bulk operators often charter whole vessels for specific cargoes.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -489,23 +489,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4228,
+      "estimatedMinutes": 19,
+      "wordCount": 3694,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic25",
       "manifest": "courses/global-shipping/course.json",
       "fileIndex": "courses/global-shipping/files.json",
-      "downloadBytes": 34390,
-      "sha256": "249547bca0bfbd3710212a3a66ff50530fb369c47367620b19e1d64f7fdea485"
+      "downloadBytes": 600502,
+      "sha256": "77832236d082a6faf66069ef30752fa21b66960a10979933f9c4b10e77d8e70c"
     },
     {
       "id": "course-containerization",
       "title": "Containerization",
       "description": "Standard boxes transfer between ship, rail and truck without unpacking the contents.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -515,23 +515,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4010,
+      "estimatedMinutes": 19,
+      "wordCount": 3730,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic26",
       "manifest": "courses/containerization/course.json",
       "fileIndex": "courses/containerization/files.json",
-      "downloadBytes": 205904,
-      "sha256": "b7032a4c495b479c66d258318eaaf1deec5b073c764fbff6d7d192b2421960eb"
+      "downloadBytes": 607484,
+      "sha256": "fbc1b7f562e669089fa0442c622b184f49db526d2a7efd44b90b266116b1d5a8"
     },
     {
       "id": "course-container-ship-economics",
       "title": "Container ship economics",
       "description": "A ship spreads voyage costs across paying containers. Empty return slots raise cost per loaded box.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -541,23 +541,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4345,
+      "estimatedMinutes": 21,
+      "wordCount": 4162,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic27",
       "manifest": "courses/container-ship-economics/course.json",
       "fileIndex": "courses/container-ship-economics/files.json",
-      "downloadBytes": 371347,
-      "sha256": "dc3cc41d9dabc2d18a3e1f3b5c8efd19425b4268eff2a953539f82d47aebd3c4"
+      "downloadBytes": 676785,
+      "sha256": "909056149566abbd9ed21f05a49837af1afae072adb73a4a109a068f0297268c"
     },
     {
       "id": "course-marine-insurance-and-freight",
       "title": "Marine insurance and freight",
       "description": "Freight pays for movement. Insurance transfers defined losses, sometimes with separate war coverage.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -567,23 +567,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4246,
+      "estimatedMinutes": 21,
+      "wordCount": 4080,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic28",
       "manifest": "courses/marine-insurance-and-freight/course.json",
       "fileIndex": "courses/marine-insurance-and-freight/files.json",
-      "downloadBytes": 430117,
-      "sha256": "b9c762a0a9d5724cf4e1e65c96d312ddb2cb2fcce9762274104f31b775bff6fa"
+      "downloadBytes": 752406,
+      "sha256": "0ae3a8bdff1ec3009d84ce8fc88b736f05612459a05f133c606ad6809df1bf6f"
     },
     {
       "id": "course-shipping-lanes",
       "title": "Shipping lanes",
       "description": "Liners bundle cargo on trunk routes and feed smaller ports from hubs.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -593,16 +593,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4262,
+      "estimatedMinutes": 18,
+      "wordCount": 3549,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic29",
       "manifest": "courses/shipping-lanes/course.json",
       "fileIndex": "courses/shipping-lanes/files.json",
-      "downloadBytes": 35010,
-      "sha256": "58a4921d6b5be23da6224066baf8f67902724544465704b8b7ca2d926383a957"
+      "downloadBytes": 623182,
+      "sha256": "6150e78279a58ebf7ef76d1c09f9751f79de2653d5afa4a0bf434773a2076af9"
     },
     {
       "id": "course-strait-of-hormuz",
@@ -635,7 +635,7 @@
       "title": "Strait of Malacca",
       "description": "Malacca links the Indian Ocean to East Asian markets via Singapore. Diversion adds sea days.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -645,23 +645,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4327,
+      "estimatedMinutes": 20,
+      "wordCount": 3828,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic31",
       "manifest": "courses/strait-of-malacca/course.json",
       "fileIndex": "courses/strait-of-malacca/files.json",
-      "downloadBytes": 409715,
-      "sha256": "cefc04f0bd11100d32e3c0d8c14d4021e225d8a9f416ddc27150b3610f64e717"
+      "downloadBytes": 632790,
+      "sha256": "279e7a15848794d4ba99a7ff6ed8a193f8f547c83d4538dc1f630d8d732dfa7b"
     },
     {
       "id": "course-suez-canal",
       "title": "Suez Canal",
       "description": "Suez avoids the Cape detour but requires secure Red Sea access.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -671,23 +671,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4413,
+      "estimatedMinutes": 20,
+      "wordCount": 3989,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic32",
       "manifest": "courses/suez-canal/course.json",
       "fileIndex": "courses/suez-canal/files.json",
-      "downloadBytes": 285091,
-      "sha256": "431fadbcdd340dc97d9c417fe62e653eb54f541a3e2f90fa0b18ec628c5e6309"
+      "downloadBytes": 700941,
+      "sha256": "7e8dc1a89d26c8a9c2e3e78f8469bc5beb57939f1a125354dc16aa389e65c3ca"
     },
     {
       "id": "course-panama-canal",
       "title": "Panama Canal",
       "description": "Panama’s locks lift vessels using freshwater. Drought can constrain draft and daily passages.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -697,23 +697,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4371,
+      "estimatedMinutes": 18,
+      "wordCount": 3521,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic33",
       "manifest": "courses/panama-canal/course.json",
       "fileIndex": "courses/panama-canal/files.json",
-      "downloadBytes": 86211,
-      "sha256": "0fb6970ca4250570eef9c0dfdc639c415749d53aea510ecb455245a6ff0e1e8c"
+      "downloadBytes": 598446,
+      "sha256": "c0e23abd9b274d2e837c2f26281fc3f1b89fdb7f99524e9903d4fde4bbd72e44"
     },
     {
       "id": "course-turkish-straits",
       "title": "Turkish Straits",
       "description": "The Bosporus and Dardanelles connect Black Sea ports to the Mediterranean through the Sea of Marmara.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -723,23 +723,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4138,
+      "estimatedMinutes": 19,
+      "wordCount": 3671,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic34",
       "manifest": "courses/turkish-straits/course.json",
       "fileIndex": "courses/turkish-straits/files.json",
-      "downloadBytes": 217265,
-      "sha256": "14b4aeb3fc0af0c8769283f9fac08e3c1ded5bfa2fabfa80ce1008d2bb2fb414"
+      "downloadBytes": 594670,
+      "sha256": "2d9001df4f9ab2c3fa1a3e8b4c1acc4285c1972f244c8c2cd22255c1aed1db28"
     },
     {
       "id": "course-bab-el-mandeb",
       "title": "Bab el Mandeb",
       "description": "Bab el-Mandeb links the Gulf of Aden to the Red Sea.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -749,23 +749,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4341,
+      "estimatedMinutes": 20,
+      "wordCount": 3894,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic35",
       "manifest": "courses/bab-el-mandeb/course.json",
       "fileIndex": "courses/bab-el-mandeb/files.json",
-      "downloadBytes": 285017,
-      "sha256": "8d62f69137ab83e86e577b7b960fc3cfb043414ac0bafc47b108b9e8d0616413"
+      "downloadBytes": 689102,
+      "sha256": "b4ee834a06b59ab6210bf55e2bb81836f899b4ba6c4da0ec599eec5be4a81593"
     },
     {
       "id": "course-ports",
       "title": "Ports",
       "description": "A terminal links berth, cranes, storage and gates in series.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -775,23 +775,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3991,
+      "estimatedMinutes": 19,
+      "wordCount": 3711,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic36",
       "manifest": "courses/ports/course.json",
       "fileIndex": "courses/ports/files.json",
-      "downloadBytes": 242839,
-      "sha256": "4c071ff7cc9b9aca84692b7ccec4fc496538f5264f3bdda48f409d37598f3888"
+      "downloadBytes": 644353,
+      "sha256": "c7553876bb2b6dc7325fbd459b7459fcaee647d2a90de32cf23633ab1cf83840"
     },
     {
       "id": "course-us-freight-rail",
       "title": "US freight rail",
       "description": "US freight rail relies on privately operated networks, terminals and interchange agreements.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -801,23 +801,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3935,
+      "estimatedMinutes": 19,
+      "wordCount": 3629,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic37",
       "manifest": "courses/us-freight-rail/course.json",
       "fileIndex": "courses/us-freight-rail/files.json",
-      "downloadBytes": 32129,
-      "sha256": "304d624736bd8fe163567a597228303c12b282ba7cc1f5023059370ee87d8831"
+      "downloadBytes": 581917,
+      "sha256": "b41dbc943db1a3f593702b1ad20d375cbacefed477f48733605242946e0404ec"
     },
     {
       "id": "course-air-cargo",
       "title": "Air cargo",
       "description": "High value relative to weight and costly delays favor aircraft.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -828,22 +828,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4152,
+      "wordCount": 4004,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic38",
       "manifest": "courses/air-cargo/course.json",
       "fileIndex": "courses/air-cargo/files.json",
-      "downloadBytes": 435707,
-      "sha256": "977ef55814acaa7048fda0d5cc308507564806d5b11d433b7413e39a36bb0729"
+      "downloadBytes": 719829,
+      "sha256": "f7a96fb2790f16b2f28a56ac3ffaabc82d0e202aeb6cf5c87269946718398aa7"
     },
     {
       "id": "course-just-in-time-manufacturing",
       "title": "Just in time manufacturing",
       "description": "Frequent deliveries reduce inventory and expose defects quickly.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -853,23 +853,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4019,
+      "estimatedMinutes": 19,
+      "wordCount": 3750,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic39",
       "manifest": "courses/just-in-time-manufacturing/course.json",
       "fileIndex": "courses/just-in-time-manufacturing/files.json",
-      "downloadBytes": 216114,
-      "sha256": "67c8a92d8e6c974729dd54be7f1a09afdac73ca3727dd83d52355b620d6b3d78"
+      "downloadBytes": 652833,
+      "sha256": "94bea45affb4addaff2287f4e91cecc2a9956e0d015a48c4e3fbbc78d80d2b46"
     },
     {
       "id": "course-supply-chain-resilience",
       "title": "Supply chain resilience",
       "description": "Two suppliers may share one subcomponent plant.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -879,23 +879,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4177,
+      "estimatedMinutes": 19,
+      "wordCount": 3757,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic40",
       "manifest": "courses/supply-chain-resilience/course.json",
       "fileIndex": "courses/supply-chain-resilience/files.json",
-      "downloadBytes": 217541,
-      "sha256": "7e7c6a358263c020fa1879a4fbf0c034455b2714b4059ba65a423fd3432c7c51"
+      "downloadBytes": 646689,
+      "sha256": "aa68395e6a8ed43eeb10205e1faabd91c3358d3695b132568698fdf4e92e665a"
     },
     {
       "id": "course-nearshoring-and-reshoring",
       "title": "Nearshoring and reshoring",
       "description": "Nearshoring brings production closer. Reshoring returns it domestically.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -905,23 +905,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 17,
-      "wordCount": 3220,
+      "estimatedMinutes": 16,
+      "wordCount": 3014,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic41",
       "manifest": "courses/nearshoring-and-reshoring/course.json",
       "fileIndex": "courses/nearshoring-and-reshoring/files.json",
-      "downloadBytes": 314029,
-      "sha256": "42255b2fc984792c2d6e2819d9fc7212327a0f15bc08d10980c0525e026e9ea5"
+      "downloadBytes": 499817,
+      "sha256": "8ed9fa01dec508ca2cdd6f833b932c5e2a56a1b52b54b0e08704143fbca27cfd"
     },
     {
       "id": "course-flags-of-convenience",
       "title": "Flags of convenience",
       "description": "A vessel’s flag identifies its registration state, which may differ from ownership and operation.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -931,16 +931,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4266,
+      "estimatedMinutes": 20,
+      "wordCount": 3988,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic42",
       "manifest": "courses/flags-of-convenience/course.json",
       "fileIndex": "courses/flags-of-convenience/files.json",
-      "downloadBytes": 385377,
-      "sha256": "677e012d37abbc6ac5e697c3666bb977807d0ce0c7a62569ca9f87c4b8d427e3"
+      "downloadBytes": 713593,
+      "sha256": "31360321f2dc3d46cbb64dac7a1ce5664a4100d965a4cc14b5094065395cfce6"
     },
     {
       "id": "course-oil-markets",
@@ -4561,7 +4561,7 @@
       "title": "Military logistics",
       "description": "Sustainment includes maintenance, transport, supplies and personnel rotation.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4572,22 +4572,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4015,
+      "wordCount": 4020,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic182",
       "manifest": "courses/military-logistics/course.json",
       "fileIndex": "courses/military-logistics/files.json",
-      "downloadBytes": 33484,
-      "sha256": "67ac03869b6010f034637abeb982b4597bcbe260cc97e198f780579572f281a2"
+      "downloadBytes": 194813,
+      "sha256": "7ec7a6be000f1dc650032a7d22a4a5ccaac44374fa3de81c864ea2541ddbd914"
     },
     {
       "id": "course-sea-power",
       "title": "Sea power",
       "description": "Sea power combines commercial shipping, ports, access agreements and naval protection.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4597,23 +4597,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4187,
+      "estimatedMinutes": 19,
+      "wordCount": 3700,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic183",
       "manifest": "courses/sea-power/course.json",
       "fileIndex": "courses/sea-power/files.json",
-      "downloadBytes": 33235,
-      "sha256": "246db2c57b436d3bf211e4b107acb41f90569c20fe023ffb2f7a7f2a09fdd366"
+      "downloadBytes": 309691,
+      "sha256": "97678ad82c2820938cad211cfd0c30f85b54b86abd2c93329f0e49475759727c"
     },
     {
       "id": "course-aircraft-carriers",
       "title": "Aircraft carriers",
       "description": "Carriers provide mobile aviation capacity without depending entirely on local airfields.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4623,16 +4623,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4112,
+      "estimatedMinutes": 20,
+      "wordCount": 3901,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic184",
       "manifest": "courses/aircraft-carriers/course.json",
       "fileIndex": "courses/aircraft-carriers/files.json",
-      "downloadBytes": 34006,
-      "sha256": "e57afddd56b760b6bf23819be8eb53ca47a4dae8fa3adf8dececdd3139ed535b"
+      "downloadBytes": 166264,
+      "sha256": "839d437663a714d7d19029c32320e32903d8d9c2dd81a3e95f93767ee2346fd4"
     },
     {
       "id": "course-submarines-and-deterrence",
@@ -4795,7 +4795,7 @@
       "title": "US overseas bases",
       "description": "Overseas facilities shorten travel times and support sustained presence.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4805,16 +4805,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4148,
+      "estimatedMinutes": 20,
+      "wordCount": 3843,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic191",
       "manifest": "courses/us-overseas-bases/course.json",
       "fileIndex": "courses/us-overseas-bases/files.json",
-      "downloadBytes": 35023,
-      "sha256": "a8bbdefa80a0de3315d64298e46024026a2b693c4518e35f1198fb40160e27e5"
+      "downloadBytes": 175058,
+      "sha256": "0fe8c9e70c75d873e33b40becb1a6cfca14b3b2a3be64754f0cd1169f36ac841"
     },
     {
       "id": "course-intelligence-agencies",
@@ -4951,7 +4951,7 @@
       "title": "Space security",
       "description": "Civil and military users rely on space-based timing, communications and imagery.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4962,15 +4962,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3986,
+      "wordCount": 3933,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic197",
       "manifest": "courses/space-security/course.json",
       "fileIndex": "courses/space-security/files.json",
-      "downloadBytes": 32789,
-      "sha256": "e090192dfd6cdb31a23a547af2a4419acfabb6aa0b8312115c4634c6b1c30322"
+      "downloadBytes": 603597,
+      "sha256": "ae30b7ab7247640c9a88b83eebd23039a7c3cc450667211c0093043bba3408af"
     },
     {
       "id": "course-defense-procurement",
@@ -5003,7 +5003,7 @@
       "title": "Submarine cables",
       "description": "Subsea optical fibers carry large data flows between continents. Repeaters compensate for loss along long spans.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5013,23 +5013,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4361,
+      "estimatedMinutes": 23,
+      "wordCount": 4407,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic199",
       "manifest": "courses/submarine-cables/course.json",
       "fileIndex": "courses/submarine-cables/files.json",
-      "downloadBytes": 377325,
-      "sha256": "dd70171385b28a1f9eeaf91e19d3e0d618c47bb0d8547e25b0de1f1eddb6f3db"
+      "downloadBytes": 663621,
+      "sha256": "2855a20f40c3d3150a19abb6f0950bf98940d7a5f1b8d822273dabfa524701bf"
     },
     {
       "id": "course-cable-landing-stations",
       "title": "Cable landing stations",
       "description": "Landing facilities connect wet plant to terrestrial backhaul and power.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5039,23 +5039,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4324,
+      "estimatedMinutes": 23,
+      "wordCount": 4466,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic200",
       "manifest": "courses/cable-landing-stations/course.json",
       "fileIndex": "courses/cable-landing-stations/files.json",
-      "downloadBytes": 371586,
-      "sha256": "a249c90f62a666259c499ab0b7d5f45714ab393c1339375362fad249843c211b"
+      "downloadBytes": 650075,
+      "sha256": "cda67ebd738309b33dd37463dd972a230701792236bf40723f0f1738cefab288"
     },
     {
       "id": "course-internet-exchange-points",
       "title": "Internet exchange points",
       "description": "An IXP lets networks exchange traffic over shared infrastructure.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5065,23 +5065,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4082,
+      "estimatedMinutes": 20,
+      "wordCount": 3887,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic201",
       "manifest": "courses/internet-exchange-points/course.json",
       "fileIndex": "courses/internet-exchange-points/files.json",
-      "downloadBytes": 34071,
-      "sha256": "16e5198dad6847751354bdfdacc4447bfec2f079e0be4856a9cbb0185fd14f08"
+      "downloadBytes": 584244,
+      "sha256": "ade0973f948f07735573e238150951f75dfd0bdbda884391d0810d0b0e64cec2"
     },
     {
       "id": "course-internet-governance",
       "title": "Internet governance",
       "description": "Standards bodies, address registries, naming institutions and governments exercise different authority.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5091,23 +5091,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4203,
+      "estimatedMinutes": 20,
+      "wordCount": 3905,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic202",
       "manifest": "courses/internet-governance/course.json",
       "fileIndex": "courses/internet-governance/files.json",
-      "downloadBytes": 35573,
-      "sha256": "98373c9acc58634c2ef9419ec6c01cc900bdd34a5c115e386a50ca3bb740d8eb"
+      "downloadBytes": 639378,
+      "sha256": "eb2ae69ee4ccd033fb06a9c0c8970a8ef3797b38bad09fa720718a4017b4283c"
     },
     {
       "id": "course-telecom-carriers",
       "title": "Telecom carriers",
       "description": "Transit provides broader reachability while peering exchanges agreed traffic between networks.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5117,23 +5117,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4248,
+      "estimatedMinutes": 21,
+      "wordCount": 4062,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic203",
       "manifest": "courses/telecom-carriers/course.json",
       "fileIndex": "courses/telecom-carriers/files.json",
-      "downloadBytes": 187465,
-      "sha256": "d7b800d352e507ae13e77a210b8e0bdf60e642b404ad1909dc3f5f1ab09beda0"
+      "downloadBytes": 569895,
+      "sha256": "a1b7263195df641bd32ae407a5ded10988a709c04561ce7e2cfda2ab73d32345"
     },
     {
       "id": "course-satellite-communications",
       "title": "Satellite communications",
       "description": "Radio links connect ground terminals through orbiting relays.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5143,23 +5143,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4182,
+      "estimatedMinutes": 20,
+      "wordCount": 3973,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic204",
       "manifest": "courses/satellite-communications/course.json",
       "fileIndex": "courses/satellite-communications/files.json",
-      "downloadBytes": 35095,
-      "sha256": "19a8b9225ddd96bd2c257426637c69bcfcd6049ba0947f51f4748e9c9fc29bb7"
+      "downloadBytes": 612258,
+      "sha256": "43d0f7a3b108c0b5f0b41f3d12dc0496841d15bc94e95f44f59217ccc402cdbe"
     },
     {
       "id": "course-leo-constellations",
       "title": "LEO constellations",
       "description": "Lower satellites shorten propagation delay but move rapidly relative to users.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5169,23 +5169,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4115,
+      "estimatedMinutes": 20,
+      "wordCount": 3907,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic205",
       "manifest": "courses/leo-constellations/course.json",
       "fileIndex": "courses/leo-constellations/files.json",
-      "downloadBytes": 33530,
-      "sha256": "c29a92fb8429ec21fa1d88658ef9748b406c65f8dae570636a83b409910f1fdb"
+      "downloadBytes": 595919,
+      "sha256": "1276f67c5788153f0155f07e7b37ca63644c705b2716540080192a94e9925438"
     },
     {
       "id": "course-gps-alternatives",
       "title": "GPS alternatives",
       "description": "Other navigation constellations, inertial systems and terrestrial timing offer different forms of backup.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5195,23 +5195,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4026,
+      "estimatedMinutes": 20,
+      "wordCount": 3885,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic206",
       "manifest": "courses/gps-alternatives/course.json",
       "fileIndex": "courses/gps-alternatives/files.json",
-      "downloadBytes": 33473,
-      "sha256": "390d0b7ae68c9d21063044a46f9bdda87a64d5634c8d580c69fee2781aa17814"
+      "downloadBytes": 602395,
+      "sha256": "343dcf93e62e30fc5194879c4089e461288f8161f6a8d8f38539111bc5a280de"
     },
     {
       "id": "course-atomic-clocks",
       "title": "Atomic clocks",
       "description": "Atomic transitions provide frequency references. Timing networks distribute that reference to remote clocks.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5221,23 +5221,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 18,
-      "wordCount": 3575,
+      "estimatedMinutes": 19,
+      "wordCount": 3606,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic207",
       "manifest": "courses/atomic-clocks/course.json",
       "fileIndex": "courses/atomic-clocks/files.json",
-      "downloadBytes": 150378,
-      "sha256": "85cb65a5e68f478903d896fd9ce47775382d94c19565193e8fe0b48d58f143af"
+      "downloadBytes": 611213,
+      "sha256": "82dff8506cfd03a6ab4c9352ff4fa0da5fbafe35ad7faaaa1c5a880a5e9def1b"
     },
     {
       "id": "course-spectrum-allocation",
       "title": "Spectrum allocation",
       "description": "Spectrum rules coordinate uses to limit interference across geography and frequency.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5247,23 +5247,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4117,
+      "estimatedMinutes": 20,
+      "wordCount": 3910,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic208",
       "manifest": "courses/spectrum-allocation/course.json",
       "fileIndex": "courses/spectrum-allocation/files.json",
-      "downloadBytes": 33966,
-      "sha256": "94f7dd1771c2c7a4881ff8e8e0f651394196a537064db1dada1fe355e98ffda9"
+      "downloadBytes": 578641,
+      "sha256": "66b2877d4f68bc65f65e45aabcc3609072b482b672ef78974d37a75c884c1cc3"
     },
     {
       "id": "course-telecommunications-sovereignty",
       "title": "Telecommunications sovereignty",
       "description": "Governments may seek domestic control over equipment, operations or standards.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5273,23 +5273,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3955,
+      "estimatedMinutes": 21,
+      "wordCount": 4008,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic209",
       "manifest": "courses/telecommunications-sovereignty/course.json",
       "fileIndex": "courses/telecommunications-sovereignty/files.json",
-      "downloadBytes": 377470,
-      "sha256": "5a6e1d743ef2167d3c56fedd514db2c6a6478cce0c5f68bbb9c9bd046690e3e8"
+      "downloadBytes": 660967,
+      "sha256": "6449f35f230396ef7e5a5f3e037bcf333edaff2be9292a615f2f4869af08a572"
     },
     {
       "id": "course-internet-fragmentation",
       "title": "Internet fragmentation",
       "description": "Legal restrictions, filtering and incompatible standards can divide connectivity.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5300,22 +5300,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4080,
+      "wordCount": 4157,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic210",
       "manifest": "courses/internet-fragmentation/course.json",
       "fileIndex": "courses/internet-fragmentation/files.json",
-      "downloadBytes": 34931,
-      "sha256": "557dcbb546834c91de33295893478862d142fd0e1569d618370e295de4fc751a"
+      "downloadBytes": 610644,
+      "sha256": "546772160b9385e0a3aa8d0bcc1602264c309aa71f2c46933c1cafd6df04f0c4"
     },
     {
       "id": "course-cloud-infrastructure",
       "title": "Cloud infrastructure",
       "description": "Cloud infrastructure pools compute, networking and storage behind service interfaces.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5326,22 +5326,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3968,
+      "wordCount": 3917,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic211",
       "manifest": "courses/cloud-infrastructure/course.json",
       "fileIndex": "courses/cloud-infrastructure/files.json",
-      "downloadBytes": 514260,
-      "sha256": "8e9d2f85a7bcab6beb1fbbb509a78d418d6b3d37f60743b9dd838556dbef1784"
+      "downloadBytes": 692760,
+      "sha256": "cd875a9eb895581c20e869d76f40191b1fbeaf6295cb8c1fe282b725f7a8b3f4"
     },
     {
       "id": "course-data-sovereignty",
       "title": "Data sovereignty",
       "description": "Data location and legal control overlap imperfectly.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5359,15 +5359,15 @@
       "originalRoute": "#topic212",
       "manifest": "courses/data-sovereignty/course.json",
       "fileIndex": "courses/data-sovereignty/files.json",
-      "downloadBytes": 376372,
-      "sha256": "767173a0b5091d11f69f8b1b8e3c663eb3f8e82f20f9b13a9027e76c1036a3ec"
+      "downloadBytes": 700670,
+      "sha256": "2ae20d9a6027eb33096ca4a9b43ebfc47a4990c6a2ef19380ec2c3b2d98f0ef5"
     },
     {
       "id": "course-financial-network-infrastructure",
       "title": "Financial network infrastructure",
       "description": "Financial infrastructure links messaging, clearing and final settlement.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5377,16 +5377,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 15,
-      "wordCount": 2998,
+      "estimatedMinutes": 16,
+      "wordCount": 3029,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic213",
       "manifest": "courses/financial-network-infrastructure/course.json",
       "fileIndex": "courses/financial-network-infrastructure/files.json",
-      "downloadBytes": 393278,
-      "sha256": "5dd618150e74edfc4533b729bf22929a7eb670d6a8a36cb53a1bc56a846c8269"
+      "downloadBytes": 535510,
+      "sha256": "92f8e818a4a4cc042cf80df815612c4484afd39e33e9da054d65067441686082"
     },
     {
       "id": "course-first-civilizations",
@@ -5523,7 +5523,7 @@
       "title": "Persian Empire",
       "description": "Achaemenid rulers governed through regional officials, tribute and communications across diverse communities.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5533,16 +5533,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4025,
+      "estimatedMinutes": 19,
+      "wordCount": 3720,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic219",
       "manifest": "courses/persian-empire/course.json",
       "fileIndex": "courses/persian-empire/files.json",
-      "downloadBytes": 33233,
-      "sha256": "764143acdaf786b21b368f6bbbb1626e7109e4be24d16d73e819ff8ca30d5f7c"
+      "downloadBytes": 173277,
+      "sha256": "56c5a0d8ab12b4047f62990f8e43a0b0a8f684dce62407be2a9f1667db3d5c00"
     },
     {
       "id": "course-ancient-greece",
@@ -5627,7 +5627,7 @@
       "title": "Byzantine Empire",
       "description": "Constantinople anchored the eastern Roman state across centuries of changing frontiers.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5637,16 +5637,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4111,
+      "estimatedMinutes": 20,
+      "wordCount": 3979,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic223",
       "manifest": "courses/byzantine-empire/course.json",
       "fileIndex": "courses/byzantine-empire/files.json",
-      "downloadBytes": 91985,
-      "sha256": "c02a776c61c8feedeb6fb194c76f54c9c06da473c11c0949b6cbaf06ecd200d1"
+      "downloadBytes": 189131,
+      "sha256": "3f0c75182696ea66875f936d3c66e9f3ea951013b7f800dfdf57ed7a6f4aa189"
     },
     {
       "id": "course-islamic-golden-age",
@@ -5679,7 +5679,7 @@
       "title": "Mongol Empire",
       "description": "Mongol conquest linked distant regions under related ruling houses while inflicting enormous destruction.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5689,23 +5689,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4142,
+      "estimatedMinutes": 20,
+      "wordCount": 3866,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic225",
       "manifest": "courses/mongol-empire/course.json",
       "fileIndex": "courses/mongol-empire/files.json",
-      "downloadBytes": 32985,
-      "sha256": "52aba4172be423ee73ab4358d0c4c0cefab1acaa2a8f315719da55edfb800d32"
+      "downloadBytes": 177161,
+      "sha256": "340b2e856cbe18595b85c9526a678bc29c5898a91474f0c418d0c3b99308f210"
     },
     {
       "id": "course-ottoman-empire",
       "title": "Ottoman Empire",
       "description": "Ottoman rulers governed varied provinces through changing military and fiscal arrangements.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5715,16 +5715,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4099,
+      "estimatedMinutes": 20,
+      "wordCount": 3967,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic226",
       "manifest": "courses/ottoman-empire/course.json",
       "fileIndex": "courses/ottoman-empire/files.json",
-      "downloadBytes": 91849,
-      "sha256": "9ac8d0017c3d30f53c657a6e2892a5eec4806d5955e88b17d0f5c90693bf8df7"
+      "downloadBytes": 188995,
+      "sha256": "5510d7b9d7d2ff85ff88b137aa81b6b8478ac2de22666ce07667a691840954ef"
     },
     {
       "id": "course-renaissance-short",
@@ -5757,7 +5757,7 @@
       "title": "Age of exploration",
       "description": "Ocean voyages connected markets through navigation, state finance, conquest and coerced labor.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5767,16 +5767,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 19,
-      "wordCount": 3657,
+      "estimatedMinutes": 18,
+      "wordCount": 3446,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic228",
       "manifest": "courses/age-of-exploration/course.json",
       "fileIndex": "courses/age-of-exploration/files.json",
-      "downloadBytes": 129290,
-      "sha256": "024f28a6cd9e8d90371776d19f02c9c8d48c7cae63b4db986e79a892eb7867b3"
+      "downloadBytes": 261543,
+      "sha256": "f69d9d98a883f3d6352d89ea7287cf242a9e4b5ab0938d5ed8cbe95cf8a8c40e"
     },
     {
       "id": "course-enlightenment",
@@ -5835,7 +5835,7 @@
       "title": "British Empire",
       "description": "Britain used naval reach, finance, companies and local intermediaries across distinct territories.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5845,16 +5845,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4088,
+      "estimatedMinutes": 20,
+      "wordCount": 3877,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic231",
       "manifest": "courses/british-empire/course.json",
       "fileIndex": "courses/british-empire/files.json",
-      "downloadBytes": 32811,
-      "sha256": "f9a4c8f0e31851879d3f9a2f80037639153e7c0f8807b1a26dbf10fbfc9b48c4"
+      "downloadBytes": 165078,
+      "sha256": "57f67a1bb37a6ea793554be25f9693c7b7aec12c4f62a21f9abe5d9acaebe410"
     },
     {
       "id": "course-american-revolution",
@@ -6199,7 +6199,7 @@
       "title": "General and special relativity",
       "description": "Special relativity links clock rates to motion. General relativity also accounts for gravitational effects.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6209,23 +6209,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4085,
+      "estimatedMinutes": 20,
+      "wordCount": 3969,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic245",
       "manifest": "courses/general-and-special-relativity/course.json",
       "fileIndex": "courses/general-and-special-relativity/files.json",
-      "downloadBytes": 33971,
-      "sha256": "a51fb874ca583cb3bc79129dc6ab92d4dac81a7fe5dae7c8ca57292fa55e3603"
+      "downloadBytes": 631679,
+      "sha256": "d4d73cf41d12b77c195136a2fb9aa5fa5fe48fc39a4a227be4a3dddcf869089c"
     },
     {
       "id": "course-nature-of-time",
       "title": "Nature of time",
       "description": "Proper time is what a clock measures along its path through spacetime.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6235,16 +6235,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4087,
+      "estimatedMinutes": 20,
+      "wordCount": 3937,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic246",
       "manifest": "courses/nature-of-time/course.json",
       "fileIndex": "courses/nature-of-time/files.json",
-      "downloadBytes": 33254,
-      "sha256": "a209c9d3a817d8a6d8d23414034ef15203c6618ed2b6a053bf9c9f9db7a2887d"
+      "downloadBytes": 486659,
+      "sha256": "4a36cab5dbd94f01e3691eb6cfbe8ed6a28a9afda30d614f81c6db071aab4440"
     },
     {
       "id": "course-rocket-propulsion",
@@ -6277,7 +6277,7 @@
       "title": "Jet engines",
       "description": "A compressor raises air pressure, combustion adds energy and a turbine powers the compressor.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6287,16 +6287,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4436,
+      "estimatedMinutes": 22,
+      "wordCount": 4293,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic248",
       "manifest": "courses/jet-engines/course.json",
       "fileIndex": "courses/jet-engines/files.json",
-      "downloadBytes": 355887,
-      "sha256": "449dcff3e1069dac59fc9c7904f8a5d68f7274f8e5f38d174744393f9f67c58b"
+      "downloadBytes": 486487,
+      "sha256": "d5b1b331629c1b54bd4f3c2638309b9a27d13a4d55290bab9a1378e94a69fc4c"
     },
     {
       "id": "course-aerodynamics",
@@ -6329,7 +6329,7 @@
       "title": "Radar",
       "description": "Radar estimates range from a reflected radio signal’s round-trip delay.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6340,15 +6340,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4095,
+      "wordCount": 4058,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic250",
       "manifest": "courses/radar/course.json",
       "fileIndex": "courses/radar/files.json",
-      "downloadBytes": 222288,
-      "sha256": "c55f99f7dfe0e52f6fbad992c13547a0bafff988a3853f4893bee2e111a9f64a"
+      "downloadBytes": 348686,
+      "sha256": "4f13c4874214e81a7ca5389e9f9b7168fa7099e102daefd4c82ab8bbacb5b59f"
     },
     {
       "id": "course-sonar",
@@ -6407,7 +6407,7 @@
       "title": "Fiber optics",
       "description": "A higher-index core guides optical modes along a fiber.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6418,15 +6418,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4234,
+      "wordCount": 4343,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic253",
       "manifest": "courses/fiber-optics/course.json",
       "fileIndex": "courses/fiber-optics/files.json",
-      "downloadBytes": 569005,
-      "sha256": "3b56b39fb94b197366c29f998689f27bef009b7bc9c547ce79e8f787a8e8348e"
+      "downloadBytes": 723045,
+      "sha256": "1cd20b670b04715cbcb6bf55a37824dc9b01267f0810b200547fe0e9645d9d8d"
     },
     {
       "id": "course-structural-engineering",
@@ -6459,7 +6459,7 @@
       "title": "Megaprojects",
       "description": "Large projects coordinate interdependent contracts with uncertain durations.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-physics-engineering"
       ],
@@ -6469,16 +6469,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4019,
+      "estimatedMinutes": 20,
+      "wordCount": 3892,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic255",
       "manifest": "courses/megaprojects/course.json",
       "fileIndex": "courses/megaprojects/files.json",
-      "downloadBytes": 34348,
-      "sha256": "acfdb62c24a396eb94712fe6aa1ffcbbb888949cd4ffdb67bf4392d2ca0522a3"
+      "downloadBytes": 174872,
+      "sha256": "39806220adf025a2a84742b5c9014a093a0da61ff736f706cdafc8b9afffa536"
     },
     {
       "id": "course-materials-science",
@@ -6537,7 +6537,7 @@
       "title": "Orbital mechanics",
       "description": "Gravity bends an object’s path while inertia carries it forward.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6547,23 +6547,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3879,
+      "estimatedMinutes": 19,
+      "wordCount": 3616,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic258",
       "manifest": "courses/orbital-mechanics/course.json",
       "fileIndex": "courses/orbital-mechanics/files.json",
-      "downloadBytes": 31748,
-      "sha256": "e4aa684da8e885f40ae4126d00824d9e3529a58e6041b4ea3dce368107dda37e"
+      "downloadBytes": 349176,
+      "sha256": "f0e682a978bb688b18c5ae0aaa5e7c72e9adbdeee24d7d3ce9505b97714ccc71"
     },
     {
       "id": "course-satellites-in-orbit",
       "title": "Satellites in orbit",
       "description": "An orbiting satellite continually falls around Earth. Gravity remains substantial at low altitude.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6573,23 +6573,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4005,
+      "estimatedMinutes": 19,
+      "wordCount": 3699,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic259",
       "manifest": "courses/satellites-in-orbit/course.json",
       "fileIndex": "courses/satellites-in-orbit/files.json",
-      "downloadBytes": 33167,
-      "sha256": "69432f990c1bbb8b56b88a9d89045193ec1d64cbfdf3d4d2d8c399a34b63d1b8"
+      "downloadBytes": 493773,
+      "sha256": "fbc43e982d0e8085505f5318319c2e4e7835efb9c96d824588dcfa0feb922199"
     },
     {
       "id": "course-orbital-regimes",
       "title": "Orbital regimes",
       "description": "Low orbits reduce delay. Geostationary orbit matches Earth’s rotation above the equator.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6599,16 +6599,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4024,
+      "estimatedMinutes": 20,
+      "wordCount": 3870,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic260",
       "manifest": "courses/orbital-regimes/course.json",
       "fileIndex": "courses/orbital-regimes/files.json",
-      "downloadBytes": 32780,
-      "sha256": "7e6ce837f5bec97af6e53e868d5aa37153b9dc3e96caf602049ed174a39e8526"
+      "downloadBytes": 491981,
+      "sha256": "a74708b1ee56d0110e25eb7ef1d2313c862186b348ae55b8aa2d415f02a8e23e"
     },
     {
       "id": "course-reusable-rockets",
@@ -6745,7 +6745,7 @@
       "title": "China space program",
       "description": "China’s crewed station, lunar exploration and navigation programs serve distinct purposes.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6756,15 +6756,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3981,
+      "wordCount": 3956,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic266",
       "manifest": "courses/china-space-program/course.json",
       "fileIndex": "courses/china-space-program/files.json",
-      "downloadBytes": 33078,
-      "sha256": "0ec76ab093b137fb3c725211456897baf8f3cebd56fbbfadc805026ad2c618f1"
+      "downloadBytes": 323452,
+      "sha256": "02e6c4b11bdaa10b0bda962a4837ea418501274e643c995741f4db2845389141"
     },
     {
       "id": "course-lunar-economics",
@@ -6823,7 +6823,7 @@
       "title": "Space debris",
       "description": "Fast-moving debris can damage satellites and collisions can create more fragments.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-space"
       ],
@@ -6833,16 +6833,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4077,
+      "estimatedMinutes": 19,
+      "wordCount": 3759,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic269",
       "manifest": "courses/space-debris/course.json",
       "fileIndex": "courses/space-debris/files.json",
-      "downloadBytes": 32896,
-      "sha256": "e6497da5498d718f1af3d47b1930e74735d0492c61b49c32cfb47e53bf2d2e47"
+      "downloadBytes": 630489,
+      "sha256": "dedb7b4d794418b3f5fb620b8ff687e6b56df270f3d13bdfd6c3b4341eb76622"
     },
     {
       "id": "course-planetary-defense",
@@ -6953,7 +6953,7 @@
       "title": "Global food production",
       "description": "Food supply depends on harvested area, yield and losses through distribution.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -6963,16 +6963,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4402,
+      "estimatedMinutes": 21,
+      "wordCount": 4162,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic274",
       "manifest": "courses/global-food-production/course.json",
       "fileIndex": "courses/global-food-production/files.json",
-      "downloadBytes": 370379,
-      "sha256": "f24464aa8c4fef600abf3e40a9362edda9cf957d61c0fc05149685204ba81ace"
+      "downloadBytes": 511956,
+      "sha256": "701da44b34cd2ce78ffae2b2bbf2b1b6adebeea47355d61ff0c15134371c02c5"
     },
     {
       "id": "course-agricultural-economics",
@@ -7005,7 +7005,7 @@
       "title": "Grain and soybean markets",
       "description": "Corn, wheat and soy compete for acreage and enter different feed and food markets.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7016,15 +7016,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4183,
+      "wordCount": 4124,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic276",
       "manifest": "courses/grain-and-soybean-markets/course.json",
       "fileIndex": "courses/grain-and-soybean-markets/files.json",
-      "downloadBytes": 386397,
-      "sha256": "aaca1a8c76434fd5bfa18ecbf7165933b4a90251fcbb22c0d0f08f5736b3fcf0"
+      "downloadBytes": 522542,
+      "sha256": "ed0e0c577bd0711ede1d965d4fdba9ea50817253c5af3e2482d60cd3735aab87"
     },
     {
       "id": "course-fertilizer-production",
@@ -7109,7 +7109,7 @@
       "title": "Agricultural supply chains",
       "description": "Harvests arrive seasonally while food demand persists year-round.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7119,23 +7119,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4063,
+      "estimatedMinutes": 20,
+      "wordCount": 3921,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic280",
       "manifest": "courses/agricultural-supply-chains/course.json",
       "fileIndex": "courses/agricultural-supply-chains/files.json",
-      "downloadBytes": 237316,
-      "sha256": "f9c8a5230a08c12f48604052faa6afbda0990b726702bf5a7d19c9895e445cd9"
+      "downloadBytes": 533513,
+      "sha256": "14ce24c03ead49e0a1fc31799e5b5cd2255f6494215b4404f147107343916ffe"
     },
     {
       "id": "course-grain-exporters",
       "title": "Grain exporters",
       "description": "Exportable surplus equals supply remaining after domestic use and stock decisions.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7145,23 +7145,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4082,
+      "estimatedMinutes": 20,
+      "wordCount": 3891,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic281",
       "manifest": "courses/grain-exporters/course.json",
       "fileIndex": "courses/grain-exporters/files.json",
-      "downloadBytes": 284237,
-      "sha256": "94aed34d28a1a21e9ff2b1c74ca90ab680b5fce2bd312018a0f8724aa6862151"
+      "downloadBytes": 517468,
+      "sha256": "b8b9a85d347aaaeddd8129979e774102e274c120f164004ffe36e7ec80668eee"
     },
     {
       "id": "course-ukrainian-agriculture",
       "title": "Ukrainian agriculture",
       "description": "Ukrainian grain depends on storage and export corridors connecting farms to buyers.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7171,23 +7171,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4201,
+      "estimatedMinutes": 21,
+      "wordCount": 4010,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic282",
       "manifest": "courses/ukrainian-agriculture/course.json",
       "fileIndex": "courses/ukrainian-agriculture/files.json",
-      "downloadBytes": 286503,
-      "sha256": "dc33366f8127ae360d3f49f7d9e3ae39bca95a6258c2981696ec85dbf351f034"
+      "downloadBytes": 519770,
+      "sha256": "43e64c6f90ec6cc4ff1029ee69067862872bf709a86703976616d506634ff506"
     },
     {
       "id": "course-water-scarcity",
       "title": "Water scarcity",
       "description": "Availability varies by location, season, quality and access.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7197,23 +7197,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4141,
+      "estimatedMinutes": 20,
+      "wordCount": 3901,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic283",
       "manifest": "courses/water-scarcity/course.json",
       "fileIndex": "courses/water-scarcity/files.json",
-      "downloadBytes": 125279,
-      "sha256": "cec1f3fb21cc3f5d73d06ae32dc86eb94b904c773a79b282f8c92ae7f39c1d30"
+      "downloadBytes": 266832,
+      "sha256": "02ed0ebc774e2f818faa3ce3b85491ee2534046ef0bbece723a84b0e22f819a8"
     },
     {
       "id": "course-aquifer-depletion",
       "title": "Aquifer depletion",
       "description": "Groundwater reserves fall when withdrawals exceed recharge over time.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7223,23 +7223,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4045,
+      "estimatedMinutes": 19,
+      "wordCount": 3647,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic284",
       "manifest": "courses/aquifer-depletion/course.json",
       "fileIndex": "courses/aquifer-depletion/files.json",
-      "downloadBytes": 32687,
-      "sha256": "5c6aad1d81197ae0396c52929bfddf243b8f45953f6420bd77ed4ded077edbf4"
+      "downloadBytes": 295974,
+      "sha256": "67a602b72acda559e1d70e9d62472aae0e6049b3869094bcfa01c66c700c720d"
     },
     {
       "id": "course-desalination",
       "title": "Desalination",
       "description": "Reverse osmosis uses pressure to separate freshwater from saline feed.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7249,16 +7249,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4388,
+      "estimatedMinutes": 21,
+      "wordCount": 4148,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic285",
       "manifest": "courses/desalination/course.json",
       "fileIndex": "courses/desalination/files.json",
-      "downloadBytes": 338959,
-      "sha256": "2ac9fdc135090ab2ba63b23e1f85d8aeed3b6190f9794cfda24006d824a2add1"
+      "downloadBytes": 480506,
+      "sha256": "9d496d8921201154ac47d09b3277216039ea2cd41dfbaec13380e558c95ca156"
     },
     {
       "id": "course-transboundary-river-disputes",
@@ -7343,7 +7343,7 @@
       "title": "Fisheries",
       "description": "Fish stocks replenish biologically while harvest incentives operate vessel by vessel.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7354,15 +7354,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4380,
+      "wordCount": 4222,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic289",
       "manifest": "courses/fisheries/course.json",
       "fileIndex": "courses/fisheries/files.json",
-      "downloadBytes": 352254,
-      "sha256": "0f6fde6f107e69d3182fcf4a36a95f9f03c56f14290f00f2c038f1161aad5bcb"
+      "downloadBytes": 473953,
+      "sha256": "bac9973d2212d9cd73e43dd7c55313241e64d456fbc9d4ca02d7fa6a5d664dd2"
     },
     {
       "id": "course-population-growth-and-decline",
@@ -7577,7 +7577,7 @@
       "title": "Urbanization",
       "description": "Dense cities improve matching between workers and employers but increase congestion and land demand.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7587,16 +7587,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4044,
+      "estimatedMinutes": 20,
+      "wordCount": 3907,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic298",
       "manifest": "courses/urbanization/course.json",
       "fileIndex": "courses/urbanization/files.json",
-      "downloadBytes": 32377,
-      "sha256": "ba75bfbaae7e22962aa9ef8f5fe020341bddfb3d9ccafbad7b997f7d4618c691"
+      "downloadBytes": 175012,
+      "sha256": "49b058b1800d46b47354aa91d4765e676b9f910ad6ef58dda926bc6894352409"
     },
     {
       "id": "course-labor-force-participation",
@@ -8227,7 +8227,7 @@
       "title": "Game theory",
       "description": "A player’s best choice depends on others’ choices. A Nash equilibrium leaves no unilateral improvement.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8237,16 +8237,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3941,
+      "estimatedMinutes": 19,
+      "wordCount": 3783,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic323",
       "manifest": "courses/game-theory/course.json",
       "fileIndex": "courses/game-theory/files.json",
-      "downloadBytes": 240071,
-      "sha256": "413799263a9055c9dde6c765b0d36cff1fc020244dcf9de66ad8a46bd227c417"
+      "downloadBytes": 361776,
+      "sha256": "42333e986969768a7e21f8559d24766fb86229d0c83d482c179b66a6db7f3c3f"
     },
     {
       "id": "course-complex-systems",
@@ -8279,7 +8279,7 @@
       "title": "Butterfly effect",
       "description": "Sensitive dependence means nearby initial states can diverge rapidly under deterministic rules.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8290,22 +8290,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 20,
-      "wordCount": 3937,
+      "wordCount": 3810,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic325",
       "manifest": "courses/butterfly-effect/course.json",
       "fileIndex": "courses/butterfly-effect/files.json",
-      "downloadBytes": 720361,
-      "sha256": "69ce561b0202a4e87e8d0826480bf002309fcf01ee6f5396594bb978133a9cbd"
+      "downloadBytes": 860883,
+      "sha256": "f9bcfef685e16814b32c760404281034fc580e3233abdd4b8f2d551547fa7103"
     },
     {
       "id": "course-network-effects",
       "title": "Network effects",
       "description": "A service gains value as more compatible participants join.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8315,23 +8315,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3813,
+      "estimatedMinutes": 17,
+      "wordCount": 3348,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic326",
       "manifest": "courses/network-effects/course.json",
       "fileIndex": "courses/network-effects/files.json",
-      "downloadBytes": 148408,
-      "sha256": "5d6ca0cd2563c2158e4d6267899fee35ce52a24fe41539746a594d5cb758e1d6"
+      "downloadBytes": 551150,
+      "sha256": "1175c7723170bcadb3c9506bb8ceddf97d8381b864d8fc231eb782f7fb2d1e33"
     },
     {
       "id": "course-tragedy-of-the-commons",
       "title": "Tragedy of the commons",
       "description": "Users receive private gains from extraction while sharing depletion costs.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8341,16 +8341,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4113,
+      "estimatedMinutes": 20,
+      "wordCount": 3955,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic327",
       "manifest": "courses/tragedy-of-the-commons/course.json",
       "fileIndex": "courses/tragedy-of-the-commons/files.json",
-      "downloadBytes": 159593,
-      "sha256": "de2c6f8365be04db6210d5373c09bea88a7d56274f7b92cb063c267f1490e55c"
+      "downloadBytes": 281331,
+      "sha256": "c0176c7a1495c943a5aaa04da2e603a3f78bbafe75c19b410d0c528d64785c73"
     },
     {
       "id": "course-security-dilemma",
@@ -8539,7 +8539,7 @@
       "title": "Lindy effect",
       "description": "For some long-lived phenomena, survival to an older age predicts a longer remaining lifetime.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8549,23 +8549,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4148,
+      "estimatedMinutes": 19,
+      "wordCount": 3679,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic335",
       "manifest": "courses/lindy-effect/course.json",
       "fileIndex": "courses/lindy-effect/files.json",
-      "downloadBytes": 242054,
-      "sha256": "2c619b852cee61b2e5e4593e5ba86413fda04f2cdf8a437ba3aab583cefb8b2e"
+      "downloadBytes": 535156,
+      "sha256": "bcb769deacf9bd146c7a8258b69e3533fa435f188d8d5644e546e47420be13c7"
     },
     {
       "id": "course-black-swans",
       "title": "Black swans",
       "description": "Rare, consequential surprises often acquire convincing explanations after the fact.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8576,15 +8576,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 19,
-      "wordCount": 3754,
+      "wordCount": 3627,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic336",
       "manifest": "courses/black-swans/course.json",
       "fileIndex": "courses/black-swans/files.json",
-      "downloadBytes": 640726,
-      "sha256": "52ec19f86a372c090f871a9ade2ea9105d9f079144a65ced46c04d95c08c6a02"
+      "downloadBytes": 781248,
+      "sha256": "edb466587af26d5dacf6fc7ffbd04fc930156e7a278a4f345adc87f60f6e05ee"
     },
     {
       "id": "course-second-order-thinking",
@@ -8669,7 +8669,7 @@
       "title": "Comparative advantage",
       "description": "Opportunity cost measures what is forgone. Trade can help even if one producer is faster at everything.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8679,23 +8679,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 16,
-      "wordCount": 3033,
+      "estimatedMinutes": 15,
+      "wordCount": 2960,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic340",
       "manifest": "courses/comparative-advantage/course.json",
       "fileIndex": "courses/comparative-advantage/files.json",
-      "downloadBytes": 347714,
-      "sha256": "1df084db76711bb6dbadb5f3ceac459c47d7fcdd763fd20f4ebb762600743db2"
+      "downloadBytes": 470760,
+      "sha256": "8d43eaadaaad947260e7036487224efcbffb5922fb9369f7f3b2e1b6707ab593"
     },
     {
       "id": "course-economies-of-scale",
       "title": "Economies of scale",
       "description": "Average cost can decline as output spreads fixed costs or supports specialization.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8705,23 +8705,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4252,
+      "estimatedMinutes": 21,
+      "wordCount": 4064,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic341",
       "manifest": "courses/economies-of-scale/course.json",
       "fileIndex": "courses/economies-of-scale/files.json",
-      "downloadBytes": 439078,
-      "sha256": "6969860f1a330f7d36a1dc844793ee31114766081fb9cd88e3cf6839abe513bd"
+      "downloadBytes": 583153,
+      "sha256": "cb12c416ae7296a51d1fda16430f9712f8709b06119e51d108b24e998697d403"
     },
     {
       "id": "course-path-dependence",
       "title": "Path dependence",
       "description": "Early decisions alter later switching costs through equipment, skills and compatible products.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8731,16 +8731,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4117,
+      "estimatedMinutes": 18,
+      "wordCount": 3519,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic342",
       "manifest": "courses/path-dependence/course.json",
       "fileIndex": "courses/path-dependence/files.json",
-      "downloadBytes": 33378,
-      "sha256": "963515ae4fa4017576001fb15002c5c28ae4192e624e663585197e9259ae20a3"
+      "downloadBytes": 609954,
+      "sha256": "1a7f60f63bd6b497887d897fa7c782b99ca8f436fcf6d417af88d4fa2276a56f"
     },
     {
       "id": "course-atlas-united-states",

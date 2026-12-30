@@ -3,7 +3,7 @@
   "title": "Tragedy of the commons",
   "description": "Users receive private gains from extraction while sharing depletion costs.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4113,
+  "estimatedMinutes": 20,
+  "wordCount": 3955,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/tragedy-of-the-commons/lessons/001.md",
       "sourceIds": [
-        "source-tragedy-of-the-commons-001",
-        "source-tragedy-of-the-commons-001-reading-1"
+        "source-tragedy-of-the-commons-001-p4-1",
+        "source-tragedy-of-the-commons-001-p4-2",
+        "source-tragedy-of-the-commons-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",
@@ -95,7 +96,9 @@
   ],
   "assets": [
     "shared-assets/p1final-root-game-matrix.png",
-    "shared-assets/p1final-root-game-repeat.png"
+    "shared-assets/p1final-root-game-repeat.png",
+    "shared-assets/p4-external-commons-incentive.png",
+    "shared-assets/p4-external-commons-stock.png"
   ],
   "sources": "courses/tragedy-of-the-commons/sources.json",
   "quizzes": "courses/tragedy-of-the-commons/quizzes.json",

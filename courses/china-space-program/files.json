@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/china-space-program/course.json",
-    "bytes": 3139,
-    "sha256": "ab948c06cf05ebbd35aac32f6d3c535694e12c3843af15ef4043f8ea6de3f9a4"
+    "bytes": 3478,
+    "sha256": "586d215668509bdb31bc24609744ba915d093ef00a50aff49f6d71299749a910"
   },
   {
     "path": "courses/china-space-program/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/china-space-program/lessons/003.md",
-    "bytes": 6551,
-    "sha256": "117ead0f66a3bf7d559f4d5297ffbdb5495e1581bf64fd6e4eb9ff7d35dca3b2"
+    "bytes": 7394,
+    "sha256": "c6e60e842201517313e801cbae8f0c2e9a2163d199696c3e1d078d52b0bfb416"
   },
   {
     "path": "courses/china-space-program/lessons/004.md",
-    "bytes": 6664,
-    "sha256": "171d1d0d14344f703783f3c6aeb5831ff390df225504ebe36a4c7a5b8ddb0b39"
+    "bytes": 6851,
+    "sha256": "7508270aa15b31928ad750771eee607d136a8688e9b1dcb7e3055a1fa4a1bd3b"
   },
   {
     "path": "courses/china-space-program/quizzes.json",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/china-space-program/sources.json",
-    "bytes": 1879,
-    "sha256": "190c2f7f85ccdffb0d98a3c8093ac07448e2ca986c693f04388c8f553bef179b"
+    "bytes": 3099,
+    "sha256": "1837d1c501147e1165a45a12e76f4ac28513297eea06b6e7a379f309cae3a742"
+  },
+  {
+    "path": "shared-assets/p4-connect-gps-drift.png",
+    "bytes": 57004,
+    "sha256": "e6c0b42cf822a8818819c59e4c80b19b01bd67d3482d900451b4289618b8d95d"
+  },
+  {
+    "path": "shared-assets/p4-connect-gps-methods.png",
+    "bytes": 85087,
+    "sha256": "fb332feea8d26569c56c205a33a20405c9ce46c491f7afec2503bcaf10492585"
+  },
+  {
+    "path": "shared-assets/p4-sys-security-redundancy.png",
+    "bytes": 62089,
+    "sha256": "466469d31f672957eab7d6ca7058a41c095fccca36ee9b70c46754036fc2dce4"
+  },
+  {
+    "path": "shared-assets/p4-sys-security-services.png",
+    "bytes": 82937,
+    "sha256": "c0bcdb2d4c38f1430927b1d5cacf70b850d4e0e9fdb56bddcc577c68f6328fc3"
   }
 ]

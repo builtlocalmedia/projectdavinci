@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/satellites-in-orbit/course.json",
-    "bytes": 3167,
-    "sha256": "ae1d6863a87a48a8e84e9c7327d5640da4983599e454058a0f9d51f79106b4f5"
+    "bytes": 3634,
+    "sha256": "cacc4d1fa69df8cf134ec7836ce2db5e5e676435cd02c8a4a6a97f298bd51b24"
   },
   {
     "path": "courses/satellites-in-orbit/lessons/001.md",
-    "bytes": 5992,
-    "sha256": "db1c85ae1249ddff986c43bd20a0e7f783c83cba8c4b79f12f36078e78d2dea6"
+    "bytes": 5514,
+    "sha256": "86c171236643799797d77b8ac3ab1ee4f201738513607080e1da76ad225bcacc"
   },
   {
     "path": "courses/satellites-in-orbit/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/satellites-in-orbit/lessons/003.md",
-    "bytes": 6518,
-    "sha256": "c567c2f006c399ac1468e29e3a90e7be839543993ff9842b4bb13216f60b0bb7"
+    "bytes": 5971,
+    "sha256": "736e421eb310bb089129d53b7530842dfa509851e04288c03c8cfe011896be53"
   },
   {
     "path": "courses/satellites-in-orbit/lessons/004.md",
-    "bytes": 7666,
-    "sha256": "0a7a7b1bec2e2c843cde7bd75c5888ac4ffe2335eb67734efebe8bd8bd2d8417"
+    "bytes": 7345,
+    "sha256": "6981bedf51056f09c3f2b496bfc9dee2d5db46b35c42f950f6ea5801d2b30905"
   },
   {
     "path": "courses/satellites-in-orbit/quizzes.json",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/satellites-in-orbit/sources.json",
-    "bytes": 2128,
-    "sha256": "00213ddc75d2d155ad7425d2fbb4949d762eb4761ed9e48606bc5326ef3e5d7c"
+    "bytes": 3243,
+    "sha256": "8e826aabcb167dd3df4fe44aacabd3cd1b72f674739a4c06f08a1cf00c368abc"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-period.png",
+    "bytes": 59573,
+    "sha256": "c1df1b8ee4204bbba618d1865fbda415f99c247439c26b90b5fbcf90fb43b141"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-routes.png",
+    "bytes": 83126,
+    "sha256": "8b931adc98a2815caa79edaf92c0212a2d9b9ec9f74d9ea436444de67e6701a0"
+  },
+  {
+    "path": "shared-assets/p4-sys-orbit-forces.png",
+    "bytes": 71031,
+    "sha256": "466a3c9e70b79f8f31dc79b95b500d81fd4e62a2228f1af1f8cbc56f1a547f02"
+  },
+  {
+    "path": "shared-assets/p4-sys-orbit-gravity.png",
+    "bytes": 67123,
+    "sha256": "8d909ed61d30d7d4474694fcc9f680b643e9bdfef03c541214ad8ae8d8d24d5f"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-delay.png",
+    "bytes": 67544,
+    "sha256": "4b3e3e400bc3acf4f11eb094aa68f73cd41d6812e2c0a2ef4e795984e169aff1"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-rings.png",
+    "bytes": 110987,
+    "sha256": "4969839385eeb1a04f16c483fb7846b66924536c9312366dd6a944fe5615e051"
   }
 ]

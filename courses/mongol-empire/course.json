@@ -3,7 +3,7 @@
   "title": "Mongol Empire",
   "description": "Mongol conquest linked distant regions under related ruling houses while inflicting enormous destruction.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4142,
+  "estimatedMinutes": 20,
+  "wordCount": 3866,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,9 +76,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/mongol-empire/lessons/004.md",
       "sourceIds": [
-        "source-mongol-empire-004",
-        "source-mongol-empire-004-reading-1",
-        "source-mongol-empire-004-reading-2"
+        "source-mongol-empire-004-p4-1",
+        "source-mongol-empire-004-p4-2",
+        "source-mongol-empire-004-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -93,7 +93,10 @@
     "course-renaissance-short",
     "course-age-of-exploration"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-ship-lanes-network.png",
+    "shared-assets/p4-ship-lanes-timeline.png"
+  ],
   "sources": "courses/mongol-empire/sources.json",
   "quizzes": "courses/mongol-empire/quizzes.json",
   "guideId": "discipline-world-history"

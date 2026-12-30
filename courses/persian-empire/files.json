@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/persian-empire/course.json",
-    "bytes": 3210,
-    "sha256": "ae48a8350111d65e0188e4feced9ce3fe99aeb6ae86974d69dc27aebedd4d1c8"
+    "bytes": 3274,
+    "sha256": "247c02bcdb038a96c123cc6629a49dc73f84230ae8b4afef33482cfb482468f8"
   },
   {
     "path": "courses/persian-empire/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/persian-empire/lessons/004.md",
-    "bytes": 7379,
-    "sha256": "3796eb8a131ce0fc96b593db7f55f7ad45a2dde053988d9c05acfe44eb79d393"
+    "bytes": 5365,
+    "sha256": "5dbe10827b865e37d08baecb0d52b9b08d2ec49652b8cf5e15b364fb5905150f"
   },
   {
     "path": "courses/persian-empire/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/persian-empire/sources.json",
-    "bytes": 2136,
-    "sha256": "3dabf4668028b56ca1bb0cf9074eb5375738eaeebf7b7469c60317514ab89654"
+    "bytes": 1917,
+    "sha256": "a3c94dfbe43035f208fc38099f3bcb0e7bcd8c1b51ec6d230257c5c9f90b0388"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-corridors.png",
+    "bytes": 78084,
+    "sha256": "580a696396c80262025abed5d8a713f50e03f311a3b41e360d5957e4486bb643"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-cost.png",
+    "bytes": 63784,
+    "sha256": "79cbd5219d6eea8b4f2a55c0f69f61848ed42d891576e7a132cd11057e387892"
   }
 ]

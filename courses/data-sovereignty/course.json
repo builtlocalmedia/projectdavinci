@@ -3,7 +3,7 @@
   "title": "Data sovereignty",
   "description": "Data location and legal control overlap imperfectly.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -46,8 +46,9 @@
       "title": "Cloud infrastructure",
       "markdown": "courses/data-sovereignty/lessons/002.md",
       "sourceIds": [
-        "source-data-sovereignty-002",
-        "source-data-sovereignty-002-reading-1"
+        "source-data-sovereignty-002-p4-1",
+        "source-data-sovereignty-002-p4-2",
+        "source-data-sovereignty-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-cloud-infrastructure",
@@ -61,9 +62,9 @@
       "title": "Telecommunications sovereignty",
       "markdown": "courses/data-sovereignty/lessons/003.md",
       "sourceIds": [
-        "source-data-sovereignty-003",
-        "source-data-sovereignty-003-reading-1",
-        "source-data-sovereignty-003-reading-2"
+        "source-data-sovereignty-003-p4-1",
+        "source-data-sovereignty-003-p4-2",
+        "source-data-sovereignty-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecommunications-sovereignty",
@@ -98,7 +99,11 @@
     "shared-assets/p2-ext-sovereignty-lifecycle.png",
     "shared-assets/p2-ext-sovereignty-volume.png",
     "shared-assets/p2-infra-sovereign-ai-1.png",
-    "shared-assets/p2-infra-sovereign-ai-2.png"
+    "shared-assets/p2-infra-sovereign-ai-2.png",
+    "shared-assets/p4-sys-cloud-layers.png",
+    "shared-assets/p4-sys-cloud-availability.png",
+    "shared-assets/p4-connect-sovereignty-dimensions.png",
+    "shared-assets/p4-connect-sovereignty-transition.png"
   ],
   "sources": "courses/data-sovereignty/sources.json",
   "quizzes": "courses/data-sovereignty/quizzes.json",

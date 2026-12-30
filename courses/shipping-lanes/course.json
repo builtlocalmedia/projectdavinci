@@ -3,7 +3,7 @@
   "title": "Shipping lanes",
   "description": "Liners bundle cargo on trunk routes and feed smaller ports from hubs.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4262,
+  "estimatedMinutes": 18,
+  "wordCount": 3549,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/shipping-lanes/lessons/001.md",
       "sourceIds": [
-        "source-shipping-lanes-001",
-        "source-shipping-lanes-001-reading-1",
-        "source-shipping-lanes-001-reading-2"
+        "source-shipping-lanes-001-p4-1",
+        "source-shipping-lanes-001-p4-2",
+        "source-shipping-lanes-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -47,8 +47,9 @@
       "title": "Global shipping",
       "markdown": "courses/shipping-lanes/lessons/002.md",
       "sourceIds": [
-        "source-shipping-lanes-002",
-        "source-shipping-lanes-002-reading-1"
+        "source-shipping-lanes-002-p4-1",
+        "source-shipping-lanes-002-p4-2",
+        "source-shipping-lanes-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-global-shipping",
@@ -62,8 +63,9 @@
       "title": "Ports",
       "markdown": "courses/shipping-lanes/lessons/003.md",
       "sourceIds": [
-        "source-shipping-lanes-003",
-        "source-shipping-lanes-003-reading-1"
+        "source-shipping-lanes-003-p4-1",
+        "source-shipping-lanes-003-p4-2",
+        "source-shipping-lanes-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -77,9 +79,8 @@
       "title": "Geography of power",
       "markdown": "courses/shipping-lanes/lessons/004.md",
       "sourceIds": [
-        "source-shipping-lanes-004",
-        "source-shipping-lanes-004-reading-1",
-        "source-shipping-lanes-004-reading-2"
+        "source-shipping-lanes-004-p4-1",
+        "source-shipping-lanes-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-geography-of-power-short",
@@ -94,7 +95,16 @@
     "course-panama-canal",
     "course-container-ship-economics"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-ship-lanes-network.png",
+    "shared-assets/p4-ship-lanes-timeline.png",
+    "shared-assets/p4-ship-global-models.png",
+    "shared-assets/p4-ship-global-tonmiles.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p4-external-geography-corridors.png",
+    "shared-assets/p4-external-geography-cost.png"
+  ],
   "sources": "courses/shipping-lanes/sources.json",
   "quizzes": "courses/shipping-lanes/quizzes.json",
   "guideId": "discipline-trade-logistics"

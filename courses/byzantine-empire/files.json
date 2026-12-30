@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/byzantine-empire/course.json",
-    "bytes": 3261,
-    "sha256": "5ba17fec1b269c741c1690042edaa035c3211712e6cd99233e5e86a733de2532"
+    "bytes": 3315,
+    "sha256": "12466bd37e21112e702b41a784f8f80f6cd9e2227afd02b54b1871c0e5c540ff"
   },
   {
     "path": "courses/byzantine-empire/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/byzantine-empire/lessons/004.md",
-    "bytes": 6663,
-    "sha256": "2ba7e51c730e8ff766aabb56928ecd4d78caef6be6ffb2d78f445e3da2a3c3c1"
+    "bytes": 6231,
+    "sha256": "81b94cf4c5de252af632de4125f851cf0ab3b5be3ff2664c18d8ec7d4af1e04a"
   },
   {
     "path": "courses/byzantine-empire/quizzes.json",
@@ -31,12 +31,17 @@
   },
   {
     "path": "courses/byzantine-empire/sources.json",
-    "bytes": 2082,
-    "sha256": "854efab30c3a9162f5986d9c20066e93f84befd4d933df1afe2963cf2ad370dd"
+    "bytes": 2323,
+    "sha256": "6dcffb30848a32a1d1ef06ab2b25ef1d71d720b9b37176532d64ab29bdd73b08"
   },
   {
-    "path": "shared-assets/pdv-24.png",
-    "bytes": 58748,
-    "sha256": "14d5e292842f02c359cb36dc2de87a75c50c30bddae27fc0f9bd17fd72e9ffaa"
+    "path": "shared-assets/p4-ship-turkish-flow.png",
+    "bytes": 64010,
+    "sha256": "3c79d673586dfa28683b51060e22fa03a8159ef6b335521ddaa7fbd0f2e8c9f4"
+  },
+  {
+    "path": "shared-assets/p4-ship-turkish-map.png",
+    "bytes": 91844,
+    "sha256": "65e185114b5cbfac18985d0e13010d323106e51fdd6ab76ab4eaf0d594262d70"
   }
 ]

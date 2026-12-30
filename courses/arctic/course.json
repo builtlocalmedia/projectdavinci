@@ -3,7 +3,7 @@
   "title": "Arctic",
   "description": "Seasonal sea ice changes route availability. Ice class, escort, insurance and rescue coverage determine usable capacity.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4257,
+  "estimatedMinutes": 20,
+  "wordCount": 3981,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,9 +46,9 @@
       "title": "Shipping lanes",
       "markdown": "courses/arctic/lessons/002.md",
       "sourceIds": [
-        "source-arctic-002",
-        "source-arctic-002-reading-1",
-        "source-arctic-002-reading-2"
+        "source-arctic-002-p4-1",
+        "source-arctic-002-p4-2",
+        "source-arctic-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-shipping-lanes",
@@ -100,7 +100,9 @@
   "assets": [
     "shared-assets/pdv-14.png",
     "shared-assets/p1final-eng-marine-incoterms.png",
-    "shared-assets/p1final-eng-marine-premium.png"
+    "shared-assets/p1final-eng-marine-premium.png",
+    "shared-assets/p4-ship-lanes-network.png",
+    "shared-assets/p4-ship-lanes-timeline.png"
   ],
   "sources": "courses/arctic/sources.json",
   "quizzes": "courses/arctic/quizzes.json",

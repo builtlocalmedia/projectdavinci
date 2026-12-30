@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/financial-network-infrastructure/course.json",
-    "bytes": 3850,
-    "sha256": "1867e2bea9d2e0b33bb63842c78a85fef98f123c348c92648c05e74d0a89543c"
+    "bytes": 4069,
+    "sha256": "0ce965cf5fa5dc839a86196f278b9dd52d8fe0a034184712158975e3bf7c0c5b"
   },
   {
     "path": "courses/financial-network-infrastructure/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/financial-network-infrastructure/lessons/003.md",
-    "bytes": 6665,
-    "sha256": "4309e7086a9bc8d30f03e97c27061cc33f153d39ea6b955affb3d6342e019512"
+    "bytes": 7643,
+    "sha256": "5b8e71b2873d8b93bd2d0804e018613136a32fdd4bd3b72702027328a9667da4"
   },
   {
     "path": "courses/financial-network-infrastructure/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/financial-network-infrastructure/sources.json",
-    "bytes": 2188,
-    "sha256": "d90766fc57d247be627028fc5d5629a1cb8fd015d95a2eff9128d51af70aaad3"
+    "bytes": 2866,
+    "sha256": "55a40baacc188698519a9c7b10f4830752d2211f0a9ab87ebac52c5a1c1198d3"
   },
   {
     "path": "shared-assets/p3-macro-banking-crises-a.png",
@@ -63,5 +63,15 @@
     "path": "shared-assets/p3-macro-swift-net.png",
     "bytes": 48008,
     "sha256": "f427435ba141640fab2536cf2adae00fd5609b8ff2b26109164b5633c01928b0"
+  },
+  {
+    "path": "shared-assets/p4-connect-clock-asymmetry.png",
+    "bytes": 63078,
+    "sha256": "5678289a325557a39814776179094ad7d3d12dc4688d5e130cb93a66ff4c47c4"
+  },
+  {
+    "path": "shared-assets/p4-connect-clock-loop.png",
+    "bytes": 76944,
+    "sha256": "c169e3037cb74f24f4add85a31e7df17c2c756cb3e90d4119852ede7e658e93e"
   }
 ]

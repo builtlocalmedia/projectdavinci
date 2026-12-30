@@ -3,7 +3,7 @@
   "title": "Suez Canal",
   "description": "Suez avoids the Cape detour but requires secure Red Sea access.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4413,
+  "estimatedMinutes": 20,
+  "wordCount": 3989,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Suez Canal",
       "markdown": "courses/suez-canal/lessons/001.md",
       "sourceIds": [
-        "source-suez-canal-001",
-        "source-suez-canal-001-reading-1"
+        "source-suez-canal-001-p4-1",
+        "source-suez-canal-001-p4-2",
+        "source-suez-canal-001-p4-3",
+        "source-suez-canal-001-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-suez-canal",
@@ -46,8 +48,8 @@
       "title": "Bab el Mandeb",
       "markdown": "courses/suez-canal/lessons/002.md",
       "sourceIds": [
-        "source-suez-canal-002",
-        "source-suez-canal-002-reading-1"
+        "source-suez-canal-002-p4-1",
+        "source-suez-canal-002-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-bab-el-mandeb",
@@ -61,8 +63,9 @@
       "title": "Container ship economics",
       "markdown": "courses/suez-canal/lessons/003.md",
       "sourceIds": [
-        "source-suez-canal-003",
-        "source-suez-canal-003-reading-1"
+        "source-suez-canal-003-p4-1",
+        "source-suez-canal-003-p4-2",
+        "source-suez-canal-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-container-ship-economics",
@@ -97,10 +100,14 @@
     "course-bab-el-mandeb"
   ],
   "assets": [
-    "shared-assets/pdv-22.png",
-    "shared-assets/pdv-25.png",
     "shared-assets/p1final-eng-marine-incoterms.png",
-    "shared-assets/p1final-eng-marine-premium.png"
+    "shared-assets/p1final-eng-marine-premium.png",
+    "shared-assets/p4-ship-suez-map.png",
+    "shared-assets/p4-ship-suez-cost.png",
+    "shared-assets/p4-ship-bab-map.png",
+    "shared-assets/p4-ship-bab-flow.png",
+    "shared-assets/p4-ship-economics-load.png",
+    "shared-assets/p4-ship-economics-fleet.png"
   ],
   "sources": "courses/suez-canal/sources.json",
   "quizzes": "courses/suez-canal/quizzes.json",

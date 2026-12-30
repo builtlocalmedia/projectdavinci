@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/satellite-communications/course.json",
-    "bytes": 3371,
-    "sha256": "d341647c6e0a9066229379221dc9a18edac1f8bf4edac6091d0f3a0f40cbf839"
+    "bytes": 3974,
+    "sha256": "4cc2f1ff8ee03383c2d9c98ea196d60a28569346a627c3d8147eb60c46db1c49"
   },
   {
     "path": "courses/satellite-communications/lessons/001.md",
-    "bytes": 7128,
-    "sha256": "3f937ad0f77c0b5d3aed5b9a123660f321e5db937596e3cc7b725263a235f3a5"
+    "bytes": 7410,
+    "sha256": "3283761bdae71ca9aa4066dfae4329b2dd28a28d49311e6631568873e1814a78"
   },
   {
     "path": "courses/satellite-communications/lessons/002.md",
-    "bytes": 7666,
-    "sha256": "0a7a7b1bec2e2c843cde7bd75c5888ac4ffe2335eb67734efebe8bd8bd2d8417"
+    "bytes": 7345,
+    "sha256": "6981bedf51056f09c3f2b496bfc9dee2d5db46b35c42f950f6ea5801d2b30905"
   },
   {
     "path": "courses/satellite-communications/lessons/003.md",
-    "bytes": 6518,
-    "sha256": "c567c2f006c399ac1468e29e3a90e7be839543993ff9842b4bb13216f60b0bb7"
+    "bytes": 5971,
+    "sha256": "736e421eb310bb089129d53b7530842dfa509851e04288c03c8cfe011896be53"
   },
   {
     "path": "courses/satellite-communications/lessons/004.md",
-    "bytes": 6826,
-    "sha256": "63eab9029538dc8805d74d53ed53627f8e8229b2a101786d363aded463aa78bb"
+    "bytes": 7323,
+    "sha256": "a1212cee7ed8aa2ad556317599d67d1c882bfb5cddce82d5452412474787c831"
   },
   {
     "path": "courses/satellite-communications/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/satellite-communications/sources.json",
-    "bytes": 2386,
-    "sha256": "898752ec3eaa90f7088b72fea6f58986c4eb550941a8cfa8d8d1ddd1b200cf39"
+    "bytes": 4004,
+    "sha256": "ae9367646c5a60b875ad7300d8bb1b9ae89fdc7f88d1836794fd1c59b7368f16"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-period.png",
+    "bytes": 59573,
+    "sha256": "c1df1b8ee4204bbba618d1865fbda415f99c247439c26b90b5fbcf90fb43b141"
+  },
+  {
+    "path": "shared-assets/p4-connect-leo-routes.png",
+    "bytes": 83126,
+    "sha256": "8b931adc98a2815caa79edaf92c0212a2d9b9ec9f74d9ea436444de67e6701a0"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-chain.png",
+    "bytes": 69313,
+    "sha256": "5c04b407809dab055cf08396132190ddbd271df3c24c593521b783607b6db8fc"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-delay.png",
+    "bytes": 55908,
+    "sha256": "6b04ff6475738bcde34e0d8bc90569752e6110828f196cb01edcc9bf878ff593"
+  },
+  {
+    "path": "shared-assets/p4-connect-spectrum-frequency.png",
+    "bytes": 56009,
+    "sha256": "83cda4d7a3c09843f6bd71cde8879985a69a4b5abc5b84ed6ac1d255bc1dfc80"
+  },
+  {
+    "path": "shared-assets/p4-connect-spectrum-regimes.png",
+    "bytes": 71228,
+    "sha256": "4cdc63a7733d561a8c1bf27fd63eb62dcc969a7c5e9e499fafad231f8852ad91"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-delay.png",
+    "bytes": 67544,
+    "sha256": "4b3e3e400bc3acf4f11eb094aa68f73cd41d6812e2c0a2ef4e795984e169aff1"
+  },
+  {
+    "path": "shared-assets/p4-sys-regimes-rings.png",
+    "bytes": 110987,
+    "sha256": "4969839385eeb1a04f16c483fb7846b66924536c9312366dd6a944fe5615e051"
   }
 ]

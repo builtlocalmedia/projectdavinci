@@ -3,7 +3,7 @@
   "title": "Africa",
   "description": "Landlocked African economies rely on neighbors’ ports and customs systems.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4145,
+  "estimatedMinutes": 19,
+  "wordCount": 3768,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,9 @@
       "title": "Ports",
       "markdown": "courses/africa/lessons/002.md",
       "sourceIds": [
-        "source-africa-002",
-        "source-africa-002-reading-1"
+        "source-africa-002-p4-1",
+        "source-africa-002-p4-2",
+        "source-africa-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ports",
@@ -62,8 +63,9 @@
       "title": "Water scarcity",
       "markdown": "courses/africa/lessons/003.md",
       "sourceIds": [
-        "source-africa-003",
-        "source-africa-003-reading-1"
+        "source-africa-003-p4-1",
+        "source-africa-003-p4-2",
+        "source-africa-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -94,7 +96,11 @@
     "course-greenland"
   ],
   "assets": [
-    "shared-assets/pdv-11.png"
+    "shared-assets/pdv-11.png",
+    "shared-assets/p4-ship-ports-flow.png",
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p4-external-water-season.png",
+    "shared-assets/p4-external-water-recharge.png"
   ],
   "sources": "courses/africa/sources.json",
   "quizzes": "courses/africa/quizzes.json",

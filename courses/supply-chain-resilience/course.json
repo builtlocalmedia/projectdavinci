@@ -3,7 +3,7 @@
   "title": "Supply chain resilience",
   "description": "Two suppliers may share one subcomponent plant.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4177,
+  "estimatedMinutes": 19,
+  "wordCount": 3757,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,8 @@
       "title": "Just in time manufacturing",
       "markdown": "courses/supply-chain-resilience/lessons/002.md",
       "sourceIds": [
-        "source-supply-chain-resilience-002",
-        "source-supply-chain-resilience-002-reading-1"
+        "source-supply-chain-resilience-002-p4-1",
+        "source-supply-chain-resilience-002-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-just-in-time-manufacturing",
@@ -62,8 +62,8 @@
       "title": "Nearshoring and reshoring",
       "markdown": "courses/supply-chain-resilience/lessons/003.md",
       "sourceIds": [
-        "source-supply-chain-resilience-003",
-        "source-supply-chain-resilience-003-reading-1"
+        "source-supply-chain-resilience-003-p4-1",
+        "source-supply-chain-resilience-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nearshoring-and-reshoring",
@@ -77,8 +77,8 @@
       "title": "Path dependence",
       "markdown": "courses/supply-chain-resilience/lessons/004.md",
       "sourceIds": [
-        "source-supply-chain-resilience-004",
-        "source-supply-chain-resilience-004-reading-1"
+        "source-supply-chain-resilience-004-p4-1",
+        "source-supply-chain-resilience-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",
@@ -95,7 +95,13 @@
   ],
   "assets": [
     "shared-assets/p1final-eng-chain-network.png",
-    "shared-assets/p1final-eng-chain-buffer.png"
+    "shared-assets/p1final-eng-chain-buffer.png",
+    "shared-assets/p4-sys-jit-pull.png",
+    "shared-assets/p4-sys-jit-buffer.png",
+    "shared-assets/p4-sys-nearshore-inventory.png",
+    "shared-assets/p4-sys-nearshore-recurring.png",
+    "shared-assets/p4-external-path-feedback.png",
+    "shared-assets/p4-external-path-cost.png"
   ],
   "sources": "courses/supply-chain-resilience/sources.json",
   "quizzes": "courses/supply-chain-resilience/quizzes.json",

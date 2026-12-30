@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/telecom-carriers/course.json",
-    "bytes": 3551,
-    "sha256": "364fadaa93842a095fd28048584fc3d82c8d07a959e2cb733f8dd1c2e661dd7d"
+    "bytes": 3850,
+    "sha256": "3f3c8eb1d60c6bd9ac2224c19b6b6b4190e863df35f3f95b4161bd1795f42843"
   },
   {
     "path": "courses/telecom-carriers/lessons/001.md",
-    "bytes": 7076,
-    "sha256": "a5dcafcfd238df834ad5bb47bf0c525bbb6ae7b9ccfdae24fb8acd6fb5f4b6b5"
+    "bytes": 7566,
+    "sha256": "42b56dd36d1b1013b201b5a09fc2641388238db93a211126d8c0dd1610eb1a4c"
   },
   {
     "path": "courses/telecom-carriers/lessons/002.md",
-    "bytes": 6700,
-    "sha256": "0151ff38da3a4941b87d89c9349e9cb61c2b72a46a05630acf08519cf2bd1e0b"
+    "bytes": 7343,
+    "sha256": "d319496de6406161a96373a95ed51acef417bf36e8acf83c2c402ce1ee0ce434"
   },
   {
     "path": "courses/telecom-carriers/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/telecom-carriers/lessons/004.md",
-    "bytes": 6323,
-    "sha256": "2af3b6363ec7827101f6ba5af419f7bab8e77861729e26835b1675765c734f33"
+    "bytes": 5450,
+    "sha256": "c49913e194862e83e9edb0147330f82e37e9e443bdf79376eb1a2aebf8f891b9"
   },
   {
     "path": "courses/telecom-carriers/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/telecom-carriers/sources.json",
-    "bytes": 3515,
-    "sha256": "d5045bf42317c78a6802b68c22c2e50d5e4e3e025d2a7201a4a812927d99161a"
+    "bytes": 3784,
+    "sha256": "88062c3d14314b4090a04c77fc5d558195e93a54277f03e3f00360f3408524d5"
   },
   {
     "path": "shared-assets/p1final-semi-cables-capacity.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-semi-cables-system.png",
     "bytes": 74107,
     "sha256": "072d5c90002a4f0c65b4a0e52bed6f363a8d015d98d821793ec6c942f4082228"
+  },
+  {
+    "path": "shared-assets/p4-connect-carrier-chain.png",
+    "bytes": 75689,
+    "sha256": "5eda4b20f68118501d4ac0fc43f9d94fa9ea740df29dc5d9c8fa78dd9fdcba98"
+  },
+  {
+    "path": "shared-assets/p4-connect-carrier-demand.png",
+    "bytes": 55620,
+    "sha256": "b8f7454ddb59bdcb7342dd8219b855c9f853369526b5bc3e7efb5ffae788ef46"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-paths.png",
+    "bytes": 66203,
+    "sha256": "0f6a686b2c0c215e352ef53f56a2cd7d8dde6a9a799c337c4be46c2ae507b907"
+  },
+  {
+    "path": "shared-assets/p4-connect-ixp-scale.png",
+    "bytes": 56771,
+    "sha256": "4a2339b0f47fc9e98984db68555292ebade5d3664ee46259f93b8d0e8eff3e50"
+  },
+  {
+    "path": "shared-assets/p4-external-network-interoperation.png",
+    "bytes": 63541,
+    "sha256": "f86a096ab9f5347100f1fec414b301de4f4d2884fc92abfdd1c8cf1b087a174f"
+  },
+  {
+    "path": "shared-assets/p4-external-network-pairs.png",
+    "bytes": 62766,
+    "sha256": "5cb07fd225d4bb9d89d588bfa0e3e011f3e20b633d920de0d7aa601c8542f8d0"
   }
 ]

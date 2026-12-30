@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/space-security/course.json",
-    "bytes": 3076,
-    "sha256": "31042a4b4c5dbf37e7fe19191767f24f9e77481a76a6ea1401393e644abf6d41"
+    "bytes": 3720,
+    "sha256": "ece71acb7508694822b879fe8bb3dc7b63a18c35e5593177d7ad8db081313a69"
   },
   {
     "path": "courses/space-security/lessons/001.md",
-    "bytes": 6664,
-    "sha256": "171d1d0d14344f703783f3c6aeb5831ff390df225504ebe36a4c7a5b8ddb0b39"
+    "bytes": 6851,
+    "sha256": "7508270aa15b31928ad750771eee607d136a8688e9b1dcb7e3055a1fa4a1bd3b"
   },
   {
     "path": "courses/space-security/lessons/002.md",
-    "bytes": 6551,
-    "sha256": "117ead0f66a3bf7d559f4d5297ffbdb5495e1581bf64fd6e4eb9ff7d35dca3b2"
+    "bytes": 7394,
+    "sha256": "c6e60e842201517313e801cbae8f0c2e9a2163d199696c3e1d078d52b0bfb416"
   },
   {
     "path": "courses/space-security/lessons/003.md",
-    "bytes": 6402,
-    "sha256": "8c2974c7d7504eb89f20ced1802da76bffc4563f7024f6c66988a53709d29174"
+    "bytes": 7055,
+    "sha256": "ec5bdca12a08dd043071f3b6d91c95e2a87b6949bbbcc7682207fd65c65dba79"
   },
   {
     "path": "courses/space-security/lessons/004.md",
-    "bytes": 7128,
-    "sha256": "3f937ad0f77c0b5d3aed5b9a123660f321e5db937596e3cc7b725263a235f3a5"
+    "bytes": 7410,
+    "sha256": "3283761bdae71ca9aa4066dfae4329b2dd28a28d49311e6631568873e1814a78"
   },
   {
     "path": "courses/space-security/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/space-security/sources.json",
-    "bytes": 1838,
-    "sha256": "f8392e14c35252f8fff8a22153cc57d34aacbc59affdb0a45e43b0e234420928"
+    "bytes": 4094,
+    "sha256": "06bad2e6c5d53e1e58a6c4536f56f8c2787c2883e3f362b10e07961789565179"
+  },
+  {
+    "path": "shared-assets/p4-connect-gps-drift.png",
+    "bytes": 57004,
+    "sha256": "e6c0b42cf822a8818819c59e4c80b19b01bd67d3482d900451b4289618b8d95d"
+  },
+  {
+    "path": "shared-assets/p4-connect-gps-methods.png",
+    "bytes": 85087,
+    "sha256": "fb332feea8d26569c56c205a33a20405c9ce46c491f7afec2503bcaf10492585"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-chain.png",
+    "bytes": 69313,
+    "sha256": "5c04b407809dab055cf08396132190ddbd271df3c24c593521b783607b6db8fc"
+  },
+  {
+    "path": "shared-assets/p4-connect-satellite-delay.png",
+    "bytes": 55908,
+    "sha256": "6b04ff6475738bcde34e0d8bc90569752e6110828f196cb01edcc9bf878ff593"
+  },
+  {
+    "path": "shared-assets/p4-sys-debris-scale.png",
+    "bytes": 72063,
+    "sha256": "59b7c3e09768eff3351b268d057f68d90e9871c99eeaff49e629ff210bd92988"
+  },
+  {
+    "path": "shared-assets/p4-sys-debris-stock.png",
+    "bytes": 80208,
+    "sha256": "61df4519e2a05d3efd8940e29ecc39b8dd6da547f21b91abcfb65e3160d49eb5"
+  },
+  {
+    "path": "shared-assets/p4-sys-security-redundancy.png",
+    "bytes": 62089,
+    "sha256": "466469d31f672957eab7d6ca7058a41c095fccca36ee9b70c46754036fc2dce4"
+  },
+  {
+    "path": "shared-assets/p4-sys-security-services.png",
+    "bytes": 82937,
+    "sha256": "c0bcdb2d4c38f1430927b1d5cacf70b850d4e0e9fdb56bddcc577c68f6328fc3"
   }
 ]

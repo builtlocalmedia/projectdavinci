@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/suez-canal/course.json",
-    "bytes": 3356,
-    "sha256": "50bcc2381206c7f3c74d46ea17d5ec9d1de1d1d230e57c0dd71cd9870d8c9828"
+    "bytes": 3671,
+    "sha256": "dd3ac4739f26772bbdd1feb8ead46d44a1eba6835f89059aaf1878388331f06a"
   },
   {
     "path": "courses/suez-canal/lessons/001.md",
-    "bytes": 6127,
-    "sha256": "074471ad91aa65d2bd0b0cda18aa578bc38d60001628fed166d3257d4e52ffaf"
+    "bytes": 6081,
+    "sha256": "a193fe26a66e4777af7cbafde78de9f5613cd16007c96b41d316adba1edd4c38"
   },
   {
     "path": "courses/suez-canal/lessons/002.md",
-    "bytes": 6264,
-    "sha256": "34589029060b6ef415b499e4ef2a584a4e865323d95facc9ca60949ee06be42b"
+    "bytes": 6062,
+    "sha256": "50c812b979173d32cfc549c370a35f2a567375d925ddc58747464a9e2444aa99"
   },
   {
     "path": "courses/suez-canal/lessons/003.md",
-    "bytes": 7081,
-    "sha256": "af8b414922e9987538ae5d693d7345f3add8270164e20d17bf76fa0ba6b6c47f"
+    "bytes": 6315,
+    "sha256": "9714973868dd43796727e7265a2bfcef78bad02e8fe02659b4d918cf3d940733"
   },
   {
     "path": "courses/suez-canal/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/suez-canal/sources.json",
-    "bytes": 3000,
-    "sha256": "a54115b4aff4ff84bb49323248cc440d8e7490ad8ab99af431c5eff78c09002b"
+    "bytes": 4318,
+    "sha256": "d0532ab9920b176ab3b7fc42e1cfc69e7c2a361dcfb6b26b8c8948a977ca5e2c"
   },
   {
     "path": "shared-assets/p1final-eng-marine-incoterms.png",
@@ -45,13 +45,33 @@
     "sha256": "f50761a5e0cc9d04f6b4057de333d19ec8a1c7297e39260bb2af2befeb24648a"
   },
   {
-    "path": "shared-assets/pdv-22.png",
-    "bytes": 44356,
-    "sha256": "bf8a74f5eed21f307641e4ea8ba1a306b8d25799dde6bce1e2a19a23f8ecd5bd"
+    "path": "shared-assets/p4-ship-bab-flow.png",
+    "bytes": 70389,
+    "sha256": "17e9f87f97c8248b40995af0cc67dd70e887a532c4fba72023632d694c65a071"
   },
   {
-    "path": "shared-assets/pdv-25.png",
-    "bytes": 44781,
-    "sha256": "6b8a5db39bfaed1d7acd263dbc9933e6009aa434ee288f49dec97780a69fb692"
+    "path": "shared-assets/p4-ship-bab-map.png",
+    "bytes": 100455,
+    "sha256": "8529a1e10fe244391a408338ea35e3211b3ec5593d7734c58acddbe8e0c68b63"
+  },
+  {
+    "path": "shared-assets/p4-ship-economics-fleet.png",
+    "bytes": 60112,
+    "sha256": "65a4366fc7b4169170b5b6be9e83e0d1d35909ddd601ee82e5da61b623d00cca"
+  },
+  {
+    "path": "shared-assets/p4-ship-economics-load.png",
+    "bytes": 83800,
+    "sha256": "1528e7852438ea17019bdff8db4d60c4e535fa43541c1a4fcfacc666e0a235ce"
+  },
+  {
+    "path": "shared-assets/p4-ship-suez-cost.png",
+    "bytes": 75808,
+    "sha256": "df6c72779527878e94ef1a3c94e2d972023cad12c494123261c0a3f2340f6b61"
+  },
+  {
+    "path": "shared-assets/p4-ship-suez-map.png",
+    "bytes": 113129,
+    "sha256": "ce4511bae4e472b97fcebd584e8381ea78fa31854d8ad2f93f04af631e90a589"
   }
 ]

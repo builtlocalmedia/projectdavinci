@@ -3,7 +3,7 @@
   "title": "Flags of convenience",
   "description": "A vessel’s flag identifies its registration state, which may differ from ownership and operation.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4266,
+  "estimatedMinutes": 20,
+  "wordCount": 3988,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "Flags of convenience",
       "markdown": "courses/flags-of-convenience/lessons/001.md",
       "sourceIds": [
-        "source-flags-of-convenience-001",
-        "source-flags-of-convenience-001-reading-1"
+        "source-flags-of-convenience-001-p4-1",
+        "source-flags-of-convenience-001-p4-2",
+        "source-flags-of-convenience-001-p4-3",
+        "source-flags-of-convenience-001-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-flags-of-convenience",
@@ -65,9 +67,8 @@
       "title": "Sea power",
       "markdown": "courses/flags-of-convenience/lessons/003.md",
       "sourceIds": [
-        "source-flags-of-convenience-003",
-        "source-flags-of-convenience-003-reading-1",
-        "source-flags-of-convenience-003-reading-2"
+        "source-flags-of-convenience-003-p4-1",
+        "source-flags-of-convenience-003-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sea-power",
@@ -101,7 +102,11 @@
     "shared-assets/p1final-eng-marine-incoterms.png",
     "shared-assets/p1final-eng-marine-premium.png",
     "shared-assets/p2-ext-sanctions-channels.png",
-    "shared-assets/p2-ext-sanctions-revenue.png"
+    "shared-assets/p2-ext-sanctions-revenue.png",
+    "shared-assets/p4-ship-flags-roles.png",
+    "shared-assets/p4-ship-flags-control.png",
+    "shared-assets/p4-external-sea-system.png",
+    "shared-assets/p4-external-sea-cost.png"
   ],
   "sources": "courses/flags-of-convenience/sources.json",
   "quizzes": "courses/flags-of-convenience/quizzes.json",

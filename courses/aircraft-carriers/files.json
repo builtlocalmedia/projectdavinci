@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/aircraft-carriers/course.json",
-    "bytes": 3286,
-    "sha256": "d24319a18bace149208dc66473fab7811afe3e6838f06634231003d7098866f2"
+    "bytes": 3332,
+    "sha256": "5b8b81d4cb85a1b7bf338c6327bc47625f6e73418ed0fdb5707db5cee70a870e"
   },
   {
     "path": "courses/aircraft-carriers/lessons/001.md",
@@ -11,8 +11,8 @@
   },
   {
     "path": "courses/aircraft-carriers/lessons/002.md",
-    "bytes": 6528,
-    "sha256": "4115b426eb8e80a4a2f3e1110b0b8e46457f0f50abdec6e0b22a45022e990eb5"
+    "bytes": 5835,
+    "sha256": "3edaac5330533b23cde4fef81037b9a3fdbffbea4d95da6c13b496e6e3184a1f"
   },
   {
     "path": "courses/aircraft-carriers/lessons/003.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/aircraft-carriers/sources.json",
-    "bytes": 2773,
-    "sha256": "d000c94ab63aa75acdb68b3d6069351db80a0f97b0d8f2a18de21d967075fed3"
+    "bytes": 2517,
+    "sha256": "49a4fcbf75dd617cae356de87f13ab50256a827b5282a23c85b85569174d9c7f"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-cost.png",
+    "bytes": 66842,
+    "sha256": "ef4df75165bdc23cd3bd5c3b61c1e4a5d16c3fef65e0f7a25e5124ec5f38be0c"
+  },
+  {
+    "path": "shared-assets/p4-external-sea-system.png",
+    "bytes": 65989,
+    "sha256": "28bae0d8cc3f511131876dd6cfab8d03b7283536734c4f4e478f95dce7b4f805"
   }
 ]

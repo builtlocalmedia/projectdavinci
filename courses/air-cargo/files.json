@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/air-cargo/course.json",
-    "bytes": 3327,
-    "sha256": "7477a9069c9312705dac6addeebbfabfc70754043df4abf2ca4f8454c55bf04a"
+    "bytes": 3499,
+    "sha256": "4d491a89a888ae149e7194888f0e0a15512d34d15c3da55946fb59db4e117a52"
   },
   {
     "path": "courses/air-cargo/lessons/001.md",
-    "bytes": 6195,
-    "sha256": "734f445048e4b68c99fb73e3bc0713f2b5b0e85f1c58f4ee0e9a4129b07e70a4"
+    "bytes": 6035,
+    "sha256": "4994437eefe75e2eeb3bf12badee3385b3dd2af130ce5d856eac8bc6d2d53f61"
   },
   {
     "path": "courses/air-cargo/lessons/002.md",
-    "bytes": 6182,
-    "sha256": "5112a046c28fb001b9d1bbbb531438a8f9c314a81112aaf0fa5e155f522582b1"
+    "bytes": 6294,
+    "sha256": "2be553f8e0f35c94db04692d69c03f5455f48d5c94346998da879bd8b486b8cf"
   },
   {
     "path": "courses/air-cargo/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/air-cargo/sources.json",
-    "bytes": 2955,
-    "sha256": "c93e37ee7167d4694dab452803c133e6154ae896c01672c680789d5290315e3c"
+    "bytes": 3314,
+    "sha256": "755e6273ccd0e786cb3513e96017162b9da706871db175eab28c3dcc15a9dec3"
   },
   {
     "path": "shared-assets/p1final-eng-chain-buffer.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p2-chip-hbm-yield.png",
     "bytes": 120296,
     "sha256": "9c33c0aaf6ffba4ddbdd470f7b8cbc43559e87c618dc018e39e7a57281050f8a"
+  },
+  {
+    "path": "shared-assets/p4-sys-air-downtime.png",
+    "bytes": 65932,
+    "sha256": "f67826653260026e1f44b82c08377dfa2fdc1b18a2f00c027e360a85900d5437"
+  },
+  {
+    "path": "shared-assets/p4-sys-air-weight.png",
+    "bytes": 64244,
+    "sha256": "fdc29f877985643a96a295140b6cb7bd6a2f6d11f196121084d03a8c199f844b"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-buffer.png",
+    "bytes": 86637,
+    "sha256": "29ca3f0658975e58a48b182ee62661702549530f5ef16d3edb4c48967d274d42"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-pull.png",
+    "bytes": 66182,
+    "sha256": "3b56b7eed25736a65832f8bbe289f45a540147c16c235d7b9a16403879b0431d"
   }
 ]

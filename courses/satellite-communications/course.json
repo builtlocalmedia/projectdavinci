@@ -3,7 +3,7 @@
   "title": "Satellite communications",
   "description": "Radio links connect ground terminals through orbiting relays.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4182,
+  "estimatedMinutes": 20,
+  "wordCount": 3973,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Satellite communications",
       "markdown": "courses/satellite-communications/lessons/001.md",
       "sourceIds": [
-        "source-satellite-communications-001",
-        "source-satellite-communications-001-reading-1"
+        "source-satellite-communications-001-p4-1",
+        "source-satellite-communications-001-p4-2",
+        "source-satellite-communications-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-satellite-communications",
@@ -46,8 +47,9 @@
       "title": "LEO constellations",
       "markdown": "courses/satellite-communications/lessons/002.md",
       "sourceIds": [
-        "source-satellite-communications-002",
-        "source-satellite-communications-002-reading-1"
+        "source-satellite-communications-002-p4-1",
+        "source-satellite-communications-002-p4-2",
+        "source-satellite-communications-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-leo-constellations",
@@ -61,8 +63,9 @@
       "title": "Orbital regimes",
       "markdown": "courses/satellite-communications/lessons/003.md",
       "sourceIds": [
-        "source-satellite-communications-003",
-        "source-satellite-communications-003-reading-1"
+        "source-satellite-communications-003-p4-1",
+        "source-satellite-communications-003-p4-2",
+        "source-satellite-communications-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-orbital-regimes",
@@ -76,9 +79,10 @@
       "title": "Spectrum allocation",
       "markdown": "courses/satellite-communications/lessons/004.md",
       "sourceIds": [
-        "source-satellite-communications-004",
-        "source-satellite-communications-004-reading-1",
-        "source-satellite-communications-004-reading-2"
+        "source-satellite-communications-004-p4-1",
+        "source-satellite-communications-004-p4-2",
+        "source-satellite-communications-004-p4-3",
+        "source-satellite-communications-004-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-spectrum-allocation",
@@ -93,7 +97,16 @@
     "course-gps-alternatives",
     "course-atomic-clocks"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-connect-satellite-chain.png",
+    "shared-assets/p4-connect-satellite-delay.png",
+    "shared-assets/p4-connect-leo-period.png",
+    "shared-assets/p4-connect-leo-routes.png",
+    "shared-assets/p4-sys-regimes-rings.png",
+    "shared-assets/p4-sys-regimes-delay.png",
+    "shared-assets/p4-connect-spectrum-frequency.png",
+    "shared-assets/p4-connect-spectrum-regimes.png"
+  ],
   "sources": "courses/satellite-communications/sources.json",
   "quizzes": "courses/satellite-communications/quizzes.json",
   "guideId": "discipline-connectivity"

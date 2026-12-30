@@ -3,7 +3,7 @@
   "title": "Internet governance",
   "description": "Standards bodies, address registries, naming institutions and governments exercise different authority.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 22,
-  "wordCount": 4203,
+  "estimatedMinutes": 20,
+  "wordCount": 3905,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Internet governance",
       "markdown": "courses/internet-governance/lessons/001.md",
       "sourceIds": [
-        "source-internet-governance-001",
-        "source-internet-governance-001-reading-1"
+        "source-internet-governance-001-p4-1",
+        "source-internet-governance-001-p4-2",
+        "source-internet-governance-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-governance",
@@ -46,9 +47,9 @@
       "title": "Internet fragmentation",
       "markdown": "courses/internet-governance/lessons/002.md",
       "sourceIds": [
-        "source-internet-governance-002",
-        "source-internet-governance-002-reading-1",
-        "source-internet-governance-002-reading-2"
+        "source-internet-governance-002-p4-1",
+        "source-internet-governance-002-p4-2",
+        "source-internet-governance-002-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-internet-fragmentation",
@@ -62,9 +63,9 @@
       "title": "Telecommunications sovereignty",
       "markdown": "courses/internet-governance/lessons/003.md",
       "sourceIds": [
-        "source-internet-governance-003",
-        "source-internet-governance-003-reading-1",
-        "source-internet-governance-003-reading-2"
+        "source-internet-governance-003-p4-1",
+        "source-internet-governance-003-p4-2",
+        "source-internet-governance-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-telecommunications-sovereignty",
@@ -78,8 +79,8 @@
       "title": "Path dependence",
       "markdown": "courses/internet-governance/lessons/004.md",
       "sourceIds": [
-        "source-internet-governance-004",
-        "source-internet-governance-004-reading-1"
+        "source-internet-governance-004-p4-1",
+        "source-internet-governance-004-p4-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-path-dependence",
@@ -94,7 +95,16 @@
     "course-satellite-communications",
     "course-leo-constellations"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p4-connect-governance-roles.png",
+    "shared-assets/p4-connect-governance-history.png",
+    "shared-assets/p4-connect-fragment-layers.png",
+    "shared-assets/p4-connect-fragment-pairs.png",
+    "shared-assets/p4-connect-sovereignty-dimensions.png",
+    "shared-assets/p4-connect-sovereignty-transition.png",
+    "shared-assets/p4-external-path-feedback.png",
+    "shared-assets/p4-external-path-cost.png"
+  ],
   "sources": "courses/internet-governance/sources.json",
   "quizzes": "courses/internet-governance/quizzes.json",
   "guideId": "discipline-connectivity"

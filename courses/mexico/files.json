@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/mexico/course.json",
-    "bytes": 3103,
-    "sha256": "d3efc10570bdca4a9a999a8329d82a6653ecf8a492cad3838a0a1d8f30dbe041"
+    "bytes": 3398,
+    "sha256": "c574ead82a946cff2bb171ed67436bc59432c8965528a0a0b1c8ac6c54a5f31b"
   },
   {
     "path": "courses/mexico/lessons/001.md",
-    "bytes": 6383,
-    "sha256": "090bb9d1316673cc64033d23e28c64bebbf78e4149d480acfde19c048ca91399"
+    "bytes": 5910,
+    "sha256": "dd8da582be9155f9fb1690847894fe2767669fc9ec45381516fe24eaa56fbe04"
   },
   {
     "path": "courses/mexico/lessons/002.md",
-    "bytes": 6943,
-    "sha256": "483be08fef1641d31b85afa138272d7fa01090f639e51c2c803c81246dd97cbf"
+    "bytes": 6664,
+    "sha256": "7eb05b23b190c5c65d802231fe8f2643274dad5b07efca830763d39b0041b6f0"
   },
   {
     "path": "courses/mexico/lessons/003.md",
-    "bytes": 6182,
-    "sha256": "5112a046c28fb001b9d1bbbb531438a8f9c314a81112aaf0fa5e155f522582b1"
+    "bytes": 6294,
+    "sha256": "2be553f8e0f35c94db04692d69c03f5455f48d5c94346998da879bd8b486b8cf"
   },
   {
     "path": "courses/mexico/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/mexico/sources.json",
-    "bytes": 1681,
-    "sha256": "0db5f9ab1bbe4bab0492a1d6c7f15769edae9a7527cf2933d8311e879ba7b6bb"
+    "bytes": 2456,
+    "sha256": "4af6aa40ec6d22a37506319d21dba5f53c41f399495c708476496e027d2a70e4"
   },
   {
     "path": "shared-assets/p3-macro-tariffs-a.png",
@@ -45,8 +45,33 @@
     "sha256": "b34ae0a1a80a78b28a865a8d117d7e109aeabb76a19e8819c59bd54105d07779"
   },
   {
-    "path": "shared-assets/pdv-6.png",
-    "bytes": 65225,
-    "sha256": "6a059ac3eb0d5e59f08196fcebaa2ab1bb558f9fcb8c23a6f4ed03bd1133fc06"
+    "path": "shared-assets/p4-external-mexico-crossings.png",
+    "bytes": 69084,
+    "sha256": "e040c081b4ea573f7981d94196ea20e7ddeaf04d06e5a9ee9bf3ab13032a1ab5"
+  },
+  {
+    "path": "shared-assets/p4-external-mexico-trade.png",
+    "bytes": 58617,
+    "sha256": "449b8f4aaf594138caf7e4d0067797a18d8ba6f5c52a1188970a671b0dcfcc3f"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-buffer.png",
+    "bytes": 86637,
+    "sha256": "29ca3f0658975e58a48b182ee62661702549530f5ef16d3edb4c48967d274d42"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-pull.png",
+    "bytes": 66182,
+    "sha256": "3b56b7eed25736a65832f8bbe289f45a540147c16c235d7b9a16403879b0431d"
+  },
+  {
+    "path": "shared-assets/p4-sys-nearshore-inventory.png",
+    "bytes": 57518,
+    "sha256": "4fd6b69a05b025b9908b95c0650bc383044c4ecb2a11d341ff615d741de0e5f4"
+  },
+  {
+    "path": "shared-assets/p4-sys-nearshore-recurring.png",
+    "bytes": 65159,
+    "sha256": "b8e9fe52620bef8634fc2e940e3bff3e2b6dafdf5c0b192e6b967ed283eb1edc"
   }
 ]

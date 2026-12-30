@@ -3,7 +3,7 @@
   "title": "Game theory",
   "description": "A player’s best choice depends on others’ choices. A Nash equilibrium leaves no unilateral improvement.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3941,
+  "estimatedMinutes": 19,
+  "wordCount": 3783,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,8 +62,9 @@
       "title": "Tragedy of the commons",
       "markdown": "courses/game-theory/lessons/003.md",
       "sourceIds": [
-        "source-game-theory-003",
-        "source-game-theory-003-reading-1"
+        "source-game-theory-003-p4-1",
+        "source-game-theory-003-p4-2",
+        "source-game-theory-003-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tragedy-of-the-commons",
@@ -98,7 +99,9 @@
     "shared-assets/p1-energy-opec-mechanism.png",
     "shared-assets/p1-energy-opec-cuts.png",
     "shared-assets/p1final-root-game-matrix.png",
-    "shared-assets/p1final-root-game-repeat.png"
+    "shared-assets/p1final-root-game-repeat.png",
+    "shared-assets/p4-external-commons-incentive.png",
+    "shared-assets/p4-external-commons-stock.png"
   ],
   "sources": "courses/game-theory/sources.json",
   "quizzes": "courses/game-theory/quizzes.json",

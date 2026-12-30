@@ -3,7 +3,7 @@
   "title": "Water scarcity",
   "description": "Availability varies by location, season, quality and access.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4141,
+  "estimatedMinutes": 20,
+  "wordCount": 3901,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Water scarcity",
       "markdown": "courses/water-scarcity/lessons/001.md",
       "sourceIds": [
-        "source-water-scarcity-001",
-        "source-water-scarcity-001-reading-1"
+        "source-water-scarcity-001-p4-1",
+        "source-water-scarcity-001-p4-2",
+        "source-water-scarcity-001-p4-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-water-scarcity",
@@ -97,7 +98,9 @@
   ],
   "assets": [
     "shared-assets/p1-energy-water-cycle.png",
-    "shared-assets/p1-energy-water-timing.png"
+    "shared-assets/p1-energy-water-timing.png",
+    "shared-assets/p4-external-water-season.png",
+    "shared-assets/p4-external-water-recharge.png"
   ],
   "sources": "courses/water-scarcity/sources.json",
   "quizzes": "courses/water-scarcity/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Grain and soybean markets",
   "description": "Corn, wheat and soy compete for acreage and enter different feed and food markets.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4183,
+  "wordCount": 4124,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -63,8 +63,10 @@
       "title": "Ukrainian agriculture",
       "markdown": "courses/grain-and-soybean-markets/lessons/003.md",
       "sourceIds": [
-        "source-grain-and-soybean-markets-003",
-        "source-grain-and-soybean-markets-003-reading-1"
+        "source-grain-and-soybean-markets-003-p4-1",
+        "source-grain-and-soybean-markets-003-p4-2",
+        "source-grain-and-soybean-markets-003-p4-3",
+        "source-grain-and-soybean-markets-003-p4-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-ukrainian-agriculture",
@@ -101,7 +103,9 @@
     "shared-assets/p1final-food-grain-crush.png",
     "shared-assets/p1final-food-grain-stock.png",
     "shared-assets/p1final-food-fertilizer-routes.png",
-    "shared-assets/p1final-food-fertilizer-content.png"
+    "shared-assets/p1final-food-fertilizer-content.png",
+    "shared-assets/p4-external-ukraine-chain.png",
+    "shared-assets/p4-external-ukraine-price.png"
   ],
   "sources": "courses/grain-and-soybean-markets/sources.json",
   "quizzes": "courses/grain-and-soybean-markets/quizzes.json",

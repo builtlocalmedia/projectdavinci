@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/supply-chain-resilience/course.json",
-    "bytes": 3466,
-    "sha256": "a955b769a798e01d4dbc17bbdcd0572935c7c5dc28a8955ca4390560d6e47480"
+    "bytes": 3752,
+    "sha256": "135b9f42d97b1b33b5204b6caffd26de7ff4d0bc9c6d373e6b62eb97559ad336"
   },
   {
     "path": "courses/supply-chain-resilience/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/supply-chain-resilience/lessons/002.md",
-    "bytes": 6182,
-    "sha256": "5112a046c28fb001b9d1bbbb531438a8f9c314a81112aaf0fa5e155f522582b1"
+    "bytes": 6294,
+    "sha256": "2be553f8e0f35c94db04692d69c03f5455f48d5c94346998da879bd8b486b8cf"
   },
   {
     "path": "courses/supply-chain-resilience/lessons/003.md",
-    "bytes": 6943,
-    "sha256": "483be08fef1641d31b85afa138272d7fa01090f639e51c2c803c81246dd97cbf"
+    "bytes": 6664,
+    "sha256": "7eb05b23b190c5c65d802231fe8f2643274dad5b07efca830763d39b0041b6f0"
   },
   {
     "path": "courses/supply-chain-resilience/lessons/004.md",
-    "bytes": 7448,
-    "sha256": "4546c466bdbe810b026f11879bd7e572e06d4503238ec867369073ad88d7cab0"
+    "bytes": 5581,
+    "sha256": "8c764883344b06b6a03298ef360a862f2cbcafd8c7f37e780b0f684e2030304f"
   },
   {
     "path": "courses/supply-chain-resilience/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/supply-chain-resilience/sources.json",
-    "bytes": 2630,
-    "sha256": "c08bbd764049530b9630957476c86256d8565f794d716391a449b0fd9d241cb4"
+    "bytes": 3102,
+    "sha256": "6d9ea0747be9eddf930531c8f23398bb0ebc02c7e8efbe7c814d785673d6e9af"
   },
   {
     "path": "shared-assets/p1final-eng-chain-buffer.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-eng-chain-network.png",
     "bytes": 84757,
     "sha256": "ccbd53d039e4eb1f151799ef0c78bb895dc2bc4a1b131c3896e7263375a7ccdf"
+  },
+  {
+    "path": "shared-assets/p4-external-path-cost.png",
+    "bytes": 81988,
+    "sha256": "a0c744a13e502135f1efb117d808a683acc8b5a1dd5470209e3c01b7fbc326a5"
+  },
+  {
+    "path": "shared-assets/p4-external-path-feedback.png",
+    "bytes": 71946,
+    "sha256": "55c3bb678defc04aad01ee0da2c135220205c950a17f936bc029e11e0c7b3b8b"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-buffer.png",
+    "bytes": 86637,
+    "sha256": "29ca3f0658975e58a48b182ee62661702549530f5ef16d3edb4c48967d274d42"
+  },
+  {
+    "path": "shared-assets/p4-sys-jit-pull.png",
+    "bytes": 66182,
+    "sha256": "3b56b7eed25736a65832f8bbe289f45a540147c16c235d7b9a16403879b0431d"
+  },
+  {
+    "path": "shared-assets/p4-sys-nearshore-inventory.png",
+    "bytes": 57518,
+    "sha256": "4fd6b69a05b025b9908b95c0650bc383044c4ecb2a11d341ff615d741de0e5f4"
+  },
+  {
+    "path": "shared-assets/p4-sys-nearshore-recurring.png",
+    "bytes": 65159,
+    "sha256": "b8e9fe52620bef8634fc2e940e3bff3e2b6dafdf5c0b192e6b967ed283eb1edc"
   }
 ]

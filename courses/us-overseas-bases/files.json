@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/us-overseas-bases/course.json",
-    "bytes": 3290,
-    "sha256": "d1ecd3fa6a47ef082b0e77ab61eb340b16e5cbe276cc537b562a74b328e7899c"
+    "bytes": 3351,
+    "sha256": "c3d56caace97e48ae579eced06895d24354b056b7b4ee4e86f5075d6f1547fde"
   },
   {
     "path": "courses/us-overseas-bases/lessons/001.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/us-overseas-bases/lessons/004.md",
-    "bytes": 7379,
-    "sha256": "3796eb8a131ce0fc96b593db7f55f7ad45a2dde053988d9c05acfe44eb79d393"
+    "bytes": 5365,
+    "sha256": "5dbe10827b865e37d08baecb0d52b9b08d2ec49652b8cf5e15b364fb5905150f"
   },
   {
     "path": "courses/us-overseas-bases/quizzes.json",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/us-overseas-bases/sources.json",
-    "bytes": 2715,
-    "sha256": "93b8d361d4822991654a1ee4e70161d1bccb149cca12e94703f6ca25f138c620"
+    "bytes": 2490,
+    "sha256": "685cdf837b3ad87604ca7500119d4e249ae66be4009d47f2780eab3117ae3e41"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-corridors.png",
+    "bytes": 78084,
+    "sha256": "580a696396c80262025abed5d8a713f50e03f311a3b41e360d5957e4486bb643"
+  },
+  {
+    "path": "shared-assets/p4-external-geography-cost.png",
+    "bytes": 63784,
+    "sha256": "79cbd5219d6eea8b4f2a55c0f69f61848ed42d891576e7a132cd11057e387892"
   }
 ]

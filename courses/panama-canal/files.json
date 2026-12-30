@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/panama-canal/course.json",
-    "bytes": 3103,
-    "sha256": "0763d26a4c84e36bead408101076c93f6c950168f64e9d85ebfb4a484f9ce933"
+    "bytes": 3645,
+    "sha256": "4359e47e2a1d3c5ad5bd5e2f8be5d29a2f1bee7499537f9744fbf165869c92f5"
   },
   {
     "path": "courses/panama-canal/lessons/001.md",
-    "bytes": 6946,
-    "sha256": "2be83ac0df2bd73a58a037b50a0b728764e9690ce3961cf2134de1b2a80e30bd"
+    "bytes": 6477,
+    "sha256": "eb37d28aae7e54f98f3e96f55e7d600c7b33ede3567c3c218f659129f4635854"
   },
   {
     "path": "courses/panama-canal/lessons/002.md",
-    "bytes": 6655,
-    "sha256": "ffacaa659834aeee2494d47beea9a52be69f9b3cba3f65737c685377663267f5"
+    "bytes": 5632,
+    "sha256": "36b762448476f906b013406de6e5bf48dfa72469038575a91b7dc536a99cda40"
   },
   {
     "path": "courses/panama-canal/lessons/003.md",
-    "bytes": 6454,
-    "sha256": "dc1680bd19a84a96d53144843f8063ce6733c2f422deab2b64b6ded9340eaf0f"
+    "bytes": 6038,
+    "sha256": "5a7e76b20a651ec307f207cc3ae584b315f1d95ae3a570c229e900d3eeca5335"
   },
   {
     "path": "courses/panama-canal/lessons/004.md",
-    "bytes": 7423,
-    "sha256": "a7b59e4e9c2100cdaa335e471a448932228e3f6155292572ddbb32193a1ccca1"
+    "bytes": 6152,
+    "sha256": "67fd368231176fa5f23b807e13f8b39d10a5d1e0edab1cc3c187391d3e720601"
   },
   {
     "path": "courses/panama-canal/quizzes.json",
@@ -31,12 +31,47 @@
   },
   {
     "path": "courses/panama-canal/sources.json",
-    "bytes": 2118,
-    "sha256": "bd7607eeee64d2a72210533ad1dcfca214a6678ed2a7a89f9323c03d82c15d02"
+    "bytes": 3892,
+    "sha256": "4054bca13ea3ae0f97c30347477826ea2738a113e396c930b820a74471311cb0"
   },
   {
-    "path": "shared-assets/pdv-23.png",
-    "bytes": 52246,
-    "sha256": "c2d99dc303a3a63c25e3346abdc8e400f9b44bb5ccb6dc2be5ed3ae19ca1960d"
+    "path": "shared-assets/p4-external-water-recharge.png",
+    "bytes": 71748,
+    "sha256": "ae3c81afc7a05f935f57ae636865b745bded66108ccbf3e4fa31528d28f03ed0"
+  },
+  {
+    "path": "shared-assets/p4-external-water-season.png",
+    "bytes": 70021,
+    "sha256": "fa68b9de93ae65f507bc7beb2097b9492f08501318a26641c720f81f8054dd1f"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-network.png",
+    "bytes": 77451,
+    "sha256": "fc2d92f67544c574db671569eb201144b07bb58bd8c5aec12c250a4183c103a9"
+  },
+  {
+    "path": "shared-assets/p4-ship-lanes-timeline.png",
+    "bytes": 67486,
+    "sha256": "9a9e5b55cfba045c7adc92132486a78ad37eb8c16388b7bba4b47c8960cb8109"
+  },
+  {
+    "path": "shared-assets/p4-ship-panama-profile.png",
+    "bytes": 64160,
+    "sha256": "f2fc4f6de98048e977dbb75a939f0c9657c900137d9e20e7a95f99d60dbafd44"
+  },
+  {
+    "path": "shared-assets/p4-ship-panama-rain.png",
+    "bytes": 71110,
+    "sha256": "76fec37ac0c70ed7f81c624a75a5106f3ce5d34feefc5962a497a4f3f7b69a59"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-dwell.png",
+    "bytes": 69298,
+    "sha256": "c933e5bb08a67f7f33522a18daa32f56773a85cde85d5a163d3a177d1363d041"
+  },
+  {
+    "path": "shared-assets/p4-ship-ports-flow.png",
+    "bytes": 72897,
+    "sha256": "85c6ba56fe2c7d5be16688518a0c79c417f866b5dafdea369965c5bc81be2387"
   }
 ]
