@@ -35,4 +35,4 @@ Research, authoring and figure reviews are recorded in track notes. These editor
 - All 2,096 reading layouts: PASS.
 - Priority 5 track verification and integration check: PASS, all 40 chapters, 74 new figures, 100 distinct source URLs; 33,261 rewritten instructional words and 5,400 retained case-study words (ledger count includes graphic alt text); 107 source mentions and 40 superseded source records.
 - Prior Power Grids Waves 1–4 and final audit; Priorities 1 initial/final, 2, 3 and 4; commodity and power desks and Edition 1.4 calculations: PASS.
-- Publication verification pending the remote branch update.
+- Content commit [96ef4c1](https://github.com/builtlocalmedia/projectdavinci/commit/96ef4c1bcd9700a5746935b65e3f33e2f738e056) confirmed on main; remote created tree `ee0c91c26d199064c6a9c493fe950c45cbfd0bb7` matches the validated local tree exactly. All 74 new PNG blob hashes match. All 446 package identities and stable lesson descriptors match the baseline; only five scoped packages changed.
