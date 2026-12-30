@@ -3,7 +3,7 @@
   "title": "Atomic clocks",
   "description": "Atomic transitions provide frequency references. Timing networks distribute that reference to remote clocks.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-connectivity"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4050,
+  "estimatedMinutes": 18,
+  "wordCount": 3575,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,9 +76,8 @@
       "title": "Financial network infrastructure",
       "markdown": "courses/atomic-clocks/lessons/004.md",
       "sourceIds": [
-        "source-atomic-clocks-004",
-        "source-atomic-clocks-004-reading-1",
-        "source-atomic-clocks-004-reading-2"
+        "source-atomic-clocks-004-p3-1",
+        "source-atomic-clocks-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-financial-network-infrastructure",
@@ -93,7 +92,10 @@
     "course-telecommunications-sovereignty",
     "course-internet-fragmentation"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-financial-network-infrastructure-a.png",
+    "shared-assets/p3-macro-financial-network-infrastructure-b.png"
+  ],
   "sources": "courses/atomic-clocks/sources.json",
   "quizzes": "courses/atomic-clocks/quizzes.json",
   "guideId": "discipline-connectivity"

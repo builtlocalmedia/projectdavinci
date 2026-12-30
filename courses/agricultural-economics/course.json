@@ -3,7 +3,7 @@
   "title": "Agricultural economics",
   "description": "Farmers choose acreage before knowing harvest prices and weather.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 23,
-  "wordCount": 4477,
+  "estimatedMinutes": 21,
+  "wordCount": 4037,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -80,8 +80,7 @@
       "title": "Comparative advantage",
       "markdown": "courses/agricultural-economics/lessons/004.md",
       "sourceIds": [
-        "source-agricultural-economics-004",
-        "source-agricultural-economics-004-reading-1"
+        "source-agricultural-economics-004-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-comparative-advantage",
@@ -102,7 +101,9 @@
     "shared-assets/p1final-food-grain-crush.png",
     "shared-assets/p1final-food-grain-stock.png",
     "shared-assets/p1final-food-fertilizer-routes.png",
-    "shared-assets/p1final-food-fertilizer-content.png"
+    "shared-assets/p1final-food-fertilizer-content.png",
+    "shared-assets/p3-macro-comparative-advantage-a.png",
+    "shared-assets/p3-macro-comparative-advantage-b.png"
   ],
   "sources": "courses/agricultural-economics/sources.json",
   "quizzes": "courses/agricultural-economics/quizzes.json",

@@ -3,7 +3,7 @@
   "title": "Demographics and military power",
   "description": "Recruitable cohorts constrain personnel supply, alongside eligibility, wages and willingness to serve.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3975,
+  "estimatedMinutes": 18,
+  "wordCount": 3538,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/demographics-and-military-power/lessons/003.md",
       "sourceIds": [
-        "source-demographics-and-military-power-003",
-        "source-demographics-and-military-power-003-reading-1"
+        "source-demographics-and-military-power-003-p3-1",
+        "source-demographics-and-military-power-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -92,7 +92,10 @@
     "course-fertility-rates",
     "course-population-aging"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-labor-force-participation-a.png",
+    "shared-assets/p3-macro-labor-force-participation-b.png"
+  ],
   "sources": "courses/demographics-and-military-power/sources.json",
   "quizzes": "courses/demographics-and-military-power/quizzes.json",
   "guideId": "discipline-demographics"

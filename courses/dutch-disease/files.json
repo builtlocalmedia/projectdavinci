@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/dutch-disease/course.json",
-    "bytes": 3231,
-    "sha256": "0f5f93812924618c0af1132b133557a8d116d57f515ac0ce584b2ce27c2da614"
+    "bytes": 3501,
+    "sha256": "8d590a2b5bcd937578e33a0be72481ebacaf22614d6c18fa59baeb4dcaf7e7b6"
   },
   {
     "path": "courses/dutch-disease/lessons/001.md",
-    "bytes": 6667,
-    "sha256": "9fee539612d3681dd7aeb5c3e419e70f6da6d6ba2da169fe51a3a78c7c04d825"
+    "bytes": 4131,
+    "sha256": "07a7ce54cfea7774ec69181d588567e73485ec2982df81358010a90aff284e46"
   },
   {
     "path": "courses/dutch-disease/lessons/002.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/dutch-disease/lessons/003.md",
-    "bytes": 6715,
-    "sha256": "dfba0afd7606203f46529ed8970fc441c7df586e6166523e015fdc5c217b4cea"
+    "bytes": 4732,
+    "sha256": "fe18c9313d2322651f1a1eaa331545e3180bace5ef67c4c60537d4e75751f1ec"
   },
   {
     "path": "courses/dutch-disease/lessons/004.md",
-    "bytes": 6269,
-    "sha256": "92debb897bbb437562fcbc70858445549f93103807903c44555de02746aa97de"
+    "bytes": 5768,
+    "sha256": "bd6206cd12361d9b29b3752a7d2a5f091aa4fdb3351c07dec6b31971129f23ea"
   },
   {
     "path": "courses/dutch-disease/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/dutch-disease/sources.json",
-    "bytes": 2377,
-    "sha256": "1666ff72a5145af3843fee0a22e12941c3324babf58b005467385cc03805416f"
+    "bytes": 2233,
+    "sha256": "3520eeea7db77bef62c6538b456dd5ff2f9f55f86e57dfa05a2daf2e8fb3e46b"
   },
   {
     "path": "shared-assets/p1final-root-fx-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-root-fx-margin.png",
     "bytes": 64969,
     "sha256": "10dae758b5c3fc535145622264dc42c161a61dd65daff65b9a7ca6a4c8bab9ac"
+  },
+  {
+    "path": "shared-assets/p3-macro-dutch-disease-a.png",
+    "bytes": 74936,
+    "sha256": "c4fd594cac518af4dbbf957353a035357e2bde2201b2e9bb3ca85ca3c115a7ca"
+  },
+  {
+    "path": "shared-assets/p3-macro-dutch-disease-b.png",
+    "bytes": 63191,
+    "sha256": "42ffb272e924d408587f3b4588f423de3bc74ce1d4a85b936069f385096bac8d"
+  },
+  {
+    "path": "shared-assets/p3-macro-sovereign-wealth-funds-a.png",
+    "bytes": 60816,
+    "sha256": "c34d76bfcd5d0f043a6fa66729dfe9fecd944a8753329daa23359bfd41faed6f"
+  },
+  {
+    "path": "shared-assets/p3-macro-sovereign-wealth-funds-b.png",
+    "bytes": 63132,
+    "sha256": "4f1afe2816665323a9b87c9c5343dc8ac8e46ad51a2615d2986fc260431ec4e4"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-parts.png",
+    "bytes": 49180,
+    "sha256": "198a95702e42ada83776b8ca476bb480c64811cb87648f3199ed42e23c2fd14e"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-saving.png",
+    "bytes": 50028,
+    "sha256": "9f7b49a315d22e0fce2aa4761e2d86f595657102ae94cdbfe8a1cfb24cf49dd0"
   }
 ]

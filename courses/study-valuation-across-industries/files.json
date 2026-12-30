@@ -1,43 +1,43 @@
 [
   {
     "path": "courses/study-valuation-across-industries/course.json",
-    "bytes": 6995,
-    "sha256": "3d935ca13c831dade010b9da0ef1ae4400e6d9c161fe4252c292bb63a7a05e2a"
+    "bytes": 7364,
+    "sha256": "047fe2cce94058bcf01815456fa7914da0ac24893b9411c39d00cc9cc464dde7"
   },
   {
     "path": "courses/study-valuation-across-industries/lessons/001.md",
-    "bytes": 6443,
-    "sha256": "844d41253edcfa628abfc6d7ba3222a191fd18efc02f63412c7abaa822acda96"
+    "bytes": 4860,
+    "sha256": "e9290666f483f0ddf8c7c40467e3485d581da8d63987e66bcc11ab98f4e09109"
   },
   {
     "path": "courses/study-valuation-across-industries/lessons/002.md",
-    "bytes": 6584,
-    "sha256": "2274720618875dfef0cf74c69f7411ade00bcc521629ce273a7ede126f70aae8"
+    "bytes": 4883,
+    "sha256": "5b35282ef338cb1a6fe4a797504177f80d5472b9f62935e4e87483f2d3b018b4"
   },
   {
     "path": "courses/study-valuation-across-industries/lessons/003.md",
-    "bytes": 7206,
-    "sha256": "b8f982498bf4a9574c8c9fbe29256ddd0d19e660b0a53c878bfa8a7152851bc3"
+    "bytes": 4912,
+    "sha256": "e4026e5759e06e5edaec3c40162b77fc0a503a01d6d1b28d611f4d2c4ce0cde5"
   },
   {
     "path": "courses/study-valuation-across-industries/lessons/004.md",
-    "bytes": 6461,
-    "sha256": "28b2165e49cb388d4d7a99b88538ca4fa609cb654a588e33f78ebb499bdcf830"
+    "bytes": 5221,
+    "sha256": "462442c1c11d65b953a22a92ed9dbecca0ec53827a3147f3677ec6a1f7ad89fb"
   },
   {
     "path": "courses/study-valuation-across-industries/lessons/005.md",
-    "bytes": 6070,
-    "sha256": "f38cfb6da909d0faa1517c85c5111f37f21cbebb4638407dd38b1a6b3d51d1aa"
+    "bytes": 5069,
+    "sha256": "88da1be2d524ebe008311b047515e7047c2c3b0761379d31b4ab5925771e8efb"
   },
   {
     "path": "courses/study-valuation-across-industries/lessons/006.md",
-    "bytes": 6428,
-    "sha256": "7be8e867f2d3acf3648d4f189445f8cd751a830d57fb13dae17a33879da75a2e"
+    "bytes": 4740,
+    "sha256": "8e5fa6d2cada7bb39c0453f4f48314740d68caa15f489186bf8c86f799a11321"
   },
   {
     "path": "courses/study-valuation-across-industries/lessons/007.md",
-    "bytes": 6855,
-    "sha256": "76a5bcb8373b474261192dc47630f3444c3dff69e26a27aefab61f1a27d1b9ca"
+    "bytes": 5082,
+    "sha256": "3feb89a3dda9876069f1f08f24b2b098be2258b33723f06c52842a60f15d7ac9"
   },
   {
     "path": "courses/study-valuation-across-industries/quizzes.json",
@@ -46,7 +46,77 @@
   },
   {
     "path": "courses/study-valuation-across-industries/sources.json",
-    "bytes": 5396,
-    "sha256": "b552d3239105ea1c2c940cc07ca9025286e1e8c12877984f1e9e0e6a7be2cc51"
+    "bytes": 4535,
+    "sha256": "fcf60b52f4740421a4105b2901240cdad6f56b783d06baad4a0660147c2f19b1"
+  },
+  {
+    "path": "shared-assets/p3-corp-distress-recovery.png",
+    "bytes": 77765,
+    "sha256": "a4055eeb383c3e199cfd8e9330a06575a1dae79bd364d6156d1c08a13d12e08b"
+  },
+  {
+    "path": "shared-assets/p3-corp-distress-waterfall.png",
+    "bytes": 74458,
+    "sha256": "b227e9591b87f0d532b91d2fd86297545890eb81948dfbd9f88aaa2d87d078fe"
+  },
+  {
+    "path": "shared-assets/p3-corp-fundamental-drivers.png",
+    "bytes": 72966,
+    "sha256": "784926741955b5475c2812ea257e2fb0d099dffac8a23c8480ff18e7e48d40f6"
+  },
+  {
+    "path": "shared-assets/p3-corp-fundamental-map.png",
+    "bytes": 77059,
+    "sha256": "3fa073e6c4130ad6c07694faac9170b2527b42432e3f30276438d08b48e5c891"
+  },
+  {
+    "path": "shared-assets/p3-corp-growth-compound.png",
+    "bytes": 107870,
+    "sha256": "a78e4f9023f21c83e04ddcb459a5d471d960fc437b17d0afbcf95b2809428b20"
+  },
+  {
+    "path": "shared-assets/p3-corp-growth-increment.png",
+    "bytes": 67552,
+    "sha256": "226072a8651eeb122a5537992c4411123a9f280adad740317ab249f548716124"
+  },
+  {
+    "path": "shared-assets/p3-corp-reit-caprate.png",
+    "bytes": 68293,
+    "sha256": "01d1735950965a7d50a155af3827e41ff025a9f6c3adab02cb4a234fb65feff6"
+  },
+  {
+    "path": "shared-assets/p3-corp-reit-noi.png",
+    "bytes": 65186,
+    "sha256": "1d00ad134b723b8b1edba8b8dc454c3e300ed5fad68d3d21354bf48b6e122751"
+  },
+  {
+    "path": "shared-assets/p3-corp-saas-recognition.png",
+    "bytes": 122962,
+    "sha256": "e78ba28b6ed98cda8144fadba2904a3b532841325c270fe30876c36b9c7ef945"
+  },
+  {
+    "path": "shared-assets/p3-corp-saas-retention.png",
+    "bytes": 71068,
+    "sha256": "3c5e0b2bc5606b5c19050f096841e3a0ff0444921daaffe438422485992e3fb5"
+  },
+  {
+    "path": "shared-assets/p3-corp-semi-chain.png",
+    "bytes": 81564,
+    "sha256": "c95e42ca43563e6047b9ed0b8e508e897853d7a067fd2cba74dbc6a9abac34f8"
+  },
+  {
+    "path": "shared-assets/p3-corp-semi-yield.png",
+    "bytes": 78207,
+    "sha256": "5f48b4d1ab1f4017a02ce8e378f78dc79644cd38f12661236f4fbefc75aa183f"
+  },
+  {
+    "path": "shared-assets/p3-corp-sotp-bridge.png",
+    "bytes": 70109,
+    "sha256": "0ba621db62b24b4892dbde3123f13c1b61c783755805c6c926d19c2fe3d294d5"
+  },
+  {
+    "path": "shared-assets/p3-corp-sotp-segments.png",
+    "bytes": 72223,
+    "sha256": "cd3050152082756cfbd34423b669dcf828ba974f8056917150d5b35f132fa3a4"
   }
 ]

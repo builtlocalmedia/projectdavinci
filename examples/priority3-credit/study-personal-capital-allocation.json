@@ -1,0 +1,508 @@
+[
+  {
+    "key": "opportunity",
+    "lesson": "courses/study-personal-capital-allocation/lessons/001.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Feasible alternatives differ in uncertainty",
+        "labels": [
+          "Deposit",
+          "Business expansion"
+        ],
+        "series": [
+          [
+            "Illustrative expected annual return",
+            [
+              4,
+              10
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Expected return alone omits loss and illiquidity risk"
+      },
+      {
+        "kind": "bar",
+        "title": "Identical cash flows have different present values",
+        "labels": [
+          "4% discount",
+          "10% discount"
+        ],
+        "series": [
+          [
+            "Present value of receipts",
+            [
+              103.735,
+              95.455
+            ]
+          ],
+          [
+            "Initial cost",
+            [
+              100,
+              100
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "compound",
+    "lesson": "courses/study-personal-capital-allocation/lessons/002.md",
+    "figures": [
+      {
+        "kind": "line",
+        "title": "Earnings on earnings accumulate over time",
+        "labels": [
+          "0",
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "series": [
+          [
+            "6% compound",
+            [
+              10.0,
+              13.38,
+              17.91,
+              23.97,
+              32.07
+            ]
+          ],
+          [
+            "6% simple",
+            [
+              10.0,
+              13.0,
+              16.0,
+              19.0,
+              22.0
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "Equal contributions, unequal time to compound",
+        "labels": [
+          "$2k \u00d7 20 years",
+          "$4k \u00d7 last 10 years"
+        ],
+        "series": [
+          [
+            "Ending balance",
+            [
+              73.571,
+              52.723
+            ]
+          ],
+          [
+            "Total contributions",
+            [
+              40,
+              40
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "realrate",
+    "lesson": "courses/study-personal-capital-allocation/lessons/003.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Purchasing power depends on realized inflation",
+        "labels": [
+          "2% inflation",
+          "5% inflation",
+          "8% inflation"
+        ],
+        "series": [
+          [
+            "Nominal return",
+            [
+              5,
+              5,
+              5
+            ]
+          ],
+          [
+            "Real return",
+            [
+              2.94,
+              0,
+              -2.78
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "The same nominal rate can become more restrictive",
+        "labels": [
+          "Expected inflation 4%",
+          "Expected inflation 1%"
+        ],
+        "series": [
+          [
+            "Nominal rate",
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            "Expected real rate",
+            [
+              0.96,
+              3.96
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "allocation",
+    "lesson": "courses/study-personal-capital-allocation/lessons/004.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Weights determine sensitivity to different returns",
+        "labels": [
+          "70% stock / 30% bonds",
+          "30% stock / 70% bonds"
+        ],
+        "series": [
+          [
+            "Stocks \u221225%; bonds +5%",
+            [
+              -16,
+              -4
+            ]
+          ],
+          [
+            "Stocks +25%; bonds \u22125%",
+            [
+              16,
+              4
+            ]
+          ]
+        ],
+        "ylabel": "Portfolio return (%)",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "stack",
+        "title": "Relative returns create allocation drift",
+        "labels": [
+          "Start",
+          "After stock rise",
+          "Rebalanced"
+        ],
+        "series": [
+          [
+            "Stock",
+            [
+              60,
+              78,
+              70.8
+            ]
+          ],
+          [
+            "Bonds",
+            [
+              40,
+              40,
+              47.2
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "diversify",
+    "lesson": "courses/study-personal-capital-allocation/lessons/005.md",
+    "figures": [
+      {
+        "kind": "line",
+        "title": "Correlation changes portfolio volatility",
+        "labels": [
+          "\u22120.5",
+          "0",
+          "+0.5",
+          "+1"
+        ],
+        "series": [
+          [
+            "Two equal 20%-volatile assets",
+            [
+              10,
+              14.14,
+              17.32,
+              20
+            ]
+          ]
+        ],
+        "ylabel": "Annual volatility (%)",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "Diversification limits unique, not shared losses",
+        "labels": [
+          "One issuer fails",
+          "All issuers fall 25%"
+        ],
+        "series": [
+          [
+            "Concentrated loss",
+            [
+              100,
+              25
+            ]
+          ],
+          [
+            "Four equal holdings loss",
+            [
+              25,
+              25
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Hypothetical $100,000 portfolio"
+      }
+    ]
+  },
+  {
+    "key": "restricted",
+    "lesson": "courses/study-personal-capital-allocation/lessons/006.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Vesting dates fix different delivered values",
+        "labels": [
+          "Year 1",
+          "Year 2",
+          "Year 3",
+          "Year 4"
+        ],
+        "series": [
+          [
+            "100 units each, at assumed share price",
+            [
+              4500,
+              6000,
+              3000,
+              7000
+            ]
+          ]
+        ],
+        "ylabel": "Gross award value ($)",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "stack",
+        "title": "Employer equity concentrates financial exposure",
+        "labels": [
+          "Initial",
+          "Employer stock \u221240%"
+        ],
+        "series": [
+          [
+            "Other assets",
+            [
+              200,
+              200
+            ]
+          ],
+          [
+            "Employer shares",
+            [
+              100,
+              60
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "options",
+    "lesson": "courses/study-personal-capital-allocation/lessons/007.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Option intrinsic value is nonlinear",
+        "labels": [
+          "$20",
+          "$30",
+          "$40",
+          "$45",
+          "$60"
+        ],
+        "series": [
+          [
+            "1,000 options, $30 strike ($k)",
+            [
+              0,
+              0,
+              10,
+              15,
+              30
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Selected share-price scenarios \u2022 $30 strike \u2022 illustrative"
+      },
+      {
+        "kind": "bar",
+        "title": "Exercised shares have independent price risk",
+        "labels": [
+          "Cash exercise cost",
+          "Value at exercise",
+          "Value after decline"
+        ],
+        "series": [
+          [
+            "Amount",
+            [
+              30,
+              45,
+              20
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "independence",
+    "lesson": "courses/study-personal-capital-allocation/lessons/008.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "The same spending gap implies different model capital",
+        "labels": [
+          "3% initial draw",
+          "4% initial draw",
+          "5% initial draw"
+        ],
+        "series": [
+          [
+            "Capital for $40k annual gap",
+            [
+              1.333,
+              1,
+              0.8
+            ]
+          ]
+        ],
+        "ylabel": "$ million",
+        "subtitle": "Pure arithmetic sensitivity \u2022 not sustainable withdrawal guidance"
+      },
+      {
+        "kind": "line",
+        "title": "Withdrawal timing makes return order matter",
+        "labels": [
+          "Start",
+          "Year 1",
+          "Year 2"
+        ],
+        "series": [
+          [
+            "Loss first",
+            [
+              100,
+              70,
+              77.5
+            ]
+          ],
+          [
+            "Gain first",
+            [
+              100,
+              115,
+              82
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Assumed $10k year-end withdrawal; return sequence reversed"
+      }
+    ]
+  },
+  {
+    "key": "taxeff",
+    "lesson": "courses/study-personal-capital-allocation/lessons/009.md",
+    "figures": [
+      {
+        "kind": "stack",
+        "title": "Sale proceeds are not the taxable gain",
+        "labels": [
+          "$13k sale proceeds"
+        ],
+        "series": [
+          [
+            "Illustrative basis",
+            [
+              10000
+            ]
+          ],
+          [
+            "Gain before adjustments",
+            [
+              3000
+            ]
+          ]
+        ],
+        "ylabel": "Dollars",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "Timing changes the after-tax compounding result",
+        "labels": [
+          "Tax each year",
+          "Tax gains at sale"
+        ],
+        "series": [
+          [
+            "After-tax terminal value",
+            [
+              24.117,
+              26.554
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Hypothetical 6% growth, 25% tax on modeled gain"
+      }
+    ]
+  }
+]

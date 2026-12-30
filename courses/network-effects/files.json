@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/network-effects/course.json",
-    "bytes": 3128,
-    "sha256": "873854ee65f0559c1d83cc24c2b3974dc8ed3814603c55e9a18b1e781431b8a1"
+    "bytes": 3221,
+    "sha256": "67c9365518e932ad9d8a63f4a55600b22054391487fa73cefab1f82a6093beae"
   },
   {
     "path": "courses/network-effects/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/network-effects/lessons/003.md",
-    "bytes": 6634,
-    "sha256": "7580a85b2f1da1c49ba6fc18266583ba0e8e346e39f31872e254e2c50550b1f2"
+    "bytes": 5537,
+    "sha256": "a6394f8b83b08aeb87f116ea730149260b4a810a13368b512b41d6bb611ce585"
   },
   {
     "path": "courses/network-effects/lessons/004.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/network-effects/sources.json",
-    "bytes": 1837,
-    "sha256": "7663479a6184c1d6b7d7b818fc46fe4ea8cf1cbecb0cba086062378c31bbefee"
+    "bytes": 1864,
+    "sha256": "d680863999c598c28cd6171753d8e3a06e009086a4bad74926b4e45cb658806f"
+  },
+  {
+    "path": "shared-assets/p3-macro-swift-layers.png",
+    "bytes": 67843,
+    "sha256": "39c307aa85c24bf097245bedb114aeec04ee3903fcda4a25273ec4a43d22f437"
+  },
+  {
+    "path": "shared-assets/p3-macro-swift-net.png",
+    "bytes": 48008,
+    "sha256": "f427435ba141640fab2536cf2adae00fd5609b8ff2b26109164b5633c01928b0"
   }
 ]

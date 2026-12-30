@@ -3,7 +3,7 @@
   "title": "Age of exploration",
   "description": "Ocean voyages connected markets through navigation, state finance, conquest and coerced labor.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-world-history"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4097,
+  "estimatedMinutes": 19,
+  "wordCount": 3657,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -77,8 +77,7 @@
       "title": "Comparative advantage",
       "markdown": "courses/age-of-exploration/lessons/004.md",
       "sourceIds": [
-        "source-age-of-exploration-004",
-        "source-age-of-exploration-004-reading-1"
+        "source-age-of-exploration-004-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-comparative-advantage",
@@ -93,7 +92,10 @@
     "course-industrial-revolution",
     "course-british-empire"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-comparative-advantage-a.png",
+    "shared-assets/p3-macro-comparative-advantage-b.png"
+  ],
   "sources": "courses/age-of-exploration/sources.json",
   "quizzes": "courses/age-of-exploration/quizzes.json",
   "guideId": "discipline-world-history"

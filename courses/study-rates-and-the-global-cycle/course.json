@@ -3,7 +3,7 @@
   "title": "Rates and the global cycle",
   "description": "Read policy surprises through the yield curve, credit conditions, capital flows and exchange rates.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 10,
   "lessonCount": 10,
-  "estimatedMinutes": 50,
-  "wordCount": 9849,
+  "estimatedMinutes": 36,
+  "wordCount": 7142,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -102,7 +102,10 @@
       "title": "Federal Open Market Committee",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/001.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-001-1"
+        "source-study-rates-and-the-global-cycle-001-p3-1",
+        "source-study-rates-and-the-global-cycle-001-p3-2",
+        "source-study-rates-and-the-global-cycle-001-p3-3",
+        "source-study-rates-and-the-global-cycle-001-p3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -116,7 +119,8 @@
       "title": "Yield curve",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/002.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-002-1"
+        "source-study-rates-and-the-global-cycle-002-p3-1",
+        "source-study-rates-and-the-global-cycle-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -130,7 +134,8 @@
       "title": "Bond duration",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/003.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-003-1"
+        "source-study-rates-and-the-global-cycle-003-p3-1",
+        "source-study-rates-and-the-global-cycle-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -144,7 +149,8 @@
       "title": "Inflation expectations",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/004.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-004-1"
+        "source-study-rates-and-the-global-cycle-004-p3-1",
+        "source-study-rates-and-the-global-cycle-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -158,8 +164,9 @@
       "title": "Monetary transmission mechanism",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/005.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-005-1",
-        "source-study-rates-and-the-global-cycle-005-2"
+        "source-study-rates-and-the-global-cycle-005-p3-1",
+        "source-study-rates-and-the-global-cycle-005-p3-2",
+        "source-study-rates-and-the-global-cycle-005-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -173,8 +180,8 @@
       "title": "Credit cycle",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/006.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-006-1",
-        "source-study-rates-and-the-global-cycle-006-2"
+        "source-study-rates-and-the-global-cycle-006-p3-1",
+        "source-study-rates-and-the-global-cycle-006-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -188,7 +195,9 @@
       "title": "Recession",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/007.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-007-1"
+        "source-study-rates-and-the-global-cycle-007-p3-1",
+        "source-study-rates-and-the-global-cycle-007-p3-2",
+        "source-study-rates-and-the-global-cycle-007-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -202,7 +211,8 @@
       "title": "Sovereign default",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/008.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-008-1"
+        "source-study-rates-and-the-global-cycle-008-p3-1",
+        "source-study-rates-and-the-global-cycle-008-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -216,8 +226,8 @@
       "title": "Capital flight",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/009.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-009-1",
-        "source-study-rates-and-the-global-cycle-009-2"
+        "source-study-rates-and-the-global-cycle-009-p3-1",
+        "source-study-rates-and-the-global-cycle-009-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -231,7 +241,9 @@
       "title": "Carry (investment)",
       "markdown": "courses/study-rates-and-the-global-cycle/lessons/010.md",
       "sourceIds": [
-        "source-study-rates-and-the-global-cycle-010-1"
+        "source-study-rates-and-the-global-cycle-010-p3-1",
+        "source-study-rates-and-the-global-cycle-010-p3-2",
+        "source-study-rates-and-the-global-cycle-010-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-rates-and-the-global-cycle",
@@ -245,7 +257,28 @@
     "course-study-valuation-across-industries",
     "course-study-event-driven-investing"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-credit-fomc-1.png",
+    "shared-assets/p3-credit-fomc-2.png",
+    "shared-assets/p3-credit-curve-1.png",
+    "shared-assets/p3-credit-curve-2.png",
+    "shared-assets/p3-credit-duration-1.png",
+    "shared-assets/p3-credit-duration-2.png",
+    "shared-assets/p3-credit-expect-1.png",
+    "shared-assets/p3-credit-expect-2.png",
+    "shared-assets/p3-credit-transmit-1.png",
+    "shared-assets/p3-credit-transmit-2.png",
+    "shared-assets/p3-credit-creditcycle-1.png",
+    "shared-assets/p3-credit-creditcycle-2.png",
+    "shared-assets/p3-credit-recession-1.png",
+    "shared-assets/p3-credit-recession-2.png",
+    "shared-assets/p3-credit-sovereign-1.png",
+    "shared-assets/p3-credit-sovereign-2.png",
+    "shared-assets/p3-credit-flight-1.png",
+    "shared-assets/p3-credit-flight-2.png",
+    "shared-assets/p3-credit-carry-1.png",
+    "shared-assets/p3-credit-carry-2.png"
+  ],
   "sources": "courses/study-rates-and-the-global-cycle/sources.json",
   "quizzes": "courses/study-rates-and-the-global-cycle/quizzes.json",
   "guideId": "discipline-global-finance"

@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/banking-crises/course.json",
-    "bytes": 3138,
-    "sha256": "0f9b218c89a6c97232527c80a3f0868eb3479cdae7bb58f1905eb0bbd6546eb6"
+    "bytes": 3549,
+    "sha256": "01a014592667237f526442c85cdd8dd31cf21dea1b69d0ed5d163898b636e4e2"
   },
   {
     "path": "courses/banking-crises/lessons/001.md",
-    "bytes": 6261,
-    "sha256": "5e40d53e90412944e0dd2c06f0dfde0affee1738f7850e31fbd88269bd7bce36"
+    "bytes": 4626,
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2"
   },
   {
     "path": "courses/banking-crises/lessons/002.md",
-    "bytes": 6508,
-    "sha256": "a6a05dacf51b4d3073145ba7fb6aaf6278c64d8323acaaf3f99d6c33a18db07c"
+    "bytes": 6225,
+    "sha256": "de66a79ae7f3e0ed4a5971e4f30d78f588b9b50f6b0636fbb93a2cd17e55fdd5"
   },
   {
     "path": "courses/banking-crises/lessons/003.md",
-    "bytes": 6606,
-    "sha256": "8fda9fc92073f9e01484b24b5c9d566b8edce36248a3cc53eee9c248e514abf6"
+    "bytes": 6669,
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a"
   },
   {
     "path": "courses/banking-crises/lessons/004.md",
-    "bytes": 6460,
-    "sha256": "905bbf5c05712be4ba094189ce22687681a166bbe9178ff4e360baa2e5658b2d"
+    "bytes": 5780,
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4"
   },
   {
     "path": "courses/banking-crises/quizzes.json",
@@ -31,12 +31,47 @@
   },
   {
     "path": "courses/banking-crises/sources.json",
-    "bytes": 1875,
-    "sha256": "1f373dfcd8e758f7c11bc27c42aab45d5fd1de7bb7d413177edaad70b99f7205"
+    "bytes": 2335,
+    "sha256": "c6460ac07e25a1ecb2c7c780b0b1b146ac3ad95c49bd4f6aaf2c14ee51fa0619"
   },
   {
-    "path": "shared-assets/pdv-155.png",
-    "bytes": 32454,
-    "sha256": "5a468a1d31e86129e9a61bb57fcd112cba0a76991ef8aa2d3c80ff5dece858bb"
+    "path": "shared-assets/p3-macro-bank-origination.png",
+    "bytes": 51424,
+    "sha256": "c9b57c338614de0fe902a31382d75398f7ba707895715616f55186ac95b171db"
+  },
+  {
+    "path": "shared-assets/p3-macro-bank-settlement.png",
+    "bytes": 65733,
+    "sha256": "e8e8446396bccd025630cd434f7a874f8574d1fe5a8320b216649ae7130ce57a"
+  },
+  {
+    "path": "shared-assets/p3-macro-banking-crises-a.png",
+    "bytes": 54704,
+    "sha256": "cb630744bfd1dba0d1bfffff520e1954a6202ec077c4825e4e85cd1f3a4020f7"
+  },
+  {
+    "path": "shared-assets/p3-macro-banking-crises-b.png",
+    "bytes": 73550,
+    "sha256": "27e6aaaa96382481b2f74b4306dd9ca7b96e3d49763e415af3120220ac9cce8c"
+  },
+  {
+    "path": "shared-assets/p3-macro-central-balance.png",
+    "bytes": 55119,
+    "sha256": "d0c99031f825748d1871ecb8e9177770b0bc61870ca84fc138b8fb416eb037c8"
+  },
+  {
+    "path": "shared-assets/p3-macro-central-functions.png",
+    "bytes": 61569,
+    "sha256": "00110dfa327617be506a7fc115c928fcf1823a4329a978f5143c179820da5047"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-cash.png",
+    "bytes": 50369,
+    "sha256": "9fb035d5edc2e50c45c2c57f52319ba0621148a9ff310c2f90cfb5518a267043"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-price.png",
+    "bytes": 54198,
+    "sha256": "6dda2a2f7fc007812c18760f3861ade2223626d271956b83e023173d6354dc7f"
   }
 ]

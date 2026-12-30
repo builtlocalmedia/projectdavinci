@@ -3,7 +3,7 @@
   "title": "Economic warfare",
   "description": "Economic pressure aims to change incentives by restricting access to markets or inputs.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4110,
+  "estimatedMinutes": 17,
+  "wordCount": 3369,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,7 @@
       "title": "Economic warfare",
       "markdown": "courses/economic-warfare/lessons/001.md",
       "sourceIds": [
-        "source-economic-warfare-001",
-        "source-economic-warfare-001-reading-1"
+        "source-economic-warfare-001-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-warfare",
@@ -61,8 +60,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/economic-warfare/lessons/003.md",
       "sourceIds": [
-        "source-economic-warfare-003",
-        "source-economic-warfare-003-reading-1"
+        "source-economic-warfare-003-p3-1",
+        "source-economic-warfare-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -97,7 +96,11 @@
     "shared-assets/p1final-semi-controls-channels.png",
     "shared-assets/p1final-semi-controls-stock.png",
     "shared-assets/p2-ext-sanctions-channels.png",
-    "shared-assets/p2-ext-sanctions-revenue.png"
+    "shared-assets/p2-ext-sanctions-revenue.png",
+    "shared-assets/p3-macro-economic-warfare-a.png",
+    "shared-assets/p3-macro-economic-warfare-b.png",
+    "shared-assets/p3-macro-swift-layers.png",
+    "shared-assets/p3-macro-swift-net.png"
   ],
   "sources": "courses/economic-warfare/sources.json",
   "quizzes": "courses/economic-warfare/quizzes.json",

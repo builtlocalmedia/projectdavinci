@@ -3,7 +3,7 @@
   "title": "Private equity",
   "description": "Buyout funds combine equity with borrowed funds to acquire businesses.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4047,
+  "estimatedMinutes": 16,
+  "wordCount": 3124,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Private equity",
       "markdown": "courses/private-equity/lessons/001.md",
       "sourceIds": [
-        "source-private-equity-001",
-        "source-private-equity-001-reading-1"
+        "source-private-equity-001-p3-1",
+        "source-private-equity-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-private-equity",
@@ -46,8 +46,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/private-equity/lessons/002.md",
       "sourceIds": [
-        "source-private-equity-002",
-        "source-private-equity-002-reading-1"
+        "source-private-equity-002-p3-1",
+        "source-private-equity-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -61,8 +61,8 @@
       "title": "Banking crises",
       "markdown": "courses/private-equity/lessons/003.md",
       "sourceIds": [
-        "source-private-equity-003",
-        "source-private-equity-003-reading-1"
+        "source-private-equity-003-p3-1",
+        "source-private-equity-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",
@@ -93,10 +93,14 @@
     "course-productivity-and-growth"
   ],
   "assets": [
-    "shared-assets/pdv-167.png",
-    "shared-assets/pdv-155.png",
     "shared-assets/p2-ext-productivity-loaves.png",
-    "shared-assets/p2-ext-productivity-growth.png"
+    "shared-assets/p2-ext-productivity-growth.png",
+    "shared-assets/p3-macro-private-equity-a.png",
+    "shared-assets/p3-macro-private-equity-b.png",
+    "shared-assets/p3-macro-treasury-cash.png",
+    "shared-assets/p3-macro-treasury-price.png",
+    "shared-assets/p3-macro-banking-crises-a.png",
+    "shared-assets/p3-macro-banking-crises-b.png"
   ],
   "sources": "courses/private-equity/sources.json",
   "quizzes": "courses/private-equity/quizzes.json",

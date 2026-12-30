@@ -3,7 +3,7 @@
   "title": "Real estate credit and leverage",
   "description": "Work through commercial coverage, draw schedules, bridge loans and collateral calls.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 40,
-  "wordCount": 7886,
+  "estimatedMinutes": 30,
+  "wordCount": 5811,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,7 +88,8 @@
       "title": "Commercial mortgage",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/001.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-001-1"
+        "source-study-real-estate-credit-and-leverage-001-p3-1",
+        "source-study-real-estate-credit-and-leverage-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -102,7 +103,8 @@
       "title": "Construction draws and the financing gap",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/002.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-002-1"
+        "source-study-real-estate-credit-and-leverage-002-p3-1",
+        "source-study-real-estate-credit-and-leverage-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -116,7 +118,8 @@
       "title": "Bridge loan",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/003.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-003-1"
+        "source-study-real-estate-credit-and-leverage-003-p3-1",
+        "source-study-real-estate-credit-and-leverage-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -130,7 +133,8 @@
       "title": "Home equity line of credit",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/004.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-004-1"
+        "source-study-real-estate-credit-and-leverage-004-p3-1",
+        "source-study-real-estate-credit-and-leverage-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -144,8 +148,8 @@
       "title": "Debt service coverage ratio",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/005.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-005-1",
-        "source-study-real-estate-credit-and-leverage-005-2"
+        "source-study-real-estate-credit-and-leverage-005-p3-1",
+        "source-study-real-estate-credit-and-leverage-005-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -159,7 +163,9 @@
       "title": "Leverage (finance)",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/006.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-006-1"
+        "source-study-real-estate-credit-and-leverage-006-p3-1",
+        "source-study-real-estate-credit-and-leverage-006-p3-2",
+        "source-study-real-estate-credit-and-leverage-006-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -173,8 +179,9 @@
       "title": "Loans secured by a portfolio",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/007.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-007-1",
-        "source-study-real-estate-credit-and-leverage-007-2"
+        "source-study-real-estate-credit-and-leverage-007-p3-1",
+        "source-study-real-estate-credit-and-leverage-007-p3-2",
+        "source-study-real-estate-credit-and-leverage-007-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -188,8 +195,8 @@
       "title": "Negative equity",
       "markdown": "courses/study-real-estate-credit-and-leverage/lessons/008.md",
       "sourceIds": [
-        "source-study-real-estate-credit-and-leverage-008-1",
-        "source-study-real-estate-credit-and-leverage-008-2"
+        "source-study-real-estate-credit-and-leverage-008-p3-1",
+        "source-study-real-estate-credit-and-leverage-008-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-real-estate-credit-and-leverage",
@@ -203,7 +210,24 @@
     "course-study-borrowing-against-a-home",
     "course-study-personal-capital-allocation"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-credit-commercial-1.png",
+    "shared-assets/p3-credit-commercial-2.png",
+    "shared-assets/p3-credit-construction-1.png",
+    "shared-assets/p3-credit-construction-2.png",
+    "shared-assets/p3-credit-bridge-1.png",
+    "shared-assets/p3-credit-bridge-2.png",
+    "shared-assets/p3-credit-heloc-1.png",
+    "shared-assets/p3-credit-heloc-2.png",
+    "shared-assets/p3-credit-dscr-1.png",
+    "shared-assets/p3-credit-dscr-2.png",
+    "shared-assets/p3-credit-leverage-1.png",
+    "shared-assets/p3-credit-leverage-2.png",
+    "shared-assets/p3-credit-portfolio-1.png",
+    "shared-assets/p3-credit-portfolio-2.png",
+    "shared-assets/p3-credit-negative-1.png",
+    "shared-assets/p3-credit-negative-2.png"
+  ],
   "sources": "courses/study-real-estate-credit-and-leverage/sources.json",
   "quizzes": "courses/study-real-estate-credit-and-leverage/quizzes.json",
   "guideId": "discipline-global-finance"

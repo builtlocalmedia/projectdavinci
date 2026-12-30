@@ -1,0 +1,518 @@
+[
+  {
+    "type": "flow",
+    "title": "An option separates right from obligation",
+    "nodes": [
+      "Buyer pays\npremium",
+      "Buyer owns\nconditional right",
+      "Seller accepts\nobligation",
+      "Exercise / expiration\nsettles contract"
+    ],
+    "note": "A call grants purchase rights; a put grants sale rights.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-001-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Buyer net profit at expiration",
+    "x": [
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "series": [
+      {
+        "name": "Call",
+        "y": [
+          -3,
+          -3,
+          -3,
+          -3,
+          7,
+          17,
+          27
+        ]
+      },
+      {
+        "name": "Put",
+        "y": [
+          27,
+          17,
+          7,
+          -3,
+          -3,
+          -3,
+          -3
+        ]
+      }
+    ],
+    "xlabel": "Stock at expiration ($)",
+    "ylabel": "Profit per share ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-001-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Illustrative short hedge on 5,000 bushels",
+    "x": [
+      4.2,
+      5,
+      5.8
+    ],
+    "series": [
+      {
+        "name": "Cash crop",
+        "y": [
+          21000,
+          25000,
+          29000
+        ]
+      },
+      {
+        "name": "Futures P&L",
+        "y": [
+          4000,
+          0,
+          -4000
+        ]
+      },
+      {
+        "name": "Combined",
+        "y": [
+          25000,
+          25000,
+          25000
+        ]
+      }
+    ],
+    "xlabel": "Harvest cash and futures price ($)",
+    "ylabel": "Gross dollars",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-002-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "Cleared futures lifecycle",
+    "nodes": [
+      "Exchange trade\nstandard contract",
+      "Clearinghouse\ncollects margin",
+      "Daily settlement\ncredits / debits",
+      "Offset or settle\nat maturity"
+    ],
+    "note": "Collateral is performance assurance, not a purchase deposit.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-002-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Long put versus short put at expiration",
+    "x": [
+      0,
+      30,
+      60,
+      86,
+      90,
+      100,
+      120
+    ],
+    "series": [
+      {
+        "name": "Buyer",
+        "y": [
+          86,
+          56,
+          26,
+          0,
+          -4,
+          -4,
+          -4
+        ]
+      },
+      {
+        "name": "Seller",
+        "y": [
+          -86,
+          -56,
+          -26,
+          0,
+          4,
+          4,
+          4
+        ]
+      }
+    ],
+    "xlabel": "Stock at expiration ($)",
+    "ylabel": "Net result per share ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-003-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Protective put establishes a floor",
+    "x": [
+      40,
+      60,
+      80,
+      90,
+      100,
+      120,
+      140
+    ],
+    "series": [
+      {
+        "name": "Stock only",
+        "y": [
+          -60,
+          -40,
+          -20,
+          -10,
+          0,
+          20,
+          40
+        ]
+      },
+      {
+        "name": "Stock plus put",
+        "y": [
+          -14,
+          -14,
+          -14,
+          -14,
+          -4,
+          16,
+          36
+        ]
+      }
+    ],
+    "xlabel": "Stock at expiration ($)",
+    "ylabel": "Net result per share ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-003-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Long call payoff after premium",
+    "x": [
+      60,
+      80,
+      100,
+      105,
+      110,
+      130,
+      150
+    ],
+    "series": [
+      {
+        "name": "Long call",
+        "y": [
+          -5,
+          -5,
+          -5,
+          -5,
+          0,
+          20,
+          40
+        ]
+      },
+      {
+        "name": "Short call",
+        "y": [
+          5,
+          5,
+          5,
+          5,
+          0,
+          -20,
+          -40
+        ]
+      }
+    ],
+    "xlabel": "Stock at expiration ($)",
+    "ylabel": "Net result per share ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-004-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Covered call compared with owning stock",
+    "x": [
+      60,
+      80,
+      100,
+      105,
+      110,
+      130,
+      150
+    ],
+    "series": [
+      {
+        "name": "Stock only",
+        "y": [
+          -40,
+          -20,
+          0,
+          5,
+          10,
+          30,
+          50
+        ]
+      },
+      {
+        "name": "Covered call",
+        "y": [
+          -35,
+          -15,
+          5,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    ],
+    "xlabel": "Stock at expiration ($)",
+    "ylabel": "Net result per share ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-004-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Inverting a pricing model",
+    "nodes": [
+      "Observed premium",
+      "Strike, term, rates,\nunderlying price",
+      "Adjust volatility\ninput in model",
+      "Model price matches\nmarket price"
+    ],
+    "note": "Volatility is inferred, not directly observed.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-005-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Illustrative implied volatility by strike",
+    "x": [
+      75,
+      85,
+      95,
+      100,
+      105,
+      115,
+      125
+    ],
+    "series": [
+      {
+        "name": "1 month",
+        "y": [
+          36,
+          31,
+          26,
+          24,
+          23,
+          24,
+          26
+        ]
+      },
+      {
+        "name": "3 months",
+        "y": [
+          32,
+          29,
+          26,
+          25,
+          25,
+          26,
+          28
+        ]
+      }
+    ],
+    "xlabel": "Strike ($)",
+    "ylabel": "Annualized implied volatility (%)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-005-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Same mean return, different dispersion",
+    "x": [
+      "Day 1",
+      "Day 2",
+      "Day 3",
+      "Day 4"
+    ],
+    "series": [
+      {
+        "name": "Series A",
+        "y": [
+          -2,
+          2,
+          -2,
+          2
+        ]
+      },
+      {
+        "name": "Series B",
+        "y": [
+          -0.5,
+          0.5,
+          -0.5,
+          0.5
+        ]
+      }
+    ],
+    "xlabel": "Observation",
+    "ylabel": "Daily return (%)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-006-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Identical ending value, different journey",
+    "x": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "series": [
+      {
+        "name": "Stable",
+        "y": [
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Variable",
+        "y": [
+          100,
+          70,
+          110,
+          100
+        ]
+      }
+    ],
+    "xlabel": "Period",
+    "ylabel": "Asset value ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-006-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Equity ratios with fixed $5,000 loan",
+    "x": [
+      5000,
+      6000,
+      7000,
+      7142.86,
+      8000,
+      10000,
+      12000
+    ],
+    "series": [
+      {
+        "name": "Equity ratio",
+        "y": [
+          0,
+          16.67,
+          28.57,
+          30,
+          37.5,
+          50,
+          58.33
+        ]
+      },
+      {
+        "name": "Requirement",
+        "y": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    ],
+    "xlabel": "Current stock value ($)",
+    "ylabel": "Equity (%)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-007-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "Forced margin liquidation feedback",
+    "nodes": [
+      "Asset value falls",
+      "Equity ratio\nfalls below rule",
+      "Broker may demand\nfunds or liquidate",
+      "Sales can put\npressure on price"
+    ],
+    "note": "Timing and liquidity can defeat an otherwise sound longer-term thesis.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-007-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Idealized expiration protection",
+    "x": [
+      50,
+      70,
+      80,
+      90,
+      100,
+      110,
+      130
+    ],
+    "series": [
+      {
+        "name": "Unhedged value",
+        "y": [
+          50,
+          70,
+          80,
+          90,
+          100,
+          110,
+          130
+        ]
+      },
+      {
+        "name": "With matching put",
+        "y": [
+          90,
+          90,
+          90,
+          90,
+          100,
+          110,
+          130
+        ]
+      }
+    ],
+    "xlabel": "Portfolio market value ($000)",
+    "ylabel": "Ending asset and option value ($000)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-008-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "Dynamic insurance when prices fall",
+    "nodes": [
+      "Risky exposure\nloses value",
+      "Cushion above\nfloor shrinks",
+      "Rule requires\nselling risk",
+      "Concurrent selling\ncan deepen fall"
+    ],
+    "note": "Protection is conditional on execution before a gap through the floor.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-derivatives-and-portfolio-risk-008-b.png"
+  }
+]

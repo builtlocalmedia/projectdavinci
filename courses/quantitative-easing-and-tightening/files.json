@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/quantitative-easing-and-tightening/course.json",
-    "bytes": 3629,
-    "sha256": "b9cb933d32fa8d4d3a0dc46d60d654ced32cd2ee96c9aa401e4afa4113ffb676"
+    "bytes": 4040,
+    "sha256": "8879dd433b00d151071bc0b7438496f2fdf8bb4d1186aebdb22e79944c0741af"
   },
   {
     "path": "courses/quantitative-easing-and-tightening/lessons/001.md",
-    "bytes": 6770,
-    "sha256": "c628fa434459862110117c25a2d0a233efba152cd083a22ca0e95e285bff1cd7"
+    "bytes": 6088,
+    "sha256": "162a4bf6a9fd6306c662f447c6a59c10d344841651c7344a98cfa4d3c5424438"
   },
   {
     "path": "courses/quantitative-easing-and-tightening/lessons/002.md",
-    "bytes": 6606,
-    "sha256": "8fda9fc92073f9e01484b24b5c9d566b8edce36248a3cc53eee9c248e514abf6"
+    "bytes": 6669,
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a"
   },
   {
     "path": "courses/quantitative-easing-and-tightening/lessons/003.md",
-    "bytes": 6460,
-    "sha256": "905bbf5c05712be4ba094189ce22687681a166bbe9178ff4e360baa2e5658b2d"
+    "bytes": 5780,
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4"
   },
   {
     "path": "courses/quantitative-easing-and-tightening/lessons/004.md",
-    "bytes": 6957,
-    "sha256": "40dd253d7d87fe850242fa36422c5eee59cc9ba4de7306f70e2bf84130de01c1"
+    "bytes": 5954,
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad"
   },
   {
     "path": "courses/quantitative-easing-and-tightening/quizzes.json",
@@ -31,12 +31,47 @@
   },
   {
     "path": "courses/quantitative-easing-and-tightening/sources.json",
-    "bytes": 2161,
-    "sha256": "253bb0e4e7c3fac567096300fce2fbc2979cb6e944d0141de3799f89161e0ef8"
+    "bytes": 2748,
+    "sha256": "15ec4e54769fa3d0801b31d082f71ead934720c4ca70be7ece25791ccbdf779c"
   },
   {
-    "path": "shared-assets/pdv-155.png",
-    "bytes": 32454,
-    "sha256": "5a468a1d31e86129e9a61bb57fcd112cba0a76991ef8aa2d3c80ff5dece858bb"
+    "path": "shared-assets/p3-macro-central-balance.png",
+    "bytes": 55119,
+    "sha256": "d0c99031f825748d1871ecb8e9177770b0bc61870ca84fc138b8fb416eb037c8"
+  },
+  {
+    "path": "shared-assets/p3-macro-central-functions.png",
+    "bytes": 61569,
+    "sha256": "00110dfa327617be506a7fc115c928fcf1823a4329a978f5143c179820da5047"
+  },
+  {
+    "path": "shared-assets/p3-macro-policy-chain.png",
+    "bytes": 69984,
+    "sha256": "ffa8dae95f745661b1f4010887f94716609eb55dad12330b86f97584743b995f"
+  },
+  {
+    "path": "shared-assets/p3-macro-policy-project.png",
+    "bytes": 53363,
+    "sha256": "2ec639ab961748fdc6b6a0147b6cdf224f4c53a203beba6d2c2040130b04b2b5"
+  },
+  {
+    "path": "shared-assets/p3-macro-qe-ledger.png",
+    "bytes": 67494,
+    "sha256": "5560773b66f24ed59840a1f4bfdca5472cfcc97553e58e6b9553e09256ed2e66"
+  },
+  {
+    "path": "shared-assets/p3-macro-qe-price.png",
+    "bytes": 48791,
+    "sha256": "e3ad6c9f3ac84c4350b666789b1d0b03d863e18e3e32f3624808683fb7a3ff63"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-cash.png",
+    "bytes": 50369,
+    "sha256": "9fb035d5edc2e50c45c2c57f52319ba0621148a9ff310c2f90cfb5518a267043"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-price.png",
+    "bytes": 54198,
+    "sha256": "6dda2a2f7fc007812c18760f3861ade2223626d271956b83e023173d6354dc7f"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/pension-systems/course.json",
-    "bytes": 3198,
-    "sha256": "eabbef62a8aaa2357240daf7a8e43f90522838b4d786d5822ef79c1cd4f3ca73"
+    "bytes": 3386,
+    "sha256": "b5bc9a4cf2d318bc83d7c38b0076824cd29431e663678ca66d9d724841d6d6b1"
   },
   {
     "path": "courses/pension-systems/lessons/001.md",
@@ -16,13 +16,13 @@
   },
   {
     "path": "courses/pension-systems/lessons/003.md",
-    "bytes": 6084,
-    "sha256": "5ea8cae8528dcc759966ce17d12fc9de24d222a0ba6e21ff20c67b3e18f923c7"
+    "bytes": 3925,
+    "sha256": "188afd57b699f406fc082ad7ac28ed3cf32b085f0c3dfe7de9c6c20f5a783abc"
   },
   {
     "path": "courses/pension-systems/lessons/004.md",
-    "bytes": 6460,
-    "sha256": "905bbf5c05712be4ba094189ce22687681a166bbe9178ff4e360baa2e5658b2d"
+    "bytes": 5780,
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4"
   },
   {
     "path": "courses/pension-systems/quizzes.json",
@@ -31,12 +31,27 @@
   },
   {
     "path": "courses/pension-systems/sources.json",
-    "bytes": 1840,
-    "sha256": "cb753250860ad0a597767829ee0aaa54e49be6104304a22b96a9942a38a12423"
+    "bytes": 1793,
+    "sha256": "60fb46b55a8774fd7b101f0bc84313d85e7e2023e07543e12107fe4f11a25e5f"
   },
   {
-    "path": "shared-assets/pdv-155.png",
-    "bytes": 32454,
-    "sha256": "5a468a1d31e86129e9a61bb57fcd112cba0a76991ef8aa2d3c80ff5dece858bb"
+    "path": "shared-assets/p3-macro-labor-force-participation-a.png",
+    "bytes": 55012,
+    "sha256": "280f89c57beb3b2f3d1a8c78f1a8333f4ebfb02cf76cf3929ba6ecbb61d14221"
+  },
+  {
+    "path": "shared-assets/p3-macro-labor-force-participation-b.png",
+    "bytes": 60322,
+    "sha256": "c0a519f4f37b8335205c1901b7e0dc41fab4882ecf4562c64d56d8ca7d639266"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-cash.png",
+    "bytes": 50369,
+    "sha256": "9fb035d5edc2e50c45c2c57f52319ba0621148a9ff310c2f90cfb5518a267043"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-price.png",
+    "bytes": 54198,
+    "sha256": "6dda2a2f7fc007812c18760f3861ade2223626d271956b83e023173d6354dc7f"
   }
 ]

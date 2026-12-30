@@ -3,7 +3,7 @@
   "title": "Middle East",
   "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3925,
+  "estimatedMinutes": 19,
+  "wordCount": 3754,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -75,8 +75,8 @@
       "title": "Quantitative easing and tightening",
       "markdown": "courses/middle-east/lessons/004.md",
       "sourceIds": [
-        "source-middle-east-004",
-        "source-middle-east-004-reading-1"
+        "source-middle-east-004-p3-1",
+        "source-middle-east-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantitative-easing-and-tightening",
@@ -96,7 +96,9 @@
     "shared-assets/p1-energy-lng-chain.png",
     "shared-assets/p1-energy-lng-energy.png",
     "shared-assets/p1final-root-hormuz-trade.png",
-    "shared-assets/p1final-root-hormuz-balance.png"
+    "shared-assets/p1final-root-hormuz-balance.png",
+    "shared-assets/p3-macro-qe-ledger.png",
+    "shared-assets/p3-macro-qe-price.png"
   ],
   "sources": "courses/middle-east/sources.json",
   "quizzes": "courses/middle-east/quizzes.json",

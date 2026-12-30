@@ -3,7 +3,7 @@
   "title": "Monetary policy",
   "description": "Policy rates affect financing, asset prices and expectations with uneven delays.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4065,
+  "estimatedMinutes": 17,
+  "wordCount": 3367,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Monetary policy",
       "markdown": "courses/monetary-policy/lessons/001.md",
       "sourceIds": [
-        "source-monetary-policy-001",
-        "source-monetary-policy-001-reading-1"
+        "source-monetary-policy-001-p3-1",
+        "source-monetary-policy-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -62,8 +62,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/monetary-policy/lessons/003.md",
       "sourceIds": [
-        "source-monetary-policy-003",
-        "source-monetary-policy-003-reading-1"
+        "source-monetary-policy-003-p3-1",
+        "source-monetary-policy-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -77,8 +77,8 @@
       "title": "Banking crises",
       "markdown": "courses/monetary-policy/lessons/004.md",
       "sourceIds": [
-        "source-monetary-policy-004",
-        "source-monetary-policy-004-reading-1"
+        "source-monetary-policy-004-p3-1",
+        "source-monetary-policy-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",
@@ -94,9 +94,14 @@
     "course-liquefied-natural-gas"
   ],
   "assets": [
-    "shared-assets/pdv-155.png",
     "shared-assets/p1final-root-inflation-basket.png",
-    "shared-assets/p1final-root-inflation-history.png"
+    "shared-assets/p1final-root-inflation-history.png",
+    "shared-assets/p3-macro-policy-chain.png",
+    "shared-assets/p3-macro-policy-project.png",
+    "shared-assets/p3-macro-treasury-cash.png",
+    "shared-assets/p3-macro-treasury-price.png",
+    "shared-assets/p3-macro-banking-crises-a.png",
+    "shared-assets/p3-macro-banking-crises-b.png"
   ],
   "sources": "courses/monetary-policy/sources.json",
   "quizzes": "courses/monetary-policy/quizzes.json",

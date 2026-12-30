@@ -3,7 +3,7 @@
   "title": "Borrowing against a home",
   "description": "Read a loan payment, price discount points and follow the mortgage into the bond market.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/desk-11-0.png",
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 46,
-  "wordCount": 9121,
+  "estimatedMinutes": 35,
+  "wordCount": 6850,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,8 +95,10 @@
       "title": "Mortgage loan",
       "markdown": "courses/study-borrowing-against-a-home/lessons/001.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-001-1",
-        "source-study-borrowing-against-a-home-001-2"
+        "source-study-borrowing-against-a-home-001-p3-1",
+        "source-study-borrowing-against-a-home-001-p3-2",
+        "source-study-borrowing-against-a-home-001-p3-3",
+        "source-study-borrowing-against-a-home-001-p3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -110,10 +112,8 @@
       "title": "Amortizing loan",
       "markdown": "courses/study-borrowing-against-a-home/lessons/002.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-002-1",
-        "source-study-borrowing-against-a-home-002-2",
-        "source-study-borrowing-against-a-home-002-3",
-        "source-study-borrowing-against-a-home-002-4"
+        "source-study-borrowing-against-a-home-002-p3-1",
+        "source-study-borrowing-against-a-home-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -127,10 +127,9 @@
       "title": "Fixed-rate mortgage",
       "markdown": "courses/study-borrowing-against-a-home/lessons/003.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-003-1",
-        "source-study-borrowing-against-a-home-003-2",
-        "source-study-borrowing-against-a-home-003-3",
-        "source-study-borrowing-against-a-home-003-4"
+        "source-study-borrowing-against-a-home-003-p3-1",
+        "source-study-borrowing-against-a-home-003-p3-2",
+        "source-study-borrowing-against-a-home-003-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -144,8 +143,9 @@
       "title": "Adjustable-rate mortgage",
       "markdown": "courses/study-borrowing-against-a-home/lessons/004.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-004-1",
-        "source-study-borrowing-against-a-home-004-2"
+        "source-study-borrowing-against-a-home-004-p3-1",
+        "source-study-borrowing-against-a-home-004-p3-2",
+        "source-study-borrowing-against-a-home-004-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -159,9 +159,9 @@
       "title": "Discount points",
       "markdown": "courses/study-borrowing-against-a-home/lessons/005.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-005-1",
-        "source-study-borrowing-against-a-home-005-2",
-        "source-study-borrowing-against-a-home-005-3"
+        "source-study-borrowing-against-a-home-005-p3-1",
+        "source-study-borrowing-against-a-home-005-p3-2",
+        "source-study-borrowing-against-a-home-005-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -175,9 +175,9 @@
       "title": "Refinancing",
       "markdown": "courses/study-borrowing-against-a-home/lessons/006.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-006-1",
-        "source-study-borrowing-against-a-home-006-2",
-        "source-study-borrowing-against-a-home-006-3"
+        "source-study-borrowing-against-a-home-006-p3-1",
+        "source-study-borrowing-against-a-home-006-p3-2",
+        "source-study-borrowing-against-a-home-006-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -191,8 +191,8 @@
       "title": "Mortgage-backed security",
       "markdown": "courses/study-borrowing-against-a-home/lessons/007.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-007-1",
-        "source-study-borrowing-against-a-home-007-2"
+        "source-study-borrowing-against-a-home-007-p3-1",
+        "source-study-borrowing-against-a-home-007-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -206,9 +206,9 @@
       "title": "Mortgage underwriting",
       "markdown": "courses/study-borrowing-against-a-home/lessons/008.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-008-1",
-        "source-study-borrowing-against-a-home-008-2",
-        "source-study-borrowing-against-a-home-008-3"
+        "source-study-borrowing-against-a-home-008-p3-1",
+        "source-study-borrowing-against-a-home-008-p3-2",
+        "source-study-borrowing-against-a-home-008-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -222,9 +222,9 @@
       "title": "Loan-to-value ratio",
       "markdown": "courses/study-borrowing-against-a-home/lessons/009.md",
       "sourceIds": [
-        "source-study-borrowing-against-a-home-009-1",
-        "source-study-borrowing-against-a-home-009-2",
-        "source-study-borrowing-against-a-home-009-3"
+        "source-study-borrowing-against-a-home-009-p3-1",
+        "source-study-borrowing-against-a-home-009-p3-2",
+        "source-study-borrowing-against-a-home-009-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-borrowing-against-a-home",
@@ -238,7 +238,25 @@
     "course-study-real-estate-credit-and-leverage"
   ],
   "assets": [
-    "shared-assets/desk-11-0.png"
+    "shared-assets/desk-11-0.png",
+    "shared-assets/p3-credit-mortgage-1.png",
+    "shared-assets/p3-credit-mortgage-2.png",
+    "shared-assets/p3-credit-amortization-1.png",
+    "shared-assets/p3-credit-amortization-2.png",
+    "shared-assets/p3-credit-fixed-1.png",
+    "shared-assets/p3-credit-fixed-2.png",
+    "shared-assets/p3-credit-arm-1.png",
+    "shared-assets/p3-credit-arm-2.png",
+    "shared-assets/p3-credit-points-1.png",
+    "shared-assets/p3-credit-points-2.png",
+    "shared-assets/p3-credit-refinance-1.png",
+    "shared-assets/p3-credit-refinance-2.png",
+    "shared-assets/p3-credit-mbs-1.png",
+    "shared-assets/p3-credit-mbs-2.png",
+    "shared-assets/p3-credit-underwriting-1.png",
+    "shared-assets/p3-credit-underwriting-2.png",
+    "shared-assets/p3-credit-ltv-1.png",
+    "shared-assets/p3-credit-ltv-2.png"
   ],
   "sources": "courses/study-borrowing-against-a-home/sources.json",
   "quizzes": "courses/study-borrowing-against-a-home/quizzes.json",

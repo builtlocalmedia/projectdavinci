@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-who-owns-the-market/course.json",
-    "bytes": 7033,
-    "sha256": "b9f9f0263dcb7c2b41e8be867e1bd43cd92b821ef06dc08a21a51075099d8bed"
+    "bytes": 8852,
+    "sha256": "2e746293b7911ca5c6f4ba4b1699ad0f1523f6fef4ec33d0013a1ff613b055ca"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/001.md",
-    "bytes": 6479,
-    "sha256": "d1a2b38a09c27979046fb4f634e80314abfa0157314674f3141ed2421cce711d"
+    "bytes": 5313,
+    "sha256": "e249ec72efaa8e9c262a9480a2cad225cda6121ac3785eb613bf10f80a47d9e1"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/002.md",
-    "bytes": 6859,
-    "sha256": "3713329626d214b22a10644ef46820cb6258303c9bef670aae6b34a252e60394"
+    "bytes": 5096,
+    "sha256": "43e2303e406ae05201119a906331857129824bd940f3229f159d39967b908ca3"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/003.md",
-    "bytes": 5383,
-    "sha256": "f8d3605cc042cbb29754c8cdd5c89c5f71121f20e755fdb0d130f16e107a9abe"
+    "bytes": 4480,
+    "sha256": "d5d515c8e58598b4a65fec941ec080cbf1cee38f703fff0df37bb4265d1249b5"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/004.md",
-    "bytes": 6148,
-    "sha256": "74347623883e56f85ae3f7dcaf2f46afc847851d519f2b188ca6cd8525b50a89"
+    "bytes": 4449,
+    "sha256": "a9b2353af611f78d479503f65707d33928d95fd9fc517bfde046dd3be0b5d86f"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/005.md",
-    "bytes": 5728,
-    "sha256": "5cda5a63e384b0e56ffe7f2dd76b3e3dfb806595f050e62a9f403ad31107b51b"
+    "bytes": 4612,
+    "sha256": "1484cc3eed295d701b2b9dfa16c7a52887dfdcb023f0ffc4cc13af2b61237357"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/006.md",
-    "bytes": 5949,
-    "sha256": "2bced2cfb60226172946daf805a44c7f4f7a975202deb220fa0805b028de8455"
+    "bytes": 4204,
+    "sha256": "7587a9495d0232353846707578995a5a032d49c9999e1fda0f7bd4564b609da1"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/007.md",
-    "bytes": 5688,
-    "sha256": "fde183f164960fef6ccee4ffa56f1ef3f9fbd96f45dfd81deef4f0b3a834c81b"
+    "bytes": 4315,
+    "sha256": "8819219dc5a8fd9a5ea507fd06ae1fd71b69024d2307b235747b89fc0ac90cd7"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/008.md",
-    "bytes": 6450,
-    "sha256": "8f2eced04c25a7ec7d09c1e0117f59c397be9f941c4465f6c177fae527216194"
+    "bytes": 4344,
+    "sha256": "bfd1e0965a3ae3af7ba13031897a659d40e53366d0d98fbe8e1f6f835c7d8689"
   },
   {
     "path": "courses/study-who-owns-the-market/lessons/009.md",
-    "bytes": 5839,
-    "sha256": "b888449d18491900837222c9a7424d52fe46c5601201f4fde506e73cd57371c3"
+    "bytes": 4677,
+    "sha256": "300782ce7d8175694be3b368e7ac3df955880268381b819d736a606007b436e6"
   },
   {
     "path": "courses/study-who-owns-the-market/quizzes.json",
@@ -56,7 +56,97 @@
   },
   {
     "path": "courses/study-who-owns-the-market/sources.json",
-    "bytes": 2171,
-    "sha256": "8e62d413bdff930f87751afe8799e6eb77ade0a8f4f384b3dd53cd34f744e6a2"
+    "bytes": 6155,
+    "sha256": "e33b1bc2f95d83de8032fc8189a9ef46ac8722caf5614dd51bedebe629c80ad4"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-001-a.png",
+    "bytes": 76133,
+    "sha256": "4a84eb25d0b9546ca08b8402f89b4cd9dafc3d977ff770abd6af849d6b8ad34e"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-001-b.png",
+    "bytes": 60256,
+    "sha256": "e2c8e7212af68983451769ea77764e6af409cf57cc293aaab25ce449b2dbb27e"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-002-a.png",
+    "bytes": 65392,
+    "sha256": "8d11b9b24a5aa6ad95a17c7c75a5a0914203391d387d2da09da314e5e33c80d3"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-002-b.png",
+    "bytes": 51892,
+    "sha256": "ac1130d3bc1aaa36b3355115f0f627e3d314dc361f769e7f8edd127a766a10df"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-003-a.png",
+    "bytes": 56249,
+    "sha256": "5db1076d0ebf95a6a73d664dcd0609a0da5be7ff047967b0d54e78d8020fc3e5"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-003-b.png",
+    "bytes": 98688,
+    "sha256": "b1ca48a9f3a12f09a6148de293d46fe35e8dfb85d376d0585aea3ea664c332d9"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-004-a.png",
+    "bytes": 70474,
+    "sha256": "b3f95dc914fad26b141947e080f979d41332afd651020610a80970dca068fb59"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-004-b.png",
+    "bytes": 58859,
+    "sha256": "2649c12acd2cc0c083d27438add6a142c9b6d5c42efa77922321f9994eff755a"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-005-a.png",
+    "bytes": 66423,
+    "sha256": "49bdb77d4be0ba45ec2187c295ae3f14f0bf04a3ad0f843d9c1d89020cd6784a"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-005-b.png",
+    "bytes": 58970,
+    "sha256": "4382b39c2ead3bcc6c811bbd05dc401d5e870e31c60d7d9f2d69d1b87d7dbc97"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-006-a.png",
+    "bytes": 75545,
+    "sha256": "300cba0faae76f81e5ed7a9cae774b3308f0ad0fd0c4cc079ae975f96f49457e"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-006-b.png",
+    "bytes": 57534,
+    "sha256": "09caa17339d9a503ba29ac0db9abc69be43a65b1770453878e03e9f143eb7bd5"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-007-a.png",
+    "bytes": 73866,
+    "sha256": "5c94a554177b2a53e3d9d935212c8a6522d5428ec17108d01619d9b10fb4410d"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-007-b.png",
+    "bytes": 62605,
+    "sha256": "43f3bd8fc44a287ae79c70212320506291b7537ef674df4102d3989caedb92e4"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-008-a.png",
+    "bytes": 58243,
+    "sha256": "c88401f6c1ce7601e9b4240859319822b3d005095acad438e9f8d3ddf9811516"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-008-b.png",
+    "bytes": 53057,
+    "sha256": "adbafe686f47b539be0bcd5af172a84077d127e3cd58d09068676b21218ff991"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-009-a.png",
+    "bytes": 75434,
+    "sha256": "13c30a078ba2b891fe891eae1245336c9e55bcd876184051888ba5d0f297b41b"
+  },
+  {
+    "path": "shared-assets/p3-market-who-owns-the-market-009-b.png",
+    "bytes": 61423,
+    "sha256": "90ad1852b79a8ec51b7cbab8f558d92072bff726fe95fdfdd6b3ad34c91a865f"
   }
 ]

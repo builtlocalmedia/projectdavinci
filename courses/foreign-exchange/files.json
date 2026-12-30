@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/foreign-exchange/course.json",
-    "bytes": 3325,
-    "sha256": "73a6b6a5ef2bb373afcc12014136016a0fab4612797a7aae87d917e9f8d3039a"
+    "bytes": 3615,
+    "sha256": "ceb947f6ae75b00714f4b36af2d707e4ec3f5e16a8122c10166197dcda3eeb9c"
   },
   {
     "path": "courses/foreign-exchange/lessons/001.md",
@@ -11,18 +11,18 @@
   },
   {
     "path": "courses/foreign-exchange/lessons/002.md",
-    "bytes": 6551,
-    "sha256": "f25ff0255ccd55bbebfef2bf8bfeaf88b26e9a5777318b08e5edfdfba09fc7ec"
+    "bytes": 6091,
+    "sha256": "bbf45093f618466b19d7492db9a9a53a54d824fc3178d334167d5bd5e5ab2cc6"
   },
   {
     "path": "courses/foreign-exchange/lessons/003.md",
-    "bytes": 6356,
-    "sha256": "17995494a8893c4815fb1d855d78b53b61306f753bfdee32a274fbc0b8e718cb"
+    "bytes": 6047,
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5"
   },
   {
     "path": "courses/foreign-exchange/lessons/004.md",
-    "bytes": 6667,
-    "sha256": "9fee539612d3681dd7aeb5c3e419e70f6da6d6ba2da169fe51a3a78c7c04d825"
+    "bytes": 4131,
+    "sha256": "07a7ce54cfea7774ec69181d588567e73485ec2982df81358010a90aff284e46"
   },
   {
     "path": "courses/foreign-exchange/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/foreign-exchange/sources.json",
-    "bytes": 2412,
-    "sha256": "0c1f7f7690ea8ee140c2bfdcd90d761455ebb74fa58a3fd6d1f492cd8ab8e209"
+    "bytes": 2817,
+    "sha256": "489f4cbce8ea1f6c77563c4772ae6d2d8be051dd60a8a5dce90c179ad8415391"
   },
   {
     "path": "shared-assets/p1final-root-fx-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-root-fx-margin.png",
     "bytes": 64969,
     "sha256": "10dae758b5c3fc535145622264dc42c161a61dd65daff65b9a7ca6a4c8bab9ac"
+  },
+  {
+    "path": "shared-assets/p3-macro-bop-current.png",
+    "bytes": 49776,
+    "sha256": "54ccd30e7e2f82a0f65dd7eee5900dd259d8064947f43aaf07065cafe0b5e93f"
+  },
+  {
+    "path": "shared-assets/p3-macro-bop-financial.png",
+    "bytes": 53111,
+    "sha256": "d7b6a4e557561382c0a75379039f82bb506662ca9fba8c4b56d4c4b18e6cb239"
+  },
+  {
+    "path": "shared-assets/p3-macro-dutch-disease-a.png",
+    "bytes": 74936,
+    "sha256": "c4fd594cac518af4dbbf957353a035357e2bde2201b2e9bb3ca85ca3c115a7ca"
+  },
+  {
+    "path": "shared-assets/p3-macro-dutch-disease-b.png",
+    "bytes": 63191,
+    "sha256": "42ffb272e924d408587f3b4588f423de3bc74ce1d4a85b936069f385096bac8d"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-cover.png",
+    "bytes": 49997,
+    "sha256": "ba785b56b6e7cf1ef910c633fdd3a68512ec3dada72f85764627c14fcdf04954"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-share.png",
+    "bytes": 46692,
+    "sha256": "0f58180b28917b270f302a26f33718f49ba34ab7a50307797cbd32ef95e7e604"
   }
 ]

@@ -1,0 +1,542 @@
+[
+  {
+    "key": "fomc",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/001.md",
+    "figures": [
+      {
+        "kind": "flow",
+        "title": "A policy decision reaches private credit",
+        "labels": [
+          "FOMC sets\ntarget range",
+          "Administered rates\nanchor money markets",
+          "Lenders reprice\nnew credit",
+          "Spending and\ninvestment respond"
+        ],
+        "bottom": "The timing and magnitude vary by market and contract.",
+        "subtitle": "Conceptual mechanism \u2022 simplified for teaching"
+      },
+      {
+        "kind": "line",
+        "title": "Selected FOMC tightening decisions, 2022\u201323",
+        "labels": [
+          "May 2022",
+          "Nov 2022",
+          "Feb 2023",
+          "Jul 2023"
+        ],
+        "series": [
+          [
+            "Target lower bound",
+            [
+              0.75,
+              3.75,
+              4.5,
+              5.25
+            ]
+          ],
+          [
+            "Target upper bound",
+            [
+              1,
+              4,
+              4.75,
+              5.5
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Historical data \u2022 Federal Reserve open market operations table",
+        "footer": "Selected historical decisions \u2022 range immediately after each increase"
+      }
+    ]
+  },
+  {
+    "key": "curve",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/002.md",
+    "figures": [
+      {
+        "kind": "line",
+        "title": "Three possible Treasury yield curve shapes",
+        "labels": [
+          "3 months",
+          "1 year",
+          "2 years",
+          "5 years",
+          "10 years",
+          "30 years"
+        ],
+        "series": [
+          [
+            "Upward",
+            [
+              3,
+              3.3,
+              3.7,
+              4.1,
+              4.5,
+              4.7
+            ]
+          ],
+          [
+            "Flat",
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          [
+            "Inverted",
+            [
+              5,
+              4.8,
+              4.5,
+              3.9,
+              3.5,
+              3.6
+            ]
+          ]
+        ],
+        "ylabel": "Yield (%)",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "An implied forward rate is embedded in prices",
+        "labels": [
+          "1-year spot",
+          "2-year spot",
+          "Implied next-year rate"
+        ],
+        "series": [
+          [
+            "Annualized yield",
+            [
+              5,
+              4,
+              3.01
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "duration",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/003.md",
+    "figures": [
+      {
+        "kind": "line",
+        "title": "Fixed cash flows lose market value as yields rise",
+        "labels": [
+          "2%",
+          "3%",
+          "4%",
+          "5%",
+          "6%"
+        ],
+        "series": [
+          [
+            "Bond price",
+            [
+              1094.27,
+              1045.8,
+              1000.0,
+              956.71,
+              915.75
+            ]
+          ]
+        ],
+        "ylabel": "Dollars",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "line",
+        "title": "Duration approximates the slope, not the curve",
+        "labels": [
+          "2%",
+          "3%",
+          "4%",
+          "5%",
+          "6%"
+        ],
+        "series": [
+          [
+            "Exact price",
+            [
+              1094.27,
+              1045.8,
+              1000.0,
+              956.71,
+              915.75
+            ]
+          ],
+          [
+            "Linear duration approximation",
+            [
+              1089,
+              1044.5,
+              1000,
+              955.5,
+              911
+            ]
+          ]
+        ],
+        "ylabel": "Dollars",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "expect",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/004.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Expected inflation changes an unchanged loan rate",
+        "labels": [
+          "2% expected inflation",
+          "4% expected inflation"
+        ],
+        "series": [
+          [
+            "Nominal rate",
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            "Expected real rate",
+            [
+              2.94,
+              0.96
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "stack",
+        "title": "Illustrative nominal and real yield spread",
+        "labels": [
+          "Nominal Treasury"
+        ],
+        "series": [
+          [
+            "TIPS real yield",
+            [
+              1.8
+            ]
+          ],
+          [
+            "Simple breakeven spread",
+            [
+              2.7
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Hypothetical comparable maturity \u2022 spread includes premiums"
+      }
+    ]
+  },
+  {
+    "key": "transmit",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/005.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "New mortgage payments transmit financing costs",
+        "labels": [
+          "4% rate",
+          "7% rate"
+        ],
+        "series": [
+          [
+            "Monthly payment",
+            [
+              1432,
+              1996
+            ]
+          ]
+        ],
+        "ylabel": "Dollars",
+        "subtitle": "Illustrative $300,000, 30-year amortizing loan"
+      },
+      {
+        "kind": "flow",
+        "title": "Policy propagates through several markets",
+        "labels": [
+          "Policy rate and\ncommunication",
+          "Credit, asset prices\nand exchange rates",
+          "Household spending\nand firm investment",
+          "Output, employment\nand inflation"
+        ],
+        "bottom": "Feedback and contract timing affect every stage.",
+        "subtitle": "Conceptual mechanism \u2022 simplified for teaching"
+      }
+    ]
+  },
+  {
+    "key": "creditcycle",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/006.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Collateral value and lending standards can compound",
+        "labels": [
+          "Early phase",
+          "Expansion",
+          "Contraction"
+        ],
+        "series": [
+          [
+            "Property value",
+            [
+              1000,
+              1200,
+              900
+            ]
+          ],
+          [
+            "Loan limit",
+            [
+              650,
+              900,
+              540
+            ]
+          ],
+          [
+            "Illustrative debt",
+            [
+              650,
+              850,
+              850
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "flow",
+        "title": "A reversal can reinforce itself",
+        "labels": [
+          "Lower asset prices",
+          "Less collateral\nand tighter credit",
+          "Refinancing gaps\nand forced sales",
+          "Further pressure\non asset prices"
+        ],
+        "bottom": "The last step can feed back to the first.",
+        "subtitle": "Conceptual mechanism \u2022 simplified for teaching"
+      }
+    ]
+  },
+  {
+    "key": "recession",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/007.md",
+    "figures": [
+      {
+        "kind": "line",
+        "title": "Recovery begins before the old level is restored",
+        "labels": [
+          "Peak",
+          "Q1",
+          "Trough",
+          "Q3",
+          "Q4"
+        ],
+        "series": [
+          [
+            "Real output index",
+            [
+              100,
+              97,
+              94,
+              96,
+              98
+            ]
+          ]
+        ],
+        "ylabel": "Index",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "line",
+        "title": "Labor markets lagged the 2007\u201309 trough",
+        "labels": [
+          "Dec 2007 peak",
+          "Jun 2009 trough",
+          "Oct 2009"
+        ],
+        "series": [
+          [
+            "Unemployment rate",
+            [
+              5,
+              9.5,
+              10
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Historical observations \u2022 Federal Reserve History, 2013 article",
+        "footer": "Selected dates, unequal spacing \u2022 not an interpolation of monthly data"
+      }
+    ]
+  },
+  {
+    "key": "sovereign",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/008.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Interest and growth affect the debt ratio",
+        "labels": [
+          "Start",
+          "6% interest / 3% growth",
+          "3% interest / 6% growth"
+        ],
+        "series": [
+          [
+            "Debt/GDP",
+            [
+              70,
+              72.04,
+              68.02
+            ]
+          ]
+        ],
+        "ylabel": "Percent",
+        "subtitle": "Primary balance and stock-flow adjustments assumed zero"
+      },
+      {
+        "kind": "bar",
+        "title": "Currency depreciation magnifies dollar debt",
+        "labels": [
+          "5 local units per $",
+          "8 local units per $"
+        ],
+        "series": [
+          [
+            "Local currency debt",
+            [
+              50,
+              80
+            ]
+          ]
+        ],
+        "ylabel": "Billion local units",
+        "subtitle": "Assume $10 billion dollar-denominated principal"
+      }
+    ]
+  },
+  {
+    "key": "flight",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/009.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "A sudden stop exposes an external funding gap",
+        "labels": [
+          "Previous inflow",
+          "Outflow scenario"
+        ],
+        "series": [
+          [
+            "Net private flow",
+            [
+              20,
+              -5
+            ]
+          ],
+          [
+            "External deficit funding need",
+            [
+              20,
+              20
+            ]
+          ]
+        ],
+        "ylabel": "$ billion",
+        "subtitle": "Simplified accounting \u2022 assumes other flows unchanged"
+      },
+      {
+        "kind": "flow",
+        "title": "Currency and funding stress reinforce one another",
+        "labels": [
+          "Investors sell local\nfinancial claims",
+          "Demand for foreign\ncurrency increases",
+          "Local value of foreign\ncurrency debt rises",
+          "Credit concerns can\ninduce more sales"
+        ],
+        "bottom": "A stylized feedback loop; countries and policy regimes differ.",
+        "subtitle": "Conceptual mechanism \u2022 simplified for teaching"
+      }
+    ]
+  },
+  {
+    "key": "carry",
+    "lesson": "courses/study-rates-and-the-global-cycle/lessons/010.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "The exchange-rate move can overwhelm carry",
+        "labels": [
+          "B unchanged",
+          "B depreciates 10%"
+        ],
+        "series": [
+          [
+            "Translated proceeds",
+            [
+              1060,
+              954
+            ]
+          ],
+          [
+            "Debt repayment",
+            [
+              1010,
+              1010
+            ]
+          ]
+        ],
+        "ylabel": "Thousand A units",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "Break-even exchange rate removes the rate advantage",
+        "labels": [
+          "0.90 A/B",
+          "0.95 A/B",
+          "0.95283 A/B",
+          "1.00 A/B",
+          "1.05 A/B"
+        ],
+        "series": [
+          [
+            "Gross profit / loss",
+            [
+              -56,
+              -3,
+              0,
+              50,
+              103
+            ]
+          ]
+        ],
+        "ylabel": "Thousand A units",
+        "subtitle": "Selected exchange-rate scenarios \u2022 $1m initial loan \u2022 illustrative"
+      }
+    ]
+  }
+]

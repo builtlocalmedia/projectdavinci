@@ -1,0 +1,271 @@
+[
+  {
+    "type": "flow",
+    "title": "A secondary-market trade has separate stages",
+    "nodes": [
+      "Customer order",
+      "Broker routing",
+      "Execution venue",
+      "Clearing and settlement"
+    ],
+    "note": "The issuer is outside this cash-and-share transfer.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-how-a-stock-changes-hands-001-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Who receives the gross $2,500?",
+    "labels": [
+      "Secondary sale: seller",
+      "Secondary sale: issuer",
+      "New issuance: seller",
+      "New issuance: issuer"
+    ],
+    "values": [
+      2500,
+      0,
+      0,
+      2500
+    ],
+    "ylabel": "Dollars before costs",
+    "note": "100 shares × $25; gross transaction only.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-001-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "Same sale, different replenishment outcomes",
+    "labels": [
+      "Sell 50.02; buy 49.98",
+      "Sell 50.02; buy 50.10"
+    ],
+    "values": [
+      40,
+      -80
+    ],
+    "ylabel": "Gross dollars on 1,000 shares",
+    "note": "",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-002-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "Why a dealer might widen a quote",
+    "nodes": [
+      "New uncertain information",
+      "Inventory exposure rises",
+      "Stale quote risk grows",
+      "Spread or size adjusts"
+    ],
+    "note": "No quote promises unlimited liquidity.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-how-a-stock-changes-hands-002-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "Crossing a six-cent quoted spread",
+    "labels": [
+      "Buy above midpoint",
+      "Sell below midpoint",
+      "Round-trip difference"
+    ],
+    "values": [
+      30,
+      30,
+      60
+    ],
+    "ylabel": "Dollars, 1,000 shares",
+    "note": "",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-003-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Visible best offer does not cover full size",
+    "labels": [
+      "At $100.03",
+      "At $100.08"
+    ],
+    "values": [
+      200,
+      800
+    ],
+    "ylabel": "Shares available",
+    "note": "Weighted average fill = $100.07.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-003-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "A small book has finite depth",
+    "labels": [
+      "Bid 49.97",
+      "Bid 49.99",
+      "Ask 50.01",
+      "Ask 50.04"
+    ],
+    "values": [
+      700,
+      300,
+      150,
+      450
+    ],
+    "ylabel": "Displayed shares",
+    "note": "Schematic single-venue snapshot.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-004-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "Price-time priority at one bid",
+    "nodes": [
+      "Earlier 300 shares",
+      "New limit buy joins",
+      "Incoming sell matches",
+      "Remainder waits"
+    ],
+    "note": "Other matching models and undisplayed orders exist.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-how-a-stock-changes-hands-004-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "Different instructions, same initial book",
+    "labels": [
+      "Market buy: filled",
+      "Limit $30: filled",
+      "Limit $30: waiting"
+    ],
+    "values": [
+      600,
+      400,
+      200
+    ],
+    "ylabel": "Shares from 600-share instruction",
+    "note": "",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-005-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "A stop is not an execution price",
+    "nodes": [
+      "Sell stop $38",
+      "Price gaps to $35",
+      "Market order released",
+      "Available bids set fill"
+    ],
+    "note": "An additional limit could constrain price but leave shares unsold.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-how-a-stock-changes-hands-005-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "A large sale consumes three price levels",
+    "labels": [
+      "20,000 × $20",
+      "30,000 × $19.95",
+      "50,000 × $19.80"
+    ],
+    "values": [
+      400000,
+      598500,
+      990000
+    ],
+    "ylabel": "Gross dollar proceeds",
+    "note": "Total $1,988,500; average $19.885.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-006-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "Market and funding liquidity can reinforce losses",
+    "nodes": [
+      "Cash obligation",
+      "Urgent asset sale",
+      "Market prices fall",
+      "Collateral value falls"
+    ],
+    "note": "Potential feedback to another cash obligation.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-how-a-stock-changes-hands-006-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Midpoint match depends on a compatible order",
+    "nodes": [
+      "Public bid $24.98",
+      "Reference midpoint $25",
+      "Eligible opposite orders",
+      "Match if rules permit"
+    ],
+    "note": "Public ask $25.02; simplified midpoint mechanism.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-how-a-stock-changes-hands-007-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Costs depend on the unfilled remainder",
+    "labels": [
+      "Immediate at ask",
+      "All at midpoint",
+      "Partial then later ask"
+    ],
+    "values": [
+      250200,
+      250000,
+      250800
+    ],
+    "ylabel": "Gross dollars for 10,000 shares",
+    "note": "",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-007-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Time and volume schedules allocate different quantities",
+    "ylabel": "Shares",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-how-a-stock-changes-hands-008-a.png",
+    "x": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "series": [
+      {
+        "name": "Equal-time schedule",
+        "y": [
+          5000,
+          5000,
+          5000,
+          5000
+        ]
+      },
+      {
+        "name": "Volume-weighted schedule",
+        "y": [
+          2000,
+          4000,
+          8000,
+          6000
+        ]
+      }
+    ],
+    "xlabel": "Interval"
+  },
+  {
+    "type": "flow",
+    "title": "An automated order is a feedback process",
+    "nodes": [
+      "Observe market data",
+      "Apply rule and limits",
+      "Send order",
+      "Reconcile acknowledgment"
+    ],
+    "note": "Execution updates inventory and the next decision.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-how-a-stock-changes-hands-008-b.png"
+  }
+]

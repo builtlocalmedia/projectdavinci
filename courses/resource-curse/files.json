@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/resource-curse/course.json",
-    "bytes": 3508,
-    "sha256": "0f5cc556c3c7cf79466a008a39f6b2b872c652691c3f10a3a69c32a9e9337c9b"
+    "bytes": 3684,
+    "sha256": "5eeafe344454e8199b6d7deac1f123cb2fbf9d3a8e058bb4bf63d69dfd980aa1"
   },
   {
     "path": "courses/resource-curse/lessons/001.md",
@@ -11,13 +11,13 @@
   },
   {
     "path": "courses/resource-curse/lessons/002.md",
-    "bytes": 6715,
-    "sha256": "dfba0afd7606203f46529ed8970fc441c7df586e6166523e015fdc5c217b4cea"
+    "bytes": 4732,
+    "sha256": "fe18c9313d2322651f1a1eaa331545e3180bace5ef67c4c60537d4e75751f1ec"
   },
   {
     "path": "courses/resource-curse/lessons/003.md",
-    "bytes": 6667,
-    "sha256": "9fee539612d3681dd7aeb5c3e419e70f6da6d6ba2da169fe51a3a78c7c04d825"
+    "bytes": 4131,
+    "sha256": "07a7ce54cfea7774ec69181d588567e73485ec2982df81358010a90aff284e46"
   },
   {
     "path": "courses/resource-curse/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/resource-curse/sources.json",
-    "bytes": 3184,
-    "sha256": "856baa01a0461319b8373f86a7f20df8de83f8eb5ddd1f9f48ca60f59d80e874"
+    "bytes": 2941,
+    "sha256": "bb336a7a8d0ba318c9f813044248e60b417d79beddfb0c69f4294d9335a8fd2c"
   },
   {
     "path": "shared-assets/p1-energy-extraction-recovery.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1final-root-curse-chain.png",
     "bytes": 110638,
     "sha256": "b67b79f85fbfff452869b299a910613b74a0d4395c1e29b79f37d9853703382c"
+  },
+  {
+    "path": "shared-assets/p3-macro-dutch-disease-a.png",
+    "bytes": 74936,
+    "sha256": "c4fd594cac518af4dbbf957353a035357e2bde2201b2e9bb3ca85ca3c115a7ca"
+  },
+  {
+    "path": "shared-assets/p3-macro-dutch-disease-b.png",
+    "bytes": 63191,
+    "sha256": "42ffb272e924d408587f3b4588f423de3bc74ce1d4a85b936069f385096bac8d"
+  },
+  {
+    "path": "shared-assets/p3-macro-sovereign-wealth-funds-a.png",
+    "bytes": 60816,
+    "sha256": "c34d76bfcd5d0f043a6fa66729dfe9fecd944a8753329daa23359bfd41faed6f"
+  },
+  {
+    "path": "shared-assets/p3-macro-sovereign-wealth-funds-b.png",
+    "bytes": 63132,
+    "sha256": "4f1afe2816665323a9b87c9c5343dc8ac8e46ad51a2615d2986fc260431ec4e4"
   }
 ]

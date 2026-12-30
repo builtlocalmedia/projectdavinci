@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-reading-a-company-from-its-accounts/course.json",
-    "bytes": 8413,
-    "sha256": "583d42e63f0f9d5d5cf37b20e3846aafce781bc5c9883fda929f940b87fdc8ab"
+    "bytes": 8629,
+    "sha256": "7f27c844551212b313643f30aa0bcd76122de1bc9bdcb239662715a8527a3a22"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/001.md",
-    "bytes": 7007,
-    "sha256": "83123ef9a50707a9e45ba247275498f3a68fc2cebf44c355fdfabcd080c36705"
+    "bytes": 5924,
+    "sha256": "8de2b395972666269780afdc8a469bdabdc69871a795da90b3c2402fdc1fa46c"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/002.md",
-    "bytes": 6551,
-    "sha256": "87da795dad4176c0c234dea98c7e27989fe89dc0413aad052ef6bf44324170b1"
+    "bytes": 5743,
+    "sha256": "0c25553188444cdcf8af7b6fc78e18d9b6f7721738c868590a2be0a7d88467c8"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/003.md",
-    "bytes": 6476,
-    "sha256": "02a3c9f2e43d02b2f03ff85f99a15de808627a1cfef443cc4041fcaa4890bfcb"
+    "bytes": 5582,
+    "sha256": "1d3ca706bb29723ee34c1748b25b1e94294936905f004f2b1737a355d2461a9e"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/004.md",
-    "bytes": 6198,
-    "sha256": "b6f6ed210185018d4ae63d594a00ab303ef088793f75c4b50d7539091f5d4e80"
+    "bytes": 5434,
+    "sha256": "76fde6112e00fddda00fab793773fca99a024fa9ce3c1bdb1014689bdac5ed46"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/005.md",
-    "bytes": 6718,
-    "sha256": "ba7cb7f25b09639d1c9dbdd42cd6da1ad3f9993047067df76bb823a168667e72"
+    "bytes": 5680,
+    "sha256": "f3c1576430f58cad950c94d047e65a2cd271f3e8c6e34dd72eed5f6cf6d30411"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/006.md",
-    "bytes": 5947,
-    "sha256": "65b8a251e9074f7be500cc02423b580c98a5ddb1b6ef706729c1836746ddb5bc"
+    "bytes": 5593,
+    "sha256": "17d70399deba2565ef995ca49c1838aa7c1b7c2a46145da9772c2add48b27b42"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/007.md",
-    "bytes": 6305,
-    "sha256": "668ccbd3105474b144138b1c8e4918f49b5cc9e17c94b8beb0c31e1f9b0a8e27"
+    "bytes": 5913,
+    "sha256": "82a343e2506f994918bd71c2c7df009fdab6a74107148208a0ab20cdbf270754"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/lessons/008.md",
-    "bytes": 6863,
-    "sha256": "27dae14fc595775bb4da6f51d0ccfe96c9f49b04b93bbe94212ebe37aa5f054d"
+    "bytes": 5752,
+    "sha256": "ad62f445c3e4cfcc362f6c29f032a5a069a6ddc03195446bc2266c5ac20ed9c7"
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/quizzes.json",
@@ -51,7 +51,87 @@
   },
   {
     "path": "courses/study-reading-a-company-from-its-accounts/sources.json",
-    "bytes": 6569,
-    "sha256": "487e175a8641a820e076add5fb6eae9243ca4e157f2817ad743b3fa01c1af5f0"
+    "bytes": 5327,
+    "sha256": "f186569a214cf059283c06ae02ec1e07e67f11aad7674c039dcae30ce875accb"
+  },
+  {
+    "path": "shared-assets/p3-corp-accounts-map.png",
+    "bytes": 75020,
+    "sha256": "252286256df839ea2fc22c93c113d7087c0e33f2933696546d2cb664ed3c3033"
+  },
+  {
+    "path": "shared-assets/p3-corp-accounts-stocks.png",
+    "bytes": 81447,
+    "sha256": "9e3d310e99dbca173e80fb8eaaa20ac95a753e4a93fc0ad779c22a8bd318aac8"
+  },
+  {
+    "path": "shared-assets/p3-corp-balance-financing.png",
+    "bytes": 59634,
+    "sha256": "44c411b5b9465d6b28ad4d4fb2b4914e30824466096afb566dc2149fcefe5b09"
+  },
+  {
+    "path": "shared-assets/p3-corp-balance-structure.png",
+    "bytes": 74448,
+    "sha256": "c288e896b38d1ba281f96fd9b51789c533c635679071e8842a5ec0648a2d5156"
+  },
+  {
+    "path": "shared-assets/p3-corp-capex-maintenance.png",
+    "bytes": 76982,
+    "sha256": "3506eb42e9dcb4a7c7d46bbafdf2b38fcd55db2a0f2b7bee908e04e5c7f13acc"
+  },
+  {
+    "path": "shared-assets/p3-corp-capex-timing.png",
+    "bytes": 69116,
+    "sha256": "b6ca4a47a2fffe59a27b128e1c1783582af1722c595c3417c215cf2e3eebfc15"
+  },
+  {
+    "path": "shared-assets/p3-corp-cash-bridge.png",
+    "bytes": 76386,
+    "sha256": "9d28f4e5df5cc4960e49c6bda6f0825e656f3dc2edf1ce860d25bfc1d948c3b2"
+  },
+  {
+    "path": "shared-assets/p3-corp-cash-total.png",
+    "bytes": 67987,
+    "sha256": "0f7823b7a332c68266c13f80c8afa60fb23bea7220aac5934b577e0bf7a959a3"
+  },
+  {
+    "path": "shared-assets/p3-corp-depr-compare.png",
+    "bytes": 61647,
+    "sha256": "e781e7fd3623c396a211740b889081cedd6d6553f3f16e32bca2a1cde32b3098"
+  },
+  {
+    "path": "shared-assets/p3-corp-depr-schedule.png",
+    "bytes": 72897,
+    "sha256": "214767b88b7160aab3d0d8fbec0d5f0b3dbcf52c5551ad08e883538a445306f0"
+  },
+  {
+    "path": "shared-assets/p3-corp-goodwill-allocation.png",
+    "bytes": 61647,
+    "sha256": "3b9a5298c9db8ed6e9e113ece69f20baa0e05d0d644b35460277ffc06aa331eb"
+  },
+  {
+    "path": "shared-assets/p3-corp-goodwill-impair.png",
+    "bytes": 55181,
+    "sha256": "3fbddb25c751e1b67a32bb31cfb55c7a8622976458f822d6d3aa2def1891cc57"
+  },
+  {
+    "path": "shared-assets/p3-corp-income-drivers.png",
+    "bytes": 65759,
+    "sha256": "b8a5575e356748bf24f40d26991088f2063a92edec9f795d389bcc2bce2e2f25"
+  },
+  {
+    "path": "shared-assets/p3-corp-income-stack.png",
+    "bytes": 74806,
+    "sha256": "06dab5842435b1ff1cdda9be7686cc3f5d8abf54a83dd5eb2390ef51c8d7e530"
+  },
+  {
+    "path": "shared-assets/p3-corp-wc-cycle.png",
+    "bytes": 70005,
+    "sha256": "7665069f0639838b9d05b50e0d19f1c4fc264fa8b3d635289b7f8fd3d5cf0b24"
+  },
+  {
+    "path": "shared-assets/p3-corp-wc-growth.png",
+    "bytes": 72378,
+    "sha256": "72263b07fa0b741573c2219230db90ddd80b2b02b89c6af9daef2a4342881080"
   }
 ]

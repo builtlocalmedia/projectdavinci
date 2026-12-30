@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/federal-reserve/course.json",
-    "bytes": 3200,
-    "sha256": "c6587935d4388c510c7af55c61b38c216faec5b6e74b6a48c7521f71f19ecbe6"
+    "bytes": 3682,
+    "sha256": "096848806b9bb7a08ca525ab514ca3b44478b26e6d40b4a2f409c4800a34ab82"
   },
   {
     "path": "courses/federal-reserve/lessons/001.md",
-    "bytes": 7165,
-    "sha256": "a60c4f3fd17a3f3aecbeeb36fe665a12a327bcc438ca0dae88b015de1889f7fe"
+    "bytes": 6346,
+    "sha256": "6cbd0f5f4d34bbb7ff52a6cbe97e1c517f8a90a1ad063c55ac46388ebb92cdad"
   },
   {
     "path": "courses/federal-reserve/lessons/002.md",
-    "bytes": 6606,
-    "sha256": "8fda9fc92073f9e01484b24b5c9d566b8edce36248a3cc53eee9c248e514abf6"
+    "bytes": 6669,
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a"
   },
   {
     "path": "courses/federal-reserve/lessons/003.md",
-    "bytes": 6957,
-    "sha256": "40dd253d7d87fe850242fa36422c5eee59cc9ba4de7306f70e2bf84130de01c1"
+    "bytes": 5954,
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad"
   },
   {
     "path": "courses/federal-reserve/lessons/004.md",
-    "bytes": 6460,
-    "sha256": "905bbf5c05712be4ba094189ce22687681a166bbe9178ff4e360baa2e5658b2d"
+    "bytes": 5780,
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4"
   },
   {
     "path": "courses/federal-reserve/quizzes.json",
@@ -31,12 +31,47 @@
   },
   {
     "path": "courses/federal-reserve/sources.json",
-    "bytes": 1885,
-    "sha256": "bbad4af8dd4ad868444c5c22c7b0d4702dac1511cc211cadbf922f1cf741c279"
+    "bytes": 2813,
+    "sha256": "9d4d73d4b176469dc35ec70b329cd50e16fc7735ac7ccba1501b8c9e1a6dff84"
   },
   {
-    "path": "shared-assets/pdv-155.png",
-    "bytes": 32454,
-    "sha256": "5a468a1d31e86129e9a61bb57fcd112cba0a76991ef8aa2d3c80ff5dece858bb"
+    "path": "shared-assets/p3-macro-central-balance.png",
+    "bytes": 55119,
+    "sha256": "d0c99031f825748d1871ecb8e9177770b0bc61870ca84fc138b8fb416eb037c8"
+  },
+  {
+    "path": "shared-assets/p3-macro-central-functions.png",
+    "bytes": 61569,
+    "sha256": "00110dfa327617be506a7fc115c928fcf1823a4329a978f5143c179820da5047"
+  },
+  {
+    "path": "shared-assets/p3-macro-fed-rate.png",
+    "bytes": 47282,
+    "sha256": "ccb8116c90d87567cb07cd2779d38a33755b371c7e3440ad87e0ec4b4f163c6a"
+  },
+  {
+    "path": "shared-assets/p3-macro-fed-structure.png",
+    "bytes": 64118,
+    "sha256": "6816cbc0977b9e5512bc97c756e9bd52a52f421319ff85294253dec8f08b169a"
+  },
+  {
+    "path": "shared-assets/p3-macro-policy-chain.png",
+    "bytes": 69984,
+    "sha256": "ffa8dae95f745661b1f4010887f94716609eb55dad12330b86f97584743b995f"
+  },
+  {
+    "path": "shared-assets/p3-macro-policy-project.png",
+    "bytes": 53363,
+    "sha256": "2ec639ab961748fdc6b6a0147b6cdf224f4c53a203beba6d2c2040130b04b2b5"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-cash.png",
+    "bytes": 50369,
+    "sha256": "9fb035d5edc2e50c45c2c57f52319ba0621148a9ff310c2f90cfb5518a267043"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-price.png",
+    "bytes": 54198,
+    "sha256": "6dda2a2f7fc007812c18760f3861ade2223626d271956b83e023173d6354dc7f"
   }
 ]

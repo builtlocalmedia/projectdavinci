@@ -3,7 +3,7 @@
   "title": "Personal capital allocation",
   "description": "Relate real returns, equity compensation and liquidity to future spending.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 45,
-  "wordCount": 8922,
+  "estimatedMinutes": 32,
+  "wordCount": 6332,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,7 +95,8 @@
       "title": "Opportunity cost",
       "markdown": "courses/study-personal-capital-allocation/lessons/001.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-001-1"
+        "source-study-personal-capital-allocation-001-p3-1",
+        "source-study-personal-capital-allocation-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -109,8 +110,8 @@
       "title": "Compound interest",
       "markdown": "courses/study-personal-capital-allocation/lessons/002.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-002-1",
-        "source-study-personal-capital-allocation-002-2"
+        "source-study-personal-capital-allocation-002-p3-1",
+        "source-study-personal-capital-allocation-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -124,7 +125,8 @@
       "title": "Real interest rate",
       "markdown": "courses/study-personal-capital-allocation/lessons/003.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-003-1"
+        "source-study-personal-capital-allocation-003-p3-1",
+        "source-study-personal-capital-allocation-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -138,7 +140,8 @@
       "title": "Asset allocation",
       "markdown": "courses/study-personal-capital-allocation/lessons/004.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-004-1"
+        "source-study-personal-capital-allocation-004-p3-1",
+        "source-study-personal-capital-allocation-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -152,7 +155,8 @@
       "title": "Diversification (finance)",
       "markdown": "courses/study-personal-capital-allocation/lessons/005.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-005-1"
+        "source-study-personal-capital-allocation-005-p3-1",
+        "source-study-personal-capital-allocation-005-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -166,8 +170,8 @@
       "title": "Restricted stock",
       "markdown": "courses/study-personal-capital-allocation/lessons/006.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-006-1",
-        "source-study-personal-capital-allocation-006-2"
+        "source-study-personal-capital-allocation-006-p3-1",
+        "source-study-personal-capital-allocation-006-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -181,8 +185,8 @@
       "title": "Employee stock option",
       "markdown": "courses/study-personal-capital-allocation/lessons/007.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-007-1",
-        "source-study-personal-capital-allocation-007-2"
+        "source-study-personal-capital-allocation-007-p3-1",
+        "source-study-personal-capital-allocation-007-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -196,9 +200,9 @@
       "title": "Financial independence",
       "markdown": "courses/study-personal-capital-allocation/lessons/008.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-008-1",
-        "source-study-personal-capital-allocation-008-2",
-        "source-study-personal-capital-allocation-008-3"
+        "source-study-personal-capital-allocation-008-p3-1",
+        "source-study-personal-capital-allocation-008-p3-2",
+        "source-study-personal-capital-allocation-008-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -212,7 +216,8 @@
       "title": "Tax efficiency",
       "markdown": "courses/study-personal-capital-allocation/lessons/009.md",
       "sourceIds": [
-        "source-study-personal-capital-allocation-009-1"
+        "source-study-personal-capital-allocation-009-p3-1",
+        "source-study-personal-capital-allocation-009-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-personal-capital-allocation",
@@ -226,7 +231,26 @@
     "course-study-real-estate-credit-and-leverage",
     "course-study-reading-a-company-from-its-accounts"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-credit-opportunity-1.png",
+    "shared-assets/p3-credit-opportunity-2.png",
+    "shared-assets/p3-credit-compound-1.png",
+    "shared-assets/p3-credit-compound-2.png",
+    "shared-assets/p3-credit-realrate-1.png",
+    "shared-assets/p3-credit-realrate-2.png",
+    "shared-assets/p3-credit-allocation-1.png",
+    "shared-assets/p3-credit-allocation-2.png",
+    "shared-assets/p3-credit-diversify-1.png",
+    "shared-assets/p3-credit-diversify-2.png",
+    "shared-assets/p3-credit-restricted-1.png",
+    "shared-assets/p3-credit-restricted-2.png",
+    "shared-assets/p3-credit-options-1.png",
+    "shared-assets/p3-credit-options-2.png",
+    "shared-assets/p3-credit-independence-1.png",
+    "shared-assets/p3-credit-independence-2.png",
+    "shared-assets/p3-credit-taxeff-1.png",
+    "shared-assets/p3-credit-taxeff-2.png"
+  ],
   "sources": "courses/study-personal-capital-allocation/sources.json",
   "quizzes": "courses/study-personal-capital-allocation/quizzes.json",
   "guideId": "discipline-global-finance"

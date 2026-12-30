@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/petrodollar/course.json",
-    "bytes": 3394,
-    "sha256": "2201e50da47e7ee05fd7652d2e9f6ea64a6fea983917c910dadb1d326ad45f91"
+    "bytes": 3582,
+    "sha256": "4a190562bdb641e8902bdcf4fccd7ea12b486aa0f87dff9197194abd8e069a99"
   },
   {
     "path": "courses/petrodollar/lessons/001.md",
-    "bytes": 6521,
-    "sha256": "c409a2748c453039ebea12fef7e07438570ab2d9d8fd1cc7e64901c8c5f2bf29"
+    "bytes": 5974,
+    "sha256": "b6c88ab20a47054f3697aa2eb31174fb6c41b863d063acd5b81144dcdf618da0"
   },
   {
     "path": "courses/petrodollar/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/petrodollar/lessons/003.md",
-    "bytes": 6356,
-    "sha256": "17995494a8893c4815fb1d855d78b53b61306f753bfdee32a274fbc0b8e718cb"
+    "bytes": 6047,
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5"
   },
   {
     "path": "courses/petrodollar/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/petrodollar/sources.json",
-    "bytes": 2805,
-    "sha256": "c5a45a97f5a6d51002e7d2ce82119b8154b09c624a5b8da90547639f21074b17"
+    "bytes": 3274,
+    "sha256": "f787a53193374dc5f13beab0da9fcf957199db64c65f95e3661aab2dc5521c64"
   },
   {
     "path": "shared-assets/p1-energy-oil-market-balance.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p1final-root-fx-margin.png",
     "bytes": 64969,
     "sha256": "10dae758b5c3fc535145622264dc42c161a61dd65daff65b9a7ca6a4c8bab9ac"
+  },
+  {
+    "path": "shared-assets/p3-macro-petro-receipts.png",
+    "bytes": 51648,
+    "sha256": "87d7aee1d0cb9a3ff8de3b8216d481a0da0f474f38e11a636297420479af0ffe"
+  },
+  {
+    "path": "shared-assets/p3-macro-petro-recycle.png",
+    "bytes": 66830,
+    "sha256": "8270ac7ba82035053440c2e2882c283768ab9eabb96fe2e2d6338e0b138e7317"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-cover.png",
+    "bytes": 49997,
+    "sha256": "ba785b56b6e7cf1ef910c633fdd3a68512ec3dada72f85764627c14fcdf04954"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-share.png",
+    "bytes": 46692,
+    "sha256": "0f58180b28917b270f302a26f33718f49ba34ab7a50307797cbd32ef95e7e604"
   }
 ]

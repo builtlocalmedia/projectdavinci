@@ -3,7 +3,7 @@
   "title": "Foreign exchange",
   "description": "Exchange rates price one currency in another. Expected returns and risk influence demand.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4094,
+  "estimatedMinutes": 17,
+  "wordCount": 3310,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,8 +47,8 @@
       "title": "Balance of payments",
       "markdown": "courses/foreign-exchange/lessons/002.md",
       "sourceIds": [
-        "source-foreign-exchange-002",
-        "source-foreign-exchange-002-reading-1"
+        "source-foreign-exchange-002-p3-1",
+        "source-foreign-exchange-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-balance-of-payments",
@@ -62,8 +62,9 @@
       "title": "Reserve currencies",
       "markdown": "courses/foreign-exchange/lessons/003.md",
       "sourceIds": [
-        "source-foreign-exchange-003",
-        "source-foreign-exchange-003-reading-1"
+        "source-foreign-exchange-003-p3-1",
+        "source-foreign-exchange-003-p3-2",
+        "source-foreign-exchange-003-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reserve-currencies",
@@ -77,8 +78,7 @@
       "title": "Dutch disease",
       "markdown": "courses/foreign-exchange/lessons/004.md",
       "sourceIds": [
-        "source-foreign-exchange-004",
-        "source-foreign-exchange-004-reading-1"
+        "source-foreign-exchange-004-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-dutch-disease",
@@ -95,7 +95,13 @@
   ],
   "assets": [
     "shared-assets/p1final-root-fx-chain.png",
-    "shared-assets/p1final-root-fx-margin.png"
+    "shared-assets/p1final-root-fx-margin.png",
+    "shared-assets/p3-macro-bop-current.png",
+    "shared-assets/p3-macro-bop-financial.png",
+    "shared-assets/p3-macro-reserve-cover.png",
+    "shared-assets/p3-macro-reserve-share.png",
+    "shared-assets/p3-macro-dutch-disease-a.png",
+    "shared-assets/p3-macro-dutch-disease-b.png"
   ],
   "sources": "courses/foreign-exchange/sources.json",
   "quizzes": "courses/foreign-exchange/quizzes.json",

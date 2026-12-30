@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-what-a-business-is-worth/course.json",
-    "bytes": 8462,
-    "sha256": "cf3ad50111e2d0bc1dad1795a31b5f8b98b3aeb6e3d8e2ca963dcb54755d32e0"
+    "bytes": 8821,
+    "sha256": "3a6596d7820bcebf1cbb9b908833f3abe6b7ededb537741cfe0f71025daaa063"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/001.md",
-    "bytes": 6344,
-    "sha256": "79481d42534906768e777e99afe067e2ec41ca362b3fd6c3d7692781751d608e"
+    "bytes": 4388,
+    "sha256": "40ca0429aeb4eeb40199b69d8723508f86efcc32170815a0e9c4d136e5496f10"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/002.md",
-    "bytes": 6697,
-    "sha256": "91f890b35811cd8a075f38ea06e28f570a28d43628efe077c2cf12408f637f4e"
+    "bytes": 4895,
+    "sha256": "fefc7813d366964a5e3cf5643bfd53832f2124fc78f7b36c9da87366bba5bf40"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/003.md",
-    "bytes": 6404,
-    "sha256": "e8d631ccb42da54d5f706bf5f9fdeaa269ce2c8235973724013bc3bad858f947"
+    "bytes": 4915,
+    "sha256": "4affff2d8854fdf4d724f4c3f65b2bf005d91335a223592b9feddd284db47675"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/004.md",
-    "bytes": 7204,
-    "sha256": "669ca1b99593f2d805c4fd55659875619640763cddd82e20331679984d2ee32a"
+    "bytes": 4864,
+    "sha256": "a61fab7737febc1176611b79c00f393ad11e65e3c9d001db05b40271a5714664"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/005.md",
-    "bytes": 6351,
-    "sha256": "5f3e8652ba59c97dd95d3d93adca7c4208545f141ff9c7d0df06364ca011c282"
+    "bytes": 4839,
+    "sha256": "a29593e741cc32dcc3d2961b5360545eae93556d136f12b88ab38e0d487b7d0d"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/006.md",
-    "bytes": 5854,
-    "sha256": "1b4a001034b5ce6401fefd23dabd2079b0a072d0061db4f73f23b79cba83dd62"
+    "bytes": 4749,
+    "sha256": "e640aec92451127b4910e2513458b0a898e8f0afd033711fcdaf8ab67020cd0e"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/007.md",
-    "bytes": 6992,
-    "sha256": "bc995956e923d32d34fcc9908d5a7e1345b0ac9d90e7299418c5d9c77a33fa25"
+    "bytes": 4761,
+    "sha256": "bfd8f5217b5d7c86bd7f5fb84e09f06c6d14e34d5e314fc0ae814e71fd45ece9"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/008.md",
-    "bytes": 6469,
-    "sha256": "e3f7270c6685a26ab9802a4ece59077aa673f28c70eb8d862b948675383e9586"
+    "bytes": 4724,
+    "sha256": "9b1caf843949405a81c922c21a836956680a50e0fa367a3c48795ee58c8f9c52"
   },
   {
     "path": "courses/study-what-a-business-is-worth/lessons/009.md",
-    "bytes": 6843,
-    "sha256": "e4c969166da6524fdc0c65b725cece730d532ab5e9de25702b1a8e80195e385a"
+    "bytes": 5039,
+    "sha256": "b52e6ec4ee5cbffeeeafee400dd79691ebf829b1fe890558d5dfb334edcf3782"
   },
   {
     "path": "courses/study-what-a-business-is-worth/quizzes.json",
@@ -56,7 +56,97 @@
   },
   {
     "path": "courses/study-what-a-business-is-worth/sources.json",
-    "bytes": 7046,
-    "sha256": "438c7d02b3a6815aa28a813843682def36c4c68a8a0af6a2dcac54ecddaff060"
+    "bytes": 5367,
+    "sha256": "78cc469276c964c8d10db665bb47e979c7424fa5fcf29eb06ea8615c41991eda"
+  },
+  {
+    "path": "shared-assets/p3-corp-dcf-periods.png",
+    "bytes": 75860,
+    "sha256": "730ee036a6c6c742534640e730819809b3a7f77a65a6bb5f67d123db17127987"
+  },
+  {
+    "path": "shared-assets/p3-corp-dcf-terminal.png",
+    "bytes": 72671,
+    "sha256": "335a2dd65de9858b1b50815ec749f46c5216769ff58677fd208d724a63c4a141"
+  },
+  {
+    "path": "shared-assets/p3-corp-eps-denominator.png",
+    "bytes": 70281,
+    "sha256": "34d8892685ad88cfa11f7d472f195a8ae981f609b03fd6a6896be5bf9186310a"
+  },
+  {
+    "path": "shared-assets/p3-corp-eps-time.png",
+    "bytes": 73588,
+    "sha256": "72008eed64a49f7b715df23ef8217140e26164f418aa4efd7c6957b9954a194c"
+  },
+  {
+    "path": "shared-assets/p3-corp-ev-bridge.png",
+    "bytes": 69992,
+    "sha256": "00c6362ff5bbca3952347c2d353a757ef658a3bd80a0606857f858e63e39d984"
+  },
+  {
+    "path": "shared-assets/p3-corp-ev-structures.png",
+    "bytes": 70373,
+    "sha256": "fdaebf3db38f686ab53c52c926f34318cb62a64ec3a89704642b0f6728fa42ec"
+  },
+  {
+    "path": "shared-assets/p3-corp-multiples-capex.png",
+    "bytes": 61847,
+    "sha256": "902abd863656c6d305251b72f6db4b4f4e991b57847b680aaf03ce460da79e52"
+  },
+  {
+    "path": "shared-assets/p3-corp-multiples-grid.png",
+    "bytes": 73237,
+    "sha256": "73e0bc63fe1d2a328f9d7cc09eb8b31523f2d6301c86d6d9f6d53e9d61144061"
+  },
+  {
+    "path": "shared-assets/p3-corp-pe-comparison.png",
+    "bytes": 60499,
+    "sha256": "ba9ba2b4e1f67edeae06084562a734f749fbb3509804e3b8cecdf09526fa01aa"
+  },
+  {
+    "path": "shared-assets/p3-corp-pe-risk.png",
+    "bytes": 68020,
+    "sha256": "7a9d3ea54a655ca86c1576108a3a3f17e05b909d4b96bbb3dcecdc0b54877480"
+  },
+  {
+    "path": "shared-assets/p3-corp-relative-peer.png",
+    "bytes": 61165,
+    "sha256": "aa614126c6e71c3ee2207c09a3db15933542a5cd4b72eb84a3d0a67e69808c0c"
+  },
+  {
+    "path": "shared-assets/p3-corp-relative-range.png",
+    "bytes": 75076,
+    "sha256": "92f6b4fc71d2a7455269027205617bd12a94623cca1da66a6605c02979b299e1"
+  },
+  {
+    "path": "shared-assets/p3-corp-sensitivity-grid.png",
+    "bytes": 80567,
+    "sha256": "e47d21675ee553f995c9848185b563c5d19bfc95e241370c5fe15c20ab121d13"
+  },
+  {
+    "path": "shared-assets/p3-corp-sensitivity-scenarios.png",
+    "bytes": 70302,
+    "sha256": "fad49881e0222b8bb49bf6ca93e358ec1c36bc0d2cfbba4fa5aa4afa3838c277"
+  },
+  {
+    "path": "shared-assets/p3-corp-terminal-reinvest.png",
+    "bytes": 71229,
+    "sha256": "e7572d8a4b7f9034d34d33139bbf64c19f9eb646b28e7e7ac6c6c9db2e99c69b"
+  },
+  {
+    "path": "shared-assets/p3-corp-terminal-time.png",
+    "bytes": 64352,
+    "sha256": "0ec534cc21e8e821bf902f20912d7de8ff64bb65906d49ccc6fa4c580dc08c48"
+  },
+  {
+    "path": "shared-assets/p3-corp-wacc-contribution.png",
+    "bytes": 62682,
+    "sha256": "b3d23878fbf39470bd9a31b52f6964b4944e862852ed1662ebaf3705976a1466"
+  },
+  {
+    "path": "shared-assets/p3-corp-wacc-leverage.png",
+    "bytes": 89850,
+    "sha256": "fb745642eae266b7bdad10692217f2398b0386b37df188cb2ad6d2bb34b6a877"
   }
 ]

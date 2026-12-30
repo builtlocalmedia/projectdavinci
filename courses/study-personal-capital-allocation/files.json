@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-personal-capital-allocation/course.json",
-    "bytes": 7794,
-    "sha256": "f1ceb79c2b1093f5c4724181e396e7b55af02c11a8bf854e3b629c5de4fe80b0"
+    "bytes": 8989,
+    "sha256": "93e48c69215b5d9b56b898cfddd83f651f80598ba9e92b2a06093e1ad8314b06"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/001.md",
-    "bytes": 6440,
-    "sha256": "aa810cbbd8f8ecd04487c7f354d8a528da7d83d8609bdb05fd52449016e5b45e"
+    "bytes": 4890,
+    "sha256": "30068a113558dc16fc121b80194b204058d56f0a56a93d981aa774a3e6148bd8"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/002.md",
-    "bytes": 6243,
-    "sha256": "04930448203cc994b885fa75418a0d494f5d19f8122ec01f6b86e8615970f8bd"
+    "bytes": 4472,
+    "sha256": "5eb48c0330998edd80d20bdc15d8d0807cf820f89a846e61aa721431a7038b50"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/003.md",
-    "bytes": 5907,
-    "sha256": "21200c41cf81c909adcb60e4bb4e770225463c8c8529188e4b3833f2ec1a6f42"
+    "bytes": 4716,
+    "sha256": "a5ae072bf62eb7e1c4c880dfa01aa3d1514450fdea6851c18cfac5bfb30f0b57"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/004.md",
-    "bytes": 6330,
-    "sha256": "14f096a6a974eb562298384ca157c8c8aaecceeb1ef64bc56defc5b3b80faa54"
+    "bytes": 4908,
+    "sha256": "2961b25d254f199a7e78050402e59bc2d19ad66fabc7d928bedf77c0c7137dc4"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/005.md",
-    "bytes": 6895,
-    "sha256": "d34431ab1248ff55e8a786d414a0bad8c21a350cb310ce10c6c7a848b852865b"
+    "bytes": 4905,
+    "sha256": "d3b25bbe6917eb84879b182ae93a00926ba092a011715ed6c34f2f6744c260d6"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/006.md",
-    "bytes": 6777,
-    "sha256": "443bb31388a3c9e34671da63b8c5439f5d328f2b5cb8fbc22d608bd0ff241b74"
+    "bytes": 4930,
+    "sha256": "c62ab55b4d3ed75a88ed3d84de62db28e90c80c2eb7548105a4552e829cbf7ae"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/007.md",
-    "bytes": 6148,
-    "sha256": "4d0d14de088eb64db044734ae908abc109b08e40b2cfd3cbdb535092d5464259"
+    "bytes": 4694,
+    "sha256": "60417bfbc813fa8da566cc25ed07ac01975f0b94887350ebe2acda9afd67b8d0"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/008.md",
-    "bytes": 6742,
-    "sha256": "58c2ea5f85be4f1b315af024c9a47b3b412c8e3afc47964877d7f7212a0f2e58"
+    "bytes": 5184,
+    "sha256": "c00e278c4bd1df0a80ca97e0095513b0f8a6bf72bf3e0da205e83516c275c61e"
   },
   {
     "path": "courses/study-personal-capital-allocation/lessons/009.md",
-    "bytes": 6226,
-    "sha256": "db50f2669063345852bc516e03cd8a8dd4c09db4a17d1c0ac63ef2d855b207e7"
+    "bytes": 4918,
+    "sha256": "188828b3153f3fe17e9f7dec13d4d3a53aeacdd0e60dd03f26405052a840a132"
   },
   {
     "path": "courses/study-personal-capital-allocation/quizzes.json",
@@ -56,7 +56,97 @@
   },
   {
     "path": "courses/study-personal-capital-allocation/sources.json",
-    "bytes": 3305,
-    "sha256": "eab617a1ed835a5d917e091ff8ef53a271da93d06ee0c74c75b337533e655185"
+    "bytes": 5856,
+    "sha256": "8ce363c8324f98affcff59dcc629092d6a467d6a953c95fc66a84c1bea814efc"
+  },
+  {
+    "path": "shared-assets/p3-credit-allocation-1.png",
+    "bytes": 57133,
+    "sha256": "1f396d8c09f46cab15c3b86bf9987dd07d285e4b63785d56d44f551565be7a16"
+  },
+  {
+    "path": "shared-assets/p3-credit-allocation-2.png",
+    "bytes": 54878,
+    "sha256": "564f9e36de57cfb882b3abfd94f9abefba04fed79b32835f0b3e37bb2875484a"
+  },
+  {
+    "path": "shared-assets/p3-credit-compound-1.png",
+    "bytes": 63549,
+    "sha256": "d877ad442ab5fe02208401bafacb07990785784ff4e6fd287757387cd9dc5df9"
+  },
+  {
+    "path": "shared-assets/p3-credit-compound-2.png",
+    "bytes": 55032,
+    "sha256": "207ef45ff5edce0b17f7451b0ae370ba17e09232ffcfa064e94c16ad8193876c"
+  },
+  {
+    "path": "shared-assets/p3-credit-diversify-1.png",
+    "bytes": 53558,
+    "sha256": "f7ab69479813d8eb33830bc1e332d52eb2a9df7a0871bdef55a1b30113997a85"
+  },
+  {
+    "path": "shared-assets/p3-credit-diversify-2.png",
+    "bytes": 56927,
+    "sha256": "55bdec3cd67e0e65ca496891805cd16ce7d14a2f513f5f9e6837d3a8bb2f3674"
+  },
+  {
+    "path": "shared-assets/p3-credit-independence-1.png",
+    "bytes": 56010,
+    "sha256": "abdfd9ef38df13c70f3cf9d2c1a59cca3d46284f48945d08c1b5e6f5f5a6b5c8"
+  },
+  {
+    "path": "shared-assets/p3-credit-independence-2.png",
+    "bytes": 66202,
+    "sha256": "c3b43d5097c9a3511d01b4b2a17bd1a8a6ade29183ab41c9e4b8514d8a60cb06"
+  },
+  {
+    "path": "shared-assets/p3-credit-opportunity-1.png",
+    "bytes": 46003,
+    "sha256": "72d40c979dd10b9e0dd1ecd171b5134ba1a55d241d8e4131d37bb711b56cc9e2"
+  },
+  {
+    "path": "shared-assets/p3-credit-opportunity-2.png",
+    "bytes": 58425,
+    "sha256": "543c384f29651870c9df2ba2ac4dd77d201db31fd45a1273c83f6cbcb4bf71b7"
+  },
+  {
+    "path": "shared-assets/p3-credit-options-1.png",
+    "bytes": 46112,
+    "sha256": "23be14419906ae067e60169ef37bdc6b7918b17ab7a8979ad2c633d1145be6ca"
+  },
+  {
+    "path": "shared-assets/p3-credit-options-2.png",
+    "bytes": 51007,
+    "sha256": "12e3f7f21df95ab3f99751f9d1928e30756fdd01e1f449fac920142e0b9a7a2a"
+  },
+  {
+    "path": "shared-assets/p3-credit-realrate-1.png",
+    "bytes": 47825,
+    "sha256": "c4a814ceb556cdaa925962cbab8f24582c5999c9871cfaac93c522cc6ce8fddd"
+  },
+  {
+    "path": "shared-assets/p3-credit-realrate-2.png",
+    "bytes": 52622,
+    "sha256": "0ef5f4fc06aa5e3fc254b71b569cbe68a373b49b0410e77237c89bb10015b110"
+  },
+  {
+    "path": "shared-assets/p3-credit-restricted-1.png",
+    "bytes": 59557,
+    "sha256": "ae30e7e78a64c5eb1d1c18f3b286b1109fa7c04bebf788d660d07c5c815a94f6"
+  },
+  {
+    "path": "shared-assets/p3-credit-restricted-2.png",
+    "bytes": 60259,
+    "sha256": "0152be5c1a8b1e97bd8578f66ca36842c6bbbd8b948f736c8c455e49db97eba8"
+  },
+  {
+    "path": "shared-assets/p3-credit-taxeff-1.png",
+    "bytes": 59278,
+    "sha256": "bc7e57eb6db26a03ec06c10951d25abfc5b7723ce3bbf7163b5b0f33f123e256"
+  },
+  {
+    "path": "shared-assets/p3-credit-taxeff-2.png",
+    "bytes": 52342,
+    "sha256": "205328b78a33f5a0b7247cc0529500911a526dfc697c5acaa8e9f1383becd351"
   }
 ]

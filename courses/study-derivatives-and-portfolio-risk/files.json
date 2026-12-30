@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-derivatives-and-portfolio-risk/course.json",
-    "bytes": 7154,
-    "sha256": "4c5d5a6bb11efbb9d7df0f20910ebd51ffc48dc72bbd505ecd4cb4b560da14a8"
+    "bytes": 9048,
+    "sha256": "26d20349d2137d6046d8cce936bb2a0387ed73919a5fbbecd0b5bb7cf670756e"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/001.md",
-    "bytes": 6188,
-    "sha256": "4606aebc2b71b7048920316a3609bec238bdd19c9b0fdb01f773028f0da20ba3"
+    "bytes": 4430,
+    "sha256": "27abd75c93d5bcdf9c9197ae06564101bac7577f6b207ee707fe3d7d1f876265"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/002.md",
-    "bytes": 5846,
-    "sha256": "861f7e1bfd7d0ae113457e839070868dfc09cf15bb2ed5d8473cbe88dd0712cd"
+    "bytes": 4425,
+    "sha256": "b7f97a14ab54ca295aae0c9507ca846aac00cf12cba8c8cbd99673018fbd2b21"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/003.md",
-    "bytes": 5433,
-    "sha256": "9b17704e413ab9f5f7b359f93d617d943edafbaf92e0df1bea667af63a49abcd"
+    "bytes": 4084,
+    "sha256": "a0e85dde6cc7c1d25cb7e183840c5239a0f6285bc313d8eb500adfb3c6fd9ca2"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/004.md",
-    "bytes": 5982,
-    "sha256": "0065ae725fdca73c9984b321ed3ee111fd8e3db3e411d831138b3f09cf788e55"
+    "bytes": 4222,
+    "sha256": "9a1973e7beae060a050f4772ced5100b32f99f779399e41e89e696e24935bc37"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/005.md",
-    "bytes": 6497,
-    "sha256": "2364ba24e2620f380796a686bba6dcf15cc33ae40b2e69579fffcba4a20cc235"
+    "bytes": 4598,
+    "sha256": "0ad4247f51fcb4ad3113274388f325bdedb31105eb1045fb1a2f381e2130bf10"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/006.md",
-    "bytes": 6060,
-    "sha256": "c3f514e5df012237ab56cc6d456f29270131c20156d831192d5c7a90c66cce30"
+    "bytes": 4448,
+    "sha256": "4477263510c4d54c5e4cadd89c64b6567d7dd0320b77e6ac929f0f820c607114"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/007.md",
-    "bytes": 5495,
-    "sha256": "0a49c70b77fd4cc248eb9a545fdc13142e16733f7d0f5797638775b5a3243633"
+    "bytes": 4271,
+    "sha256": "bc4fb2ebdfdff33185024e58b7158ef55242fe5e1ca0854a5d720d8cfcbc8b49"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/lessons/008.md",
-    "bytes": 6024,
-    "sha256": "3c6283ef3458c13324e73f57cbf698a37e880765bc155e40a4f48e85044859d3"
+    "bytes": 4845,
+    "sha256": "d68ac899747860329183ccb4e8000dab6bc7dd8e616f958272124f2cc169751c"
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/quizzes.json",
@@ -51,7 +51,87 @@
   },
   {
     "path": "courses/study-derivatives-and-portfolio-risk/sources.json",
-    "bytes": 2869,
-    "sha256": "fac16781024066e978ddb445ada38f7f45101d2e26604cfe5269ddfd7a204fcf"
+    "bytes": 6844,
+    "sha256": "8d3ab221565280b5bd61087ef5a4a6114a7925d41067eb2d0651f7bec5f7b84a"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-001-a.png",
+    "bytes": 68326,
+    "sha256": "c420d871a6c6fc568b21a1327dfa80e831e3aad17075c99f0b9478326c841401"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-001-b.png",
+    "bytes": 78612,
+    "sha256": "f16a4b7b05ff3678ed06b4efab7e43e47cef7455c15ac05682fb5e1aec3f69b6"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-002-a.png",
+    "bytes": 84858,
+    "sha256": "cea56d2484311ae3e8742c5075635f6ec0966373046245c255001f5d2c1db730"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-002-b.png",
+    "bytes": 67079,
+    "sha256": "d93ab3ad64b38bdcc453cd29201cb40f957fe433779f32457ec80f0f4d3832aa"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-003-a.png",
+    "bytes": 83326,
+    "sha256": "308876a34e71a353fc98b75c15d19520d0ced5c58a22374abce6f0b56d9a0308"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-003-b.png",
+    "bytes": 83115,
+    "sha256": "05b8cf9c7a1056ab0eb8d7ef001ec94c2f547d4c2b34514ed91a6f0aca9e26e2"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-004-a.png",
+    "bytes": 78694,
+    "sha256": "162a74c168e073913378990cb5a93280d52d6aa8d7e5f9e089e3f6a746bb49af"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-004-b.png",
+    "bytes": 84551,
+    "sha256": "5bce7a14ac0fb280e20cb5dff83fcd9400ff654a6906c6faac5c9ee884f5fe11"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-005-a.png",
+    "bytes": 63119,
+    "sha256": "72b324e3f7a588949d5a16b6a1742381a0d905c30d64a1c4251bd38f9726dd8f"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-005-b.png",
+    "bytes": 75274,
+    "sha256": "37d101c4b8577335d6a02f4e04cf036dd61be8327cf350e8cfe1d380b88e7906"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-006-a.png",
+    "bytes": 100485,
+    "sha256": "0587879b1a20ab5d4d4f8f3bbc2277c216a605ce42aafd1514fa890e821eaec4"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-006-b.png",
+    "bytes": 68179,
+    "sha256": "5fd2c88c4dcd3c9e69fe6e7ff953f07da3d04976c3529cb0521458152440ffe9"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-007-a.png",
+    "bytes": 74567,
+    "sha256": "8fbca41f3bf1faca1300f68eec3345faac1f6ed9ac61fa414506f98d4951be0f"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-007-b.png",
+    "bytes": 69135,
+    "sha256": "e30a71038c57daa900b761ce3e90eb970b88aefa529c131cb70d8dad2627ae6c"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-008-a.png",
+    "bytes": 79918,
+    "sha256": "2702f6c3560fe59f4e75b950a7f25b1a6f05132324076007fbb5616fa3f54641"
+  },
+  {
+    "path": "shared-assets/p3-market-derivatives-and-portfolio-risk-008-b.png",
+    "bytes": 67139,
+    "sha256": "6eaee36c7c53a847d75741b1ff27d987c8e096721dbc39123b7c65da405b023c"
   }
 ]

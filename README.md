@@ -44,3 +44,5 @@ For editorial and settlement checks, run the following from the repository root 
 python scripts/check_reading_layout.py
 python examples/power-desk/settle.py
 ```
+
+- [Priority 3 Global Finance modernization](PRIORITY3_MODERNIZATION.md) — release scope, original figures, source history and validation.

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/financial-network-infrastructure/course.json",
-    "bytes": 3582,
-    "sha256": "0c4ab70ac470373e54ead88e19ad56ac13e3b763459afb9c9f88cc358a29b680"
+    "bytes": 3850,
+    "sha256": "1867e2bea9d2e0b33bb63842c78a85fef98f123c348c92648c05e74d0a89543c"
   },
   {
     "path": "courses/financial-network-infrastructure/lessons/001.md",
-    "bytes": 6857,
-    "sha256": "0c5a24db47777692e1b828620b42bb3a91fc9fcc0749f9a1a4ddb3679157e156"
+    "bytes": 4477,
+    "sha256": "cce36fd731fa660d5707e40001b21aad0e10e6951586dd0b1d3c3db78cf730cf"
   },
   {
     "path": "courses/financial-network-infrastructure/lessons/002.md",
-    "bytes": 6634,
-    "sha256": "7580a85b2f1da1c49ba6fc18266583ba0e8e346e39f31872e254e2c50550b1f2"
+    "bytes": 5537,
+    "sha256": "a6394f8b83b08aeb87f116ea730149260b4a810a13368b512b41d6bb611ce585"
   },
   {
     "path": "courses/financial-network-infrastructure/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/financial-network-infrastructure/lessons/004.md",
-    "bytes": 6261,
-    "sha256": "5e40d53e90412944e0dd2c06f0dfde0affee1738f7850e31fbd88269bd7bce36"
+    "bytes": 4626,
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2"
   },
   {
     "path": "courses/financial-network-infrastructure/quizzes.json",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/financial-network-infrastructure/sources.json",
-    "bytes": 2360,
-    "sha256": "d2ae64bdb4a1f171d940ef6ed4ad58395df2d4e8e95f1aaf59dda8591904c504"
+    "bytes": 2188,
+    "sha256": "d90766fc57d247be627028fc5d5629a1cb8fd015d95a2eff9128d51af70aaad3"
+  },
+  {
+    "path": "shared-assets/p3-macro-banking-crises-a.png",
+    "bytes": 54704,
+    "sha256": "cb630744bfd1dba0d1bfffff520e1954a6202ec077c4825e4e85cd1f3a4020f7"
+  },
+  {
+    "path": "shared-assets/p3-macro-banking-crises-b.png",
+    "bytes": 73550,
+    "sha256": "27e6aaaa96382481b2f74b4306dd9ca7b96e3d49763e415af3120220ac9cce8c"
+  },
+  {
+    "path": "shared-assets/p3-macro-financial-network-infrastructure-a.png",
+    "bytes": 67100,
+    "sha256": "25808ecc0e93ee3e95dcf02a955df662d960849240691ef32199370e1ec22da7"
+  },
+  {
+    "path": "shared-assets/p3-macro-financial-network-infrastructure-b.png",
+    "bytes": 52435,
+    "sha256": "903468267d672d5aaebf890abf96da9f8251fc095b256421869bb000f5c34d4d"
+  },
+  {
+    "path": "shared-assets/p3-macro-swift-layers.png",
+    "bytes": 67843,
+    "sha256": "39c307aa85c24bf097245bedb114aeec04ee3903fcda4a25273ec4a43d22f437"
+  },
+  {
+    "path": "shared-assets/p3-macro-swift-net.png",
+    "bytes": 48008,
+    "sha256": "f427435ba141640fab2536cf2adae00fd5609b8ff2b26109164b5633c01928b0"
   }
 ]

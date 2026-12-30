@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/tariffs/course.json",
-    "bytes": 3043,
-    "sha256": "1338bbeae84dac98af7c5af7a5b5468736a9e4c7aa79a958db40d656d935dc3c"
+    "bytes": 3348,
+    "sha256": "ccbc47187f0ced022568e05e7ef5c87df2e7a3c56b8d46e92353b3f2bdbe1475"
   },
   {
     "path": "courses/tariffs/lessons/001.md",
-    "bytes": 6735,
-    "sha256": "f2d64830bb798eba9c02d24e0e53dcea95541461ed22b961ab242515fef442db"
+    "bytes": 4399,
+    "sha256": "7f150da6779fda934e86a8b8b815f5f7710ec203ce33e747bc8926aa69497b28"
   },
   {
     "path": "courses/tariffs/lessons/002.md",
-    "bytes": 6269,
-    "sha256": "92debb897bbb437562fcbc70858445549f93103807903c44555de02746aa97de"
+    "bytes": 5768,
+    "sha256": "bd6206cd12361d9b29b3752a7d2a5f091aa4fdb3351c07dec6b31971129f23ea"
   },
   {
     "path": "courses/tariffs/lessons/003.md",
-    "bytes": 6598,
-    "sha256": "b5307800def13e5b941de43f7fbc5f6ea64f9a910a043de6f8f8c46d4306336b"
+    "bytes": 3847,
+    "sha256": "482519a2e46d4b2f5dad51294fa820c87439135c3c67d2f66f2576c144b8485a"
   },
   {
     "path": "courses/tariffs/lessons/004.md",
-    "bytes": 7289,
-    "sha256": "f10bba130ac6d384bc26eab86486c8ab7b1ca4c1f682d225abc1aec246f5ea62"
+    "bytes": 3885,
+    "sha256": "5c6910e7b3c494d907c3ed908c436bc39b071fb50ca297a7e6077d17b84046a3"
   },
   {
     "path": "courses/tariffs/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/tariffs/sources.json",
-    "bytes": 1989,
-    "sha256": "2c4d2d65ad961ea7acbc09b4b829cd154fb064eae1eeaca4b9c0b8db00adbbd8"
+    "bytes": 1472,
+    "sha256": "0f14a4432e895017a507860988a8e8120602ab1472973bc1e2c1aec14aa5484c"
+  },
+  {
+    "path": "shared-assets/p3-macro-comparative-advantage-a.png",
+    "bytes": 46623,
+    "sha256": "aeb0afdb8c6002fb14937a270eaa416f0fb2ed8d998ffc63f927ecfed8f1cc61"
+  },
+  {
+    "path": "shared-assets/p3-macro-comparative-advantage-b.png",
+    "bytes": 52295,
+    "sha256": "02d900d47dd46fbe698b02d8cb2c90ec1508bd4da212547a48858613b94af50e"
+  },
+  {
+    "path": "shared-assets/p3-macro-second-order-thinking-a.png",
+    "bytes": 72322,
+    "sha256": "a60b1e0b2b27bacf53bde9660bf39be203578da69634dbf4f064ae41e452999c"
+  },
+  {
+    "path": "shared-assets/p3-macro-second-order-thinking-b.png",
+    "bytes": 71995,
+    "sha256": "ec531579b299c0596151ecdc878c7fd41504897e076665494450945f6eaa4c23"
+  },
+  {
+    "path": "shared-assets/p3-macro-tariffs-a.png",
+    "bytes": 53136,
+    "sha256": "4e1757fc65e881b284347e56a71663180e642f485b70daa4af9738ecfffa9996"
+  },
+  {
+    "path": "shared-assets/p3-macro-tariffs-b.png",
+    "bytes": 67928,
+    "sha256": "b34ae0a1a80a78b28a865a8d117d7e109aeabb76a19e8819c59bd54105d07779"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-parts.png",
+    "bytes": 49180,
+    "sha256": "198a95702e42ada83776b8ca476bb480c64811cb87648f3199ed42e23c2fd14e"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-saving.png",
+    "bytes": 50028,
+    "sha256": "9f7b49a315d22e0fce2aa4761e2d86f595657102ae94cdbfe8a1cfb24cf49dd0"
   }
 ]

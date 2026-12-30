@@ -1,0 +1,471 @@
+[
+  {
+    "key": "commercial",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/001.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Two independent lending constraints",
+        "labels": [
+          "Income / DSCR",
+          "Value / LTV"
+        ],
+        "series": [
+          [
+            "Maximum loan",
+            [
+              1.862,
+              1.68
+            ]
+          ]
+        ],
+        "ylabel": "$ million",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "A refinancing shortfall can emerge at maturity",
+        "labels": [
+          "Original asset",
+          "Stressed asset"
+        ],
+        "series": [
+          [
+            "Property value",
+            [
+              2.4,
+              1.875
+            ]
+          ],
+          [
+            "70% loan limit",
+            [
+              1.68,
+              1.3125
+            ]
+          ]
+        ],
+        "ylabel": "$ million",
+        "subtitle": "Illustrative valuation \u2022 $1.51m old balance at maturity"
+      }
+    ]
+  },
+  {
+    "key": "construction",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/002.md",
+    "figures": [
+      {
+        "kind": "line",
+        "title": "Interest increases with funds actually drawn",
+        "labels": [
+          "Draw 1",
+          "Draw 2",
+          "Draw 3",
+          "Draw 4"
+        ],
+        "series": [
+          [
+            "Monthly interest",
+            [
+              1667,
+              2667,
+              4667,
+              6667
+            ]
+          ]
+        ],
+        "ylabel": "Dollars",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "A fully committed loan can still leave a gap",
+        "labels": [
+          "Approved undrawn loan",
+          "Revised cost to complete"
+        ],
+        "series": [
+          [
+            "Dollars, thousands",
+            [
+              600,
+              720
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "bridge",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/003.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Time increases the bridge cost",
+        "labels": [
+          "6 months",
+          "12 months"
+        ],
+        "series": [
+          [
+            "Interest",
+            [
+              25,
+              50
+            ]
+          ],
+          [
+            "Initial fee",
+            [
+              10,
+              10
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "The refinance exit depends on new collateral value",
+        "labels": [
+          "Planned appraisal",
+          "Lower appraisal"
+        ],
+        "series": [
+          [
+            "70% refinance cap",
+            [
+              560,
+              455
+            ]
+          ],
+          [
+            "Existing debt",
+            [
+              500,
+              500
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "heloc",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/004.md",
+    "figures": [
+      {
+        "kind": "stack",
+        "title": "Illustrative CLTV limits the extra credit",
+        "labels": [
+          "$400k property"
+        ],
+        "series": [
+          [
+            "First mortgage",
+            [
+              230
+            ]
+          ],
+          [
+            "Possible HELOC commitment",
+            [
+              90
+            ]
+          ],
+          [
+            "Residual equity",
+            [
+              80
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "The end of interest-only changes the payment",
+        "labels": [
+          "Interest only, 8%",
+          "10-year, 8%",
+          "10-year, 10%"
+        ],
+        "series": [
+          [
+            "Monthly payment",
+            [
+              400,
+              728,
+              793
+            ]
+          ]
+        ],
+        "ylabel": "Dollars",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "dscr",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/005.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Cash flow can fall faster than revenue",
+        "labels": [
+          "Base",
+          "Revenue down 15%"
+        ],
+        "series": [
+          [
+            "NOI",
+            [
+              140,
+              95
+            ]
+          ],
+          [
+            "Debt service",
+            [
+              100,
+              100
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "An annual surplus can hide seasonal deficits",
+        "labels": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "series": [
+          [
+            "Quarterly NOI",
+            [
+              12,
+              48,
+              60,
+              20
+            ]
+          ],
+          [
+            "Quarterly service",
+            [
+              25,
+              25,
+              25,
+              25
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "leverage",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/006.md",
+    "figures": [
+      {
+        "kind": "line",
+        "title": "Equity absorbs the asset-price change",
+        "labels": [
+          "\u221230%",
+          "\u221220%",
+          "\u221210%",
+          "0%",
+          "+10%",
+          "+20%"
+        ],
+        "series": [
+          [
+            "Leveraged equity return",
+            [
+              -100,
+              -66.7,
+              -33.3,
+              0,
+              33.3,
+              66.7
+            ]
+          ],
+          [
+            "Unleveraged asset return",
+            [
+              -30,
+              -20,
+              -10,
+              0,
+              10,
+              20
+            ]
+          ]
+        ],
+        "ylabel": "Return (%)",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "Financing costs can reverse cash returns",
+        "labels": [
+          "6% rate",
+          "9% rate",
+          "11% rate"
+        ],
+        "series": [
+          [
+            "Cash after interest",
+            [
+              23,
+              2,
+              -12
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  },
+  {
+    "key": "portfolio",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/007.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Market value shrinks the borrowing limit",
+        "labels": [
+          "Initial",
+          "After 30% fall"
+        ],
+        "series": [
+          [
+            "Collateral value",
+            [
+              500,
+              350
+            ]
+          ],
+          [
+            "Advance limit",
+            [
+              250,
+              175
+            ]
+          ],
+          [
+            "Debt outstanding",
+            [
+              200,
+              200
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "bar",
+        "title": "A second shock can tighten credit further",
+        "labels": [
+          "50% advance rate",
+          "40% advance rate"
+        ],
+        "series": [
+          [
+            "Allowed balance",
+            [
+              175,
+              140
+            ]
+          ],
+          [
+            "Actual debt",
+            [
+              200,
+              200
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Assume portfolio has already fallen to $350k"
+      }
+    ]
+  },
+  {
+    "key": "negative",
+    "lesson": "courses/study-real-estate-credit-and-leverage/lessons/008.md",
+    "figures": [
+      {
+        "kind": "bar",
+        "title": "Sale costs widen a negative-equity gap",
+        "labels": [
+          "Gross market value",
+          "Net sale proceeds",
+          "Mortgage payoff"
+        ],
+        "series": [
+          [
+            "Amount",
+            [
+              300,
+              282,
+              310
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      },
+      {
+        "kind": "line",
+        "title": "Sale break-even is higher than the loan balance",
+        "labels": [
+          "$280k",
+          "$300k",
+          "$320k",
+          "$330k",
+          "$350k"
+        ],
+        "series": [
+          [
+            "Proceeds less 6% cost",
+            [
+              263.2,
+              282,
+              300.8,
+              310.2,
+              329
+            ]
+          ],
+          [
+            "Debt payoff",
+            [
+              310,
+              310,
+              310,
+              310,
+              310
+            ]
+          ]
+        ],
+        "ylabel": "$ thousand",
+        "subtitle": "Illustrative model \u2022 not observed data"
+      }
+    ]
+  }
+]

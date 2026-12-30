@@ -3,7 +3,7 @@
   "title": "Housing affordability",
   "description": "Purchase affordability depends on income, prices, financing and recurring expenses.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4124,
+  "estimatedMinutes": 20,
+  "wordCount": 3966,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Monetary policy",
       "markdown": "courses/housing-affordability/lessons/003.md",
       "sourceIds": [
-        "source-housing-affordability-003",
-        "source-housing-affordability-003-reading-1"
+        "source-housing-affordability-003-p3-1",
+        "source-housing-affordability-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -92,7 +92,10 @@
     "course-automation-and-labor-shortages",
     "course-demographics-and-military-power"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-policy-chain.png",
+    "shared-assets/p3-macro-policy-project.png"
+  ],
   "sources": "courses/housing-affordability/sources.json",
   "quizzes": "courses/housing-affordability/quizzes.json",
   "guideId": "discipline-demographics"

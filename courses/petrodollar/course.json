@@ -3,7 +3,7 @@
   "title": "Petrodollar",
   "description": "Dollar-priced oil generates dollar receipts. Exporters can spend them or invest across currencies.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4149,
+  "estimatedMinutes": 20,
+  "wordCount": 3801,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,8 @@
       "title": "Petrodollar",
       "markdown": "courses/petrodollar/lessons/001.md",
       "sourceIds": [
-        "source-petrodollar-001",
-        "source-petrodollar-001-reading-1",
-        "source-petrodollar-001-reading-2"
+        "source-petrodollar-001-p3-1",
+        "source-petrodollar-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-petrodollar",
@@ -63,8 +62,9 @@
       "title": "Reserve currencies",
       "markdown": "courses/petrodollar/lessons/003.md",
       "sourceIds": [
-        "source-petrodollar-003",
-        "source-petrodollar-003-reading-1"
+        "source-petrodollar-003-p3-1",
+        "source-petrodollar-003-p3-2",
+        "source-petrodollar-003-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reserve-currencies",
@@ -99,7 +99,11 @@
     "shared-assets/p1-energy-oil-market-chain.png",
     "shared-assets/p1-energy-oil-market-balance.png",
     "shared-assets/p1final-root-fx-chain.png",
-    "shared-assets/p1final-root-fx-margin.png"
+    "shared-assets/p1final-root-fx-margin.png",
+    "shared-assets/p3-macro-petro-receipts.png",
+    "shared-assets/p3-macro-petro-recycle.png",
+    "shared-assets/p3-macro-reserve-cover.png",
+    "shared-assets/p3-macro-reserve-share.png"
   ],
   "sources": "courses/petrodollar/sources.json",
   "quizzes": "courses/petrodollar/quizzes.json",

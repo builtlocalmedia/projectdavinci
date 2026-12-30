@@ -3,7 +3,7 @@
   "title": "Resource curse",
   "description": "Resource revenue can intensify patronage, volatility and competition for rents.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4163,
+  "estimatedMinutes": 17,
+  "wordCount": 3343,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -48,8 +48,8 @@
       "title": "Sovereign wealth funds",
       "markdown": "courses/resource-curse/lessons/002.md",
       "sourceIds": [
-        "source-resource-curse-002",
-        "source-resource-curse-002-reading-1"
+        "source-resource-curse-002-p3-1",
+        "source-resource-curse-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-wealth-funds",
@@ -63,8 +63,7 @@
       "title": "Dutch disease",
       "markdown": "courses/resource-curse/lessons/003.md",
       "sourceIds": [
-        "source-resource-curse-003",
-        "source-resource-curse-003-reading-1"
+        "source-resource-curse-003-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-dutch-disease",
@@ -100,7 +99,11 @@
     "shared-assets/p1-energy-extraction-reservoir.png",
     "shared-assets/p1-energy-extraction-recovery.png",
     "shared-assets/p1final-root-curse-chain.png",
-    "shared-assets/p1final-root-curse-budget.png"
+    "shared-assets/p1final-root-curse-budget.png",
+    "shared-assets/p3-macro-sovereign-wealth-funds-a.png",
+    "shared-assets/p3-macro-sovereign-wealth-funds-b.png",
+    "shared-assets/p3-macro-dutch-disease-a.png",
+    "shared-assets/p3-macro-dutch-disease-b.png"
   ],
   "sources": "courses/resource-curse/sources.json",
   "quizzes": "courses/resource-curse/quizzes.json",

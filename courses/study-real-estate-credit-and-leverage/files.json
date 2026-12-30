@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-real-estate-credit-and-leverage/course.json",
-    "bytes": 7292,
-    "sha256": "247e62f00b35bafca6267ab306e716d6184d32f804c98416ceebcb10f26116a0"
+    "bytes": 8514,
+    "sha256": "a25f87636ffb574b6ce4b59cae052201274ef753f958a9d4e249286b12f67bfb"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/001.md",
-    "bytes": 6219,
-    "sha256": "06714f909a5bd2c44221b10c1376bd6e25faa008bccc728c572c58f7da0c1505"
+    "bytes": 5257,
+    "sha256": "12b1e5e5a0ed8bc848f3301bf8ff37726393b41e3661c8f3231245eb201ffd5c"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/002.md",
-    "bytes": 6516,
-    "sha256": "74d3fdf7cce53fded57ecfa3b457a174b3a9922567e61ca6c1914ae01d9158ae"
+    "bytes": 5013,
+    "sha256": "2a56408736ae453be81a281843a96836fd7a9813e78276360a1ed77b96b1b7f6"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/003.md",
-    "bytes": 6072,
-    "sha256": "cd43930a314e602a7f8b02727f7917157c3fac9c5ec2c142d21119b9bb06365a"
+    "bytes": 4861,
+    "sha256": "3eb54b2fa109b8e85ad4b21b702d85cfcb9544d5e73ef113bf626425e81b0c12"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/004.md",
-    "bytes": 6444,
-    "sha256": "ab4006b029331f5ef420f48e05b675534a91414b29ed872f08c6fc84d4d10dff"
+    "bytes": 4894,
+    "sha256": "381e6aab24de54e6d591b8fc3a09f66ccb62725922df23e05c19821c622db58a"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/005.md",
-    "bytes": 6280,
-    "sha256": "dd645f9a9dba9b8fe64f554b2f1580811b437a1e89cde92cc345510d2f17e1ce"
+    "bytes": 4707,
+    "sha256": "575bcdd1720a96fb3ac8edee1e16fa88d303d912b07b7fda25f6c7e13b2038f9"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/006.md",
-    "bytes": 5819,
-    "sha256": "e1621119fc02476473fb594b0a6eb505bd7190486513d8bb8d59fa6a3962f7c1"
+    "bytes": 4863,
+    "sha256": "e5f77867850d302594891cd3c94f81787813f9eeb32968b721a99f58a4c11c13"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/007.md",
-    "bytes": 5776,
-    "sha256": "3f0554b526b36b8c5323e5dcd5820ccd3d21f8d419c7abf55210dda261c21ee5"
+    "bytes": 4859,
+    "sha256": "6cbdda16b00594e95c88b1f8e535cb3809d28e74e3a6394c734c33725e33669d"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/lessons/008.md",
-    "bytes": 6360,
-    "sha256": "0f35656c94102dd42a17c73bf0e852395351875afa555caf289e82d060aed9aa"
+    "bytes": 4447,
+    "sha256": "2d9d9ba61cb2fd0610795914b0895a4ea85b47b7ff80a589fbda009310a232e5"
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/quizzes.json",
@@ -51,7 +51,87 @@
   },
   {
     "path": "courses/study-real-estate-credit-and-leverage/sources.json",
-    "bytes": 2668,
-    "sha256": "7ba420cfc5b4da820a20b98265d62cf4d8e5abd2d0f7792bd8a47f258e05e5e2"
+    "bytes": 5684,
+    "sha256": "0535395392459a074e8a7cb672e7ef261668e6fd2d4290320ca8166d15ce675b"
+  },
+  {
+    "path": "shared-assets/p3-credit-bridge-1.png",
+    "bytes": 44796,
+    "sha256": "fc7adb6234c014294238d38a5581b000377b8d17b19780f5d6b234cd5feb9872"
+  },
+  {
+    "path": "shared-assets/p3-credit-bridge-2.png",
+    "bytes": 58860,
+    "sha256": "1bf74ef8ffbabf0a8efc8c44272259f7ee86bdaf722e354eb3f71f0881c62687"
+  },
+  {
+    "path": "shared-assets/p3-credit-commercial-1.png",
+    "bytes": 43485,
+    "sha256": "a9cb63e7af94c4bfcf0a654447a59ba9786791f4560d03eb5a002a29442e53a5"
+  },
+  {
+    "path": "shared-assets/p3-credit-commercial-2.png",
+    "bytes": 56883,
+    "sha256": "2eadd539c4364d61a525820345e635c12f95db5e677baa01ab1931d48395e4c0"
+  },
+  {
+    "path": "shared-assets/p3-credit-construction-1.png",
+    "bytes": 57478,
+    "sha256": "c0e7ac6322bb95e72e064ef4d44a3f3f7a96e7b79ec9101465c32f0ad6ba52dd"
+  },
+  {
+    "path": "shared-assets/p3-credit-construction-2.png",
+    "bytes": 55428,
+    "sha256": "3c429d5954dab9e5c35f2fc6c6798f2c7502ad7cc2ea191ac60a56f6e708e000"
+  },
+  {
+    "path": "shared-assets/p3-credit-dscr-1.png",
+    "bytes": 52685,
+    "sha256": "8c184b6575072c3429294bead8922d815c83172dbcf999f38ab9ee791401ecf8"
+  },
+  {
+    "path": "shared-assets/p3-credit-dscr-2.png",
+    "bytes": 52197,
+    "sha256": "109d5d73037f6bed6658e6497f0f0a2ddc68601f900c26ba7acd952ef01fa67f"
+  },
+  {
+    "path": "shared-assets/p3-credit-heloc-1.png",
+    "bytes": 53612,
+    "sha256": "e10a31f8228593757643184198479132901a857648daf80aac9b5ac802cecf64"
+  },
+  {
+    "path": "shared-assets/p3-credit-heloc-2.png",
+    "bytes": 50630,
+    "sha256": "56f9ef0d998f5c1b1710f4247e278f9e1c3e7af688c9a99165f85a5290c59d0f"
+  },
+  {
+    "path": "shared-assets/p3-credit-leverage-1.png",
+    "bytes": 69205,
+    "sha256": "e7df7fafb48a7f827d62a1fb2ac5b16df74b27b6fd696067fdb52fbd4bb887b0"
+  },
+  {
+    "path": "shared-assets/p3-credit-leverage-2.png",
+    "bytes": 46532,
+    "sha256": "409414f7b82aba801e15b84187aa497da2975067c4c2c5b14e81f955756f1246"
+  },
+  {
+    "path": "shared-assets/p3-credit-negative-1.png",
+    "bytes": 57954,
+    "sha256": "e2827d09a9097946610764012b3eb1d762c643743a34890fc6caa7b2dc9eb0c7"
+  },
+  {
+    "path": "shared-assets/p3-credit-negative-2.png",
+    "bytes": 60203,
+    "sha256": "2eb0332ff443b29d45f5ad6cd7c700661d1556af1d915b7dd1aec2f630fac743"
+  },
+  {
+    "path": "shared-assets/p3-credit-portfolio-1.png",
+    "bytes": 57957,
+    "sha256": "186ae5673ee4e364ba8cb184dae201cb2b186d0d782fb036a7ea0e21e3d3e947"
+  },
+  {
+    "path": "shared-assets/p3-credit-portfolio-2.png",
+    "bytes": 53256,
+    "sha256": "6172069ab2ffd8c55c4c60967c308646f6b0279886ff490cce0f83d6fbc44b73"
   }
 ]

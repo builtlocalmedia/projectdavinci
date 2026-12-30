@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/history-of-money/course.json",
-    "bytes": 3191,
-    "sha256": "d30c910389228e6e7a40c5bc09f3683db7c6c8e886d5b1f103f311b0f98e7f8c"
+    "bytes": 3727,
+    "sha256": "43f5a30bf83b9a728704ef146b48a8496ef57fa67eabb7bc60fbb2bf5b1c2ee7"
   },
   {
     "path": "courses/history-of-money/lessons/001.md",
-    "bytes": 6372,
-    "sha256": "1b9f20ad2681635140b71f4914258a0177c749d62eff214fd8934cc1cfe05482"
+    "bytes": 6689,
+    "sha256": "208cf1249e107e81def99506120060e449c22181a1cef4b5abde8046304971ab"
   },
   {
     "path": "courses/history-of-money/lessons/002.md",
-    "bytes": 6508,
-    "sha256": "a6a05dacf51b4d3073145ba7fb6aaf6278c64d8323acaaf3f99d6c33a18db07c"
+    "bytes": 6225,
+    "sha256": "de66a79ae7f3e0ed4a5971e4f30d78f588b9b50f6b0636fbb93a2cd17e55fdd5"
   },
   {
     "path": "courses/history-of-money/lessons/003.md",
-    "bytes": 6606,
-    "sha256": "8fda9fc92073f9e01484b24b5c9d566b8edce36248a3cc53eee9c248e514abf6"
+    "bytes": 6669,
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a"
   },
   {
     "path": "courses/history-of-money/lessons/004.md",
-    "bytes": 6356,
-    "sha256": "17995494a8893c4815fb1d855d78b53b61306f753bfdee32a274fbc0b8e718cb"
+    "bytes": 6047,
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5"
   },
   {
     "path": "courses/history-of-money/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/history-of-money/sources.json",
-    "bytes": 1896,
-    "sha256": "23e0250f44ba8a51199912e88e0d30df5ff36c33afc186a2b418655531b2c32b"
+    "bytes": 3128,
+    "sha256": "f7e1107fc988685a703f0337654320dfbaf904c36cb0b75d3be32b2d61062dac"
+  },
+  {
+    "path": "shared-assets/p3-macro-bank-origination.png",
+    "bytes": 51424,
+    "sha256": "c9b57c338614de0fe902a31382d75398f7ba707895715616f55186ac95b171db"
+  },
+  {
+    "path": "shared-assets/p3-macro-bank-settlement.png",
+    "bytes": 65733,
+    "sha256": "e8e8446396bccd025630cd434f7a874f8574d1fe5a8320b216649ae7130ce57a"
+  },
+  {
+    "path": "shared-assets/p3-macro-central-balance.png",
+    "bytes": 55119,
+    "sha256": "d0c99031f825748d1871ecb8e9177770b0bc61870ca84fc138b8fb416eb037c8"
+  },
+  {
+    "path": "shared-assets/p3-macro-central-functions.png",
+    "bytes": 61569,
+    "sha256": "00110dfa327617be506a7fc115c928fcf1823a4329a978f5143c179820da5047"
+  },
+  {
+    "path": "shared-assets/p3-macro-money-relationships.png",
+    "bytes": 55716,
+    "sha256": "e255b75bb81b078323c417cfc1a4b71bad4809ac8f8717809b027112aeb23746"
+  },
+  {
+    "path": "shared-assets/p3-macro-money-timeline.png",
+    "bytes": 77192,
+    "sha256": "18247561cc2c59bb3780d8a820753e7a247f548ae8c1667cb60a3696ca7f227a"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-cover.png",
+    "bytes": 49997,
+    "sha256": "ba785b56b6e7cf1ef910c633fdd3a68512ec3dada72f85764627c14fcdf04954"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-share.png",
+    "bytes": 46692,
+    "sha256": "0f58180b28917b270f302a26f33718f49ba34ab7a50307797cbd32ef95e7e604"
   }
 ]

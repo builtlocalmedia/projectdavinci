@@ -3,7 +3,7 @@
   "title": "Who owns the market",
   "description": "Separate portfolio mandates, short positions, capital raising and shareholder distributions.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 43,
-  "wordCount": 8521,
+  "estimatedMinutes": 31,
+  "wordCount": 6022,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,7 +95,9 @@
       "title": "Institutional investor",
       "markdown": "courses/study-who-owns-the-market/lessons/001.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-001-1"
+        "source-study-who-owns-the-market-001-p3-1",
+        "source-study-who-owns-the-market-001-p3-2",
+        "source-study-who-owns-the-market-001-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -109,7 +111,9 @@
       "title": "Hedge fund",
       "markdown": "courses/study-who-owns-the-market/lessons/002.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-002-1"
+        "source-study-who-owns-the-market-002-p3-1",
+        "source-study-who-owns-the-market-002-p3-2",
+        "source-study-who-owns-the-market-002-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -123,7 +127,8 @@
       "title": "Short (finance)",
       "markdown": "courses/study-who-owns-the-market/lessons/003.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-003-1"
+        "source-study-who-owns-the-market-003-p3-1",
+        "source-study-who-owns-the-market-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -137,7 +142,9 @@
       "title": "Short squeeze",
       "markdown": "courses/study-who-owns-the-market/lessons/004.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-004-1"
+        "source-study-who-owns-the-market-004-p3-1",
+        "source-study-who-owns-the-market-004-p3-2",
+        "source-study-who-owns-the-market-004-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -151,7 +158,8 @@
       "title": "Initial public offering",
       "markdown": "courses/study-who-owns-the-market/lessons/005.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-005-1"
+        "source-study-who-owns-the-market-005-p3-1",
+        "source-study-who-owns-the-market-005-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -165,7 +173,8 @@
       "title": "Share repurchase",
       "markdown": "courses/study-who-owns-the-market/lessons/006.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-006-1"
+        "source-study-who-owns-the-market-006-p3-1",
+        "source-study-who-owns-the-market-006-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -179,7 +188,9 @@
       "title": "Dividend",
       "markdown": "courses/study-who-owns-the-market/lessons/007.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-007-1"
+        "source-study-who-owns-the-market-007-p3-1",
+        "source-study-who-owns-the-market-007-p3-2",
+        "source-study-who-owns-the-market-007-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -193,8 +204,8 @@
       "title": "Index fund",
       "markdown": "courses/study-who-owns-the-market/lessons/008.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-008-1",
-        "source-study-who-owns-the-market-008-2"
+        "source-study-who-owns-the-market-008-p3-1",
+        "source-study-who-owns-the-market-008-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -208,7 +219,9 @@
       "title": "Exchange-traded fund",
       "markdown": "courses/study-who-owns-the-market/lessons/009.md",
       "sourceIds": [
-        "source-study-who-owns-the-market-009-1"
+        "source-study-who-owns-the-market-009-p3-1",
+        "source-study-who-owns-the-market-009-p3-2",
+        "source-study-who-owns-the-market-009-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-owns-the-market",
@@ -222,7 +235,26 @@
     "course-study-how-a-stock-changes-hands",
     "course-study-derivatives-and-portfolio-risk"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-market-who-owns-the-market-001-a.png",
+    "shared-assets/p3-market-who-owns-the-market-001-b.png",
+    "shared-assets/p3-market-who-owns-the-market-002-a.png",
+    "shared-assets/p3-market-who-owns-the-market-002-b.png",
+    "shared-assets/p3-market-who-owns-the-market-003-a.png",
+    "shared-assets/p3-market-who-owns-the-market-003-b.png",
+    "shared-assets/p3-market-who-owns-the-market-004-a.png",
+    "shared-assets/p3-market-who-owns-the-market-004-b.png",
+    "shared-assets/p3-market-who-owns-the-market-005-a.png",
+    "shared-assets/p3-market-who-owns-the-market-005-b.png",
+    "shared-assets/p3-market-who-owns-the-market-006-a.png",
+    "shared-assets/p3-market-who-owns-the-market-006-b.png",
+    "shared-assets/p3-market-who-owns-the-market-007-a.png",
+    "shared-assets/p3-market-who-owns-the-market-007-b.png",
+    "shared-assets/p3-market-who-owns-the-market-008-a.png",
+    "shared-assets/p3-market-who-owns-the-market-008-b.png",
+    "shared-assets/p3-market-who-owns-the-market-009-a.png",
+    "shared-assets/p3-market-who-owns-the-market-009-b.png"
+  ],
   "sources": "courses/study-who-owns-the-market/sources.json",
   "quizzes": "courses/study-who-owns-the-market/quizzes.json",
   "guideId": "discipline-global-finance"

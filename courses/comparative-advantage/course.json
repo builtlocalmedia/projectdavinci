@@ -3,7 +3,7 @@
   "title": "Comparative advantage",
   "description": "Opportunity cost measures what is forgone. Trade can help even if one producer is faster at everything.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4076,
+  "estimatedMinutes": 16,
+  "wordCount": 3033,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,7 @@
       "title": "Comparative advantage",
       "markdown": "courses/comparative-advantage/lessons/001.md",
       "sourceIds": [
-        "source-comparative-advantage-001",
-        "source-comparative-advantage-001-reading-1"
+        "source-comparative-advantage-001-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-comparative-advantage",
@@ -46,8 +45,8 @@
       "title": "Trade deficits",
       "markdown": "courses/comparative-advantage/lessons/002.md",
       "sourceIds": [
-        "source-comparative-advantage-002",
-        "source-comparative-advantage-002-reading-1"
+        "source-comparative-advantage-002-p3-1",
+        "source-comparative-advantage-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-trade-deficits",
@@ -61,8 +60,8 @@
       "title": "Tariffs",
       "markdown": "courses/comparative-advantage/lessons/003.md",
       "sourceIds": [
-        "source-comparative-advantage-003",
-        "source-comparative-advantage-003-reading-1"
+        "source-comparative-advantage-003-p3-1",
+        "source-comparative-advantage-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tariffs",
@@ -92,7 +91,14 @@
     "course-nearshoring-and-reshoring",
     "course-us-freight-rail"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-comparative-advantage-a.png",
+    "shared-assets/p3-macro-comparative-advantage-b.png",
+    "shared-assets/p3-macro-trade-parts.png",
+    "shared-assets/p3-macro-trade-saving.png",
+    "shared-assets/p3-macro-tariffs-a.png",
+    "shared-assets/p3-macro-tariffs-b.png"
+  ],
   "sources": "courses/comparative-advantage/sources.json",
   "quizzes": "courses/comparative-advantage/quizzes.json",
   "guideId": "discipline-mental-models"

@@ -3,7 +3,7 @@
   "title": "Derivatives and portfolio risk",
   "description": "Read rights, obligations and margin requirements under several price paths.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 39,
-  "wordCount": 7620,
+  "estimatedMinutes": 27,
+  "wordCount": 5220,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,7 +88,9 @@
       "title": "Option (finance)",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/001.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-001-1"
+        "source-study-derivatives-and-portfolio-risk-001-p3-1",
+        "source-study-derivatives-and-portfolio-risk-001-p3-2",
+        "source-study-derivatives-and-portfolio-risk-001-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -102,7 +104,8 @@
       "title": "Futures exchange",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/002.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-002-1"
+        "source-study-derivatives-and-portfolio-risk-002-p3-1",
+        "source-study-derivatives-and-portfolio-risk-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -116,8 +119,8 @@
       "title": "Put option",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/003.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-003-1",
-        "source-study-derivatives-and-portfolio-risk-003-2"
+        "source-study-derivatives-and-portfolio-risk-003-p3-1",
+        "source-study-derivatives-and-portfolio-risk-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -131,8 +134,9 @@
       "title": "Call option",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/004.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-004-1",
-        "source-study-derivatives-and-portfolio-risk-004-2"
+        "source-study-derivatives-and-portfolio-risk-004-p3-1",
+        "source-study-derivatives-and-portfolio-risk-004-p3-2",
+        "source-study-derivatives-and-portfolio-risk-004-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -146,8 +150,10 @@
       "title": "Implied volatility",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/005.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-005-1",
-        "source-study-derivatives-and-portfolio-risk-005-2"
+        "source-study-derivatives-and-portfolio-risk-005-p3-1",
+        "source-study-derivatives-and-portfolio-risk-005-p3-2",
+        "source-study-derivatives-and-portfolio-risk-005-p3-3",
+        "source-study-derivatives-and-portfolio-risk-005-p3-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -161,7 +167,9 @@
       "title": "Volatility (finance)",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/006.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-006-1"
+        "source-study-derivatives-and-portfolio-risk-006-p3-1",
+        "source-study-derivatives-and-portfolio-risk-006-p3-2",
+        "source-study-derivatives-and-portfolio-risk-006-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -175,7 +183,9 @@
       "title": "Margin call",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/007.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-007-1"
+        "source-study-derivatives-and-portfolio-risk-007-p3-1",
+        "source-study-derivatives-and-portfolio-risk-007-p3-2",
+        "source-study-derivatives-and-portfolio-risk-007-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -189,8 +199,9 @@
       "title": "Portfolio insurance",
       "markdown": "courses/study-derivatives-and-portfolio-risk/lessons/008.md",
       "sourceIds": [
-        "source-study-derivatives-and-portfolio-risk-008-1",
-        "source-study-derivatives-and-portfolio-risk-008-2"
+        "source-study-derivatives-and-portfolio-risk-008-p3-1",
+        "source-study-derivatives-and-portfolio-risk-008-p3-2",
+        "source-study-derivatives-and-portfolio-risk-008-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-derivatives-and-portfolio-risk",
@@ -204,7 +215,24 @@
     "course-study-who-owns-the-market",
     "course-study-what-a-business-is-worth"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-001-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-001-b.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-002-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-002-b.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-003-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-003-b.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-004-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-004-b.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-005-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-005-b.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-006-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-006-b.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-007-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-007-b.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-008-a.png",
+    "shared-assets/p3-market-derivatives-and-portfolio-risk-008-b.png"
+  ],
   "sources": "courses/study-derivatives-and-portfolio-risk/sources.json",
   "quizzes": "courses/study-derivatives-and-portfolio-risk/quizzes.json",
   "guideId": "discipline-global-finance"

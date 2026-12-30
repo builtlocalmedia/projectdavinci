@@ -3,7 +3,7 @@
   "title": "Population aging",
   "description": "Lower fertility and longer survival change the ratio of retirees to workers.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4076,
+  "estimatedMinutes": 19,
+  "wordCount": 3639,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/population-aging/lessons/003.md",
       "sourceIds": [
-        "source-population-aging-003",
-        "source-population-aging-003-reading-1"
+        "source-population-aging-003-p3-1",
+        "source-population-aging-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -92,7 +92,10 @@
     "course-japan-demographics",
     "course-india-demographics"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-labor-force-participation-a.png",
+    "shared-assets/p3-macro-labor-force-participation-b.png"
+  ],
   "sources": "courses/population-aging/sources.json",
   "quizzes": "courses/population-aging/quizzes.json",
   "guideId": "discipline-demographics"

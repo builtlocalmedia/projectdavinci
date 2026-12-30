@@ -3,7 +3,7 @@
   "title": "Reading a company from its accounts",
   "description": "Trace individual transactions across income, cash flow and the balance sheet.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 40,
-  "wordCount": 7802,
+  "estimatedMinutes": 33,
+  "wordCount": 6528,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,11 +88,8 @@
       "title": "Financial statement",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/001.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-001-1",
-        "source-study-reading-a-company-from-its-accounts-001-2",
-        "source-study-reading-a-company-from-its-accounts-001-3",
-        "source-study-reading-a-company-from-its-accounts-001-4",
-        "source-study-reading-a-company-from-its-accounts-001-5"
+        "source-study-reading-a-company-from-its-accounts-001-p3-1",
+        "source-study-reading-a-company-from-its-accounts-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -106,9 +103,8 @@
       "title": "Income statement",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/002.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-002-1",
-        "source-study-reading-a-company-from-its-accounts-002-2",
-        "source-study-reading-a-company-from-its-accounts-002-3"
+        "source-study-reading-a-company-from-its-accounts-002-p3-1",
+        "source-study-reading-a-company-from-its-accounts-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -122,9 +118,8 @@
       "title": "Balance sheet",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/003.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-003-1",
-        "source-study-reading-a-company-from-its-accounts-003-2",
-        "source-study-reading-a-company-from-its-accounts-003-3"
+        "source-study-reading-a-company-from-its-accounts-003-p3-1",
+        "source-study-reading-a-company-from-its-accounts-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -138,10 +133,8 @@
       "title": "Cash flow statement",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/004.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-004-1",
-        "source-study-reading-a-company-from-its-accounts-004-2",
-        "source-study-reading-a-company-from-its-accounts-004-3",
-        "source-study-reading-a-company-from-its-accounts-004-4"
+        "source-study-reading-a-company-from-its-accounts-004-p3-1",
+        "source-study-reading-a-company-from-its-accounts-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -155,10 +148,8 @@
       "title": "Working capital",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/005.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-005-1",
-        "source-study-reading-a-company-from-its-accounts-005-2",
-        "source-study-reading-a-company-from-its-accounts-005-3",
-        "source-study-reading-a-company-from-its-accounts-005-4"
+        "source-study-reading-a-company-from-its-accounts-005-p3-1",
+        "source-study-reading-a-company-from-its-accounts-005-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -172,8 +163,8 @@
       "title": "Depreciation",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/006.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-006-1",
-        "source-study-reading-a-company-from-its-accounts-006-2"
+        "source-study-reading-a-company-from-its-accounts-006-p3-1",
+        "source-study-reading-a-company-from-its-accounts-006-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -187,8 +178,8 @@
       "title": "Goodwill (accounting)",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/007.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-007-1",
-        "source-study-reading-a-company-from-its-accounts-007-2"
+        "source-study-reading-a-company-from-its-accounts-007-p3-1",
+        "source-study-reading-a-company-from-its-accounts-007-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -202,9 +193,9 @@
       "title": "Capital expenditure",
       "markdown": "courses/study-reading-a-company-from-its-accounts/lessons/008.md",
       "sourceIds": [
-        "source-study-reading-a-company-from-its-accounts-008-1",
-        "source-study-reading-a-company-from-its-accounts-008-2",
-        "source-study-reading-a-company-from-its-accounts-008-3"
+        "source-study-reading-a-company-from-its-accounts-008-p3-1",
+        "source-study-reading-a-company-from-its-accounts-008-p3-2",
+        "source-study-reading-a-company-from-its-accounts-008-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-reading-a-company-from-its-accounts",
@@ -218,7 +209,24 @@
     "course-study-personal-capital-allocation",
     "course-study-earnings-quality-and-the-annual-report"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-corp-accounts-map.png",
+    "shared-assets/p3-corp-accounts-stocks.png",
+    "shared-assets/p3-corp-income-stack.png",
+    "shared-assets/p3-corp-income-drivers.png",
+    "shared-assets/p3-corp-balance-structure.png",
+    "shared-assets/p3-corp-balance-financing.png",
+    "shared-assets/p3-corp-cash-bridge.png",
+    "shared-assets/p3-corp-cash-total.png",
+    "shared-assets/p3-corp-wc-cycle.png",
+    "shared-assets/p3-corp-wc-growth.png",
+    "shared-assets/p3-corp-depr-schedule.png",
+    "shared-assets/p3-corp-depr-compare.png",
+    "shared-assets/p3-corp-goodwill-allocation.png",
+    "shared-assets/p3-corp-goodwill-impair.png",
+    "shared-assets/p3-corp-capex-timing.png",
+    "shared-assets/p3-corp-capex-maintenance.png"
+  ],
   "sources": "courses/study-reading-a-company-from-its-accounts/sources.json",
   "quizzes": "courses/study-reading-a-company-from-its-accounts/quizzes.json",
   "guideId": "discipline-global-finance"

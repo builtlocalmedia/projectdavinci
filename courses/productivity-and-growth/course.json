@@ -3,7 +3,7 @@
   "title": "Productivity and growth",
   "description": "Output per hour can rise through capital investment, skills or better organization.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3883,
+  "estimatedMinutes": 18,
+  "wordCount": 3446,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -76,8 +76,8 @@
       "title": "Labor force participation",
       "markdown": "courses/productivity-and-growth/lessons/004.md",
       "sourceIds": [
-        "source-productivity-and-growth-004",
-        "source-productivity-and-growth-004-reading-1"
+        "source-productivity-and-growth-004-p3-1",
+        "source-productivity-and-growth-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -98,7 +98,9 @@
     "shared-assets/p2-ext-labor-productivity.png",
     "shared-assets/p2-ext-labor-effects.png",
     "shared-assets/p2-ext-destruction-margin.png",
-    "shared-assets/p2-ext-destruction-cycle.png"
+    "shared-assets/p2-ext-destruction-cycle.png",
+    "shared-assets/p3-macro-labor-force-participation-a.png",
+    "shared-assets/p3-macro-labor-force-participation-b.png"
   ],
   "sources": "courses/productivity-and-growth/sources.json",
   "quizzes": "courses/productivity-and-growth/quizzes.json",

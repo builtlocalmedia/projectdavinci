@@ -3,7 +3,7 @@
   "title": "Valuation across industries",
   "description": "Investigate growth, retention, capacity, property values and distressed claims.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 7,
   "lessonCount": 7,
-  "estimatedMinutes": 35,
-  "wordCount": 6876,
+  "estimatedMinutes": 24,
+  "wordCount": 4742,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -81,9 +81,8 @@
       "title": "Growth investing",
       "markdown": "courses/study-valuation-across-industries/lessons/001.md",
       "sourceIds": [
-        "source-study-valuation-across-industries-001-1",
-        "source-study-valuation-across-industries-001-2",
-        "source-study-valuation-across-industries-001-3"
+        "source-study-valuation-across-industries-001-p3-1",
+        "source-study-valuation-across-industries-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-valuation-across-industries",
@@ -97,9 +96,8 @@
       "title": "Semiconductor industry",
       "markdown": "courses/study-valuation-across-industries/lessons/002.md",
       "sourceIds": [
-        "source-study-valuation-across-industries-002-1",
-        "source-study-valuation-across-industries-002-2",
-        "source-study-valuation-across-industries-002-3"
+        "source-study-valuation-across-industries-002-p3-1",
+        "source-study-valuation-across-industries-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-valuation-across-industries",
@@ -113,8 +111,8 @@
       "title": "Software as a service",
       "markdown": "courses/study-valuation-across-industries/lessons/003.md",
       "sourceIds": [
-        "source-study-valuation-across-industries-003-1",
-        "source-study-valuation-across-industries-003-2"
+        "source-study-valuation-across-industries-003-p3-1",
+        "source-study-valuation-across-industries-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-valuation-across-industries",
@@ -128,9 +126,8 @@
       "title": "Distressed securities",
       "markdown": "courses/study-valuation-across-industries/lessons/004.md",
       "sourceIds": [
-        "source-study-valuation-across-industries-004-1",
-        "source-study-valuation-across-industries-004-2",
-        "source-study-valuation-across-industries-004-3"
+        "source-study-valuation-across-industries-004-p3-1",
+        "source-study-valuation-across-industries-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-valuation-across-industries",
@@ -144,8 +141,9 @@
       "title": "Real estate investment trust",
       "markdown": "courses/study-valuation-across-industries/lessons/005.md",
       "sourceIds": [
-        "source-study-valuation-across-industries-005-1",
-        "source-study-valuation-across-industries-005-2"
+        "source-study-valuation-across-industries-005-p3-1",
+        "source-study-valuation-across-industries-005-p3-2",
+        "source-study-valuation-across-industries-005-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-valuation-across-industries",
@@ -159,9 +157,8 @@
       "title": "Fundamental analysis",
       "markdown": "courses/study-valuation-across-industries/lessons/006.md",
       "sourceIds": [
-        "source-study-valuation-across-industries-006-1",
-        "source-study-valuation-across-industries-006-2",
-        "source-study-valuation-across-industries-006-3"
+        "source-study-valuation-across-industries-006-p3-1",
+        "source-study-valuation-across-industries-006-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-valuation-across-industries",
@@ -175,11 +172,8 @@
       "title": "Sum-of-the-parts analysis",
       "markdown": "courses/study-valuation-across-industries/lessons/007.md",
       "sourceIds": [
-        "source-study-valuation-across-industries-007-1",
-        "source-study-valuation-across-industries-007-2",
-        "source-study-valuation-across-industries-007-3",
-        "source-study-valuation-across-industries-007-4",
-        "source-study-valuation-across-industries-007-5"
+        "source-study-valuation-across-industries-007-p3-1",
+        "source-study-valuation-across-industries-007-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-valuation-across-industries",
@@ -193,7 +187,22 @@
     "course-study-what-a-business-is-worth",
     "course-study-rates-and-the-global-cycle"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-corp-growth-increment.png",
+    "shared-assets/p3-corp-growth-compound.png",
+    "shared-assets/p3-corp-semi-chain.png",
+    "shared-assets/p3-corp-semi-yield.png",
+    "shared-assets/p3-corp-saas-recognition.png",
+    "shared-assets/p3-corp-saas-retention.png",
+    "shared-assets/p3-corp-distress-waterfall.png",
+    "shared-assets/p3-corp-distress-recovery.png",
+    "shared-assets/p3-corp-reit-noi.png",
+    "shared-assets/p3-corp-reit-caprate.png",
+    "shared-assets/p3-corp-fundamental-map.png",
+    "shared-assets/p3-corp-fundamental-drivers.png",
+    "shared-assets/p3-corp-sotp-segments.png",
+    "shared-assets/p3-corp-sotp-bridge.png"
+  ],
   "sources": "courses/study-valuation-across-industries/sources.json",
   "quizzes": "courses/study-valuation-across-industries/quizzes.json",
   "guideId": "discipline-global-finance"

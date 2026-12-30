@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/treasury-bonds/course.json",
-    "bytes": 3158,
-    "sha256": "befc1883382072d177587ab516dcc9b7ca7b4611a17c839f71f55671aeadc376"
+    "bytes": 3516,
+    "sha256": "fe2b8e063fd31de200631f52b21f2a466d84f0b3b048098586273646213aa16c"
   },
   {
     "path": "courses/treasury-bonds/lessons/001.md",
-    "bytes": 6460,
-    "sha256": "905bbf5c05712be4ba094189ce22687681a166bbe9178ff4e360baa2e5658b2d"
+    "bytes": 5780,
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4"
   },
   {
     "path": "courses/treasury-bonds/lessons/002.md",
-    "bytes": 6957,
-    "sha256": "40dd253d7d87fe850242fa36422c5eee59cc9ba4de7306f70e2bf84130de01c1"
+    "bytes": 5954,
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad"
   },
   {
     "path": "courses/treasury-bonds/lessons/003.md",
-    "bytes": 6573,
-    "sha256": "6fecbecf467f47e7ff045418155771868c6504166382f165871168c8eee132cd"
+    "bytes": 6157,
+    "sha256": "5ea4104bd179b8569de124d4c473d66bf9bb55810e5cf207c914e76c327ef025"
   },
   {
     "path": "courses/treasury-bonds/lessons/004.md",
-    "bytes": 6261,
-    "sha256": "5e40d53e90412944e0dd2c06f0dfde0affee1738f7850e31fbd88269bd7bce36"
+    "bytes": 4626,
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2"
   },
   {
     "path": "courses/treasury-bonds/quizzes.json",
@@ -31,12 +31,47 @@
   },
   {
     "path": "courses/treasury-bonds/sources.json",
-    "bytes": 1846,
-    "sha256": "0a03ebd8cd4ad0057ab1d6c8f1d291c8ffbb5cba658c3b7f5409444c12695db9"
+    "bytes": 2045,
+    "sha256": "eb946d890a08df43162af0362ddc94dd9adc8dd661ffdbdf8ad3535dafed335e"
   },
   {
-    "path": "shared-assets/pdv-155.png",
-    "bytes": 32454,
-    "sha256": "5a468a1d31e86129e9a61bb57fcd112cba0a76991ef8aa2d3c80ff5dece858bb"
+    "path": "shared-assets/p3-macro-banking-crises-a.png",
+    "bytes": 54704,
+    "sha256": "cb630744bfd1dba0d1bfffff520e1954a6202ec077c4825e4e85cd1f3a4020f7"
+  },
+  {
+    "path": "shared-assets/p3-macro-banking-crises-b.png",
+    "bytes": 73550,
+    "sha256": "27e6aaaa96382481b2f74b4306dd9ca7b96e3d49763e415af3120220ac9cce8c"
+  },
+  {
+    "path": "shared-assets/p3-macro-debt-dynamics.png",
+    "bytes": 50843,
+    "sha256": "101e1724f91040f1c58f5fbb23e4b06b888cf74c31488b34e6aa770b46f26e43"
+  },
+  {
+    "path": "shared-assets/p3-macro-debt-maturity.png",
+    "bytes": 53211,
+    "sha256": "f1df32b672cb8c66c2c8fae6d4401c9d95f564ff7511ab2d5d0ad01efcd3c350"
+  },
+  {
+    "path": "shared-assets/p3-macro-policy-chain.png",
+    "bytes": 69984,
+    "sha256": "ffa8dae95f745661b1f4010887f94716609eb55dad12330b86f97584743b995f"
+  },
+  {
+    "path": "shared-assets/p3-macro-policy-project.png",
+    "bytes": 53363,
+    "sha256": "2ec639ab961748fdc6b6a0147b6cdf224f4c53a203beba6d2c2040130b04b2b5"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-cash.png",
+    "bytes": 50369,
+    "sha256": "9fb035d5edc2e50c45c2c57f52319ba0621148a9ff310c2f90cfb5518a267043"
+  },
+  {
+    "path": "shared-assets/p3-macro-treasury-price.png",
+    "bytes": 54198,
+    "sha256": "6dda2a2f7fc007812c18760f3861ade2223626d271956b83e023173d6354dc7f"
   }
 ]

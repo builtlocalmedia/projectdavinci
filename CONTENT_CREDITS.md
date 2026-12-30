@@ -70,3 +70,7 @@ The 66 shared `p1final-*.png` instructional figures are original PDV graphics. O
 ## Edition 1.12.0 — Priority 2
 
 The 140 shared `p2-*.png` graphics are original PDV instructional artwork. Observed inputs and observation dates are documented in the lessons and track evidence; constructed examples and conceptual diagrams are labeled. [Priority 2 modernization](PRIORITY2_MODERNIZATION.md) links renderers, verification and attribution history. No previously registered underlying assets were deleted.
+
+## Edition 1.13.0 — Priority 3
+
+The 268 shared `p3-*.png` instructional figures are original PDV artwork, reproducible through the track renderers linked in [Priority 3 modernization](PRIORITY3_MODERNIZATION.md). Observations are explicitly dated and attributed; constructed values illustrate principles rather than recommend financial decisions. Superseded source IDs and URLs are retained in the linked archive. No previously indexed shared assets are deleted.

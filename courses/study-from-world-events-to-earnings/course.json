@@ -3,7 +3,7 @@
   "title": "From world events to earnings",
   "description": "Build an earnings bridge for elections, storms, exchange rates, AI campuses and shifts in population.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 41,
-  "wordCount": 8045,
+  "estimatedMinutes": 27,
+  "wordCount": 5326,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,8 +88,8 @@
       "title": "Political risk",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/001.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-001-1",
-        "source-study-from-world-events-to-earnings-001-2"
+        "source-study-from-world-events-to-earnings-001-p3-1",
+        "source-study-from-world-events-to-earnings-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -103,8 +103,9 @@
       "title": "Sanctions and the repricing of trade",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/002.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-002-1",
-        "source-study-from-world-events-to-earnings-002-2"
+        "source-study-from-world-events-to-earnings-002-p3-1",
+        "source-study-from-world-events-to-earnings-002-p3-2",
+        "source-study-from-world-events-to-earnings-002-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -118,8 +119,8 @@
       "title": "Catastrophe bond",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/003.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-003-1",
-        "source-study-from-world-events-to-earnings-003-2"
+        "source-study-from-world-events-to-earnings-003-p3-1",
+        "source-study-from-world-events-to-earnings-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -133,9 +134,8 @@
       "title": "Interest rate risk",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/004.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-004-1",
-        "source-study-from-world-events-to-earnings-004-2",
-        "source-study-from-world-events-to-earnings-004-3"
+        "source-study-from-world-events-to-earnings-004-p3-1",
+        "source-study-from-world-events-to-earnings-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -149,8 +149,8 @@
       "title": "Data center",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/005.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-005-1",
-        "source-study-from-world-events-to-earnings-005-2"
+        "source-study-from-world-events-to-earnings-005-p3-1",
+        "source-study-from-world-events-to-earnings-005-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -164,8 +164,8 @@
       "title": "Population ageing",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/006.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-006-1",
-        "source-study-from-world-events-to-earnings-006-2"
+        "source-study-from-world-events-to-earnings-006-p3-1",
+        "source-study-from-world-events-to-earnings-006-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -179,8 +179,8 @@
       "title": "Currency crisis",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/007.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-007-1",
-        "source-study-from-world-events-to-earnings-007-2"
+        "source-study-from-world-events-to-earnings-007-p3-1",
+        "source-study-from-world-events-to-earnings-007-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -194,8 +194,9 @@
       "title": "Supply chain disruption",
       "markdown": "courses/study-from-world-events-to-earnings/lessons/008.md",
       "sourceIds": [
-        "source-study-from-world-events-to-earnings-008-1",
-        "source-study-from-world-events-to-earnings-008-2"
+        "source-study-from-world-events-to-earnings-008-p3-1",
+        "source-study-from-world-events-to-earnings-008-p3-2",
+        "source-study-from-world-events-to-earnings-008-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-from-world-events-to-earnings",
@@ -208,7 +209,24 @@
   "relatedCourseIds": [
     "course-study-event-driven-investing"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-market-from-world-events-to-earnings-001-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-001-b.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-002-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-002-b.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-003-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-003-b.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-004-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-004-b.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-005-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-005-b.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-006-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-006-b.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-007-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-007-b.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-008-a.png",
+    "shared-assets/p3-market-from-world-events-to-earnings-008-b.png"
+  ],
   "sources": "courses/study-from-world-events-to-earnings/sources.json",
   "quizzes": "courses/study-from-world-events-to-earnings/quizzes.json",
   "guideId": "discipline-global-finance"

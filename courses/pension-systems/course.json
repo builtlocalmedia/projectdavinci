@@ -3,7 +3,7 @@
   "title": "Pension systems",
   "description": "Pay-as-you-go systems draw on current contributions. Funded systems build asset portfolios.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4121,
+  "estimatedMinutes": 18,
+  "wordCount": 3494,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/pension-systems/lessons/003.md",
       "sourceIds": [
-        "source-pension-systems-003",
-        "source-pension-systems-003-reading-1"
+        "source-pension-systems-003-p3-1",
+        "source-pension-systems-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -76,8 +76,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/pension-systems/lessons/004.md",
       "sourceIds": [
-        "source-pension-systems-004",
-        "source-pension-systems-004-reading-1"
+        "source-pension-systems-004-p3-1",
+        "source-pension-systems-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -93,7 +93,10 @@
     "course-population-growth-and-decline"
   ],
   "assets": [
-    "shared-assets/pdv-155.png"
+    "shared-assets/p3-macro-labor-force-participation-a.png",
+    "shared-assets/p3-macro-labor-force-participation-b.png",
+    "shared-assets/p3-macro-treasury-cash.png",
+    "shared-assets/p3-macro-treasury-price.png"
   ],
   "sources": "courses/pension-systems/sources.json",
   "quizzes": "courses/pension-systems/quizzes.json",

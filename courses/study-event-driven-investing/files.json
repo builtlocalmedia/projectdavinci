@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-event-driven-investing/course.json",
-    "bytes": 7334,
-    "sha256": "70660b5b0516f122c1ed1032c93c40be760b07ea88a5cc64a41d0c230ee34b7b"
+    "bytes": 8359,
+    "sha256": "42db29d02fab47852087061fabee4e7b3dd86238c0e0d916a2c2ed929ec42b9d"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/001.md",
-    "bytes": 7882,
-    "sha256": "673a4c0d167d92f500be1713b9d0446f7a6ce2d4f2bd6d86c16e1bdf0aa87d0b"
+    "bytes": 4618,
+    "sha256": "f670d7b4615abf52c88b30d6bc20a6dd252264ba3d27d5e37fed51941b34a563"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/002.md",
-    "bytes": 7163,
-    "sha256": "ac4274ee08c369c8daabf38b25d93ee2a622f540e2696d41fe3ea03977c9f64a"
+    "bytes": 4528,
+    "sha256": "c009ae9faee41782208f0d2ab418cd9d12d308187fc1066f4befa622988d0178"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/003.md",
-    "bytes": 6787,
-    "sha256": "b3b46402fe9c108c2c183b1e308717eaba9e82db76793014fc935757aa9c753c"
+    "bytes": 4389,
+    "sha256": "c219aee2d9de9429ded3d02e82bfbe931656f83db476bd11d6c0cc9767103de5"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/004.md",
-    "bytes": 6522,
-    "sha256": "1797a9af7d04afe2483d8d8624576affd860009ddc0ba45e06dfb7674bde867c"
+    "bytes": 4888,
+    "sha256": "353a04989e3a885062186386ac57bf34d15748400b8edf6b86fe129aba047801"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/005.md",
-    "bytes": 6735,
-    "sha256": "43770459ced0cc2399c4118f7f2c419b242ffdaaccd38910801967c080aded67"
+    "bytes": 4821,
+    "sha256": "09b079ae9492baf1880bc956a5b9c16b730b1b007b1aa0a366200eb5c277817e"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/006.md",
-    "bytes": 5962,
-    "sha256": "7de2c7ce610fa918c2f94e0b6aac8d98fdf10c2f28562b4f9d3a35bf371ce83e"
+    "bytes": 4546,
+    "sha256": "3ed610f03c70cfe99c93a6e767b8fdb524dbe877600a5f5829b6f40597e880d0"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/007.md",
-    "bytes": 6287,
-    "sha256": "0f0a969060efd9f0f0beeeae6f1b0ab1612a5e65579cd90775f0155b614d44f3"
+    "bytes": 4693,
+    "sha256": "dd637ec0f12618f6789366910c948cc58e79d609f741f855b0f081d2ced04063"
   },
   {
     "path": "courses/study-event-driven-investing/lessons/008.md",
-    "bytes": 6564,
-    "sha256": "2975b49c2fd954bba233aceee99cfc60f721fd7f7527c38def8feae1f1041c38"
+    "bytes": 4478,
+    "sha256": "456713b04d4bc2a6665f6c32d50d1cbf7e9586341bdd3a929eeb1782d23de810"
   },
   {
     "path": "courses/study-event-driven-investing/quizzes.json",
@@ -51,12 +51,92 @@
   },
   {
     "path": "courses/study-event-driven-investing/sources.json",
-    "bytes": 5034,
-    "sha256": "c7b4f7553c926bf08a6fd62acbf74e89b068bd9cb002fe9f8bd46f6e4cc3db90"
+    "bytes": 5206,
+    "sha256": "efbdf9b14c3cd564a4680d6f495f15b4460b1bf4232948903f4788df756999eb"
   },
   {
     "path": "shared-assets/desk-22-0.png",
     "bytes": 21643,
     "sha256": "e697eef450580079e8c10c778bf8d94cc4469d78189f47ec90039cde4bc71979"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-001-a.png",
+    "bytes": 66236,
+    "sha256": "eb791174b54e18ce44bbb8fd8e686d64d212a577ec75384d7101d1b7b1efbc3d"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-001-b.png",
+    "bytes": 107445,
+    "sha256": "7be6121ff3ceff3908163a2a08afbda01a86cbdd69f622209e67875fb534c889"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-002-a.png",
+    "bytes": 57425,
+    "sha256": "baeaeb218a286d228a610ac843f3fadcf94b0d68bf16a3d5d59a232dfcc22924"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-002-b.png",
+    "bytes": 63793,
+    "sha256": "5beafd93f370353987152a1af6363469a6a67f3b4459f208ffe29a8ec8b82ff6"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-003-a.png",
+    "bytes": 82178,
+    "sha256": "ef0c43eb81d3e6798e524539c2922cb613dc56a039294b732252c07730c3b527"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-003-b.png",
+    "bytes": 72840,
+    "sha256": "0f35772c4ced8130f285269999ca2adb8919e0dab497d6fd0c10334bed8531c0"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-004-a.png",
+    "bytes": 59808,
+    "sha256": "3452fe5af049724b6b748cfd00ddfbaac0f81f69f7d67bcf7d26ad0de62af584"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-004-b.png",
+    "bytes": 70078,
+    "sha256": "d7f931ca2a86dce8eaaaab073e6364e8f20256f8f19d5ce91799c67630b6f02a"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-005-a.png",
+    "bytes": 75508,
+    "sha256": "af8576d9a984fc2429452d34d01da891d880fbab26249efbd757a4537a4f78db"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-005-b.png",
+    "bytes": 64711,
+    "sha256": "d164250e07e42f31702fd813d951de6a11cfe73c20571cee961176e1ce7ccee5"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-006-a.png",
+    "bytes": 72046,
+    "sha256": "54a85928bc67d2b6568774ef43a50df5de68079382b3e63b69c6259a37b2156d"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-006-b.png",
+    "bytes": 90129,
+    "sha256": "694837c6f778d79f72105a6092260494381e836811b9bb34d287b8c4fe4f7bc1"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-007-a.png",
+    "bytes": 66348,
+    "sha256": "f491ee9eced6191c67aeeca4d9e457dc1a293b486ca03f7934639125601fb0fd"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-007-b.png",
+    "bytes": 79394,
+    "sha256": "3299f4fb5f1ef32d8383c450cc1b32dd33593cf3f2327ad96861e789fc7cc2c7"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-008-a.png",
+    "bytes": 69362,
+    "sha256": "43a0fb5fc8025e7d249a67b848e93765479054abdd9438fdd4ee1b75295384c7"
+  },
+  {
+    "path": "shared-assets/p3-market-event-driven-investing-008-b.png",
+    "bytes": 74520,
+    "sha256": "229fc5148799756d170f73cd7059c6567e185bdc1f402506f9ec848c0a9dbfca"
   }
 ]

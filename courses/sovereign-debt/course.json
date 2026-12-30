@@ -3,7 +3,7 @@
   "title": "Sovereign debt",
   "description": "Governments refinance maturing debt. Sustainability depends on interest costs, growth and the budget before interest.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4111,
+  "estimatedMinutes": 19,
+  "wordCount": 3607,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Sovereign debt",
       "markdown": "courses/sovereign-debt/lessons/001.md",
       "sourceIds": [
-        "source-sovereign-debt-001",
-        "source-sovereign-debt-001-reading-1"
+        "source-sovereign-debt-001-p3-1",
+        "source-sovereign-debt-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-debt",
@@ -46,8 +46,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/sovereign-debt/lessons/002.md",
       "sourceIds": [
-        "source-sovereign-debt-002",
-        "source-sovereign-debt-002-reading-1"
+        "source-sovereign-debt-002-p3-1",
+        "source-sovereign-debt-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -77,8 +77,8 @@
       "title": "Balance of payments",
       "markdown": "courses/sovereign-debt/lessons/004.md",
       "sourceIds": [
-        "source-sovereign-debt-004",
-        "source-sovereign-debt-004-reading-1"
+        "source-sovereign-debt-004-p3-1",
+        "source-sovereign-debt-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-balance-of-payments",
@@ -94,9 +94,14 @@
     "course-central-banking"
   ],
   "assets": [
-    "shared-assets/pdv-155.png",
     "shared-assets/p1final-root-fx-chain.png",
-    "shared-assets/p1final-root-fx-margin.png"
+    "shared-assets/p1final-root-fx-margin.png",
+    "shared-assets/p3-macro-debt-dynamics.png",
+    "shared-assets/p3-macro-debt-maturity.png",
+    "shared-assets/p3-macro-treasury-cash.png",
+    "shared-assets/p3-macro-treasury-price.png",
+    "shared-assets/p3-macro-bop-current.png",
+    "shared-assets/p3-macro-bop-financial.png"
   ],
   "sources": "courses/sovereign-debt/sources.json",
   "quizzes": "courses/sovereign-debt/quizzes.json",

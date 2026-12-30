@@ -3,7 +3,7 @@
   "title": "How a stock changes hands",
   "description": "Follow orders through the book and measure the cost of execution.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 39,
-  "wordCount": 7734,
+  "estimatedMinutes": 31,
+  "wordCount": 6065,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,7 +88,9 @@
       "title": "Stock exchange",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/001.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-001-1"
+        "source-study-how-a-stock-changes-hands-001-p3-1",
+        "source-study-how-a-stock-changes-hands-001-p3-2",
+        "source-study-how-a-stock-changes-hands-001-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -102,8 +104,8 @@
       "title": "Market maker",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/002.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-002-1",
-        "source-study-how-a-stock-changes-hands-002-2"
+        "source-study-how-a-stock-changes-hands-002-p3-1",
+        "source-study-how-a-stock-changes-hands-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -117,9 +119,9 @@
       "title": "Bid–ask spread",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/003.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-003-1",
-        "source-study-how-a-stock-changes-hands-003-2",
-        "source-study-how-a-stock-changes-hands-003-3"
+        "source-study-how-a-stock-changes-hands-003-p3-1",
+        "source-study-how-a-stock-changes-hands-003-p3-2",
+        "source-study-how-a-stock-changes-hands-003-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -133,8 +135,9 @@
       "title": "Order book",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/004.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-004-1",
-        "source-study-how-a-stock-changes-hands-004-2"
+        "source-study-how-a-stock-changes-hands-004-p3-1",
+        "source-study-how-a-stock-changes-hands-004-p3-2",
+        "source-study-how-a-stock-changes-hands-004-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -148,7 +151,8 @@
       "title": "Order (exchange)",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/005.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-005-1"
+        "source-study-how-a-stock-changes-hands-005-p3-1",
+        "source-study-how-a-stock-changes-hands-005-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -162,7 +166,9 @@
       "title": "Market liquidity",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/006.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-006-1"
+        "source-study-how-a-stock-changes-hands-006-p3-1",
+        "source-study-how-a-stock-changes-hands-006-p3-2",
+        "source-study-how-a-stock-changes-hands-006-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -176,7 +182,9 @@
       "title": "Dark pool",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/007.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-007-1"
+        "source-study-how-a-stock-changes-hands-007-p3-1",
+        "source-study-how-a-stock-changes-hands-007-p3-2",
+        "source-study-how-a-stock-changes-hands-007-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -190,7 +198,9 @@
       "title": "Algorithmic trading",
       "markdown": "courses/study-how-a-stock-changes-hands/lessons/008.md",
       "sourceIds": [
-        "source-study-how-a-stock-changes-hands-008-1"
+        "source-study-how-a-stock-changes-hands-008-p3-1",
+        "source-study-how-a-stock-changes-hands-008-p3-2",
+        "source-study-how-a-stock-changes-hands-008-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-how-a-stock-changes-hands",
@@ -204,7 +214,24 @@
     "course-study-earnings-quality-and-the-annual-report",
     "course-study-who-owns-the-market"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-market-how-a-stock-changes-hands-001-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-001-b.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-002-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-002-b.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-003-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-003-b.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-004-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-004-b.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-005-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-005-b.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-006-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-006-b.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-007-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-007-b.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-008-a.png",
+    "shared-assets/p3-market-how-a-stock-changes-hands-008-b.png"
+  ],
   "sources": "courses/study-how-a-stock-changes-hands/sources.json",
   "quizzes": "courses/study-how-a-stock-changes-hands/quizzes.json",
   "guideId": "discipline-global-finance"

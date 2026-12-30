@@ -3,7 +3,7 @@
   "title": "Treasury bonds",
   "description": "Fixed Treasury payments become less attractive when new yields rise, reducing existing bond prices.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4059,
+  "estimatedMinutes": 17,
+  "wordCount": 3218,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/treasury-bonds/lessons/001.md",
       "sourceIds": [
-        "source-treasury-bonds-001",
-        "source-treasury-bonds-001-reading-1"
+        "source-treasury-bonds-001-p3-1",
+        "source-treasury-bonds-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -46,8 +46,8 @@
       "title": "Monetary policy",
       "markdown": "courses/treasury-bonds/lessons/002.md",
       "sourceIds": [
-        "source-treasury-bonds-002",
-        "source-treasury-bonds-002-reading-1"
+        "source-treasury-bonds-002-p3-1",
+        "source-treasury-bonds-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -61,8 +61,8 @@
       "title": "Sovereign debt",
       "markdown": "courses/treasury-bonds/lessons/003.md",
       "sourceIds": [
-        "source-treasury-bonds-003",
-        "source-treasury-bonds-003-reading-1"
+        "source-treasury-bonds-003-p3-1",
+        "source-treasury-bonds-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-sovereign-debt",
@@ -76,8 +76,8 @@
       "title": "Banking crises",
       "markdown": "courses/treasury-bonds/lessons/004.md",
       "sourceIds": [
-        "source-treasury-bonds-004",
-        "source-treasury-bonds-004-reading-1"
+        "source-treasury-bonds-004-p3-1",
+        "source-treasury-bonds-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-banking-crises",
@@ -93,7 +93,14 @@
     "course-petrodollar"
   ],
   "assets": [
-    "shared-assets/pdv-155.png"
+    "shared-assets/p3-macro-treasury-cash.png",
+    "shared-assets/p3-macro-treasury-price.png",
+    "shared-assets/p3-macro-policy-chain.png",
+    "shared-assets/p3-macro-policy-project.png",
+    "shared-assets/p3-macro-debt-dynamics.png",
+    "shared-assets/p3-macro-debt-maturity.png",
+    "shared-assets/p3-macro-banking-crises-a.png",
+    "shared-assets/p3-macro-banking-crises-b.png"
   ],
   "sources": "courses/treasury-bonds/sources.json",
   "quizzes": "courses/treasury-bonds/quizzes.json",

@@ -1,0 +1,316 @@
+[
+  {
+    "type": "flow",
+    "title": "From household savings to an equity holding",
+    "nodes": [
+      "Beneficiaries\n(economic claim)",
+      "Fund / manager\n(investment decisions)",
+      "Broker and custodian\n(execution, records)",
+      "Issuer\n(votes and dividends)"
+    ],
+    "note": "Control and economic exposure can reside with different parties.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-who-owns-the-market-001-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Hypothetical voting allocation",
+    "labels": [
+      "Manager",
+      "Pension",
+      "Dispersed"
+    ],
+    "values": [
+      30,
+      15,
+      55
+    ],
+    "ylabel": "% of shares",
+    "note": "Equal voting rights assumed; assets under management are not manager wealth.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-001-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Private fund operating model",
+    "nodes": [
+      "Investors\n(capital)",
+      "Fund manager\n(positions)",
+      "Prime broker\n(financing)",
+      "Custody and accounting\n(records)"
+    ],
+    "note": "Fund agreements govern fees, withdrawals and permitted exposures.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-who-owns-the-market-002-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "P&L with $130m long / $30m short",
+    "labels": [
+      "Both +10%",
+      "Long −10%;\nshort +10%",
+      "Both −10%"
+    ],
+    "values": [
+      10,
+      -16,
+      -10
+    ],
+    "ylabel": "Profit / loss ($m)",
+    "note": "",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-002-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Lifecycle of a short sale",
+    "nodes": [
+      "Borrow shares",
+      "Sell in market",
+      "Repurchase shares",
+      "Return to lender"
+    ],
+    "note": "Loans, collateral and distributions continue to matter while position is open.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-who-owns-the-market-003-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Gross payoff from selling or buying at $50",
+    "x": [
+      0,
+      25,
+      50,
+      75,
+      100,
+      150
+    ],
+    "series": [
+      {
+        "name": "Long",
+        "y": [
+          -50,
+          -25,
+          0,
+          25,
+          50,
+          100
+        ]
+      },
+      {
+        "name": "Short",
+        "y": [
+          50,
+          25,
+          0,
+          -25,
+          -50,
+          -100
+        ]
+      }
+    ],
+    "xlabel": "Closing share price ($)",
+    "ylabel": "Gross P&L per share ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-003-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "How forced covering can reinforce a rise",
+    "nodes": [
+      "New demand\nraises price",
+      "Short losses\nincrease",
+      "Collateral pressure\nforces buying",
+      "Less available supply\npushes price up"
+    ],
+    "note": "The loop can weaken after positions close or sellers enter.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-who-owns-the-market-004-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Days to cover changes with turnover",
+    "labels": [
+      "0.25m/day",
+      "0.5m/day",
+      "2m/day"
+    ],
+    "values": [
+      8,
+      4,
+      1
+    ],
+    "ylabel": "Days at normal volume",
+    "note": "Fixed 2m shares short; this ratio is not a closure forecast.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-004-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Primary share issuance",
+    "nodes": [
+      "New investors\n$200m",
+      "Issuer receives\nnet proceeds",
+      "20m new shares\nissued",
+      "100m total shares\npost-offering"
+    ],
+    "note": "Secondary sales transfer existing shares; proceeds instead go to the seller.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-who-owns-the-market-005-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Share price versus gross capital raised",
+    "labels": [
+      "Offer price",
+      "First trade"
+    ],
+    "values": [
+      10,
+      15
+    ],
+    "ylabel": "Price per share ($)",
+    "note": "A $15 first trade does not deliver another $5/share to the issuer.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-005-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Repurchase changes the claims, not necessarily output",
+    "nodes": [
+      "$200m cash\nleaves company",
+      "10m shares\nrepurchased",
+      "90m shares\nremain",
+      "EPS rises if earnings\nstay unchanged"
+    ],
+    "note": "Debt costs, lost interest and investment tradeoffs may invalidate that assumption.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-who-owns-the-market-006-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Earnings per share after hypothetical repurchase",
+    "labels": [
+      "Before",
+      "Unchanged\nearnings",
+      "With $10m\nfinancing cost"
+    ],
+    "values": [
+      1,
+      1.1111111111111112,
+      1
+    ],
+    "ylabel": "Annual EPS ($)",
+    "note": "",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-006-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Same $2 annual payout at different prices",
+    "x": [
+      25,
+      40,
+      50,
+      75,
+      100
+    ],
+    "series": [
+      {
+        "name": "Dividend yield",
+        "y": [
+          8,
+          5,
+          4,
+          2.6667,
+          2
+        ]
+      }
+    ],
+    "xlabel": "Share price ($)",
+    "ylabel": "Annual yield (%)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-007-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Value transfer at ex-dividend date",
+    "labels": [
+      "Before: stock",
+      "After: stock",
+      "Cash payment"
+    ],
+    "values": [
+      50,
+      48,
+      2
+    ],
+    "ylabel": "Dollars per share",
+    "note": "All else equal; actual market prices change for other reasons.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-007-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "Capitalization-weighted starting portfolio",
+    "labels": [
+      "Company A",
+      "Company B",
+      "Company C"
+    ],
+    "values": [
+      50,
+      30,
+      20
+    ],
+    "ylabel": "% of portfolio",
+    "note": "Market values $50bn, $30bn, $20bn.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-008-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "A one-year tracking difference",
+    "labels": [
+      "Benchmark",
+      "Fund"
+    ],
+    "values": [
+      8,
+      7.85
+    ],
+    "ylabel": "Annual return (%)",
+    "note": "Difference −0.15 percentage points; not statistical tracking error.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-008-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "ETF primary versus secondary market",
+    "nodes": [
+      "Investor trades\nexisting shares",
+      "Exchange market\nETF price",
+      "Authorized participant\ncreation / redemption",
+      "Fund portfolio\nunderlying basket"
+    ],
+    "note": "Ordinary investors generally trade ETF shares; only APs transact directly in creation units.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-who-owns-the-market-009-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Hypothetical ETF price and underlying basket",
+    "labels": [
+      "Basket per share",
+      "ETF market price"
+    ],
+    "values": [
+      50,
+      50.5
+    ],
+    "ylabel": "Dollars per ETF share",
+    "note": "Difference $0.50 (1%) before transaction costs.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-who-owns-the-market-009-b.png"
+  }
+]

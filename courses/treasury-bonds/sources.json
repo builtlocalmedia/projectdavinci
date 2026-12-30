@@ -1,50 +1,50 @@
 [
   {
-    "id": "source-treasury-bonds-001",
-    "label": "treasurydirect.gov",
-    "url": "https://treasurydirect.gov/marketable-securities/treasury-bonds/",
+    "id": "source-treasury-bonds-001-p3-1",
+    "label": "TreasuryDirect — Treasury bonds: maturities and interest payments",
+    "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
     "lessonId": "lesson-treasury-bonds-001"
   },
   {
-    "id": "source-treasury-bonds-002",
-    "label": "www.federalreserve.gov",
-    "url": "https://www.federalreserve.gov/aboutthefed/fedexplained/monetary-policy.htm",
+    "id": "source-treasury-bonds-001-p3-2",
+    "label": "TreasuryDirect — Treasury notes",
+    "url": "https://www.treasurydirect.gov/marketable-securities/treasury-notes/",
+    "lessonId": "lesson-treasury-bonds-001"
+  },
+  {
+    "id": "source-treasury-bonds-002-p3-1",
+    "label": "Federal Reserve — How policy affects inflation and employment, July 2024",
+    "url": "https://www.federalreserve.gov/faqs/money_12856.htm",
     "lessonId": "lesson-treasury-bonds-002"
   },
   {
-    "id": "source-treasury-bonds-003",
-    "label": "www.imf.org",
-    "url": "https://www.imf.org/en/Publications/fandd/issues/2022/12/basics-what-is-sovereign-debt",
+    "id": "source-treasury-bonds-002-p3-2",
+    "label": "Federal Reserve Board — Interest on reserve balances",
+    "url": "https://www.federalreserve.gov/monetarypolicy/reserve-balances.htm",
+    "lessonId": "lesson-treasury-bonds-002"
+  },
+  {
+    "id": "source-treasury-bonds-003-p3-1",
+    "label": "IMF working paper, 2023 — Restructuring domestic sovereign debt: analytical framework",
+    "url": "https://www.elibrary.imf.org/view/journals/001/2023/024/article-A001-en.xml",
     "lessonId": "lesson-treasury-bonds-003"
   },
   {
-    "id": "source-treasury-bonds-004",
-    "label": "blogs.law.ox.ac.uk",
-    "url": "https://blogs.law.ox.ac.uk/business-law-blog/blog/2016/07/banking-crises",
+    "id": "source-treasury-bonds-003-p3-2",
+    "label": "TreasuryDirect — Treasury bond maturities and payments",
+    "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
+    "lessonId": "lesson-treasury-bonds-003"
+  },
+  {
+    "id": "source-treasury-bonds-004-p3-1",
+    "label": "Federal Reserve, Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank (2023)",
+    "url": "https://www.federalreserve.gov/publications/2023-April-SVB-Key-Takeaways.htm",
     "lessonId": "lesson-treasury-bonds-004"
   },
   {
-    "id": "source-treasury-bonds-001-reading-1",
-    "label": "Wikipedia contributors · United States Treasury security (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392576119",
-    "lessonId": "lesson-treasury-bonds-001"
-  },
-  {
-    "id": "source-treasury-bonds-002-reading-1",
-    "label": "Wikipedia contributors · Monetary policy (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390048399",
-    "lessonId": "lesson-treasury-bonds-002"
-  },
-  {
-    "id": "source-treasury-bonds-003-reading-1",
-    "label": "Wikipedia contributors · Government debt (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392877926",
-    "lessonId": "lesson-treasury-bonds-003"
-  },
-  {
-    "id": "source-treasury-bonds-004-reading-1",
-    "label": "Wikipedia contributors · Bank run (CC BY-SA 4.0)",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1392476233",
+    "id": "source-treasury-bonds-004-p3-2",
+    "label": "FDIC, banking crisis research",
+    "url": "https://www.fdic.gov/media/168221",
     "lessonId": "lesson-treasury-bonds-004"
   }
 ]

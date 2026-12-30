@@ -1,8 +1,8 @@
 [
   {
     "path": "courses/migration/course.json",
-    "bytes": 2986,
-    "sha256": "e03e160d78f7e12c7666af2306710d44c11d1884d21375d0b34e383fbbba24a1"
+    "bytes": 3112,
+    "sha256": "e1eee33ad3b1b38b667b332c21e5793332367ee1594f36463cc3185521ed5ef4"
   },
   {
     "path": "courses/migration/lessons/001.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/migration/lessons/003.md",
-    "bytes": 6084,
-    "sha256": "5ea8cae8528dcc759966ce17d12fc9de24d222a0ba6e21ff20c67b3e18f923c7"
+    "bytes": 3925,
+    "sha256": "188afd57b699f406fc082ad7ac28ed3cf32b085f0c3dfe7de9c6c20f5a783abc"
   },
   {
     "path": "courses/migration/lessons/004.md",
@@ -31,7 +31,17 @@
   },
   {
     "path": "courses/migration/sources.json",
-    "bytes": 1846,
-    "sha256": "29afae222de64fec8e6d9eece1cb8812ae4136b47dc0c1a42845d6ea389115de"
+    "bytes": 1770,
+    "sha256": "28f3740ce556429f76e285bda20c67335ef5e8d473569bdab4f1907ae835e55f"
+  },
+  {
+    "path": "shared-assets/p3-macro-labor-force-participation-a.png",
+    "bytes": 55012,
+    "sha256": "280f89c57beb3b2f3d1a8c78f1a8333f4ebfb02cf76cf3929ba6ecbb61d14221"
+  },
+  {
+    "path": "shared-assets/p3-macro-labor-force-participation-b.png",
+    "bytes": 60322,
+    "sha256": "c0a519f4f37b8335205c1901b7e0dc41fab4882ecf4562c64d56d8ca7d639266"
   }
 ]

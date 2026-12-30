@@ -3,7 +3,7 @@
   "title": "SWIFT settlement",
   "description": "SWIFT carries standardized instructions. Banks and settlement systems perform the underlying transfers.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3998,
+  "estimatedMinutes": 16,
+  "wordCount": 3118,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/swift-settlement/lessons/001.md",
       "sourceIds": [
-        "source-swift-settlement-001",
-        "source-swift-settlement-001-reading-1"
+        "source-swift-settlement-001-p3-1",
+        "source-swift-settlement-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -46,9 +46,8 @@
       "title": "Financial network infrastructure",
       "markdown": "courses/swift-settlement/lessons/002.md",
       "sourceIds": [
-        "source-swift-settlement-002",
-        "source-swift-settlement-002-reading-1",
-        "source-swift-settlement-002-reading-2"
+        "source-swift-settlement-002-p3-1",
+        "source-swift-settlement-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-financial-network-infrastructure",
@@ -62,8 +61,9 @@
       "title": "Reserve currencies",
       "markdown": "courses/swift-settlement/lessons/003.md",
       "sourceIds": [
-        "source-swift-settlement-003",
-        "source-swift-settlement-003-reading-1"
+        "source-swift-settlement-003-p3-1",
+        "source-swift-settlement-003-p3-2",
+        "source-swift-settlement-003-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reserve-currencies",
@@ -95,7 +95,13 @@
   ],
   "assets": [
     "shared-assets/p2-ext-sanctions-channels.png",
-    "shared-assets/p2-ext-sanctions-revenue.png"
+    "shared-assets/p2-ext-sanctions-revenue.png",
+    "shared-assets/p3-macro-swift-layers.png",
+    "shared-assets/p3-macro-swift-net.png",
+    "shared-assets/p3-macro-financial-network-infrastructure-a.png",
+    "shared-assets/p3-macro-financial-network-infrastructure-b.png",
+    "shared-assets/p3-macro-reserve-cover.png",
+    "shared-assets/p3-macro-reserve-share.png"
   ],
   "sources": "courses/swift-settlement/sources.json",
   "quizzes": "courses/swift-settlement/quizzes.json",

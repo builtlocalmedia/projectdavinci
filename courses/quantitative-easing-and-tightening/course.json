@@ -3,7 +3,7 @@
   "title": "Quantitative easing and tightening",
   "description": "Asset purchases exchange securities for reserves. Balance-sheet runoff reverses part of this expansion.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4098,
+  "estimatedMinutes": 18,
+  "wordCount": 3460,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "Quantitative easing and tightening",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/001.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-001",
-        "source-quantitative-easing-and-tightening-001-reading-1"
+        "source-quantitative-easing-and-tightening-001-p3-1",
+        "source-quantitative-easing-and-tightening-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-quantitative-easing-and-tightening",
@@ -46,8 +46,9 @@
       "title": "Central banking",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/002.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-002",
-        "source-quantitative-easing-and-tightening-002-reading-1"
+        "source-quantitative-easing-and-tightening-002-p3-1",
+        "source-quantitative-easing-and-tightening-002-p3-2",
+        "source-quantitative-easing-and-tightening-002-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-central-banking",
@@ -61,8 +62,8 @@
       "title": "Treasury bonds",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/003.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-003",
-        "source-quantitative-easing-and-tightening-003-reading-1"
+        "source-quantitative-easing-and-tightening-003-p3-1",
+        "source-quantitative-easing-and-tightening-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-treasury-bonds",
@@ -76,8 +77,8 @@
       "title": "Monetary policy",
       "markdown": "courses/quantitative-easing-and-tightening/lessons/004.md",
       "sourceIds": [
-        "source-quantitative-easing-and-tightening-004",
-        "source-quantitative-easing-and-tightening-004-reading-1"
+        "source-quantitative-easing-and-tightening-004-p3-1",
+        "source-quantitative-easing-and-tightening-004-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-monetary-policy",
@@ -93,7 +94,14 @@
     "course-de-dollarization"
   ],
   "assets": [
-    "shared-assets/pdv-155.png"
+    "shared-assets/p3-macro-qe-ledger.png",
+    "shared-assets/p3-macro-qe-price.png",
+    "shared-assets/p3-macro-central-balance.png",
+    "shared-assets/p3-macro-central-functions.png",
+    "shared-assets/p3-macro-treasury-cash.png",
+    "shared-assets/p3-macro-treasury-price.png",
+    "shared-assets/p3-macro-policy-chain.png",
+    "shared-assets/p3-macro-policy-project.png"
   ],
   "sources": "courses/quantitative-easing-and-tightening/sources.json",
   "quizzes": "courses/quantitative-easing-and-tightening/quizzes.json",

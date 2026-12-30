@@ -3,7 +3,7 @@
   "title": "Hybrid warfare",
   "description": "Hybrid warfare describes coordination across military and nonmilitary instruments.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3824,
+  "estimatedMinutes": 17,
+  "wordCount": 3332,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,7 @@
       "title": "Economic warfare",
       "markdown": "courses/hybrid-warfare/lessons/002.md",
       "sourceIds": [
-        "source-hybrid-warfare-002",
-        "source-hybrid-warfare-002-reading-1"
+        "source-hybrid-warfare-002-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-warfare",
@@ -93,7 +92,10 @@
     "course-drone-warfare-history",
     "course-space-security"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-economic-warfare-a.png",
+    "shared-assets/p3-macro-economic-warfare-b.png"
+  ],
   "sources": "courses/hybrid-warfare/sources.json",
   "quizzes": "courses/hybrid-warfare/quizzes.json",
   "guideId": "discipline-strategy"

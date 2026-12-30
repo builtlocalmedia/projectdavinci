@@ -1,0 +1,328 @@
+[
+  {
+    "type": "flow",
+    "title": "Political risk enters project economics",
+    "nodes": [
+      "State action or\ninstitution failure",
+      "Legal rights, permits\nor payments change",
+      "Operating cash or\nremittances change",
+      "Debt coverage and\nvaluation change"
+    ],
+    "note": "Insurance may address specified risks, not every business loss.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-from-world-events-to-earnings-001-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "One-year cash-flow scenario",
+    "labels": [
+      "Normal (80%)",
+      "Disrupted (20%)",
+      "Weighted mean"
+    ],
+    "values": [
+      10,
+      2,
+      8.4
+    ],
+    "ylabel": "Distributable cash ($m)",
+    "note": "Hypothetical scenario probabilities, not country forecasts.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-001-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Restriction can affect multiple links in trade",
+    "nodes": [
+      "Legal scope and\ncovered activity",
+      "Counterparty and\nfinancial access",
+      "Lawful supply and\nshipping choices",
+      "Delivered cost and\ncash timing"
+    ],
+    "note": "Check current official rules for any actual transaction.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-from-world-events-to-earnings-002-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Delivered input costs under a hypothetical disruption",
+    "labels": [
+      "Commodity before",
+      "Commodity after",
+      "Transport before",
+      "Transport after",
+      "Other before",
+      "Other after"
+    ],
+    "values": [
+      80,
+      90,
+      12,
+      18,
+      8,
+      12
+    ],
+    "ylabel": "Cost per unit ($)",
+    "note": "Total $100 to $120; fictional costs.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-002-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Disaster risk transferred to capital markets",
+    "nodes": [
+      "Investors fund\nbond principal",
+      "Sponsor pays\nrisk premium",
+      "Contract tests\ndisaster trigger",
+      "Payout or return\nof principal"
+    ],
+    "note": "Bondholders bear contractual principal loss when covered conditions are met.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-from-world-events-to-earnings-003-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Principal remaining under illustrative triggers",
+    "labels": [
+      "No covered trigger",
+      "Partial trigger",
+      "Full trigger"
+    ],
+    "values": [
+      100,
+      60,
+      0
+    ],
+    "ylabel": "Investor principal remaining ($m)",
+    "note": "Sponsor payouts $0m, $40m or $100m respectively.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-003-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Present value of $100 payment at different maturities",
+    "x": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      10
+    ],
+    "series": [
+      {
+        "name": "1 year",
+        "y": [
+          98.0392156862745,
+          96.15384615384615,
+          95.23809523809524,
+          94.33962264150944,
+          92.59259259259258,
+          90.9090909090909
+        ]
+      },
+      {
+        "name": "10 years",
+        "y": [
+          82.03482998751551,
+          67.55641688257987,
+          61.39132535407592,
+          55.83947769151179,
+          46.31934880846842,
+          38.55432894295314
+        ]
+      }
+    ],
+    "xlabel": "Annual discount rate (%)",
+    "ylabel": "Present value ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-004-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Floating-rate financing impact",
+    "labels": [
+      "Interest at 4%",
+      "Interest at 7%",
+      "EBT at 4%",
+      "EBT at 7%"
+    ],
+    "values": [
+      4,
+      7,
+      11,
+      8
+    ],
+    "ylabel": "Annual amount ($m)",
+    "note": "Debt $100m; EBIT $15m; annualized illustration.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-004-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Compute demand requires a physical facility",
+    "nodes": [
+      "Electrical grid\n50MW total",
+      "Power delivery\nand cooling",
+      "40MW IT load\nservers and storage",
+      "Computing services\nnetworked to users"
+    ],
+    "note": "PUE 1.25; 10MW equivalent additional average facility demand.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-from-world-events-to-earnings-005-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Annual energy from 40 MW IT load at PUE 1.25",
+    "labels": [
+      "IT equipment",
+      "Other facility",
+      "Total"
+    ],
+    "values": [
+      350.4,
+      87.6,
+      438
+    ],
+    "ylabel": "Annual electricity (GWh)",
+    "note": "Average loads continuously for 8,760 h; hypothetical.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-005-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "Two hypothetical age structures: same total population",
+    "labels": [
+      "Children A",
+      "Children B",
+      "Working age A",
+      "Working age B",
+      "65+ A",
+      "65+ B"
+    ],
+    "values": [
+      20,
+      15,
+      65,
+      55,
+      15,
+      30
+    ],
+    "ylabel": "Population (millions)",
+    "note": "Old-age ratio rises from 23.1 to 54.5 per 100 working-age people.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-006-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Productivity can offset workforce decline",
+    "labels": [
+      "Baseline output",
+      "10% fewer workers",
+      "Fewer + 15%\nproductivity"
+    ],
+    "values": [
+      100,
+      90,
+      103.5
+    ],
+    "ylabel": "Output index (baseline 100)",
+    "note": "Equal hours assumed; conceptual calculation.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-006-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Currency pressure and balance-sheet feedback",
+    "nodes": [
+      "Capital exits;\nFX demand rises",
+      "Reserve losses\nor depreciation",
+      "FX debt burden\nand costs rise",
+      "Credit weakness\nreinforces stress"
+    ],
+    "note": "Not every depreciation becomes a crisis.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-from-world-events-to-earnings-007-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Local value of $10m external debt",
+    "labels": [
+      "10 local/USD",
+      "15 local/USD",
+      "20 local/USD"
+    ],
+    "values": [
+      100,
+      150,
+      200
+    ],
+    "ylabel": "Debt (million local units)",
+    "note": "Dollar debt unchanged; local burden doubles at 20.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-007-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "One component sets assembly throughput",
+    "labels": [
+      "Motors",
+      "Control boards",
+      "Enclosures",
+      "Finished output"
+    ],
+    "values": [
+      1000,
+      800,
+      1100,
+      800
+    ],
+    "ylabel": "Units per week",
+    "note": "One unit of each component required per finished product.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-008-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Inventory during a six-day supply interruption",
+    "x": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "series": [
+      {
+        "name": "Usable stock",
+        "y": [
+          1000,
+          800,
+          600,
+          400,
+          200,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Cumulative unmet needs",
+        "y": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          200
+        ]
+      }
+    ],
+    "xlabel": "Days since disruption",
+    "ylabel": "Boards (units)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-from-world-events-to-earnings-008-b.png"
+  }
+]

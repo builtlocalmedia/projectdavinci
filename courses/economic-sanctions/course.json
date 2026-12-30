@@ -3,7 +3,7 @@
   "title": "Economic sanctions",
   "description": "Sanctions restrict specified transactions or access to assets and markets.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4026,
+  "estimatedMinutes": 15,
+  "wordCount": 2925,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -46,8 +46,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/economic-sanctions/lessons/002.md",
       "sourceIds": [
-        "source-economic-sanctions-002",
-        "source-economic-sanctions-002-reading-1"
+        "source-economic-sanctions-002-p3-1",
+        "source-economic-sanctions-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -61,8 +61,9 @@
       "title": "De-dollarization",
       "markdown": "courses/economic-sanctions/lessons/003.md",
       "sourceIds": [
-        "source-economic-sanctions-003",
-        "source-economic-sanctions-003-reading-1"
+        "source-economic-sanctions-003-p3-1",
+        "source-economic-sanctions-003-p3-2",
+        "source-economic-sanctions-003-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-de-dollarization",
@@ -76,8 +77,7 @@
       "title": "Economic warfare",
       "markdown": "courses/economic-sanctions/lessons/004.md",
       "sourceIds": [
-        "source-economic-sanctions-004",
-        "source-economic-sanctions-004-reading-1"
+        "source-economic-sanctions-004-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-economic-warfare",
@@ -94,7 +94,13 @@
   ],
   "assets": [
     "shared-assets/p2-ext-sanctions-channels.png",
-    "shared-assets/p2-ext-sanctions-revenue.png"
+    "shared-assets/p2-ext-sanctions-revenue.png",
+    "shared-assets/p3-macro-swift-layers.png",
+    "shared-assets/p3-macro-swift-net.png",
+    "shared-assets/p3-macro-de-dollarization-a.png",
+    "shared-assets/p3-macro-de-dollarization-b.png",
+    "shared-assets/p3-macro-economic-warfare-a.png",
+    "shared-assets/p3-macro-economic-warfare-b.png"
   ],
   "sources": "courses/economic-sanctions/sources.json",
   "quizzes": "courses/economic-sanctions/quizzes.json",

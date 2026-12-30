@@ -1,0 +1,357 @@
+[
+  {
+    "type": "flow",
+    "title": "Event-study timeline",
+    "nodes": [
+      "Estimation window\nfit normal returns",
+      "Pre-event day\ncheck anticipation",
+      "Announcement\nevent window",
+      "Post-event day\ncheck response"
+    ],
+    "note": "Do not use event-window returns to estimate the benchmark model.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-event-driven-investing-001-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Actual versus expected returns",
+    "x": [
+      "Day −1",
+      "Day 0",
+      "Day +1"
+    ],
+    "series": [
+      {
+        "name": "Actual",
+        "y": [
+          1,
+          8,
+          -1
+        ]
+      },
+      {
+        "name": "Expected",
+        "y": [
+          0.6,
+          2.4,
+          -0.6
+        ]
+      },
+      {
+        "name": "Abnormal",
+        "y": [
+          0.4,
+          5.6,
+          -0.4
+        ]
+      }
+    ],
+    "xlabel": "Trading session",
+    "ylabel": "Daily return / difference (%)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-event-driven-investing-001-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Information sets in the EMH",
+    "nodes": [
+      "Past market data\nweak form",
+      "All public data\nsemi-strong form",
+      "Public and private\nstrong form"
+    ],
+    "note": "Each broader information set includes the narrower ones.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-event-driven-investing-002-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Positive growth can still disappoint",
+    "labels": [
+      "Last year",
+      "Expected",
+      "Actual"
+    ],
+    "values": [
+      1,
+      1.4,
+      1.2
+    ],
+    "ylabel": "Earnings per share ($)",
+    "note": "Actual earnings rose 20% but fell 14.29% short of expected.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-event-driven-investing-002-b.png"
+  },
+  {
+    "type": "line",
+    "title": "Demand and supply shifts can share the same new price",
+    "x": [
+      0,
+      20,
+      40,
+      50,
+      60,
+      70,
+      80,
+      100
+    ],
+    "series": [
+      {
+        "name": "Initial demand",
+        "y": [
+          50,
+          40,
+          30,
+          25,
+          20,
+          15,
+          10,
+          0
+        ]
+      },
+      {
+        "name": "Higher demand",
+        "y": [
+          60,
+          50,
+          40,
+          35,
+          30,
+          25,
+          20,
+          10
+        ]
+      },
+      {
+        "name": "Initial supply",
+        "y": [
+          -10,
+          0,
+          10,
+          15,
+          20,
+          25,
+          30,
+          40
+        ]
+      },
+      {
+        "name": "Reduced supply",
+        "y": [
+          0,
+          10,
+          20,
+          25,
+          30,
+          35,
+          40,
+          50
+        ]
+      }
+    ],
+    "xlabel": "Quantity",
+    "ylabel": "Price ($)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-event-driven-investing-003-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Manufacturer operating profit under two shocks",
+    "labels": [
+      "Baseline",
+      "Demand shock",
+      "Supply shock"
+    ],
+    "values": [
+      180,
+      610,
+      100
+    ],
+    "ylabel": "Operating profit ($)",
+    "note": "Same $25 market price under both shocks; volume and cost differ.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-event-driven-investing-003-b.png"
+  },
+  {
+    "type": "bar",
+    "title": "Oil price before and during 1973–74 shock",
+    "labels": [
+      "Before embargo",
+      "Jan 1974"
+    ],
+    "values": [
+      2.9,
+      11.65
+    ],
+    "ylabel": "Nominal USD per barrel",
+    "note": "Federal Reserve History; historical points, not a continuous series.",
+    "subtitle": "Historical reported oil prices.",
+    "filename": "p3-market-event-driven-investing-004-a.png"
+  },
+  {
+    "type": "flow",
+    "title": "How an energy supply shock travels",
+    "nodes": [
+      "Production cut\nreduces crude",
+      "Crude and refined\nfuel costs rise",
+      "Transport and\nfactory costs rise",
+      "Margins, output and\nprices adjust"
+    ],
+    "note": "Short-run substitution is constrained by existing equipment.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-event-driven-investing-004-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Semiconductor constraints become finished-goods constraints",
+    "nodes": [
+      "Chip design\nand qualification",
+      "Wafer fabrication\ncapacity",
+      "Packaging and\ntesting",
+      "Assembly needs\neach critical part"
+    ],
+    "note": "Alternatives require compatible design, manufacturing and qualification.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-event-driven-investing-005-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Reported median chip inventory among respondents",
+    "labels": [
+      "Earlier",
+      "2021 shortage"
+    ],
+    "values": [
+      40,
+      5
+    ],
+    "ylabel": "Inventory days",
+    "note": "Second bar is an upper bound: reported less than five days.",
+    "subtitle": "US Commerce / Defense July 2022 letter; respondent survey.",
+    "filename": "p3-market-event-driven-investing-005-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Canal obstruction becomes a network delay",
+    "nodes": [
+      "Canal passage\ninterrupted",
+      "Ships wait or\nreroute",
+      "Port arrivals\nbecome clustered",
+      "Equipment and\nfactory schedules shift"
+    ],
+    "note": "Delay is not equivalent to permanent destruction of all cargo value.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-event-driven-investing-006-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Illustrative backlog after a 6-day closure",
+    "x": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18
+    ],
+    "series": [
+      {
+        "name": "Ships awaiting service",
+        "y": [
+          0,
+          150,
+          300,
+          225,
+          150,
+          75,
+          0
+        ]
+      }
+    ],
+    "xlabel": "Days since closure began",
+    "ylabel": "Queue size (ships)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-event-driven-investing-006-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "Where an import tariff enters the transaction",
+    "nodes": [
+      "Foreign supplier\n$1,000 product",
+      "Importer owes\n$200 duty",
+      "Landed cost\n$1,200",
+      "Margin or customer\nprice adjusts"
+    ],
+    "note": "Legal liability and ultimate economic incidence differ.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-event-driven-investing-007-a.png"
+  },
+  {
+    "type": "bar",
+    "title": "Importer contribution under price and volume change",
+    "labels": [
+      "Baseline",
+      "Absorb full tariff",
+      "Raise price;\nvolume falls"
+    ],
+    "values": [
+      30000,
+      10000,
+      16000
+    ],
+    "ylabel": "Total gross contribution ($)",
+    "note": "Illustrative 100 units baseline; 80 after price increase.",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-event-driven-investing-007-b.png"
+  },
+  {
+    "type": "flow",
+    "title": "A foreign invoice becomes reporting-currency cash",
+    "nodes": [
+      "Invoice amount\n€1m",
+      "Three-month\nreceivable",
+      "Settlement FX rate\nUSD per EUR",
+      "Converted cash\nUSD received"
+    ],
+    "note": "The currency quote and settlement date determine dollar proceeds.",
+    "subtitle": "Conceptual sequence; simplified.",
+    "filename": "p3-market-event-driven-investing-008-a.png"
+  },
+  {
+    "type": "line",
+    "title": "Hypothetical €1m receipt with and without forward",
+    "x": [
+      0.9,
+      1,
+      1.08,
+      1.1,
+      1.2
+    ],
+    "series": [
+      {
+        "name": "Unhedged",
+        "y": [
+          900,
+          1000,
+          1080,
+          1100,
+          1200
+        ]
+      },
+      {
+        "name": "Forward at $1.08",
+        "y": [
+          1080,
+          1080,
+          1080,
+          1080,
+          1080
+        ]
+      }
+    ],
+    "xlabel": "Settlement spot rate (USD/EUR)",
+    "ylabel": "Dollar proceeds ($000)",
+    "subtitle": "Hypothetical teaching example; not market data.",
+    "filename": "p3-market-event-driven-investing-008-b.png"
+  }
+]

@@ -3,7 +3,7 @@
   "title": "Japan demographics",
   "description": "Japan’s aging coincides with regional population decline and changing workforce participation.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3944,
+  "estimatedMinutes": 18,
+  "wordCount": 3507,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Labor force participation",
       "markdown": "courses/japan-demographics/lessons/003.md",
       "sourceIds": [
-        "source-japan-demographics-003",
-        "source-japan-demographics-003-reading-1"
+        "source-japan-demographics-003-p3-1",
+        "source-japan-demographics-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-labor-force-participation",
@@ -94,7 +94,9 @@
   ],
   "assets": [
     "shared-assets/p2-ext-productivity-loaves.png",
-    "shared-assets/p2-ext-productivity-growth.png"
+    "shared-assets/p2-ext-productivity-growth.png",
+    "shared-assets/p3-macro-labor-force-participation-a.png",
+    "shared-assets/p3-macro-labor-force-participation-b.png"
   ],
   "sources": "courses/japan-demographics/sources.json",
   "quizzes": "courses/japan-demographics/quizzes.json",

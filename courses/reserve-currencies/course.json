@@ -3,7 +3,7 @@
   "title": "Reserve currencies",
   "description": "Reserve managers value liquidity, safety and access to deep asset markets.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4056,
+  "estimatedMinutes": 16,
+  "wordCount": 3099,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Reserve currencies",
       "markdown": "courses/reserve-currencies/lessons/001.md",
       "sourceIds": [
-        "source-reserve-currencies-001",
-        "source-reserve-currencies-001-reading-1"
+        "source-reserve-currencies-001-p3-1",
+        "source-reserve-currencies-001-p3-2",
+        "source-reserve-currencies-001-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-reserve-currencies",
@@ -46,9 +47,8 @@
       "title": "Petrodollar",
       "markdown": "courses/reserve-currencies/lessons/002.md",
       "sourceIds": [
-        "source-reserve-currencies-002",
-        "source-reserve-currencies-002-reading-1",
-        "source-reserve-currencies-002-reading-2"
+        "source-reserve-currencies-002-p3-1",
+        "source-reserve-currencies-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-petrodollar",
@@ -62,8 +62,8 @@
       "title": "SWIFT settlement",
       "markdown": "courses/reserve-currencies/lessons/003.md",
       "sourceIds": [
-        "source-reserve-currencies-003",
-        "source-reserve-currencies-003-reading-1"
+        "source-reserve-currencies-003-p3-1",
+        "source-reserve-currencies-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-swift-settlement",
@@ -77,8 +77,9 @@
       "title": "De-dollarization",
       "markdown": "courses/reserve-currencies/lessons/004.md",
       "sourceIds": [
-        "source-reserve-currencies-004",
-        "source-reserve-currencies-004-reading-1"
+        "source-reserve-currencies-004-p3-1",
+        "source-reserve-currencies-004-p3-2",
+        "source-reserve-currencies-004-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-de-dollarization",
@@ -93,7 +94,16 @@
     "course-petrodollar",
     "course-de-dollarization"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p3-macro-reserve-cover.png",
+    "shared-assets/p3-macro-reserve-share.png",
+    "shared-assets/p3-macro-petro-receipts.png",
+    "shared-assets/p3-macro-petro-recycle.png",
+    "shared-assets/p3-macro-swift-layers.png",
+    "shared-assets/p3-macro-swift-net.png",
+    "shared-assets/p3-macro-de-dollarization-a.png",
+    "shared-assets/p3-macro-de-dollarization-b.png"
+  ],
   "sources": "courses/reserve-currencies/sources.json",
   "quizzes": "courses/reserve-currencies/quizzes.json",
   "guideId": "discipline-global-finance"

@@ -3,7 +3,7 @@
   "title": "Event-driven investing",
   "description": "Estimate abnormal returns around policy announcements, fuel shocks, tariffs and transport disruptions.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-global-finance"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/desk-22-0.png",
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 42,
-  "wordCount": 8343,
+  "estimatedMinutes": 27,
+  "wordCount": 5233,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,10 +88,8 @@
       "title": "How much of a stock move came from the news?",
       "markdown": "courses/study-event-driven-investing/lessons/001.md",
       "sourceIds": [
-        "source-study-event-driven-investing-001-1",
-        "source-study-event-driven-investing-001-2",
-        "source-study-event-driven-investing-001-3",
-        "source-study-event-driven-investing-001-4"
+        "source-study-event-driven-investing-001-p3-1",
+        "source-study-event-driven-investing-001-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -105,8 +103,8 @@
       "title": "Efficient-market hypothesis",
       "markdown": "courses/study-event-driven-investing/lessons/002.md",
       "sourceIds": [
-        "source-study-event-driven-investing-002-1",
-        "source-study-event-driven-investing-002-2"
+        "source-study-event-driven-investing-002-p3-1",
+        "source-study-event-driven-investing-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -120,9 +118,8 @@
       "title": "Demand shocks and supply shocks",
       "markdown": "courses/study-event-driven-investing/lessons/003.md",
       "sourceIds": [
-        "source-study-event-driven-investing-003-1",
-        "source-study-event-driven-investing-003-2",
-        "source-study-event-driven-investing-003-3"
+        "source-study-event-driven-investing-003-p3-1",
+        "source-study-event-driven-investing-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -136,8 +133,9 @@
       "title": "1973 oil crisis",
       "markdown": "courses/study-event-driven-investing/lessons/004.md",
       "sourceIds": [
-        "source-study-event-driven-investing-004-1",
-        "source-study-event-driven-investing-004-2"
+        "source-study-event-driven-investing-004-p3-1",
+        "source-study-event-driven-investing-004-p3-2",
+        "source-study-event-driven-investing-004-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -151,8 +149,8 @@
       "title": "2020–2023 global chip shortage",
       "markdown": "courses/study-event-driven-investing/lessons/005.md",
       "sourceIds": [
-        "source-study-event-driven-investing-005-1",
-        "source-study-event-driven-investing-005-2"
+        "source-study-event-driven-investing-005-p3-1",
+        "source-study-event-driven-investing-005-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -166,8 +164,8 @@
       "title": "2021 Suez Canal obstruction",
       "markdown": "courses/study-event-driven-investing/lessons/006.md",
       "sourceIds": [
-        "source-study-event-driven-investing-006-1",
-        "source-study-event-driven-investing-006-2"
+        "source-study-event-driven-investing-006-p3-1",
+        "source-study-event-driven-investing-006-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -181,8 +179,9 @@
       "title": "Tariff",
       "markdown": "courses/study-event-driven-investing/lessons/007.md",
       "sourceIds": [
-        "source-study-event-driven-investing-007-1",
-        "source-study-event-driven-investing-007-2"
+        "source-study-event-driven-investing-007-p3-1",
+        "source-study-event-driven-investing-007-p3-2",
+        "source-study-event-driven-investing-007-p3-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -196,8 +195,8 @@
       "title": "Foreign exchange risk",
       "markdown": "courses/study-event-driven-investing/lessons/008.md",
       "sourceIds": [
-        "source-study-event-driven-investing-008-1",
-        "source-study-event-driven-investing-008-2"
+        "source-study-event-driven-investing-008-p3-1",
+        "source-study-event-driven-investing-008-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-event-driven-investing",
@@ -212,7 +211,23 @@
     "course-study-from-world-events-to-earnings"
   ],
   "assets": [
-    "shared-assets/desk-22-0.png"
+    "shared-assets/desk-22-0.png",
+    "shared-assets/p3-market-event-driven-investing-001-a.png",
+    "shared-assets/p3-market-event-driven-investing-001-b.png",
+    "shared-assets/p3-market-event-driven-investing-002-a.png",
+    "shared-assets/p3-market-event-driven-investing-002-b.png",
+    "shared-assets/p3-market-event-driven-investing-003-a.png",
+    "shared-assets/p3-market-event-driven-investing-003-b.png",
+    "shared-assets/p3-market-event-driven-investing-004-a.png",
+    "shared-assets/p3-market-event-driven-investing-004-b.png",
+    "shared-assets/p3-market-event-driven-investing-005-a.png",
+    "shared-assets/p3-market-event-driven-investing-005-b.png",
+    "shared-assets/p3-market-event-driven-investing-006-a.png",
+    "shared-assets/p3-market-event-driven-investing-006-b.png",
+    "shared-assets/p3-market-event-driven-investing-007-a.png",
+    "shared-assets/p3-market-event-driven-investing-007-b.png",
+    "shared-assets/p3-market-event-driven-investing-008-a.png",
+    "shared-assets/p3-market-event-driven-investing-008-b.png"
   ],
   "sources": "courses/study-event-driven-investing/sources.json",
   "quizzes": "courses/study-event-driven-investing/quizzes.json",

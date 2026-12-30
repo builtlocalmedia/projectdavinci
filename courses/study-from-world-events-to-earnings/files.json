@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-from-world-events-to-earnings/course.json",
-    "bytes": 7439,
-    "sha256": "99bcd7dab7e9bd7078d8b837d53da969111a56f90a9bcb930dcdc6715420045c"
+    "bytes": 8691,
+    "sha256": "0570fafb8ae36f2440b38d8136078cae989ff1fe8dd47dfd9bc79729367018ad"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/001.md",
-    "bytes": 6470,
-    "sha256": "9dbf0fca1361648a869bd28bc7197cb4fe71bbc1652ae38cfe4131a2d6b24ace"
+    "bytes": 4849,
+    "sha256": "d9f4bcbbaed2a1792cdf2a78b798bbc67add2db13620e4432fbee2c894e07b63"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/002.md",
-    "bytes": 7084,
-    "sha256": "cce1cd45e7c52243a4938612624605b3efcfa1fcb2f14fa97f5ae42fad8693ff"
+    "bytes": 5200,
+    "sha256": "e1c63434fd21b1838c8a510d1a91978e3de8cfe93126541315213ef05a3e959c"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/003.md",
-    "bytes": 6237,
-    "sha256": "723b3501682719da124139db9c06a1b6cfe519a5af99e688dfc0716216197969"
+    "bytes": 4904,
+    "sha256": "9d7c7f70728831ad7fbc40e796a7188e10183b3ae9615b12d9e972be5e7fdbb5"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/004.md",
-    "bytes": 6734,
-    "sha256": "140cf50975acfc717d3e7b7bb23b2ec46ddb6341aef6dd37eb37f7dd36e2be68"
+    "bytes": 4345,
+    "sha256": "841508f8fefb8e8e2378004dc3e510bb19cd7b6b6347331c2a341c61bbe64c8c"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/005.md",
-    "bytes": 6711,
-    "sha256": "81e469f605f70bbfd9189c7e4b6a554f8a7716c2d954d9c16477e986b5cf5dca"
+    "bytes": 4894,
+    "sha256": "c9811b74fa66d3d80bf56b11791e1aed05b12a410c18438ba813490b03548daa"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/006.md",
-    "bytes": 6923,
-    "sha256": "be7f0faf61b451935a95c85fa5eaf9da98a710cf25da9db27827a18a21152f23"
+    "bytes": 4670,
+    "sha256": "167ae89f6f87498cd42d382a980ca46fe8dd2901aee67a41d7b1f81ecf9cac00"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/007.md",
-    "bytes": 6441,
-    "sha256": "38e9699a9e958f7bfa388689ed1ffdf8788125eefd9dbbae2199500776a9b70c"
+    "bytes": 4945,
+    "sha256": "1e3b186ebb41978d009b58d800d55e8f991a24284e0a3f4343db053c1435b10b"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/lessons/008.md",
-    "bytes": 6778,
-    "sha256": "c7bb6d8513fe8d8fd54d7040fbabbfe66c83c18309880c04ec12c10af604fff2"
+    "bytes": 4814,
+    "sha256": "3289c7ff1c3f164cf0dda1e2a8ef05af8867de98d6a72539846e27adb03cb137"
   },
   {
     "path": "courses/study-from-world-events-to-earnings/quizzes.json",
@@ -51,7 +51,87 @@
   },
   {
     "path": "courses/study-from-world-events-to-earnings/sources.json",
-    "bytes": 4843,
-    "sha256": "98dd95a2c16518e582c14b4119a34085fdedca6953ae5ffca0b0b062a0725db7"
+    "bytes": 5369,
+    "sha256": "b44267c06d1aeee0a4f603c960e499b1fff4c5a8122c7975f9abf2fb05720a2f"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-001-a.png",
+    "bytes": 76175,
+    "sha256": "73b33f73b436481962cc101543120d7ec917d6d94a62da70d8681a168804569c"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-001-b.png",
+    "bytes": 63582,
+    "sha256": "6eb97d8ddbeab28666cd0c609ac075f8670fd14b55d219a04fa01db455d86e5d"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-002-a.png",
+    "bytes": 71035,
+    "sha256": "f69ed74a5ac435939a90234ca45cbaec0534597dd5dce761b6d153e0837f5a84"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-002-b.png",
+    "bytes": 64202,
+    "sha256": "c0003d4066676ca8b243889d21657a9d5183d1cca66ac3cbc6af7f1a3f3c6781"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-003-a.png",
+    "bytes": 71153,
+    "sha256": "4326fa74f836e1df8c5c7d29eaba3864d0324b53db6949f60d5edf7331939c4c"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-003-b.png",
+    "bytes": 68834,
+    "sha256": "68e7ec8474638a64cc1e9d6f53a1877c93622bfaf621e6a8756647d8e36b02c2"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-004-a.png",
+    "bytes": 77358,
+    "sha256": "a0a9a43f6701dec1f8d39727b4b6e42f197e2b2a986bdffcc706103fd0eef92a"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-004-b.png",
+    "bytes": 52185,
+    "sha256": "83c25e8a99ec7a47d156fd36b06cca392e21b4623c6477146f6b30ac646cc124"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-005-a.png",
+    "bytes": 73521,
+    "sha256": "d281df5fda34367f3285403196252e626a99e7d4ef9318ea52f3a4feb4489393"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-005-b.png",
+    "bytes": 67160,
+    "sha256": "2ecaf0f0f8428eeb272e7959a1f73694ee06f50a657ff7438b634b3ec65e43a2"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-006-a.png",
+    "bytes": 72970,
+    "sha256": "d6b285ea8f13abd01801941c3e00acb5bba782f136f370d30cbfd6df6476c101"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-006-b.png",
+    "bytes": 70317,
+    "sha256": "6e0ca38a4a64915e9eaf1af7c41e3bf660b44f04851007eb9ce48eef7a7d9aa5"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-007-a.png",
+    "bytes": 71162,
+    "sha256": "32a34a82ad89977133bd6e4cd844007527e08c017860c6cb244f02492a34fcbc"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-007-b.png",
+    "bytes": 58975,
+    "sha256": "0498c9389e5fac923ff6e7e9643b01e345ec34fd56ec6b5845535deef3284dfc"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-008-a.png",
+    "bytes": 67519,
+    "sha256": "8762560b00318eeaefdacb3b5723eeee974ed65061a040d2f6e76c37d8438b46"
+  },
+  {
+    "path": "shared-assets/p3-market-from-world-events-to-earnings-008-b.png",
+    "bytes": 83605,
+    "sha256": "06dcf56291e3bd7551d5a89f9bd6bec92f28b7fe07171eb568db0ed87c86f0d8"
   }
 ]

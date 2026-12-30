@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-how-a-stock-changes-hands/course.json",
-    "bytes": 6855,
-    "sha256": "df879927a0fa26fee6ccc77216fd8f078db358393ade71f34dc156baf78695ef"
+    "bytes": 8555,
+    "sha256": "3dbf2ebebfd0303ef4b40e55cd4374cd09716b7be810ad1eb7b1b3aa6de982c7"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/001.md",
-    "bytes": 6070,
-    "sha256": "f4ee6101b6b101af445b0a338d4dee384e9441e3ad479e167cd212f66e3244cb"
+    "bytes": 5782,
+    "sha256": "6999f745968cfac222097df29b2671e4f0e5b9a513460f539e24e835e82c25b4"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/002.md",
-    "bytes": 6281,
-    "sha256": "872c8b8a6c748bfe4981310bc15f404d07c46832989e4cf1d5523d76a990d2ab"
+    "bytes": 5276,
+    "sha256": "74598cac7933271cdd8097862774faab97be454aeb7922bfb80089f3e702e2dd"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/003.md",
-    "bytes": 6694,
-    "sha256": "c193fd14f8599d64a74b7099f06e611e10dba6d1bf0e83d605392705f6a7eed2"
+    "bytes": 4934,
+    "sha256": "a399f5325481d5ec17fb6c60ab08996d8140a1807b52dfae5e568a8d32e4dd18"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/004.md",
-    "bytes": 6101,
-    "sha256": "5420f5ec24b753db8d8ad6a388a1419ec9e411838bab919e34fa7e37f162fad1"
+    "bytes": 4854,
+    "sha256": "521b87279fd63c2e27e3623c0737c8d93a1b2aba73d2f80f2d480ab6f16359ba"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/005.md",
-    "bytes": 5440,
-    "sha256": "396c7bd97f38a69cbfb0cc8f6a9445ed54b057617fee856d64a5dd339e28834b"
+    "bytes": 4372,
+    "sha256": "c72028b9ed7666259dd2ac180398016bcd2f3509193c54d4c25c85ea790058a3"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/006.md",
-    "bytes": 5623,
-    "sha256": "e5ffecf00b50473c2fb13182afc29da7820c850d413cbbc57c5653fb7b9938ca"
+    "bytes": 4920,
+    "sha256": "5d552e3f0de64e57e126a2b2cf5f29061e3974b5fbc549d490f1d887b9ab19d6"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/007.md",
-    "bytes": 5962,
-    "sha256": "ddb4587fd4079ee8c047f390c8412c370e1c412a339c8a34bd594a4f920836c3"
+    "bytes": 5223,
+    "sha256": "2748f30dd7a3b702daaa8798d8b4998c0ed1172a9ca0e90d8e530f7fbf2fa63d"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/lessons/008.md",
-    "bytes": 6360,
-    "sha256": "289686f58221d675f2b81153716aae2b7a5b906989e1ef04d267f42ea85604f0"
+    "bytes": 5027,
+    "sha256": "ecf19423d60465c6463244a18801772d0777f6c22494587c121925a32129369a"
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/quizzes.json",
@@ -51,7 +51,87 @@
   },
   {
     "path": "courses/study-how-a-stock-changes-hands/sources.json",
-    "bytes": 2741,
-    "sha256": "accac3ccb6d051f63fd08e9b210af0352e4d21a300450fbb8a0d02b3980299ef"
+    "bytes": 6246,
+    "sha256": "3809402ba411cc317de5ff15b1d1479fd71cfb1e6a8921288f7b6506e5ce3ed5"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-001-a.png",
+    "bytes": 60091,
+    "sha256": "937a4bd1955bada72c3bba1085cea4bfd2cbb0e592994c2f2f913fa7e21490f5"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-001-b.png",
+    "bytes": 68781,
+    "sha256": "4c5a1879381450909aa7da95cea7eac60f8ad7db9bd391bc1cff5f26e439b40d"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-002-a.png",
+    "bytes": 58278,
+    "sha256": "bb8cd5298cb833bb05a2d21c6682ebe22bdc1ad69c683c671781174b18d2fc63"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-002-b.png",
+    "bytes": 59974,
+    "sha256": "5e83c3a82864aae2a982795ccb1b1ea71ef0052cbb1443729ac6d1c7f9cea58d"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-003-a.png",
+    "bytes": 59584,
+    "sha256": "5834b6ab9e00ea92d116f73516fe356e1186fd04dae622864976f8d91887a9f4"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-003-b.png",
+    "bytes": 56185,
+    "sha256": "f522a2a0b7c510cf7abea2a722972ad28a0ba166b5d99e24231443848b3b4a68"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-004-a.png",
+    "bytes": 62808,
+    "sha256": "4ffd93c17e298ea3f7b8d3ac351909f4b3898ff12eb78629201858c17accbf42"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-004-b.png",
+    "bytes": 56808,
+    "sha256": "a46c634d857f9d9b39bdfe088655d09bef2106b92bf137153b85b1e8f8c6559c"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-005-a.png",
+    "bytes": 63670,
+    "sha256": "6993dc82b6519f44c90b844dad51fd42bf94ed9fe72f65f37a7244ed4c82e6b1"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-005-b.png",
+    "bytes": 59661,
+    "sha256": "463169e1fb72e48807db15cca90d37aec22f6dcad4cc41481b7c07328704337d"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-006-a.png",
+    "bytes": 64707,
+    "sha256": "1b507ca57533b3d5b59f72499f78dd25f59eee3e9720caa4e0d97cf343993ecb"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-006-b.png",
+    "bytes": 61367,
+    "sha256": "99a86f7c63a6cb4224feb2a94b03bb276bd498b27c334c28972a5315698e054a"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-007-a.png",
+    "bytes": 63348,
+    "sha256": "2336d822157704d5643f3818c01862d258a50590736beb3db7c8d4e2ed0ac226"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-007-b.png",
+    "bytes": 70116,
+    "sha256": "620efed1368d9d165484f14b170c04393e25f4669711a6bc93db6bcfe8625100"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-008-a.png",
+    "bytes": 84786,
+    "sha256": "83559123130849e81241f4ca4a60d85bd4d1c815b4e32cac002719686eee33f7"
+  },
+  {
+    "path": "shared-assets/p3-market-how-a-stock-changes-hands-008-b.png",
+    "bytes": 63436,
+    "sha256": "5ba876c1176fc9cb04e7760aad2e2687a8afc41e12e3634e06e7d44ff511f7a5"
   }
 ]

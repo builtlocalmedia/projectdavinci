@@ -1,23 +1,23 @@
 [
   {
     "path": "courses/comparative-advantage/course.json",
-    "bytes": 3292,
-    "sha256": "f91bfa12340aa60cd6a11a03b7c6c653cb83a5b6e438926024be106f3080df39"
+    "bytes": 3542,
+    "sha256": "850fa8eeabd9759d8dfc0646672e749668b0092a5907af849508f39eb8cb2bfb"
   },
   {
     "path": "courses/comparative-advantage/lessons/001.md",
-    "bytes": 6598,
-    "sha256": "b5307800def13e5b941de43f7fbc5f6ea64f9a910a043de6f8f8c46d4306336b"
+    "bytes": 3847,
+    "sha256": "482519a2e46d4b2f5dad51294fa820c87439135c3c67d2f66f2576c144b8485a"
   },
   {
     "path": "courses/comparative-advantage/lessons/002.md",
-    "bytes": 6269,
-    "sha256": "92debb897bbb437562fcbc70858445549f93103807903c44555de02746aa97de"
+    "bytes": 5768,
+    "sha256": "bd6206cd12361d9b29b3752a7d2a5f091aa4fdb3351c07dec6b31971129f23ea"
   },
   {
     "path": "courses/comparative-advantage/lessons/003.md",
-    "bytes": 6735,
-    "sha256": "f2d64830bb798eba9c02d24e0e53dcea95541461ed22b961ab242515fef442db"
+    "bytes": 4399,
+    "sha256": "7f150da6779fda934e86a8b8b815f5f7710ec203ce33e747bc8926aa69497b28"
   },
   {
     "path": "courses/comparative-advantage/lessons/004.md",
@@ -31,7 +31,37 @@
   },
   {
     "path": "courses/comparative-advantage/sources.json",
-    "bytes": 1967,
-    "sha256": "5f73ce15733957b00f074d3334015049204e781c951a8cb462b49b1a0b814f19"
+    "bytes": 1841,
+    "sha256": "2b395e787a4ae8ac0053470e05e9efcf51b709cd9ca0601c8889a52259e84e0e"
+  },
+  {
+    "path": "shared-assets/p3-macro-comparative-advantage-a.png",
+    "bytes": 46623,
+    "sha256": "aeb0afdb8c6002fb14937a270eaa416f0fb2ed8d998ffc63f927ecfed8f1cc61"
+  },
+  {
+    "path": "shared-assets/p3-macro-comparative-advantage-b.png",
+    "bytes": 52295,
+    "sha256": "02d900d47dd46fbe698b02d8cb2c90ec1508bd4da212547a48858613b94af50e"
+  },
+  {
+    "path": "shared-assets/p3-macro-tariffs-a.png",
+    "bytes": 53136,
+    "sha256": "4e1757fc65e881b284347e56a71663180e642f485b70daa4af9738ecfffa9996"
+  },
+  {
+    "path": "shared-assets/p3-macro-tariffs-b.png",
+    "bytes": 67928,
+    "sha256": "b34ae0a1a80a78b28a865a8d117d7e109aeabb76a19e8819c59bd54105d07779"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-parts.png",
+    "bytes": 49180,
+    "sha256": "198a95702e42ada83776b8ca476bb480c64811cb87648f3199ed42e23c2fd14e"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-saving.png",
+    "bytes": 50028,
+    "sha256": "9f7b49a315d22e0fce2aa4761e2d86f595657102ae94cdbfe8a1cfb24cf49dd0"
   }
 ]

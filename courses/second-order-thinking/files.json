@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/second-order-thinking/course.json",
-    "bytes": 3484,
-    "sha256": "dabe98be7aa970c63695e849c80a2132e55d6557a03fc73173444a979c6c687e"
+    "bytes": 3585,
+    "sha256": "4d412949ea65045cf37d8c2c539976ff9d141957b61c1db283c9dabec011ffb6"
   },
   {
     "path": "courses/second-order-thinking/lessons/001.md",
-    "bytes": 7289,
-    "sha256": "f10bba130ac6d384bc26eab86486c8ab7b1ca4c1f682d225abc1aec246f5ea62"
+    "bytes": 3885,
+    "sha256": "5c6910e7b3c494d907c3ed908c436bc39b071fb50ca297a7e6077d17b84046a3"
   },
   {
     "path": "courses/second-order-thinking/lessons/002.md",
-    "bytes": 6735,
-    "sha256": "f2d64830bb798eba9c02d24e0e53dcea95541461ed22b961ab242515fef442db"
+    "bytes": 4399,
+    "sha256": "7f150da6779fda934e86a8b8b815f5f7710ec203ce33e747bc8926aa69497b28"
   },
   {
     "path": "courses/second-order-thinking/lessons/003.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/second-order-thinking/sources.json",
-    "bytes": 2332,
-    "sha256": "916da530fc62252847b28861bf64e9132710cff1e5399d3d4fc871340a978b2e"
+    "bytes": 1883,
+    "sha256": "4ed54a0e4a121455b2af765d9e78dadccea9a1023f5f1a7881b7674de106345a"
   },
   {
     "path": "shared-assets/audit-jevons-counterfactual.png",
@@ -53,5 +53,25 @@
     "path": "shared-assets/p2-ext-complex-network.png",
     "bytes": 104509,
     "sha256": "40c6809907bd79c84c137c0522c0ef1dea55b5fd5cb8f1a9861dc5941f8951fd"
+  },
+  {
+    "path": "shared-assets/p3-macro-second-order-thinking-a.png",
+    "bytes": 72322,
+    "sha256": "a60b1e0b2b27bacf53bde9660bf39be203578da69634dbf4f064ae41e452999c"
+  },
+  {
+    "path": "shared-assets/p3-macro-second-order-thinking-b.png",
+    "bytes": 71995,
+    "sha256": "ec531579b299c0596151ecdc878c7fd41504897e076665494450945f6eaa4c23"
+  },
+  {
+    "path": "shared-assets/p3-macro-tariffs-a.png",
+    "bytes": 53136,
+    "sha256": "4e1757fc65e881b284347e56a71663180e642f485b70daa4af9738ecfffa9996"
+  },
+  {
+    "path": "shared-assets/p3-macro-tariffs-b.png",
+    "bytes": 67928,
+    "sha256": "b34ae0a1a80a78b28a865a8d117d7e109aeabb76a19e8819c59bd54105d07779"
   }
 ]

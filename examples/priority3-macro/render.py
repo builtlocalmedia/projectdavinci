@@ -1,0 +1,77 @@
+"""Reproduce original macro-finance diagrams and charts from explicit teaching models."""
+from pathlib import Path
+import importlib.util
+R=Path(__file__).resolve().parents[2]
+spec=importlib.util.spec_from_file_location('chart_renderer',R/'examples/priority3-credit/render.py')
+m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+def bar(k,t,labels,vals,unit,subtitle='Hypothetical teaching values; not observed data.',footer=None):
+    d=dict(kind='bar',title=t,labels=labels,series=[['Values',vals]],ylabel=unit,subtitle=subtitle)
+    if footer:d['footer']=footer
+    m.fig(d,R/'shared-assets'/f'p3-macro-{k}.png')
+def group(k,t,labels,series,unit,subtitle):
+    m.fig(dict(kind='bar',title=t,labels=labels,series=series,ylabel=unit,subtitle=subtitle),R/'shared-assets'/f'p3-macro-{k}.png')
+def flow(k,t,labels,note,subtitle='Conceptual model; simplified institutional relationships.'):
+    m.fig(dict(kind='flow',title=t,labels=labels,bottom=note,subtitle=subtitle),R/'shared-assets'/f'p3-macro-{k}.png')
+def cards(k,t,labels,note,subtitle='Distinct functions; not a sequence.'):
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import FancyBboxPatch
+    f,ax=plt.subplots(figsize=(13.6,7.8),dpi=105,facecolor=m.BG)
+    ax.set_position([.06,.22,.88,.52]);ax.set_xlim(0,1);ax.set_ylim(0,1);ax.axis('off')
+    f.text(.06,.92,t,fontsize=24,weight='bold',color=m.FG);f.text(.06,.85,subtitle,fontsize=13,color=m.SUB)
+    n=len(labels)
+    for i,label in enumerate(labels):
+        x=(i+.5)/n;w=.86/n
+        ax.add_patch(FancyBboxPatch((x-w/2,.28),w,.46,boxstyle='round,pad=.009,rounding_size=.025',fc='#17394c',ec=m.C[i%4],lw=1.8))
+        ax.text(x,.51,label,ha='center',va='center',fontsize=16,color=m.FG,linespacing=1.4)
+    ax.text(.5,.10,note,ha='center',fontsize=13,color=m.SUB)
+    f.text(.06,.06,'PDV original conceptual diagram',fontsize=11,color=m.SUB)
+    f.savefig(R/'shared-assets'/f'p3-macro-{k}.png',facecolor=m.BG,dpi=105);plt.close(f)
+
+bar('money-relationships','A common unit simplifies exchange',['4 goods:\npairs','100 goods:\npairs'],[6,4950],'Pairwise exchange rates','Without a common unit: n(n−1)/2 possible pairs.')
+flow('money-timeline','Selected monetary arrangements',['Metal coins\nancient','Redeemable\nclaims','Gold standard\n19th century','Bretton Woods\n1944','Fiat & bank\ndeposits\npost-1971'],'Not a universal sequence; monetary systems have coexisted.')
+group('bank-origination','Loan origination creates a matching deposit',['Loan asset','Deposit liability','Equity'],[['Change',[100,100,0]]],'$ thousands','Simplified Bank A balance sheet at origination.')
+flow('bank-settlement','Spending the newly created deposit',['Bank A:\n−$100k deposit','A sends $100k\nreserves','Bank B:\n+$100k reserves','Vendor:\n+$100k deposit'],'The buyer and seller use different banks.')
+group('central-balance','Central bank buys a security',['Assets','Reserves','Currency','Equity / other'],[['Before',[500,350,140,10]],['After',[525,375,140,10]]],'$ billion','Other balance-sheet positions unchanged.')
+cards('central-functions','Three functions of a central bank',['Monetary policy:\nfinancial conditions','Payment system:\nsettlement','Liquidity support:\nbank stability'],'Related functions, distinct objectives and tools.')
+cards('fed-structure','Federal Reserve institutional structure',['Board of\nGovernors','12 regional\nReserve Banks','FOMC:\nBoard + rotating\nBank presidents'],'New York Fed president has a permanent FOMC vote.')
+bar('fed-rate','Interest cost rises with the rate',['5% rate','7% rate'],[50,70],'$ thousands per year','Full-year $1m balance; excludes fees and amortization.')
+flow('policy-chain','How monetary policy transmits',['Policy tools','Financial\nconditions','Spending &\ninvestment','Output &\nemployment','Prices'],'Delays, expectations and feedback affect each stage.')
+bar('policy-project','Discount rates change project economics',['PV at 5%','Initial cost','PV at 9%'],[519.54,500,466.76],'$ thousands','Illustrative machine project discounted receipts.')
+bar('treasury-cash','Bond cash flows at maturity',['Each half-year\ncoupon','Final coupon','Principal at\nmaturity'],[20,20,1000],'$','20-year, $1,000 face value, 4% annual coupon.')
+bar('treasury-price','Bond prices move opposite yields',['3% yield','4% yield','5% yield'],[1149.58,1000,874.49],'$','20-year $1,000 bond; 4% coupon, semiannual payments.')
+group('debt-dynamics','Debt can rise even as GDP grows',['Initial','Next year'],[['Debt',[80,85]],['GDP',[100,103]]],'$ billion','$4bn interest + $1bn primary deficit; GDP rises by $3bn.')
+bar('debt-maturity','Same debt stock, different refinancing needs',['Low maturity\nconcentration','High maturity\nconcentration'],[8,40],'$ billion maturing in year','Both examples have $80bn total outstanding debt.')
+bar('reserve-cover','Foreign-exchange reserves cover four months',['Reserves','One month\nof imports'],[40,10],'$ billion','40 ÷ 10 = four months; a partial adequacy indicator.')
+bar('reserve-share','Dollar share of official FX reserves',['Q4 2025','Q1 2026'],[56.42,57.13],'%','Reported COFER shares; valuation effects can change the ratio.','Source: IMF COFER, July 2026 data brief.')
+bar('petro-receipts','Gross oil receipts are divided among claims',['Gross receipts','Costs','Government','Residual'],[80,30,25,25],'$ million','Illustrative allocation: 30 + 25 + 25 = 80.')
+flow('petro-recycle','Oil income links to world finance',['Oil importers\npay dollars','Exporter\nreceipts','Imports, deposits\n& investments','Global finance'],'Conceptual recycling, not a fixed legal requirement.')
+bar('trade-parts','Goods and services make up trade balance',['Goods','Services','Trade balance'],[-30,10,-20],'$ billion','A services surplus partly offsets a goods deficit.')
+bar('trade-saving','Investment exceeds national saving',['Saving','Investment','Current account'],[180,200,-20],'$ billion','Simplified identity: saving − investment = current account.')
+bar('bop-current','Components of the current account',['Goods','Services','Primary\nincome','Secondary\nincome','Net'],[-20,12,-3,1,-10],'$ billion','Illustrative balance-of-payments accounting.')
+bar('bop-financial','Financial account records financial claims',['Foreign asset\nacquisition','External liability\nincurrence','Net lending /\nborrowing'],[5,15,-10],'$ billion','Net acquisition of assets minus net incurrence of liabilities.')
+flow('qe-ledger','Asset purchase changes three balance sheets',['Central bank:\n+$100m bonds\n+$100m reserves','Bank:\n+$100m reserves\n+$100m deposits','Pension fund:\n−$100m bonds\n+$100m deposits'],'Illustrative purchase of a security from a nonbank.')
+bar('qe-price','Lower discount rate increases bond value',['5% yield','3% yield'],[783.53,862.61],'$','Five-year $1,000 zero-coupon bond.')
+flow('swift-layers','Messages are not settlement',['Payment\ninstruction','Financial\nmessaging','Bank checks\n& processing','Settlement:\nclaims change'],'Separate rails and legal arrangements determine finality.')
+bar('swift-net','Netting reduces the residual transfer',['A owes B','B owes A','A pays B net'],[120,100,20],'$ million','Illustrative bilateral netting: 120 − 100 = 20.')
+cards('de-dollarization-a','Four independent international currency roles',['Invoicing','Settlement','Debt contracts','Official reserves'],'A change in one function does not imply a change in all four.')
+group('de-dollarization-b','Valuation alone changes reserve shares',['Before','After euro\nappreciation'],[['Dollars',[60,57.69]],['Euros',[40,42.31]]],'% of illustrative portfolio','No asset trades: euro holdings rise from $40 to $44 equivalent.')
+cards('sovereign-wealth-funds-a','Fund design depends on the mandate',['Stabilization:\nrevenue shocks','Savings:\nfuture generations','Strategic:\nlong-term objectives'],'Liquidity needs and investment horizons differ by mandate.')
+group('sovereign-wealth-funds-b','A fund shifts available resources across years',['Boom year','Weak year'],[['Resource revenue',[100,55]],['Budget spending',[70,70]],['Net contribution',[30,-15]]],'Billion currency units','Withdrawals are negative contributions; returns excluded.')
+flow('private-equity-a','Capital and ownership in private equity',['Limited partners\ncommit capital','Manager\ncalls capital','Fund acquires\ncompany stake','Exit and\ndistributions'],'Fees, holding periods and contractual terms vary.')
+group('private-equity-b','Debt amplifies equity outcomes',['Purchase','Higher-value\nexit','Lower-value\nexit'],[['Debt',[60,45,60]],['Equity',[40,75,10]]],'$ million','Enterprise values: 100, 120 and 70; before fund fees.')
+group('banking-crises-a','Asset losses erode the equity buffer',['Before loss','After loss'],[['Assets',[110,100]],['Deposits',[100,100]],['Equity',[10,0]]],'Illustrative units','Securities lose 10; other assets and liabilities unchanged.')
+flow('banking-crises-b','Liquidity and confidence reinforce each other',['Depositors\nwithdraw','Cash shortage','Funding or\nasset sales','Realized losses\nor concern','More withdrawals'],'Liquidity pressure is distinct from insolvency.')
+bar('tariffs-a','A tariff can be shared across the chain',['Border cost','Duty','Price increase','Margin loss'],[100,20,12,8],'$ per unit','Illustrative 20% duty; downstream price rises by only $12.')
+flow('tariffs-b','The same duty affects multiple industries',['Border duty','Higher input\ncost','Protected\nproduction','Downstream\nprice or margin'],'Supply responses and substitutes determine actual effects.')
+flow('dutch-disease-a','A resource boom changes relative prices',['Resource\nincome','Labor shifts &\nspending rises','Local wages &\nprices rise','Other exporters\nface higher costs'],'Real appreciation can occur through nominal FX or domestic prices.')
+group('dutch-disease-b','Exporters can lose margin during a boom',['Before','After local\ncost increase'],[['Revenue',[100,100]],['Local costs',[60,75]],['Other costs',[20,20]],['Contribution',[20,5]]],'Illustrative units per item','Export price held constant; productivity unchanged.')
+group('comparative-advantage-a','Daily production possibilities',['Country A','Country B'],[['Machinery',[12,4]],['Textiles',[24,12]]],'Units per day','Each country devotes all labor to one item at a time.')
+group('comparative-advantage-b','Trade can improve both consumption bundles',['A: initial','A: trade','B: initial','B: trade'],[['Machines',[6,6,2,2]],['Textiles',[12,13,6,7]]],'Units','A makes 8 machines and 8 textiles; B makes 12 textiles.')
+cards('economic-warfare-a','Economic instruments have different channels',['Financial:\ntransactions','Trade:\nphysical goods','Technology:\nknowledge','Investment:\nownership'],'Legal authorities and economic objectives differ.')
+flow('economic-warfare-b','Economic pressure has wider effects',['Restriction','Business\nadjustment','Output &\nemployment','Social &\ntrade effects'],'Economic damage and political effectiveness are not equivalent.')
+flow('financial-network-infrastructure-a','The layers of financial infrastructure',['Messaging:\ninstructions','Clearing:\nobligations','Settlement:\nfinal transfer','Records:\nclaims'],'The exact institutional arrangement depends on the system.')
+bar('financial-network-infrastructure-b','Multilateral netting reduces gross transfers',['A → B','B → C','C → A','A net pays'],[80,50,30,50],'Illustrative units','Gross obligations total 160; B receives 30 and C receives 20 net.')
+flow('second-order-thinking-a','Follow effects beyond the immediate gain',['Cut preventive\nmaintenance','Immediate\nsaving','Possible\noutages','Delivery\ndelays','Customer\nresponse'],'Later consequences are conditional, not guaranteed.')
+flow('second-order-thinking-b','An input tariff has direct and indirect effects',['Duty raises input\ncost 100 → 120','Domestic\nproducer','Downstream\nmanufacturer','Price, margin\nor output'],'Illustrative mechanism; responses differ across industries.')
+bar('labor-force-participation-a','One population, three different categories',['Employed','Unemployed','Outside labor\nforce'],[600,50,350],'People','Population = 1,000; labor force = 650.')
+group('labor-force-participation-b','Unemployment can decline without new jobs',['Participation','Unemployment','Employment /\npopulation'],[['Before',[65,7.69,60]],['After',[63,4.76,60]]],'%','Twenty unemployed people leave labor force; employment stays at 600.')

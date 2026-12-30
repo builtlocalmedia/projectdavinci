@@ -3,7 +3,7 @@
   "title": "Nearshoring and reshoring",
   "description": "Nearshoring brings production closer. Reshoring returns it domestically.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-trade-logistics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4080,
+  "estimatedMinutes": 17,
+  "wordCount": 3220,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -61,8 +61,8 @@
       "title": "Tariffs",
       "markdown": "courses/nearshoring-and-reshoring/lessons/003.md",
       "sourceIds": [
-        "source-nearshoring-and-reshoring-003",
-        "source-nearshoring-and-reshoring-003-reading-1"
+        "source-nearshoring-and-reshoring-003-p3-1",
+        "source-nearshoring-and-reshoring-003-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tariffs",
@@ -76,8 +76,7 @@
       "title": "Comparative advantage",
       "markdown": "courses/nearshoring-and-reshoring/lessons/004.md",
       "sourceIds": [
-        "source-nearshoring-and-reshoring-004",
-        "source-nearshoring-and-reshoring-004-reading-1"
+        "source-nearshoring-and-reshoring-004-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-comparative-advantage",
@@ -93,7 +92,11 @@
     "course-just-in-time-manufacturing"
   ],
   "assets": [
-    "shared-assets/pdv-6.png"
+    "shared-assets/pdv-6.png",
+    "shared-assets/p3-macro-tariffs-a.png",
+    "shared-assets/p3-macro-tariffs-b.png",
+    "shared-assets/p3-macro-comparative-advantage-a.png",
+    "shared-assets/p3-macro-comparative-advantage-b.png"
   ],
   "sources": "courses/nearshoring-and-reshoring/sources.json",
   "quizzes": "courses/nearshoring-and-reshoring/quizzes.json",

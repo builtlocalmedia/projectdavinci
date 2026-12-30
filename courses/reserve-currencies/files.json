@@ -1,28 +1,28 @@
 [
   {
     "path": "courses/reserve-currencies/course.json",
-    "bytes": 3239,
-    "sha256": "7b3ac06240fac1191db7f499d927297b1fc7277e663f623993803d3c502b6ab5"
+    "bytes": 3672,
+    "sha256": "d99ef4be916dd4f91579dec37a3836f078f5c24c0a691bcbd0e668911dad5086"
   },
   {
     "path": "courses/reserve-currencies/lessons/001.md",
-    "bytes": 6356,
-    "sha256": "17995494a8893c4815fb1d855d78b53b61306f753bfdee32a274fbc0b8e718cb"
+    "bytes": 6047,
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5"
   },
   {
     "path": "courses/reserve-currencies/lessons/002.md",
-    "bytes": 6521,
-    "sha256": "c409a2748c453039ebea12fef7e07438570ab2d9d8fd1cc7e64901c8c5f2bf29"
+    "bytes": 5974,
+    "sha256": "b6c88ab20a47054f3697aa2eb31174fb6c41b863d063acd5b81144dcdf618da0"
   },
   {
     "path": "courses/reserve-currencies/lessons/003.md",
-    "bytes": 6634,
-    "sha256": "7580a85b2f1da1c49ba6fc18266583ba0e8e346e39f31872e254e2c50550b1f2"
+    "bytes": 5537,
+    "sha256": "a6394f8b83b08aeb87f116ea730149260b4a810a13368b512b41d6bb611ce585"
   },
   {
     "path": "courses/reserve-currencies/lessons/004.md",
-    "bytes": 6918,
-    "sha256": "a45cfa8ee6153b4a0fc57c97b6b9bcaf22e769151eeab60d690d8d2590ccffe5"
+    "bytes": 5039,
+    "sha256": "fcf07c1ab953a80b9aae1ddb4cfdbfda6d9e80f88c01d06fa3a9bb1ccc89ff44"
   },
   {
     "path": "courses/reserve-currencies/quizzes.json",
@@ -31,7 +31,47 @@
   },
   {
     "path": "courses/reserve-currencies/sources.json",
-    "bytes": 2198,
-    "sha256": "2a2aa727245e96fed42eb513ca9a139ba8145f9a3437edc630682ac11acd22ab"
+    "bytes": 2997,
+    "sha256": "06b536f45b9ec71bf701327e467b0c145c068e0039b4d4e6200d4ca159686193"
+  },
+  {
+    "path": "shared-assets/p3-macro-de-dollarization-a.png",
+    "bytes": 55989,
+    "sha256": "007859071f1785ca81d589a56474f74d48b230e8d8a9ccdc5a9b14dc569ebbf5"
+  },
+  {
+    "path": "shared-assets/p3-macro-de-dollarization-b.png",
+    "bytes": 56711,
+    "sha256": "d4655af2da8d863a3ba289a0fef1b26170cc283d705a2581c6687420b442fa1f"
+  },
+  {
+    "path": "shared-assets/p3-macro-petro-receipts.png",
+    "bytes": 51648,
+    "sha256": "87d7aee1d0cb9a3ff8de3b8216d481a0da0f474f38e11a636297420479af0ffe"
+  },
+  {
+    "path": "shared-assets/p3-macro-petro-recycle.png",
+    "bytes": 66830,
+    "sha256": "8270ac7ba82035053440c2e2882c283768ab9eabb96fe2e2d6338e0b138e7317"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-cover.png",
+    "bytes": 49997,
+    "sha256": "ba785b56b6e7cf1ef910c633fdd3a68512ec3dada72f85764627c14fcdf04954"
+  },
+  {
+    "path": "shared-assets/p3-macro-reserve-share.png",
+    "bytes": 46692,
+    "sha256": "0f58180b28917b270f302a26f33718f49ba34ab7a50307797cbd32ef95e7e604"
+  },
+  {
+    "path": "shared-assets/p3-macro-swift-layers.png",
+    "bytes": 67843,
+    "sha256": "39c307aa85c24bf097245bedb114aeec04ee3903fcda4a25273ec4a43d22f437"
+  },
+  {
+    "path": "shared-assets/p3-macro-swift-net.png",
+    "bytes": 48008,
+    "sha256": "f427435ba141640fab2536cf2adae00fd5609b8ff2b26109164b5633c01928b0"
   }
 ]

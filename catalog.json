@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.12.0",
-  "lastUpdated": "2026-12-29T20:35:41.090+00:00",
+  "catalogVersion": "1.13.0",
+  "lastUpdated": "2026-12-30T04:04:27.918+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -115,7 +115,7 @@
       "title": "United States",
       "description": "The Mississippi basin connects farms to ocean shipping. Two oceans raise the cost of foreign invasion while supporting maritime trade.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -126,15 +126,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4171,
+      "wordCount": 4015,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic11",
       "manifest": "courses/united-states/course.json",
       "fileIndex": "courses/united-states/files.json",
-      "downloadBytes": 94706,
-      "sha256": "32efb1e6df6aaf9f4d6485b403312b215e60092b1f185cbfe9ff1a06f6c39fa1"
+      "downloadBytes": 192052,
+      "sha256": "f5be1974e96a701e837af807490ffe1b3dc11cd58d7353e722550692860c1f7f"
     },
     {
       "id": "course-china",
@@ -245,7 +245,7 @@
       "title": "Mexico",
       "description": "Mexican factories can replenish US plants by truck within a shared production system.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -255,16 +255,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3964,
+      "estimatedMinutes": 18,
+      "wordCount": 3544,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic16",
       "manifest": "courses/mexico/course.json",
       "fileIndex": "courses/mexico/files.json",
-      "downloadBytes": 97361,
-      "sha256": "381efe6ffc664cfe1ec77792dc9a7634262150a6f66c01319aca1bd69091b2b9"
+      "downloadBytes": 216527,
+      "sha256": "068db69106dea598a4820337d96e1a476d45ee618129ce18307714fcad3fc792"
     },
     {
       "id": "course-south-america",
@@ -323,7 +323,7 @@
       "title": "Middle East",
       "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -333,16 +333,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3925,
+      "estimatedMinutes": 19,
+      "wordCount": 3754,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic19",
       "manifest": "courses/middle-east/course.json",
       "fileIndex": "courses/middle-east/files.json",
-      "downloadBytes": 341794,
-      "sha256": "c9151231151b98b1f73a60987fe905d4bd70af482d541080113f584ae0face07"
+      "downloadBytes": 457988,
+      "sha256": "702f9af62fc6f9723ea55732da047749a121b5bea0798d2460a7ac29a9ce8f06"
     },
     {
       "id": "course-india",
@@ -895,7 +895,7 @@
       "title": "Nearshoring and reshoring",
       "description": "Nearshoring brings production closer. Reshoring returns it domestically.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-trade-logistics"
       ],
@@ -905,16 +905,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4080,
+      "estimatedMinutes": 17,
+      "wordCount": 3220,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic41",
       "manifest": "courses/nearshoring-and-reshoring/course.json",
       "fileIndex": "courses/nearshoring-and-reshoring/files.json",
-      "downloadBytes": 98538,
-      "sha256": "45d9c0beafc3fa17e766319261078ddf623b387de39dd108e2a91f25ca1d0a74"
+      "downloadBytes": 314029,
+      "sha256": "42255b2fc984792c2d6e2819d9fc7212327a0f15bc08d10980c0525e026e9ea5"
     },
     {
       "id": "course-flags-of-convenience",
@@ -3963,7 +3963,7 @@
       "title": "History of money",
       "description": "Money serves as unit of account, means of payment and store of value. These functions can separate.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -3973,23 +3973,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4082,
+      "estimatedMinutes": 19,
+      "wordCount": 3665,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic159",
       "manifest": "courses/history-of-money/course.json",
       "fileIndex": "courses/history-of-money/files.json",
-      "downloadBytes": 32073,
-      "sha256": "41a62afba1436c7f4747ecbb6345898adbb222ff077f38e44ac9ed9a6c15d943"
+      "downloadBytes": 498417,
+      "sha256": "75b2297072aaf19054dddfe0578559e9ec140de057c309b0207ef21136c8fafd"
     },
     {
       "id": "course-bank-money-creation",
       "title": "Bank money creation",
       "description": "A bank originating a loan normally records a loan asset and a deposit liability.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -3999,23 +3999,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4070,
+      "estimatedMinutes": 17,
+      "wordCount": 3367,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic160",
       "manifest": "courses/bank-money-creation/course.json",
       "fileIndex": "courses/bank-money-creation/files.json",
-      "downloadBytes": 32672,
-      "sha256": "af2397015ced9b35c80b392adebe81373ac03e9345a03f7fcfd03c94447a817d"
+      "downloadBytes": 517535,
+      "sha256": "873425d32e255c210f5a2a0f6d4bd26220295379c676a623d4a56e2c7a45bd1e"
     },
     {
       "id": "course-central-banking",
       "title": "Central banking",
       "description": "Central banks provide settlement assets to banks and influence short-term funding conditions.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4025,23 +4025,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4130,
+      "estimatedMinutes": 18,
+      "wordCount": 3495,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic161",
       "manifest": "courses/central-banking/course.json",
       "fileIndex": "courses/central-banking/files.json",
-      "downloadBytes": 33653,
-      "sha256": "5bf09f21456d1c2efbf88cb5bb57d22e97f5810c482f51a8a6a512ad8dcf49f6"
+      "downloadBytes": 501839,
+      "sha256": "dabecb85307d89467d0a9a24613c31a5887f806cb588eb9616e2dcfdb0757ef3"
     },
     {
       "id": "course-federal-reserve",
       "title": "Federal Reserve",
       "description": "The Federal Reserve combines a public board with regional Reserve Banks. The FOMC determines monetary policy.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4051,23 +4051,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4147,
+      "estimatedMinutes": 18,
+      "wordCount": 3493,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic162",
       "manifest": "courses/federal-reserve/course.json",
       "fileIndex": "courses/federal-reserve/files.json",
-      "downloadBytes": 66015,
-      "sha256": "db839dd49f70b0b8a44f1efc07f75e16e3ad305a0ec9ae35ce1393afa5ddd19d"
+      "downloadBytes": 489713,
+      "sha256": "bd8deb9e7ba0c217ec6d4107b354f7c72da45155e1902b14cd1c7fae1be083d6"
     },
     {
       "id": "course-monetary-policy",
       "title": "Monetary policy",
       "description": "Policy rates affect financing, asset prices and expectations with uneven delays.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4077,23 +4077,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4065,
+      "estimatedMinutes": 17,
+      "wordCount": 3367,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic163",
       "manifest": "courses/monetary-policy/course.json",
       "fileIndex": "courses/monetary-policy/files.json",
-      "downloadBytes": 191463,
-      "sha256": "8e8d4bb84db5a7c42da5366e9ce3dde7f533102746cb1e14f130431ece5323ba"
+      "downloadBytes": 513092,
+      "sha256": "658ad827558b00d517251af2ba80503a6306c71618370e5646e12ebacc72bbaa"
     },
     {
       "id": "course-inflation-and-deflation",
       "title": "Inflation and deflation",
       "description": "Inflation measures change in a broad price index. Disinflation means prices rise more slowly, while deflation means they fall.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4103,23 +4103,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4066,
+      "estimatedMinutes": 20,
+      "wordCount": 3908,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic164",
       "manifest": "courses/inflation-and-deflation/course.json",
       "fileIndex": "courses/inflation-and-deflation/files.json",
-      "downloadBytes": 419982,
-      "sha256": "cad5c7fc1bed740e413aea997e23a263d49d39c002248da08f06874fdefe24f0"
+      "downloadBytes": 542793,
+      "sha256": "a11a78bdc1fc3b5a21784f7f00dab7c0c8161206ef8b61f14d3331560bc7a4fc"
     },
     {
       "id": "course-treasury-bonds",
       "title": "Treasury bonds",
       "description": "Fixed Treasury payments become less attractive when new yields rise, reducing existing bond prices.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4129,23 +4129,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4059,
+      "estimatedMinutes": 17,
+      "wordCount": 3218,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic165",
       "manifest": "courses/treasury-bonds/course.json",
       "fileIndex": "courses/treasury-bonds/files.json",
-      "downloadBytes": 64990,
-      "sha256": "3fdd6234acaae957951f88ea33728a8f86cbbda9446787c2d5d9dcb624224cf6"
+      "downloadBytes": 490765,
+      "sha256": "7e8dfdba47640167cbf591d2365700c5fb9174f27afdaccef5c01e7e12ccf2f1"
     },
     {
       "id": "course-sovereign-debt",
       "title": "Sovereign debt",
       "description": "Governments refinance maturing debt. Sustainability depends on interest costs, growth and the budget before interest.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4155,23 +4155,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4111,
+      "estimatedMinutes": 19,
+      "wordCount": 3607,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic166",
       "manifest": "courses/sovereign-debt/course.json",
       "fileIndex": "courses/sovereign-debt/files.json",
-      "downloadBytes": 241653,
-      "sha256": "2661ff58503385c967db9d4becefed2faeff343485d6a8ad5cb6eceda63719e2"
+      "downloadBytes": 520477,
+      "sha256": "e058870ff99a2fdc0a84bdf8024400fcf048f2c02e58c5f583a9c098b0bafdb2"
     },
     {
       "id": "course-reserve-currencies",
       "title": "Reserve currencies",
       "description": "Reserve managers value liquidity, safety and access to deep asset markets.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4181,23 +4181,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4056,
+      "estimatedMinutes": 16,
+      "wordCount": 3099,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic167",
       "manifest": "courses/reserve-currencies/course.json",
       "fileIndex": "courses/reserve-currencies/files.json",
-      "downloadBytes": 33024,
-      "sha256": "b47a442e6e410a23580df0c72ee356c8ee3ed22a4f45431e8b9d719e3a911a93"
+      "downloadBytes": 475476,
+      "sha256": "9a1c28896d086d30f2464ac9d77d6b93e337a147880baab9f1e3b8a96e7ed2b4"
     },
     {
       "id": "course-petrodollar",
       "title": "Petrodollar",
       "description": "Dollar-priced oil generates dollar receipts. Exporters can spend them or invest across currencies.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4207,23 +4207,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4149,
+      "estimatedMinutes": 20,
+      "wordCount": 3801,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic168",
       "manifest": "courses/petrodollar/course.json",
       "fileIndex": "courses/petrodollar/files.json",
-      "downloadBytes": 293029,
-      "sha256": "b06c531fed221ad46cd5201732991c37d8c432ebddb203248505fbd737930836"
+      "downloadBytes": 508662,
+      "sha256": "235f7c82b95cabff9be55b4551ad2fd78992948a6c20e0f98ab0f133a998ef19"
     },
     {
       "id": "course-foreign-exchange",
       "title": "Foreign exchange",
       "description": "Exchange rates price one currency in another. Expected returns and risk influence demand.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4233,23 +4233,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4094,
+      "estimatedMinutes": 17,
+      "wordCount": 3310,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic169",
       "manifest": "courses/foreign-exchange/course.json",
       "fileIndex": "courses/foreign-exchange/files.json",
-      "downloadBytes": 209073,
-      "sha256": "e7c2a1217c7a2ee9a0fc0570986d0d38ed6bce8d51eb367c5c563cee8fbd9f88"
+      "downloadBytes": 545164,
+      "sha256": "ea768970976ca39baead132ff41ae5eaf412d55fadd898911cb7f3dacad7c7b6"
     },
     {
       "id": "course-trade-deficits",
       "title": "Trade deficits",
       "description": "A trade deficit means imports exceed exports over an interval.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4259,23 +4259,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4060,
+      "estimatedMinutes": 15,
+      "wordCount": 2846,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic170",
       "manifest": "courses/trade-deficits/course.json",
       "fileIndex": "courses/trade-deficits/files.json",
-      "downloadBytes": 32302,
-      "sha256": "2c4736f246ce87015ecf60dc070155729447e4eff9fe0f420fd8eb041bd80402"
+      "downloadBytes": 450024,
+      "sha256": "668d28860fb4092a06c6352b79d70ed116e02267cc69752146c7914eac836bc1"
     },
     {
       "id": "course-balance-of-payments",
       "title": "Balance of payments",
       "description": "The current account covers trade, income and transfers. Financial flows provide accounting counterparts.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4285,23 +4285,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4058,
+      "estimatedMinutes": 18,
+      "wordCount": 3561,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic171",
       "manifest": "courses/balance-of-payments/course.json",
       "fileIndex": "courses/balance-of-payments/files.json",
-      "downloadBytes": 209093,
-      "sha256": "3444a8840f057754fbf1676ac3c530ad2124a433cb039dd2cf5aab51be35519a"
+      "downloadBytes": 515435,
+      "sha256": "7c3b7761a5c8b369e9b4dc7e2a56d9da5f50a5ffa003d70f4ffdf783289f784c"
     },
     {
       "id": "course-quantitative-easing-and-tightening",
       "title": "Quantitative easing and tightening",
       "description": "Asset purchases exchange securities for reserves. Balance-sheet runoff reverses part of this expansion.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4311,23 +4311,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4098,
+      "estimatedMinutes": 18,
+      "wordCount": 3460,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic172",
       "manifest": "courses/quantitative-easing-and-tightening/course.json",
       "fileIndex": "courses/quantitative-easing-and-tightening/files.json",
-      "downloadBytes": 66458,
-      "sha256": "e53666cdc492d96a4110da20eb6fa5bee0e4005bf6915974daed5071ac5fc0e5"
+      "downloadBytes": 494762,
+      "sha256": "d559c14c8bc00644124e53b398e255d13da1c5803d2837c44be89bdb24d395bf"
     },
     {
       "id": "course-economic-sanctions",
       "title": "Economic sanctions",
       "description": "Sanctions restrict specified transactions or access to assets and markets.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4337,23 +4337,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4026,
+      "estimatedMinutes": 15,
+      "wordCount": 2925,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic173",
       "manifest": "courses/economic-sanctions/course.json",
       "fileIndex": "courses/economic-sanctions/files.json",
-      "downloadBytes": 221366,
-      "sha256": "e5320d5a8098f0333cb76c3e2f8ec07b1900fc1fd35a1484e6640a154e72750a"
+      "downloadBytes": 579504,
+      "sha256": "5468076b30657a3a304205c1c3fb217c8679ffc312ffa209445f698365fdf7ae"
     },
     {
       "id": "course-swift-settlement",
       "title": "SWIFT settlement",
       "description": "SWIFT carries standardized instructions. Banks and settlement systems perform the underlying transfers.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4363,23 +4363,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3998,
+      "estimatedMinutes": 16,
+      "wordCount": 3118,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic174",
       "manifest": "courses/swift-settlement/course.json",
       "fileIndex": "courses/swift-settlement/files.json",
-      "downloadBytes": 221455,
-      "sha256": "86fee95449634403bfa90c6b79965efdc1f1243f8bf614048abea13b0fd92839"
+      "downloadBytes": 551409,
+      "sha256": "97f5935f6e2d7a2fe3ec6fda86b641d4952e9b10e51bd2045ab7ae1772e26673"
     },
     {
       "id": "course-de-dollarization",
       "title": "De-dollarization",
       "description": "A currency can lose share in one function while remaining dominant elsewhere.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4389,23 +4389,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4056,
+      "estimatedMinutes": 16,
+      "wordCount": 3099,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic175",
       "manifest": "courses/de-dollarization/course.json",
       "fileIndex": "courses/de-dollarization/files.json",
-      "downloadBytes": 32935,
-      "sha256": "ecc5c16232dc1864b90b166284f909a3d00b923433faff045a009565f90ba242"
+      "downloadBytes": 475381,
+      "sha256": "00bea6c5f2c5c7c8afb2fda946dca90e183e303e9f2f3c808b5f3eb661b99bd8"
     },
     {
       "id": "course-sovereign-wealth-funds",
       "title": "Sovereign wealth funds",
       "description": "State-owned portfolios may stabilize budgets or save resource income for future generations.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4415,23 +4415,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4152,
+      "estimatedMinutes": 17,
+      "wordCount": 3332,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic176",
       "manifest": "courses/sovereign-wealth-funds/course.json",
       "fileIndex": "courses/sovereign-wealth-funds/files.json",
-      "downloadBytes": 292946,
-      "sha256": "a59d8c0e1440104a1cf94533fff39f805f61d23138768b11e017a441a0f30889"
+      "downloadBytes": 551101,
+      "sha256": "01ecb296a587a2671b19736ffc0f5ea38b79d945690437e8fac7ebe1b8f75bea"
     },
     {
       "id": "course-private-equity",
       "title": "Private equity",
       "description": "Buyout funds combine equity with borrowed funds to acquire businesses.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4441,23 +4441,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4047,
+      "estimatedMinutes": 16,
+      "wordCount": 3124,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic177",
       "manifest": "courses/private-equity/course.json",
       "fileIndex": "courses/private-equity/files.json",
-      "downloadBytes": 268551,
-      "sha256": "4739374126fed2f734a38e6db98ffe37c6c851d4be66c4c4fb77bee99470db3b"
+      "downloadBytes": 560370,
+      "sha256": "bde18a3bc7d244235bf9709872025b6b43a78c31d92720edebc22fd9ca1842f6"
     },
     {
       "id": "course-banking-crises",
       "title": "Banking crises",
       "description": "Banks fund longer-lived assets with liabilities that can leave quickly.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4467,23 +4467,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4089,
+      "estimatedMinutes": 17,
+      "wordCount": 3354,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic178",
       "manifest": "courses/banking-crises/course.json",
       "fileIndex": "courses/banking-crises/files.json",
-      "downloadBytes": 64583,
-      "sha256": "8efe5e7d80733ac40cd99a649e0493dbaf9fc1adcc8f47af17facf2c2b28678a"
+      "downloadBytes": 498326,
+      "sha256": "49858c6b7db6609540c1485746f1bc25efa4eb0bdc8306d6397a16516d532de7"
     },
     {
       "id": "course-tariffs",
       "title": "Tariffs",
       "description": "An importer remits a duty. The economic burden can be shared through supplier discounts, margins and retail prices.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4493,23 +4493,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4105,
+      "estimatedMinutes": 13,
+      "wordCount": 2552,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic179",
       "manifest": "courses/tariffs/course.json",
       "fileIndex": "courses/tariffs/files.json",
-      "downloadBytes": 33004,
-      "sha256": "29f9385a150ac5b01ff56c9d75dc71c4acaf31be200b559dce9f594c695aad2b"
+      "downloadBytes": 488664,
+      "sha256": "2179fb4735657988656564f506a515232b53be0cc12553622f421c516effa146"
     },
     {
       "id": "course-productivity-and-growth",
       "title": "Productivity and growth",
       "description": "Output per hour can rise through capital investment, skills or better organization.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -4519,16 +4519,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3883,
+      "estimatedMinutes": 18,
+      "wordCount": 3446,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic180",
       "manifest": "courses/productivity-and-growth/course.json",
       "fileIndex": "courses/productivity-and-growth/files.json",
-      "downloadBytes": 587035,
-      "sha256": "b09cdea03832554108309e09abad8822471510629fa709d8bebac4ba9bd58fc5"
+      "downloadBytes": 700618,
+      "sha256": "b4ea55fd567dbfb2874d614b6623ab5045dba6ae97b3487b4d68e37eacbe9395"
     },
     {
       "id": "course-military-strategy",
@@ -4847,7 +4847,7 @@
       "title": "Economic warfare",
       "description": "Economic pressure aims to change incentives by restricting access to markets or inputs.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4857,23 +4857,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4110,
+      "estimatedMinutes": 17,
+      "wordCount": 3369,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic193",
       "manifest": "courses/economic-warfare/course.json",
       "fileIndex": "courses/economic-warfare/files.json",
-      "downloadBytes": 434756,
-      "sha256": "a62f05ef89f5715eddc6e2ada1a3931d17a710917747316d51c077ae6b4f3db6"
+      "downloadBytes": 681282,
+      "sha256": "1dca8981f2cf27356ff39260e999a5293843d23f8bfa7f50510cc554db346608"
     },
     {
       "id": "course-hybrid-warfare",
       "title": "Hybrid warfare",
       "description": "Hybrid warfare describes coordination across military and nonmilitary instruments.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4883,16 +4883,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3824,
+      "estimatedMinutes": 17,
+      "wordCount": 3332,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic194",
       "manifest": "courses/hybrid-warfare/course.json",
       "fileIndex": "courses/hybrid-warfare/files.json",
-      "downloadBytes": 32164,
-      "sha256": "8377a0c3d1dc4afdbbb8c3e3e31adeadad4e319f699599de5575f00651af4c78"
+      "downloadBytes": 163499,
+      "sha256": "b96f63c450d894154973c63e886a6228b51ca5b6b3a09b17400286e39a4fb2fc"
     },
     {
       "id": "course-defense-industrial-base",
@@ -5211,7 +5211,7 @@
       "title": "Atomic clocks",
       "description": "Atomic transitions provide frequency references. Timing networks distribute that reference to remote clocks.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5221,16 +5221,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4050,
+      "estimatedMinutes": 18,
+      "wordCount": 3575,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic207",
       "manifest": "courses/atomic-clocks/course.json",
       "fileIndex": "courses/atomic-clocks/files.json",
-      "downloadBytes": 32967,
-      "sha256": "e57ab6756b1739547d60612bb8fb4e822a376031eabe61c81b82de75b71117ef"
+      "downloadBytes": 150378,
+      "sha256": "85cb65a5e68f478903d896fd9ce47775382d94c19565193e8fe0b48d58f143af"
     },
     {
       "id": "course-spectrum-allocation",
@@ -5367,7 +5367,7 @@
       "title": "Financial network infrastructure",
       "description": "Financial infrastructure links messaging, clearing and final settlement.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-connectivity"
       ],
@@ -5377,16 +5377,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4072,
+      "estimatedMinutes": 15,
+      "wordCount": 2998,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic213",
       "manifest": "courses/financial-network-infrastructure/course.json",
       "fileIndex": "courses/financial-network-infrastructure/files.json",
-      "downloadBytes": 33615,
-      "sha256": "c0f07a58d64e307f7e23dc70bd8e1e5129988709734193a0c9622676cebb521c"
+      "downloadBytes": 393278,
+      "sha256": "5dd618150e74edfc4533b729bf22929a7eb670d6a8a36cb53a1bc56a846c8269"
     },
     {
       "id": "course-first-civilizations",
@@ -5757,7 +5757,7 @@
       "title": "Age of exploration",
       "description": "Ocean voyages connected markets through navigation, state finance, conquest and coerced labor.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -5767,16 +5767,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4097,
+      "estimatedMinutes": 19,
+      "wordCount": 3657,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic228",
       "manifest": "courses/age-of-exploration/course.json",
       "fileIndex": "courses/age-of-exploration/files.json",
-      "downloadBytes": 32942,
-      "sha256": "e075995b9299f5ae269bc41e2e1b0f0a0984e694fd17712d0ac818b44840b9b6"
+      "downloadBytes": 129290,
+      "sha256": "024f28a6cd9e8d90371776d19f02c9c8d48c7cae63b4db986e79a892eb7867b3"
     },
     {
       "id": "course-enlightenment",
@@ -6979,7 +6979,7 @@
       "title": "Agricultural economics",
       "description": "Farmers choose acreage before knowing harvest prices and weather.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -6989,16 +6989,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 23,
-      "wordCount": 4477,
+      "estimatedMinutes": 21,
+      "wordCount": 4037,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic275",
       "manifest": "courses/agricultural-economics/course.json",
       "fileIndex": "courses/agricultural-economics/files.json",
-      "downloadBytes": 488260,
-      "sha256": "d011d548ac862ecdd6d45f5c86308354779259a61911ad673c8d841a1a973c51"
+      "downloadBytes": 584594,
+      "sha256": "77432c6a2833edfbb10e06f15c4ad503caa788880496ce5a0525fe14bbfa2eb6"
     },
     {
       "id": "course-grain-and-soybean-markets",
@@ -7421,7 +7421,7 @@
       "title": "Population aging",
       "description": "Lower fertility and longer survival change the ratio of retirees to workers.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7431,16 +7431,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4076,
+      "estimatedMinutes": 19,
+      "wordCount": 3639,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic292",
       "manifest": "courses/population-aging/course.json",
       "fileIndex": "courses/population-aging/files.json",
-      "downloadBytes": 32199,
-      "sha256": "770073345516f97513153e46d0031a5f2919c68e27ec378b84b01792fbda74a6"
+      "downloadBytes": 145784,
+      "sha256": "8b810ecbdf93161ae22f1716d87a7133d62ae5a5db31b91f74abf97d1ec6ab9c"
     },
     {
       "id": "course-china-demographics",
@@ -7473,7 +7473,7 @@
       "title": "Japan demographics",
       "description": "Japan’s aging coincides with regional population decline and changing workforce participation.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7483,23 +7483,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3944,
+      "estimatedMinutes": 18,
+      "wordCount": 3507,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic294",
       "manifest": "courses/japan-demographics/course.json",
       "fileIndex": "courses/japan-demographics/files.json",
-      "downloadBytes": 207695,
-      "sha256": "c98b01e9fc7794025968864a17da55b958f71ea2efde3e7e2151ad291a6133f1"
+      "downloadBytes": 321278,
+      "sha256": "78293252b6055935057712ecd0bb1f0770df9a946a59aed9bc94bd31af627ca3"
     },
     {
       "id": "course-india-demographics",
       "title": "India demographics",
       "description": "A growing working-age share can raise income per person if productive employment expands.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7509,16 +7509,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4091,
+      "estimatedMinutes": 19,
+      "wordCount": 3654,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic295",
       "manifest": "courses/india-demographics/course.json",
       "fileIndex": "courses/india-demographics/files.json",
-      "downloadBytes": 263124,
-      "sha256": "b52a5e0c56a64fe394cef51cbdf5dd67bb7faf5911877c71f4d06fc9a3ce4b6a"
+      "downloadBytes": 376707,
+      "sha256": "f60d8e69ab617cf17677574a5336ad5bdfaee4869e347511972c054534f99463"
     },
     {
       "id": "course-africa-population",
@@ -7551,7 +7551,7 @@
       "title": "Migration",
       "description": "Migration responds to wage gaps, safety, networks and admission rules.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7561,16 +7561,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4067,
+      "estimatedMinutes": 19,
+      "wordCount": 3630,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic297",
       "manifest": "courses/migration/course.json",
       "fileIndex": "courses/migration/files.json",
-      "downloadBytes": 32040,
-      "sha256": "dc1e763aa4ff76c755ca0a996f90fe975dfb5a88df196517369b8c43e754cdbd"
+      "downloadBytes": 145625,
+      "sha256": "7270743e27e6a57f078c7b056faa9cba3d18ce03900a2d64926ebae23f34f9c8"
     },
     {
       "id": "course-urbanization",
@@ -7603,7 +7603,7 @@
       "title": "Labor force participation",
       "description": "The labor force includes employed people and active job seekers under standard definitions.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7613,23 +7613,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3905,
+      "estimatedMinutes": 18,
+      "wordCount": 3468,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic299",
       "manifest": "courses/labor-force-participation/course.json",
       "fileIndex": "courses/labor-force-participation/files.json",
-      "downloadBytes": 415768,
-      "sha256": "fb21a9e5b7aa7b17acaa2daca1bccd745bf0d82da6b639bd90e84af38979a798"
+      "downloadBytes": 529351,
+      "sha256": "efb3a2df9efa3ad8d1710be838f60cdb590c806cd1f65456461e105033487f5d"
     },
     {
       "id": "course-social-mobility",
       "title": "Social mobility",
       "description": "Absolute mobility compares living standards across generations. Relative mobility compares ranks.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7639,23 +7639,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4031,
+      "estimatedMinutes": 18,
+      "wordCount": 3594,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic300",
       "manifest": "courses/social-mobility/course.json",
       "fileIndex": "courses/social-mobility/files.json",
-      "downloadBytes": 208959,
-      "sha256": "ea26eb492516ec256eed46fa12d90a804df21aad19fca071a8e7df2c25ba70c6"
+      "downloadBytes": 322542,
+      "sha256": "77150123b77bece75a8a6d153aa40f17171bbf43f219af3b8238ac7409445124"
     },
     {
       "id": "course-housing-affordability",
       "title": "Housing affordability",
       "description": "Purchase affordability depends on income, prices, financing and recurring expenses.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7665,23 +7665,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4124,
+      "estimatedMinutes": 20,
+      "wordCount": 3966,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic301",
       "manifest": "courses/housing-affordability/course.json",
       "fileIndex": "courses/housing-affordability/files.json",
-      "downloadBytes": 34005,
-      "sha256": "9d92e6cbf48ba0c51e49f374672daca020dc45b504a58f21d884c97396f1130a"
+      "downloadBytes": 156818,
+      "sha256": "d2046a3c7b191c70cf76803832c35ab553b710df7dd1a232dab83099583ca148"
     },
     {
       "id": "course-pension-systems",
       "title": "Pension systems",
       "description": "Pay-as-you-go systems draw on current contributions. Funded systems build asset portfolios.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7691,16 +7691,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4121,
+      "estimatedMinutes": 18,
+      "wordCount": 3494,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic302",
       "manifest": "courses/pension-systems/course.json",
       "fileIndex": "courses/pension-systems/files.json",
-      "downloadBytes": 64886,
-      "sha256": "1f6a187eb1048b77753df8c19c34a044455f076f1348d0a687c21985b52cb4b4"
+      "downloadBytes": 250177,
+      "sha256": "ebcb2efa35229558a758fe345b4dcc70d33d4908953a62615a314dbc23deba3e"
     },
     {
       "id": "course-automation-and-labor-shortages",
@@ -7733,7 +7733,7 @@
       "title": "Demographics and military power",
       "description": "Recruitable cohorts constrain personnel supply, alongside eligibility, wages and willingness to serve.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7743,16 +7743,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3975,
+      "estimatedMinutes": 18,
+      "wordCount": 3538,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic304",
       "manifest": "courses/demographics-and-military-power/course.json",
       "fileIndex": "courses/demographics-and-military-power/files.json",
-      "downloadBytes": 32812,
-      "sha256": "9f0c084645a22cac7bded5d66ee3d0f34c02d2a133a367d514816bb8cf3a0bdb"
+      "downloadBytes": 146397,
+      "sha256": "39d6ad2c2452abe56cfc4761c3392b991efac1e7fde51227aa7fa6e115c44750"
     },
     {
       "id": "course-western-philosophy-origins",
@@ -8253,7 +8253,7 @@
       "title": "Complex systems",
       "description": "Local interactions and feedback generate system-level patterns.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8263,16 +8263,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4115,
+      "estimatedMinutes": 19,
+      "wordCount": 3605,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic324",
       "manifest": "courses/complex-systems/course.json",
       "fileIndex": "courses/complex-systems/files.json",
-      "downloadBytes": 682004,
-      "sha256": "3dff21b9b37c69d886057c2d9d5ee04bbbe053a607bf5b43ace74788920618c3"
+      "downloadBytes": 822843,
+      "sha256": "f977d176774ae40687539f0f90895285677d9bb2f2c9ca91ec78469d1f0bf555"
     },
     {
       "id": "course-butterfly-effect",
@@ -8305,7 +8305,7 @@
       "title": "Network effects",
       "description": "A service gains value as more compatible participants join.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8315,16 +8315,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4062,
+      "estimatedMinutes": 20,
+      "wordCount": 3813,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic326",
       "manifest": "courses/network-effects/course.json",
       "fileIndex": "courses/network-effects/files.json",
-      "downloadBytes": 33207,
-      "sha256": "765784aa6ff73a884195848b74c8045a683dd245b07d60f34d29f4866345102d"
+      "downloadBytes": 148408,
+      "sha256": "5d6ca0cd2563c2158e4d6267899fee35ce52a24fe41539746a594d5cb758e1d6"
     },
     {
       "id": "course-tragedy-of-the-commons",
@@ -8383,7 +8383,7 @@
       "title": "Resource curse",
       "description": "Resource revenue can intensify patronage, volatility and competition for rents.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8393,23 +8393,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4163,
+      "estimatedMinutes": 17,
+      "wordCount": 3343,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic329",
       "manifest": "courses/resource-curse/course.json",
       "fileIndex": "courses/resource-curse/files.json",
-      "downloadBytes": 286822,
-      "sha256": "115b0ac170c729445b633627aae67272be511dc73d6fec5796939638999e3990"
+      "downloadBytes": 545001,
+      "sha256": "e65572934a32e5aea7c7e58656936a41fc7531dd93b6e33a968d7d719068f906"
     },
     {
       "id": "course-dutch-disease",
       "title": "Dutch disease",
       "description": "An export boom raises domestic spending and can appreciate the real exchange rate.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8419,16 +8419,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4094,
+      "estimatedMinutes": 16,
+      "wordCount": 3091,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic330",
       "manifest": "courses/dutch-disease/course.json",
       "fileIndex": "courses/dutch-disease/files.json",
-      "downloadBytes": 209000,
-      "sha256": "c9c4074e537a5ce61401a71ae24a54711d7d846d7f7f8b4e54993d80cfb14de8"
+      "downloadBytes": 566408,
+      "sha256": "214644412d657a06d756b5993c2ba70f25514b388d21292e958ee27d8c2ef659"
     },
     {
       "id": "course-creative-destruction",
@@ -8565,7 +8565,7 @@
       "title": "Black swans",
       "description": "Rare, consequential surprises often acquire convincing explanations after the fact.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8575,23 +8575,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4104,
+      "estimatedMinutes": 19,
+      "wordCount": 3754,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic336",
       "manifest": "courses/black-swans/course.json",
       "fileIndex": "courses/black-swans/files.json",
-      "downloadBytes": 513616,
-      "sha256": "6063e89237a8070e2f0ec4afb126b3f5e99f62f534188d6827229f7405fffb54"
+      "downloadBytes": 640726,
+      "sha256": "52ec19f86a372c090f871a9ade2ea9105d9f079144a65ced46c04d95c08c6a02"
     },
     {
       "id": "course-second-order-thinking",
       "title": "Second order thinking",
       "description": "A policy changes behavior, which then changes the outcome again.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8601,16 +8601,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4039,
+      "estimatedMinutes": 16,
+      "wordCount": 3109,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic337",
       "manifest": "courses/second-order-thinking/course.json",
       "fileIndex": "courses/second-order-thinking/files.json",
-      "downloadBytes": 398314,
-      "sha256": "28a909c7db0c5002c3810b6fd283becd9f9529986f4676a43ae6bb9c5e42d53f"
+      "downloadBytes": 658283,
+      "sha256": "67547df0d593c8377f0203f7457953f73861ed368d25ef4677cab5b1fa4570f1"
     },
     {
       "id": "course-bayesian-reasoning",
@@ -8643,7 +8643,7 @@
       "title": "Information asymmetry",
       "description": "A seller may know quality better than the buyer. Uniform offers can drive good suppliers out.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8653,23 +8653,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 22,
-      "wordCount": 4260,
+      "estimatedMinutes": 20,
+      "wordCount": 3910,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic339",
       "manifest": "courses/information-asymmetry/course.json",
       "fileIndex": "courses/information-asymmetry/files.json",
-      "downloadBytes": 322514,
-      "sha256": "d4a8bd2dc8526b9d2682d1d6088073636b197858b9cc05d04a985ea0153eeeb7"
+      "downloadBytes": 449624,
+      "sha256": "a5c0b326bffc5583ca16b4568bbf8091b849496cba7fc62bf9fe61a9cf4cb0fc"
     },
     {
       "id": "course-comparative-advantage",
       "title": "Comparative advantage",
       "description": "Opportunity cost measures what is forgone. Trade can help even if one producer is faster at everything.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8679,16 +8679,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4076,
+      "estimatedMinutes": 16,
+      "wordCount": 3033,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic340",
       "manifest": "courses/comparative-advantage/course.json",
       "fileIndex": "courses/comparative-advantage/files.json",
-      "downloadBytes": 32983,
-      "sha256": "985b43a1b35b29feed99613ed7f96b12db52fcc5cb2a4c5a81a91d6ca2b1878a"
+      "downloadBytes": 347714,
+      "sha256": "1df084db76711bb6dbadb5f3ceac459c47d7fcdd763fd20f4ebb762600743db2"
     },
     {
       "id": "course-economies-of-scale",
@@ -10593,7 +10593,7 @@
       "title": "Borrowing against a home",
       "description": "Read a loan payment, price discount points and follow the mortgage into the bond market.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10603,23 +10603,23 @@
       "cover": "shared-assets/desk-11-0.png",
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 46,
-      "wordCount": 9121,
+      "estimatedMinutes": 35,
+      "wordCount": 6850,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-borrowing-against-a-home/course.json",
       "fileIndex": "courses/study-borrowing-against-a-home/files.json",
-      "sha256": "3cf9f9e88bce76a485e9a27655ede7e100707992692c24af0117c93d01401265",
-      "downloadBytes": 101988
+      "sha256": "ce1014353d4ef4fee842d564d106be489bdad73ae42f9545745243e5087dc0dd",
+      "downloadBytes": 1111920
     },
     {
       "id": "course-study-real-estate-credit-and-leverage",
       "title": "Real estate credit and leverage",
       "description": "Work through commercial coverage, draw schedules, bridge loans and collateral calls.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10629,23 +10629,23 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 40,
-      "wordCount": 7886,
+      "estimatedMinutes": 30,
+      "wordCount": 5811,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-real-estate-credit-and-leverage/course.json",
       "fileIndex": "courses/study-real-estate-credit-and-leverage/files.json",
-      "sha256": "b2c9699f141c2cf3588fdd0896d18bb410b568060a07b74edbdd5c56fa6c4df8",
-      "downloadBytes": 61477
+      "sha256": "266673717fc658cd47c7bb2b843541cea4032fba7d8f884ec3dbdd6cdcc5c8e7",
+      "downloadBytes": 928911
     },
     {
       "id": "course-study-personal-capital-allocation",
       "title": "Personal capital allocation",
       "description": "Relate real returns, equity compensation and liquidity to future spending.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10655,23 +10655,23 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 45,
-      "wordCount": 8922,
+      "estimatedMinutes": 32,
+      "wordCount": 6332,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-personal-capital-allocation/course.json",
       "fileIndex": "courses/study-personal-capital-allocation/files.json",
-      "sha256": "30edc4d2de127bc3bade6e88996ca0c9632dfeea057c170ae6497f19d54f5455",
-      "downloadBytes": 70975
+      "sha256": "685396b9999319985977b9092c159b6c3826a7cb1cd83df30faae12cad34eb88",
+      "downloadBytes": 1060319
     },
     {
       "id": "course-study-reading-a-company-from-its-accounts",
       "title": "Reading a company from its accounts",
       "description": "Trace individual transactions across income, cash flow and the balance sheet.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10681,23 +10681,23 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 40,
-      "wordCount": 7802,
+      "estimatedMinutes": 33,
+      "wordCount": 6528,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-reading-a-company-from-its-accounts/course.json",
       "fileIndex": "courses/study-reading-a-company-from-its-accounts/files.json",
-      "sha256": "fba00ccde203c2603cd346969882bcc05f0bb60d145ef6316f2c6b8e1cc3cbbf",
-      "downloadBytes": 69122
+      "sha256": "5f124f88c679b73e42ddf878f0a58082a3f76ac18af8551b4e0c0040870187dd",
+      "downloadBytes": 1179637
     },
     {
       "id": "course-study-earnings-quality-and-the-annual-report",
       "title": "Earnings quality and the annual report",
       "description": "Rebuild reported results and test management claims against annual and quarterly disclosures.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10707,23 +10707,23 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 45,
-      "wordCount": 8932,
+      "estimatedMinutes": 33,
+      "wordCount": 6445,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-earnings-quality-and-the-annual-report/course.json",
       "fileIndex": "courses/study-earnings-quality-and-the-annual-report/files.json",
-      "sha256": "b68c551c56244ca1f44379ad4f17d93d83fad1226e19c01022186e43bf754f79",
-      "downloadBytes": 78804
+      "sha256": "9067c8fbfabd76be84dbae30e4ee7aa6458f5cfefbc8bd98bfc23daf9ca2a628",
+      "downloadBytes": 1346891
     },
     {
       "id": "course-study-how-a-stock-changes-hands",
       "title": "How a stock changes hands",
       "description": "Follow orders through the book and measure the cost of execution.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10733,23 +10733,23 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 39,
-      "wordCount": 7734,
+      "estimatedMinutes": 31,
+      "wordCount": 6065,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-how-a-stock-changes-hands/course.json",
       "fileIndex": "courses/study-how-a-stock-changes-hands/files.json",
-      "sha256": "d9b7be6e1bddc4a014c6871eb118b0cd0ed7bd594ba5bef3cc68c2c5a295ffac",
-      "downloadBytes": 60092
+      "sha256": "1011b05d8507ed52e2bf0fa3770af4845e88398ee258d13c1719ba659f56e50a",
+      "downloadBytes": 1073714
     },
     {
       "id": "course-study-who-owns-the-market",
       "title": "Who owns the market",
       "description": "Separate portfolio mandates, short positions, capital raising and shareholder distributions.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10759,23 +10759,23 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 43,
-      "wordCount": 8521,
+      "estimatedMinutes": 31,
+      "wordCount": 6022,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-who-owns-the-market/course.json",
       "fileIndex": "courses/study-who-owns-the-market/files.json",
-      "sha256": "741d44479a39da1445f3ab03e41a18a860289380c4fb150656be0fff4ae6bc8f",
-      "downloadBytes": 65799
+      "sha256": "a79d5db87cf784aa98dbe38e90da290a0ac3db362a0c24ff0334a6c51d2836ba",
+      "downloadBytes": 1242834
     },
     {
       "id": "course-study-derivatives-and-portfolio-risk",
       "title": "Derivatives and portfolio risk",
       "description": "Read rights, obligations and margin requirements under several price paths.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10785,23 +10785,23 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 39,
-      "wordCount": 7620,
+      "estimatedMinutes": 27,
+      "wordCount": 5220,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-derivatives-and-portfolio-risk/course.json",
       "fileIndex": "courses/study-derivatives-and-portfolio-risk/files.json",
-      "sha256": "14221c0ebc98a673afc9cc5c9710214003140ab8ed958d0a6dabc2c37ed0fa5b",
-      "downloadBytes": 59568
+      "sha256": "c20fcdf0d1d83af52a0f7d4d4801f3798f60d0475c21285374df62ee619e1b6c",
+      "downloadBytes": 1282653
     },
     {
       "id": "course-study-what-a-business-is-worth",
       "title": "What a business is worth",
       "description": "Translate operating assumptions into equity value and infer what a quoted price requires.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10811,23 +10811,23 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 46,
-      "wordCount": 9159,
+      "estimatedMinutes": 31,
+      "wordCount": 6166,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-what-a-business-is-worth/course.json",
       "fileIndex": "courses/study-what-a-business-is-worth/files.json",
-      "sha256": "a73de6706f7bda26d0f16823d10be3d2bdf6b81b29df01cb8ccf2abe4059300d",
-      "downloadBytes": 76798
+      "sha256": "eabb408006802a171538f250f473cb1af4e1ba397afd76019f865b9ba901e17e",
+      "downloadBytes": 1334062
     },
     {
       "id": "course-study-valuation-across-industries",
       "title": "Valuation across industries",
       "description": "Investigate growth, retention, capacity, property values and distressed claims.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10837,23 +10837,23 @@
       "cover": null,
       "chapterCount": 7,
       "lessonCount": 7,
-      "estimatedMinutes": 35,
-      "wordCount": 6876,
+      "estimatedMinutes": 24,
+      "wordCount": 4742,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-valuation-across-industries/course.json",
       "fileIndex": "courses/study-valuation-across-industries/files.json",
-      "sha256": "d6662eef614c9ba6a0690534e7d0dc396d87dbd167e63e3c025e2d191ce416f7",
-      "downloadBytes": 60244
+      "sha256": "72ce2b65f0eb79fd0c8930f380cd523c44c3fddd9390cd46d0d894408cb4a95a",
+      "downloadBytes": 1158078
     },
     {
       "id": "course-study-rates-and-the-global-cycle",
       "title": "Rates and the global cycle",
       "description": "Read policy surprises through the yield curve, credit conditions, capital flows and exchange rates.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10863,23 +10863,23 @@
       "cover": null,
       "chapterCount": 10,
       "lessonCount": 10,
-      "estimatedMinutes": 50,
-      "wordCount": 9849,
+      "estimatedMinutes": 36,
+      "wordCount": 7142,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-rates-and-the-global-cycle/course.json",
       "fileIndex": "courses/study-rates-and-the-global-cycle/files.json",
-      "sha256": "6f008d8665d3f12c75757ab5dcff086f1aed0283cd14d6a9f36fbc1f8fcec814",
-      "downloadBytes": 77883
+      "sha256": "7e310293873114be1a2210454f6df269c3040af65c36e81e67ade008f0980fb6",
+      "downloadBytes": 1278832
     },
     {
       "id": "course-study-event-driven-investing",
       "title": "Event-driven investing",
       "description": "Estimate abnormal returns around policy announcements, fuel shocks, tariffs and transport disruptions.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10889,23 +10889,23 @@
       "cover": "shared-assets/desk-22-0.png",
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 42,
-      "wordCount": 8343,
+      "estimatedMinutes": 27,
+      "wordCount": 5233,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-event-driven-investing/course.json",
       "fileIndex": "courses/study-event-driven-investing/files.json",
-      "sha256": "97bf2af6883db6b8a591d7199583a61b2e4055009c76543a01b7cae47d290ad3",
-      "downloadBytes": 89998
+      "sha256": "93dbde72ee0da20f1d23c55099f3ac62da84cb00cf89ac0f0936485e5e6fef15",
+      "downloadBytes": 1248988
     },
     {
       "id": "course-study-from-world-events-to-earnings",
       "title": "From world events to earnings",
       "description": "Build an earnings bridge for elections, storms, exchange rates, AI campuses and shifts in population.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-global-finance"
       ],
@@ -10915,16 +10915,16 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 41,
-      "wordCount": 8045,
+      "estimatedMinutes": 27,
+      "wordCount": 5326,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-from-world-events-to-earnings/course.json",
       "fileIndex": "courses/study-from-world-events-to-earnings/files.json",
-      "sha256": "7d114f503f5e7bb807bc4f0954bb2819a65cdd6fae0efa6a5bbd16e6e92e7289",
-      "downloadBytes": 67669
+      "sha256": "d89f44598b08a924ec34dbed606019b99fca8cfef39cb6ae0414731e4432ef63",
+      "downloadBytes": 1167467
     },
     {
       "id": "course-study-circuit-theory-for-the-trading-desk",

@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-borrowing-against-a-home/course.json",
-    "bytes": 8274,
-    "sha256": "579a763df730ea17426b5f2114e6e1f1efab48dbbbb7ac3eba9940b91e46020a"
+    "bytes": 9158,
+    "sha256": "ee7216979a7d8386ce848bf44c94c4db6691ca009beaf03161495f70f7ed0f34"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/001.md",
-    "bytes": 6584,
-    "sha256": "e4005fc05b14c24c80bc1933b8494f869ac1b79ef793f1c14022fa1ef301bb09"
+    "bytes": 5682,
+    "sha256": "03daa61ec1c75a1040361869ac43264556250d34ad5795fe2be173d83e662132"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/002.md",
-    "bytes": 7004,
-    "sha256": "200c58cf70df404a4375000c1c3d65a1dc64c6b77fdcc526bf4530e0c463973e"
+    "bytes": 5057,
+    "sha256": "029879792a5ff834cbc8f4ae37f12b340a3a90e6208601b7f25e3ebfbaeba2b3"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/003.md",
-    "bytes": 6415,
-    "sha256": "0917a5b117da92da69bd4767e0acfc37d07013c7bd219801788800a18a9c9260"
+    "bytes": 5431,
+    "sha256": "63bac4d986f7aa24bc41dfc4d18f02a3011e6e2e54350c5761fdfeae52ed93c9"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/004.md",
-    "bytes": 6078,
-    "sha256": "d7b41379be000e3c0c44c778078bda99328e17e62a4e730eac522008e97fe67a"
+    "bytes": 5482,
+    "sha256": "7f9e81aba97b6bc8e8129f3fc245f163df4dc3a026cadc771e16d111f6f4eb80"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/005.md",
-    "bytes": 6373,
-    "sha256": "6c0804bfa95e6b7358fc3507f8456138dd820c9dbd82c8c302ef2f642559851c"
+    "bytes": 4975,
+    "sha256": "a7cd7b81817f00ee81ed11f81b16a449d1ba2f062c291db07b3e627e1329b3fc"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/006.md",
-    "bytes": 6339,
-    "sha256": "75fa414c07ba8f87d4ba70dce93f57e184295f0302372f0e509942b3fc001e81"
+    "bytes": 4993,
+    "sha256": "f452a1a248ae0b18ee73cb3e07eb36eceb133cd8e2dacbc608e15d504c8b3247"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/007.md",
-    "bytes": 6923,
-    "sha256": "0574b5c86b35a2d429d718b007764e0e6af2e34bc9fe542a85c7b7e0db81827e"
+    "bytes": 5177,
+    "sha256": "a37a59f8d9e344b05c2edc02c8d92f4ee24c831345606e2703bae0adec16bea5"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/008.md",
-    "bytes": 6540,
-    "sha256": "85df2d394df49c4f6a728fa05450d764d94c3c91b5ff45d53c6d1f605e2b12ec"
+    "bytes": 5214,
+    "sha256": "ef2978a146971255f364d6a045ee7aa4a970a0a4524bcffce111259f5db94bf6"
   },
   {
     "path": "courses/study-borrowing-against-a-home/lessons/009.md",
-    "bytes": 6477,
-    "sha256": "10bca0363789b8190a2c631f75d9779cd485fcbc4ebe229402ca5c402521ec27"
+    "bytes": 4926,
+    "sha256": "7cafaca3086dbc0a78f0c32125e3965270af41ab18cabd15511349dc27e5dfec"
   },
   {
     "path": "courses/study-borrowing-against-a-home/quizzes.json",
@@ -56,12 +56,102 @@
   },
   {
     "path": "courses/study-borrowing-against-a-home/sources.json",
-    "bytes": 6683,
-    "sha256": "d2b5bbeb0c780ee57df22eaf3abeac03e933f4b94f55a33b362b0f03bcb2f9a9"
+    "bytes": 8038,
+    "sha256": "48bd79dce82dc0708c702dafb2d843f1b7b7878acf431ef899978ca6f2c22291"
   },
   {
     "path": "shared-assets/desk-11-0.png",
     "bytes": 26013,
     "sha256": "4a671fcc5041c8d4efda24423025807201d1ac8f2fa875e3b3abf1900ab6a51a"
+  },
+  {
+    "path": "shared-assets/p3-credit-amortization-1.png",
+    "bytes": 56065,
+    "sha256": "383c77e07a25cb28946a7aa8a85d4a61be2f2d82410eaa46738603f0f3963e04"
+  },
+  {
+    "path": "shared-assets/p3-credit-amortization-2.png",
+    "bytes": 52380,
+    "sha256": "ac712f5b6692cad1d17e26d87660797840412420c5ee9d7e5c2fe9ffce20c7d0"
+  },
+  {
+    "path": "shared-assets/p3-credit-arm-1.png",
+    "bytes": 55495,
+    "sha256": "3c19909de918b12dcb21a867022291dfe3585f993e879534f81ff80b3d246486"
+  },
+  {
+    "path": "shared-assets/p3-credit-arm-2.png",
+    "bytes": 50259,
+    "sha256": "8002b7c11639da5ea987752ccf087c815600457632886bc95f87ea184483f155"
+  },
+  {
+    "path": "shared-assets/p3-credit-fixed-1.png",
+    "bytes": 44800,
+    "sha256": "e41452fdf2945e33f80e819d1a0a3ba059e0049a4f301315bd40519e3e346e57"
+  },
+  {
+    "path": "shared-assets/p3-credit-fixed-2.png",
+    "bytes": 61645,
+    "sha256": "ceff996f3b2080aafdbf012efad774a9d4674dfe467c95a12ae099aaa8509bc4"
+  },
+  {
+    "path": "shared-assets/p3-credit-ltv-1.png",
+    "bytes": 44750,
+    "sha256": "9f9607c7bb9cb204801a98a6d1a67a3c3ca5da3e6fcecda4d1b0a0cc18e96d50"
+  },
+  {
+    "path": "shared-assets/p3-credit-ltv-2.png",
+    "bytes": 53859,
+    "sha256": "217b8a517134f333940f8b1c3871cf9d7734590542af07d14e05b09d7aa555df"
+  },
+  {
+    "path": "shared-assets/p3-credit-mbs-1.png",
+    "bytes": 66177,
+    "sha256": "a6bdc9ad9b55d974b4ea4b10e408133ca544d3cb461652542eed016d09524733"
+  },
+  {
+    "path": "shared-assets/p3-credit-mbs-2.png",
+    "bytes": 58604,
+    "sha256": "ed888a58b79d83a4751a0c94f01b441e7474b74c12ff005e225a3a18b697ef97"
+  },
+  {
+    "path": "shared-assets/p3-credit-mortgage-1.png",
+    "bytes": 59622,
+    "sha256": "091ed779293c075d3165cc23bd71a2bbaac6890ae72a74c9523309b97769258d"
+  },
+  {
+    "path": "shared-assets/p3-credit-mortgage-2.png",
+    "bytes": 56842,
+    "sha256": "7381f0d5c36ce0d957b6b5d14fbdad5e180b9f3345555f74210f8916b16dd38f"
+  },
+  {
+    "path": "shared-assets/p3-credit-points-1.png",
+    "bytes": 63354,
+    "sha256": "5427e962debfffa5f0ce9b4f019d1b8c2d80cd9ed2ec6f28db435b546cd8b003"
+  },
+  {
+    "path": "shared-assets/p3-credit-points-2.png",
+    "bytes": 54057,
+    "sha256": "662de8384aa98c0d7477b17b929e63e5508da95156a2c8bc907e13d712d5804d"
+  },
+  {
+    "path": "shared-assets/p3-credit-refinance-1.png",
+    "bytes": 58701,
+    "sha256": "eff5c922a211cb5d72fde8941849711c3a8c985f4802661750ea69d680b3362a"
+  },
+  {
+    "path": "shared-assets/p3-credit-refinance-2.png",
+    "bytes": 53691,
+    "sha256": "386fdac9db42506f6afbb43a6ade84bef52e2a1f0269a98c323e9518cad494a4"
+  },
+  {
+    "path": "shared-assets/p3-credit-underwriting-1.png",
+    "bytes": 64770,
+    "sha256": "e9cb575d32aa5d7825c330659165559142202836d543358ad3d696202a1a9956"
+  },
+  {
+    "path": "shared-assets/p3-credit-underwriting-2.png",
+    "bytes": 61488,
+    "sha256": "a753c468f8ee5b90e89d75877bc4cb06c652686c89aed86f02292ed26351ebe4"
   }
 ]

@@ -3,7 +3,7 @@
   "title": "Second order thinking",
   "description": "A policy changes behavior, which then changes the outcome again.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4039,
+  "estimatedMinutes": 16,
+  "wordCount": 3109,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,7 @@
       "title": "Second order thinking",
       "markdown": "courses/second-order-thinking/lessons/001.md",
       "sourceIds": [
-        "source-second-order-thinking-001",
-        "source-second-order-thinking-001-reading-1",
-        "source-second-order-thinking-001-reading-2"
+        "source-second-order-thinking-001-p3-1"
       ],
       "thumbnail": null,
       "originalCourseId": "course-second-order-thinking",
@@ -47,8 +45,8 @@
       "title": "Tariffs",
       "markdown": "courses/second-order-thinking/lessons/002.md",
       "sourceIds": [
-        "source-second-order-thinking-002",
-        "source-second-order-thinking-002-reading-1"
+        "source-second-order-thinking-002-p3-1",
+        "source-second-order-thinking-002-p3-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-tariffs",
@@ -97,7 +95,11 @@
     "shared-assets/audit-jevons-threshold.png",
     "shared-assets/audit-jevons-counterfactual.png",
     "shared-assets/p2-ext-complex-loops.png",
-    "shared-assets/p2-ext-complex-network.png"
+    "shared-assets/p2-ext-complex-network.png",
+    "shared-assets/p3-macro-second-order-thinking-a.png",
+    "shared-assets/p3-macro-second-order-thinking-b.png",
+    "shared-assets/p3-macro-tariffs-a.png",
+    "shared-assets/p3-macro-tariffs-b.png"
   ],
   "sources": "courses/second-order-thinking/sources.json",
   "quizzes": "courses/second-order-thinking/quizzes.json",

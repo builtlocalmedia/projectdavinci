@@ -1,0 +1,1586 @@
+[
+  {
+    "courseId": "course-history-of-money",
+    "lessonId": "lesson-history-of-money-001",
+    "origin": "course-history-of-money",
+    "role": "primary",
+    "sha256": "208cf1249e107e81def99506120060e449c22181a1cef4b5abde8046304971ab",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-history-of-money",
+    "lessonId": "lesson-history-of-money-002",
+    "origin": "course-bank-money-creation",
+    "role": "connection",
+    "sha256": "de66a79ae7f3e0ed4a5971e4f30d78f588b9b50f6b0636fbb93a2cd17e55fdd5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-history-of-money",
+    "lessonId": "lesson-history-of-money-003",
+    "origin": "course-central-banking",
+    "role": "connection",
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-history-of-money",
+    "lessonId": "lesson-history-of-money-004",
+    "origin": "course-reserve-currencies",
+    "role": "connection",
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-bank-money-creation",
+    "lessonId": "lesson-bank-money-creation-001",
+    "origin": "course-bank-money-creation",
+    "role": "primary",
+    "sha256": "de66a79ae7f3e0ed4a5971e4f30d78f588b9b50f6b0636fbb93a2cd17e55fdd5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-bank-money-creation",
+    "lessonId": "lesson-bank-money-creation-002",
+    "origin": "course-central-banking",
+    "role": "connection",
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-bank-money-creation",
+    "lessonId": "lesson-bank-money-creation-003",
+    "origin": "course-monetary-policy",
+    "role": "connection",
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-bank-money-creation",
+    "lessonId": "lesson-bank-money-creation-004",
+    "origin": "course-banking-crises",
+    "role": "connection",
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-central-banking",
+    "lessonId": "lesson-central-banking-001",
+    "origin": "course-central-banking",
+    "role": "primary",
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-central-banking",
+    "lessonId": "lesson-central-banking-002",
+    "origin": "course-federal-reserve",
+    "role": "connection",
+    "sha256": "6cbd0f5f4d34bbb7ff52a6cbe97e1c517f8a90a1ad063c55ac46388ebb92cdad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-central-banking",
+    "lessonId": "lesson-central-banking-003",
+    "origin": "course-monetary-policy",
+    "role": "connection",
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-central-banking",
+    "lessonId": "lesson-central-banking-004",
+    "origin": "course-quantitative-easing-and-tightening",
+    "role": "connection",
+    "sha256": "162a4bf6a9fd6306c662f447c6a59c10d344841651c7344a98cfa4d3c5424438",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-federal-reserve",
+    "lessonId": "lesson-federal-reserve-001",
+    "origin": "course-federal-reserve",
+    "role": "primary",
+    "sha256": "6cbd0f5f4d34bbb7ff52a6cbe97e1c517f8a90a1ad063c55ac46388ebb92cdad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-federal-reserve",
+    "lessonId": "lesson-federal-reserve-002",
+    "origin": "course-central-banking",
+    "role": "connection",
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-federal-reserve",
+    "lessonId": "lesson-federal-reserve-003",
+    "origin": "course-monetary-policy",
+    "role": "connection",
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-federal-reserve",
+    "lessonId": "lesson-federal-reserve-004",
+    "origin": "course-treasury-bonds",
+    "role": "connection",
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-monetary-policy",
+    "lessonId": "lesson-monetary-policy-001",
+    "origin": "course-monetary-policy",
+    "role": "primary",
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-monetary-policy",
+    "lessonId": "lesson-monetary-policy-002",
+    "origin": "course-inflation-and-deflation",
+    "role": "connection",
+    "sha256": "fee4e376f79ada113877df315cd2791f9add590cea6e4a7ddd9edb54f45ef4db",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-monetary-policy",
+    "lessonId": "lesson-monetary-policy-003",
+    "origin": "course-treasury-bonds",
+    "role": "connection",
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-monetary-policy",
+    "lessonId": "lesson-monetary-policy-004",
+    "origin": "course-banking-crises",
+    "role": "connection",
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-inflation-and-deflation",
+    "lessonId": "lesson-inflation-and-deflation-001",
+    "origin": "course-inflation-and-deflation",
+    "role": "primary",
+    "sha256": "fee4e376f79ada113877df315cd2791f9add590cea6e4a7ddd9edb54f45ef4db",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-inflation-and-deflation",
+    "lessonId": "lesson-inflation-and-deflation-002",
+    "origin": "course-monetary-policy",
+    "role": "connection",
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-inflation-and-deflation",
+    "lessonId": "lesson-inflation-and-deflation-003",
+    "origin": "course-productivity-and-growth",
+    "role": "connection",
+    "sha256": "7d2ea5c147215e571f584c205804c42cfdbb4a94f4d306362c5f7b54b69a3568",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-inflation-and-deflation",
+    "lessonId": "lesson-inflation-and-deflation-004",
+    "origin": "course-oil-markets",
+    "role": "connection",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-treasury-bonds",
+    "lessonId": "lesson-treasury-bonds-001",
+    "origin": "course-treasury-bonds",
+    "role": "primary",
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-treasury-bonds",
+    "lessonId": "lesson-treasury-bonds-002",
+    "origin": "course-monetary-policy",
+    "role": "connection",
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-treasury-bonds",
+    "lessonId": "lesson-treasury-bonds-003",
+    "origin": "course-sovereign-debt",
+    "role": "connection",
+    "sha256": "5ea4104bd179b8569de124d4c473d66bf9bb55810e5cf207c914e76c327ef025",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-treasury-bonds",
+    "lessonId": "lesson-treasury-bonds-004",
+    "origin": "course-banking-crises",
+    "role": "connection",
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-sovereign-debt",
+    "lessonId": "lesson-sovereign-debt-001",
+    "origin": "course-sovereign-debt",
+    "role": "primary",
+    "sha256": "5ea4104bd179b8569de124d4c473d66bf9bb55810e5cf207c914e76c327ef025",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-sovereign-debt",
+    "lessonId": "lesson-sovereign-debt-002",
+    "origin": "course-treasury-bonds",
+    "role": "connection",
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-sovereign-debt",
+    "lessonId": "lesson-sovereign-debt-003",
+    "origin": "course-foreign-exchange",
+    "role": "connection",
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-sovereign-debt",
+    "lessonId": "lesson-sovereign-debt-004",
+    "origin": "course-balance-of-payments",
+    "role": "connection",
+    "sha256": "bbf45093f618466b19d7492db9a9a53a54d824fc3178d334167d5bd5e5ab2cc6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-reserve-currencies",
+    "lessonId": "lesson-reserve-currencies-001",
+    "origin": "course-reserve-currencies",
+    "role": "primary",
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-reserve-currencies",
+    "lessonId": "lesson-reserve-currencies-002",
+    "origin": "course-petrodollar",
+    "role": "connection",
+    "sha256": "b6c88ab20a47054f3697aa2eb31174fb6c41b863d063acd5b81144dcdf618da0",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-reserve-currencies",
+    "lessonId": "lesson-reserve-currencies-003",
+    "origin": "course-swift-settlement",
+    "role": "connection",
+    "sha256": "a6394f8b83b08aeb87f116ea730149260b4a810a13368b512b41d6bb611ce585",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-reserve-currencies",
+    "lessonId": "lesson-reserve-currencies-004",
+    "origin": "course-de-dollarization",
+    "role": "connection",
+    "sha256": "fcf07c1ab953a80b9aae1ddb4cfdbfda6d9e80f88c01d06fa3a9bb1ccc89ff44",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-petrodollar",
+    "lessonId": "lesson-petrodollar-001",
+    "origin": "course-petrodollar",
+    "role": "primary",
+    "sha256": "b6c88ab20a47054f3697aa2eb31174fb6c41b863d063acd5b81144dcdf618da0",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-petrodollar",
+    "lessonId": "lesson-petrodollar-002",
+    "origin": "course-oil-markets",
+    "role": "connection",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-petrodollar",
+    "lessonId": "lesson-petrodollar-003",
+    "origin": "course-reserve-currencies",
+    "role": "connection",
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-petrodollar",
+    "lessonId": "lesson-petrodollar-004",
+    "origin": "course-foreign-exchange",
+    "role": "connection",
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-foreign-exchange",
+    "lessonId": "lesson-foreign-exchange-001",
+    "origin": "course-foreign-exchange",
+    "role": "primary",
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-foreign-exchange",
+    "lessonId": "lesson-foreign-exchange-002",
+    "origin": "course-balance-of-payments",
+    "role": "connection",
+    "sha256": "bbf45093f618466b19d7492db9a9a53a54d824fc3178d334167d5bd5e5ab2cc6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-foreign-exchange",
+    "lessonId": "lesson-foreign-exchange-003",
+    "origin": "course-reserve-currencies",
+    "role": "connection",
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-foreign-exchange",
+    "lessonId": "lesson-foreign-exchange-004",
+    "origin": "course-dutch-disease",
+    "role": "connection",
+    "sha256": "07a7ce54cfea7774ec69181d588567e73485ec2982df81358010a90aff284e46",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-trade-deficits",
+    "lessonId": "lesson-trade-deficits-001",
+    "origin": "course-trade-deficits",
+    "role": "primary",
+    "sha256": "bd6206cd12361d9b29b3752a7d2a5f091aa4fdb3351c07dec6b31971129f23ea",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-trade-deficits",
+    "lessonId": "lesson-trade-deficits-002",
+    "origin": "course-balance-of-payments",
+    "role": "connection",
+    "sha256": "bbf45093f618466b19d7492db9a9a53a54d824fc3178d334167d5bd5e5ab2cc6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-trade-deficits",
+    "lessonId": "lesson-trade-deficits-003",
+    "origin": "course-tariffs",
+    "role": "connection",
+    "sha256": "7f150da6779fda934e86a8b8b815f5f7710ec203ce33e747bc8926aa69497b28",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-trade-deficits",
+    "lessonId": "lesson-trade-deficits-004",
+    "origin": "course-comparative-advantage",
+    "role": "connection",
+    "sha256": "482519a2e46d4b2f5dad51294fa820c87439135c3c67d2f66f2576c144b8485a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-balance-of-payments",
+    "lessonId": "lesson-balance-of-payments-001",
+    "origin": "course-balance-of-payments",
+    "role": "primary",
+    "sha256": "bbf45093f618466b19d7492db9a9a53a54d824fc3178d334167d5bd5e5ab2cc6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-balance-of-payments",
+    "lessonId": "lesson-balance-of-payments-002",
+    "origin": "course-trade-deficits",
+    "role": "connection",
+    "sha256": "bd6206cd12361d9b29b3752a7d2a5f091aa4fdb3351c07dec6b31971129f23ea",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-balance-of-payments",
+    "lessonId": "lesson-balance-of-payments-003",
+    "origin": "course-foreign-exchange",
+    "role": "connection",
+    "sha256": "614888fdaa79e7efca54f5e113a9d5e6004bb32aa1859b98f9f5afdf3e806904",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-balance-of-payments",
+    "lessonId": "lesson-balance-of-payments-004",
+    "origin": "course-sovereign-debt",
+    "role": "connection",
+    "sha256": "5ea4104bd179b8569de124d4c473d66bf9bb55810e5cf207c914e76c327ef025",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-quantitative-easing-and-tightening",
+    "lessonId": "lesson-quantitative-easing-and-tightening-001",
+    "origin": "course-quantitative-easing-and-tightening",
+    "role": "primary",
+    "sha256": "162a4bf6a9fd6306c662f447c6a59c10d344841651c7344a98cfa4d3c5424438",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-quantitative-easing-and-tightening",
+    "lessonId": "lesson-quantitative-easing-and-tightening-002",
+    "origin": "course-central-banking",
+    "role": "connection",
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-quantitative-easing-and-tightening",
+    "lessonId": "lesson-quantitative-easing-and-tightening-003",
+    "origin": "course-treasury-bonds",
+    "role": "connection",
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-quantitative-easing-and-tightening",
+    "lessonId": "lesson-quantitative-easing-and-tightening-004",
+    "origin": "course-monetary-policy",
+    "role": "connection",
+    "sha256": "f3e05fd8ee1fbfc18b1a8440f71aad3c774d73be3971dfd45084e11c428a63ad",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-economic-sanctions",
+    "lessonId": "lesson-economic-sanctions-001",
+    "origin": "course-economic-sanctions",
+    "role": "primary",
+    "sha256": "0b68c213e0ee688a880243fbf618474319c26d26dfac30acee8d4a538e1f4971",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-economic-sanctions",
+    "lessonId": "lesson-economic-sanctions-002",
+    "origin": "course-swift-settlement",
+    "role": "connection",
+    "sha256": "a6394f8b83b08aeb87f116ea730149260b4a810a13368b512b41d6bb611ce585",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-economic-sanctions",
+    "lessonId": "lesson-economic-sanctions-003",
+    "origin": "course-de-dollarization",
+    "role": "connection",
+    "sha256": "fcf07c1ab953a80b9aae1ddb4cfdbfda6d9e80f88c01d06fa3a9bb1ccc89ff44",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-economic-sanctions",
+    "lessonId": "lesson-economic-sanctions-004",
+    "origin": "course-economic-warfare",
+    "role": "connection",
+    "sha256": "840ed60b9e0e56b036ed792dd4ab089d5b5e7ba7dce6d267c32c0ed3d5dc6acd",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-swift-settlement",
+    "lessonId": "lesson-swift-settlement-001",
+    "origin": "course-swift-settlement",
+    "role": "primary",
+    "sha256": "a6394f8b83b08aeb87f116ea730149260b4a810a13368b512b41d6bb611ce585",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-swift-settlement",
+    "lessonId": "lesson-swift-settlement-002",
+    "origin": "course-financial-network-infrastructure",
+    "role": "connection",
+    "sha256": "cce36fd731fa660d5707e40001b21aad0e10e6951586dd0b1d3c3db78cf730cf",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-swift-settlement",
+    "lessonId": "lesson-swift-settlement-003",
+    "origin": "course-reserve-currencies",
+    "role": "connection",
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-swift-settlement",
+    "lessonId": "lesson-swift-settlement-004",
+    "origin": "course-economic-sanctions",
+    "role": "connection",
+    "sha256": "0b68c213e0ee688a880243fbf618474319c26d26dfac30acee8d4a538e1f4971",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-de-dollarization",
+    "lessonId": "lesson-de-dollarization-001",
+    "origin": "course-de-dollarization",
+    "role": "primary",
+    "sha256": "fcf07c1ab953a80b9aae1ddb4cfdbfda6d9e80f88c01d06fa3a9bb1ccc89ff44",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-de-dollarization",
+    "lessonId": "lesson-de-dollarization-002",
+    "origin": "course-reserve-currencies",
+    "role": "connection",
+    "sha256": "1c283461c4ac5321c866b08e7f637f996d7c1a3c8dddacb1d23ddca3551c68d5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-de-dollarization",
+    "lessonId": "lesson-de-dollarization-003",
+    "origin": "course-petrodollar",
+    "role": "connection",
+    "sha256": "b6c88ab20a47054f3697aa2eb31174fb6c41b863d063acd5b81144dcdf618da0",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-de-dollarization",
+    "lessonId": "lesson-de-dollarization-004",
+    "origin": "course-swift-settlement",
+    "role": "connection",
+    "sha256": "a6394f8b83b08aeb87f116ea730149260b4a810a13368b512b41d6bb611ce585",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-sovereign-wealth-funds",
+    "lessonId": "lesson-sovereign-wealth-funds-001",
+    "origin": "course-sovereign-wealth-funds",
+    "role": "primary",
+    "sha256": "fe18c9313d2322651f1a1eaa331545e3180bace5ef67c4c60537d4e75751f1ec",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-sovereign-wealth-funds",
+    "lessonId": "lesson-sovereign-wealth-funds-002",
+    "origin": "course-oil-markets",
+    "role": "connection",
+    "sha256": "9cc819ef6432f91644695816f92b36ff5e5837d14b6ac75f1261669bc206b6b2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-sovereign-wealth-funds",
+    "lessonId": "lesson-sovereign-wealth-funds-003",
+    "origin": "course-resource-curse",
+    "role": "connection",
+    "sha256": "fdafd404460829646f8f536ce72bcf7097400f9b144b2bd2d3f07e8f031e5226",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-sovereign-wealth-funds",
+    "lessonId": "lesson-sovereign-wealth-funds-004",
+    "origin": "course-dutch-disease",
+    "role": "connection",
+    "sha256": "07a7ce54cfea7774ec69181d588567e73485ec2982df81358010a90aff284e46",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-private-equity",
+    "lessonId": "lesson-private-equity-001",
+    "origin": "course-private-equity",
+    "role": "primary",
+    "sha256": "c88c9a35e4157f481d90fd3936d9c6f2b29a1c8c42fa241cd83890726134c239",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-private-equity",
+    "lessonId": "lesson-private-equity-002",
+    "origin": "course-treasury-bonds",
+    "role": "connection",
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-private-equity",
+    "lessonId": "lesson-private-equity-003",
+    "origin": "course-banking-crises",
+    "role": "connection",
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-private-equity",
+    "lessonId": "lesson-private-equity-004",
+    "origin": "course-productivity-and-growth",
+    "role": "connection",
+    "sha256": "7d2ea5c147215e571f584c205804c42cfdbb4a94f4d306362c5f7b54b69a3568",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-banking-crises",
+    "lessonId": "lesson-banking-crises-001",
+    "origin": "course-banking-crises",
+    "role": "primary",
+    "sha256": "d78220cd758205a0599f5242fb00ec3e255c8ffd32e149263801153a2785c6f2",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-banking-crises",
+    "lessonId": "lesson-banking-crises-002",
+    "origin": "course-bank-money-creation",
+    "role": "connection",
+    "sha256": "de66a79ae7f3e0ed4a5971e4f30d78f588b9b50f6b0636fbb93a2cd17e55fdd5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-banking-crises",
+    "lessonId": "lesson-banking-crises-003",
+    "origin": "course-central-banking",
+    "role": "connection",
+    "sha256": "6cccfbb1db449aeb8fe16d679937ea460e07139816d306e2a099522b1077a34a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-banking-crises",
+    "lessonId": "lesson-banking-crises-004",
+    "origin": "course-treasury-bonds",
+    "role": "connection",
+    "sha256": "05d5b891184cbb76dfcfc8f4090f6e3486f34a1aa618e40d9a58b9206845bbe4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-tariffs",
+    "lessonId": "lesson-tariffs-001",
+    "origin": "course-tariffs",
+    "role": "primary",
+    "sha256": "7f150da6779fda934e86a8b8b815f5f7710ec203ce33e747bc8926aa69497b28",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-tariffs",
+    "lessonId": "lesson-tariffs-002",
+    "origin": "course-trade-deficits",
+    "role": "connection",
+    "sha256": "bd6206cd12361d9b29b3752a7d2a5f091aa4fdb3351c07dec6b31971129f23ea",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-tariffs",
+    "lessonId": "lesson-tariffs-003",
+    "origin": "course-comparative-advantage",
+    "role": "connection",
+    "sha256": "482519a2e46d4b2f5dad51294fa820c87439135c3c67d2f66f2576c144b8485a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-tariffs",
+    "lessonId": "lesson-tariffs-004",
+    "origin": "course-second-order-thinking",
+    "role": "connection",
+    "sha256": "5c6910e7b3c494d907c3ed908c436bc39b071fb50ca297a7e6077d17b84046a3",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-productivity-and-growth",
+    "lessonId": "lesson-productivity-and-growth-001",
+    "origin": "course-productivity-and-growth",
+    "role": "primary",
+    "sha256": "7d2ea5c147215e571f584c205804c42cfdbb4a94f4d306362c5f7b54b69a3568",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-productivity-and-growth",
+    "lessonId": "lesson-productivity-and-growth-002",
+    "origin": "course-automation-and-labor-shortages",
+    "role": "connection",
+    "sha256": "3a26310bba2c889c4b700b1e93d1aceab57060a029b54038f13885cf25e25bf2",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-productivity-and-growth",
+    "lessonId": "lesson-productivity-and-growth-003",
+    "origin": "course-creative-destruction",
+    "role": "connection",
+    "sha256": "43a81e0cb5cbd1abf9906b7fcafba0fa9f2a4af8c7998f09c83094e9ec84d3ef",
+    "status": "preserved-modernized"
+  },
+  {
+    "courseId": "course-productivity-and-growth",
+    "lessonId": "lesson-productivity-and-growth-004",
+    "origin": "course-labor-force-participation",
+    "role": "connection",
+    "sha256": "188afd57b699f406fc082ad7ac28ed3cf32b085f0c3dfe7de9c6c20f5a783abc",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-001",
+    "origin": "lesson-study-borrowing-against-a-home-001",
+    "role": "chapter",
+    "sha256": "03daa61ec1c75a1040361869ac43264556250d34ad5795fe2be173d83e662132",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-002",
+    "origin": "lesson-study-borrowing-against-a-home-002",
+    "role": "chapter",
+    "sha256": "029879792a5ff834cbc8f4ae37f12b340a3a90e6208601b7f25e3ebfbaeba2b3",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-003",
+    "origin": "lesson-study-borrowing-against-a-home-003",
+    "role": "chapter",
+    "sha256": "63bac4d986f7aa24bc41dfc4d18f02a3011e6e2e54350c5761fdfeae52ed93c9",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-004",
+    "origin": "lesson-study-borrowing-against-a-home-004",
+    "role": "chapter",
+    "sha256": "7f9e81aba97b6bc8e8129f3fc245f163df4dc3a026cadc771e16d111f6f4eb80",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-005",
+    "origin": "lesson-study-borrowing-against-a-home-005",
+    "role": "chapter",
+    "sha256": "a7cd7b81817f00ee81ed11f81b16a449d1ba2f062c291db07b3e627e1329b3fc",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-006",
+    "origin": "lesson-study-borrowing-against-a-home-006",
+    "role": "chapter",
+    "sha256": "f452a1a248ae0b18ee73cb3e07eb36eceb133cd8e2dacbc608e15d504c8b3247",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-007",
+    "origin": "lesson-study-borrowing-against-a-home-007",
+    "role": "chapter",
+    "sha256": "a37a59f8d9e344b05c2edc02c8d92f4ee24c831345606e2703bae0adec16bea5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-008",
+    "origin": "lesson-study-borrowing-against-a-home-008",
+    "role": "chapter",
+    "sha256": "ef2978a146971255f364d6a045ee7aa4a970a0a4524bcffce111259f5db94bf6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-borrowing-against-a-home",
+    "lessonId": "lesson-study-borrowing-against-a-home-009",
+    "origin": "lesson-study-borrowing-against-a-home-009",
+    "role": "chapter",
+    "sha256": "7cafaca3086dbc0a78f0c32125e3965270af41ab18cabd15511349dc27e5dfec",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-001",
+    "origin": "lesson-study-real-estate-credit-and-leverage-001",
+    "role": "chapter",
+    "sha256": "12b1e5e5a0ed8bc848f3301bf8ff37726393b41e3661c8f3231245eb201ffd5c",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-002",
+    "origin": "lesson-study-real-estate-credit-and-leverage-002",
+    "role": "chapter",
+    "sha256": "2a56408736ae453be81a281843a96836fd7a9813e78276360a1ed77b96b1b7f6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-003",
+    "origin": "lesson-study-real-estate-credit-and-leverage-003",
+    "role": "chapter",
+    "sha256": "3eb54b2fa109b8e85ad4b21b702d85cfcb9544d5e73ef113bf626425e81b0c12",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-004",
+    "origin": "lesson-study-real-estate-credit-and-leverage-004",
+    "role": "chapter",
+    "sha256": "381e6aab24de54e6d591b8fc3a09f66ccb62725922df23e05c19821c622db58a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-005",
+    "origin": "lesson-study-real-estate-credit-and-leverage-005",
+    "role": "chapter",
+    "sha256": "575bcdd1720a96fb3ac8edee1e16fa88d303d912b07b7fda25f6c7e13b2038f9",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-006",
+    "origin": "lesson-study-real-estate-credit-and-leverage-006",
+    "role": "chapter",
+    "sha256": "e5f77867850d302594891cd3c94f81787813f9eeb32968b721a99f58a4c11c13",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-007",
+    "origin": "lesson-study-real-estate-credit-and-leverage-007",
+    "role": "chapter",
+    "sha256": "6cbdda16b00594e95c88b1f8e535cb3809d28e74e3a6394c734c33725e33669d",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-real-estate-credit-and-leverage",
+    "lessonId": "lesson-study-real-estate-credit-and-leverage-008",
+    "origin": "lesson-study-real-estate-credit-and-leverage-008",
+    "role": "chapter",
+    "sha256": "2d9d9ba61cb2fd0610795914b0895a4ea85b47b7ff80a589fbda009310a232e5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-001",
+    "origin": "lesson-study-personal-capital-allocation-001",
+    "role": "chapter",
+    "sha256": "30068a113558dc16fc121b80194b204058d56f0a56a93d981aa774a3e6148bd8",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-002",
+    "origin": "lesson-study-personal-capital-allocation-002",
+    "role": "chapter",
+    "sha256": "5eb48c0330998edd80d20bdc15d8d0807cf820f89a846e61aa721431a7038b50",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-003",
+    "origin": "lesson-study-personal-capital-allocation-003",
+    "role": "chapter",
+    "sha256": "a5ae072bf62eb7e1c4c880dfa01aa3d1514450fdea6851c18cfac5bfb30f0b57",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-004",
+    "origin": "lesson-study-personal-capital-allocation-004",
+    "role": "chapter",
+    "sha256": "2961b25d254f199a7e78050402e59bc2d19ad66fabc7d928bedf77c0c7137dc4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-005",
+    "origin": "lesson-study-personal-capital-allocation-005",
+    "role": "chapter",
+    "sha256": "d3b25bbe6917eb84879b182ae93a00926ba092a011715ed6c34f2f6744c260d6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-006",
+    "origin": "lesson-study-personal-capital-allocation-006",
+    "role": "chapter",
+    "sha256": "c62ab55b4d3ed75a88ed3d84de62db28e90c80c2eb7548105a4552e829cbf7ae",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-007",
+    "origin": "lesson-study-personal-capital-allocation-007",
+    "role": "chapter",
+    "sha256": "60417bfbc813fa8da566cc25ed07ac01975f0b94887350ebe2acda9afd67b8d0",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-008",
+    "origin": "lesson-study-personal-capital-allocation-008",
+    "role": "chapter",
+    "sha256": "c00e278c4bd1df0a80ca97e0095513b0f8a6bf72bf3e0da205e83516c275c61e",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-personal-capital-allocation",
+    "lessonId": "lesson-study-personal-capital-allocation-009",
+    "origin": "lesson-study-personal-capital-allocation-009",
+    "role": "chapter",
+    "sha256": "188828b3153f3fe17e9f7dec13d4d3a53aeacdd0e60dd03f26405052a840a132",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-001",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-001",
+    "role": "chapter",
+    "sha256": "8de2b395972666269780afdc8a469bdabdc69871a795da90b3c2402fdc1fa46c",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-002",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-002",
+    "role": "chapter",
+    "sha256": "0c25553188444cdcf8af7b6fc78e18d9b6f7721738c868590a2be0a7d88467c8",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-003",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-003",
+    "role": "chapter",
+    "sha256": "1d3ca706bb29723ee34c1748b25b1e94294936905f004f2b1737a355d2461a9e",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-004",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-004",
+    "role": "chapter",
+    "sha256": "76fde6112e00fddda00fab793773fca99a024fa9ce3c1bdb1014689bdac5ed46",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-005",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-005",
+    "role": "chapter",
+    "sha256": "f3c1576430f58cad950c94d047e65a2cd271f3e8c6e34dd72eed5f6cf6d30411",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-006",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-006",
+    "role": "chapter",
+    "sha256": "17d70399deba2565ef995ca49c1838aa7c1b7c2a46145da9772c2add48b27b42",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-007",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-007",
+    "role": "chapter",
+    "sha256": "82a343e2506f994918bd71c2c7df009fdab6a74107148208a0ab20cdbf270754",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-reading-a-company-from-its-accounts",
+    "lessonId": "lesson-study-reading-a-company-from-its-accounts-008",
+    "origin": "lesson-study-reading-a-company-from-its-accounts-008",
+    "role": "chapter",
+    "sha256": "ad62f445c3e4cfcc362f6c29f032a5a069a6ddc03195446bc2266c5ac20ed9c7",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-001",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-001",
+    "role": "chapter",
+    "sha256": "92022ff97a5e777236c180b2b5b320e8c76d2c703185454e7c960d19a4a2137a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-002",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-002",
+    "role": "chapter",
+    "sha256": "2cb34096bbe994a7d1fe0d26f87a9cc1b74495524f42ef4ae645a9b5553f7dbb",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-003",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-003",
+    "role": "chapter",
+    "sha256": "f8b7c169cb7482ca593583c3148e9d8a4a3efaf236c1be6de6792add9a5829f4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-004",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-004",
+    "role": "chapter",
+    "sha256": "0cb7a4e5f9bde7654562776eb8e73478d3af34b3786aefc013137d602d549ef1",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-005",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-005",
+    "role": "chapter",
+    "sha256": "3107d31e1521a71ecbcb4b02b1bcf30a7d748925c2b8eada2440fd8e6c0e432d",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-006",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-006",
+    "role": "chapter",
+    "sha256": "c86e4141c3e27da19b7ae0b230ebd8fc45a0ef2feb11c01bdcf5823649f41839",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-007",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-007",
+    "role": "chapter",
+    "sha256": "a2f74493f8d8ca01f219e54e428676913738e1b2d67b9a6ec1de85994e35afef",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-008",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-008",
+    "role": "chapter",
+    "sha256": "a7d524151a402e9123cfc3199fa4b20ba899595b4dc1f8665efd02eb07e1b209",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-earnings-quality-and-the-annual-report",
+    "lessonId": "lesson-study-earnings-quality-and-the-annual-report-009",
+    "origin": "lesson-study-earnings-quality-and-the-annual-report-009",
+    "role": "chapter",
+    "sha256": "9600b7a5253454d1af33201c70894865c1a7caedd361b78258a7991cb5be583d",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-001",
+    "origin": "lesson-study-how-a-stock-changes-hands-001",
+    "role": "chapter",
+    "sha256": "6999f745968cfac222097df29b2671e4f0e5b9a513460f539e24e835e82c25b4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-002",
+    "origin": "lesson-study-how-a-stock-changes-hands-002",
+    "role": "chapter",
+    "sha256": "74598cac7933271cdd8097862774faab97be454aeb7922bfb80089f3e702e2dd",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-003",
+    "origin": "lesson-study-how-a-stock-changes-hands-003",
+    "role": "chapter",
+    "sha256": "a399f5325481d5ec17fb6c60ab08996d8140a1807b52dfae5e568a8d32e4dd18",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-004",
+    "origin": "lesson-study-how-a-stock-changes-hands-004",
+    "role": "chapter",
+    "sha256": "521b87279fd63c2e27e3623c0737c8d93a1b2aba73d2f80f2d480ab6f16359ba",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-005",
+    "origin": "lesson-study-how-a-stock-changes-hands-005",
+    "role": "chapter",
+    "sha256": "c72028b9ed7666259dd2ac180398016bcd2f3509193c54d4c25c85ea790058a3",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-006",
+    "origin": "lesson-study-how-a-stock-changes-hands-006",
+    "role": "chapter",
+    "sha256": "5d552e3f0de64e57e126a2b2cf5f29061e3974b5fbc549d490f1d887b9ab19d6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-007",
+    "origin": "lesson-study-how-a-stock-changes-hands-007",
+    "role": "chapter",
+    "sha256": "2748f30dd7a3b702daaa8798d8b4998c0ed1172a9ca0e90d8e530f7fbf2fa63d",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-how-a-stock-changes-hands",
+    "lessonId": "lesson-study-how-a-stock-changes-hands-008",
+    "origin": "lesson-study-how-a-stock-changes-hands-008",
+    "role": "chapter",
+    "sha256": "ecf19423d60465c6463244a18801772d0777f6c22494587c121925a32129369a",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-001",
+    "origin": "lesson-study-who-owns-the-market-001",
+    "role": "chapter",
+    "sha256": "e249ec72efaa8e9c262a9480a2cad225cda6121ac3785eb613bf10f80a47d9e1",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-002",
+    "origin": "lesson-study-who-owns-the-market-002",
+    "role": "chapter",
+    "sha256": "43e2303e406ae05201119a906331857129824bd940f3229f159d39967b908ca3",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-003",
+    "origin": "lesson-study-who-owns-the-market-003",
+    "role": "chapter",
+    "sha256": "d5d515c8e58598b4a65fec941ec080cbf1cee38f703fff0df37bb4265d1249b5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-004",
+    "origin": "lesson-study-who-owns-the-market-004",
+    "role": "chapter",
+    "sha256": "a9b2353af611f78d479503f65707d33928d95fd9fc517bfde046dd3be0b5d86f",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-005",
+    "origin": "lesson-study-who-owns-the-market-005",
+    "role": "chapter",
+    "sha256": "1484cc3eed295d701b2b9dfa16c7a52887dfdcb023f0ffc4cc13af2b61237357",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-006",
+    "origin": "lesson-study-who-owns-the-market-006",
+    "role": "chapter",
+    "sha256": "7587a9495d0232353846707578995a5a032d49c9999e1fda0f7bd4564b609da1",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-007",
+    "origin": "lesson-study-who-owns-the-market-007",
+    "role": "chapter",
+    "sha256": "8819219dc5a8fd9a5ea507fd06ae1fd71b69024d2307b235747b89fc0ac90cd7",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-008",
+    "origin": "lesson-study-who-owns-the-market-008",
+    "role": "chapter",
+    "sha256": "bfd1e0965a3ae3af7ba13031897a659d40e53366d0d98fbe8e1f6f835c7d8689",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-who-owns-the-market",
+    "lessonId": "lesson-study-who-owns-the-market-009",
+    "origin": "lesson-study-who-owns-the-market-009",
+    "role": "chapter",
+    "sha256": "300782ce7d8175694be3b368e7ac3df955880268381b819d736a606007b436e6",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-001",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-001",
+    "role": "chapter",
+    "sha256": "27abd75c93d5bcdf9c9197ae06564101bac7577f6b207ee707fe3d7d1f876265",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-002",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-002",
+    "role": "chapter",
+    "sha256": "b7f97a14ab54ca295aae0c9507ca846aac00cf12cba8c8cbd99673018fbd2b21",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-003",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-003",
+    "role": "chapter",
+    "sha256": "a0e85dde6cc7c1d25cb7e183840c5239a0f6285bc313d8eb500adfb3c6fd9ca2",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-004",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-004",
+    "role": "chapter",
+    "sha256": "9a1973e7beae060a050f4772ced5100b32f99f779399e41e89e696e24935bc37",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-005",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-005",
+    "role": "chapter",
+    "sha256": "0ad4247f51fcb4ad3113274388f325bdedb31105eb1045fb1a2f381e2130bf10",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-006",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-006",
+    "role": "chapter",
+    "sha256": "4477263510c4d54c5e4cadd89c64b6567d7dd0320b77e6ac929f0f820c607114",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-007",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-007",
+    "role": "chapter",
+    "sha256": "bc4fb2ebdfdff33185024e58b7158ef55242fe5e1ca0854a5d720d8cfcbc8b49",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-derivatives-and-portfolio-risk",
+    "lessonId": "lesson-study-derivatives-and-portfolio-risk-008",
+    "origin": "lesson-study-derivatives-and-portfolio-risk-008",
+    "role": "chapter",
+    "sha256": "d68ac899747860329183ccb4e8000dab6bc7dd8e616f958272124f2cc169751c",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-001",
+    "origin": "lesson-study-what-a-business-is-worth-001",
+    "role": "chapter",
+    "sha256": "40ca0429aeb4eeb40199b69d8723508f86efcc32170815a0e9c4d136e5496f10",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-002",
+    "origin": "lesson-study-what-a-business-is-worth-002",
+    "role": "chapter",
+    "sha256": "fefc7813d366964a5e3cf5643bfd53832f2124fc78f7b36c9da87366bba5bf40",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-003",
+    "origin": "lesson-study-what-a-business-is-worth-003",
+    "role": "chapter",
+    "sha256": "4affff2d8854fdf4d724f4c3f65b2bf005d91335a223592b9feddd284db47675",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-004",
+    "origin": "lesson-study-what-a-business-is-worth-004",
+    "role": "chapter",
+    "sha256": "a61fab7737febc1176611b79c00f393ad11e65e3c9d001db05b40271a5714664",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-005",
+    "origin": "lesson-study-what-a-business-is-worth-005",
+    "role": "chapter",
+    "sha256": "a29593e741cc32dcc3d2961b5360545eae93556d136f12b88ab38e0d487b7d0d",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-006",
+    "origin": "lesson-study-what-a-business-is-worth-006",
+    "role": "chapter",
+    "sha256": "e640aec92451127b4910e2513458b0a898e8f0afd033711fcdaf8ab67020cd0e",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-007",
+    "origin": "lesson-study-what-a-business-is-worth-007",
+    "role": "chapter",
+    "sha256": "bfd8f5217b5d7c86bd7f5fb84e09f06c6d14e34d5e314fc0ae814e71fd45ece9",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-008",
+    "origin": "lesson-study-what-a-business-is-worth-008",
+    "role": "chapter",
+    "sha256": "9b1caf843949405a81c922c21a836956680a50e0fa367a3c48795ee58c8f9c52",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-what-a-business-is-worth",
+    "lessonId": "lesson-study-what-a-business-is-worth-009",
+    "origin": "lesson-study-what-a-business-is-worth-009",
+    "role": "chapter",
+    "sha256": "b52e6ec4ee5cbffeeeafee400dd79691ebf829b1fe890558d5dfb334edcf3782",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-valuation-across-industries",
+    "lessonId": "lesson-study-valuation-across-industries-001",
+    "origin": "lesson-study-valuation-across-industries-001",
+    "role": "chapter",
+    "sha256": "e9290666f483f0ddf8c7c40467e3485d581da8d63987e66bcc11ab98f4e09109",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-valuation-across-industries",
+    "lessonId": "lesson-study-valuation-across-industries-002",
+    "origin": "lesson-study-valuation-across-industries-002",
+    "role": "chapter",
+    "sha256": "5b35282ef338cb1a6fe4a797504177f80d5472b9f62935e4e87483f2d3b018b4",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-valuation-across-industries",
+    "lessonId": "lesson-study-valuation-across-industries-003",
+    "origin": "lesson-study-valuation-across-industries-003",
+    "role": "chapter",
+    "sha256": "e4026e5759e06e5edaec3c40162b77fc0a503a01d6d1b28d611f4d2c4ce0cde5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-valuation-across-industries",
+    "lessonId": "lesson-study-valuation-across-industries-004",
+    "origin": "lesson-study-valuation-across-industries-004",
+    "role": "chapter",
+    "sha256": "462442c1c11d65b953a22a92ed9dbecca0ec53827a3147f3677ec6a1f7ad89fb",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-valuation-across-industries",
+    "lessonId": "lesson-study-valuation-across-industries-005",
+    "origin": "lesson-study-valuation-across-industries-005",
+    "role": "chapter",
+    "sha256": "88da1be2d524ebe008311b047515e7047c2c3b0761379d31b4ab5925771e8efb",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-valuation-across-industries",
+    "lessonId": "lesson-study-valuation-across-industries-006",
+    "origin": "lesson-study-valuation-across-industries-006",
+    "role": "chapter",
+    "sha256": "8e5fa6d2cada7bb39c0453f4f48314740d68caa15f489186bf8c86f799a11321",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-valuation-across-industries",
+    "lessonId": "lesson-study-valuation-across-industries-007",
+    "origin": "lesson-study-valuation-across-industries-007",
+    "role": "chapter",
+    "sha256": "3feb89a3dda9876069f1f08f24b2b098be2258b33723f06c52842a60f15d7ac9",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-001",
+    "origin": "lesson-study-rates-and-the-global-cycle-001",
+    "role": "chapter",
+    "sha256": "830745f9b68dd94ba34350217cf4a035a1c1d808a44fb981629e89c4815bb282",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-002",
+    "origin": "lesson-study-rates-and-the-global-cycle-002",
+    "role": "chapter",
+    "sha256": "5f2ecc3c0079f28c12441aae7fe4bdd21852749a26c469c7c6704a7b913549ae",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-003",
+    "origin": "lesson-study-rates-and-the-global-cycle-003",
+    "role": "chapter",
+    "sha256": "e6979c87e6123a900f351bbc0175cba399ca2841a923a00c33d72465884fe811",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-004",
+    "origin": "lesson-study-rates-and-the-global-cycle-004",
+    "role": "chapter",
+    "sha256": "397cc1389d5522c5a4e0660b770053970e1d5b93d9148d62190d99fec1e37724",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-005",
+    "origin": "lesson-study-rates-and-the-global-cycle-005",
+    "role": "chapter",
+    "sha256": "d5f8f5f1d2eb42868d9d878157bb8cc758c40345db08ac7f58beea651c97f8a8",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-006",
+    "origin": "lesson-study-rates-and-the-global-cycle-006",
+    "role": "chapter",
+    "sha256": "1362a8c4338a75e4bfadf6595929c49addf5cf85e60ca3170a13092feca3af26",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-007",
+    "origin": "lesson-study-rates-and-the-global-cycle-007",
+    "role": "chapter",
+    "sha256": "a3cfb43769781ee2ba87c61b562587e380ce0426191401aa216836c6272cfe38",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-008",
+    "origin": "lesson-study-rates-and-the-global-cycle-008",
+    "role": "chapter",
+    "sha256": "66fc9a7e5ca4e5f43bba28da4fabbfd80ba3637517217aa19e101099fa1490da",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-009",
+    "origin": "lesson-study-rates-and-the-global-cycle-009",
+    "role": "chapter",
+    "sha256": "b34708a9b7617c6f4268ffaa11b2a528fe11354dff8dd5dfb8ac4231b7faf3f3",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-rates-and-the-global-cycle",
+    "lessonId": "lesson-study-rates-and-the-global-cycle-010",
+    "origin": "lesson-study-rates-and-the-global-cycle-010",
+    "role": "chapter",
+    "sha256": "69fd4f07a04d956b924c428cbc356f68c12905e8699e29293d9500c5abf6a579",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-001",
+    "origin": "lesson-study-event-driven-investing-001",
+    "role": "chapter",
+    "sha256": "f670d7b4615abf52c88b30d6bc20a6dd252264ba3d27d5e37fed51941b34a563",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-002",
+    "origin": "lesson-study-event-driven-investing-002",
+    "role": "chapter",
+    "sha256": "c009ae9faee41782208f0d2ab418cd9d12d308187fc1066f4befa622988d0178",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-003",
+    "origin": "lesson-study-event-driven-investing-003",
+    "role": "chapter",
+    "sha256": "c219aee2d9de9429ded3d02e82bfbe931656f83db476bd11d6c0cc9767103de5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-004",
+    "origin": "lesson-study-event-driven-investing-004",
+    "role": "chapter",
+    "sha256": "353a04989e3a885062186386ac57bf34d15748400b8edf6b86fe129aba047801",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-005",
+    "origin": "lesson-study-event-driven-investing-005",
+    "role": "chapter",
+    "sha256": "09b079ae9492baf1880bc956a5b9c16b730b1b007b1aa0a366200eb5c277817e",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-006",
+    "origin": "lesson-study-event-driven-investing-006",
+    "role": "chapter",
+    "sha256": "3ed610f03c70cfe99c93a6e767b8fdb524dbe877600a5f5829b6f40597e880d0",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-007",
+    "origin": "lesson-study-event-driven-investing-007",
+    "role": "chapter",
+    "sha256": "dd637ec0f12618f6789366910c948cc58e79d609f741f855b0f081d2ced04063",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-event-driven-investing",
+    "lessonId": "lesson-study-event-driven-investing-008",
+    "origin": "lesson-study-event-driven-investing-008",
+    "role": "chapter",
+    "sha256": "456713b04d4bc2a6665f6c32d50d1cbf7e9586341bdd3a929eeb1782d23de810",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-001",
+    "origin": "lesson-study-from-world-events-to-earnings-001",
+    "role": "chapter",
+    "sha256": "d9f4bcbbaed2a1792cdf2a78b798bbc67add2db13620e4432fbee2c894e07b63",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-002",
+    "origin": "lesson-study-from-world-events-to-earnings-002",
+    "role": "chapter",
+    "sha256": "e1c63434fd21b1838c8a510d1a91978e3de8cfe93126541315213ef05a3e959c",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-003",
+    "origin": "lesson-study-from-world-events-to-earnings-003",
+    "role": "chapter",
+    "sha256": "9d7c7f70728831ad7fbc40e796a7188e10183b3ae9615b12d9e972be5e7fdbb5",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-004",
+    "origin": "lesson-study-from-world-events-to-earnings-004",
+    "role": "chapter",
+    "sha256": "841508f8fefb8e8e2378004dc3e510bb19cd7b6b6347331c2a341c61bbe64c8c",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-005",
+    "origin": "lesson-study-from-world-events-to-earnings-005",
+    "role": "chapter",
+    "sha256": "c9811b74fa66d3d80bf56b11791e1aed05b12a410c18438ba813490b03548daa",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-006",
+    "origin": "lesson-study-from-world-events-to-earnings-006",
+    "role": "chapter",
+    "sha256": "167ae89f6f87498cd42d382a980ca46fe8dd2901aee67a41d7b1f81ecf9cac00",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-007",
+    "origin": "lesson-study-from-world-events-to-earnings-007",
+    "role": "chapter",
+    "sha256": "1e3b186ebb41978d009b58d800d55e8f991a24284e0a3f4343db053c1435b10b",
+    "status": "rewritten-in-priority3"
+  },
+  {
+    "courseId": "course-study-from-world-events-to-earnings",
+    "lessonId": "lesson-study-from-world-events-to-earnings-008",
+    "origin": "lesson-study-from-world-events-to-earnings-008",
+    "role": "chapter",
+    "sha256": "3289c7ff1c3f164cf0dda1e2a8ef05af8867de98d6a72539846e27adb03cb137",
+    "status": "rewritten-in-priority3"
+  }
+]

@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/balance-of-payments/course.json",
-    "bytes": 3427,
-    "sha256": "a1d931daa2c146927d1946ddb526e86759db8691c7a01d60980e61e1ac7f7010"
+    "bytes": 3710,
+    "sha256": "8731619940f6a7c85314429bff0292b6cafa866cc08e93c43f9a97a4860516dc"
   },
   {
     "path": "courses/balance-of-payments/lessons/001.md",
-    "bytes": 6551,
-    "sha256": "f25ff0255ccd55bbebfef2bf8bfeaf88b26e9a5777318b08e5edfdfba09fc7ec"
+    "bytes": 6091,
+    "sha256": "bbf45093f618466b19d7492db9a9a53a54d824fc3178d334167d5bd5e5ab2cc6"
   },
   {
     "path": "courses/balance-of-payments/lessons/002.md",
-    "bytes": 6269,
-    "sha256": "92debb897bbb437562fcbc70858445549f93103807903c44555de02746aa97de"
+    "bytes": 5768,
+    "sha256": "bd6206cd12361d9b29b3752a7d2a5f091aa4fdb3351c07dec6b31971129f23ea"
   },
   {
     "path": "courses/balance-of-payments/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/balance-of-payments/lessons/004.md",
-    "bytes": 6573,
-    "sha256": "6fecbecf467f47e7ff045418155771868c6504166382f165871168c8eee132cd"
+    "bytes": 6157,
+    "sha256": "5ea4104bd179b8569de124d4c473d66bf9bb55810e5cf207c914e76c327ef025"
   },
   {
     "path": "courses/balance-of-payments/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/balance-of-payments/sources.json",
-    "bytes": 2490,
-    "sha256": "071d5f14398720e7bcd9f97fd090b8fecaf7cf48b1fd8470dbbae6ebb06abe31"
+    "bytes": 2786,
+    "sha256": "090522b035c610b5ca15b4689a9cd91050d86e359e04e13f63a117af4cdc39d4"
   },
   {
     "path": "shared-assets/p1final-root-fx-chain.png",
@@ -43,5 +43,35 @@
     "path": "shared-assets/p1final-root-fx-margin.png",
     "bytes": 64969,
     "sha256": "10dae758b5c3fc535145622264dc42c161a61dd65daff65b9a7ca6a4c8bab9ac"
+  },
+  {
+    "path": "shared-assets/p3-macro-bop-current.png",
+    "bytes": 49776,
+    "sha256": "54ccd30e7e2f82a0f65dd7eee5900dd259d8064947f43aaf07065cafe0b5e93f"
+  },
+  {
+    "path": "shared-assets/p3-macro-bop-financial.png",
+    "bytes": 53111,
+    "sha256": "d7b6a4e557561382c0a75379039f82bb506662ca9fba8c4b56d4c4b18e6cb239"
+  },
+  {
+    "path": "shared-assets/p3-macro-debt-dynamics.png",
+    "bytes": 50843,
+    "sha256": "101e1724f91040f1c58f5fbb23e4b06b888cf74c31488b34e6aa770b46f26e43"
+  },
+  {
+    "path": "shared-assets/p3-macro-debt-maturity.png",
+    "bytes": 53211,
+    "sha256": "f1df32b672cb8c66c2c8fae6d4401c9d95f564ff7511ab2d5d0ad01efcd3c350"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-parts.png",
+    "bytes": 49180,
+    "sha256": "198a95702e42ada83776b8ca476bb480c64811cb87648f3199ed42e23c2fd14e"
+  },
+  {
+    "path": "shared-assets/p3-macro-trade-saving.png",
+    "bytes": 50028,
+    "sha256": "9f7b49a315d22e0fce2aa4761e2d86f595657102ae94cdbfe8a1cfb24cf49dd0"
   }
 ]
