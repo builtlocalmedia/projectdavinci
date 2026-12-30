@@ -5263,5 +5263,375 @@
     "path": "shared-assets/p4-sys-time-worldlines.png",
     "bytes": 98633,
     "sha256": "3a498eddc23f7e9bff3d43f83e1d0bf059b93c88f75330dface3abdba2f6974c"
+  },
+  {
+    "path": "shared-assets/p5-city-agglomeration.png",
+    "bytes": 81526,
+    "sha256": "49b4f2c658f2e86679f579bb85d0162d845c0a711e6b160cd00088e6de3e3566"
+  },
+  {
+    "path": "shared-assets/p5-city-airport-cost.png",
+    "bytes": 83979,
+    "sha256": "f5303062641123de81a39cd6d105011e4ba0835abc605ac1d890cc778a29c914"
+  },
+  {
+    "path": "shared-assets/p5-city-airport-network.png",
+    "bytes": 89969,
+    "sha256": "f3af3c19472ce5e07ed01eb8c24b6dfc7cb92e0e2414b45e2716615d4e6e9053"
+  },
+  {
+    "path": "shared-assets/p5-city-central-map.png",
+    "bytes": 119197,
+    "sha256": "c8693fa70ffe93b8e22aa6aeb1448a53631df3c14cc6c337e347ec9cb59b0405"
+  },
+  {
+    "path": "shared-assets/p5-city-central-threshold.png",
+    "bytes": 61607,
+    "sha256": "8e5b3cb97590f22be3b2749b6c39b12259e95bfbf25eb934a65427329bec1b94"
+  },
+  {
+    "path": "shared-assets/p5-city-decay-cost.png",
+    "bytes": 66485,
+    "sha256": "11c7f9b777b3b596cba3e6e4b7d03bf82982d4ef5f78e6954d724e8c50924c91"
+  },
+  {
+    "path": "shared-assets/p5-city-detroit.png",
+    "bytes": 58749,
+    "sha256": "0876dfd0031a15cd7f5022338740e67947c90e69b5768d557d14d019ab451221"
+  },
+  {
+    "path": "shared-assets/p5-city-distance.png",
+    "bytes": 47641,
+    "sha256": "caf923d1a8c23b04fc2dddaf74cc8d2ce9664e97055df038333ee86e067be92e"
+  },
+  {
+    "path": "shared-assets/p5-city-highway-map.png",
+    "bytes": 68552,
+    "sha256": "439f5ca1dab35e82653c0dead8fe35c04a3d324047c5e508f11f5e784fa5d6e8"
+  },
+  {
+    "path": "shared-assets/p5-city-highway-time.png",
+    "bytes": 47124,
+    "sha256": "b5c8bf5fb2353a5e11f510ea09efafea4e30b7526853179e1b4233b31df7ea10"
+  },
+  {
+    "path": "shared-assets/p5-city-lab-cost.png",
+    "bytes": 63895,
+    "sha256": "86b3611a891d4eed5e0fd6281d287baf929f16ea76996ba07630af6ae2966b81"
+  },
+  {
+    "path": "shared-assets/p5-city-opportunity-energy.png",
+    "bytes": 65125,
+    "sha256": "dddfcc5b4c34819e7ccd27b87230a08fc80c9446225a325f2eae902ada7f1dd2"
+  },
+  {
+    "path": "shared-assets/p5-city-opportunity-hotel.png",
+    "bytes": 73445,
+    "sha256": "f5173cb880d2ea4329f79ca3be67d25146af7f5ca431232a20245c78b6089ad0"
+  },
+  {
+    "path": "shared-assets/p5-city-opportunity-housing.png",
+    "bytes": 70541,
+    "sha256": "12ec054f2930bbca0a0c0d75cf5cae7d65caa4f75dae97955b5eaca54d056441"
+  },
+  {
+    "path": "shared-assets/p5-city-opportunity-lq.png",
+    "bytes": 65113,
+    "sha256": "80459adb05d0888942728ac79fe64a0162b6dcc1aa05f29b1ff5565eb98fba0d"
+  },
+  {
+    "path": "shared-assets/p5-city-opportunity-population.png",
+    "bytes": 75963,
+    "sha256": "4b30118bef3004c1ebec9f446bc83c11d886851f40c1187d86e00696d5f25176"
+  },
+  {
+    "path": "shared-assets/p5-city-opportunity-visitors.png",
+    "bytes": 70541,
+    "sha256": "8410282084f25f85b5c4d2925eaa515f4d770567a1d7d840dc0a23cee4fc602f"
+  },
+  {
+    "path": "shared-assets/p5-city-port-chain.png",
+    "bytes": 68812,
+    "sha256": "819b9e05ca8707e6de0bc0938c04edce3fd363fd18eddb138ee9b334cf3dfce1"
+  },
+  {
+    "path": "shared-assets/p5-city-port-dwell.png",
+    "bytes": 66109,
+    "sha256": "b83f5a06fc2e898c0aadadcb995269d566207c90bfe1a4349181efc2c94a7787"
+  },
+  {
+    "path": "shared-assets/p5-city-rail-jobs.png",
+    "bytes": 72100,
+    "sha256": "7d84285862e2cb24002cd763eaa41f7dbef61fe5abf7764a765cf6bcb61762b1"
+  },
+  {
+    "path": "shared-assets/p5-city-rail-node.png",
+    "bytes": 75618,
+    "sha256": "304148249cb854eace9d8c49b71f07ecbde842f782480a272c1ac552187f53bf"
+  },
+  {
+    "path": "shared-assets/p5-city-site-cost.png",
+    "bytes": 67073,
+    "sha256": "8f800cc37267e406df27819cefa918462b9aff62d7a57a768d5d844f94cbdfc4"
+  },
+  {
+    "path": "shared-assets/p5-machine-chip-chain.png",
+    "bytes": 93438,
+    "sha256": "63ef8a76334fec18fd26fdf17476f78e0282d2df0ed14433977b0bfac495881d"
+  },
+  {
+    "path": "shared-assets/p5-machine-chip-cost.png",
+    "bytes": 73126,
+    "sha256": "d38ae708d4a60c5065ac646df65b57308e5f8c0e6f656699f12295a0aaf73107"
+  },
+  {
+    "path": "shared-assets/p5-machine-engine-flow.png",
+    "bytes": 67343,
+    "sha256": "7fa3925cc2fe136ec69309741a9b373a731d8590cbdf54197f6ff7bfc29aa59d"
+  },
+  {
+    "path": "shared-assets/p5-machine-engine-yield.png",
+    "bytes": 69136,
+    "sha256": "a054f69330554d8cb240ab35fd6d83352839baeef07e27b35a165cf71b55c962"
+  },
+  {
+    "path": "shared-assets/p5-machine-lithography-resolution.png",
+    "bytes": 63454,
+    "sha256": "1d2ae9d245188f380d03ad5eae394db5bcbe885bef5d11f87179a227131ec7d6"
+  },
+  {
+    "path": "shared-assets/p5-machine-lithography-stack.png",
+    "bytes": 84552,
+    "sha256": "dc5914127d29ca7568e42865e8a79cdc64dccad5d3ba13f1cd837bca55cb4692"
+  },
+  {
+    "path": "shared-assets/p5-machine-policy-additionality.png",
+    "bytes": 69815,
+    "sha256": "3a2f5fb1b1d06955d8516c65b14f8063a6036554b5d02eb148aeb690818d49d8"
+  },
+  {
+    "path": "shared-assets/p5-machine-policy-coordination.png",
+    "bytes": 91318,
+    "sha256": "bb70059e9097068e371645643c80ad40702491790a0e770e564175affc92fe0c"
+  },
+  {
+    "path": "shared-assets/p5-machine-ship-blocks.png",
+    "bytes": 84360,
+    "sha256": "b0797f51ee4f8f223ba2db25df0cf55741d2bd9ec21b905f9134f752aeba3fa6"
+  },
+  {
+    "path": "shared-assets/p5-machine-ship-dock.png",
+    "bytes": 74644,
+    "sha256": "eead01609cbb74cdb94f302d5e3aecb1f1b8812fdafef91c944583f209526498"
+  },
+  {
+    "path": "shared-assets/p5-machine-substitution-cumulative.png",
+    "bytes": 83664,
+    "sha256": "53fab38f9fa912f0264fef1fdc7bb1ff93ebd19dd0ce36342368297ef3a74378"
+  },
+  {
+    "path": "shared-assets/p5-machine-substitution-inputs.png",
+    "bytes": 71757,
+    "sha256": "a54781a4785a96d1846ebb504ed39b86f0fd1df97ecda720724dee42adfeb9df"
+  },
+  {
+    "path": "shared-assets/p5-machine-tool-feedback.png",
+    "bytes": 82796,
+    "sha256": "115efaaf0b4b5054276a291cfd976c603f57cf9eda3283410a12ad3fa37190f8"
+  },
+  {
+    "path": "shared-assets/p5-machine-tool-thermal.png",
+    "bytes": 57716,
+    "sha256": "c738694e8e2c89dbdfa48e799be80f53ed91aa6f6132185000079124e59bd063"
+  },
+  {
+    "path": "shared-assets/p5-machine-transformer-section.png",
+    "bytes": 67600,
+    "sha256": "8edd0425f016157c32bcfa0fed7a01e2f1625330648be048a742606f4cb02947"
+  },
+  {
+    "path": "shared-assets/p5-machine-transformer-throughput.png",
+    "bytes": 55664,
+    "sha256": "ef01b9e263e38488d9676fc8d073318fabeaec2e36de3bcdcf21a7aff33ef0a4"
+  },
+  {
+    "path": "shared-assets/p5-material-aluminium-chain.png",
+    "bytes": 100314,
+    "sha256": "125fbf908fe3a31ba270a1b91c07decc5c3e2137b11e81c7991ac60dc421317a"
+  },
+  {
+    "path": "shared-assets/p5-material-aluminium-power.png",
+    "bytes": 77781,
+    "sha256": "3ad72073d15ecd8f27f769bfa8c4b50d73fa5bc0ae74ee8fcabcbb86ca729aac"
+  },
+  {
+    "path": "shared-assets/p5-material-cement-flow.png",
+    "bytes": 112870,
+    "sha256": "e62cdd18b334a3625818945982b58a181dc856bc2d4921163b4eb73718bb3a79"
+  },
+  {
+    "path": "shared-assets/p5-material-cement-mass.png",
+    "bytes": 83225,
+    "sha256": "d4b9306413e0d8a3d3468feef1b8cc79c793bc83a087bb6532ef13b70c8595b5"
+  },
+  {
+    "path": "shared-assets/p5-material-chemical-chain.png",
+    "bytes": 106588,
+    "sha256": "52a2d6540cc1d3a72ebb6142eccc1ccb896490eea0bac6ebd9ebbb0bfc8e67bd"
+  },
+  {
+    "path": "shared-assets/p5-material-chemical-heat.png",
+    "bytes": 91661,
+    "sha256": "2a9da0dc66649e98760090a9461fe7ff4682057286d1c8a782a53c42c125f6ea"
+  },
+  {
+    "path": "shared-assets/p5-material-fertilizer-chains.png",
+    "bytes": 105010,
+    "sha256": "f098346b0e1a246f6758430c286abae7aaabf0b45040761abd3cf13ad69938ef"
+  },
+  {
+    "path": "shared-assets/p5-material-fertilizer-unitcost.png",
+    "bytes": 100872,
+    "sha256": "5212fb2eade37d15a6dac4221f3b0a3bd63b3fe650893358b6e2d99b8bab9d40"
+  },
+  {
+    "path": "shared-assets/p5-material-gas-cost.png",
+    "bytes": 122312,
+    "sha256": "46b4b7ca196fe98c7be7171e109c9663b6f72cbdf8f753355fc5e485c4b11be3"
+  },
+  {
+    "path": "shared-assets/p5-material-gas-delivery.png",
+    "bytes": 122798,
+    "sha256": "6c0c6a2763b0555a7da08594b35b5bdcba76f7b6568aaa862325b4d1e69730c9"
+  },
+  {
+    "path": "shared-assets/p5-material-glass-flow.png",
+    "bytes": 99518,
+    "sha256": "f464660d364326fc111730c7a9221d92d4479b85deafb376f601751de44a29a9"
+  },
+  {
+    "path": "shared-assets/p5-material-glass-yield.png",
+    "bytes": 106213,
+    "sha256": "ce14a5d6d9916cecd939f98faf830ce3977e6cb815fecbda12012416e40876cf"
+  },
+  {
+    "path": "shared-assets/p5-material-mining-grade.png",
+    "bytes": 94403,
+    "sha256": "f2af477214e49430f09c1b55dc0d14c4abc5a79b5d0021e0a0792274d0ad051b"
+  },
+  {
+    "path": "shared-assets/p5-material-mining-strip.png",
+    "bytes": 99581,
+    "sha256": "5ddff92afc464c0fea87f18d2c7e7a313f4bd4352751d0c3980f30be7578769c"
+  },
+  {
+    "path": "shared-assets/p5-material-steel-grade.png",
+    "bytes": 87199,
+    "sha256": "d3cd894ee5add7c2a92cfbe557481feb275314d2361a948919192cd55cd41474"
+  },
+  {
+    "path": "shared-assets/p5-material-steel-routes.png",
+    "bytes": 113135,
+    "sha256": "3976c8866d63d8e66ac4f44fc782609ac34b3bc72eafc2e88a4f69877f5ca846"
+  },
+  {
+    "path": "shared-assets/p5-material-water-balance.png",
+    "bytes": 107026,
+    "sha256": "ba8aeb42183f7e99f29c9f8589d138e452a3a960ce6633ee70cd48d44105550f"
+  },
+  {
+    "path": "shared-assets/p5-material-water-train.png",
+    "bytes": 120120,
+    "sha256": "0ddd607ce4ddab43f0f97c022811a83293d5aaf185e0e47ba6ed0e6d091f8bea"
+  },
+  {
+    "path": "shared-assets/p5-region-corridor-cost.png",
+    "bytes": 72724,
+    "sha256": "2019bf07a8c631ca8922912668f0ecb96168d05d5f6f88a867b1aa90fb991d9f"
+  },
+  {
+    "path": "shared-assets/p5-region-corridor-network.png",
+    "bytes": 83230,
+    "sha256": "d415681ec7fd6283973aae3c0446f90f6ac0cc84ec98c9ab96c0fbf132f8b6f9"
+  },
+  {
+    "path": "shared-assets/p5-region-district-cost.png",
+    "bytes": 63665,
+    "sha256": "ef9179824c144f75d7daf860bc6a17349b615a6c32bdb20f2fa6398463d94e92"
+  },
+  {
+    "path": "shared-assets/p5-region-district-network.png",
+    "bytes": 90060,
+    "sha256": "5cdbe1b5f224f0e77c3856351c2a661be86bc26df87a3ebc5354b618d76bff8c"
+  },
+  {
+    "path": "shared-assets/p5-region-hawaii-spending.png",
+    "bytes": 79917,
+    "sha256": "6e60787b6be587ba45546e0dee3f078dd17f90df2ab4bf51e0abc123f47f6d7d"
+  },
+  {
+    "path": "shared-assets/p5-region-hawaii-visits.png",
+    "bytes": 83544,
+    "sha256": "01d93d3a91d2e1e9e088ceccfe7f048f1e0d5aca8006444f392dd5dd4d3998f7"
+  },
+  {
+    "path": "shared-assets/p5-region-housing-elasticity.png",
+    "bytes": 134560,
+    "sha256": "66b098f7d518e0a36ca44b347185b08d36651dce8c4d1012380b0b74a9461ccd"
+  },
+  {
+    "path": "shared-assets/p5-region-housing-stock.png",
+    "bytes": 107116,
+    "sha256": "a011db877f8dce6670f5bec8ca7f3e2aac1d6becc213cb1ff11b5d0414a0edc2"
+  },
+  {
+    "path": "shared-assets/p5-region-lvc-counterfactual.png",
+    "bytes": 109297,
+    "sha256": "2ef86b2e5e7c1ebe73f637a4253357c35909a62df8af4413a2663f4570715f98"
+  },
+  {
+    "path": "shared-assets/p5-region-lvc-mechanism.png",
+    "bytes": 86764,
+    "sha256": "620057e923d4cb6f5c123539dbc6b02ba2610a3756eb73438e417080cec6f01f"
+  },
+  {
+    "path": "shared-assets/p5-region-sez-additionality.png",
+    "bytes": 109267,
+    "sha256": "474ee4c5723b55b3737f019154db79957fb8552ba69fcb4726fb93fe1fb5daa3"
+  },
+  {
+    "path": "shared-assets/p5-region-sez-system.png",
+    "bytes": 84275,
+    "sha256": "1c7b637010c70804818c691d9e0c9108ebb6562071569b0ff1faba1ae0c60c0f"
+  },
+  {
+    "path": "shared-assets/p5-region-singapore-port.png",
+    "bytes": 66964,
+    "sha256": "573d122a9117dd351e422b238c2c331a942f376add139ab85e18044c740748f0"
+  },
+  {
+    "path": "shared-assets/p5-region-singapore-trade.png",
+    "bytes": 96071,
+    "sha256": "32170c04c8126190b7ee3d1bfd86e8d9e0a90cd76701d0bc96b02725d313df19"
+  },
+  {
+    "path": "shared-assets/p5-region-sunbelt-feedback.png",
+    "bytes": 88154,
+    "sha256": "1db727d82cff9d68b85e2f61f97df52d073bdedf1d5afaf749aca5e7d9983c11"
+  },
+  {
+    "path": "shared-assets/p5-region-sunbelt-growth.png",
+    "bytes": 73893,
+    "sha256": "c03157992177c140f64ab683ada48480146ebce1d544959f576692b1a8996b9e"
+  },
+  {
+    "path": "shared-assets/p5-region-valley-history.png",
+    "bytes": 76705,
+    "sha256": "96b179407130849de2b02ff60a994f139fe94ca29eed14673f8fa7e69d86d586"
+  },
+  {
+    "path": "shared-assets/p5-region-valley-network.png",
+    "bytes": 82053,
+    "sha256": "3e1cef257dac06a7cca30d076c37b3aa8c5f62c938bbf1669fb649a43c830a40"
   }
 ]

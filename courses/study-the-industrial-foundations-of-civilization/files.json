@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/course.json",
-    "bytes": 8483,
-    "sha256": "d5394816da0bdff363f40da11ac3c9e7dfbcb1d02be53098d8de2fa6076acad6"
+    "bytes": 10789,
+    "sha256": "a4ce380d353128d48ad467915e5c49f39de0ed932285dd274347d97d59cff60a"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/001.md",
-    "bytes": 6429,
-    "sha256": "ce0ed7ddc694cc8a90d08255a0f7bd9921b9d8723b93c7f27f60e4dfa93fc5ad"
+    "bytes": 7361,
+    "sha256": "809f467886f30fc50a9d9f17dc0595ccb0b5db463e0877643375681650525cc2"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/002.md",
-    "bytes": 5979,
-    "sha256": "c80ac05c636b3ea6220aa82db7a473b57119b1bfbb2cbcd3cc608eca24242acc"
+    "bytes": 7668,
+    "sha256": "e2f68bd4fbd5bda6945b6b10d3557ac68abd3cd4b373b74c03ab61ededc18d5f"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/003.md",
-    "bytes": 6392,
-    "sha256": "7f6fa3f98869cd4dd0c73fc4a93df53f71ba2dcb8262b938e7f8c45a1a232a85"
+    "bytes": 7597,
+    "sha256": "2cc0f1d5e29a2e4084d97ec4ead8003f9777a07707cf8c6001ce94a8417fcc7f"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/004.md",
-    "bytes": 6397,
-    "sha256": "345f57fc00c65dcf4ded04f3f14ae18b5f28e22c99a2637d43ed52c1323a768e"
+    "bytes": 7290,
+    "sha256": "37cb7283f1d0624bdb825dcd977841755d3a26de01ab49fe2d3eecfe474afe92"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/005.md",
-    "bytes": 6183,
-    "sha256": "e21861e573877f41221a52b04bc721a1381a2d39e36dc3430ef57f2fb1e2cddc"
+    "bytes": 8064,
+    "sha256": "59f9cd446ade8b56a118ba8a0819d7107c7e950e533f1e3654b62eb79ba89713"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/006.md",
-    "bytes": 6812,
-    "sha256": "791f9be7eea1fcfbf90878197940c02479f3ea1051eded84eaeba291bc843f70"
+    "bytes": 7876,
+    "sha256": "ac6b5628b3b939a3e05ed74bdbbf95e6dc8da13f0a5456737cad085f447b030e"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/007.md",
-    "bytes": 6425,
-    "sha256": "4d79e02f9214eebc9055a5015b1d75c911b299ea93131adb73ac77cd07cef154"
+    "bytes": 8394,
+    "sha256": "e66f2d5905a8f25982455a5af7396a11a08829ff9e9c9baabea3c9c439549d11"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/008.md",
-    "bytes": 6526,
-    "sha256": "4b865e7b21724c1cb13d9fcfacc715115011df410717b8a9a1e486bd5f2a51a2"
+    "bytes": 8144,
+    "sha256": "a494aa6e69ce4a80d6daf44ad9a440458af8976c679a04fe12351120df588752"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/lessons/009.md",
-    "bytes": 5973,
-    "sha256": "44723d50cf32837564e8651856d31e6cec3988f274836377dbdf8dfc37131e4c"
+    "bytes": 8501,
+    "sha256": "05b91cdbc558ff402c4427387b0ebccd6ff1f6c4c17aeec8408e420ba6ff353b"
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/quizzes.json",
@@ -56,12 +56,102 @@
   },
   {
     "path": "courses/study-the-industrial-foundations-of-civilization/sources.json",
-    "bytes": 2355,
-    "sha256": "f9fc08a4611231d356d617ca13436e3641237fd15c39cbd3468b7c51e671f47d"
+    "bytes": 9998,
+    "sha256": "f8711f8bdcde4d0db0a08bc3203fb09247f63fd604d17831e567bbfb20f87c21"
   },
   {
     "path": "shared-assets/desk-34-0.png",
     "bytes": 19071,
     "sha256": "c371837c69341992e27a83cd9bbfc80800bde399bb19d107ae9f5bce96a65aff"
+  },
+  {
+    "path": "shared-assets/p5-material-aluminium-chain.png",
+    "bytes": 100314,
+    "sha256": "125fbf908fe3a31ba270a1b91c07decc5c3e2137b11e81c7991ac60dc421317a"
+  },
+  {
+    "path": "shared-assets/p5-material-aluminium-power.png",
+    "bytes": 77781,
+    "sha256": "3ad72073d15ecd8f27f769bfa8c4b50d73fa5bc0ae74ee8fcabcbb86ca729aac"
+  },
+  {
+    "path": "shared-assets/p5-material-cement-flow.png",
+    "bytes": 112870,
+    "sha256": "e62cdd18b334a3625818945982b58a181dc856bc2d4921163b4eb73718bb3a79"
+  },
+  {
+    "path": "shared-assets/p5-material-cement-mass.png",
+    "bytes": 83225,
+    "sha256": "d4b9306413e0d8a3d3468feef1b8cc79c793bc83a087bb6532ef13b70c8595b5"
+  },
+  {
+    "path": "shared-assets/p5-material-chemical-chain.png",
+    "bytes": 106588,
+    "sha256": "52a2d6540cc1d3a72ebb6142eccc1ccb896490eea0bac6ebd9ebbb0bfc8e67bd"
+  },
+  {
+    "path": "shared-assets/p5-material-chemical-heat.png",
+    "bytes": 91661,
+    "sha256": "2a9da0dc66649e98760090a9461fe7ff4682057286d1c8a782a53c42c125f6ea"
+  },
+  {
+    "path": "shared-assets/p5-material-fertilizer-chains.png",
+    "bytes": 105010,
+    "sha256": "f098346b0e1a246f6758430c286abae7aaabf0b45040761abd3cf13ad69938ef"
+  },
+  {
+    "path": "shared-assets/p5-material-fertilizer-unitcost.png",
+    "bytes": 100872,
+    "sha256": "5212fb2eade37d15a6dac4221f3b0a3bd63b3fe650893358b6e2d99b8bab9d40"
+  },
+  {
+    "path": "shared-assets/p5-material-gas-cost.png",
+    "bytes": 122312,
+    "sha256": "46b4b7ca196fe98c7be7171e109c9663b6f72cbdf8f753355fc5e485c4b11be3"
+  },
+  {
+    "path": "shared-assets/p5-material-gas-delivery.png",
+    "bytes": 122798,
+    "sha256": "6c0c6a2763b0555a7da08594b35b5bdcba76f7b6568aaa862325b4d1e69730c9"
+  },
+  {
+    "path": "shared-assets/p5-material-glass-flow.png",
+    "bytes": 99518,
+    "sha256": "f464660d364326fc111730c7a9221d92d4479b85deafb376f601751de44a29a9"
+  },
+  {
+    "path": "shared-assets/p5-material-glass-yield.png",
+    "bytes": 106213,
+    "sha256": "ce14a5d6d9916cecd939f98faf830ce3977e6cb815fecbda12012416e40876cf"
+  },
+  {
+    "path": "shared-assets/p5-material-mining-grade.png",
+    "bytes": 94403,
+    "sha256": "f2af477214e49430f09c1b55dc0d14c4abc5a79b5d0021e0a0792274d0ad051b"
+  },
+  {
+    "path": "shared-assets/p5-material-mining-strip.png",
+    "bytes": 99581,
+    "sha256": "5ddff92afc464c0fea87f18d2c7e7a313f4bd4352751d0c3980f30be7578769c"
+  },
+  {
+    "path": "shared-assets/p5-material-steel-grade.png",
+    "bytes": 87199,
+    "sha256": "d3cd894ee5add7c2a92cfbe557481feb275314d2361a948919192cd55cd41474"
+  },
+  {
+    "path": "shared-assets/p5-material-steel-routes.png",
+    "bytes": 113135,
+    "sha256": "3976c8866d63d8e66ac4f44fc782609ac34b3bc72eafc2e88a4f69877f5ca846"
+  },
+  {
+    "path": "shared-assets/p5-material-water-balance.png",
+    "bytes": 107026,
+    "sha256": "ba8aeb42183f7e99f29c9f8589d138e452a3a960ce6633ee70cd48d44105550f"
+  },
+  {
+    "path": "shared-assets/p5-material-water-train.png",
+    "bytes": 120120,
+    "sha256": "0ddd607ce4ddab43f0f97c022811a83293d5aaf185e0e47ba6ed0e6d091f8bea"
   }
 ]

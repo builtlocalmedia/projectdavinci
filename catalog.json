@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.14.0",
-  "lastUpdated": "2026-12-30T04:37:45.972+00:00",
+  "catalogVersion": "1.15.0",
+  "lastUpdated": "2026-12-30T19:05:25.220+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -11139,7 +11139,7 @@
       "title": "How a city earns its location",
       "description": "Investigate how travel time, transport links and a shared workforce shape city growth.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-economic-geography"
       ],
@@ -11149,23 +11149,23 @@
       "cover": "shared-assets/desk-32-0.png",
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 39,
-      "wordCount": 7674,
+      "estimatedMinutes": 35,
+      "wordCount": 6875,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-how-a-city-earns-its-location/course.json",
       "fileIndex": "courses/study-how-a-city-earns-its-location/files.json",
-      "sha256": "0cc26cb08fd10b9d8a61dc04e82c9840259c83a960644756aebb3054e0e94fbf",
-      "downloadBytes": 81162
+      "sha256": "54b1f00933b6fe68e05fe4daffd14811a3a1daaeee788e50ef07296f50cc91b8",
+      "downloadBytes": 1224897
     },
     {
       "id": "course-study-location-decisions-and-regional-wealth",
       "title": "Location decisions and regional wealth",
       "description": "Compare industrial clusters, island economies, migration, housing and infrastructure investment.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-economic-geography"
       ],
@@ -11175,23 +11175,23 @@
       "cover": null,
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 43,
-      "wordCount": 8585,
+      "estimatedMinutes": 50,
+      "wordCount": 9884,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-location-decisions-and-regional-wealth/course.json",
       "fileIndex": "courses/study-location-decisions-and-regional-wealth/files.json",
-      "sha256": "b2537995441e96175856fb2723f50c41774a7c7156ceacd5f529d31ac718f66a",
-      "downloadBytes": 70828
+      "sha256": "58a3849348ec5117ceab98132b4e51331d5e9e62c185a9e4a0b0fc5a72eb3cd8",
+      "downloadBytes": 1682830
     },
     {
       "id": "course-study-the-industrial-foundations-of-civilization",
       "title": "The industrial foundations of civilization",
       "description": "Trace ordinary materials through energy-intensive conversion, quality control and delivery.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-industry"
       ],
@@ -11201,23 +11201,23 @@
       "cover": "shared-assets/desk-34-0.png",
       "chapterCount": 9,
       "lessonCount": 9,
-      "estimatedMinutes": 44,
-      "wordCount": 8778,
+      "estimatedMinutes": 50,
+      "wordCount": 9818,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-the-industrial-foundations-of-civilization/course.json",
       "fileIndex": "courses/study-the-industrial-foundations-of-civilization/files.json",
-      "sha256": "51c6d109ceec1d4eed11761ef2de89605e6b9b38734827cb1520d1fce62d4677",
-      "downloadBytes": 89526
+      "sha256": "502ff4d7ab2b3bea9c65787f21d744dd45553f3b1306cc9dc55b820b51c7fbe8",
+      "downloadBytes": 1966927
     },
     {
       "id": "course-study-who-makes-the-machines",
       "title": "Who makes the machines",
       "description": "Investigate tools, precision, supplier qualification and the limits of industrial self-sufficiency.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-industry"
       ],
@@ -11227,16 +11227,16 @@
       "cover": null,
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 38,
-      "wordCount": 7452,
+      "estimatedMinutes": 43,
+      "wordCount": 8474,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/study-who-makes-the-machines/course.json",
       "fileIndex": "courses/study-who-makes-the-machines/files.json",
-      "sha256": "1891f8227897a88d590cb9cc3c37d52d7ddc47254c25ba07bf7a0d0fe0d4fb95",
-      "downloadBytes": 61077
+      "sha256": "e6273b96744dbe9b6e4ba109634a7f5c525e4a410413ae5dd60f16719347f1c0",
+      "downloadBytes": 1270157
     },
     {
       "id": "course-study-intelligence-analysis-for-consultants",
@@ -11581,7 +11581,7 @@
       "title": "The Geography of Opportunity",
       "description": "Evaluate Georgia growth, housing supply, missing services, utility limits, Hawaiʻi tourism and a downtown hotel conversion.",
       "kind": "course",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "disciplineIds": [
         "discipline-economic-geography"
       ],
@@ -11591,16 +11591,16 @@
       "cover": "shared-assets/pdv14-G1.png",
       "chapterCount": 6,
       "lessonCount": 6,
-      "estimatedMinutes": 28,
-      "wordCount": 5511,
+      "estimatedMinutes": 29,
+      "wordCount": 5676,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": null,
       "manifest": "courses/geography-of-opportunity/course.json",
       "fileIndex": "courses/geography-of-opportunity/files.json",
-      "sha256": "c6d1b106cb76a7732e3f15daa850093205bdda9ad7dd60cbc16fed8863db821c",
-      "downloadBytes": 148435
+      "sha256": "1824d4c44c899c4787a5e070a672f2454c4e1417a83dd29f0bd18003cd6ab059",
+      "downloadBytes": 571808
     }
   ]
 }

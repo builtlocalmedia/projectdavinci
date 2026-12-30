@@ -3,7 +3,7 @@
   "title": "The industrial foundations of civilization",
   "description": "Trace ordinary materials through energy-intensive conversion, quality control and delivery.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-industry"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/desk-34-0.png",
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 44,
-  "wordCount": 8778,
+  "estimatedMinutes": 50,
+  "wordCount": 9818,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,7 +95,8 @@
       "title": "Steelmaking",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/001.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-001-1"
+        "source-study-the-industrial-foundations-of-civilization-001-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-001-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -109,7 +110,9 @@
       "title": "Cement",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/002.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-002-1"
+        "source-study-the-industrial-foundations-of-civilization-002-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-002-p5-2",
+        "source-study-the-industrial-foundations-of-civilization-002-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -123,7 +126,8 @@
       "title": "Chemical industry",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/003.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-003-1"
+        "source-study-the-industrial-foundations-of-civilization-003-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-003-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -137,7 +141,9 @@
       "title": "Industrial gas",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/004.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-004-1"
+        "source-study-the-industrial-foundations-of-civilization-004-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-004-p5-2",
+        "source-study-the-industrial-foundations-of-civilization-004-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -151,7 +157,8 @@
       "title": "Glass production",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/005.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-005-1"
+        "source-study-the-industrial-foundations-of-civilization-005-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-005-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -165,7 +172,9 @@
       "title": "Hall–Héroult process",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/006.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-006-1"
+        "source-study-the-industrial-foundations-of-civilization-006-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-006-p5-2",
+        "source-study-the-industrial-foundations-of-civilization-006-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -179,7 +188,10 @@
       "title": "Fertilizer",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/007.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-007-1"
+        "source-study-the-industrial-foundations-of-civilization-007-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-007-p5-2",
+        "source-study-the-industrial-foundations-of-civilization-007-p5-3",
+        "source-study-the-industrial-foundations-of-civilization-007-p5-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -193,7 +205,10 @@
       "title": "Mining",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/008.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-008-1"
+        "source-study-the-industrial-foundations-of-civilization-008-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-008-p5-2",
+        "source-study-the-industrial-foundations-of-civilization-008-p5-3",
+        "source-study-the-industrial-foundations-of-civilization-008-p5-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -207,7 +222,10 @@
       "title": "Industrial water treatment",
       "markdown": "courses/study-the-industrial-foundations-of-civilization/lessons/009.md",
       "sourceIds": [
-        "source-study-the-industrial-foundations-of-civilization-009-1"
+        "source-study-the-industrial-foundations-of-civilization-009-p5-1",
+        "source-study-the-industrial-foundations-of-civilization-009-p5-2",
+        "source-study-the-industrial-foundations-of-civilization-009-p5-3",
+        "source-study-the-industrial-foundations-of-civilization-009-p5-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-the-industrial-foundations-of-civilization",
@@ -221,7 +239,25 @@
     "course-study-who-makes-the-machines"
   ],
   "assets": [
-    "shared-assets/desk-34-0.png"
+    "shared-assets/desk-34-0.png",
+    "shared-assets/p5-material-steel-grade.png",
+    "shared-assets/p5-material-steel-routes.png",
+    "shared-assets/p5-material-cement-flow.png",
+    "shared-assets/p5-material-cement-mass.png",
+    "shared-assets/p5-material-chemical-chain.png",
+    "shared-assets/p5-material-chemical-heat.png",
+    "shared-assets/p5-material-gas-delivery.png",
+    "shared-assets/p5-material-gas-cost.png",
+    "shared-assets/p5-material-glass-flow.png",
+    "shared-assets/p5-material-glass-yield.png",
+    "shared-assets/p5-material-aluminium-chain.png",
+    "shared-assets/p5-material-aluminium-power.png",
+    "shared-assets/p5-material-fertilizer-chains.png",
+    "shared-assets/p5-material-fertilizer-unitcost.png",
+    "shared-assets/p5-material-mining-strip.png",
+    "shared-assets/p5-material-mining-grade.png",
+    "shared-assets/p5-material-water-train.png",
+    "shared-assets/p5-material-water-balance.png"
   ],
   "sources": "courses/study-the-industrial-foundations-of-civilization/sources.json",
   "quizzes": "courses/study-the-industrial-foundations-of-civilization/quizzes.json",

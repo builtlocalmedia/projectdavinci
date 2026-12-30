@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-who-makes-the-machines/course.json",
-    "bytes": 6757,
-    "sha256": "76233950d35d618d2f52a96ca9b95d71e7e0cf16c5187658d0bf60ebe1e521f7"
+    "bytes": 8133,
+    "sha256": "8cd48fd0e66a18ecbdd67afc1ae6c5139c3702ebf56db9939724b4cc63f4c512"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/001.md",
-    "bytes": 6351,
-    "sha256": "4818b48bd4910c41f98357822ba46e61fe44619d58c2a3fef958114fa548a621"
+    "bytes": 7869,
+    "sha256": "b2fb554e37f9febbfdb6b545bcd656c9b2b29761dab2f0aaf8a8a8e944bb363e"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/002.md",
-    "bytes": 5860,
-    "sha256": "d7dd106231178d5b6c668e43286afaaecb4f54c5ef801717cf6f2c212bb171b4"
+    "bytes": 7705,
+    "sha256": "0eecb75d2479ee4616f62c4b181e3e3e4ab699c8478e0139634a41b28e0205ae"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/003.md",
-    "bytes": 5925,
-    "sha256": "9dca3936eefcb5d08ff184876c13b4c3025b31a48e4e28a766cf39f6880512eb"
+    "bytes": 7323,
+    "sha256": "cf31d1e7378f64dcbcf3f9e9616f785d8194fd4f05e9d9753d672189b4a6d96c"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/004.md",
-    "bytes": 5965,
-    "sha256": "4b7c0127099aa389a04ce3477c2d85a184290887b0d96de25f6946e809e954c4"
+    "bytes": 7280,
+    "sha256": "0029bc0c18b2c6ce64c404309144178fde110f558919bb904eb9969b0aee35c2"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/005.md",
-    "bytes": 6280,
-    "sha256": "57516af238094f0b21444ee3d46f02b5d7460dee3144694a8e90c1cdc37b626e"
+    "bytes": 7633,
+    "sha256": "6d482683f67988af6344bb314a344fb49113c6ffd3aa06f7567e4dbae18f8f0e"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/006.md",
-    "bytes": 6385,
-    "sha256": "13e02cb891bdbfa37167832c60c6f1c0a930d033523e38cd8e99c8e566134ab3"
+    "bytes": 7614,
+    "sha256": "47d3b29e1180ef89b3a4c4ea5d8e9b06704f3eac14169d3448fff6a7ff27536e"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/007.md",
-    "bytes": 6394,
-    "sha256": "ad44f8e936d10b4ab570eb42c000b592497a70195f67c3c221d65ee98bb8387c"
+    "bytes": 7704,
+    "sha256": "5552a7e4c8019eda0c09f79bf38e3c314cbc4e12b41fedf7f040d2ee82928f28"
   },
   {
     "path": "courses/study-who-makes-the-machines/lessons/008.md",
-    "bytes": 6987,
-    "sha256": "63448cfb38ec3a00275d4f8d31c60389b4065cb15a08e4c98b2a3c7c11334597"
+    "bytes": 7948,
+    "sha256": "8fd7667062fa177564296a96297441f17892255a40b47a1a5c12eacf673f6e4f"
   },
   {
     "path": "courses/study-who-makes-the-machines/quizzes.json",
@@ -51,7 +51,87 @@
   },
   {
     "path": "courses/study-who-makes-the-machines/sources.json",
-    "bytes": 2241,
-    "sha256": "c41a00e2a26ad7ed53d325c7e5bcb9180a06d8809a22954f00f50bcf976d4681"
+    "bytes": 5905,
+    "sha256": "4204ab2f4bbef9683aec249250a37bdebc2f493054f7f7da004d9a6c976487d4"
+  },
+  {
+    "path": "shared-assets/p5-machine-chip-chain.png",
+    "bytes": 93438,
+    "sha256": "63ef8a76334fec18fd26fdf17476f78e0282d2df0ed14433977b0bfac495881d"
+  },
+  {
+    "path": "shared-assets/p5-machine-chip-cost.png",
+    "bytes": 73126,
+    "sha256": "d38ae708d4a60c5065ac646df65b57308e5f8c0e6f656699f12295a0aaf73107"
+  },
+  {
+    "path": "shared-assets/p5-machine-engine-flow.png",
+    "bytes": 67343,
+    "sha256": "7fa3925cc2fe136ec69309741a9b373a731d8590cbdf54197f6ff7bfc29aa59d"
+  },
+  {
+    "path": "shared-assets/p5-machine-engine-yield.png",
+    "bytes": 69136,
+    "sha256": "a054f69330554d8cb240ab35fd6d83352839baeef07e27b35a165cf71b55c962"
+  },
+  {
+    "path": "shared-assets/p5-machine-lithography-resolution.png",
+    "bytes": 63454,
+    "sha256": "1d2ae9d245188f380d03ad5eae394db5bcbe885bef5d11f87179a227131ec7d6"
+  },
+  {
+    "path": "shared-assets/p5-machine-lithography-stack.png",
+    "bytes": 84552,
+    "sha256": "dc5914127d29ca7568e42865e8a79cdc64dccad5d3ba13f1cd837bca55cb4692"
+  },
+  {
+    "path": "shared-assets/p5-machine-policy-additionality.png",
+    "bytes": 69815,
+    "sha256": "3a2f5fb1b1d06955d8516c65b14f8063a6036554b5d02eb148aeb690818d49d8"
+  },
+  {
+    "path": "shared-assets/p5-machine-policy-coordination.png",
+    "bytes": 91318,
+    "sha256": "bb70059e9097068e371645643c80ad40702491790a0e770e564175affc92fe0c"
+  },
+  {
+    "path": "shared-assets/p5-machine-ship-blocks.png",
+    "bytes": 84360,
+    "sha256": "b0797f51ee4f8f223ba2db25df0cf55741d2bd9ec21b905f9134f752aeba3fa6"
+  },
+  {
+    "path": "shared-assets/p5-machine-ship-dock.png",
+    "bytes": 74644,
+    "sha256": "eead01609cbb74cdb94f302d5e3aecb1f1b8812fdafef91c944583f209526498"
+  },
+  {
+    "path": "shared-assets/p5-machine-substitution-cumulative.png",
+    "bytes": 83664,
+    "sha256": "53fab38f9fa912f0264fef1fdc7bb1ff93ebd19dd0ce36342368297ef3a74378"
+  },
+  {
+    "path": "shared-assets/p5-machine-substitution-inputs.png",
+    "bytes": 71757,
+    "sha256": "a54781a4785a96d1846ebb504ed39b86f0fd1df97ecda720724dee42adfeb9df"
+  },
+  {
+    "path": "shared-assets/p5-machine-tool-feedback.png",
+    "bytes": 82796,
+    "sha256": "115efaaf0b4b5054276a291cfd976c603f57cf9eda3283410a12ad3fa37190f8"
+  },
+  {
+    "path": "shared-assets/p5-machine-tool-thermal.png",
+    "bytes": 57716,
+    "sha256": "c738694e8e2c89dbdfa48e799be80f53ed91aa6f6132185000079124e59bd063"
+  },
+  {
+    "path": "shared-assets/p5-machine-transformer-section.png",
+    "bytes": 67600,
+    "sha256": "8edd0425f016157c32bcfa0fed7a01e2f1625330648be048a742606f4cb02947"
+  },
+  {
+    "path": "shared-assets/p5-machine-transformer-throughput.png",
+    "bytes": 55664,
+    "sha256": "ef01b9e263e38488d9676fc8d073318fabeaec2e36de3bcdcf21a7aff33ef0a4"
   }
 ]

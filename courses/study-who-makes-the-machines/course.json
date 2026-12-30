@@ -3,7 +3,7 @@
   "title": "Who makes the machines",
   "description": "Investigate tools, precision, supplier qualification and the limits of industrial self-sufficiency.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-industry"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 8,
   "lessonCount": 8,
-  "estimatedMinutes": 38,
-  "wordCount": 7452,
+  "estimatedMinutes": 43,
+  "wordCount": 8474,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -88,7 +88,8 @@
       "title": "Transformer",
       "markdown": "courses/study-who-makes-the-machines/lessons/001.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-001-1"
+        "source-study-who-makes-the-machines-001-p5-1",
+        "source-study-who-makes-the-machines-001-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -102,7 +103,10 @@
       "title": "Aircraft engine",
       "markdown": "courses/study-who-makes-the-machines/lessons/002.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-002-1"
+        "source-study-who-makes-the-machines-002-p5-1",
+        "source-study-who-makes-the-machines-002-p5-2",
+        "source-study-who-makes-the-machines-002-p5-3",
+        "source-study-who-makes-the-machines-002-p5-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -116,7 +120,8 @@
       "title": "Shipbuilding",
       "markdown": "courses/study-who-makes-the-machines/lessons/003.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-003-1"
+        "source-study-who-makes-the-machines-003-p5-1",
+        "source-study-who-makes-the-machines-003-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -130,7 +135,8 @@
       "title": "Machine tool",
       "markdown": "courses/study-who-makes-the-machines/lessons/004.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-004-1"
+        "source-study-who-makes-the-machines-004-p5-1",
+        "source-study-who-makes-the-machines-004-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -144,7 +150,9 @@
       "title": "Photolithography",
       "markdown": "courses/study-who-makes-the-machines/lessons/005.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-005-1"
+        "source-study-who-makes-the-machines-005-p5-1",
+        "source-study-who-makes-the-machines-005-p5-2",
+        "source-study-who-makes-the-machines-005-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -158,8 +166,8 @@
       "title": "Semiconductor industry",
       "markdown": "courses/study-who-makes-the-machines/lessons/006.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-006-1",
-        "source-study-who-makes-the-machines-006-2"
+        "source-study-who-makes-the-machines-006-p5-1",
+        "source-study-who-makes-the-machines-006-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -173,7 +181,8 @@
       "title": "Import substitution industrialization",
       "markdown": "courses/study-who-makes-the-machines/lessons/007.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-007-1"
+        "source-study-who-makes-the-machines-007-p5-1",
+        "source-study-who-makes-the-machines-007-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -187,8 +196,8 @@
       "title": "Industrial policy",
       "markdown": "courses/study-who-makes-the-machines/lessons/008.md",
       "sourceIds": [
-        "source-study-who-makes-the-machines-008-1",
-        "source-study-who-makes-the-machines-008-2"
+        "source-study-who-makes-the-machines-008-p5-1",
+        "source-study-who-makes-the-machines-008-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-who-makes-the-machines",
@@ -201,7 +210,24 @@
   "relatedCourseIds": [
     "course-study-the-industrial-foundations-of-civilization"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p5-machine-transformer-section.png",
+    "shared-assets/p5-machine-transformer-throughput.png",
+    "shared-assets/p5-machine-engine-flow.png",
+    "shared-assets/p5-machine-engine-yield.png",
+    "shared-assets/p5-machine-ship-blocks.png",
+    "shared-assets/p5-machine-ship-dock.png",
+    "shared-assets/p5-machine-tool-feedback.png",
+    "shared-assets/p5-machine-tool-thermal.png",
+    "shared-assets/p5-machine-lithography-stack.png",
+    "shared-assets/p5-machine-lithography-resolution.png",
+    "shared-assets/p5-machine-chip-chain.png",
+    "shared-assets/p5-machine-chip-cost.png",
+    "shared-assets/p5-machine-substitution-inputs.png",
+    "shared-assets/p5-machine-substitution-cumulative.png",
+    "shared-assets/p5-machine-policy-coordination.png",
+    "shared-assets/p5-machine-policy-additionality.png"
+  ],
   "sources": "courses/study-who-makes-the-machines/sources.json",
   "quizzes": "courses/study-who-makes-the-machines/quizzes.json",
   "guideId": "discipline-industry"

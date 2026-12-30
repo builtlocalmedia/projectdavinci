@@ -1,53 +1,53 @@
 [
   {
     "path": "courses/study-location-decisions-and-regional-wealth/course.json",
-    "bytes": 8250,
-    "sha256": "0bc03e15efbd9423726c0eed1ce9cd3b676bd21c4027edb6a9e327fa207adf4c"
+    "bytes": 10206,
+    "sha256": "c8450c38dc97bb4ad21f0636c1e12d8bcb06816c6a802859a991b05122d3896d"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/001.md",
-    "bytes": 6383,
-    "sha256": "8f200a77fff8452a3f5bfc19f4d7ee9894eeec35ac78c1a01f168ab7d945f5b5"
+    "bytes": 7467,
+    "sha256": "b00abf85f35f73019e9cc3b0f0be49fdbeff22c11d413b0a00e20b2da031d097"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/002.md",
-    "bytes": 6512,
-    "sha256": "874cbe00362267b8127d748b552e1052862a9ecad563206124429d3e046b4587"
+    "bytes": 7350,
+    "sha256": "932af324299747be7c2ff4fe6dd6836a8950b798507c88910f262d7ff2077756"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/003.md",
-    "bytes": 6944,
-    "sha256": "e4ee68541c26f8f948bb9742a0e779cce479730c0b6604b94240a0945c63933a"
+    "bytes": 6977,
+    "sha256": "dab4418b37edb39b94c5ddf33a7556e4834ff8d7e760be6cc43f19f202b4750f"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/004.md",
-    "bytes": 6287,
-    "sha256": "e181f9679853fc0b38fbbd5bc1b02049dc13757e65139ecc5403db4b4884e8a5"
+    "bytes": 7976,
+    "sha256": "ce3649c091db0363f3dc4f29e27eec5aacd253f4b77fd0b0283785c0209d222b"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/005.md",
-    "bytes": 5885,
-    "sha256": "b8540a2a855f76d9220a5d6b74f00a278b11f37e1289b1bba1d5e46d2bca470b"
+    "bytes": 8163,
+    "sha256": "34a992442d109dbe65abb8ddeaa86258337b379b0c8fd464dfcbe57330abf97d"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/006.md",
-    "bytes": 6429,
-    "sha256": "061ee437b8163435c2f8a0183963d68763869dc040538691c1c0c5db7768c4e4"
+    "bytes": 7784,
+    "sha256": "90cc7a37e3793b2b8510bb01803c88eb17423fa9db1a96ad0592e54009c15071"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/007.md",
-    "bytes": 6163,
-    "sha256": "06fc97928850b61db61be07d318432e9543be2280ca4b24b5b9f9b461ba46cf4"
+    "bytes": 7756,
+    "sha256": "6a888c7a02e244f69233fc810141386d4c9a0b927260ece1efc8bbfde3fe57f9"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/008.md",
-    "bytes": 6077,
-    "sha256": "27ae7452b933ad99f35eca99b168a1c1bafcc407c3115fe1b0300a64c5d40f39"
+    "bytes": 7854,
+    "sha256": "fb9c99040e8ac18e827c8a9249be158d845554df8f07bcf50063728784c149c5"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/lessons/009.md",
-    "bytes": 6539,
-    "sha256": "fc3718051b3d749ce0e9b5faaeb59a4517612a7416f28835879c6c7be8547168"
+    "bytes": 8569,
+    "sha256": "2002e77232235f4dad942fd887472de196dc3c90290638fdf7eaf6aab881404d"
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/quizzes.json",
@@ -56,7 +56,97 @@
   },
   {
     "path": "courses/study-location-decisions-and-regional-wealth/sources.json",
-    "bytes": 3059,
-    "sha256": "933519ce7b562e38e3e66a9095d1f7eed6223c2752e6c148e26b1ad0b9a448e9"
+    "bytes": 9130,
+    "sha256": "913fd6a026e11a526d924ad8cc54c9f9a23b6d657bf52bc75c4597276510428f"
+  },
+  {
+    "path": "shared-assets/p5-region-corridor-cost.png",
+    "bytes": 72724,
+    "sha256": "2019bf07a8c631ca8922912668f0ecb96168d05d5f6f88a867b1aa90fb991d9f"
+  },
+  {
+    "path": "shared-assets/p5-region-corridor-network.png",
+    "bytes": 83230,
+    "sha256": "d415681ec7fd6283973aae3c0446f90f6ac0cc84ec98c9ab96c0fbf132f8b6f9"
+  },
+  {
+    "path": "shared-assets/p5-region-district-cost.png",
+    "bytes": 63665,
+    "sha256": "ef9179824c144f75d7daf860bc6a17349b615a6c32bdb20f2fa6398463d94e92"
+  },
+  {
+    "path": "shared-assets/p5-region-district-network.png",
+    "bytes": 90060,
+    "sha256": "5cdbe1b5f224f0e77c3856351c2a661be86bc26df87a3ebc5354b618d76bff8c"
+  },
+  {
+    "path": "shared-assets/p5-region-hawaii-spending.png",
+    "bytes": 79917,
+    "sha256": "6e60787b6be587ba45546e0dee3f078dd17f90df2ab4bf51e0abc123f47f6d7d"
+  },
+  {
+    "path": "shared-assets/p5-region-hawaii-visits.png",
+    "bytes": 83544,
+    "sha256": "01d93d3a91d2e1e9e088ceccfe7f048f1e0d5aca8006444f392dd5dd4d3998f7"
+  },
+  {
+    "path": "shared-assets/p5-region-housing-elasticity.png",
+    "bytes": 134560,
+    "sha256": "66b098f7d518e0a36ca44b347185b08d36651dce8c4d1012380b0b74a9461ccd"
+  },
+  {
+    "path": "shared-assets/p5-region-housing-stock.png",
+    "bytes": 107116,
+    "sha256": "a011db877f8dce6670f5bec8ca7f3e2aac1d6becc213cb1ff11b5d0414a0edc2"
+  },
+  {
+    "path": "shared-assets/p5-region-lvc-counterfactual.png",
+    "bytes": 109297,
+    "sha256": "2ef86b2e5e7c1ebe73f637a4253357c35909a62df8af4413a2663f4570715f98"
+  },
+  {
+    "path": "shared-assets/p5-region-lvc-mechanism.png",
+    "bytes": 86764,
+    "sha256": "620057e923d4cb6f5c123539dbc6b02ba2610a3756eb73438e417080cec6f01f"
+  },
+  {
+    "path": "shared-assets/p5-region-sez-additionality.png",
+    "bytes": 109267,
+    "sha256": "474ee4c5723b55b3737f019154db79957fb8552ba69fcb4726fb93fe1fb5daa3"
+  },
+  {
+    "path": "shared-assets/p5-region-sez-system.png",
+    "bytes": 84275,
+    "sha256": "1c7b637010c70804818c691d9e0c9108ebb6562071569b0ff1faba1ae0c60c0f"
+  },
+  {
+    "path": "shared-assets/p5-region-singapore-port.png",
+    "bytes": 66964,
+    "sha256": "573d122a9117dd351e422b238c2c331a942f376add139ab85e18044c740748f0"
+  },
+  {
+    "path": "shared-assets/p5-region-singapore-trade.png",
+    "bytes": 96071,
+    "sha256": "32170c04c8126190b7ee3d1bfd86e8d9e0a90cd76701d0bc96b02725d313df19"
+  },
+  {
+    "path": "shared-assets/p5-region-sunbelt-feedback.png",
+    "bytes": 88154,
+    "sha256": "1db727d82cff9d68b85e2f61f97df52d073bdedf1d5afaf749aca5e7d9983c11"
+  },
+  {
+    "path": "shared-assets/p5-region-sunbelt-growth.png",
+    "bytes": 73893,
+    "sha256": "c03157992177c140f64ab683ada48480146ebce1d544959f576692b1a8996b9e"
+  },
+  {
+    "path": "shared-assets/p5-region-valley-history.png",
+    "bytes": 76705,
+    "sha256": "96b179407130849de2b02ff60a994f139fe94ca29eed14673f8fa7e69d86d586"
+  },
+  {
+    "path": "shared-assets/p5-region-valley-network.png",
+    "bytes": 82053,
+    "sha256": "3e1cef257dac06a7cca30d076c37b3aa8c5f62c938bbf1669fb649a43c830a40"
   }
 ]

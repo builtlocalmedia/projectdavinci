@@ -3,7 +3,7 @@
   "title": "The Geography of Opportunity",
   "description": "Evaluate Georgia growth, housing supply, missing services, utility limits, Hawaiʻi tourism and a downtown hotel conversion.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-economic-geography"
   ],
@@ -13,8 +13,8 @@
   "cover": "shared-assets/pdv14-G1.png",
   "chapterCount": 6,
   "lessonCount": 6,
-  "estimatedMinutes": 28,
-  "wordCount": 5511,
+  "estimatedMinutes": 29,
+  "wordCount": 5676,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -177,7 +177,13 @@
     "shared-assets/pdv14-G3.png",
     "shared-assets/pdv14-G4.png",
     "shared-assets/pdv14-G5.png",
-    "shared-assets/pdv14-G6.png"
+    "shared-assets/pdv14-G6.png",
+    "shared-assets/p5-city-opportunity-population.png",
+    "shared-assets/p5-city-opportunity-housing.png",
+    "shared-assets/p5-city-opportunity-lq.png",
+    "shared-assets/p5-city-opportunity-energy.png",
+    "shared-assets/p5-city-opportunity-visitors.png",
+    "shared-assets/p5-city-opportunity-hotel.png"
   ],
   "sources": "courses/geography-of-opportunity/sources.json",
   "quizzes": "courses/geography-of-opportunity/quizzes.json",

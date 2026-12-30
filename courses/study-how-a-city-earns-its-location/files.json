@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/study-how-a-city-earns-its-location/course.json",
-    "bytes": 6928,
-    "sha256": "73daab64a4b062fabbc891dc6f19c96eb748fb75511947acc27b50048944418c"
+    "bytes": 8300,
+    "sha256": "0d34ff6ea01ef00628ec942e06e85b1717e5e059dd73fa4cfebc2df05ce5fbab"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/001.md",
-    "bytes": 6735,
-    "sha256": "177065db32ed0884a9d80a9ab4c012585d8d207335eff5aa9b4b207fbe00773a"
+    "bytes": 6017,
+    "sha256": "9b924a7071e2009b19ecd29bf04b91b2e0e9354b57e013980b1c55fc79f006df"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/002.md",
-    "bytes": 6731,
-    "sha256": "898b2532c8cbea7ea475b39d585ce85ead8808730d0c6747b2920a6ea7552044"
+    "bytes": 6226,
+    "sha256": "20ef1b4ccb8c4e4e478f090eaa5c305cc38b713754e79f1f9276dcd7eb961223"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/003.md",
-    "bytes": 6466,
-    "sha256": "9b46cc26245827afcf4416329a0b5cec8289fe86986a722b6bb75a1e2e8df6b8"
+    "bytes": 6037,
+    "sha256": "b412d59cb0e36e2804400d3bd8456773c6d0a8a1822cc6dbba58ff336cd845b7"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/004.md",
-    "bytes": 7112,
-    "sha256": "ee7da242f4eb37372f334c4795091751065fa7cd776ec1ea2f2a0214ead90103"
+    "bytes": 5880,
+    "sha256": "a3e0554a368d47de6b093a16e200507ceb92f26086f27c6332063bb8d6d72a68"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/005.md",
-    "bytes": 5989,
-    "sha256": "46fb8d6280af823d4a495c91087de30eece07b364fe53625fc0a0f468844eea8"
+    "bytes": 6287,
+    "sha256": "ebc9816bf03c6626ae3ff0baf73cb3427f9a67dbd447351317199d8d2f9789a9"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/006.md",
-    "bytes": 6158,
-    "sha256": "5e31c7d2ccd167667395182d58599474d7b4baabd192b3151ed64a4a290e8daf"
+    "bytes": 5689,
+    "sha256": "891dea46a64267168783432d8a753f063aa9158b8fb6920a6ff0dbe634892431"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/007.md",
-    "bytes": 6322,
-    "sha256": "350c2cd8fe35bb3f3b116fd74b94cfd6f7d7f82d0d48a18d8fd4ecb0c67d4120"
+    "bytes": 6351,
+    "sha256": "fd2b7c1f3a42ac60bda3ef1657eafb737ffd2cc21103eff56c1e88a4756c9002"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/lessons/008.md",
-    "bytes": 6133,
-    "sha256": "ff37a9325445b93049523bf0fff30793f047091f51991751872a871ada65e906"
+    "bytes": 6161,
+    "sha256": "723dde975212adf2f612f280fe6f1671597844e070fec23dea915b7a9fc55d53"
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/quizzes.json",
@@ -51,12 +51,92 @@
   },
   {
     "path": "courses/study-how-a-city-earns-its-location/sources.json",
-    "bytes": 2135,
-    "sha256": "dc19f65a6f82ea81a1f31f87e076ba20e22ae5b58dcc88adb59c9518bc1f34a5"
+    "bytes": 6456,
+    "sha256": "81007ab05ec30f3cc56089384fcee069fb1fcddc2ee5e128fdcf779e1c64fea7"
   },
   {
     "path": "shared-assets/desk-32-0.png",
     "bytes": 18291,
     "sha256": "658a451fb25dfb9589e008045d66e81d5950b7eab9d8d38eecff95b5632eb67c"
+  },
+  {
+    "path": "shared-assets/p5-city-agglomeration.png",
+    "bytes": 81526,
+    "sha256": "49b4f2c658f2e86679f579bb85d0162d845c0a711e6b160cd00088e6de3e3566"
+  },
+  {
+    "path": "shared-assets/p5-city-airport-cost.png",
+    "bytes": 83979,
+    "sha256": "f5303062641123de81a39cd6d105011e4ba0835abc605ac1d890cc778a29c914"
+  },
+  {
+    "path": "shared-assets/p5-city-airport-network.png",
+    "bytes": 89969,
+    "sha256": "f3af3c19472ce5e07ed01eb8c24b6dfc7cb92e0e2414b45e2716615d4e6e9053"
+  },
+  {
+    "path": "shared-assets/p5-city-central-map.png",
+    "bytes": 119197,
+    "sha256": "c8693fa70ffe93b8e22aa6aeb1448a53631df3c14cc6c337e347ec9cb59b0405"
+  },
+  {
+    "path": "shared-assets/p5-city-central-threshold.png",
+    "bytes": 61607,
+    "sha256": "8e5b3cb97590f22be3b2749b6c39b12259e95bfbf25eb934a65427329bec1b94"
+  },
+  {
+    "path": "shared-assets/p5-city-decay-cost.png",
+    "bytes": 66485,
+    "sha256": "11c7f9b777b3b596cba3e6e4b7d03bf82982d4ef5f78e6954d724e8c50924c91"
+  },
+  {
+    "path": "shared-assets/p5-city-detroit.png",
+    "bytes": 58749,
+    "sha256": "0876dfd0031a15cd7f5022338740e67947c90e69b5768d557d14d019ab451221"
+  },
+  {
+    "path": "shared-assets/p5-city-distance.png",
+    "bytes": 47641,
+    "sha256": "caf923d1a8c23b04fc2dddaf74cc8d2ce9664e97055df038333ee86e067be92e"
+  },
+  {
+    "path": "shared-assets/p5-city-highway-map.png",
+    "bytes": 68552,
+    "sha256": "439f5ca1dab35e82653c0dead8fe35c04a3d324047c5e508f11f5e784fa5d6e8"
+  },
+  {
+    "path": "shared-assets/p5-city-highway-time.png",
+    "bytes": 47124,
+    "sha256": "b5c8bf5fb2353a5e11f510ea09efafea4e30b7526853179e1b4233b31df7ea10"
+  },
+  {
+    "path": "shared-assets/p5-city-lab-cost.png",
+    "bytes": 63895,
+    "sha256": "86b3611a891d4eed5e0fd6281d287baf929f16ea76996ba07630af6ae2966b81"
+  },
+  {
+    "path": "shared-assets/p5-city-port-chain.png",
+    "bytes": 68812,
+    "sha256": "819b9e05ca8707e6de0bc0938c04edce3fd363fd18eddb138ee9b334cf3dfce1"
+  },
+  {
+    "path": "shared-assets/p5-city-port-dwell.png",
+    "bytes": 66109,
+    "sha256": "b83f5a06fc2e898c0aadadcb995269d566207c90bfe1a4349181efc2c94a7787"
+  },
+  {
+    "path": "shared-assets/p5-city-rail-jobs.png",
+    "bytes": 72100,
+    "sha256": "7d84285862e2cb24002cd763eaa41f7dbef61fe5abf7764a765cf6bcb61762b1"
+  },
+  {
+    "path": "shared-assets/p5-city-rail-node.png",
+    "bytes": 75618,
+    "sha256": "304148249cb854eace9d8c49b71f07ecbde842f782480a272c1ac552187f53bf"
+  },
+  {
+    "path": "shared-assets/p5-city-site-cost.png",
+    "bytes": 67073,
+    "sha256": "8f800cc37267e406df27819cefa918462b9aff62d7a57a768d5d844f94cbdfc4"
   }
 ]

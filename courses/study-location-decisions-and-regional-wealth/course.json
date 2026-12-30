@@ -3,7 +3,7 @@
   "title": "Location decisions and regional wealth",
   "description": "Compare industrial clusters, island economies, migration, housing and infrastructure investment.",
   "kind": "course",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplineIds": [
     "discipline-economic-geography"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 9,
   "lessonCount": 9,
-  "estimatedMinutes": 43,
-  "wordCount": 8585,
+  "estimatedMinutes": 50,
+  "wordCount": 9884,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -95,7 +95,8 @@
       "title": "Special economic zone",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/001.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-001-1"
+        "source-study-location-decisions-and-regional-wealth-001-p5-1",
+        "source-study-location-decisions-and-regional-wealth-001-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -109,8 +110,8 @@
       "title": "Industrial district",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/002.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-002-1",
-        "source-study-location-decisions-and-regional-wealth-002-2"
+        "source-study-location-decisions-and-regional-wealth-002-p5-1",
+        "source-study-location-decisions-and-regional-wealth-002-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -124,8 +125,8 @@
       "title": "Industrial corridor",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/003.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-003-1",
-        "source-study-location-decisions-and-regional-wealth-003-2"
+        "source-study-location-decisions-and-regional-wealth-003-p5-1",
+        "source-study-location-decisions-and-regional-wealth-003-p5-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -139,7 +140,9 @@
       "title": "Silicon Valley",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/004.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-004-1"
+        "source-study-location-decisions-and-regional-wealth-004-p5-1",
+        "source-study-location-decisions-and-regional-wealth-004-p5-2",
+        "source-study-location-decisions-and-regional-wealth-004-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -153,7 +156,9 @@
       "title": "Economy of Hawaii",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/005.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-005-1"
+        "source-study-location-decisions-and-regional-wealth-005-p5-1",
+        "source-study-location-decisions-and-regional-wealth-005-p5-2",
+        "source-study-location-decisions-and-regional-wealth-005-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -167,7 +172,9 @@
       "title": "Housing economics",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/006.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-006-1"
+        "source-study-location-decisions-and-regional-wealth-006-p5-1",
+        "source-study-location-decisions-and-regional-wealth-006-p5-2",
+        "source-study-location-decisions-and-regional-wealth-006-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -181,7 +188,9 @@
       "title": "Sun Belt",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/007.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-007-1"
+        "source-study-location-decisions-and-regional-wealth-007-p5-1",
+        "source-study-location-decisions-and-regional-wealth-007-p5-2",
+        "source-study-location-decisions-and-regional-wealth-007-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -195,8 +204,9 @@
       "title": "Land value capture",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/008.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-008-1",
-        "source-study-location-decisions-and-regional-wealth-008-2"
+        "source-study-location-decisions-and-regional-wealth-008-p5-1",
+        "source-study-location-decisions-and-regional-wealth-008-p5-2",
+        "source-study-location-decisions-and-regional-wealth-008-p5-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -210,7 +220,11 @@
       "title": "Economy of Singapore",
       "markdown": "courses/study-location-decisions-and-regional-wealth/lessons/009.md",
       "sourceIds": [
-        "source-study-location-decisions-and-regional-wealth-009-1"
+        "source-study-location-decisions-and-regional-wealth-009-p5-1",
+        "source-study-location-decisions-and-regional-wealth-009-p5-2",
+        "source-study-location-decisions-and-regional-wealth-009-p5-3",
+        "source-study-location-decisions-and-regional-wealth-009-p5-4",
+        "source-study-location-decisions-and-regional-wealth-009-p5-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-study-location-decisions-and-regional-wealth",
@@ -223,7 +237,26 @@
   "relatedCourseIds": [
     "course-study-how-a-city-earns-its-location"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p5-region-sez-system.png",
+    "shared-assets/p5-region-sez-additionality.png",
+    "shared-assets/p5-region-district-network.png",
+    "shared-assets/p5-region-district-cost.png",
+    "shared-assets/p5-region-corridor-network.png",
+    "shared-assets/p5-region-corridor-cost.png",
+    "shared-assets/p5-region-valley-history.png",
+    "shared-assets/p5-region-valley-network.png",
+    "shared-assets/p5-region-hawaii-visits.png",
+    "shared-assets/p5-region-hawaii-spending.png",
+    "shared-assets/p5-region-housing-elasticity.png",
+    "shared-assets/p5-region-housing-stock.png",
+    "shared-assets/p5-region-sunbelt-growth.png",
+    "shared-assets/p5-region-sunbelt-feedback.png",
+    "shared-assets/p5-region-lvc-mechanism.png",
+    "shared-assets/p5-region-lvc-counterfactual.png",
+    "shared-assets/p5-region-singapore-port.png",
+    "shared-assets/p5-region-singapore-trade.png"
+  ],
   "sources": "courses/study-location-decisions-and-regional-wealth/sources.json",
   "quizzes": "courses/study-location-decisions-and-regional-wealth/quizzes.json",
   "guideId": "discipline-economic-geography"

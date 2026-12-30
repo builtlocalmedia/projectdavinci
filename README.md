@@ -48,3 +48,5 @@ python examples/power-desk/settle.py
 - [Priority 3 Global Finance modernization](PRIORITY3_MODERNIZATION.md) — release scope, original figures, source history and validation.
 
 - [Priority 4 Trade, Logistics & Connectivity modernization](PRIORITY4_MODERNIZATION.md) — scope, teaching figures, source history and validation.
+
+- [Priority 5 Industrial Systems & Manufacturing modernization](PRIORITY5_MODERNIZATION.md) — industrial inputs, production machinery, location economics and enhanced regional case-study graphics.
