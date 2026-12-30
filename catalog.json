@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.16.0",
-  "lastUpdated": "2026-12-30T19:24:42.532+00:00",
+  "catalogVersion": "1.17.0",
+  "lastUpdated": "2026-12-30T20:02:51.832+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -11601,6 +11601,162 @@
       "fileIndex": "courses/geography-of-opportunity/files.json",
       "sha256": "1824d4c44c899c4787a5e070a672f2454c4e1417a83dd29f0bd18003cd6ab059",
       "downloadBytes": 571808
+    },
+    {
+      "id": "course-how-nations-become-wealthy",
+      "title": "How Nations Become Wealthy",
+      "description": "Compare five historical development paths through institutions, energy, productivity, trade and mineral wealth.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-interdisciplinary-studies"
+      ],
+      "subjectIds": [
+        "subject-how-nations-become-wealthy"
+      ],
+      "cover": "shared-assets/id-wealth-dutch-ledger.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 30,
+      "wordCount": 5885,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/how-nations-become-wealthy/course.json",
+      "fileIndex": "courses/how-nations-become-wealthy/files.json",
+      "downloadBytes": 969567,
+      "sha256": "b1682916e2ed2a46c49fa909e1a6cecdf0d8b04f299b6207134d3f3fbd57040b"
+    },
+    {
+      "id": "course-why-great-civilizations-decline",
+      "title": "Why Great Civilizations Decline",
+      "description": "Investigate fiscal capacity, environmental constraints, institutional adaptation and economic stagnation across five historical cases.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-interdisciplinary-studies"
+      ],
+      "subjectIds": [
+        "subject-why-great-civilizations-decline"
+      ],
+      "cover": "shared-assets/id-decline-rome-tax.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 30,
+      "wordCount": 5850,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/why-great-civilizations-decline/course.json",
+      "fileIndex": "courses/why-great-civilizations-decline/files.json",
+      "downloadBytes": 1028957,
+      "sha256": "73e66bd58d1942286b9bd95e6e2ebe3b317688dc4eab89c4c4b6ffce7ca8e273"
+    },
+    {
+      "id": "course-the-hidden-systems-behind-civilization",
+      "title": "The Hidden Systems Behind Civilization",
+      "description": "Follow water, energy, materials, freight and infrastructure finance into everyday urban life.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-interdisciplinary-studies"
+      ],
+      "subjectIds": [
+        "subject-the-hidden-systems-behind-civilization"
+      ],
+      "cover": "shared-assets/id-hidden-001-barriers.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 32,
+      "wordCount": 6388,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/the-hidden-systems-behind-civilization/course.json",
+      "fileIndex": "courses/the-hidden-systems-behind-civilization/files.json",
+      "downloadBytes": 754686,
+      "sha256": "2e805279050b9ec711f11ceca0ffba2053c927d0b93376568d3b4da4be6a1424"
+    },
+    {
+      "id": "course-anatomy-of-a-global-economic-crisis",
+      "title": "Anatomy of a Global Economic Crisis",
+      "description": "Trace mortgage finance, funding markets, trade contagion and sovereign risk through historical crises.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-interdisciplinary-studies"
+      ],
+      "subjectIds": [
+        "subject-anatomy-of-a-global-economic-crisis"
+      ],
+      "cover": "shared-assets/id-crisis-mortgage-pool.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 29,
+      "wordCount": 5603,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/anatomy-of-a-global-economic-crisis/course.json",
+      "fileIndex": "courses/anatomy-of-a-global-economic-crisis/files.json",
+      "downloadBytes": 781066,
+      "sha256": "db5f2147fffbec2b6c73a2f4621e12e78ae43eb828e752b914239bbdf907e758"
+    },
+    {
+      "id": "course-from-geopolitical-event-to-corporate-earnings",
+      "title": "From Geopolitical Event to Corporate Earnings",
+      "description": "Follow documented events through corporate operations and actual company disclosures; distinguish measured effects from attribution.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-interdisciplinary-studies"
+      ],
+      "subjectIds": [
+        "subject-from-geopolitical-event-to-corporate-earnings"
+      ],
+      "cover": "shared-assets/id-earnings-maersk-capacity.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 31,
+      "wordCount": 6109,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/from-geopolitical-event-to-corporate-earnings/course.json",
+      "fileIndex": "courses/from-geopolitical-event-to-corporate-earnings/files.json",
+      "downloadBytes": 852484,
+      "sha256": "819208e6c55830c1ab073281aa0ed66b9972d01a135965878ea8214714ba5fac"
+    },
+    {
+      "id": "course-the-economics-of-strategic-technologies",
+      "title": "The Economics of Strategic Technologies",
+      "description": "Connect fabrication, computation, electricity contracts, productivity and industrial subsidies through capital allocation.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-interdisciplinary-studies"
+      ],
+      "subjectIds": [
+        "subject-the-economics-of-strategic-technologies"
+      ],
+      "cover": "shared-assets/id-tech-fab-cost.png",
+      "chapterCount": 5,
+      "lessonCount": 5,
+      "estimatedMinutes": 24,
+      "wordCount": 4738,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/the-economics-of-strategic-technologies/course.json",
+      "fileIndex": "courses/the-economics-of-strategic-technologies/files.json",
+      "downloadBytes": 623171,
+      "sha256": "83c5b3cb2dd32c740b34efd62e2622c8a8dec4eb5ee3bf3f864e9d1f229e82d1"
     }
   ]
 }

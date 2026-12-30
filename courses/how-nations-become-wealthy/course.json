@@ -1,0 +1,249 @@
+{
+  "id": "course-how-nations-become-wealthy",
+  "title": "How Nations Become Wealthy",
+  "description": "Compare five historical development paths through institutions, energy, productivity, trade and mineral wealth.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-interdisciplinary-studies"
+  ],
+  "subjectIds": [
+    "subject-how-nations-become-wealthy"
+  ],
+  "cover": "shared-assets/id-wealth-dutch-ledger.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 30,
+  "wordCount": 5885,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Trace the causal chain",
+    "method": "Start with the physical process or historical institution. Follow its resource, capital, labor and information flows into observable outcomes. Distinguish evidence, mechanisms, alternative explanations and illustrative calculations.",
+    "example": "A factory’s technical capacity does not determine its profit: utilization, yield, demand, energy and financing jointly shape the result."
+  },
+  "chapters": [
+    {
+      "id": "chapter-how-nations-become-wealthy-001",
+      "title": "The Dutch Republic — How credible contracts made trade scalable",
+      "lessonIds": [
+        "lesson-how-nations-become-wealthy-001"
+      ]
+    },
+    {
+      "id": "chapter-how-nations-become-wealthy-002",
+      "title": "Britain — When energy, wages and invention complemented each other",
+      "lessonIds": [
+        "lesson-how-nations-become-wealthy-002"
+      ]
+    },
+    {
+      "id": "chapter-how-nations-become-wealthy-003",
+      "title": "Japan — The institutions behind postwar catch-up",
+      "lessonIds": [
+        "lesson-how-nations-become-wealthy-003"
+      ]
+    },
+    {
+      "id": "chapter-how-nations-become-wealthy-004",
+      "title": "South Korea — Export discipline and the learning economy",
+      "lessonIds": [
+        "lesson-how-nations-become-wealthy-004"
+      ]
+    },
+    {
+      "id": "chapter-how-nations-become-wealthy-005",
+      "title": "Botswana — Turning finite mineral wealth into durable public capital",
+      "lessonIds": [
+        "lesson-how-nations-become-wealthy-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-how-nations-become-wealthy-001",
+      "title": "The Dutch Republic — How credible contracts made trade scalable",
+      "markdown": "courses/how-nations-become-wealthy/lessons/001.md",
+      "sourceIds": [
+        "source-how-nations-become-wealthy-001-1",
+        "source-how-nations-become-wealthy-001-2",
+        "source-how-nations-become-wealthy-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-nations-become-wealthy",
+      "related": [
+        {
+          "courseId": "course-history-of-commerce-and-credit",
+          "lessonId": "lesson-history-of-commerce-and-credit-001"
+        },
+        {
+          "courseId": "course-atlas-netherlands",
+          "lessonId": "lesson-atlas-netherlands-001"
+        },
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-how-nations-become-wealthy-002",
+      "title": "Britain — When energy, wages and invention complemented each other",
+      "markdown": "courses/how-nations-become-wealthy/lessons/002.md",
+      "sourceIds": [
+        "source-how-nations-become-wealthy-002-1",
+        "source-how-nations-become-wealthy-002-2",
+        "source-how-nations-become-wealthy-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-nations-become-wealthy",
+      "related": [
+        {
+          "courseId": "course-industrial-revolution",
+          "lessonId": "lesson-industrial-revolution-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-history-of-knowledge-and-technology",
+          "lessonId": "lesson-history-of-knowledge-and-technology-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-how-nations-become-wealthy-003",
+      "title": "Japan — The institutions behind postwar catch-up",
+      "markdown": "courses/how-nations-become-wealthy/lessons/003.md",
+      "sourceIds": [
+        "source-how-nations-become-wealthy-003-1",
+        "source-how-nations-become-wealthy-003-2",
+        "source-how-nations-become-wealthy-003-3",
+        "source-how-nations-become-wealthy-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-nations-become-wealthy",
+      "related": [
+        {
+          "courseId": "course-atlas-japan",
+          "lessonId": "lesson-atlas-japan-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-study-who-makes-the-machines",
+          "lessonId": "lesson-study-who-makes-the-machines-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-how-nations-become-wealthy-004",
+      "title": "South Korea — Export discipline and the learning economy",
+      "markdown": "courses/how-nations-become-wealthy/lessons/004.md",
+      "sourceIds": [
+        "source-how-nations-become-wealthy-004-1",
+        "source-how-nations-become-wealthy-004-2",
+        "source-how-nations-become-wealthy-004-3",
+        "source-how-nations-become-wealthy-004-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-nations-become-wealthy",
+      "related": [
+        {
+          "courseId": "course-atlas-south-korea",
+          "lessonId": "lesson-atlas-south-korea-001"
+        },
+        {
+          "courseId": "course-comparative-advantage",
+          "lessonId": "lesson-comparative-advantage-001"
+        },
+        {
+          "courseId": "course-labor-force-participation",
+          "lessonId": "lesson-labor-force-participation-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-how-nations-become-wealthy-005",
+      "title": "Botswana — Turning finite mineral wealth into durable public capital",
+      "markdown": "courses/how-nations-become-wealthy/lessons/005.md",
+      "sourceIds": [
+        "source-how-nations-become-wealthy-005-1",
+        "source-how-nations-become-wealthy-005-2",
+        "source-how-nations-become-wealthy-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-nations-become-wealthy",
+      "related": [
+        {
+          "courseId": "course-resource-curse",
+          "lessonId": "lesson-resource-curse-001"
+        },
+        {
+          "courseId": "course-dutch-disease",
+          "lessonId": "lesson-dutch-disease-001"
+        },
+        {
+          "courseId": "course-sovereign-wealth-funds",
+          "lessonId": "lesson-sovereign-wealth-funds-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-history-of-commerce-and-credit",
+    "course-atlas-netherlands",
+    "course-global-shipping",
+    "course-industrial-revolution",
+    "course-productivity-and-growth",
+    "course-history-of-knowledge-and-technology",
+    "course-atlas-japan",
+    "course-study-who-makes-the-machines",
+    "course-atlas-south-korea",
+    "course-comparative-advantage",
+    "course-labor-force-participation",
+    "course-resource-curse",
+    "course-dutch-disease",
+    "course-sovereign-wealth-funds",
+    "course-why-great-civilizations-decline",
+    "course-the-hidden-systems-behind-civilization",
+    "course-anatomy-of-a-global-economic-crisis",
+    "course-from-geopolitical-event-to-corporate-earnings",
+    "course-the-economics-of-strategic-technologies"
+  ],
+  "assets": [
+    "shared-assets/id-wealth-dutch-ledger.png",
+    "shared-assets/id-wealth-dutch-discount.png",
+    "shared-assets/id-wealth-britain-cost.png",
+    "shared-assets/id-wealth-britain-learning.png",
+    "shared-assets/id-wealth-japan-recovery.png",
+    "shared-assets/id-wealth-japan-learning.png",
+    "shared-assets/id-wealth-korea-employment.png",
+    "shared-assets/id-wealth-korea-discipline.png",
+    "shared-assets/id-wealth-botswana-conversion.png",
+    "shared-assets/id-wealth-botswana-budget.png"
+  ],
+  "sources": "courses/how-nations-become-wealthy/sources.json",
+  "quizzes": "courses/how-nations-become-wealthy/quizzes.json",
+  "guideId": "discipline-interdisciplinary-studies"
+}

@@ -862,6 +862,31 @@
           "lessonId": "lesson-small-modular-reactors-001"
         }
       ]
+    },
+    {
+      "id": "path-interdisciplinary-systems-case-studies",
+      "title": "Interdisciplinary systems case studies",
+      "description": "A suggested sequence linking historical development, shared infrastructure, crises, corporate earnings and strategic technologies.",
+      "steps": [
+        {
+          "courseId": "course-how-nations-become-wealthy"
+        },
+        {
+          "courseId": "course-why-great-civilizations-decline"
+        },
+        {
+          "courseId": "course-the-hidden-systems-behind-civilization"
+        },
+        {
+          "courseId": "course-anatomy-of-a-global-economic-crisis"
+        },
+        {
+          "courseId": "course-from-geopolitical-event-to-corporate-earnings"
+        },
+        {
+          "courseId": "course-the-economics-of-strategic-technologies"
+        }
+      ]
     }
   ]
 }

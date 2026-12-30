@@ -1,0 +1,246 @@
+{
+  "id": "course-the-hidden-systems-behind-civilization",
+  "title": "The Hidden Systems Behind Civilization",
+  "description": "Follow water, energy, materials, freight and infrastructure finance into everyday urban life.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-interdisciplinary-studies"
+  ],
+  "subjectIds": [
+    "subject-the-hidden-systems-behind-civilization"
+  ],
+  "cover": "shared-assets/id-hidden-001-barriers.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 32,
+  "wordCount": 6388,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Trace the causal chain",
+    "method": "Start with the physical process or historical institution. Follow its resource, capital, labor and information flows into observable outcomes. Distinguish evidence, mechanisms, alternative explanations and illustrative calculations.",
+    "example": "A factory’s technical capacity does not determine its profit: utilization, yield, demand, energy and financing jointly shape the result."
+  },
+  "chapters": [
+    {
+      "id": "chapter-the-hidden-systems-behind-civilization-001",
+      "title": "Clean water is a public health system",
+      "lessonIds": [
+        "lesson-the-hidden-systems-behind-civilization-001"
+      ]
+    },
+    {
+      "id": "chapter-the-hidden-systems-behind-civilization-002",
+      "title": "Why water, electricity and heat are one system",
+      "lessonIds": [
+        "lesson-the-hidden-systems-behind-civilization-002"
+      ]
+    },
+    {
+      "id": "chapter-the-hidden-systems-behind-civilization-003",
+      "title": "The material metabolism of a city",
+      "lessonIds": [
+        "lesson-the-hidden-systems-behind-civilization-003"
+      ]
+    },
+    {
+      "id": "chapter-the-hidden-systems-behind-civilization-004",
+      "title": "The freight network that makes shelves possible",
+      "lessonIds": [
+        "lesson-the-hidden-systems-behind-civilization-004"
+      ]
+    },
+    {
+      "id": "chapter-the-hidden-systems-behind-civilization-005",
+      "title": "Who pays to keep civilization working?",
+      "lessonIds": [
+        "lesson-the-hidden-systems-behind-civilization-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-the-hidden-systems-behind-civilization-001",
+      "title": "Clean water is a public health system",
+      "markdown": "courses/the-hidden-systems-behind-civilization/lessons/001.md",
+      "sourceIds": [
+        "source-the-hidden-systems-behind-civilization-001-1",
+        "source-the-hidden-systems-behind-civilization-001-2",
+        "source-the-hidden-systems-behind-civilization-001-3",
+        "source-the-hidden-systems-behind-civilization-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-hidden-systems-behind-civilization",
+      "related": [
+        {
+          "courseId": "course-water-scarcity",
+          "lessonId": "lesson-water-scarcity-001"
+        },
+        {
+          "courseId": "course-freshwater-geopolitics",
+          "lessonId": "lesson-freshwater-geopolitics-001"
+        },
+        {
+          "courseId": "course-study-the-industrial-foundations-of-civilization",
+          "lessonId": "lesson-study-the-industrial-foundations-of-civilization-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-hidden-systems-behind-civilization-002",
+      "title": "Why water, electricity and heat are one system",
+      "markdown": "courses/the-hidden-systems-behind-civilization/lessons/002.md",
+      "sourceIds": [
+        "source-the-hidden-systems-behind-civilization-002-1",
+        "source-the-hidden-systems-behind-civilization-002-2",
+        "source-the-hidden-systems-behind-civilization-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-hidden-systems-behind-civilization",
+      "related": [
+        {
+          "courseId": "course-study-power-from-fuel-to-busbar",
+          "lessonId": "lesson-study-power-from-fuel-to-busbar-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-water-scarcity",
+          "lessonId": "lesson-water-scarcity-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-hidden-systems-behind-civilization-003",
+      "title": "The material metabolism of a city",
+      "markdown": "courses/the-hidden-systems-behind-civilization/lessons/003.md",
+      "sourceIds": [
+        "source-the-hidden-systems-behind-civilization-003-1",
+        "source-the-hidden-systems-behind-civilization-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-hidden-systems-behind-civilization",
+      "related": [
+        {
+          "courseId": "course-study-the-industrial-foundations-of-civilization",
+          "lessonId": "lesson-study-the-industrial-foundations-of-civilization-001"
+        },
+        {
+          "courseId": "course-study-who-makes-the-machines",
+          "lessonId": "lesson-study-who-makes-the-machines-001"
+        },
+        {
+          "courseId": "course-study-how-a-city-earns-its-location",
+          "lessonId": "lesson-study-how-a-city-earns-its-location-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-hidden-systems-behind-civilization-004",
+      "title": "The freight network that makes shelves possible",
+      "markdown": "courses/the-hidden-systems-behind-civilization/lessons/004.md",
+      "sourceIds": [
+        "source-the-hidden-systems-behind-civilization-004-1",
+        "source-the-hidden-systems-behind-civilization-004-2",
+        "source-the-hidden-systems-behind-civilization-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-hidden-systems-behind-civilization",
+      "related": [
+        {
+          "courseId": "course-us-freight-rail",
+          "lessonId": "lesson-us-freight-rail-001"
+        },
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        },
+        {
+          "courseId": "course-study-the-physical-commodity-desk",
+          "lessonId": "lesson-study-the-physical-commodity-desk-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-hidden-systems-behind-civilization-005",
+      "title": "Who pays to keep civilization working?",
+      "markdown": "courses/the-hidden-systems-behind-civilization/lessons/005.md",
+      "sourceIds": [
+        "source-the-hidden-systems-behind-civilization-005-1",
+        "source-the-hidden-systems-behind-civilization-005-2",
+        "source-the-hidden-systems-behind-civilization-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-hidden-systems-behind-civilization",
+      "related": [
+        {
+          "courseId": "course-study-location-decisions-and-regional-wealth",
+          "lessonId": "lesson-study-location-decisions-and-regional-wealth-001"
+        },
+        {
+          "courseId": "course-geography-of-opportunity",
+          "lessonId": "lesson-geography-of-opportunity-001"
+        },
+        {
+          "courseId": "course-study-real-estate-credit-and-leverage",
+          "lessonId": "lesson-study-real-estate-credit-and-leverage-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-water-scarcity",
+    "course-freshwater-geopolitics",
+    "course-study-the-industrial-foundations-of-civilization",
+    "course-study-power-from-fuel-to-busbar",
+    "course-electricity-basics",
+    "course-study-who-makes-the-machines",
+    "course-study-how-a-city-earns-its-location",
+    "course-us-freight-rail",
+    "course-global-shipping",
+    "course-study-the-physical-commodity-desk",
+    "course-study-location-decisions-and-regional-wealth",
+    "course-geography-of-opportunity",
+    "course-study-real-estate-credit-and-leverage",
+    "course-how-nations-become-wealthy",
+    "course-why-great-civilizations-decline",
+    "course-anatomy-of-a-global-economic-crisis",
+    "course-from-geopolitical-event-to-corporate-earnings",
+    "course-the-economics-of-strategic-technologies"
+  ],
+  "assets": [
+    "shared-assets/id-hidden-001-barriers.png",
+    "shared-assets/id-hidden-001-balance.png",
+    "shared-assets/id-hidden-002-energy.png",
+    "shared-assets/id-hidden-002-recovery.png",
+    "shared-assets/id-hidden-003-uses.png",
+    "shared-assets/id-hidden-003-delivered.png",
+    "shared-assets/id-hidden-004-measures.png",
+    "shared-assets/id-hidden-004-transit.png",
+    "shared-assets/id-hidden-005-lifecycle.png",
+    "shared-assets/id-hidden-005-revenue.png"
+  ],
+  "sources": "courses/the-hidden-systems-behind-civilization/sources.json",
+  "quizzes": "courses/the-hidden-systems-behind-civilization/quizzes.json",
+  "guideId": "discipline-interdisciplinary-studies"
+}

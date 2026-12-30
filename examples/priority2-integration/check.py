@@ -54,7 +54,9 @@ for c in cat['courses']:
     p=next(z['markdown'] for z in j(next(c2['manifest'] for c2 in cat['courses'] if c2['id']==l['originalCourseId']))['lessons'] if z['role']=='primary')
     assert body==(ROOT/p).read_bytes(),i
    scopesources.update(u for _,u in links)
-assert seen==set(byid) and scopeseen==set(scopeby) and len(scopeseen)==256 and len(allids)==2096
+assert seen==set(byid) and scopeseen==set(scopeby) and len(scopeseen)==256 and len(allids)>=2096
 assert images=={str(p.relative_to(ROOT)) for p in (ROOT/'shared-assets').glob('p2-*.png')} and len(images)==140
 ret=j('examples/priority2-integration/retired-sources.json');assert len(ret)==len({x['id'] for x in ret}) and not {x['id'] for x in ret}&allactive
 print(f'PASS Priority 2: {len(canon)} originals, {len(led)} synchronized entries, {len(scopeseen)}/256 scoped entries (211 rewritten), {len(images)} original figures, {len(allurls)} distinct URLs; arithmetic, source and body parity')
+
+# Subsequent additive editions may increase the catalog count; 1.17 baseline ledger verifies original identities.

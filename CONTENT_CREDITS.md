@@ -86,3 +86,7 @@ The 74 shared `p5-*.png` teaching graphics are original PDV artwork, reproducibl
 ## Edition 1.16.0 — Priority 6
 
 The 42 shared `p6-*.png` graphics are original PDV teaching visuals. Dated historical observations and source denominators are identified in the individual lessons and track evidence; conceptual diagrams and fictional calculations are distinguished from measured outcomes. Reproducible renderers, review and superseded source records are linked in [Priority 6 modernization](PRIORITY6_MODERNIZATION.md). Previously indexed shared artwork and all Atlas assets are retained.
+
+## Edition 1.17.0 — Interdisciplinary casebooks
+
+The 60 shared `id-*.png` figures are original PDV teaching artwork. Historical observations have identified sources and dates; constructed scenarios and calculations are explicitly illustrative. [Edition review](INTERDISCIPLINARY_EDITION.md) links the reproducible renderers and track evidence. No existing shared assets are removed.

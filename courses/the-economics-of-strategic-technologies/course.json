@@ -1,0 +1,243 @@
+{
+  "id": "course-the-economics-of-strategic-technologies",
+  "title": "The Economics of Strategic Technologies",
+  "description": "Connect fabrication, computation, electricity contracts, productivity and industrial subsidies through capital allocation.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-interdisciplinary-studies"
+  ],
+  "subjectIds": [
+    "subject-the-economics-of-strategic-technologies"
+  ],
+  "cover": "shared-assets/id-tech-fab-cost.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 24,
+  "wordCount": 4738,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Trace the causal chain",
+    "method": "Start with the physical process or historical institution. Follow its resource, capital, labor and information flows into observable outcomes. Distinguish evidence, mechanisms, alternative explanations and illustrative calculations.",
+    "example": "A factory’s technical capacity does not determine its profit: utilization, yield, demand, energy and financing jointly shape the result."
+  },
+  "chapters": [
+    {
+      "id": "chapter-the-economics-of-strategic-technologies-001",
+      "title": "A semiconductor fab is a financial commitment",
+      "lessonIds": [
+        "lesson-the-economics-of-strategic-technologies-001"
+      ]
+    },
+    {
+      "id": "chapter-the-economics-of-strategic-technologies-002",
+      "title": "The accelerator as a rented capital asset",
+      "lessonIds": [
+        "lesson-the-economics-of-strategic-technologies-002"
+      ]
+    },
+    {
+      "id": "chapter-the-economics-of-strategic-technologies-003",
+      "title": "The electricity contract behind a compute campus",
+      "lessonIds": [
+        "lesson-the-economics-of-strategic-technologies-003"
+      ]
+    },
+    {
+      "id": "chapter-the-economics-of-strategic-technologies-004",
+      "title": "From AI tool to measured productivity",
+      "lessonIds": [
+        "lesson-the-economics-of-strategic-technologies-004"
+      ]
+    },
+    {
+      "id": "chapter-the-economics-of-strategic-technologies-005",
+      "title": "How to evaluate a strategic technology subsidy",
+      "lessonIds": [
+        "lesson-the-economics-of-strategic-technologies-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-the-economics-of-strategic-technologies-001",
+      "title": "A semiconductor fab is a financial commitment",
+      "markdown": "courses/the-economics-of-strategic-technologies/lessons/001.md",
+      "sourceIds": [
+        "source-the-economics-of-strategic-technologies-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-economics-of-strategic-technologies",
+      "related": [
+        {
+          "courseId": "course-chip-fabrication",
+          "lessonId": "lesson-chip-fabrication-001"
+        },
+        {
+          "courseId": "course-fabless-business-model",
+          "lessonId": "lesson-fabless-business-model-001"
+        },
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts",
+          "lessonId": "lesson-study-reading-a-company-from-its-accounts-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-economics-of-strategic-technologies-002",
+      "title": "The accelerator as a rented capital asset",
+      "markdown": "courses/the-economics-of-strategic-technologies/lessons/002.md",
+      "sourceIds": [
+        "source-the-economics-of-strategic-technologies-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-economics-of-strategic-technologies",
+      "related": [
+        {
+          "courseId": "course-ai-accelerators",
+          "lessonId": "lesson-ai-accelerators-001"
+        },
+        {
+          "courseId": "course-cloud-infrastructure",
+          "lessonId": "lesson-cloud-infrastructure-001"
+        },
+        {
+          "courseId": "course-study-valuation-across-industries",
+          "lessonId": "lesson-study-valuation-across-industries-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-economics-of-strategic-technologies-003",
+      "title": "The electricity contract behind a compute campus",
+      "markdown": "courses/the-economics-of-strategic-technologies/lessons/003.md",
+      "sourceIds": [
+        "source-the-economics-of-strategic-technologies-003-1",
+        "source-the-economics-of-strategic-technologies-003-2",
+        "source-the-economics-of-strategic-technologies-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-economics-of-strategic-technologies",
+      "related": [
+        {
+          "courseId": "course-ai-electricity-demand",
+          "lessonId": "lesson-ai-electricity-demand-001"
+        },
+        {
+          "courseId": "course-data-center-power-distribution",
+          "lessonId": "lesson-data-center-power-distribution-001"
+        },
+        {
+          "courseId": "course-study-power-from-fuel-to-busbar",
+          "lessonId": "lesson-study-power-from-fuel-to-busbar-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-economics-of-strategic-technologies-004",
+      "title": "From AI tool to measured productivity",
+      "markdown": "courses/the-economics-of-strategic-technologies/lessons/004.md",
+      "sourceIds": [
+        "source-the-economics-of-strategic-technologies-004-1",
+        "source-the-economics-of-strategic-technologies-004-2",
+        "source-the-economics-of-strategic-technologies-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-economics-of-strategic-technologies",
+      "related": [
+        {
+          "courseId": "course-ai-and-employment",
+          "lessonId": "lesson-ai-and-employment-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-ai-agents",
+          "lessonId": "lesson-ai-agents-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-economics-of-strategic-technologies-005",
+      "title": "How to evaluate a strategic technology subsidy",
+      "markdown": "courses/the-economics-of-strategic-technologies/lessons/005.md",
+      "sourceIds": [
+        "source-the-economics-of-strategic-technologies-005-1",
+        "source-the-economics-of-strategic-technologies-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-economics-of-strategic-technologies",
+      "related": [
+        {
+          "courseId": "course-chip-export-controls",
+          "lessonId": "lesson-chip-export-controls-001"
+        },
+        {
+          "courseId": "course-nearshoring-and-reshoring",
+          "lessonId": "lesson-nearshoring-and-reshoring-001"
+        },
+        {
+          "courseId": "course-study-what-a-business-is-worth",
+          "lessonId": "lesson-study-what-a-business-is-worth-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-chip-fabrication",
+    "course-fabless-business-model",
+    "course-study-reading-a-company-from-its-accounts",
+    "course-ai-accelerators",
+    "course-cloud-infrastructure",
+    "course-study-valuation-across-industries",
+    "course-ai-electricity-demand",
+    "course-data-center-power-distribution",
+    "course-study-power-from-fuel-to-busbar",
+    "course-ai-and-employment",
+    "course-productivity-and-growth",
+    "course-ai-agents",
+    "course-chip-export-controls",
+    "course-nearshoring-and-reshoring",
+    "course-study-what-a-business-is-worth",
+    "course-how-nations-become-wealthy",
+    "course-why-great-civilizations-decline",
+    "course-the-hidden-systems-behind-civilization",
+    "course-anatomy-of-a-global-economic-crisis",
+    "course-from-geopolitical-event-to-corporate-earnings"
+  ],
+  "assets": [
+    "shared-assets/id-tech-fab-cost.png",
+    "shared-assets/id-tech-fab-shipments.png",
+    "shared-assets/id-tech-rental-cost.png",
+    "shared-assets/id-tech-ms-depr.png",
+    "shared-assets/id-tech-power-demand.png",
+    "shared-assets/id-tech-power-contract.png",
+    "shared-assets/id-tech-ai-study.png",
+    "shared-assets/id-tech-ai-workflow.png",
+    "shared-assets/id-tech-subsidy-award.png",
+    "shared-assets/id-tech-subsidy-npv.png"
+  ],
+  "sources": "courses/the-economics-of-strategic-technologies/sources.json",
+  "quizzes": "courses/the-economics-of-strategic-technologies/quizzes.json",
+  "guideId": "discipline-interdisciplinary-studies"
+}

@@ -52,3 +52,5 @@ python examples/power-desk/settle.py
 - [Priority 5 Industrial Systems & Manufacturing modernization](PRIORITY5_MODERNIZATION.md) — industrial inputs, production machinery, location economics and enhanced regional case-study graphics.
 
 - [Priority 6 Geopolitics & International Relations modernization](PRIORITY6_MODERNIZATION.md) — geography, regional political economy, international institutions and synchronized interdisciplinary readings.
+
+- [Edition 1.17 interdisciplinary casebooks](INTERDISCIPLINARY_EDITION.md) — six new courses spanning wealth, civilizational decline, infrastructure, financial crises, corporate earnings and strategic technology.

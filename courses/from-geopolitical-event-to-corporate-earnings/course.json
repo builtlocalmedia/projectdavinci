@@ -1,0 +1,240 @@
+{
+  "id": "course-from-geopolitical-event-to-corporate-earnings",
+  "title": "From Geopolitical Event to Corporate Earnings",
+  "description": "Follow documented events through corporate operations and actual company disclosures; distinguish measured effects from attribution.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-interdisciplinary-studies"
+  ],
+  "subjectIds": [
+    "subject-from-geopolitical-event-to-corporate-earnings"
+  ],
+  "cover": "shared-assets/id-earnings-maersk-capacity.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 31,
+  "wordCount": 6109,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Trace the causal chain",
+    "method": "Start with the physical process or historical institution. Follow its resource, capital, labor and information flows into observable outcomes. Distinguish evidence, mechanisms, alternative explanations and illustrative calculations.",
+    "example": "A factory’s technical capacity does not determine its profit: utilization, yield, demand, energy and financing jointly shape the result."
+  },
+  "chapters": [
+    {
+      "id": "chapter-from-geopolitical-event-to-corporate-earnings-001",
+      "title": "Maersk — freight prices during the Red Sea rerouting",
+      "lessonIds": [
+        "lesson-from-geopolitical-event-to-corporate-earnings-001"
+      ]
+    },
+    {
+      "id": "chapter-from-geopolitical-event-to-corporate-earnings-002",
+      "title": "BASF — gas prices, chemicals and industrial margins in 2022",
+      "lessonIds": [
+        "lesson-from-geopolitical-event-to-corporate-earnings-002"
+      ]
+    },
+    {
+      "id": "chapter-from-geopolitical-event-to-corporate-earnings-003",
+      "title": "John Deere — steel costs, tariffs and farm demand in 2018",
+      "lessonIds": [
+        "lesson-from-geopolitical-event-to-corporate-earnings-003"
+      ]
+    },
+    {
+      "id": "chapter-from-geopolitical-event-to-corporate-earnings-004",
+      "title": "NVIDIA — export licensing and the H20 inventory charge",
+      "lessonIds": [
+        "lesson-from-geopolitical-event-to-corporate-earnings-004"
+      ]
+    },
+    {
+      "id": "chapter-from-geopolitical-event-to-corporate-earnings-005",
+      "title": "Airbus — sanctions, currency hedges and supply bottlenecks",
+      "lessonIds": [
+        "lesson-from-geopolitical-event-to-corporate-earnings-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-from-geopolitical-event-to-corporate-earnings-001",
+      "title": "Maersk — freight prices during the Red Sea rerouting",
+      "markdown": "courses/from-geopolitical-event-to-corporate-earnings/lessons/001.md",
+      "sourceIds": [
+        "source-from-geopolitical-event-to-corporate-earnings-001-1",
+        "source-from-geopolitical-event-to-corporate-earnings-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-from-geopolitical-event-to-corporate-earnings",
+      "related": [
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        },
+        {
+          "courseId": "course-study-from-world-events-to-earnings",
+          "lessonId": "lesson-study-from-world-events-to-earnings-001"
+        },
+        {
+          "courseId": "course-study-earnings-quality-and-the-annual-report",
+          "lessonId": "lesson-study-earnings-quality-and-the-annual-report-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-from-geopolitical-event-to-corporate-earnings-002",
+      "title": "BASF — gas prices, chemicals and industrial margins in 2022",
+      "markdown": "courses/from-geopolitical-event-to-corporate-earnings/lessons/002.md",
+      "sourceIds": [
+        "source-from-geopolitical-event-to-corporate-earnings-002-1",
+        "source-from-geopolitical-event-to-corporate-earnings-002-2",
+        "source-from-geopolitical-event-to-corporate-earnings-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-from-geopolitical-event-to-corporate-earnings",
+      "related": [
+        {
+          "courseId": "course-natural-gas-production",
+          "lessonId": "lesson-natural-gas-production-001"
+        },
+        {
+          "courseId": "course-study-from-world-events-to-earnings",
+          "lessonId": "lesson-study-from-world-events-to-earnings-001"
+        },
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts",
+          "lessonId": "lesson-study-reading-a-company-from-its-accounts-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-from-geopolitical-event-to-corporate-earnings-003",
+      "title": "John Deere — steel costs, tariffs and farm demand in 2018",
+      "markdown": "courses/from-geopolitical-event-to-corporate-earnings/lessons/003.md",
+      "sourceIds": [
+        "source-from-geopolitical-event-to-corporate-earnings-003-1",
+        "source-from-geopolitical-event-to-corporate-earnings-003-2",
+        "source-from-geopolitical-event-to-corporate-earnings-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-from-geopolitical-event-to-corporate-earnings",
+      "related": [
+        {
+          "courseId": "course-comparative-advantage",
+          "lessonId": "lesson-comparative-advantage-001"
+        },
+        {
+          "courseId": "course-study-from-world-events-to-earnings",
+          "lessonId": "lesson-study-from-world-events-to-earnings-001"
+        },
+        {
+          "courseId": "course-agricultural-economics",
+          "lessonId": "lesson-agricultural-economics-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-from-geopolitical-event-to-corporate-earnings-004",
+      "title": "NVIDIA — export licensing and the H20 inventory charge",
+      "markdown": "courses/from-geopolitical-event-to-corporate-earnings/lessons/004.md",
+      "sourceIds": [
+        "source-from-geopolitical-event-to-corporate-earnings-004-1",
+        "source-from-geopolitical-event-to-corporate-earnings-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-from-geopolitical-event-to-corporate-earnings",
+      "related": [
+        {
+          "courseId": "course-chip-export-controls",
+          "lessonId": "lesson-chip-export-controls-001"
+        },
+        {
+          "courseId": "course-study-from-world-events-to-earnings",
+          "lessonId": "lesson-study-from-world-events-to-earnings-001"
+        },
+        {
+          "courseId": "course-study-earnings-quality-and-the-annual-report",
+          "lessonId": "lesson-study-earnings-quality-and-the-annual-report-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-from-geopolitical-event-to-corporate-earnings-005",
+      "title": "Airbus — sanctions, currency hedges and supply bottlenecks",
+      "markdown": "courses/from-geopolitical-event-to-corporate-earnings/lessons/005.md",
+      "sourceIds": [
+        "source-from-geopolitical-event-to-corporate-earnings-005-1",
+        "source-from-geopolitical-event-to-corporate-earnings-005-2",
+        "source-from-geopolitical-event-to-corporate-earnings-005-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-from-geopolitical-event-to-corporate-earnings",
+      "related": [
+        {
+          "courseId": "course-foreign-exchange",
+          "lessonId": "lesson-foreign-exchange-001"
+        },
+        {
+          "courseId": "course-study-from-world-events-to-earnings",
+          "lessonId": "lesson-study-from-world-events-to-earnings-001"
+        },
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts",
+          "lessonId": "lesson-study-reading-a-company-from-its-accounts-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-global-shipping",
+    "course-study-from-world-events-to-earnings",
+    "course-study-earnings-quality-and-the-annual-report",
+    "course-natural-gas-production",
+    "course-study-reading-a-company-from-its-accounts",
+    "course-comparative-advantage",
+    "course-agricultural-economics",
+    "course-chip-export-controls",
+    "course-foreign-exchange",
+    "course-how-nations-become-wealthy",
+    "course-why-great-civilizations-decline",
+    "course-the-hidden-systems-behind-civilization",
+    "course-anatomy-of-a-global-economic-crisis",
+    "course-the-economics-of-strategic-technologies"
+  ],
+  "assets": [
+    "shared-assets/id-earnings-maersk-capacity.png",
+    "shared-assets/id-earnings-maersk-ocean.png",
+    "shared-assets/id-earnings-basf-energy.png",
+    "shared-assets/id-earnings-basf-accounts.png",
+    "shared-assets/id-earnings-deere-channels.png",
+    "shared-assets/id-earnings-deere-margin.png",
+    "shared-assets/id-earnings-nvidia-h20.png",
+    "shared-assets/id-earnings-nvidia-gross.png",
+    "shared-assets/id-earnings-airbus-fx.png",
+    "shared-assets/id-earnings-airbus-results.png"
+  ],
+  "sources": "courses/from-geopolitical-event-to-corporate-earnings/sources.json",
+  "quizzes": "courses/from-geopolitical-event-to-corporate-earnings/quizzes.json",
+  "guideId": "discipline-interdisciplinary-studies"
+}

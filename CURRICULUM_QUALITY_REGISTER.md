@@ -533,3 +533,14 @@ Each link opens the package manifest. The stable ID is the link label; rows are 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [course-human-decision-making-and-behavioral-economics](courses/human-decision-making-and-behavioral-economics/course.json) | Human Decision-Making & Behavioral Economics | 1.0.0 | U | U | U | U | U | U | U | U | — |
 
+
+### Interdisciplinary studies (6)
+
+| Course ID | Title | Version | Scope | R | Wrt | G | F | E | V | Pub | Evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [course-how-nations-become-wealthy](courses/how-nations-become-wealthy/course.json) | How Nations Become Wealthy | 1.0.0 | P | W | W | W | W | W | P | W | [Edition 1.17 review](./INTERDISCIPLINARY_EDITION.md) (5 new chapters, 10 original graphics) |
+| [course-why-great-civilizations-decline](courses/why-great-civilizations-decline/course.json) | Why Great Civilizations Decline | 1.0.0 | P | W | W | W | W | W | P | W | [Edition 1.17 review](./INTERDISCIPLINARY_EDITION.md) (5 new chapters, 10 original graphics) |
+| [course-the-hidden-systems-behind-civilization](courses/the-hidden-systems-behind-civilization/course.json) | The Hidden Systems Behind Civilization | 1.0.0 | P | W | W | W | W | W | P | W | [Edition 1.17 review](./INTERDISCIPLINARY_EDITION.md) (5 new chapters, 10 original graphics) |
+| [course-anatomy-of-a-global-economic-crisis](courses/anatomy-of-a-global-economic-crisis/course.json) | Anatomy of a Global Economic Crisis | 1.0.0 | P | W | W | W | W | W | P | W | [Edition 1.17 review](./INTERDISCIPLINARY_EDITION.md) (5 new chapters, 10 original graphics) |
+| [course-from-geopolitical-event-to-corporate-earnings](courses/from-geopolitical-event-to-corporate-earnings/course.json) | From Geopolitical Event to Corporate Earnings | 1.0.0 | P | W | W | W | W | W | P | W | [Edition 1.17 review](./INTERDISCIPLINARY_EDITION.md) (5 new chapters, 10 original graphics) |
+| [course-the-economics-of-strategic-technologies](courses/the-economics-of-strategic-technologies/course.json) | The Economics of Strategic Technologies | 1.0.0 | P | W | W | W | W | W | P | W | [Edition 1.17 review](./INTERDISCIPLINARY_EDITION.md) (5 new chapters, 10 original graphics) |

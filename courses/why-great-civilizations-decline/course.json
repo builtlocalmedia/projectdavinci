@@ -1,0 +1,243 @@
+{
+  "id": "course-why-great-civilizations-decline",
+  "title": "Why Great Civilizations Decline",
+  "description": "Investigate fiscal capacity, environmental constraints, institutional adaptation and economic stagnation across five historical cases.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-interdisciplinary-studies"
+  ],
+  "subjectIds": [
+    "subject-why-great-civilizations-decline"
+  ],
+  "cover": "shared-assets/id-decline-rome-tax.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 30,
+  "wordCount": 5850,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Trace the causal chain",
+    "method": "Start with the physical process or historical institution. Follow its resource, capital, labor and information flows into observable outcomes. Distinguish evidence, mechanisms, alternative explanations and illustrative calculations.",
+    "example": "A factory’s technical capacity does not determine its profit: utilization, yield, demand, energy and financing jointly shape the result."
+  },
+  "chapters": [
+    {
+      "id": "chapter-why-great-civilizations-decline-001",
+      "title": "Western Rome — Why a smaller tax base changed everything",
+      "lessonIds": [
+        "lesson-why-great-civilizations-decline-001"
+      ]
+    },
+    {
+      "id": "chapter-why-great-civilizations-decline-002",
+      "title": "The Classic Maya — Drought, political fragmentation and unequal adaptation",
+      "lessonIds": [
+        "lesson-why-great-civilizations-decline-002"
+      ]
+    },
+    {
+      "id": "chapter-why-great-civilizations-decline-003",
+      "title": "Angkor — The vulnerability of an adapted water network",
+      "lessonIds": [
+        "lesson-why-great-civilizations-decline-003"
+      ]
+    },
+    {
+      "id": "chapter-why-great-civilizations-decline-004",
+      "title": "Ottoman finance — When debt reduced the room for reform",
+      "lessonIds": [
+        "lesson-why-great-civilizations-decline-004"
+      ]
+    },
+    {
+      "id": "chapter-why-great-civilizations-decline-005",
+      "title": "The Soviet Union — When extensive growth stopped delivering",
+      "lessonIds": [
+        "lesson-why-great-civilizations-decline-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-why-great-civilizations-decline-001",
+      "title": "Western Rome — Why a smaller tax base changed everything",
+      "markdown": "courses/why-great-civilizations-decline/lessons/001.md",
+      "sourceIds": [
+        "source-why-great-civilizations-decline-001-1",
+        "source-why-great-civilizations-decline-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-why-great-civilizations-decline",
+      "related": [
+        {
+          "courseId": "course-roman-republic-and-empire",
+          "lessonId": "lesson-roman-republic-and-empire-001"
+        },
+        {
+          "courseId": "course-byzantine-empire",
+          "lessonId": "lesson-byzantine-empire-001"
+        },
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-why-great-civilizations-decline-002",
+      "title": "The Classic Maya — Drought, political fragmentation and unequal adaptation",
+      "markdown": "courses/why-great-civilizations-decline/lessons/002.md",
+      "sourceIds": [
+        "source-why-great-civilizations-decline-002-1",
+        "source-why-great-civilizations-decline-002-2",
+        "source-why-great-civilizations-decline-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-why-great-civilizations-decline",
+      "related": [
+        {
+          "courseId": "course-water-scarcity",
+          "lessonId": "lesson-water-scarcity-001"
+        },
+        {
+          "courseId": "course-agricultural-economics",
+          "lessonId": "lesson-agricultural-economics-001"
+        },
+        {
+          "courseId": "course-complex-systems",
+          "lessonId": "lesson-complex-systems-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-why-great-civilizations-decline-003",
+      "title": "Angkor — The vulnerability of an adapted water network",
+      "markdown": "courses/why-great-civilizations-decline/lessons/003.md",
+      "sourceIds": [
+        "source-why-great-civilizations-decline-003-1",
+        "source-why-great-civilizations-decline-003-2",
+        "source-why-great-civilizations-decline-003-3",
+        "source-why-great-civilizations-decline-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-why-great-civilizations-decline",
+      "related": [
+        {
+          "courseId": "course-water-scarcity",
+          "lessonId": "lesson-water-scarcity-001"
+        },
+        {
+          "courseId": "course-study-how-a-city-earns-its-location",
+          "lessonId": "lesson-study-how-a-city-earns-its-location-001"
+        },
+        {
+          "courseId": "course-complex-systems",
+          "lessonId": "lesson-complex-systems-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-why-great-civilizations-decline-004",
+      "title": "Ottoman finance — When debt reduced the room for reform",
+      "markdown": "courses/why-great-civilizations-decline/lessons/004.md",
+      "sourceIds": [
+        "source-why-great-civilizations-decline-004-1",
+        "source-why-great-civilizations-decline-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-why-great-civilizations-decline",
+      "related": [
+        {
+          "courseId": "course-ottoman-empire",
+          "lessonId": "lesson-ottoman-empire-001"
+        },
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        },
+        {
+          "courseId": "course-history-of-commerce-and-credit",
+          "lessonId": "lesson-history-of-commerce-and-credit-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-why-great-civilizations-decline-005",
+      "title": "The Soviet Union — When extensive growth stopped delivering",
+      "markdown": "courses/why-great-civilizations-decline/lessons/005.md",
+      "sourceIds": [
+        "source-why-great-civilizations-decline-005-1",
+        "source-why-great-civilizations-decline-005-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-why-great-civilizations-decline",
+      "related": [
+        {
+          "courseId": "course-soviet-collapse",
+          "lessonId": "lesson-soviet-collapse-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-inflation-and-deflation",
+          "lessonId": "lesson-inflation-and-deflation-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-roman-republic-and-empire",
+    "course-byzantine-empire",
+    "course-sovereign-debt",
+    "course-water-scarcity",
+    "course-agricultural-economics",
+    "course-complex-systems",
+    "course-study-how-a-city-earns-its-location",
+    "course-ottoman-empire",
+    "course-history-of-commerce-and-credit",
+    "course-soviet-collapse",
+    "course-productivity-and-growth",
+    "course-inflation-and-deflation",
+    "course-how-nations-become-wealthy",
+    "course-the-hidden-systems-behind-civilization",
+    "course-anatomy-of-a-global-economic-crisis",
+    "course-from-geopolitical-event-to-corporate-earnings",
+    "course-the-economics-of-strategic-technologies"
+  ],
+  "assets": [
+    "shared-assets/id-decline-rome-tax.png",
+    "shared-assets/id-decline-rome-feedback.png",
+    "shared-assets/id-decline-maya-rainfall.png",
+    "shared-assets/id-decline-maya-chain.png",
+    "shared-assets/id-decline-angkor-history.png",
+    "shared-assets/id-decline-angkor-feedback.png",
+    "shared-assets/id-decline-ottoman-history.png",
+    "shared-assets/id-decline-ottoman-budget.png",
+    "shared-assets/id-decline-soviet-returns.png",
+    "shared-assets/id-decline-soviet-feedback.png"
+  ],
+  "sources": "courses/why-great-civilizations-decline/sources.json",
+  "quizzes": "courses/why-great-civilizations-decline/quizzes.json",
+  "guideId": "discipline-interdisciplinary-studies"
+}

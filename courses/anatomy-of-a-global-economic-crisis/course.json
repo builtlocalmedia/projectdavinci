@@ -1,0 +1,222 @@
+{
+  "id": "course-anatomy-of-a-global-economic-crisis",
+  "title": "Anatomy of a Global Economic Crisis",
+  "description": "Trace mortgage finance, funding markets, trade contagion and sovereign risk through historical crises.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-interdisciplinary-studies"
+  ],
+  "subjectIds": [
+    "subject-anatomy-of-a-global-economic-crisis"
+  ],
+  "cover": "shared-assets/id-crisis-mortgage-pool.png",
+  "chapterCount": 5,
+  "lessonCount": 5,
+  "estimatedMinutes": 29,
+  "wordCount": 5603,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Trace the causal chain",
+    "method": "Start with the physical process or historical institution. Follow its resource, capital, labor and information flows into observable outcomes. Distinguish evidence, mechanisms, alternative explanations and illustrative calculations.",
+    "example": "A factory’s technical capacity does not determine its profit: utilization, yield, demand, energy and financing jointly shape the result."
+  },
+  "chapters": [
+    {
+      "id": "chapter-anatomy-of-a-global-economic-crisis-001",
+      "title": "The mortgage becomes a global asset — 2004–2007",
+      "lessonIds": [
+        "lesson-anatomy-of-a-global-economic-crisis-001"
+      ]
+    },
+    {
+      "id": "chapter-anatomy-of-a-global-economic-crisis-002",
+      "title": "When money markets stopped rolling — 2008",
+      "lessonIds": [
+        "lesson-anatomy-of-a-global-economic-crisis-002"
+      ]
+    },
+    {
+      "id": "chapter-anatomy-of-a-global-economic-crisis-003",
+      "title": "From Wall Street to factory orders — the Great Trade Collapse",
+      "lessonIds": [
+        "lesson-anatomy-of-a-global-economic-crisis-003"
+      ]
+    },
+    {
+      "id": "chapter-anatomy-of-a-global-economic-crisis-004",
+      "title": "A currency union meets a banking crisis — Ireland and the euro",
+      "lessonIds": [
+        "lesson-anatomy-of-a-global-economic-crisis-004"
+      ]
+    },
+    {
+      "id": "chapter-anatomy-of-a-global-economic-crisis-005",
+      "title": "Two crises, different mechanisms — 2008 and 2020",
+      "lessonIds": [
+        "lesson-anatomy-of-a-global-economic-crisis-005"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-anatomy-of-a-global-economic-crisis-001",
+      "title": "The mortgage becomes a global asset — 2004–2007",
+      "markdown": "courses/anatomy-of-a-global-economic-crisis/lessons/001.md",
+      "sourceIds": [
+        "source-anatomy-of-a-global-economic-crisis-001-1",
+        "source-anatomy-of-a-global-economic-crisis-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-anatomy-of-a-global-economic-crisis",
+      "related": [
+        {
+          "courseId": "course-banking-crises",
+          "lessonId": "lesson-banking-crises-001"
+        },
+        {
+          "courseId": "course-study-real-estate-credit-and-leverage",
+          "lessonId": "lesson-study-real-estate-credit-and-leverage-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-anatomy-of-a-global-economic-crisis-002",
+      "title": "When money markets stopped rolling — 2008",
+      "markdown": "courses/anatomy-of-a-global-economic-crisis/lessons/002.md",
+      "sourceIds": [
+        "source-anatomy-of-a-global-economic-crisis-002-1",
+        "source-anatomy-of-a-global-economic-crisis-002-2",
+        "source-anatomy-of-a-global-economic-crisis-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-anatomy-of-a-global-economic-crisis",
+      "related": [
+        {
+          "courseId": "course-study-rates-and-the-global-cycle",
+          "lessonId": "lesson-study-rates-and-the-global-cycle-001"
+        },
+        {
+          "courseId": "course-bank-money-creation",
+          "lessonId": "lesson-bank-money-creation-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-anatomy-of-a-global-economic-crisis-003",
+      "title": "From Wall Street to factory orders — the Great Trade Collapse",
+      "markdown": "courses/anatomy-of-a-global-economic-crisis/lessons/003.md",
+      "sourceIds": [
+        "source-anatomy-of-a-global-economic-crisis-003-1",
+        "source-anatomy-of-a-global-economic-crisis-003-2",
+        "source-anatomy-of-a-global-economic-crisis-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-anatomy-of-a-global-economic-crisis",
+      "related": [
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        },
+        {
+          "courseId": "course-study-rates-and-the-global-cycle",
+          "lessonId": "lesson-study-rates-and-the-global-cycle-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-anatomy-of-a-global-economic-crisis-004",
+      "title": "A currency union meets a banking crisis — Ireland and the euro",
+      "markdown": "courses/anatomy-of-a-global-economic-crisis/lessons/004.md",
+      "sourceIds": [
+        "source-anatomy-of-a-global-economic-crisis-004-1",
+        "source-anatomy-of-a-global-economic-crisis-004-2",
+        "source-anatomy-of-a-global-economic-crisis-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-anatomy-of-a-global-economic-crisis",
+      "related": [
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        },
+        {
+          "courseId": "course-europe",
+          "lessonId": "lesson-europe-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-anatomy-of-a-global-economic-crisis-005",
+      "title": "Two crises, different mechanisms — 2008 and 2020",
+      "markdown": "courses/anatomy-of-a-global-economic-crisis/lessons/005.md",
+      "sourceIds": [
+        "source-anatomy-of-a-global-economic-crisis-005-1",
+        "source-anatomy-of-a-global-economic-crisis-005-2",
+        "source-anatomy-of-a-global-economic-crisis-005-3",
+        "source-anatomy-of-a-global-economic-crisis-005-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-anatomy-of-a-global-economic-crisis",
+      "related": [
+        {
+          "courseId": "course-monetary-policy",
+          "lessonId": "lesson-monetary-policy-001"
+        },
+        {
+          "courseId": "course-quantitative-easing-and-tightening",
+          "lessonId": "lesson-quantitative-easing-and-tightening-001"
+        }
+      ],
+      "sourceCategory": "Interdisciplinary studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-banking-crises",
+    "course-study-real-estate-credit-and-leverage",
+    "course-study-rates-and-the-global-cycle",
+    "course-bank-money-creation",
+    "course-global-shipping",
+    "course-sovereign-debt",
+    "course-europe",
+    "course-monetary-policy",
+    "course-quantitative-easing-and-tightening",
+    "course-how-nations-become-wealthy",
+    "course-why-great-civilizations-decline",
+    "course-the-hidden-systems-behind-civilization",
+    "course-from-geopolitical-event-to-corporate-earnings",
+    "course-the-economics-of-strategic-technologies"
+  ],
+  "assets": [
+    "shared-assets/id-crisis-mortgage-pool.png",
+    "shared-assets/id-crisis-tranche-loss.png",
+    "shared-assets/id-crisis-rollover-gap.png",
+    "shared-assets/id-crisis-funding-loop.png",
+    "shared-assets/id-crisis-trade-collapse.png",
+    "shared-assets/id-crisis-inventory-orders.png",
+    "shared-assets/id-crisis-sovereign-ratio.png",
+    "shared-assets/id-crisis-sovereign-loop.png",
+    "shared-assets/id-crisis-pandemic-cash.png",
+    "shared-assets/id-crisis-recession-duration.png"
+  ],
+  "sources": "courses/anatomy-of-a-global-economic-crisis/sources.json",
+  "quizzes": "courses/anatomy-of-a-global-economic-crisis/quizzes.json",
+  "guideId": "discipline-interdisciplinary-studies"
+}
