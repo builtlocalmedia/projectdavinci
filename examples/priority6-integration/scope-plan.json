@@ -1,0 +1,525 @@
+{
+  "baseline": "6ce0239b5aeded8aa3f4675f407dfff10b1dbc59",
+  "scopeCourseIds": [
+    "course-africa",
+    "course-arctic",
+    "course-china",
+    "course-cuba",
+    "course-europe",
+    "course-geography-of-power",
+    "course-geography-of-power-short",
+    "course-greenland",
+    "course-india",
+    "course-mexico",
+    "course-middle-east",
+    "course-north-korea",
+    "course-russia",
+    "course-south-america",
+    "course-taiwan",
+    "course-united-states"
+  ],
+  "scopeEntries": [
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-001",
+      "origin": "lesson-geography-of-power-001",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-002",
+      "origin": "lesson-geography-of-power-002",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-003",
+      "origin": "lesson-geography-of-power-003",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-004",
+      "origin": "lesson-geography-of-power-004",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-005",
+      "origin": "lesson-geography-of-power-005",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-006",
+      "origin": "lesson-geography-of-power-006",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-007",
+      "origin": "lesson-geography-of-power-007",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power",
+      "lessonId": "lesson-geography-of-power-008",
+      "origin": "lesson-geography-of-power-008",
+      "role": "chapter",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-geography-of-power-short",
+      "lessonId": "lesson-geography-of-power-short-001",
+      "origin": "course-geography-of-power-short",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-geography-of-power-short",
+      "lessonId": "lesson-geography-of-power-short-002",
+      "origin": "course-shipping-lanes",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-geography-of-power-short",
+      "lessonId": "lesson-geography-of-power-short-003",
+      "origin": "course-sea-power",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-geography-of-power-short",
+      "lessonId": "lesson-geography-of-power-short-004",
+      "origin": "course-path-dependence",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-united-states",
+      "lessonId": "lesson-united-states-001",
+      "origin": "course-united-states",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-united-states",
+      "lessonId": "lesson-united-states-002",
+      "origin": "course-geography-of-power-short",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-united-states",
+      "lessonId": "lesson-united-states-003",
+      "origin": "course-us-freight-rail",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-united-states",
+      "lessonId": "lesson-united-states-004",
+      "origin": "course-reserve-currencies",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-china",
+      "lessonId": "lesson-china-001",
+      "origin": "course-china",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-china",
+      "lessonId": "lesson-china-002",
+      "origin": "course-strait-of-malacca",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-china",
+      "lessonId": "lesson-china-003",
+      "origin": "course-china-semiconductor-industry",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-china",
+      "lessonId": "lesson-china-004",
+      "origin": "course-china-demographics",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-russia",
+      "lessonId": "lesson-russia-001",
+      "origin": "course-russia",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-russia",
+      "lessonId": "lesson-russia-002",
+      "origin": "course-gas-pipelines",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-russia",
+      "lessonId": "lesson-russia-003",
+      "origin": "course-european-energy-security",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-russia",
+      "lessonId": "lesson-russia-004",
+      "origin": "course-economic-sanctions",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-cuba",
+      "lessonId": "lesson-cuba-001",
+      "origin": "course-cuba",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-cuba",
+      "lessonId": "lesson-cuba-002",
+      "origin": "course-oil-markets",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-cuba",
+      "lessonId": "lesson-cuba-003",
+      "origin": "course-black-start",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-cuba",
+      "lessonId": "lesson-cuba-004",
+      "origin": "course-economic-sanctions",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-north-korea",
+      "lessonId": "lesson-north-korea-001",
+      "origin": "course-north-korea",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-north-korea",
+      "lessonId": "lesson-north-korea-002",
+      "origin": "course-economic-sanctions",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-north-korea",
+      "lessonId": "lesson-north-korea-003",
+      "origin": "course-china",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-north-korea",
+      "lessonId": "lesson-north-korea-004",
+      "origin": "course-drone-warfare-history",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-mexico",
+      "lessonId": "lesson-mexico-001",
+      "origin": "course-mexico",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-mexico",
+      "lessonId": "lesson-mexico-002",
+      "origin": "course-nearshoring-and-reshoring",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-mexico",
+      "lessonId": "lesson-mexico-003",
+      "origin": "course-just-in-time-manufacturing",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-mexico",
+      "lessonId": "lesson-mexico-004",
+      "origin": "course-tariffs",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-south-america",
+      "lessonId": "lesson-south-america-001",
+      "origin": "course-south-america",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-south-america",
+      "lessonId": "lesson-south-america-002",
+      "origin": "course-ports",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-south-america",
+      "lessonId": "lesson-south-america-003",
+      "origin": "course-grain-exporters",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-south-america",
+      "lessonId": "lesson-south-america-004",
+      "origin": "course-resource-curse",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-europe",
+      "lessonId": "lesson-europe-001",
+      "origin": "course-europe",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-europe",
+      "lessonId": "lesson-europe-002",
+      "origin": "course-european-energy-security",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-europe",
+      "lessonId": "lesson-europe-003",
+      "origin": "course-power-markets",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-europe",
+      "lessonId": "lesson-europe-004",
+      "origin": "course-nato-collective-defense",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-middle-east",
+      "lessonId": "lesson-middle-east-001",
+      "origin": "course-middle-east",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-middle-east",
+      "lessonId": "lesson-middle-east-002",
+      "origin": "course-strait-of-hormuz",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-middle-east",
+      "lessonId": "lesson-middle-east-003",
+      "origin": "course-liquefied-natural-gas",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-middle-east",
+      "lessonId": "lesson-middle-east-004",
+      "origin": "course-quantitative-easing-and-tightening",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-india",
+      "lessonId": "lesson-india-001",
+      "origin": "course-india",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-india",
+      "lessonId": "lesson-india-002",
+      "origin": "course-oil-markets",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-india",
+      "lessonId": "lesson-india-003",
+      "origin": "course-strait-of-malacca",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-india",
+      "lessonId": "lesson-india-004",
+      "origin": "course-foreign-exchange",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-africa",
+      "lessonId": "lesson-africa-001",
+      "origin": "course-africa",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-africa",
+      "lessonId": "lesson-africa-002",
+      "origin": "course-ports",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-africa",
+      "lessonId": "lesson-africa-003",
+      "origin": "course-water-scarcity",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-africa",
+      "lessonId": "lesson-africa-004",
+      "origin": "course-africa-population",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-arctic",
+      "lessonId": "lesson-arctic-001",
+      "origin": "course-arctic",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-arctic",
+      "lessonId": "lesson-arctic-002",
+      "origin": "course-shipping-lanes",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-arctic",
+      "lessonId": "lesson-arctic-003",
+      "origin": "course-marine-insurance-and-freight",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-arctic",
+      "lessonId": "lesson-arctic-004",
+      "origin": "course-greenland",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-taiwan",
+      "lessonId": "lesson-taiwan-001",
+      "origin": "course-taiwan",
+      "role": "primary",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-taiwan",
+      "lessonId": "lesson-taiwan-002",
+      "origin": "course-tsmc-samsung-intel",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-taiwan",
+      "lessonId": "lesson-taiwan-003",
+      "origin": "course-advanced-packaging",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-taiwan",
+      "lessonId": "lesson-taiwan-004",
+      "origin": "course-strait-of-malacca",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-greenland",
+      "lessonId": "lesson-greenland-001",
+      "origin": "course-greenland",
+      "role": "primary",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-greenland",
+      "lessonId": "lesson-greenland-002",
+      "origin": "course-arctic",
+      "role": "connection",
+      "rewrite": true
+    },
+    {
+      "courseId": "course-greenland",
+      "lessonId": "lesson-greenland-003",
+      "origin": "course-rare-earths",
+      "role": "connection",
+      "rewrite": false
+    },
+    {
+      "courseId": "course-greenland",
+      "lessonId": "lesson-greenland-004",
+      "origin": "course-us-overseas-bases",
+      "role": "connection",
+      "rewrite": true
+    }
+  ],
+  "origins": [
+    "course-africa",
+    "course-africa-population",
+    "course-arctic",
+    "course-china-demographics",
+    "course-grain-exporters",
+    "course-greenland",
+    "course-india",
+    "course-middle-east",
+    "course-nato-collective-defense",
+    "course-north-korea",
+    "course-south-america",
+    "course-united-states",
+    "course-us-overseas-bases",
+    "lesson-geography-of-power-001",
+    "lesson-geography-of-power-002",
+    "lesson-geography-of-power-003",
+    "lesson-geography-of-power-004",
+    "lesson-geography-of-power-005",
+    "lesson-geography-of-power-006",
+    "lesson-geography-of-power-007",
+    "lesson-geography-of-power-008"
+  ],
+  "synchronizeExisting": [
+    "lesson-cuba-003"
+  ]
+}

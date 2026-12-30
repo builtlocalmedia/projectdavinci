@@ -3,7 +3,7 @@
   "title": "Africa population",
   "description": "Youthful age structures can sustain growth even as fertility declines.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4186,
+  "estimatedMinutes": 23,
+  "wordCount": 4581,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Africa population",
       "markdown": "courses/africa-population/lessons/001.md",
       "sourceIds": [
-        "source-africa-population-001",
-        "source-africa-population-001-reading-1"
+        "source-africa-population-001-p6-1",
+        "source-africa-population-001-p6-2",
+        "source-africa-population-001-p6-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-africa-population",
@@ -76,9 +77,10 @@
       "title": "Africa",
       "markdown": "courses/africa-population/lessons/004.md",
       "sourceIds": [
-        "source-africa-population-004",
-        "source-africa-population-004-reading-1",
-        "source-africa-population-004-reading-2"
+        "source-africa-population-004-p6-1",
+        "source-africa-population-004-p6-2",
+        "source-africa-population-004-p6-3",
+        "source-africa-population-004-p6-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-africa",
@@ -94,7 +96,10 @@
     "course-labor-force-participation"
   ],
   "assets": [
-    "shared-assets/pdv-11.png"
+    "shared-assets/p6-conn-africa-growth.png",
+    "shared-assets/p6-conn-africa-cohort.png",
+    "shared-assets/p6-region-af-border.png",
+    "shared-assets/p6-region-af-gains.png"
   ],
   "sources": "courses/africa-population/sources.json",
   "quizzes": "courses/africa-population/quizzes.json",

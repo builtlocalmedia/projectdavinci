@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/united-states/course.json",
-    "bytes": 3538,
-    "sha256": "fe8bc3f382acc23fbff3e6ea111ecfe24b4f8bea60195af859ac4129474d48df"
+    "bytes": 3593,
+    "sha256": "fb210bd2715adf54df16d562339b5a944f4223334f0dfa501ae009af3dfab42c"
   },
   {
     "path": "courses/united-states/lessons/001.md",
-    "bytes": 6969,
-    "sha256": "30bf83c0e067a8d7c1af82d9941f36faf125bd406ac84a16cc2323a6f2583b64"
+    "bytes": 8407,
+    "sha256": "8ea71f77e28a5fdf8d94df8ba61f3cd96aece3b9bd39c1ad8021f0f7c235a542"
   },
   {
     "path": "courses/united-states/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/united-states/sources.json",
-    "bytes": 2710,
-    "sha256": "5e9e6bcde05b34b06867428979a5b7f6150ba4dc5a1cde40a8dd4f361da0f135"
+    "bytes": 2887,
+    "sha256": "94f5621f7bfcb3ff7d1850e2f7d8477b683aa2cb9bcd349591875b16df86efad"
   },
   {
     "path": "shared-assets/p3-macro-reserve-cover.png",
@@ -65,8 +65,13 @@
     "sha256": "a78437ccfecf8f1d5bdf86a6c147942fae752371af422beb63b96fc6bff4edad"
   },
   {
-    "path": "shared-assets/pdv-1.png",
-    "bytes": 60759,
-    "sha256": "04778cb7573f190741b63712d034fcb1f410a5def6264eb8cd816bf4775f402f"
+    "path": "shared-assets/p6-region-us-barges.png",
+    "bytes": 72573,
+    "sha256": "ba371c42b7fab25b39dee0f19545ff2382cb990e221b6a228470dcb66feb8860"
+  },
+  {
+    "path": "shared-assets/p6-region-us-netback.png",
+    "bytes": 71185,
+    "sha256": "3c4235f3c4d15f5f72be126d1ad2721142c5858a375be72eb3256d867478cfcf"
   }
 ]

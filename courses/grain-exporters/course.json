@@ -3,7 +3,7 @@
   "title": "Grain exporters",
   "description": "Exportable surplus equals supply remaining after domestic use and stock decisions.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3891,
+  "estimatedMinutes": 21,
+  "wordCount": 4112,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,10 @@
       "title": "Grain exporters",
       "markdown": "courses/grain-exporters/lessons/001.md",
       "sourceIds": [
-        "source-grain-exporters-001",
-        "source-grain-exporters-001-reading-1",
-        "source-grain-exporters-001-reading-2"
+        "source-grain-exporters-001-p6-1",
+        "source-grain-exporters-001-p6-2",
+        "source-grain-exporters-001-p6-3",
+        "source-grain-exporters-001-p6-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-exporters",
@@ -98,13 +99,14 @@
     "course-aquifer-depletion"
   ],
   "assets": [
-    "shared-assets/pdv-271.png",
     "shared-assets/p1final-food-grain-crush.png",
     "shared-assets/p1final-food-grain-stock.png",
     "shared-assets/p4-external-ukraine-chain.png",
     "shared-assets/p4-external-ukraine-price.png",
     "shared-assets/p4-ship-turkish-map.png",
-    "shared-assets/p4-ship-turkish-flow.png"
+    "shared-assets/p4-ship-turkish-flow.png",
+    "shared-assets/p6-conn-grain-balance.png",
+    "shared-assets/p6-conn-grain-exposure.png"
   ],
   "sources": "courses/grain-exporters/sources.json",
   "quizzes": "courses/grain-exporters/quizzes.json",

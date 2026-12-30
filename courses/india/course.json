@@ -3,7 +3,7 @@
   "title": "India",
   "description": "India straddles routes between the Gulf and East Asia while importing much of its crude.",
   "kind": "short-course",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4101,
+  "estimatedMinutes": 22,
+  "wordCount": 4239,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,8 @@
       "title": "India",
       "markdown": "courses/india/lessons/001.md",
       "sourceIds": [
-        "source-india-001",
-        "source-india-001-reading-1",
-        "source-india-001-reading-2"
+        "source-india-001-p6-1",
+        "source-india-001-p6-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-india",
@@ -97,13 +96,14 @@
     "course-taiwan"
   ],
   "assets": [
-    "shared-assets/pdv-10.png",
     "shared-assets/p1-energy-oil-market-chain.png",
     "shared-assets/p1-energy-oil-market-balance.png",
     "shared-assets/p1final-root-fx-chain.png",
     "shared-assets/p1final-root-fx-margin.png",
     "shared-assets/p4-ship-malacca-map.png",
-    "shared-assets/p4-ship-malacca-oil.png"
+    "shared-assets/p4-ship-malacca-oil.png",
+    "shared-assets/p6-region-in-origin.png",
+    "shared-assets/p6-region-in-invoice.png"
   ],
   "sources": "courses/india/sources.json",
   "quizzes": "courses/india/quizzes.json",

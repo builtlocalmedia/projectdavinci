@@ -3,7 +3,7 @@
   "title": "Middle East",
   "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
   "kind": "short-course",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 19,
-  "wordCount": 3754,
+  "estimatedMinutes": 20,
+  "wordCount": 3879,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Middle East",
       "markdown": "courses/middle-east/lessons/001.md",
       "sourceIds": [
-        "source-middle-east-001",
-        "source-middle-east-001-reading-1"
+        "source-middle-east-001-p6-1",
+        "source-middle-east-001-p6-2",
+        "source-middle-east-001-p6-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-middle-east",
@@ -92,13 +93,14 @@
     "course-arctic"
   ],
   "assets": [
-    "shared-assets/pdv-9.png",
     "shared-assets/p1-energy-lng-chain.png",
     "shared-assets/p1-energy-lng-energy.png",
     "shared-assets/p1final-root-hormuz-trade.png",
     "shared-assets/p1final-root-hormuz-balance.png",
     "shared-assets/p3-macro-qe-ledger.png",
-    "shared-assets/p3-macro-qe-price.png"
+    "shared-assets/p3-macro-qe-price.png",
+    "shared-assets/p6-region-me-oil.png",
+    "shared-assets/p6-region-me-water.png"
   ],
   "sources": "courses/middle-east/sources.json",
   "quizzes": "courses/middle-east/quizzes.json",

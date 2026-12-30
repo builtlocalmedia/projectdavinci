@@ -3,7 +3,7 @@
   "title": "Ukrainian agriculture",
   "description": "Ukrainian grain depends on storage and export corridors connecting farms to buyers.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-food-water"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4010,
+  "estimatedMinutes": 22,
+  "wordCount": 4231,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -64,9 +64,10 @@
       "title": "Grain exporters",
       "markdown": "courses/ukrainian-agriculture/lessons/003.md",
       "sourceIds": [
-        "source-ukrainian-agriculture-003",
-        "source-ukrainian-agriculture-003-reading-1",
-        "source-ukrainian-agriculture-003-reading-2"
+        "source-ukrainian-agriculture-003-p6-1",
+        "source-ukrainian-agriculture-003-p6-2",
+        "source-ukrainian-agriculture-003-p6-3",
+        "source-ukrainian-agriculture-003-p6-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-exporters",
@@ -101,13 +102,14 @@
     "course-desalination"
   ],
   "assets": [
-    "shared-assets/pdv-271.png",
     "shared-assets/p1final-eng-marine-incoterms.png",
     "shared-assets/p1final-eng-marine-premium.png",
     "shared-assets/p4-external-ukraine-chain.png",
     "shared-assets/p4-external-ukraine-price.png",
     "shared-assets/p4-ship-turkish-map.png",
-    "shared-assets/p4-ship-turkish-flow.png"
+    "shared-assets/p4-ship-turkish-flow.png",
+    "shared-assets/p6-conn-grain-balance.png",
+    "shared-assets/p6-conn-grain-exposure.png"
   ],
   "sources": "courses/ukrainian-agriculture/sources.json",
   "quizzes": "courses/ukrainian-agriculture/quizzes.json",

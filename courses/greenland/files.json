@@ -1,18 +1,18 @@
 [
   {
     "path": "courses/greenland/course.json",
-    "bytes": 3251,
-    "sha256": "733ea347c2d67c78444d2ea35453014907c83a81737bfe830edbb372506d4ecb"
+    "bytes": 3661,
+    "sha256": "efcc38b18ea7e6d4f3a5fae717165548c27445d8af97e7fc3ed9a697154a6473"
   },
   {
     "path": "courses/greenland/lessons/001.md",
-    "bytes": 6512,
-    "sha256": "644a1b23c4a36fbf2c8b0a155577b54ab70dbbd97d609481d111318af26f4bbc"
+    "bytes": 6903,
+    "sha256": "b0ca9b2527eecec55c544d642643f2cc2ef74a439407afc4c39db1bc1e1152a4"
   },
   {
     "path": "courses/greenland/lessons/002.md",
-    "bytes": 5343,
-    "sha256": "8ccce0559289d6ff98abb924135b7b4519c1a09d4bbe79d531cf58c9b4482994"
+    "bytes": 7267,
+    "sha256": "7ae9cc017d6b909fd99406d5aa209f49297385d22ce566c4871d1c928f955c5a"
   },
   {
     "path": "courses/greenland/lessons/003.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/greenland/lessons/004.md",
-    "bytes": 7003,
-    "sha256": "a321c7e77b51438024b4a4db00ecb0f3ac6f468398d89c060790e844e8431801"
+    "bytes": 8929,
+    "sha256": "c7f527f53f0341a980a50ebcf50424c85b0a700e312346709d619a12d7cf4e91"
   },
   {
     "path": "courses/greenland/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/greenland/sources.json",
-    "bytes": 2500,
-    "sha256": "bf9f21a089120384564eeca0053fc6aae915d3154ef7772b2cd4886107ff890c"
+    "bytes": 3812,
+    "sha256": "b355c8eb617d4c74225665e4939eee7f749228f52abafd3fc1000be4b982daad"
   },
   {
     "path": "shared-assets/p1-materials-rare-earths-chain.png",
@@ -45,8 +45,33 @@
     "sha256": "514cb267b9b9cc3d9870f38a1fb11a5b17e39ab9fd107d93fe1a25671c211df7"
   },
   {
-    "path": "shared-assets/pdv-14.png",
-    "bytes": 131778,
-    "sha256": "81c6857b872961adb4b54755d4008d51afa269611534e2dfbd6102b57c50fffd"
+    "path": "shared-assets/p6-conn-base-agreements.png",
+    "bytes": 117721,
+    "sha256": "0b6942202fe9072f78f74f113bbbe39822b3c0c1886fb1adb0214940374598db"
+  },
+  {
+    "path": "shared-assets/p6-conn-base-funding.png",
+    "bytes": 70519,
+    "sha256": "3d3649c15a6a634d1b7d23a0a075a5667119470d559846c5c42cc9f1bf3fefa0"
+  },
+  {
+    "path": "shared-assets/p6-system-arctic-ice.png",
+    "bytes": 63128,
+    "sha256": "14fc819553a1dfbe8abc356c1cc2c695ad19ebc216beda58824f48023c0f171c"
+  },
+  {
+    "path": "shared-assets/p6-system-arctic-schedule.png",
+    "bytes": 48067,
+    "sha256": "77eced58048bf4919112d650861640b5afe92079cd876c7af2ab5ffb3e5fd97e"
+  },
+  {
+    "path": "shared-assets/p6-system-greenland-governance.png",
+    "bytes": 66807,
+    "sha256": "528195d4c2114f95dbdb9bcc6acca347850275f6e905e2b7b29baf067ff0443b"
+  },
+  {
+    "path": "shared-assets/p6-system-greenland-scale.png",
+    "bytes": 55027,
+    "sha256": "a616234983004990a72efdd4a7e4171f0b75d7f60bac0ac0b19a8e78182d9052"
   }
 ]

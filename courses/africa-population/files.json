@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/africa-population/course.json",
-    "bytes": 3209,
-    "sha256": "4e7276e2e588ec3fdd1fb8428514f2fd9e4b8fac1346280baf4e9ece27c3d73e"
+    "bytes": 3445,
+    "sha256": "e71a96caef20c20dae5d59bd819f4edf64e89add586f32572ff37d57ee966aca"
   },
   {
     "path": "courses/africa-population/lessons/001.md",
-    "bytes": 6843,
-    "sha256": "824fa6c6f78867fcd0b3112db5a0fe757231e8f088a3afaeace3bcd72ee47282"
+    "bytes": 7984,
+    "sha256": "e3506460225f4b1ccd87f712275fe504ae928009063fcaafc16a50b8615b0795"
   },
   {
     "path": "courses/africa-population/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/africa-population/lessons/004.md",
-    "bytes": 7293,
-    "sha256": "9808d62bc0b1dc0d93c4ae6330854ed269100e12dbdba45eaba2208c7934e6cf"
+    "bytes": 9098,
+    "sha256": "0550ba09131cd7ab5d7444b2350668808fae54d25186a3e4f3cf260146156460"
   },
   {
     "path": "courses/africa-population/quizzes.json",
@@ -31,12 +31,27 @@
   },
   {
     "path": "courses/africa-population/sources.json",
-    "bytes": 2327,
-    "sha256": "c717a99b38fdf33a5fc115dd81503eff81d03844bb52dc4470186b6b4e6cc87b"
+    "bytes": 3263,
+    "sha256": "74bba1c1ac5e88b7046f5c8ef71244eea0379029c81c5dce17f55ad04bed026b"
   },
   {
-    "path": "shared-assets/pdv-11.png",
-    "bytes": 55425,
-    "sha256": "d271d18722ac12f495b79016420d96d0f03c4c1f6d657d1f7aa9f91b4e080169"
+    "path": "shared-assets/p6-conn-africa-cohort.png",
+    "bytes": 89455,
+    "sha256": "17742732dce284bf06945fbe5bd1498f9f055c15e76da58cc86485aacc629482"
+  },
+  {
+    "path": "shared-assets/p6-conn-africa-growth.png",
+    "bytes": 80106,
+    "sha256": "475f6766bb000df7378b7901847d150fa5165df9f35f3befc30e3a4775c946ca"
+  },
+  {
+    "path": "shared-assets/p6-region-af-border.png",
+    "bytes": 78359,
+    "sha256": "cacefe1ead56cb0f2069676e0a30a5bb90ddc9f13efc372b1280931f14216f6a"
+  },
+  {
+    "path": "shared-assets/p6-region-af-gains.png",
+    "bytes": 77212,
+    "sha256": "ff8c640f497159e050b14fe3c2f9516d8d108f10b3878ec83f74581e7da99be8"
   }
 ]

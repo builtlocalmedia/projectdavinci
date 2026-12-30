@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/china-demographics/course.json",
-    "bytes": 3412,
-    "sha256": "2a6e4aa5d91ed9b510e29daa67340b82b51ff3f492f912a5fe7a19747c9d3f6c"
+    "bytes": 3593,
+    "sha256": "c0465fe5f6a737c1bd2e1d11c16db88629d04bb643a9185e3f4a48cdc563f92d"
   },
   {
     "path": "courses/china-demographics/lessons/001.md",
-    "bytes": 7437,
-    "sha256": "e9f431ec19e9c8db6ff2e4a2d0d59e2196a27370d113b7b90e48f6794f6d7e54"
+    "bytes": 8514,
+    "sha256": "798c6294922740a87809b5935403efdea0843ef1e266e689a7641a5966495205"
   },
   {
     "path": "courses/china-demographics/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/china-demographics/sources.json",
-    "bytes": 2355,
-    "sha256": "c996fb70b11de62b7361c2e3ffcfef5064bd9270f5bb5f2b807f849e3537551d"
+    "bytes": 3100,
+    "sha256": "034aea00e6f12536fbe8ffd7cba98a5df4210fc2f688677021a189dc2e1ea3e3"
   },
   {
     "path": "shared-assets/p2-ext-china-timeline.png",
@@ -53,5 +53,15 @@
     "path": "shared-assets/p2-ext-labor-productivity.png",
     "bytes": 105802,
     "sha256": "fb1b0747051e593cf00e8e57addf7921fe2fa2bbbc3a3aa73ff857a97a6b08ef"
+  },
+  {
+    "path": "shared-assets/p6-conn-china-ages.png",
+    "bytes": 71909,
+    "sha256": "9d98282781f8e85ce1be0535f349f45b4dcc68abd70af7e01691dcdd21afb20e"
+  },
+  {
+    "path": "shared-assets/p6-conn-china-flows.png",
+    "bytes": 60045,
+    "sha256": "b1518e13e482c88ccc3870bed5d5b3786bec0506ac73a743a4e2d5f78661c547"
   }
 ]

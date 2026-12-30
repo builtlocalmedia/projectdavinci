@@ -1,48 +1,48 @@
 [
   {
     "path": "courses/geography-of-power/course.json",
-    "bytes": 8947,
-    "sha256": "a72e6b9229ebb4fc7e89d6c703b8d5e8d9bcd64b56ea4af2fe59faee7a790375"
+    "bytes": 10241,
+    "sha256": "104dae0d324adae101dca64d596cfd2453cc4c86da2118c940c25f57ba296a1d"
   },
   {
     "path": "courses/geography-of-power/lessons/001.md",
-    "bytes": 8242,
-    "sha256": "9b1041f6b797ca0425fff9dc138a822c3885ea36aa9328162c7d96b3c935b80f"
+    "bytes": 8516,
+    "sha256": "d9ccdf46ad6a59587c64f352646635e92d9330b6a082f49cc9d4fda84be2c227"
   },
   {
     "path": "courses/geography-of-power/lessons/002.md",
-    "bytes": 9181,
-    "sha256": "06e83352a611a23d20907e5424dc7f2bf99a7b959c8366a97644c60106be3fe3"
+    "bytes": 8384,
+    "sha256": "15ce4ac2bb96dcf0d8e4044fe42bbbaa7dea56f6c076262fd63bad001178dfeb"
   },
   {
     "path": "courses/geography-of-power/lessons/003.md",
-    "bytes": 7928,
-    "sha256": "274093d31edd7d8ba775883d7310ed100b9644876ca5625db41abd82b2c24604"
+    "bytes": 8710,
+    "sha256": "583c6d5dec5b7b65c4904d2255ef7f0b752b02f8aaba5d6faf4bb2d06f3f6020"
   },
   {
     "path": "courses/geography-of-power/lessons/004.md",
-    "bytes": 8348,
-    "sha256": "dd5e1a9183e74403aac5bf6ef4d0bb2ede2611d6b8a183b7295a7cd8e220dadc"
+    "bytes": 8444,
+    "sha256": "e98cfffe253a129483836b1379d6de085a7da8ea3e0775f6c7beb291a834a239"
   },
   {
     "path": "courses/geography-of-power/lessons/005.md",
-    "bytes": 8546,
-    "sha256": "ca828dd8d78433aa1cac7261203f32d24de49add49c417d9067f46d68f0dc586"
+    "bytes": 7639,
+    "sha256": "6dc42ccda68ba94a732adc9cadc3a661e73be8a45c3c0c5aeb0128570cddb821"
   },
   {
     "path": "courses/geography-of-power/lessons/006.md",
-    "bytes": 7803,
-    "sha256": "57cf4fc28e57eb7b4055ef037c7dd0ee3838321330fd616bae8914047294890c"
+    "bytes": 6931,
+    "sha256": "8921eec5892a40ebd8d064e2706d14aea6319d89ce3ebddc6b6916167e125c7b"
   },
   {
     "path": "courses/geography-of-power/lessons/007.md",
-    "bytes": 8820,
-    "sha256": "bb0c2aefc06b2d618bf43028e183fe91d86b689c5cb9a9283bb61e6356e5493f"
+    "bytes": 10525,
+    "sha256": "840f902bd8aedd8e15830c2e40bbb3ec0263bb5d0cc5570854ae2e565bd9e926"
   },
   {
     "path": "courses/geography-of-power/lessons/008.md",
-    "bytes": 8975,
-    "sha256": "d3b78d9e5fa3d9d9fe4a002da48720c6af293575946922ccd09d38ee30c1eeb1"
+    "bytes": 7005,
+    "sha256": "c00e3385d771767eca73c75312d61309360c6fe353cb5f1bbdb6312561acf727"
   },
   {
     "path": "courses/geography-of-power/quizzes.json",
@@ -51,8 +51,8 @@
   },
   {
     "path": "courses/geography-of-power/sources.json",
-    "bytes": 4683,
-    "sha256": "73ba6aae27eaaf3d640cae013d485fd06496696106d3b38d7587aea237dfa864"
+    "bytes": 9937,
+    "sha256": "48e6dfe51644e9f3be2840b92f438e6edf9aa5844d7be347f46596f38eff3188"
   },
   {
     "path": "shared-assets/0.webp",
@@ -70,23 +70,83 @@
     "sha256": "c23137ece2f900b7e4754157e6d901251323ea98c25d1d2ed757143177ae88eb"
   },
   {
-    "path": "shared-assets/pdv-1550.png",
-    "bytes": 26904,
-    "sha256": "a976a6a5b75862ce8bdbeaa6ed97cc236c66756550ba6ded85b5e304ce028268"
+    "path": "shared-assets/p6-found-barge-rates.png",
+    "bytes": 59091,
+    "sha256": "07d7a27709e7246c8d2c9a0e61f4c42be9aa0083c70682db726188fff346a3bc"
   },
   {
-    "path": "shared-assets/pdv-2000.png",
-    "bytes": 48582,
-    "sha256": "56826cfec2747733534a2fe88e3bf5c12844f7b48b2814cff0428c2632889634"
+    "path": "shared-assets/p6-found-china-horizons.png",
+    "bytes": 80770,
+    "sha256": "8b0140b320003d863ff00b79e9faa6a4c149106266cde64c5a068cb95f836de4"
   },
   {
-    "path": "shared-assets/pdv-2100.png",
-    "bytes": 69944,
-    "sha256": "ad2a966fc5981a56a091ab64a3af01b806d49e680f37ee5a9f7670d5425d9970"
+    "path": "shared-assets/p6-found-china-mode.png",
+    "bytes": 57316,
+    "sha256": "c3970fb82a53cbccfd3e5102efc4a899b153e9077641c5eb388c2dce9c7406ea"
   },
   {
-    "path": "shared-assets/pdv-334.png",
-    "bytes": 49616,
-    "sha256": "648305081f4653869209487955715e1ab1048f759a5d16d20faf813c8e472a0f"
+    "path": "shared-assets/p6-found-cooperation.png",
+    "bytes": 70302,
+    "sha256": "eebf949c973a0a68411c10fd4bc5e3d24aa49df64ff5eeee50da2a53280f6fc7"
+  },
+  {
+    "path": "shared-assets/p6-found-dispersion.png",
+    "bytes": 69043,
+    "sha256": "0691028ae2cc5c8b55bc4e5d2e4dfe3e430c52e5dffe08a31e045c5b16651a9d"
+  },
+  {
+    "path": "shared-assets/p6-found-grain-margin.png",
+    "bytes": 60355,
+    "sha256": "a70fa750e3c0575b1de7c96264182a1563106e7e8f73700d5b4b54d94d8795f3"
+  },
+  {
+    "path": "shared-assets/p6-found-power-chain.png",
+    "bytes": 86401,
+    "sha256": "e33479d6bcf3bec515c5048f269314b7a53a3d986cf275e1067f76567767ccbd"
+  },
+  {
+    "path": "shared-assets/p6-found-river-network.png",
+    "bytes": 93578,
+    "sha256": "0e6a8e385409b64c3a737eb8f5dee8533adc201577839c7a94bdadf190e76303"
+  },
+  {
+    "path": "shared-assets/p6-found-russia-spatial.png",
+    "bytes": 97531,
+    "sha256": "8ba7ac0fc49e692dfcb929d9067717d0728c3cfb335cbbe527756d1d346ab010"
+  },
+  {
+    "path": "shared-assets/p6-found-three-lenses.png",
+    "bytes": 102567,
+    "sha256": "98940db636510bf564b3db51ddb9557f42dc38bbb7fd563f3a7aa1d80b72977a"
+  },
+  {
+    "path": "shared-assets/p6-system-chips-chain.png",
+    "bytes": 83281,
+    "sha256": "21cfc76ef279c51c2ccd67e8b198f6a62c3cfb3e9193390a4ed7d8371701d2c8"
+  },
+  {
+    "path": "shared-assets/p6-system-chips-yield.png",
+    "bytes": 72133,
+    "sha256": "75c36e017ba95ab8fa7df8460f7dd22f5b268438eb8bd6b95c252fa39543eee8"
+  },
+  {
+    "path": "shared-assets/p6-system-hormuz-shares.png",
+    "bytes": 56450,
+    "sha256": "0f6e1e8a760ecf1b2fc7bd1d7e012f495d811e60ad3233cf62e13c60c33e8090"
+  },
+  {
+    "path": "shared-assets/p6-system-hormuz-spend.png",
+    "bytes": 54766,
+    "sha256": "6f0bab508d3c6080fbfc1f76803edad0e9244e56caa172bf216796fbfe9d4fc5"
+  },
+  {
+    "path": "shared-assets/p6-system-suez-index.png",
+    "bytes": 63566,
+    "sha256": "5fc49a0868ec372637dcfd61e7dfca7a5e6d99d8831ba1e02d42ccc4c60d835c"
+  },
+  {
+    "path": "shared-assets/p6-system-suez-work.png",
+    "bytes": 48735,
+    "sha256": "1d68cf652726f8d60c6aaa7df711ad103afd2316a786e8997ab438ad76b6744d"
   }
 ]

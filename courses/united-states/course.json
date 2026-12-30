@@ -3,7 +3,7 @@
   "title": "United States",
   "description": "The Mississippi basin connects farms to ocean shipping. Two oceans raise the cost of foreign invasion while supporting maritime trade.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 19,
-  "wordCount": 3619,
+  "wordCount": 3706,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,9 +31,9 @@
       "title": "United States",
       "markdown": "courses/united-states/lessons/001.md",
       "sourceIds": [
-        "source-united-states-001",
-        "source-united-states-001-reading-1",
-        "source-united-states-001-reading-2"
+        "source-united-states-001-p6-1",
+        "source-united-states-001-p6-2",
+        "source-united-states-001-p6-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-united-states",
@@ -95,13 +95,14 @@
     "course-cuba"
   ],
   "assets": [
-    "shared-assets/pdv-1.png",
     "shared-assets/p3-macro-reserve-cover.png",
     "shared-assets/p3-macro-reserve-share.png",
     "shared-assets/p4-external-geography-corridors.png",
     "shared-assets/p4-external-geography-cost.png",
     "shared-assets/p4-sys-rail-chain.png",
-    "shared-assets/p4-sys-rail-dwell.png"
+    "shared-assets/p4-sys-rail-dwell.png",
+    "shared-assets/p6-region-us-netback.png",
+    "shared-assets/p6-region-us-barges.png"
   ],
   "sources": "courses/united-states/sources.json",
   "quizzes": "courses/united-states/quizzes.json",

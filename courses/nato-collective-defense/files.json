@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/nato-collective-defense/course.json",
-    "bytes": 3477,
-    "sha256": "99d495b65c3b2d1acabf8d867c636f991ba00a57db5958619c44e6d866473303"
+    "bytes": 3760,
+    "sha256": "2266b73a58b15bfd36ee2c4dae5adbe09a7d1afc6a76d43449d07e0ff8ad8003"
   },
   {
     "path": "courses/nato-collective-defense/lessons/001.md",
-    "bytes": 7005,
-    "sha256": "fcd986f62bd0b67fb48f214387732a088457d89ab13fe6ea518f7c2a98ed98e3"
+    "bytes": 8610,
+    "sha256": "c828dff8d415fe3693e8c41e35a469bae780515447a93b5e757cf7d2f64b46de"
   },
   {
     "path": "courses/nato-collective-defense/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/nato-collective-defense/lessons/003.md",
-    "bytes": 7003,
-    "sha256": "a321c7e77b51438024b4a4db00ecb0f3ac6f468398d89c060790e844e8431801"
+    "bytes": 8929,
+    "sha256": "c7f527f53f0341a980a50ebcf50424c85b0a700e312346709d619a12d7cf4e91"
   },
   {
     "path": "courses/nato-collective-defense/lessons/004.md",
@@ -31,7 +31,27 @@
   },
   {
     "path": "courses/nato-collective-defense/sources.json",
-    "bytes": 2878,
-    "sha256": "5f76eca69c0e66c4a1e8d9614f2737dcc23a153ba7305a1421acf789ef4ce399"
+    "bytes": 3836,
+    "sha256": "310a22f02a03243d4ec1befa6049a64ce8f5314fbb97ad53e8e27c93921a9b85"
+  },
+  {
+    "path": "shared-assets/p6-conn-base-agreements.png",
+    "bytes": 117721,
+    "sha256": "0b6942202fe9072f78f74f113bbbe39822b3c0c1886fb1adb0214940374598db"
+  },
+  {
+    "path": "shared-assets/p6-conn-base-funding.png",
+    "bytes": 70519,
+    "sha256": "3d3649c15a6a634d1b7d23a0a075a5667119470d559846c5c42cc9f1bf3fefa0"
+  },
+  {
+    "path": "shared-assets/p6-conn-nato-articles.png",
+    "bytes": 122243,
+    "sha256": "6e40a722c3d2f702c215ebd7b1786121490213d8fc749c0712762c8c6acc4d19"
+  },
+  {
+    "path": "shared-assets/p6-conn-nato-timeline.png",
+    "bytes": 82274,
+    "sha256": "298572b94ded9b2f4f745b3904e459fbccf5a8f8e31892823c16084610219511"
   }
 ]

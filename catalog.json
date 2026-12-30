@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.15.0",
-  "lastUpdated": "2026-12-30T19:05:25.220+00:00",
+  "catalogVersion": "1.16.0",
+  "lastUpdated": "2026-12-30T19:24:42.532+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -11,7 +11,7 @@
       "title": "The Geography of Power",
       "description": "How rivers, borders and trade routes shape the rise and reach of nations.",
       "kind": "course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -21,16 +21,16 @@
       "cover": "shared-assets/earth.webp",
       "chapterCount": 8,
       "lessonCount": 8,
-      "estimatedMinutes": 53,
-      "wordCount": 10509,
+      "estimatedMinutes": 47,
+      "wordCount": 9388,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#course",
       "manifest": "courses/geography-of-power/course.json",
       "fileIndex": "courses/geography-of-power/files.json",
-      "downloadBytes": 736045,
-      "sha256": "e0aa4d40167680ce72f0a8a99f92f74513f627805368ec8e97e1e6ce60821cc5"
+      "downloadBytes": 1703777,
+      "sha256": "4a44472b94a8b6063448d207c0ff38754e4a053dd9e952d4128caa688b019e87"
     },
     {
       "id": "course-renaissance",
@@ -115,7 +115,7 @@
       "title": "United States",
       "description": "The Mississippi basin connects farms to ocean shipping. Two oceans raise the cost of foreign invasion while supporting maritime trade.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -126,22 +126,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 19,
-      "wordCount": 3619,
+      "wordCount": 3706,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic11",
       "manifest": "courses/united-states/course.json",
       "fileIndex": "courses/united-states/files.json",
-      "downloadBytes": 462673,
-      "sha256": "d1baf9c848aee6af83b544b147cf97c068e857285a66b042118c514fc0ec6cd3"
+      "downloadBytes": 547520,
+      "sha256": "7c504ea7f63ef15f7e3bcec648324bbc1bf85b6a03bbca2adb2e7933eb4eaf49"
     },
     {
       "id": "course-china",
       "title": "China",
       "description": "China’s coastal industrial clusters pair deep supplier networks with access to container routes.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -152,15 +152,15 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4257,
+      "wordCount": 4327,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic12",
       "manifest": "courses/china/course.json",
       "fileIndex": "courses/china/files.json",
-      "downloadBytes": 595800,
-      "sha256": "ffd2fd5af6bcdf1d51e74671b5a64c705e2d730f3ba2cc0913ddc95b2764d7df"
+      "downloadBytes": 730004,
+      "sha256": "5cea736891e9053e9416db0ba20a6dc8dbd9583bc75648b2d20aebac1de9ebf6"
     },
     {
       "id": "course-russia",
@@ -193,7 +193,7 @@
       "title": "Cuba",
       "description": "Cuba sits near major Gulf shipping approaches but imports much of its fuel. Proximity alone confers little control over passing vessels.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -204,22 +204,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 21,
-      "wordCount": 4001,
+      "wordCount": 4104,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic14",
       "manifest": "courses/cuba/course.json",
       "fileIndex": "courses/cuba/files.json",
-      "downloadBytes": 527489,
-      "sha256": "be72055abc31e3133acfc5c491c168bb60c440daffb7993bb753b2e3a0d9c331"
+      "downloadBytes": 606556,
+      "sha256": "9a623e3f5324c6d6913b7b8dd8a52e1adeddf2d9fe4c132ba0d2c074fc8c8972"
     },
     {
       "id": "course-north-korea",
       "title": "North Korea",
       "description": "North Korea’s external trade is concentrated on China. Border restrictions therefore affect both exports and access to inputs.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -229,16 +229,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3996,
+      "estimatedMinutes": 21,
+      "wordCount": 4125,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic15",
       "manifest": "courses/north-korea/course.json",
       "fileIndex": "courses/north-korea/files.json",
-      "downloadBytes": 669478,
-      "sha256": "dd92bd42101d4f4c50d49c5c3132a7002b29927069b53c9abb9bf02a374f2fcb"
+      "downloadBytes": 757013,
+      "sha256": "0a251309eaeb3e06a04e1c80843647b4973c4e2a7244f3c9e15b5f664a76cfbd"
     },
     {
       "id": "course-mexico",
@@ -271,7 +271,7 @@
       "title": "South America",
       "description": "The Andes divide Pacific ports from much of the continent’s Atlantic drainage.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -281,23 +281,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4006,
+      "estimatedMinutes": 22,
+      "wordCount": 4274,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic17",
       "manifest": "courses/south-america/course.json",
       "fileIndex": "courses/south-america/files.json",
-      "downloadBytes": 426201,
-      "sha256": "c20f36ccc3fafa06a5d038a14f092efcf4d2b3a9297788188810f30cad1cba67"
+      "downloadBytes": 680391,
+      "sha256": "aacd961cae1ef323b9a75b94df8bf54e2901aadf8b5d21b30e8b5a84e781febe"
     },
     {
       "id": "course-europe",
       "title": "Europe",
       "description": "Europe combines a large common market with national differences in energy systems.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -308,22 +308,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 22,
-      "wordCount": 4258,
+      "wordCount": 4352,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic18",
       "manifest": "courses/europe/course.json",
       "fileIndex": "courses/europe/files.json",
-      "downloadBytes": 515108,
-      "sha256": "7e7b5f46f9590ca7b528437eddcc8e2f21096efb9f0088101495f81c06be9fc6"
+      "downloadBytes": 722388,
+      "sha256": "15c0a768e32dea1be9f71fae27780c992eb856581791deaf49b2de53cda2ff9e"
     },
     {
       "id": "course-middle-east",
       "title": "Middle East",
       "description": "Gulf exporters depend on external customers while importers depend on reliable Gulf passage.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -333,23 +333,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 19,
-      "wordCount": 3754,
+      "estimatedMinutes": 20,
+      "wordCount": 3879,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic19",
       "manifest": "courses/middle-east/course.json",
       "fileIndex": "courses/middle-east/files.json",
-      "downloadBytes": 457988,
-      "sha256": "702f9af62fc6f9723ea55732da047749a121b5bea0798d2460a7ac29a9ce8f06"
+      "downloadBytes": 548731,
+      "sha256": "43afe975f2ed189d7a9d8f638cd56746ec5c8f6fd85e2651577fd0012565c30f"
     },
     {
       "id": "course-india",
       "title": "India",
       "description": "India straddles routes between the Gulf and East Asia while importing much of its crude.",
       "kind": "short-course",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -359,23 +359,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4101,
+      "estimatedMinutes": 22,
+      "wordCount": 4239,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic20",
       "manifest": "courses/india/course.json",
       "fileIndex": "courses/india/files.json",
-      "downloadBytes": 525006,
-      "sha256": "d080005a1d08c0622009c3618d06b3f55b3a86ca6af84b9f80c91c695c09aa6c"
+      "downloadBytes": 624106,
+      "sha256": "393190e95eca2d9cfda198a87a80f90d44566eede7e9949926eb6b15e8aa8050"
     },
     {
       "id": "course-africa",
       "title": "Africa",
       "description": "Landlocked African economies rely on neighbors’ ports and customs systems.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -385,23 +385,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 19,
-      "wordCount": 3768,
+      "estimatedMinutes": 21,
+      "wordCount": 4163,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic21",
       "manifest": "courses/africa/course.json",
       "fileIndex": "courses/africa/files.json",
-      "downloadBytes": 373005,
-      "sha256": "a148de50bb05a6c6d360e0a12edc4d18f17db23dce1cf96ccee6b03653360522"
+      "downloadBytes": 647269,
+      "sha256": "614e64c80453d8c89a590795d7271cbbfed67c88c66d08a4578f5fcc0e26c140"
     },
     {
       "id": "course-arctic",
       "title": "Arctic",
       "description": "Seasonal sea ice changes route availability. Ice class, escort, insurance and rescue coverage determine usable capacity.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -411,16 +411,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3981,
+      "estimatedMinutes": 21,
+      "wordCount": 4134,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic22",
       "manifest": "courses/arctic/course.json",
       "fileIndex": "courses/arctic/files.json",
-      "downloadBytes": 471695,
-      "sha256": "e5fd74eafe9b9012f0b976690ed0f47f2da27660189831eb1a3559aeae01f81b"
+      "downloadBytes": 577162,
+      "sha256": "2f07f33779f791d570bb8a57d3734bcba094cdeeabae7ed1cb24a335d5928fcf"
     },
     {
       "id": "course-taiwan",
@@ -453,7 +453,7 @@
       "title": "Greenland",
       "description": "Greenland’s location matters for North Atlantic access and polar observation. Mineral extraction also requires power, ports and local consent.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-geopolitics"
       ],
@@ -463,16 +463,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3858,
+      "estimatedMinutes": 21,
+      "wordCount": 4197,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic24",
       "manifest": "courses/greenland/course.json",
       "fileIndex": "courses/greenland/files.json",
-      "downloadBytes": 346540,
-      "sha256": "1c24ac79960e8842fefd935c443e826279cbf4c4cb0b27eb87a5e67afae37668"
+      "downloadBytes": 642851,
+      "sha256": "6fef4b905815c55b17c5a59118de9dd1f520e973c1594e6dd7829b8bceb18eec"
     },
     {
       "id": "course-global-shipping",
@@ -4613,7 +4613,7 @@
       "title": "Aircraft carriers",
       "description": "Carriers provide mobile aviation capacity without depending entirely on local airfields.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4623,16 +4623,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3901,
+      "estimatedMinutes": 21,
+      "wordCount": 4087,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic184",
       "manifest": "courses/aircraft-carriers/course.json",
       "fileIndex": "courses/aircraft-carriers/files.json",
-      "downloadBytes": 166264,
-      "sha256": "839d437663a714d7d19029c32320e32903d8d9c2dd81a3e95f93767ee2346fd4"
+      "downloadBytes": 357072,
+      "sha256": "baba04e5a2078480d95d85f550b6fe8469495658450b27df7579aedd3ee63674"
     },
     {
       "id": "course-submarines-and-deterrence",
@@ -4743,7 +4743,7 @@
       "title": "NATO collective defense",
       "description": "Article 5 treats an armed attack on one ally as an attack on all. Each chooses actions it deems necessary.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4753,23 +4753,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4191,
+      "estimatedMinutes": 23,
+      "wordCount": 4471,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic189",
       "manifest": "courses/nato-collective-defense/course.json",
       "fileIndex": "courses/nato-collective-defense/files.json",
-      "downloadBytes": 34917,
-      "sha256": "5d8acc0fabebda835c65e424d5f38cfe29c7fd3e3706e8cd50d8588d38321dfe"
+      "downloadBytes": 433109,
+      "sha256": "60c11c689f1767d9815cdd4f4c1cd2cae5aec0604684b0ecd07f4322116b1b2e"
     },
     {
       "id": "course-military-alliances",
       "title": "Military alliances",
       "description": "Alliances pool capabilities while creating fears of abandonment and entanglement.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4779,23 +4779,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4136,
+      "estimatedMinutes": 22,
+      "wordCount": 4230,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic190",
       "manifest": "courses/military-alliances/course.json",
       "fileIndex": "courses/military-alliances/files.json",
-      "downloadBytes": 33813,
-      "sha256": "5460efa72267705ded1e746b609af8141201cf4c7191bef3ba2b86b559a9c121"
+      "downloadBytes": 241167,
+      "sha256": "df435c51ee91164b211672724cbc9817431cc8aa8c2e67f1da62d0e1cfc04219"
     },
     {
       "id": "course-us-overseas-bases",
       "title": "US overseas bases",
       "description": "Overseas facilities shorten travel times and support sustained presence.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-strategy"
       ],
@@ -4805,16 +4805,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3843,
+      "estimatedMinutes": 21,
+      "wordCount": 4029,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic191",
       "manifest": "courses/us-overseas-bases/course.json",
       "fileIndex": "courses/us-overseas-bases/files.json",
-      "downloadBytes": 175058,
-      "sha256": "0fe8c9e70c75d873e33b40becb1a6cfca14b3b2a3be64754f0cd1169f36ac841"
+      "downloadBytes": 365866,
+      "sha256": "7ebff729aecdb3683e4b099834ede842fca17f453da51b3a8dd2fe2e29a51d9d"
     },
     {
       "id": "course-intelligence-agencies",
@@ -6017,7 +6017,7 @@
       "title": "Post Cold War order",
       "description": "US predominance after 1991 coincided with market integration and changing regional balances.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-world-history"
       ],
@@ -6027,16 +6027,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4180,
+      "estimatedMinutes": 22,
+      "wordCount": 4274,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic238",
       "manifest": "courses/post-cold-war-order/course.json",
       "fileIndex": "courses/post-cold-war-order/files.json",
-      "downloadBytes": 34507,
-      "sha256": "011cd971120435fb44cfcadc193774a5e788edb74008ffcea54f81980c477f0a"
+      "downloadBytes": 241867,
+      "sha256": "bdbbb80709235423950b8855b2a372269e94524e9209d831c7a875951d783c06"
     },
     {
       "id": "course-classical-mechanics",
@@ -7005,7 +7005,7 @@
       "title": "Grain and soybean markets",
       "description": "Corn, wheat and soy compete for acreage and enter different feed and food markets.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7015,16 +7015,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4124,
+      "estimatedMinutes": 22,
+      "wordCount": 4345,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic276",
       "manifest": "courses/grain-and-soybean-markets/course.json",
       "fileIndex": "courses/grain-and-soybean-markets/files.json",
-      "downloadBytes": 522542,
-      "sha256": "ed0e0c577bd0711ede1d965d4fdba9ea50817253c5af3e2482d60cd3735aab87"
+      "downloadBytes": 669084,
+      "sha256": "59a5a0a87b7a5e19d7d22c7afd7f8a780207d3e1cc79f591570b205ebb5f3683"
     },
     {
       "id": "course-fertilizer-production",
@@ -7135,7 +7135,7 @@
       "title": "Grain exporters",
       "description": "Exportable surplus equals supply remaining after domestic use and stock decisions.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7145,23 +7145,23 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 20,
-      "wordCount": 3891,
+      "estimatedMinutes": 21,
+      "wordCount": 4112,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic281",
       "manifest": "courses/grain-exporters/course.json",
       "fileIndex": "courses/grain-exporters/files.json",
-      "downloadBytes": 517468,
-      "sha256": "b8b9a85d347aaaeddd8129979e774102e274c120f164004ffe36e7ec80668eee"
+      "downloadBytes": 663980,
+      "sha256": "ae2319d925b99484c959c04d673013d5e3b62f45c6a10abc8317eed90626066c"
     },
     {
       "id": "course-ukrainian-agriculture",
       "title": "Ukrainian agriculture",
       "description": "Ukrainian grain depends on storage and export corridors connecting farms to buyers.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-food-water"
       ],
@@ -7171,16 +7171,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4010,
+      "estimatedMinutes": 22,
+      "wordCount": 4231,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic282",
       "manifest": "courses/ukrainian-agriculture/course.json",
       "fileIndex": "courses/ukrainian-agriculture/files.json",
-      "downloadBytes": 519770,
-      "sha256": "43e64c6f90ec6cc4ff1029ee69067862872bf709a86703976616d506634ff506"
+      "downloadBytes": 666300,
+      "sha256": "49fb9d95a2e4078a88dd3f0bdfc6db0fbb2ba496093c42d761475371cd3595a2"
     },
     {
       "id": "course-water-scarcity",
@@ -7447,7 +7447,7 @@
       "title": "China demographics",
       "description": "Smaller entering cohorts and longer lives change China’s worker age distribution.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7457,16 +7457,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4167,
+      "estimatedMinutes": 22,
+      "wordCount": 4237,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic293",
       "manifest": "courses/china-demographics/course.json",
       "fileIndex": "courses/china-demographics/files.json",
-      "downloadBytes": 429987,
-      "sha256": "a79f05f2fa9019662b508a4c4d578b4e8f6a9b93478f8e699cb76d4022ace8df"
+      "downloadBytes": 564269,
+      "sha256": "f918b503fba27dd145d33c4b05e9543b81a494ad5624b83e903305039696ee7a"
     },
     {
       "id": "course-japan-demographics",
@@ -7499,7 +7499,7 @@
       "title": "India demographics",
       "description": "A growing working-age share can raise income per person if productive employment expands.",
       "kind": "short-course",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7510,22 +7510,22 @@
       "chapterCount": 0,
       "lessonCount": 4,
       "estimatedMinutes": 19,
-      "wordCount": 3654,
+      "wordCount": 3792,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic295",
       "manifest": "courses/india-demographics/course.json",
       "fileIndex": "courses/india-demographics/files.json",
-      "downloadBytes": 376707,
-      "sha256": "f60d8e69ab617cf17677574a5336ad5bdfaee4869e347511972c054534f99463"
+      "downloadBytes": 475768,
+      "sha256": "04543cb20ab80f09ac6c586aca366fdaaa15721d2f8fbc4ce1dabff144c213bd"
     },
     {
       "id": "course-africa-population",
       "title": "Africa population",
       "description": "Youthful age structures can sustain growth even as fertility declines.",
       "kind": "short-course",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "disciplineIds": [
         "discipline-demographics"
       ],
@@ -7535,16 +7535,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4186,
+      "estimatedMinutes": 23,
+      "wordCount": 4581,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic296",
       "manifest": "courses/africa-population/course.json",
       "fileIndex": "courses/africa-population/files.json",
-      "downloadBytes": 89928,
-      "sha256": "31de70362c1761e729668515e6cc20d5915f4cdf39178f7fa5ca7f7a362636cc"
+      "downloadBytes": 364258,
+      "sha256": "322eecd84a81770f19d042aceda1304c6fae68bd94b279049764805331a8512c"
     },
     {
       "id": "course-migration",
@@ -8487,7 +8487,7 @@
       "title": "Thucydides trap",
       "description": "The thesis argues that a rising power can alarm an established one and increase conflict risk.",
       "kind": "short-course",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "disciplineIds": [
         "discipline-mental-models"
       ],
@@ -8497,16 +8497,16 @@
       "cover": null,
       "chapterCount": 0,
       "lessonCount": 4,
-      "estimatedMinutes": 21,
-      "wordCount": 4128,
+      "estimatedMinutes": 22,
+      "wordCount": 4215,
       "difficulty": null,
       "publicationStatus": "published",
       "completeness": "introductory",
       "originalRoute": "#topic333",
       "manifest": "courses/thucydides-trap/course.json",
       "fileIndex": "courses/thucydides-trap/files.json",
-      "downloadBytes": 283714,
-      "sha256": "8aa356e1b0e1c3154d18695653e9874cb934742778fb2640fe2202eb314fdab2"
+      "downloadBytes": 368561,
+      "sha256": "e31a9bb317ecaa9f19d7e1ea25ba26cd57049ae528085f1594b8756de1d5294d"
     },
     {
       "id": "course-jevons-paradox",

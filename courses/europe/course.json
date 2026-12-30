@@ -3,7 +3,7 @@
   "title": "Europe",
   "description": "Europe combines a large common market with national differences in energy systems.",
   "kind": "short-course",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 22,
-  "wordCount": 4258,
+  "wordCount": 4352,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -82,9 +82,11 @@
       "title": "NATO collective defense",
       "markdown": "courses/europe/lessons/004.md",
       "sourceIds": [
-        "source-europe-004",
-        "source-europe-004-reading-1",
-        "source-europe-004-reading-2"
+        "source-europe-004-p6-1",
+        "source-europe-004-p6-2",
+        "source-europe-004-p6-3",
+        "source-europe-004-p6-4",
+        "source-europe-004-p6-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nato-collective-defense",
@@ -105,7 +107,9 @@
     "shared-assets/audit-europe-flow.png",
     "shared-assets/audit-europe-refill.png",
     "shared-assets/p1final-root-europe-integration.png",
-    "shared-assets/p1final-root-europe-price.png"
+    "shared-assets/p1final-root-europe-price.png",
+    "shared-assets/p6-conn-nato-articles.png",
+    "shared-assets/p6-conn-nato-timeline.png"
   ],
   "sources": "courses/europe/sources.json",
   "quizzes": "courses/europe/quizzes.json",

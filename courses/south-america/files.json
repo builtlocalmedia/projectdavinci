@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/south-america/course.json",
-    "bytes": 3485,
-    "sha256": "2859580b4f6597396934e831e567a1a0801aca3884d5428ab24dacb30a1c01ec"
+    "bytes": 3642,
+    "sha256": "8e8ecfa426642feb7788582affcf0ccec51e62887e30e69bbfe85b8c5fccdd03"
   },
   {
     "path": "courses/south-america/lessons/001.md",
-    "bytes": 7116,
-    "sha256": "4f0f737b0682ad512e71e7aae48a95ced909851ee6f01801cd4fbec3f2e286ed"
+    "bytes": 8021,
+    "sha256": "b83d071e10c6949043a74188d5f21342da009bd526e4444358a8da03ce64d10b"
   },
   {
     "path": "courses/south-america/lessons/002.md",
@@ -16,8 +16,8 @@
   },
   {
     "path": "courses/south-america/lessons/003.md",
-    "bytes": 6566,
-    "sha256": "672b7f1bfc898b3b6d736a91501d4d3bc0a1f7d6e8dd8547aa146b682399cc6a"
+    "bytes": 8395,
+    "sha256": "b46cb45ba66972cdc6ef47b0f220acf053848a568cdceba539b9ad90f8f5b85a"
   },
   {
     "path": "courses/south-america/lessons/004.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/south-america/sources.json",
-    "bytes": 3385,
-    "sha256": "4274c544fd87814922053aca4dba9f0a9aabbefc3fe7ac5504540ded6489348a"
+    "bytes": 4011,
+    "sha256": "5f9f72458d1b8d1b70dc1515e17a8c2d576655867f51d6c9a4d7ad931c88a613"
   },
   {
     "path": "shared-assets/p1final-root-curse-budget.png",
@@ -55,13 +55,23 @@
     "sha256": "85c6ba56fe2c7d5be16688518a0c79c417f866b5dafdea369965c5bc81be2387"
   },
   {
-    "path": "shared-assets/pdv-271.png",
-    "bytes": 30703,
-    "sha256": "bd64eb34a6119dd3eb2c2310093fdf65cf30e6ba960f9acbb98035317d7fc2d5"
+    "path": "shared-assets/p6-conn-grain-balance.png",
+    "bytes": 92438,
+    "sha256": "7d4d82762c61896717c83133779f5f301ded92c9b9467881cfe010e2f918c5e2"
   },
   {
-    "path": "shared-assets/pdv-7.png",
-    "bytes": 43552,
-    "sha256": "4743df44012258e285b15c0b52673519210169d0db355d166abe89c5ba6e7574"
+    "path": "shared-assets/p6-conn-grain-exposure.png",
+    "bytes": 82146,
+    "sha256": "eaedbc55e54267717acfa77e41284452d3cf545ffd248acf4b2adc10105dfae0"
+  },
+  {
+    "path": "shared-assets/p6-region-sa-cost.png",
+    "bytes": 77979,
+    "sha256": "fb00414a7662d4070dff86492c12d664d788de87c161bddb48de255fde52c84d"
+  },
+  {
+    "path": "shared-assets/p6-region-sa-paraguay.png",
+    "bytes": 72008,
+    "sha256": "d40841a3c669fe50b419216fea3d506200f27c3b6a8dd26a9170c42bcc94f612"
   }
 ]

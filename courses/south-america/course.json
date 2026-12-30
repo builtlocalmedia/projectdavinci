@@ -3,7 +3,7 @@
   "title": "South America",
   "description": "The Andes divide Pacific ports from much of the continent’s Atlantic drainage.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4006,
+  "estimatedMinutes": 22,
+  "wordCount": 4274,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,8 @@
       "title": "South America",
       "markdown": "courses/south-america/lessons/001.md",
       "sourceIds": [
-        "source-south-america-001",
-        "source-south-america-001-reading-1"
+        "source-south-america-001-p6-1",
+        "source-south-america-001-p6-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-south-america",
@@ -62,9 +62,10 @@
       "title": "Grain exporters",
       "markdown": "courses/south-america/lessons/003.md",
       "sourceIds": [
-        "source-south-america-003",
-        "source-south-america-003-reading-1",
-        "source-south-america-003-reading-2"
+        "source-south-america-003-p6-1",
+        "source-south-america-003-p6-2",
+        "source-south-america-003-p6-3",
+        "source-south-america-003-p6-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-grain-exporters",
@@ -97,12 +98,14 @@
     "course-india"
   ],
   "assets": [
-    "shared-assets/pdv-7.png",
-    "shared-assets/pdv-271.png",
     "shared-assets/p1final-root-curse-chain.png",
     "shared-assets/p1final-root-curse-budget.png",
     "shared-assets/p4-ship-ports-flow.png",
-    "shared-assets/p4-ship-ports-dwell.png"
+    "shared-assets/p4-ship-ports-dwell.png",
+    "shared-assets/p6-region-sa-cost.png",
+    "shared-assets/p6-region-sa-paraguay.png",
+    "shared-assets/p6-conn-grain-balance.png",
+    "shared-assets/p6-conn-grain-exposure.png"
   ],
   "sources": "courses/south-america/sources.json",
   "quizzes": "courses/south-america/quizzes.json",

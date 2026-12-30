@@ -3,7 +3,7 @@
   "title": "India demographics",
   "description": "A growing working-age share can raise income per person if productive employment expands.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 19,
-  "wordCount": 3654,
+  "wordCount": 3792,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -62,9 +62,8 @@
       "title": "India",
       "markdown": "courses/india-demographics/lessons/003.md",
       "sourceIds": [
-        "source-india-demographics-003",
-        "source-india-demographics-003-reading-1",
-        "source-india-demographics-003-reading-2"
+        "source-india-demographics-003-p6-1",
+        "source-india-demographics-003-p6-2"
       ],
       "thumbnail": null,
       "originalCourseId": "course-india",
@@ -95,11 +94,12 @@
     "course-urbanization"
   ],
   "assets": [
-    "shared-assets/pdv-10.png",
     "shared-assets/p2-ext-productivity-loaves.png",
     "shared-assets/p2-ext-productivity-growth.png",
     "shared-assets/p3-macro-labor-force-participation-a.png",
-    "shared-assets/p3-macro-labor-force-participation-b.png"
+    "shared-assets/p3-macro-labor-force-participation-b.png",
+    "shared-assets/p6-region-in-origin.png",
+    "shared-assets/p6-region-in-invoice.png"
   ],
   "sources": "courses/india-demographics/sources.json",
   "quizzes": "courses/india-demographics/quizzes.json",

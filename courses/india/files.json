@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/india/course.json",
-    "bytes": 3352,
-    "sha256": "b35eadce89cdee151313b0dec3dfa1142b726769e7dc1c6eab3c9ecc195bb5ea"
+    "bytes": 3373,
+    "sha256": "a7499f66e74e77fde85552796af53defc7a2ba65af6e214f38d01cfaf1a7eab5"
   },
   {
     "path": "courses/india/lessons/001.md",
-    "bytes": 6655,
-    "sha256": "1e5b6596c2b2a6b9422822b058c43c8de3b856c62a3e2e860cb27a280e9ef6bc"
+    "bytes": 8115,
+    "sha256": "11a7f1f122abe36e2523019109100ebf16608bdadd570b457b52e5c5f476a20b"
   },
   {
     "path": "courses/india/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/india/sources.json",
-    "bytes": 3179,
-    "sha256": "b1bd35413a95376eaee195443a00453336dc20b85ee0c1c88308cc31b42b2f6b"
+    "bytes": 3086,
+    "sha256": "28450c7290fb76bc185a2a9a708ec1765fb6dca38584b439bedf4df3397d0dbd"
   },
   {
     "path": "shared-assets/p1-energy-oil-market-balance.png",
@@ -65,8 +65,13 @@
     "sha256": "affe0b3d0638c0aec9d1a2c901abf231e426abc680b28367828f3c3251a7f822"
   },
   {
-    "path": "shared-assets/pdv-10.png",
-    "bytes": 53148,
-    "sha256": "aebb02d2d58858d4f2dbce470188e7be01b3542719a544dcdaa58bebfe4674ee"
+    "path": "shared-assets/p6-region-in-invoice.png",
+    "bytes": 79378,
+    "sha256": "6956a3450eec06462829a1ea3e064c6714a565c6d6e80d73d32dc4dcde7da166"
+  },
+  {
+    "path": "shared-assets/p6-region-in-origin.png",
+    "bytes": 71305,
+    "sha256": "1cbe4cf70411534890b88a9bfbcf6ea6a816a7c4015baaf97cd181ce2ba6f5d1"
   }
 ]

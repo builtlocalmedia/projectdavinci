@@ -3,7 +3,7 @@
   "title": "Cuba",
   "description": "Cuba sits near major Gulf shipping approaches but imports much of its fuel. Proximity alone confers little control over passing vessels.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -14,7 +14,7 @@
   "chapterCount": 0,
   "lessonCount": 4,
   "estimatedMinutes": 21,
-  "wordCount": 4001,
+  "wordCount": 4104,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -63,10 +63,11 @@
       "title": "Black start",
       "markdown": "courses/cuba/lessons/003.md",
       "sourceIds": [
-        "source-cuba-003",
+        "source-cuba-003-p6-1",
         "source-cuba-003-reading-1",
         "source-cuba-003-reading-2",
-        "source-cuba-003-reading-3"
+        "source-cuba-003-reading-3",
+        "source-cuba-003-p6-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-black-start",
@@ -103,7 +104,8 @@
     "shared-assets/p1-energy-oil-market-chain.png",
     "shared-assets/p1-energy-oil-market-balance.png",
     "shared-assets/p2-ext-sanctions-channels.png",
-    "shared-assets/p2-ext-sanctions-revenue.png"
+    "shared-assets/p2-ext-sanctions-revenue.png",
+    "shared-assets/wave2-blackstart-path.png"
   ],
   "sources": "courses/cuba/sources.json",
   "quizzes": "courses/cuba/quizzes.json",

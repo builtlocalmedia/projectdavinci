@@ -3,7 +3,7 @@
   "title": "Thucydides trap",
   "description": "The thesis argues that a rising power can alarm an established one and increase conflict risk.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-mental-models"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4128,
+  "estimatedMinutes": 22,
+  "wordCount": 4215,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -78,9 +78,9 @@
       "title": "United States",
       "markdown": "courses/thucydides-trap/lessons/004.md",
       "sourceIds": [
-        "source-thucydides-trap-004",
-        "source-thucydides-trap-004-reading-1",
-        "source-thucydides-trap-004-reading-2"
+        "source-thucydides-trap-004-p6-1",
+        "source-thucydides-trap-004-p6-2",
+        "source-thucydides-trap-004-p6-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-united-states",
@@ -96,9 +96,10 @@
     "course-black-swans"
   ],
   "assets": [
-    "shared-assets/pdv-1.png",
     "shared-assets/p2-ext-china-timeline.png",
-    "shared-assets/p2-ext-china-value.png"
+    "shared-assets/p2-ext-china-value.png",
+    "shared-assets/p6-region-us-netback.png",
+    "shared-assets/p6-region-us-barges.png"
   ],
   "sources": "courses/thucydides-trap/sources.json",
   "quizzes": "courses/thucydides-trap/quizzes.json",

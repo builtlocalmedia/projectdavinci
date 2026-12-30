@@ -3,7 +3,7 @@
   "title": "Arctic",
   "description": "Seasonal sea ice changes route availability. Ice class, escort, insurance and rescue coverage determine usable capacity.",
   "kind": "short-course",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3981,
+  "estimatedMinutes": 21,
+  "wordCount": 4134,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,11 @@
       "title": "Arctic",
       "markdown": "courses/arctic/lessons/001.md",
       "sourceIds": [
-        "source-arctic-001",
-        "source-arctic-001-reading-1"
+        "source-arctic-001-p6-1",
+        "source-arctic-001-p6-2",
+        "source-arctic-001-p6-3",
+        "source-arctic-001-p6-4",
+        "source-arctic-001-p6-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-arctic",
@@ -81,8 +84,9 @@
       "title": "Greenland",
       "markdown": "courses/arctic/lessons/004.md",
       "sourceIds": [
-        "source-arctic-004",
-        "source-arctic-004-reading-1"
+        "source-arctic-004-p6-1",
+        "source-arctic-004-p6-2",
+        "source-arctic-004-p6-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-greenland",
@@ -98,11 +102,14 @@
     "course-geography-of-power-short"
   ],
   "assets": [
-    "shared-assets/pdv-14.png",
     "shared-assets/p1final-eng-marine-incoterms.png",
     "shared-assets/p1final-eng-marine-premium.png",
     "shared-assets/p4-ship-lanes-network.png",
-    "shared-assets/p4-ship-lanes-timeline.png"
+    "shared-assets/p4-ship-lanes-timeline.png",
+    "shared-assets/p6-system-arctic-ice.png",
+    "shared-assets/p6-system-arctic-schedule.png",
+    "shared-assets/p6-system-greenland-governance.png",
+    "shared-assets/p6-system-greenland-scale.png"
   ],
   "sources": "courses/arctic/sources.json",
   "quizzes": "courses/arctic/quizzes.json",

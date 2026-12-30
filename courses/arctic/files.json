@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/arctic/course.json",
-    "bytes": 3408,
-    "sha256": "f719a4a3f8d12fc8c7df3830f5638c289a23d85a2ba88691c8187cde48fcebf3"
+    "bytes": 3716,
+    "sha256": "0c77ec4ca5b52a9391e5637eace38f934ebc22a1c56ede4b676b5d20f4bdfa5c"
   },
   {
     "path": "courses/arctic/lessons/001.md",
-    "bytes": 5343,
-    "sha256": "8ccce0559289d6ff98abb924135b7b4519c1a09d4bbe79d531cf58c9b4482994"
+    "bytes": 7267,
+    "sha256": "7ae9cc017d6b909fd99406d5aa209f49297385d22ce566c4871d1c928f955c5a"
   },
   {
     "path": "courses/arctic/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/arctic/lessons/004.md",
-    "bytes": 6512,
-    "sha256": "644a1b23c4a36fbf2c8b0a155577b54ab70dbbd97d609481d111318af26f4bbc"
+    "bytes": 6903,
+    "sha256": "b0ca9b2527eecec55c544d642643f2cc2ef74a439407afc4c39db1bc1e1152a4"
   },
   {
     "path": "courses/arctic/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/arctic/sources.json",
-    "bytes": 3285,
-    "sha256": "3516c3f20fce297b2e0b091f81b03d621012a131a3e435185485a71ee8d5ea05"
+    "bytes": 4353,
+    "sha256": "43f7a67ecaade297c22d8171ba5d104516e981cdba5ebae9a00441c1356a83cd"
   },
   {
     "path": "shared-assets/p1final-eng-marine-incoterms.png",
@@ -55,8 +55,23 @@
     "sha256": "9a9e5b55cfba045c7adc92132486a78ad37eb8c16388b7bba4b47c8960cb8109"
   },
   {
-    "path": "shared-assets/pdv-14.png",
-    "bytes": 131778,
-    "sha256": "81c6857b872961adb4b54755d4008d51afa269611534e2dfbd6102b57c50fffd"
+    "path": "shared-assets/p6-system-arctic-ice.png",
+    "bytes": 63128,
+    "sha256": "14fc819553a1dfbe8abc356c1cc2c695ad19ebc216beda58824f48023c0f171c"
+  },
+  {
+    "path": "shared-assets/p6-system-arctic-schedule.png",
+    "bytes": 48067,
+    "sha256": "77eced58048bf4919112d650861640b5afe92079cd876c7af2ab5ffb3e5fd97e"
+  },
+  {
+    "path": "shared-assets/p6-system-greenland-governance.png",
+    "bytes": 66807,
+    "sha256": "528195d4c2114f95dbdb9bcc6acca347850275f6e905e2b7b29baf067ff0443b"
+  },
+  {
+    "path": "shared-assets/p6-system-greenland-scale.png",
+    "bytes": 55027,
+    "sha256": "a616234983004990a72efdd4a7e4171f0b75d7f60bac0ac0b19a8e78182d9052"
   }
 ]

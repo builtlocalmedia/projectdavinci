@@ -50,3 +50,5 @@ python examples/power-desk/settle.py
 - [Priority 4 Trade, Logistics & Connectivity modernization](PRIORITY4_MODERNIZATION.md) — scope, teaching figures, source history and validation.
 
 - [Priority 5 Industrial Systems & Manufacturing modernization](PRIORITY5_MODERNIZATION.md) — industrial inputs, production machinery, location economics and enhanced regional case-study graphics.
+
+- [Priority 6 Geopolitics & International Relations modernization](PRIORITY6_MODERNIZATION.md) — geography, regional political economy, international institutions and synchronized interdisciplinary readings.

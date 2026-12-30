@@ -3,7 +3,7 @@
   "title": "Greenland",
   "description": "Greenland’s location matters for North Atlantic access and polar observation. Mineral extraction also requires power, ports and local consent.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-geopolitics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 20,
-  "wordCount": 3858,
+  "estimatedMinutes": 21,
+  "wordCount": 4197,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,9 @@
       "title": "Greenland",
       "markdown": "courses/greenland/lessons/001.md",
       "sourceIds": [
-        "source-greenland-001",
-        "source-greenland-001-reading-1"
+        "source-greenland-001-p6-1",
+        "source-greenland-001-p6-2",
+        "source-greenland-001-p6-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-greenland",
@@ -46,8 +47,11 @@
       "title": "Arctic",
       "markdown": "courses/greenland/lessons/002.md",
       "sourceIds": [
-        "source-greenland-002",
-        "source-greenland-002-reading-1"
+        "source-greenland-002-p6-1",
+        "source-greenland-002-p6-2",
+        "source-greenland-002-p6-3",
+        "source-greenland-002-p6-4",
+        "source-greenland-002-p6-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-arctic",
@@ -77,9 +81,9 @@
       "title": "US overseas bases",
       "markdown": "courses/greenland/lessons/004.md",
       "sourceIds": [
-        "source-greenland-004",
-        "source-greenland-004-reading-1",
-        "source-greenland-004-reading-2"
+        "source-greenland-004-p6-1",
+        "source-greenland-004-p6-2",
+        "source-greenland-004-p6-3"
       ],
       "thumbnail": null,
       "originalCourseId": "course-us-overseas-bases",
@@ -95,9 +99,14 @@
     "course-china"
   ],
   "assets": [
-    "shared-assets/pdv-14.png",
     "shared-assets/p1-materials-rare-earths-chain.png",
-    "shared-assets/p1-materials-rare-earths-data.png"
+    "shared-assets/p1-materials-rare-earths-data.png",
+    "shared-assets/p6-system-greenland-governance.png",
+    "shared-assets/p6-system-greenland-scale.png",
+    "shared-assets/p6-system-arctic-ice.png",
+    "shared-assets/p6-system-arctic-schedule.png",
+    "shared-assets/p6-conn-base-agreements.png",
+    "shared-assets/p6-conn-base-funding.png"
   ],
   "sources": "courses/greenland/sources.json",
   "quizzes": "courses/greenland/quizzes.json",

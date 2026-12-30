@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/africa/course.json",
-    "bytes": 3209,
-    "sha256": "0c714a04ef1302ba9345be52aa920bd45a29ae302e3e989844f89010ff5a17bf"
+    "bytes": 3423,
+    "sha256": "a05b0aea9b42afaa661e54df84fcdc3d3a012dcc62432525ee3e27642ba189d7"
   },
   {
     "path": "courses/africa/lessons/001.md",
-    "bytes": 7293,
-    "sha256": "9808d62bc0b1dc0d93c4ae6330854ed269100e12dbdba45eaba2208c7934e6cf"
+    "bytes": 9098,
+    "sha256": "0550ba09131cd7ab5d7444b2350668808fae54d25186a3e4f3cf260146156460"
   },
   {
     "path": "courses/africa/lessons/002.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "courses/africa/lessons/004.md",
-    "bytes": 6843,
-    "sha256": "824fa6c6f78867fcd0b3112db5a0fe757231e8f088a3afaeace3bcd72ee47282"
+    "bytes": 7984,
+    "sha256": "e3506460225f4b1ccd87f712275fe504ae928009063fcaafc16a50b8615b0795"
   },
   {
     "path": "courses/africa/quizzes.json",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/africa/sources.json",
-    "bytes": 2714,
-    "sha256": "d49add79f31a11a0b5ba954d053df0247975f10e4f12db451a635ea3a3c501e4"
+    "bytes": 3606,
+    "sha256": "bda2bb47ef2b3b6dede51cf9cb108625d0596f85694475fbf1c349db679325f9"
   },
   {
     "path": "shared-assets/p4-external-water-recharge.png",
@@ -55,8 +55,23 @@
     "sha256": "85c6ba56fe2c7d5be16688518a0c79c417f866b5dafdea369965c5bc81be2387"
   },
   {
-    "path": "shared-assets/pdv-11.png",
-    "bytes": 55425,
-    "sha256": "d271d18722ac12f495b79016420d96d0f03c4c1f6d657d1f7aa9f91b4e080169"
+    "path": "shared-assets/p6-conn-africa-cohort.png",
+    "bytes": 89455,
+    "sha256": "17742732dce284bf06945fbe5bd1498f9f055c15e76da58cc86485aacc629482"
+  },
+  {
+    "path": "shared-assets/p6-conn-africa-growth.png",
+    "bytes": 80106,
+    "sha256": "475f6766bb000df7378b7901847d150fa5165df9f35f3befc30e3a4775c946ca"
+  },
+  {
+    "path": "shared-assets/p6-region-af-border.png",
+    "bytes": 78359,
+    "sha256": "cacefe1ead56cb0f2069676e0a30a5bb90ddc9f13efc372b1280931f14216f6a"
+  },
+  {
+    "path": "shared-assets/p6-region-af-gains.png",
+    "bytes": 77212,
+    "sha256": "ff8c640f497159e050b14fe3c2f9516d8d108f10b3878ec83f74581e7da99be8"
   }
 ]

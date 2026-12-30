@@ -3,7 +3,7 @@
   "title": "China demographics",
   "description": "Smaller entering cohorts and longer lives change China’s worker age distribution.",
   "kind": "short-course",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "disciplineIds": [
     "discipline-demographics"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4167,
+  "estimatedMinutes": 22,
+  "wordCount": 4237,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -31,8 +31,10 @@
       "title": "China demographics",
       "markdown": "courses/china-demographics/lessons/001.md",
       "sourceIds": [
-        "source-china-demographics-001",
-        "source-china-demographics-001-reading-1"
+        "source-china-demographics-001-p6-1",
+        "source-china-demographics-001-p6-2",
+        "source-china-demographics-001-p6-3",
+        "source-china-demographics-001-p6-4"
       ],
       "thumbnail": null,
       "originalCourseId": "course-china-demographics",
@@ -97,7 +99,9 @@
     "shared-assets/p2-ext-china-timeline.png",
     "shared-assets/p2-ext-china-value.png",
     "shared-assets/p2-ext-labor-productivity.png",
-    "shared-assets/p2-ext-labor-effects.png"
+    "shared-assets/p2-ext-labor-effects.png",
+    "shared-assets/p6-conn-china-flows.png",
+    "shared-assets/p6-conn-china-ages.png"
   ],
   "sources": "courses/china-demographics/sources.json",
   "quizzes": "courses/china-demographics/quizzes.json",

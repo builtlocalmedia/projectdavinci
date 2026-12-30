@@ -3,7 +3,7 @@
   "title": "Military alliances",
   "description": "Alliances pool capabilities while creating fears of abandonment and entanglement.",
   "kind": "short-course",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "disciplineIds": [
     "discipline-strategy"
   ],
@@ -13,8 +13,8 @@
   "cover": null,
   "chapterCount": 0,
   "lessonCount": 4,
-  "estimatedMinutes": 21,
-  "wordCount": 4136,
+  "estimatedMinutes": 22,
+  "wordCount": 4230,
   "difficulty": null,
   "publicationStatus": "published",
   "completeness": "introductory",
@@ -47,9 +47,11 @@
       "title": "NATO collective defense",
       "markdown": "courses/military-alliances/lessons/002.md",
       "sourceIds": [
-        "source-military-alliances-002",
-        "source-military-alliances-002-reading-1",
-        "source-military-alliances-002-reading-2"
+        "source-military-alliances-002-p6-1",
+        "source-military-alliances-002-p6-2",
+        "source-military-alliances-002-p6-3",
+        "source-military-alliances-002-p6-4",
+        "source-military-alliances-002-p6-5"
       ],
       "thumbnail": null,
       "originalCourseId": "course-nato-collective-defense",
@@ -94,7 +96,10 @@
     "course-soviet-collapse",
     "course-authoritarianism"
   ],
-  "assets": [],
+  "assets": [
+    "shared-assets/p6-conn-nato-articles.png",
+    "shared-assets/p6-conn-nato-timeline.png"
+  ],
   "sources": "courses/military-alliances/sources.json",
   "quizzes": "courses/military-alliances/quizzes.json",
   "guideId": "discipline-strategy"

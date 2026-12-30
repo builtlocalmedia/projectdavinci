@@ -1,13 +1,13 @@
 [
   {
     "path": "courses/grain-exporters/course.json",
-    "bytes": 3692,
-    "sha256": "6e55c0c743ab612a335b993c666fd63cf924856fe747a697f9023e239eab6a1a"
+    "bytes": 3792,
+    "sha256": "8c3318e38b4d018a8a609a5b2142714db203bcb939048271895ef20ae6949f9d"
   },
   {
     "path": "courses/grain-exporters/lessons/001.md",
-    "bytes": 6566,
-    "sha256": "672b7f1bfc898b3b6d736a91501d4d3bc0a1f7d6e8dd8547aa146b682399cc6a"
+    "bytes": 8395,
+    "sha256": "b46cb45ba66972cdc6ef47b0f220acf053848a568cdceba539b9ad90f8f5b85a"
   },
   {
     "path": "courses/grain-exporters/lessons/002.md",
@@ -31,8 +31,8 @@
   },
   {
     "path": "courses/grain-exporters/sources.json",
-    "bytes": 3725,
-    "sha256": "8b862e70ab26e0f420b0e7d3d367cf6fe85a14e6fb53bc96ea0d2e4c4dd2771d"
+    "bytes": 4247,
+    "sha256": "9a2ab3ecd8ed4822e6d9e037e8a5e23016df0a3fecf7f3f1285dd89bf25dfee2"
   },
   {
     "path": "shared-assets/p1final-food-grain-crush.png",
@@ -65,8 +65,13 @@
     "sha256": "65e185114b5cbfac18985d0e13010d323106e51fdd6ab76ab4eaf0d594262d70"
   },
   {
-    "path": "shared-assets/pdv-271.png",
-    "bytes": 30703,
-    "sha256": "bd64eb34a6119dd3eb2c2310093fdf65cf30e6ba960f9acbb98035317d7fc2d5"
+    "path": "shared-assets/p6-conn-grain-balance.png",
+    "bytes": 92438,
+    "sha256": "7d4d82762c61896717c83133779f5f301ded92c9b9467881cfe010e2f918c5e2"
+  },
+  {
+    "path": "shared-assets/p6-conn-grain-exposure.png",
+    "bytes": 82146,
+    "sha256": "eaedbc55e54267717acfa77e41284452d3cf545ffd248acf4b2adc10105dfae0"
   }
 ]

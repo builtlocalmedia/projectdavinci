@@ -82,3 +82,7 @@ The 84 shared `p4-*.png` instructional visuals are original PDV artwork. Source-
 ## Edition 1.15.0 — Priority 5
 
 The 74 shared `p5-*.png` teaching graphics are original PDV artwork, reproducible using the four track renderers linked in [Priority 5 modernization](PRIORITY5_MODERNIZATION.md). Dated observations are attributed; conceptual figures and hypothetical examples are identified. Six original Geography of Opportunity figures and lesson texts are retained alongside the new supplemental visuals. Superseded source records are archived; no underlying shared asset is removed.
+
+## Edition 1.16.0 — Priority 6
+
+The 42 shared `p6-*.png` graphics are original PDV teaching visuals. Dated historical observations and source denominators are identified in the individual lessons and track evidence; conceptual diagrams and fictional calculations are distinguished from measured outcomes. Reproducible renderers, review and superseded source records are linked in [Priority 6 modernization](PRIORITY6_MODERNIZATION.md). Previously indexed shared artwork and all Atlas assets are retained.
