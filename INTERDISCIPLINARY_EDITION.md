@@ -36,3 +36,10 @@ Prior priority verifiers retain their exact original scoped counts, IDs, hashes 
 ## Editorial gate boundaries
 
 The scope and technical release verification gates record concrete pass evidence. Source-based factual review, writing and visual inspection were performed by the producing tracks and integration editor; there has not been a separate exhaustive domain-expert audit of every historical interpretation or claim. As in previous releases, the register keeps those gates evidence-bound rather than certifying independent expert review that has not occurred. See the per-track notes for the limitations and source vintage.
+
+## Verified release
+
+- Content commit: [e1d3d4a](https://github.com/builtlocalmedia/projectdavinci/commit/e1d3d4ac001aa0e775126df850b42971ced76c29), confirmed as main after update; GitHub tree `7a3c806fcfc3c03910a7ac537ab88e9c730be987` exactly matched local validated tree, all 60 new PNG hashes matched.
+- PASS: complete schema/metadata/file/digest validator (27 disciplines, 449 subjects, 452 packages, 2,126 lessons, 1,229 assets); all 2,126 reading layouts; edition-specific baseline and source/figure/related checks.
+- PASS: interdisciplinary history, finance, hidden systems verifiers and strategic-tech arithmetic in integration check; Power Grids waves 1–4 and final audit, Priorities 1 initial/final and 2–6, power and commodity desk examples and Edition 1.4 geographic calculations. All scope ledgers unchanged.
+- Visual review: track authors and integration editor inspected contact sheets; corrected the clipped Western Rome chart label and rechecked full-size output. Source observations versus hypothetical models distinguished. No native or local web runtime test, no blanket independent expert fact certification.
