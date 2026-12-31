@@ -1,0 +1,181 @@
+{
+  "id": "course-chinas-infrastructure-revolution",
+  "title": "China’s Infrastructure Revolution",
+  "description": "Investigate transport networks, urban investment, project finance and lifecycle economics.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-infrastructure-revolution"
+  ],
+  "cover": "shared-assets/china-ind-infra-01-build.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 22,
+  "wordCount": 4223,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-infrastructure-revolution-001",
+      "title": "High-speed rail as a network rather than a collection of trains",
+      "lessonIds": [
+        "lesson-chinas-infrastructure-revolution-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-infrastructure-revolution-002",
+      "title": "Ports, freight and the economics of connecting modes",
+      "lessonIds": [
+        "lesson-chinas-infrastructure-revolution-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-infrastructure-revolution-003",
+      "title": "Urban infrastructure and the cost of serving a growing city",
+      "lessonIds": [
+        "lesson-chinas-infrastructure-revolution-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-infrastructure-revolution-004",
+      "title": "Evaluating the return on China's infrastructure investment",
+      "lessonIds": [
+        "lesson-chinas-infrastructure-revolution-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-infrastructure-revolution-001",
+      "title": "High-speed rail as a network rather than a collection of trains",
+      "markdown": "courses/chinas-infrastructure-revolution/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-infrastructure-revolution-001-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-infrastructure-revolution",
+      "related": [
+        {
+          "courseId": "course-us-freight-rail",
+          "lessonId": "lesson-us-freight-rail-001"
+        },
+        {
+          "courseId": "course-urbanization",
+          "lessonId": "lesson-urbanization-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-infrastructure-revolution-002",
+      "title": "Ports, freight and the economics of connecting modes",
+      "markdown": "courses/chinas-infrastructure-revolution/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-infrastructure-revolution-002-1"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-infrastructure-revolution",
+      "related": [
+        {
+          "courseId": "course-ports",
+          "lessonId": "lesson-ports-001"
+        },
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-infrastructure-revolution-003",
+      "title": "Urban infrastructure and the cost of serving a growing city",
+      "markdown": "courses/chinas-infrastructure-revolution/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-infrastructure-revolution-003-1",
+        "source-chinas-infrastructure-revolution-003-2",
+        "source-chinas-infrastructure-revolution-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-infrastructure-revolution",
+      "related": [
+        {
+          "courseId": "course-water-scarcity",
+          "lessonId": "lesson-water-scarcity-001"
+        },
+        {
+          "courseId": "course-study-real-estate-credit-and-leverage",
+          "lessonId": "lesson-study-real-estate-credit-and-leverage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-infrastructure-revolution-004",
+      "title": "Evaluating the return on China's infrastructure investment",
+      "markdown": "courses/chinas-infrastructure-revolution/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-infrastructure-revolution-004-1",
+        "source-chinas-infrastructure-revolution-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-infrastructure-revolution",
+      "related": [
+        {
+          "courseId": "course-study-location-decisions-and-regional-wealth",
+          "lessonId": "lesson-study-location-decisions-and-regional-wealth-001"
+        },
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-us-freight-rail",
+    "course-urbanization",
+    "course-ports",
+    "course-global-shipping",
+    "course-water-scarcity",
+    "course-study-real-estate-credit-and-leverage",
+    "course-study-location-decisions-and-regional-wealth",
+    "course-sovereign-debt",
+    "course-chinas-property-market-and-debt-problem",
+    "course-chinas-energy-and-power-systems",
+    "course-china-and-the-global-south",
+    "course-chinas-maritime-economy"
+  ],
+  "assets": [
+    "shared-assets/china-ind-infra-01-build.png",
+    "shared-assets/china-ind-infra-01-load.png",
+    "shared-assets/china-ind-infra-02-mass.png",
+    "shared-assets/china-ind-infra-02-chain.png",
+    "shared-assets/china-ind-infra-03-networks.png",
+    "shared-assets/china-ind-infra-03-land.png",
+    "shared-assets/china-ind-infra-04-return.png",
+    "shared-assets/china-ind-infra-04-cost.png"
+  ],
+  "sources": "courses/chinas-infrastructure-revolution/sources.json",
+  "quizzes": "courses/chinas-infrastructure-revolution/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

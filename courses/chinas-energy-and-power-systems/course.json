@@ -1,0 +1,181 @@
+{
+  "id": "course-chinas-energy-and-power-systems",
+  "title": "China’s Energy and Power Systems",
+  "description": "Connect electricity generation, grid economics, demand and fuel markets.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-energy-and-power-systems"
+  ],
+  "cover": "shared-assets/china-ind-energy-01-end.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 20,
+  "wordCount": 3897,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-energy-and-power-systems-001",
+      "title": "Why an industrial economy requires more than electricity",
+      "lessonIds": [
+        "lesson-chinas-energy-and-power-systems-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-energy-and-power-systems-002",
+      "title": "Capacity, generation and the balancing problem",
+      "lessonIds": [
+        "lesson-chinas-energy-and-power-systems-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-energy-and-power-systems-003",
+      "title": "From physical electricity to economic coordination",
+      "lessonIds": [
+        "lesson-chinas-energy-and-power-systems-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-energy-and-power-systems-004",
+      "title": "How energy imports and electrification change economic dependence",
+      "lessonIds": [
+        "lesson-chinas-energy-and-power-systems-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-energy-and-power-systems-001",
+      "title": "Why an industrial economy requires more than electricity",
+      "markdown": "courses/chinas-energy-and-power-systems/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-energy-and-power-systems-001-1",
+        "source-chinas-energy-and-power-systems-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-energy-and-power-systems",
+      "related": [
+        {
+          "courseId": "course-study-power-from-fuel-to-busbar",
+          "lessonId": "lesson-study-power-from-fuel-to-busbar-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-energy-and-power-systems-002",
+      "title": "Capacity, generation and the balancing problem",
+      "markdown": "courses/chinas-energy-and-power-systems/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-energy-and-power-systems-002-1",
+        "source-chinas-energy-and-power-systems-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-energy-and-power-systems",
+      "related": [
+        {
+          "courseId": "course-solar-and-wind-economics",
+          "lessonId": "lesson-solar-and-wind-economics-001"
+        },
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-energy-and-power-systems-003",
+      "title": "From physical electricity to economic coordination",
+      "markdown": "courses/chinas-energy-and-power-systems/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-energy-and-power-systems-003-1",
+        "source-chinas-energy-and-power-systems-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-energy-and-power-systems",
+      "related": [
+        {
+          "courseId": "course-power-markets",
+          "lessonId": "lesson-power-markets-001"
+        },
+        {
+          "courseId": "course-three-phase-power",
+          "lessonId": "lesson-three-phase-power-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-energy-and-power-systems-004",
+      "title": "How energy imports and electrification change economic dependence",
+      "markdown": "courses/chinas-energy-and-power-systems/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-energy-and-power-systems-004-1",
+        "source-chinas-energy-and-power-systems-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-energy-and-power-systems",
+      "related": [
+        {
+          "courseId": "course-oil-markets",
+          "lessonId": "lesson-oil-markets-001"
+        },
+        {
+          "courseId": "course-natural-gas-and-food-security",
+          "lessonId": "lesson-natural-gas-and-food-security-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-power-from-fuel-to-busbar",
+    "course-electricity-basics",
+    "course-solar-and-wind-economics",
+    "course-battery-storage",
+    "course-power-markets",
+    "course-three-phase-power",
+    "course-oil-markets",
+    "course-natural-gas-and-food-security",
+    "course-chinas-electric-vehicle-revolution",
+    "course-chinas-critical-materials-empire",
+    "course-chinas-food-and-water-security"
+  ],
+  "assets": [
+    "shared-assets/china-ind-energy-01-end.png",
+    "shared-assets/china-ind-energy-01-mix.png",
+    "shared-assets/china-ind-energy-02-gwh.png",
+    "shared-assets/china-ind-energy-02-cap.png",
+    "shared-assets/china-ind-energy-03-market.png",
+    "shared-assets/china-ind-energy-03-value.png",
+    "shared-assets/china-ind-energy-04-oil.png",
+    "shared-assets/china-ind-energy-04-switch.png"
+  ],
+  "sources": "courses/chinas-energy-and-power-systems/sources.json",
+  "quizzes": "courses/chinas-energy-and-power-systems/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

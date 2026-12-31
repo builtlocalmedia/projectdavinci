@@ -1,0 +1,191 @@
+{
+  "id": "course-the-history-of-modern-china",
+  "title": "The History of Modern China",
+  "description": "Trace the late Qing, Republican era, Mao-era institutions and reform-era transformation.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-the-history-of-modern-china"
+  ],
+  "cover": "shared-assets/china-soc-history-qing-timeline.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 22,
+  "wordCount": 4262,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-the-history-of-modern-china-001",
+      "title": "The Qing dynasty and the limits of imperial authority",
+      "lessonIds": [
+        "lesson-the-history-of-modern-china-001"
+      ]
+    },
+    {
+      "id": "chapter-the-history-of-modern-china-002",
+      "title": "The Republic, revolution and the problem of political unity",
+      "lessonIds": [
+        "lesson-the-history-of-modern-china-002"
+      ]
+    },
+    {
+      "id": "chapter-the-history-of-modern-china-003",
+      "title": "Mao's China: revolutionary institutions and their consequences",
+      "lessonIds": [
+        "lesson-the-history-of-modern-china-003"
+      ]
+    },
+    {
+      "id": "chapter-the-history-of-modern-china-004",
+      "title": "Reform, international integration and political continuity",
+      "lessonIds": [
+        "lesson-the-history-of-modern-china-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-the-history-of-modern-china-001",
+      "title": "The Qing dynasty and the limits of imperial authority",
+      "markdown": "courses/the-history-of-modern-china/lessons/001.md",
+      "sourceIds": [
+        "source-the-history-of-modern-china-001-1",
+        "source-the-history-of-modern-china-001-2",
+        "source-the-history-of-modern-china-001-3",
+        "source-the-history-of-modern-china-001-4",
+        "source-the-history-of-modern-china-001-5",
+        "source-the-history-of-modern-china-001-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-history-of-modern-china",
+      "related": [
+        {
+          "courseId": "course-china",
+          "lessonId": "lesson-china-001"
+        },
+        {
+          "courseId": "course-history-of-commerce-and-credit",
+          "lessonId": "lesson-history-of-commerce-and-credit-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-history-of-modern-china-002",
+      "title": "The Republic, revolution and the problem of political unity",
+      "markdown": "courses/the-history-of-modern-china/lessons/002.md",
+      "sourceIds": [
+        "source-the-history-of-modern-china-002-1",
+        "source-the-history-of-modern-china-002-2",
+        "source-the-history-of-modern-china-002-3",
+        "source-the-history-of-modern-china-002-4",
+        "source-the-history-of-modern-china-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-history-of-modern-china",
+      "related": [
+        {
+          "courseId": "course-china",
+          "lessonId": "lesson-china-001"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-history-of-modern-china-003",
+      "title": "Mao's China: revolutionary institutions and their consequences",
+      "markdown": "courses/the-history-of-modern-china/lessons/003.md",
+      "sourceIds": [
+        "source-the-history-of-modern-china-003-1",
+        "source-the-history-of-modern-china-003-2",
+        "source-the-history-of-modern-china-003-3",
+        "source-the-history-of-modern-china-003-4",
+        "source-the-history-of-modern-china-003-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-history-of-modern-china",
+      "related": [
+        {
+          "courseId": "course-china",
+          "lessonId": "lesson-china-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-history-of-modern-china-004",
+      "title": "Reform, international integration and political continuity",
+      "markdown": "courses/the-history-of-modern-china/lessons/004.md",
+      "sourceIds": [
+        "source-the-history-of-modern-china-004-1",
+        "source-the-history-of-modern-china-004-2",
+        "source-the-history-of-modern-china-004-3",
+        "source-the-history-of-modern-china-004-4",
+        "source-the-history-of-modern-china-004-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-history-of-modern-china",
+      "related": [
+        {
+          "courseId": "course-china",
+          "lessonId": "lesson-china-001"
+        },
+        {
+          "courseId": "course-how-nations-become-wealthy",
+          "lessonId": "lesson-how-nations-become-wealthy-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china",
+    "course-history-of-commerce-and-credit",
+    "course-geography-of-power",
+    "course-productivity-and-growth",
+    "course-how-nations-become-wealthy",
+    "course-china-great-economic-transformation",
+    "course-how-china-is-governed",
+    "course-state-capitalism-the-chinese-model"
+  ],
+  "assets": [
+    "shared-assets/china-soc-history-qing-timeline.png",
+    "shared-assets/china-soc-history-qing-mechanism.png",
+    "shared-assets/china-soc-history-republic-fees.png",
+    "shared-assets/china-soc-history-republic-timeline.png",
+    "shared-assets/china-soc-history-mao-reporting.png",
+    "shared-assets/china-soc-history-mao-timeline.png",
+    "shared-assets/china-soc-history-reform-mechanism.png",
+    "shared-assets/china-soc-history-reform-timeline.png"
+  ],
+  "sources": "courses/the-history-of-modern-china/sources.json",
+  "quizzes": "courses/the-history-of-modern-china/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

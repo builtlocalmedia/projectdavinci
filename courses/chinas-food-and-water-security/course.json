@@ -1,0 +1,182 @@
+{
+  "id": "course-chinas-food-and-water-security",
+  "title": "China’s Food and Water Security",
+  "description": "Connect farming productivity, imported feed, water allocation and resilience.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-food-and-water-security"
+  ],
+  "cover": "shared-assets/china-ind-food-01-yield.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 22,
+  "wordCount": 4381,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-food-and-water-security-001",
+      "title": "How China produces enough grain at continental scale",
+      "lessonIds": [
+        "lesson-chinas-food-and-water-security-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-food-and-water-security-002",
+      "title": "Soybeans, feed conversion and the international food economy",
+      "lessonIds": [
+        "lesson-chinas-food-and-water-security-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-food-and-water-security-003",
+      "title": "Water security is a problem of timing, quality and allocation",
+      "lessonIds": [
+        "lesson-chinas-food-and-water-security-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-food-and-water-security-004",
+      "title": "Food security beyond the harvest: stocks, affordability and resilience",
+      "lessonIds": [
+        "lesson-chinas-food-and-water-security-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-food-and-water-security-001",
+      "title": "How China produces enough grain at continental scale",
+      "markdown": "courses/chinas-food-and-water-security/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-food-and-water-security-001-1",
+        "source-chinas-food-and-water-security-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-food-and-water-security",
+      "related": [
+        {
+          "courseId": "course-global-food-production",
+          "lessonId": "lesson-global-food-production-001"
+        },
+        {
+          "courseId": "course-agricultural-economics",
+          "lessonId": "lesson-agricultural-economics-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-food-and-water-security-002",
+      "title": "Soybeans, feed conversion and the international food economy",
+      "markdown": "courses/chinas-food-and-water-security/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-food-and-water-security-002-1",
+        "source-chinas-food-and-water-security-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-food-and-water-security",
+      "related": [
+        {
+          "courseId": "course-agricultural-supply-chains",
+          "lessonId": "lesson-agricultural-supply-chains-001"
+        },
+        {
+          "courseId": "course-grain-exporters",
+          "lessonId": "lesson-grain-exporters-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-food-and-water-security-003",
+      "title": "Water security is a problem of timing, quality and allocation",
+      "markdown": "courses/chinas-food-and-water-security/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-food-and-water-security-003-1",
+        "source-chinas-food-and-water-security-003-2",
+        "source-chinas-food-and-water-security-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-food-and-water-security",
+      "related": [
+        {
+          "courseId": "course-water-scarcity",
+          "lessonId": "lesson-water-scarcity-001"
+        },
+        {
+          "courseId": "course-freshwater-geopolitics",
+          "lessonId": "lesson-freshwater-geopolitics-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-food-and-water-security-004",
+      "title": "Food security beyond the harvest: stocks, affordability and resilience",
+      "markdown": "courses/chinas-food-and-water-security/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-food-and-water-security-004-1",
+        "source-chinas-food-and-water-security-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-food-and-water-security",
+      "related": [
+        {
+          "courseId": "course-natural-gas-and-food-security",
+          "lessonId": "lesson-natural-gas-and-food-security-001"
+        },
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-global-food-production",
+    "course-agricultural-economics",
+    "course-agricultural-supply-chains",
+    "course-grain-exporters",
+    "course-water-scarcity",
+    "course-freshwater-geopolitics",
+    "course-natural-gas-and-food-security",
+    "course-supply-chain-resilience",
+    "course-chinas-critical-materials-empire",
+    "course-chinas-energy-and-power-systems",
+    "course-china-and-its-neighbors"
+  ],
+  "assets": [
+    "shared-assets/china-ind-food-01-yield.png",
+    "shared-assets/china-ind-food-01-output.png",
+    "shared-assets/china-ind-food-02-crush.png",
+    "shared-assets/china-ind-food-02-imports.png",
+    "shared-assets/china-ind-food-03-water.png",
+    "shared-assets/china-ind-food-03-balance.png",
+    "shared-assets/china-ind-food-04-balance.png",
+    "shared-assets/china-ind-food-04-dimensions.png"
+  ],
+  "sources": "courses/chinas-food-and-water-security/sources.json",
+  "quizzes": "courses/chinas-food-and-water-security/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

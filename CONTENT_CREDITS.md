@@ -90,3 +90,7 @@ The 42 shared `p6-*.png` graphics are original PDV teaching visuals. Dated histo
 ## Edition 1.17.0 — Interdisciplinary casebooks
 
 The 60 shared `id-*.png` figures are original PDV teaching artwork. Historical observations have identified sources and dates; constructed scenarios and calculations are explicitly illustrative. [Edition review](INTERDISCIPLINARY_EDITION.md) links the reproducible renderers and track evidence. No existing shared assets are removed.
+
+## Edition 1.18.0 — China Studies
+
+The 152 new `china-econ-*`, `china-ind-*`, `china-gov-*` and `china-soc-*` PNGs are original PDV teaching artwork. Dated historical observations are attributed in the figures, reader Resources and evidence notes; hypothetical examples and simplified diagrams are labeled. The [edition review](CHINA_STUDIES_EDITION.md) links the renderers and source evidence. Existing artwork is preserved.

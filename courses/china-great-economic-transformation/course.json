@@ -1,0 +1,183 @@
+{
+  "id": "course-china-great-economic-transformation",
+  "title": "China’s Great Economic Transformation",
+  "description": "Follow rural reform, industrialization, trade integration and the transition towards higher productivity.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-china-great-economic-transformation"
+  ],
+  "cover": "shared-assets/china-econ-t1-incentive.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4113,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-china-great-economic-transformation-001",
+      "title": "A farm becomes the starting point of an industrial revolution",
+      "lessonIds": [
+        "lesson-china-great-economic-transformation-001"
+      ]
+    },
+    {
+      "id": "chapter-china-great-economic-transformation-002",
+      "title": "Two routes to industrial development: village enterprises and coastal experiments",
+      "lessonIds": [
+        "lesson-china-great-economic-transformation-002"
+      ]
+    },
+    {
+      "id": "chapter-china-great-economic-transformation-003",
+      "title": "Joining global production: China's WTO accession and the value of specialization",
+      "lessonIds": [
+        "lesson-china-great-economic-transformation-003"
+      ]
+    },
+    {
+      "id": "chapter-china-great-economic-transformation-004",
+      "title": "From accumulating factories to improving productivity",
+      "lessonIds": [
+        "lesson-china-great-economic-transformation-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-china-great-economic-transformation-001",
+      "title": "A farm becomes the starting point of an industrial revolution",
+      "markdown": "courses/china-great-economic-transformation/lessons/001.md",
+      "sourceIds": [
+        "source-china-great-economic-transformation-001-1",
+        "source-china-great-economic-transformation-001-2",
+        "source-china-great-economic-transformation-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-great-economic-transformation",
+      "related": [
+        {
+          "courseId": "course-agricultural-economics",
+          "lessonId": "lesson-agricultural-economics-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-great-economic-transformation-002",
+      "title": "Two routes to industrial development: village enterprises and coastal experiments",
+      "markdown": "courses/china-great-economic-transformation/lessons/002.md",
+      "sourceIds": [
+        "source-china-great-economic-transformation-002-1",
+        "source-china-great-economic-transformation-002-2",
+        "source-china-great-economic-transformation-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-great-economic-transformation",
+      "related": [
+        {
+          "courseId": "course-industrial-revolution",
+          "lessonId": "lesson-industrial-revolution-001"
+        },
+        {
+          "courseId": "course-urbanization",
+          "lessonId": "lesson-urbanization-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-great-economic-transformation-003",
+      "title": "Joining global production: China's WTO accession and the value of specialization",
+      "markdown": "courses/china-great-economic-transformation/lessons/003.md",
+      "sourceIds": [
+        "source-china-great-economic-transformation-003-1",
+        "source-china-great-economic-transformation-003-2",
+        "source-china-great-economic-transformation-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-great-economic-transformation",
+      "related": [
+        {
+          "courseId": "course-comparative-advantage",
+          "lessonId": "lesson-comparative-advantage-001"
+        },
+        {
+          "courseId": "course-trade-deficits",
+          "lessonId": "lesson-trade-deficits-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-great-economic-transformation-004",
+      "title": "From accumulating factories to improving productivity",
+      "markdown": "courses/china-great-economic-transformation/lessons/004.md",
+      "sourceIds": [
+        "source-china-great-economic-transformation-004-1",
+        "source-china-great-economic-transformation-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-great-economic-transformation",
+      "related": [
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-how-nations-become-wealthy",
+          "lessonId": "lesson-how-nations-become-wealthy-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-agricultural-economics",
+    "course-productivity-and-growth",
+    "course-industrial-revolution",
+    "course-urbanization",
+    "course-comparative-advantage",
+    "course-trade-deficits",
+    "course-how-nations-become-wealthy",
+    "course-inside-chinas-manufacturing-machine",
+    "course-chinas-demographic-future",
+    "course-the-history-of-modern-china"
+  ],
+  "assets": [
+    "shared-assets/china-econ-t1-incentive.png",
+    "shared-assets/china-econ-t1-adoption.png",
+    "shared-assets/china-econ-t2-zones.png",
+    "shared-assets/china-econ-t2-tves.png",
+    "shared-assets/china-econ-t3-membership.png",
+    "shared-assets/china-econ-t3-value.png",
+    "shared-assets/china-econ-t4-shift.png",
+    "shared-assets/china-econ-t4-productivity.png"
+  ],
+  "sources": "courses/china-great-economic-transformation/sources.json",
+  "quizzes": "courses/china-great-economic-transformation/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

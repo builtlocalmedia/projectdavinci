@@ -1,0 +1,183 @@
+{
+  "id": "course-china-and-the-global-south",
+  "title": "China and the Global South",
+  "description": "Explore infrastructure finance, sovereign debt and commodity trade across regions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-china-and-the-global-south"
+  ],
+  "cover": "shared-assets/china-gov-bri-chain.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 22,
+  "wordCount": 4205,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-china-and-the-global-south-001",
+      "title": "The Belt and Road: infrastructure as an economic development strategy",
+      "lessonIds": [
+        "lesson-china-and-the-global-south-001"
+      ]
+    },
+    {
+      "id": "chapter-china-and-the-global-south-002",
+      "title": "Development debt: lending contracts, currency risk and restructuring",
+      "lessonIds": [
+        "lesson-china-and-the-global-south-002"
+      ]
+    },
+    {
+      "id": "chapter-china-and-the-global-south-003",
+      "title": "China and African development: lending, industry and changing incentives",
+      "lessonIds": [
+        "lesson-china-and-the-global-south-003"
+      ]
+    },
+    {
+      "id": "chapter-china-and-the-global-south-004",
+      "title": "China and Latin America: commodities, industrial demand and development choices",
+      "lessonIds": [
+        "lesson-china-and-the-global-south-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-china-and-the-global-south-001",
+      "title": "The Belt and Road: infrastructure as an economic development strategy",
+      "markdown": "courses/china-and-the-global-south/lessons/001.md",
+      "sourceIds": [
+        "source-china-and-the-global-south-001-1",
+        "source-china-and-the-global-south-001-2",
+        "source-china-and-the-global-south-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-the-global-south",
+      "related": [
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        },
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-and-the-global-south-002",
+      "title": "Development debt: lending contracts, currency risk and restructuring",
+      "markdown": "courses/china-and-the-global-south/lessons/002.md",
+      "sourceIds": [
+        "source-china-and-the-global-south-002-1",
+        "source-china-and-the-global-south-002-2",
+        "source-china-and-the-global-south-002-3",
+        "source-china-and-the-global-south-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-the-global-south",
+      "related": [
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        },
+        {
+          "courseId": "course-africa",
+          "lessonId": "lesson-africa-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-and-the-global-south-003",
+      "title": "China and African development: lending, industry and changing incentives",
+      "markdown": "courses/china-and-the-global-south/lessons/003.md",
+      "sourceIds": [
+        "source-china-and-the-global-south-003-1",
+        "source-china-and-the-global-south-003-2",
+        "source-china-and-the-global-south-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-the-global-south",
+      "related": [
+        {
+          "courseId": "course-africa",
+          "lessonId": "lesson-africa-001"
+        },
+        {
+          "courseId": "course-history-of-commerce-and-credit",
+          "lessonId": "lesson-history-of-commerce-and-credit-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-and-the-global-south-004",
+      "title": "China and Latin America: commodities, industrial demand and development choices",
+      "markdown": "courses/china-and-the-global-south/lessons/004.md",
+      "sourceIds": [
+        "source-china-and-the-global-south-004-1",
+        "source-china-and-the-global-south-004-2",
+        "source-china-and-the-global-south-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-the-global-south",
+      "related": [
+        {
+          "courseId": "course-study-the-physical-commodity-desk",
+          "lessonId": "lesson-study-the-physical-commodity-desk-001"
+        },
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-global-shipping",
+    "course-sovereign-debt",
+    "course-africa",
+    "course-history-of-commerce-and-credit",
+    "course-study-the-physical-commodity-desk",
+    "course-chinas-infrastructure-revolution",
+    "course-chinas-food-and-water-security",
+    "course-chinas-maritime-economy"
+  ],
+  "assets": [
+    "shared-assets/china-gov-bri-chain.png",
+    "shared-assets/china-gov-bri-trade.png",
+    "shared-assets/china-gov-debt-service.png",
+    "shared-assets/china-gov-restructure.png",
+    "shared-assets/china-gov-africa-sectors.png",
+    "shared-assets/china-gov-africa-finance.png",
+    "shared-assets/china-gov-latam-products.png",
+    "shared-assets/china-gov-soy.png"
+  ],
+  "sources": "courses/china-and-the-global-south/sources.json",
+  "quizzes": "courses/china-and-the-global-south/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

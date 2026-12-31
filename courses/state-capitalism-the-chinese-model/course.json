@@ -1,0 +1,186 @@
+{
+  "id": "course-state-capitalism-the-chinese-model",
+  "title": "State Capitalism: The Chinese Model",
+  "description": "Distinguish state ownership, corporate control, public investment and private-sector competition.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-state-capitalism-the-chinese-model"
+  ],
+  "cover": "shared-assets/china-gov-ownership.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4068,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-state-capitalism-the-chinese-model-001",
+      "title": "Who owns the company, who controls it and who bears its losses?",
+      "lessonIds": [
+        "lesson-state-capitalism-the-chinese-model-001"
+      ]
+    },
+    {
+      "id": "chapter-state-capitalism-the-chinese-model-002",
+      "title": "State enterprises and the investment mandate",
+      "lessonIds": [
+        "lesson-state-capitalism-the-chinese-model-002"
+      ]
+    },
+    {
+      "id": "chapter-state-capitalism-the-chinese-model-003",
+      "title": "Private enterprise and mixed ownership: a continuum of arrangements",
+      "lessonIds": [
+        "lesson-state-capitalism-the-chinese-model-003"
+      ]
+    },
+    {
+      "id": "chapter-state-capitalism-the-chinese-model-004",
+      "title": "Industrial support, excess capacity and international competition",
+      "lessonIds": [
+        "lesson-state-capitalism-the-chinese-model-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-state-capitalism-the-chinese-model-001",
+      "title": "Who owns the company, who controls it and who bears its losses?",
+      "markdown": "courses/state-capitalism-the-chinese-model/lessons/001.md",
+      "sourceIds": [
+        "source-state-capitalism-the-chinese-model-001-1",
+        "source-state-capitalism-the-chinese-model-001-2",
+        "source-state-capitalism-the-chinese-model-001-3",
+        "source-state-capitalism-the-chinese-model-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-state-capitalism-the-chinese-model",
+      "related": [
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts",
+          "lessonId": "lesson-study-reading-a-company-from-its-accounts-001"
+        },
+        {
+          "courseId": "course-china",
+          "lessonId": "lesson-china-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-state-capitalism-the-chinese-model-002",
+      "title": "State enterprises and the investment mandate",
+      "markdown": "courses/state-capitalism-the-chinese-model/lessons/002.md",
+      "sourceIds": [
+        "source-state-capitalism-the-chinese-model-002-1",
+        "source-state-capitalism-the-chinese-model-002-2",
+        "source-state-capitalism-the-chinese-model-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-state-capitalism-the-chinese-model",
+      "related": [
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-state-capitalism-the-chinese-model-003",
+      "title": "Private enterprise and mixed ownership: a continuum of arrangements",
+      "markdown": "courses/state-capitalism-the-chinese-model/lessons/003.md",
+      "sourceIds": [
+        "source-state-capitalism-the-chinese-model-003-1",
+        "source-state-capitalism-the-chinese-model-003-2",
+        "source-state-capitalism-the-chinese-model-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-state-capitalism-the-chinese-model",
+      "related": [
+        {
+          "courseId": "course-bank-money-creation",
+          "lessonId": "lesson-bank-money-creation-001"
+        },
+        {
+          "courseId": "course-study-earnings-quality-and-the-annual-report",
+          "lessonId": "lesson-study-earnings-quality-and-the-annual-report-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-state-capitalism-the-chinese-model-004",
+      "title": "Industrial support, excess capacity and international competition",
+      "markdown": "courses/state-capitalism-the-chinese-model/lessons/004.md",
+      "sourceIds": [
+        "source-state-capitalism-the-chinese-model-004-1",
+        "source-state-capitalism-the-chinese-model-004-2",
+        "source-state-capitalism-the-chinese-model-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-state-capitalism-the-chinese-model",
+      "related": [
+        {
+          "courseId": "course-the-economics-of-strategic-technologies",
+          "lessonId": "lesson-the-economics-of-strategic-technologies-001"
+        },
+        {
+          "courseId": "course-comparative-advantage",
+          "lessonId": "lesson-comparative-advantage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-reading-a-company-from-its-accounts",
+    "course-china",
+    "course-sovereign-debt",
+    "course-productivity-and-growth",
+    "course-bank-money-creation",
+    "course-study-earnings-quality-and-the-annual-report",
+    "course-the-economics-of-strategic-technologies",
+    "course-comparative-advantage",
+    "course-understanding-chinas-financial-system",
+    "course-how-china-is-governed",
+    "course-chinas-quest-for-technological-self-sufficiency"
+  ],
+  "assets": [
+    "shared-assets/china-gov-ownership.png",
+    "shared-assets/china-gov-ownership-chain.png",
+    "shared-assets/china-gov-state-investment.png",
+    "shared-assets/china-gov-mandate.png",
+    "shared-assets/china-gov-credit.png",
+    "shared-assets/china-gov-unicom.png",
+    "shared-assets/china-gov-subsidy-channels.png",
+    "shared-assets/china-gov-smelter.png"
+  ],
+  "sources": "courses/state-capitalism-the-chinese-model/sources.json",
+  "quizzes": "courses/state-capitalism-the-chinese-model/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

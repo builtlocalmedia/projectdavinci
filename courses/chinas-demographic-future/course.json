@@ -1,0 +1,187 @@
+{
+  "id": "course-chinas-demographic-future",
+  "title": "China’s Demographic Future",
+  "description": "Understand fertility, migration, aging, pensions and productivity scenarios.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-demographic-future"
+  ],
+  "cover": "shared-assets/china-econ-d1-aging.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4149,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-demographic-future-001",
+      "title": "Why a Smaller Birth Cohort Changes an Economy Decades Later",
+      "lessonIds": [
+        "lesson-chinas-demographic-future-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-demographic-future-002",
+      "title": "Internal Migration, Hukou and the Geography of Opportunity",
+      "lessonIds": [
+        "lesson-chinas-demographic-future-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-demographic-future-003",
+      "title": "Pensions, Retirement Ages and the Intergenerational Contract",
+      "lessonIds": [
+        "lesson-chinas-demographic-future-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-demographic-future-004",
+      "title": "Productivity, Care and China's Possible Futures",
+      "lessonIds": [
+        "lesson-chinas-demographic-future-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-demographic-future-001",
+      "title": "Why a Smaller Birth Cohort Changes an Economy Decades Later",
+      "markdown": "courses/chinas-demographic-future/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-demographic-future-001-1",
+        "source-chinas-demographic-future-001-2",
+        "source-chinas-demographic-future-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-demographic-future",
+      "related": [
+        {
+          "courseId": "course-china-demographics",
+          "lessonId": "lesson-china-demographics-001"
+        },
+        {
+          "courseId": "course-population-growth-and-decline",
+          "lessonId": "lesson-population-growth-and-decline-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-demographic-future-002",
+      "title": "Internal Migration, Hukou and the Geography of Opportunity",
+      "markdown": "courses/chinas-demographic-future/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-demographic-future-002-1",
+        "source-chinas-demographic-future-002-2",
+        "source-chinas-demographic-future-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-demographic-future",
+      "related": [
+        {
+          "courseId": "course-urbanization",
+          "lessonId": "lesson-urbanization-001"
+        },
+        {
+          "courseId": "course-labor-force-participation",
+          "lessonId": "lesson-labor-force-participation-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-demographic-future-003",
+      "title": "Pensions, Retirement Ages and the Intergenerational Contract",
+      "markdown": "courses/chinas-demographic-future/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-demographic-future-003-1",
+        "source-chinas-demographic-future-003-2",
+        "source-chinas-demographic-future-003-3",
+        "source-chinas-demographic-future-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-demographic-future",
+      "related": [
+        {
+          "courseId": "course-population-aging",
+          "lessonId": "lesson-population-aging-001"
+        },
+        {
+          "courseId": "course-japan-demographics",
+          "lessonId": "lesson-japan-demographics-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-demographic-future-004",
+      "title": "Productivity, Care and China's Possible Futures",
+      "markdown": "courses/chinas-demographic-future/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-demographic-future-004-1",
+        "source-chinas-demographic-future-004-2",
+        "source-chinas-demographic-future-004-3",
+        "source-chinas-demographic-future-004-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-demographic-future",
+      "related": [
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-automation-and-labor-shortages",
+          "lessonId": "lesson-automation-and-labor-shortages-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china-demographics",
+    "course-population-growth-and-decline",
+    "course-urbanization",
+    "course-labor-force-participation",
+    "course-population-aging",
+    "course-japan-demographics",
+    "course-productivity-and-growth",
+    "course-automation-and-labor-shortages",
+    "course-china-great-economic-transformation",
+    "course-chinas-property-market-and-debt-problem",
+    "course-the-chinese-consumer-economy"
+  ],
+  "assets": [
+    "shared-assets/china-econ-d1-aging.png",
+    "shared-assets/china-econ-d1-cohort.png",
+    "shared-assets/china-econ-d2-migration.png",
+    "shared-assets/china-econ-d2-services.png",
+    "shared-assets/china-econ-d3-pension.png",
+    "shared-assets/china-econ-d3-retirement.png",
+    "shared-assets/china-econ-d4-variants.png",
+    "shared-assets/china-econ-d4-productivity.png"
+  ],
+  "sources": "courses/chinas-demographic-future/sources.json",
+  "quizzes": "courses/chinas-demographic-future/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

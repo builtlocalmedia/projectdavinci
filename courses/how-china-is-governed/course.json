@@ -1,0 +1,186 @@
+{
+  "id": "course-how-china-is-governed",
+  "title": "How China Is Governed",
+  "description": "Understand party-state institutions, regional implementation, policy planning and accountability.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-how-china-is-governed"
+  ],
+  "cover": "shared-assets/china-gov-structure.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4119,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-how-china-is-governed-001",
+      "title": "Two hierarchies, one party-state: finding the center of political authority",
+      "lessonIds": [
+        "lesson-how-china-is-governed-001"
+      ]
+    },
+    {
+      "id": "chapter-how-china-is-governed-002",
+      "title": "Governing through provinces: the difference between authority and a budget",
+      "lessonIds": [
+        "lesson-how-china-is-governed-002"
+      ]
+    },
+    {
+      "id": "chapter-how-china-is-governed-003",
+      "title": "Policy plans and experiments: how political direction becomes economic change",
+      "lessonIds": [
+        "lesson-how-china-is-governed-003"
+      ]
+    },
+    {
+      "id": "chapter-how-china-is-governed-004",
+      "title": "Law, supervision and accountability in a party-state",
+      "lessonIds": [
+        "lesson-how-china-is-governed-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-how-china-is-governed-001",
+      "title": "Two hierarchies, one party-state: finding the center of political authority",
+      "markdown": "courses/how-china-is-governed/lessons/001.md",
+      "sourceIds": [
+        "source-how-china-is-governed-001-1",
+        "source-how-china-is-governed-001-2",
+        "source-how-china-is-governed-001-3",
+        "source-how-china-is-governed-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-china-is-governed",
+      "related": [
+        {
+          "courseId": "course-china",
+          "lessonId": "lesson-china-001"
+        },
+        {
+          "courseId": "course-atlas-china",
+          "lessonId": "lesson-atlas-china-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-how-china-is-governed-002",
+      "title": "Governing through provinces: the difference between authority and a budget",
+      "markdown": "courses/how-china-is-governed/lessons/002.md",
+      "sourceIds": [
+        "source-how-china-is-governed-002-1",
+        "source-how-china-is-governed-002-2",
+        "source-how-china-is-governed-002-3",
+        "source-how-china-is-governed-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-china-is-governed",
+      "related": [
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        },
+        {
+          "courseId": "course-urbanization",
+          "lessonId": "lesson-urbanization-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-how-china-is-governed-003",
+      "title": "Policy plans and experiments: how political direction becomes economic change",
+      "markdown": "courses/how-china-is-governed/lessons/003.md",
+      "sourceIds": [
+        "source-how-china-is-governed-003-1",
+        "source-how-china-is-governed-003-2",
+        "source-how-china-is-governed-003-3",
+        "source-how-china-is-governed-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-china-is-governed",
+      "related": [
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-history-of-knowledge-and-technology",
+          "lessonId": "lesson-history-of-knowledge-and-technology-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-how-china-is-governed-004",
+      "title": "Law, supervision and accountability in a party-state",
+      "markdown": "courses/how-china-is-governed/lessons/004.md",
+      "sourceIds": [
+        "source-how-china-is-governed-004-1",
+        "source-how-china-is-governed-004-2",
+        "source-how-china-is-governed-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-how-china-is-governed",
+      "related": [
+        {
+          "courseId": "course-china",
+          "lessonId": "lesson-china-001"
+        },
+        {
+          "courseId": "course-atlas-china",
+          "lessonId": "lesson-atlas-china-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-china",
+    "course-atlas-china",
+    "course-sovereign-debt",
+    "course-urbanization",
+    "course-productivity-and-growth",
+    "course-history-of-knowledge-and-technology",
+    "course-state-capitalism-the-chinese-model",
+    "course-china-great-economic-transformation",
+    "course-the-history-of-modern-china"
+  ],
+  "assets": [
+    "shared-assets/china-gov-structure.png",
+    "shared-assets/china-gov-npc.png",
+    "shared-assets/china-gov-budget.png",
+    "shared-assets/china-gov-transfer.png",
+    "shared-assets/china-gov-plan.png",
+    "shared-assets/china-gov-rd.png",
+    "shared-assets/china-gov-supervision.png",
+    "shared-assets/china-gov-audit.png"
+  ],
+  "sources": "courses/how-china-is-governed/sources.json",
+  "quizzes": "courses/how-china-is-governed/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "course-chinas-property-market-and-debt-problem",
+  "title": "China’s Property Market and Debt Problem",
+  "description": "Explain land rights, developer funding, local-government debt and balance-sheet adjustment.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-property-market-and-debt-problem"
+  ],
+  "cover": "shared-assets/china-econ-p1-cycle.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 22,
+  "wordCount": 4213,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-property-market-and-debt-problem-001",
+      "title": "The Land-to-Apartment Business Model",
+      "lessonIds": [
+        "lesson-chinas-property-market-and-debt-problem-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-property-market-and-debt-problem-002",
+      "title": "Presales, Construction Commitments and Developer Distress",
+      "lessonIds": [
+        "lesson-chinas-property-market-and-debt-problem-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-property-market-and-debt-problem-003",
+      "title": "Why Local-Government Debt Is Tied to Real Estate",
+      "lessonIds": [
+        "lesson-chinas-property-market-and-debt-problem-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-property-market-and-debt-problem-004",
+      "title": "How a Housing Downturn Becomes a Structural Adjustment",
+      "lessonIds": [
+        "lesson-chinas-property-market-and-debt-problem-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-property-market-and-debt-problem-001",
+      "title": "The Land-to-Apartment Business Model",
+      "markdown": "courses/chinas-property-market-and-debt-problem/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-property-market-and-debt-problem-001-1",
+        "source-chinas-property-market-and-debt-problem-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-property-market-and-debt-problem",
+      "related": [
+        {
+          "courseId": "course-study-real-estate-credit-and-leverage",
+          "lessonId": "lesson-study-real-estate-credit-and-leverage-001"
+        },
+        {
+          "courseId": "course-urbanization",
+          "lessonId": "lesson-urbanization-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-property-market-and-debt-problem-002",
+      "title": "Presales, Construction Commitments and Developer Distress",
+      "markdown": "courses/chinas-property-market-and-debt-problem/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-property-market-and-debt-problem-002-1",
+        "source-chinas-property-market-and-debt-problem-002-2",
+        "source-chinas-property-market-and-debt-problem-002-3",
+        "source-chinas-property-market-and-debt-problem-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-property-market-and-debt-problem",
+      "related": [
+        {
+          "courseId": "course-banking-crises",
+          "lessonId": "lesson-banking-crises-001"
+        },
+        {
+          "courseId": "course-study-real-estate-credit-and-leverage",
+          "lessonId": "lesson-study-real-estate-credit-and-leverage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-property-market-and-debt-problem-003",
+      "title": "Why Local-Government Debt Is Tied to Real Estate",
+      "markdown": "courses/chinas-property-market-and-debt-problem/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-property-market-and-debt-problem-003-1",
+        "source-chinas-property-market-and-debt-problem-003-2",
+        "source-chinas-property-market-and-debt-problem-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-property-market-and-debt-problem",
+      "related": [
+        {
+          "courseId": "course-sovereign-debt",
+          "lessonId": "lesson-sovereign-debt-001"
+        },
+        {
+          "courseId": "course-study-rates-and-the-global-cycle",
+          "lessonId": "lesson-study-rates-and-the-global-cycle-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-property-market-and-debt-problem-004",
+      "title": "How a Housing Downturn Becomes a Structural Adjustment",
+      "markdown": "courses/chinas-property-market-and-debt-problem/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-property-market-and-debt-problem-004-1",
+        "source-chinas-property-market-and-debt-problem-004-2",
+        "source-chinas-property-market-and-debt-problem-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-property-market-and-debt-problem",
+      "related": [
+        {
+          "courseId": "course-anatomy-of-a-global-economic-crisis",
+          "lessonId": "lesson-anatomy-of-a-global-economic-crisis-001"
+        },
+        {
+          "courseId": "course-banking-crises",
+          "lessonId": "lesson-banking-crises-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-real-estate-credit-and-leverage",
+    "course-urbanization",
+    "course-banking-crises",
+    "course-sovereign-debt",
+    "course-study-rates-and-the-global-cycle",
+    "course-anatomy-of-a-global-economic-crisis",
+    "course-understanding-chinas-financial-system",
+    "course-chinas-demographic-future",
+    "course-chinas-infrastructure-revolution"
+  ],
+  "assets": [
+    "shared-assets/china-econ-p1-cycle.png",
+    "shared-assets/china-econ-p1-budget.png",
+    "shared-assets/china-econ-p2-feedback.png",
+    "shared-assets/china-econ-p2-countrygarden.png",
+    "shared-assets/china-econ-p3-land.png",
+    "shared-assets/china-econ-p3-bridge.png",
+    "shared-assets/china-econ-p4-activity.png",
+    "shared-assets/china-econ-p4-stock.png"
+  ],
+  "sources": "courses/chinas-property-market-and-debt-problem/sources.json",
+  "quizzes": "courses/chinas-property-market-and-debt-problem/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

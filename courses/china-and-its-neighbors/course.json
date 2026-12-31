@@ -1,0 +1,195 @@
+{
+  "id": "course-china-and-its-neighbors",
+  "title": "China and Its Neighbors",
+  "description": "Compare regional production, trade integration and energy relationships.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-china-and-its-neighbors"
+  ],
+  "cover": "shared-assets/china-gov-japan-trade.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4199,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-china-and-its-neighbors-001",
+      "title": "Northeast Asian production networks: Japan, South Korea, Taiwan and China",
+      "lessonIds": [
+        "lesson-china-and-its-neighbors-001"
+      ]
+    },
+    {
+      "id": "chapter-china-and-its-neighbors-002",
+      "title": "Southeast Asia and China: trade agreements, investment and regional integration",
+      "lessonIds": [
+        "lesson-china-and-its-neighbors-002"
+      ]
+    },
+    {
+      "id": "chapter-china-and-its-neighbors-003",
+      "title": "India and China: competition, industrial ambition and economic interdependence",
+      "lessonIds": [
+        "lesson-china-and-its-neighbors-003"
+      ]
+    },
+    {
+      "id": "chapter-china-and-its-neighbors-004",
+      "title": "Russia and Central Asia: energy trade and the economics of continental relationships",
+      "lessonIds": [
+        "lesson-china-and-its-neighbors-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-china-and-its-neighbors-001",
+      "title": "Northeast Asian production networks: Japan, South Korea, Taiwan and China",
+      "markdown": "courses/china-and-its-neighbors/lessons/001.md",
+      "sourceIds": [
+        "source-china-and-its-neighbors-001-1",
+        "source-china-and-its-neighbors-001-2",
+        "source-china-and-its-neighbors-001-3",
+        "source-china-and-its-neighbors-001-4",
+        "source-china-and-its-neighbors-001-5",
+        "source-china-and-its-neighbors-001-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-its-neighbors",
+      "related": [
+        {
+          "courseId": "course-atlas-japan",
+          "lessonId": "lesson-atlas-japan-001"
+        },
+        {
+          "courseId": "course-atlas-south-korea",
+          "lessonId": "lesson-atlas-south-korea-001"
+        },
+        {
+          "courseId": "course-atlas-taiwan",
+          "lessonId": "lesson-atlas-taiwan-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-and-its-neighbors-002",
+      "title": "Southeast Asia and China: trade agreements, investment and regional integration",
+      "markdown": "courses/china-and-its-neighbors/lessons/002.md",
+      "sourceIds": [
+        "source-china-and-its-neighbors-002-1",
+        "source-china-and-its-neighbors-002-2",
+        "source-china-and-its-neighbors-002-3",
+        "source-china-and-its-neighbors-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-its-neighbors",
+      "related": [
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        },
+        {
+          "courseId": "course-comparative-advantage",
+          "lessonId": "lesson-comparative-advantage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-and-its-neighbors-003",
+      "title": "India and China: competition, industrial ambition and economic interdependence",
+      "markdown": "courses/china-and-its-neighbors/lessons/003.md",
+      "sourceIds": [
+        "source-china-and-its-neighbors-003-1",
+        "source-china-and-its-neighbors-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-its-neighbors",
+      "related": [
+        {
+          "courseId": "course-atlas-india",
+          "lessonId": "lesson-atlas-india-001"
+        },
+        {
+          "courseId": "course-trade-deficits",
+          "lessonId": "lesson-trade-deficits-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-china-and-its-neighbors-004",
+      "title": "Russia and Central Asia: energy trade and the economics of continental relationships",
+      "markdown": "courses/china-and-its-neighbors/lessons/004.md",
+      "sourceIds": [
+        "source-china-and-its-neighbors-004-1",
+        "source-china-and-its-neighbors-004-2",
+        "source-china-and-its-neighbors-004-3",
+        "source-china-and-its-neighbors-004-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-china-and-its-neighbors",
+      "related": [
+        {
+          "courseId": "course-atlas-russia",
+          "lessonId": "lesson-atlas-russia-001"
+        },
+        {
+          "courseId": "course-oil-markets",
+          "lessonId": "lesson-oil-markets-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-atlas-japan",
+    "course-atlas-south-korea",
+    "course-atlas-taiwan",
+    "course-global-shipping",
+    "course-comparative-advantage",
+    "course-atlas-india",
+    "course-trade-deficits",
+    "course-atlas-russia",
+    "course-oil-markets",
+    "course-chinas-food-and-water-security",
+    "course-china-and-the-global-south",
+    "course-the-us-china-economic-relationship",
+    "course-chinas-maritime-economy"
+  ],
+  "assets": [
+    "shared-assets/china-gov-japan-trade.png",
+    "shared-assets/china-gov-korea-trade.png",
+    "shared-assets/china-gov-rcep.png",
+    "shared-assets/china-gov-asean-trade.png",
+    "shared-assets/china-gov-india-trade.png",
+    "shared-assets/china-gov-india-inputs.png",
+    "shared-assets/china-gov-energy-margin.png",
+    "shared-assets/china-gov-russian-oil.png"
+  ],
+  "sources": "courses/china-and-its-neighbors/sources.json",
+  "quizzes": "courses/china-and-its-neighbors/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

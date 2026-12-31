@@ -54,3 +54,5 @@ python examples/power-desk/settle.py
 - [Priority 6 Geopolitics & International Relations modernization](PRIORITY6_MODERNIZATION.md) — geography, regional political economy, international institutions and synchronized interdisciplinary readings.
 
 - [Edition 1.17 interdisciplinary casebooks](INTERDISCIPLINARY_EDITION.md) — six new courses spanning wealth, civilizational decline, infrastructure, financial crises, corporate earnings and strategic technology.
+
+- [Edition 1.18 China Studies](CHINA_STUDIES_EDITION.md) — 19 interdisciplinary casebooks in three optional sequences.

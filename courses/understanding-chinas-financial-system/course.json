@@ -1,0 +1,183 @@
+{
+  "id": "course-understanding-chinas-financial-system",
+  "title": "Understanding China’s Financial System",
+  "description": "Trace bank balance sheets, monetary policy, nonbank credit and currency markets.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-understanding-chinas-financial-system"
+  ],
+  "cover": "shared-assets/china-econ-f1-banks.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4089,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-understanding-chinas-financial-system-001",
+      "title": "The Bank-Dominated Financial System",
+      "lessonIds": [
+        "lesson-understanding-chinas-financial-system-001"
+      ]
+    },
+    {
+      "id": "chapter-understanding-chinas-financial-system-002",
+      "title": "The People's Bank of China and Monetary Transmission",
+      "lessonIds": [
+        "lesson-understanding-chinas-financial-system-002"
+      ]
+    },
+    {
+      "id": "chapter-understanding-chinas-financial-system-003",
+      "title": "Shadow Credit, Wealth Management and Hidden Connections",
+      "lessonIds": [
+        "lesson-understanding-chinas-financial-system-003"
+      ]
+    },
+    {
+      "id": "chapter-understanding-chinas-financial-system-004",
+      "title": "The Renminbi, International Settlement and Financial Openness",
+      "lessonIds": [
+        "lesson-understanding-chinas-financial-system-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-understanding-chinas-financial-system-001",
+      "title": "The Bank-Dominated Financial System",
+      "markdown": "courses/understanding-chinas-financial-system/lessons/001.md",
+      "sourceIds": [
+        "source-understanding-chinas-financial-system-001-1",
+        "source-understanding-chinas-financial-system-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-understanding-chinas-financial-system",
+      "related": [
+        {
+          "courseId": "course-bank-money-creation",
+          "lessonId": "lesson-bank-money-creation-001"
+        },
+        {
+          "courseId": "course-central-banking",
+          "lessonId": "lesson-central-banking-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-understanding-chinas-financial-system-002",
+      "title": "The People's Bank of China and Monetary Transmission",
+      "markdown": "courses/understanding-chinas-financial-system/lessons/002.md",
+      "sourceIds": [
+        "source-understanding-chinas-financial-system-002-1",
+        "source-understanding-chinas-financial-system-002-2",
+        "source-understanding-chinas-financial-system-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-understanding-chinas-financial-system",
+      "related": [
+        {
+          "courseId": "course-monetary-policy",
+          "lessonId": "lesson-monetary-policy-001"
+        },
+        {
+          "courseId": "course-inflation-and-deflation",
+          "lessonId": "lesson-inflation-and-deflation-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-understanding-chinas-financial-system-003",
+      "title": "Shadow Credit, Wealth Management and Hidden Connections",
+      "markdown": "courses/understanding-chinas-financial-system/lessons/003.md",
+      "sourceIds": [
+        "source-understanding-chinas-financial-system-003-1",
+        "source-understanding-chinas-financial-system-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-understanding-chinas-financial-system",
+      "related": [
+        {
+          "courseId": "course-banking-crises",
+          "lessonId": "lesson-banking-crises-001"
+        },
+        {
+          "courseId": "course-study-real-estate-credit-and-leverage",
+          "lessonId": "lesson-study-real-estate-credit-and-leverage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-understanding-chinas-financial-system-004",
+      "title": "The Renminbi, International Settlement and Financial Openness",
+      "markdown": "courses/understanding-chinas-financial-system/lessons/004.md",
+      "sourceIds": [
+        "source-understanding-chinas-financial-system-004-1",
+        "source-understanding-chinas-financial-system-004-2",
+        "source-understanding-chinas-financial-system-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-understanding-chinas-financial-system",
+      "related": [
+        {
+          "courseId": "course-foreign-exchange",
+          "lessonId": "lesson-foreign-exchange-001"
+        },
+        {
+          "courseId": "course-financial-network-infrastructure",
+          "lessonId": "lesson-financial-network-infrastructure-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-bank-money-creation",
+    "course-central-banking",
+    "course-monetary-policy",
+    "course-inflation-and-deflation",
+    "course-banking-crises",
+    "course-study-real-estate-credit-and-leverage",
+    "course-foreign-exchange",
+    "course-financial-network-infrastructure",
+    "course-chinas-property-market-and-debt-problem",
+    "course-state-capitalism-the-chinese-model",
+    "course-the-chinese-consumer-economy"
+  ],
+  "assets": [
+    "shared-assets/china-econ-f1-banks.png",
+    "shared-assets/china-econ-f1-balance.png",
+    "shared-assets/china-econ-f2-transmission.png",
+    "shared-assets/china-econ-f2-interest.png",
+    "shared-assets/china-econ-f3-routes.png",
+    "shared-assets/china-econ-f3-maturity.png",
+    "shared-assets/china-econ-f4-fx.png",
+    "shared-assets/china-econ-f4-sdr.png"
+  ],
+  "sources": "courses/understanding-chinas-financial-system/sources.json",
+  "quizzes": "courses/understanding-chinas-financial-system/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

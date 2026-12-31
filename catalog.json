@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.17.0",
-  "lastUpdated": "2026-12-30T20:02:51.832+00:00",
+  "catalogVersion": "1.18.0",
+  "lastUpdated": "2026-12-31T04:37:00.187+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -11757,6 +11757,500 @@
       "fileIndex": "courses/the-economics-of-strategic-technologies/files.json",
       "downloadBytes": 623171,
       "sha256": "83c5b3cb2dd32c740b34efd62e2622c8a8dec4eb5ee3bf3f864e9d1f229e82d1"
+    },
+    {
+      "id": "course-china-great-economic-transformation",
+      "title": "China’s Great Economic Transformation",
+      "description": "Follow rural reform, industrialization, trade integration and the transition towards higher productivity.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-china-great-economic-transformation"
+      ],
+      "cover": "shared-assets/china-econ-t1-incentive.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4113,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/china-great-economic-transformation/course.json",
+      "fileIndex": "courses/china-great-economic-transformation/files.json",
+      "downloadBytes": 655143,
+      "sha256": "74f0e7492ff516546b78b4d7aa1eb9348791f4851a9e6c9dbea96118ba01bfb6"
+    },
+    {
+      "id": "course-inside-chinas-manufacturing-machine",
+      "title": "Inside China’s Manufacturing Machine",
+      "description": "Understand industrial clusters, scale, yield, automation and delivered costs.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-inside-chinas-manufacturing-machine"
+      ],
+      "cover": "shared-assets/china-econ-m1-scale.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 22,
+      "wordCount": 4239,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/inside-chinas-manufacturing-machine/course.json",
+      "fileIndex": "courses/inside-chinas-manufacturing-machine/files.json",
+      "downloadBytes": 643289,
+      "sha256": "b814b959a9446136ba42d3e76f0a6842cb5cad415784150e5abeccd9e1f3e2ad"
+    },
+    {
+      "id": "course-understanding-chinas-financial-system",
+      "title": "Understanding China’s Financial System",
+      "description": "Trace bank balance sheets, monetary policy, nonbank credit and currency markets.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-understanding-chinas-financial-system"
+      ],
+      "cover": "shared-assets/china-econ-f1-banks.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4089,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/understanding-chinas-financial-system/course.json",
+      "fileIndex": "courses/understanding-chinas-financial-system/files.json",
+      "downloadBytes": 697276,
+      "sha256": "ab509dc7eb9547177867e7149c686adffdcbbed296d9b7a699fa2d12f0155192"
+    },
+    {
+      "id": "course-chinas-property-market-and-debt-problem",
+      "title": "China’s Property Market and Debt Problem",
+      "description": "Explain land rights, developer funding, local-government debt and balance-sheet adjustment.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-property-market-and-debt-problem"
+      ],
+      "cover": "shared-assets/china-econ-p1-cycle.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 22,
+      "wordCount": 4213,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-property-market-and-debt-problem/course.json",
+      "fileIndex": "courses/chinas-property-market-and-debt-problem/files.json",
+      "downloadBytes": 681750,
+      "sha256": "a2ddfc16db0634370b1c19b81e5fe99a07dbcfb3933d0c8a462caeb0475c0cf1"
+    },
+    {
+      "id": "course-chinas-demographic-future",
+      "title": "China’s Demographic Future",
+      "description": "Understand fertility, migration, aging, pensions and productivity scenarios.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-demographic-future"
+      ],
+      "cover": "shared-assets/china-econ-d1-aging.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4149,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-demographic-future/course.json",
+      "fileIndex": "courses/chinas-demographic-future/files.json",
+      "downloadBytes": 662687,
+      "sha256": "a695f3271d7ca62097016ee3b45781f9e674907cc69b8cd5a672e57ffef452aa"
+    },
+    {
+      "id": "course-chinas-electric-vehicle-revolution",
+      "title": "China’s Electric Vehicle Revolution",
+      "description": "Explore demand, battery technology, vertically integrated manufacturing and trade.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-electric-vehicle-revolution"
+      ],
+      "cover": "shared-assets/china-ind-ev-01-drives.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 20,
+      "wordCount": 3984,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-electric-vehicle-revolution/course.json",
+      "fileIndex": "courses/chinas-electric-vehicle-revolution/files.json",
+      "downloadBytes": 498024,
+      "sha256": "30f56c50418ad7b4df3dc9db12269d56b8a5c1c03cd23cb606d2ccc0fdee5f4a"
+    },
+    {
+      "id": "course-chinas-critical-materials-empire",
+      "title": "China’s Critical Materials Empire",
+      "description": "Follow mineral extraction through processing, industrial demand and recycling.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-critical-materials-empire"
+      ],
+      "cover": "shared-assets/china-ind-mat-01-chain.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4041,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-critical-materials-empire/course.json",
+      "fileIndex": "courses/chinas-critical-materials-empire/files.json",
+      "downloadBytes": 514855,
+      "sha256": "55719bfff03210cb0a09f532df9bd1429fdef6758cf2001c7f04f735e1a68941"
+    },
+    {
+      "id": "course-chinas-energy-and-power-systems",
+      "title": "China’s Energy and Power Systems",
+      "description": "Connect electricity generation, grid economics, demand and fuel markets.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-energy-and-power-systems"
+      ],
+      "cover": "shared-assets/china-ind-energy-01-end.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 20,
+      "wordCount": 3897,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-energy-and-power-systems/course.json",
+      "fileIndex": "courses/chinas-energy-and-power-systems/files.json",
+      "downloadBytes": 491836,
+      "sha256": "b30304ec15e445f82f3d9d99e6e25329ae40cf923a1ee6211faea3e6d00b3435"
+    },
+    {
+      "id": "course-chinas-quest-for-technological-self-sufficiency",
+      "title": "China’s Quest for Technological Self-Sufficiency",
+      "description": "Examine technological capability, semiconductor ecosystems, automation and research policy.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-quest-for-technological-self-sufficiency"
+      ],
+      "cover": "shared-assets/china-ind-tech-01-rd.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4076,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-quest-for-technological-self-sufficiency/course.json",
+      "fileIndex": "courses/chinas-quest-for-technological-self-sufficiency/files.json",
+      "downloadBytes": 549490,
+      "sha256": "e3386cc4e5159a38420b4dbe403cd83f751c8b748abf41b5d833b6913874bc8f"
+    },
+    {
+      "id": "course-chinas-infrastructure-revolution",
+      "title": "China’s Infrastructure Revolution",
+      "description": "Investigate transport networks, urban investment, project finance and lifecycle economics.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-infrastructure-revolution"
+      ],
+      "cover": "shared-assets/china-ind-infra-01-build.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 22,
+      "wordCount": 4223,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-infrastructure-revolution/course.json",
+      "fileIndex": "courses/chinas-infrastructure-revolution/files.json",
+      "downloadBytes": 508786,
+      "sha256": "f30b81699c734e10a437c31d1ba1cedbd6903c5c597ecf0446ea7f7df5ceeb2a"
+    },
+    {
+      "id": "course-chinas-food-and-water-security",
+      "title": "China’s Food and Water Security",
+      "description": "Connect farming productivity, imported feed, water allocation and resilience.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-food-and-water-security"
+      ],
+      "cover": "shared-assets/china-ind-food-01-yield.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 22,
+      "wordCount": 4381,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-food-and-water-security/course.json",
+      "fileIndex": "courses/chinas-food-and-water-security/files.json",
+      "downloadBytes": 516153,
+      "sha256": "3f17f3064ace726c273931daf529153adbcc733112fe0fcdadd9afe5029c4df9"
+    },
+    {
+      "id": "course-how-china-is-governed",
+      "title": "How China Is Governed",
+      "description": "Understand party-state institutions, regional implementation, policy planning and accountability.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-how-china-is-governed"
+      ],
+      "cover": "shared-assets/china-gov-structure.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4119,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/how-china-is-governed/course.json",
+      "fileIndex": "courses/how-china-is-governed/files.json",
+      "downloadBytes": 587971,
+      "sha256": "fef1ddb6e0424f18f9eb8d617e84a0089a6f66b1f0460eb0772485c4c4be7131"
+    },
+    {
+      "id": "course-state-capitalism-the-chinese-model",
+      "title": "State Capitalism: The Chinese Model",
+      "description": "Distinguish state ownership, corporate control, public investment and private-sector competition.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-state-capitalism-the-chinese-model"
+      ],
+      "cover": "shared-assets/china-gov-ownership.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4068,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/state-capitalism-the-chinese-model/course.json",
+      "fileIndex": "courses/state-capitalism-the-chinese-model/files.json",
+      "downloadBytes": 567325,
+      "sha256": "d71d7643aa350085c3cbec6d38af0bc3df8b153b4e2c76fb3b5ba2733699b84e"
+    },
+    {
+      "id": "course-china-and-the-global-south",
+      "title": "China and the Global South",
+      "description": "Explore infrastructure finance, sovereign debt and commodity trade across regions.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-china-and-the-global-south"
+      ],
+      "cover": "shared-assets/china-gov-bri-chain.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 22,
+      "wordCount": 4205,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/china-and-the-global-south/course.json",
+      "fileIndex": "courses/china-and-the-global-south/files.json",
+      "downloadBytes": 572251,
+      "sha256": "d0472a30f9e8089150d722ef4377119cc37b761d2d721bc52740369b9ffb6709"
+    },
+    {
+      "id": "course-the-us-china-economic-relationship",
+      "title": "The US–China Economic Relationship",
+      "description": "Explain trade balances, jobs, tariffs, technology restrictions and diversification.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-the-us-china-economic-relationship"
+      ],
+      "cover": "shared-assets/china-gov-us-goods.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4100,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/the-us-china-economic-relationship/course.json",
+      "fileIndex": "courses/the-us-china-economic-relationship/files.json",
+      "downloadBytes": 620876,
+      "sha256": "a580a835bc47f82b43e12df7f3a969ddd6efb14268be15dbaacbfed7e68deecb"
+    },
+    {
+      "id": "course-china-and-its-neighbors",
+      "title": "China and Its Neighbors",
+      "description": "Compare regional production, trade integration and energy relationships.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-china-and-its-neighbors"
+      ],
+      "cover": "shared-assets/china-gov-japan-trade.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4199,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/china-and-its-neighbors/course.json",
+      "fileIndex": "courses/china-and-its-neighbors/files.json",
+      "downloadBytes": 575984,
+      "sha256": "a00ebc3522adc3ed4e2c866169046adf6c9e50bf120ae928bc17dd91a81fb9f9"
+    },
+    {
+      "id": "course-chinas-maritime-economy",
+      "title": "China’s Maritime Economy",
+      "description": "Follow ports, shipbuilding, terminal financial results and resource freight economics.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-chinas-maritime-economy"
+      ],
+      "cover": "shared-assets/china-soc-maritime-port-chain.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 19,
+      "wordCount": 3788,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/chinas-maritime-economy/course.json",
+      "fileIndex": "courses/chinas-maritime-economy/files.json",
+      "downloadBytes": 599323,
+      "sha256": "310802abe81325467f80f0d17776678e1feda7d317645a017b493ef10b1474f8"
+    },
+    {
+      "id": "course-the-chinese-consumer-economy",
+      "title": "The Chinese Consumer Economy",
+      "description": "Connect household income, consumption, digital commerce and retail incentives.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-the-chinese-consumer-economy"
+      ],
+      "cover": "shared-assets/china-soc-consumer-gdp-model.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 21,
+      "wordCount": 4063,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/the-chinese-consumer-economy/course.json",
+      "fileIndex": "courses/the-chinese-consumer-economy/files.json",
+      "downloadBytes": 598358,
+      "sha256": "d1dd298af2dc4eebc9db7d9934bcc64cad19b85268d83f67ae880fc676134754"
+    },
+    {
+      "id": "course-the-history-of-modern-china",
+      "title": "The History of Modern China",
+      "description": "Trace the late Qing, Republican era, Mao-era institutions and reform-era transformation.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-china-studies"
+      ],
+      "subjectIds": [
+        "subject-the-history-of-modern-china"
+      ],
+      "cover": "shared-assets/china-soc-history-qing-timeline.png",
+      "chapterCount": 4,
+      "lessonCount": 4,
+      "estimatedMinutes": 22,
+      "wordCount": 4262,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/the-history-of-modern-china/course.json",
+      "fileIndex": "courses/the-history-of-modern-china/files.json",
+      "downloadBytes": 671757,
+      "sha256": "c0c0a289eb0ffe80b986b8c1b320edb039288a50bab3319e35ed3bd7a634930e"
     }
   ]
 }

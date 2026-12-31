@@ -1,0 +1,181 @@
+{
+  "id": "course-chinas-maritime-economy",
+  "title": "China’s Maritime Economy",
+  "description": "Follow ports, shipbuilding, terminal financial results and resource freight economics.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-maritime-economy"
+  ],
+  "cover": "shared-assets/china-soc-maritime-port-chain.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 19,
+  "wordCount": 3788,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-maritime-economy-001",
+      "title": "Ports as factories for global commerce",
+      "lessonIds": [
+        "lesson-chinas-maritime-economy-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-maritime-economy-002",
+      "title": "Why a shipyard is an industrial ecosystem",
+      "lessonIds": [
+        "lesson-chinas-maritime-economy-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-maritime-economy-003",
+      "title": "The port operator's business is not the shipowner's business",
+      "lessonIds": [
+        "lesson-chinas-maritime-economy-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-maritime-economy-004",
+      "title": "From imported crude to industrial value",
+      "lessonIds": [
+        "lesson-chinas-maritime-economy-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-maritime-economy-001",
+      "title": "Ports as factories for global commerce",
+      "markdown": "courses/chinas-maritime-economy/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-maritime-economy-001-1",
+        "source-chinas-maritime-economy-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-maritime-economy",
+      "related": [
+        {
+          "courseId": "course-ports",
+          "lessonId": "lesson-ports-001"
+        },
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-maritime-economy-002",
+      "title": "Why a shipyard is an industrial ecosystem",
+      "markdown": "courses/chinas-maritime-economy/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-maritime-economy-002-1",
+        "source-chinas-maritime-economy-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-maritime-economy",
+      "related": [
+        {
+          "courseId": "course-container-ship-economics",
+          "lessonId": "lesson-container-ship-economics-001"
+        },
+        {
+          "courseId": "course-manufacturing-yield",
+          "lessonId": "lesson-manufacturing-yield-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-maritime-economy-003",
+      "title": "The port operator's business is not the shipowner's business",
+      "markdown": "courses/chinas-maritime-economy/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-maritime-economy-003-1",
+        "source-chinas-maritime-economy-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-maritime-economy",
+      "related": [
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts",
+          "lessonId": "lesson-study-reading-a-company-from-its-accounts-001"
+        },
+        {
+          "courseId": "course-ports",
+          "lessonId": "lesson-ports-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-maritime-economy-004",
+      "title": "From imported crude to industrial value",
+      "markdown": "courses/chinas-maritime-economy/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-maritime-economy-004-1",
+        "source-chinas-maritime-economy-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-maritime-economy",
+      "related": [
+        {
+          "courseId": "course-oil-markets",
+          "lessonId": "lesson-oil-markets-001"
+        },
+        {
+          "courseId": "course-oil-refining",
+          "lessonId": "lesson-oil-refining-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-ports",
+    "course-global-shipping",
+    "course-container-ship-economics",
+    "course-manufacturing-yield",
+    "course-study-reading-a-company-from-its-accounts",
+    "course-oil-markets",
+    "course-oil-refining",
+    "course-inside-chinas-manufacturing-machine",
+    "course-chinas-infrastructure-revolution",
+    "course-china-and-the-global-south",
+    "course-china-and-its-neighbors"
+  ],
+  "assets": [
+    "shared-assets/china-soc-maritime-port-chain.png",
+    "shared-assets/china-soc-maritime-port-throughput.png",
+    "shared-assets/china-soc-maritime-yard-chain.png",
+    "shared-assets/china-soc-maritime-yard-shares.png",
+    "shared-assets/china-soc-maritime-terminal-revenue.png",
+    "shared-assets/china-soc-maritime-terminal-model.png",
+    "shared-assets/china-soc-maritime-crude.png",
+    "shared-assets/china-soc-maritime-crude-margin.png"
+  ],
+  "sources": "courses/chinas-maritime-economy/sources.json",
+  "quizzes": "courses/chinas-maritime-economy/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

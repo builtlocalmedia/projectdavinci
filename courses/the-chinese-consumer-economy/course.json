@@ -1,0 +1,187 @@
+{
+  "id": "course-the-chinese-consumer-economy",
+  "title": "The Chinese Consumer Economy",
+  "description": "Connect household income, consumption, digital commerce and retail incentives.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-the-chinese-consumer-economy"
+  ],
+  "cover": "shared-assets/china-soc-consumer-gdp-model.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4063,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-the-chinese-consumer-economy-001",
+      "title": "Why a large economy need not be a consumption-led economy",
+      "lessonIds": [
+        "lesson-the-chinese-consumer-economy-001"
+      ]
+    },
+    {
+      "id": "chapter-the-chinese-consumer-economy-002",
+      "title": "Buying power depends on who receives the income",
+      "lessonIds": [
+        "lesson-the-chinese-consumer-economy-002"
+      ]
+    },
+    {
+      "id": "chapter-the-chinese-consumer-economy-003",
+      "title": "A digital checkout is part of a physical business",
+      "lessonIds": [
+        "lesson-the-chinese-consumer-economy-003"
+      ]
+    },
+    {
+      "id": "chapter-the-chinese-consumer-economy-004",
+      "title": "Retailers, platforms and the economics of increasing demand",
+      "lessonIds": [
+        "lesson-the-chinese-consumer-economy-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-the-chinese-consumer-economy-001",
+      "title": "Why a large economy need not be a consumption-led economy",
+      "markdown": "courses/the-chinese-consumer-economy/lessons/001.md",
+      "sourceIds": [
+        "source-the-chinese-consumer-economy-001-1",
+        "source-the-chinese-consumer-economy-001-2",
+        "source-the-chinese-consumer-economy-001-3",
+        "source-the-chinese-consumer-economy-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-chinese-consumer-economy",
+      "related": [
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        },
+        {
+          "courseId": "course-trade-deficits",
+          "lessonId": "lesson-trade-deficits-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-chinese-consumer-economy-002",
+      "title": "Buying power depends on who receives the income",
+      "markdown": "courses/the-chinese-consumer-economy/lessons/002.md",
+      "sourceIds": [
+        "source-the-chinese-consumer-economy-002-1",
+        "source-the-chinese-consumer-economy-002-2",
+        "source-the-chinese-consumer-economy-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-chinese-consumer-economy",
+      "related": [
+        {
+          "courseId": "course-china-demographics",
+          "lessonId": "lesson-china-demographics-001"
+        },
+        {
+          "courseId": "course-labor-force-participation",
+          "lessonId": "lesson-labor-force-participation-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-chinese-consumer-economy-003",
+      "title": "A digital checkout is part of a physical business",
+      "markdown": "courses/the-chinese-consumer-economy/lessons/003.md",
+      "sourceIds": [
+        "source-the-chinese-consumer-economy-003-1",
+        "source-the-chinese-consumer-economy-003-2",
+        "source-the-chinese-consumer-economy-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-chinese-consumer-economy",
+      "related": [
+        {
+          "courseId": "course-financial-network-infrastructure",
+          "lessonId": "lesson-financial-network-infrastructure-001"
+        },
+        {
+          "courseId": "course-history-of-commerce-and-credit",
+          "lessonId": "lesson-history-of-commerce-and-credit-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-chinese-consumer-economy-004",
+      "title": "Retailers, platforms and the economics of increasing demand",
+      "markdown": "courses/the-chinese-consumer-economy/lessons/004.md",
+      "sourceIds": [
+        "source-the-chinese-consumer-economy-004-1",
+        "source-the-chinese-consumer-economy-004-2",
+        "source-the-chinese-consumer-economy-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-chinese-consumer-economy",
+      "related": [
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts",
+          "lessonId": "lesson-study-reading-a-company-from-its-accounts-001"
+        },
+        {
+          "courseId": "course-human-decision-making-and-behavioral-economics",
+          "lessonId": "lesson-human-decision-making-and-behavioral-economics-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-productivity-and-growth",
+    "course-trade-deficits",
+    "course-china-demographics",
+    "course-labor-force-participation",
+    "course-financial-network-infrastructure",
+    "course-history-of-commerce-and-credit",
+    "course-study-reading-a-company-from-its-accounts",
+    "course-human-decision-making-and-behavioral-economics",
+    "course-understanding-chinas-financial-system",
+    "course-chinas-property-market-and-debt-problem",
+    "course-chinas-demographic-future",
+    "course-chinas-electric-vehicle-revolution"
+  ],
+  "assets": [
+    "shared-assets/china-soc-consumer-gdp-model.png",
+    "shared-assets/china-soc-consumer-gdp-share.png",
+    "shared-assets/china-soc-consumer-income.png",
+    "shared-assets/china-soc-consumer-marginal.png",
+    "shared-assets/china-soc-consumer-payments.png",
+    "shared-assets/china-soc-consumer-online.png",
+    "shared-assets/china-soc-consumer-jd.png",
+    "shared-assets/china-soc-consumer-policy.png"
+  ],
+  "sources": "courses/the-chinese-consumer-economy/sources.json",
+  "quizzes": "courses/the-chinese-consumer-economy/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

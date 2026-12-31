@@ -1,0 +1,185 @@
+{
+  "id": "course-inside-chinas-manufacturing-machine",
+  "title": "Inside China’s Manufacturing Machine",
+  "description": "Understand industrial clusters, scale, yield, automation and delivered costs.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-inside-chinas-manufacturing-machine"
+  ],
+  "cover": "shared-assets/china-econ-m1-scale.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 22,
+  "wordCount": 4239,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-inside-chinas-manufacturing-machine-001",
+      "title": "A Manufacturing Ecosystem Is Not a Collection of Factories",
+      "lessonIds": [
+        "lesson-inside-chinas-manufacturing-machine-001"
+      ]
+    },
+    {
+      "id": "chapter-inside-chinas-manufacturing-machine-002",
+      "title": "How Industrial Volume Becomes Reliable Output",
+      "lessonIds": [
+        "lesson-inside-chinas-manufacturing-machine-002"
+      ]
+    },
+    {
+      "id": "chapter-inside-chinas-manufacturing-machine-003",
+      "title": "The Cost of Delivering a Product, Not Just Making It",
+      "lessonIds": [
+        "lesson-inside-chinas-manufacturing-machine-003"
+      ]
+    },
+    {
+      "id": "chapter-inside-chinas-manufacturing-machine-004",
+      "title": "What Travels When Manufacturing Relocates?",
+      "lessonIds": [
+        "lesson-inside-chinas-manufacturing-machine-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-inside-chinas-manufacturing-machine-001",
+      "title": "A Manufacturing Ecosystem Is Not a Collection of Factories",
+      "markdown": "courses/inside-chinas-manufacturing-machine/lessons/001.md",
+      "sourceIds": [
+        "source-inside-chinas-manufacturing-machine-001-1",
+        "source-inside-chinas-manufacturing-machine-001-2",
+        "source-inside-chinas-manufacturing-machine-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inside-chinas-manufacturing-machine",
+      "related": [
+        {
+          "courseId": "course-just-in-time-manufacturing",
+          "lessonId": "lesson-just-in-time-manufacturing-001"
+        },
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inside-chinas-manufacturing-machine-002",
+      "title": "How Industrial Volume Becomes Reliable Output",
+      "markdown": "courses/inside-chinas-manufacturing-machine/lessons/002.md",
+      "sourceIds": [
+        "source-inside-chinas-manufacturing-machine-002-1",
+        "source-inside-chinas-manufacturing-machine-002-2",
+        "source-inside-chinas-manufacturing-machine-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inside-chinas-manufacturing-machine",
+      "related": [
+        {
+          "courseId": "course-economies-of-scale",
+          "lessonId": "lesson-economies-of-scale-001"
+        },
+        {
+          "courseId": "course-manufacturing-yield",
+          "lessonId": "lesson-manufacturing-yield-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inside-chinas-manufacturing-machine-003",
+      "title": "The Cost of Delivering a Product, Not Just Making It",
+      "markdown": "courses/inside-chinas-manufacturing-machine/lessons/003.md",
+      "sourceIds": [
+        "source-inside-chinas-manufacturing-machine-003-1",
+        "source-inside-chinas-manufacturing-machine-003-2",
+        "source-inside-chinas-manufacturing-machine-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inside-chinas-manufacturing-machine",
+      "related": [
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        },
+        {
+          "courseId": "course-comparative-advantage",
+          "lessonId": "lesson-comparative-advantage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-inside-chinas-manufacturing-machine-004",
+      "title": "What Travels When Manufacturing Relocates?",
+      "markdown": "courses/inside-chinas-manufacturing-machine/lessons/004.md",
+      "sourceIds": [
+        "source-inside-chinas-manufacturing-machine-004-1",
+        "source-inside-chinas-manufacturing-machine-004-2",
+        "source-inside-chinas-manufacturing-machine-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-inside-chinas-manufacturing-machine",
+      "related": [
+        {
+          "courseId": "course-automation-and-labor-shortages",
+          "lessonId": "lesson-automation-and-labor-shortages-001"
+        },
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-just-in-time-manufacturing",
+    "course-supply-chain-resilience",
+    "course-economies-of-scale",
+    "course-manufacturing-yield",
+    "course-global-shipping",
+    "course-comparative-advantage",
+    "course-automation-and-labor-shortages",
+    "course-china-great-economic-transformation",
+    "course-chinas-electric-vehicle-revolution",
+    "course-chinas-quest-for-technological-self-sufficiency",
+    "course-the-us-china-economic-relationship"
+  ],
+  "assets": [
+    "shared-assets/china-econ-m1-scale.png",
+    "shared-assets/china-econ-m1-cluster.png",
+    "shared-assets/china-econ-m2-yield.png",
+    "shared-assets/china-econ-m2-robots.png",
+    "shared-assets/china-econ-m3-delivered.png",
+    "shared-assets/china-econ-m3-logistics.png",
+    "shared-assets/china-econ-m4-value.png",
+    "shared-assets/china-econ-m4-vietnam.png"
+  ],
+  "sources": "courses/inside-chinas-manufacturing-machine/sources.json",
+  "quizzes": "courses/inside-chinas-manufacturing-machine/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

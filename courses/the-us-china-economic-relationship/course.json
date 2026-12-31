@@ -1,0 +1,183 @@
+{
+  "id": "course-the-us-china-economic-relationship",
+  "title": "The US–China Economic Relationship",
+  "description": "Explain trade balances, jobs, tariffs, technology restrictions and diversification.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-the-us-china-economic-relationship"
+  ],
+  "cover": "shared-assets/china-gov-us-goods.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4100,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-the-us-china-economic-relationship-001",
+      "title": "The WTO era and the arithmetic of an integrated trading relationship",
+      "lessonIds": [
+        "lesson-the-us-china-economic-relationship-001"
+      ]
+    },
+    {
+      "id": "chapter-the-us-china-economic-relationship-002",
+      "title": "The China shock: why national trade gains and local labor distress coexist",
+      "lessonIds": [
+        "lesson-the-us-china-economic-relationship-002"
+      ]
+    },
+    {
+      "id": "chapter-the-us-china-economic-relationship-003",
+      "title": "Tariffs: the difference between legal payment and economic burden",
+      "lessonIds": [
+        "lesson-the-us-china-economic-relationship-003"
+      ]
+    },
+    {
+      "id": "chapter-the-us-china-economic-relationship-004",
+      "title": "Technology policy and supply-chain reorganization: what decoupling really means",
+      "lessonIds": [
+        "lesson-the-us-china-economic-relationship-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-the-us-china-economic-relationship-001",
+      "title": "The WTO era and the arithmetic of an integrated trading relationship",
+      "markdown": "courses/the-us-china-economic-relationship/lessons/001.md",
+      "sourceIds": [
+        "source-the-us-china-economic-relationship-001-1",
+        "source-the-us-china-economic-relationship-001-2",
+        "source-the-us-china-economic-relationship-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-us-china-economic-relationship",
+      "related": [
+        {
+          "courseId": "course-trade-deficits",
+          "lessonId": "lesson-trade-deficits-001"
+        },
+        {
+          "courseId": "course-comparative-advantage",
+          "lessonId": "lesson-comparative-advantage-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-us-china-economic-relationship-002",
+      "title": "The China shock: why national trade gains and local labor distress coexist",
+      "markdown": "courses/the-us-china-economic-relationship/lessons/002.md",
+      "sourceIds": [
+        "source-the-us-china-economic-relationship-002-1",
+        "source-the-us-china-economic-relationship-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-us-china-economic-relationship",
+      "related": [
+        {
+          "courseId": "course-labor-force-participation",
+          "lessonId": "lesson-labor-force-participation-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-us-china-economic-relationship-003",
+      "title": "Tariffs: the difference between legal payment and economic burden",
+      "markdown": "courses/the-us-china-economic-relationship/lessons/003.md",
+      "sourceIds": [
+        "source-the-us-china-economic-relationship-003-1",
+        "source-the-us-china-economic-relationship-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-us-china-economic-relationship",
+      "related": [
+        {
+          "courseId": "course-tariffs",
+          "lessonId": "lesson-tariffs-001"
+        },
+        {
+          "courseId": "course-global-shipping",
+          "lessonId": "lesson-global-shipping-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-the-us-china-economic-relationship-004",
+      "title": "Technology policy and supply-chain reorganization: what decoupling really means",
+      "markdown": "courses/the-us-china-economic-relationship/lessons/004.md",
+      "sourceIds": [
+        "source-the-us-china-economic-relationship-004-1",
+        "source-the-us-china-economic-relationship-004-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-the-us-china-economic-relationship",
+      "related": [
+        {
+          "courseId": "course-chip-export-controls",
+          "lessonId": "lesson-chip-export-controls-001"
+        },
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-trade-deficits",
+    "course-comparative-advantage",
+    "course-labor-force-participation",
+    "course-productivity-and-growth",
+    "course-tariffs",
+    "course-global-shipping",
+    "course-chip-export-controls",
+    "course-supply-chain-resilience",
+    "course-china-great-economic-transformation",
+    "course-inside-chinas-manufacturing-machine",
+    "course-chinas-quest-for-technological-self-sufficiency",
+    "course-china-and-its-neighbors"
+  ],
+  "assets": [
+    "shared-assets/china-gov-us-goods.png",
+    "shared-assets/china-gov-value-added.png",
+    "shared-assets/china-gov-local-exposure.png",
+    "shared-assets/china-gov-shock.png",
+    "shared-assets/china-gov-tariff.png",
+    "shared-assets/china-gov-usitc.png",
+    "shared-assets/china-gov-policy-tools.png",
+    "shared-assets/china-gov-diversification.png"
+  ],
+  "sources": "courses/the-us-china-economic-relationship/sources.json",
+  "quizzes": "courses/the-us-china-economic-relationship/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

@@ -887,6 +887,84 @@
           "courseId": "course-the-economics-of-strategic-technologies"
         }
       ]
+    },
+    {
+      "id": "path-china-studies-tier-1",
+      "title": "China studies: economic foundations",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-china-great-economic-transformation"
+        },
+        {
+          "courseId": "course-inside-chinas-manufacturing-machine"
+        },
+        {
+          "courseId": "course-understanding-chinas-financial-system"
+        },
+        {
+          "courseId": "course-chinas-property-market-and-debt-problem"
+        },
+        {
+          "courseId": "course-chinas-demographic-future"
+        }
+      ]
+    },
+    {
+      "id": "path-china-studies-tier-2",
+      "title": "China studies: industrial systems and resources",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-chinas-electric-vehicle-revolution"
+        },
+        {
+          "courseId": "course-chinas-critical-materials-empire"
+        },
+        {
+          "courseId": "course-chinas-energy-and-power-systems"
+        },
+        {
+          "courseId": "course-chinas-quest-for-technological-self-sufficiency"
+        },
+        {
+          "courseId": "course-chinas-infrastructure-revolution"
+        },
+        {
+          "courseId": "course-chinas-food-and-water-security"
+        }
+      ]
+    },
+    {
+      "id": "path-china-studies-tier-3",
+      "title": "China studies: institutions, global relations and society",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-how-china-is-governed"
+        },
+        {
+          "courseId": "course-state-capitalism-the-chinese-model"
+        },
+        {
+          "courseId": "course-china-and-the-global-south"
+        },
+        {
+          "courseId": "course-the-us-china-economic-relationship"
+        },
+        {
+          "courseId": "course-china-and-its-neighbors"
+        },
+        {
+          "courseId": "course-chinas-maritime-economy"
+        },
+        {
+          "courseId": "course-the-chinese-consumer-economy"
+        },
+        {
+          "courseId": "course-the-history-of-modern-china"
+        }
+      ]
     }
   ]
 }

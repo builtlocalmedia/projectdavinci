@@ -1,0 +1,183 @@
+{
+  "id": "course-chinas-electric-vehicle-revolution",
+  "title": "China’s Electric Vehicle Revolution",
+  "description": "Explore demand, battery technology, vertically integrated manufacturing and trade.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-electric-vehicle-revolution"
+  ],
+  "cover": "shared-assets/china-ind-ev-01-drives.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 20,
+  "wordCount": 3984,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-electric-vehicle-revolution-001",
+      "title": "The market that made electric vehicles an industrial system",
+      "lessonIds": [
+        "lesson-chinas-electric-vehicle-revolution-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-electric-vehicle-revolution-002",
+      "title": "How battery chemistry changes the economics of the car",
+      "lessonIds": [
+        "lesson-chinas-electric-vehicle-revolution-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-electric-vehicle-revolution-003",
+      "title": "BYD and the economics of coordinated manufacturing",
+      "lessonIds": [
+        "lesson-chinas-electric-vehicle-revolution-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-electric-vehicle-revolution-004",
+      "title": "Chargers, trade and the limits of exporting an ecosystem",
+      "lessonIds": [
+        "lesson-chinas-electric-vehicle-revolution-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-electric-vehicle-revolution-001",
+      "title": "The market that made electric vehicles an industrial system",
+      "markdown": "courses/chinas-electric-vehicle-revolution/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-electric-vehicle-revolution-001-1",
+        "source-chinas-electric-vehicle-revolution-001-2",
+        "source-chinas-electric-vehicle-revolution-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-electric-vehicle-revolution",
+      "related": [
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        },
+        {
+          "courseId": "course-economies-of-scale",
+          "lessonId": "lesson-economies-of-scale-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-electric-vehicle-revolution-002",
+      "title": "How battery chemistry changes the economics of the car",
+      "markdown": "courses/chinas-electric-vehicle-revolution/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-electric-vehicle-revolution-002-1",
+        "source-chinas-electric-vehicle-revolution-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-electric-vehicle-revolution",
+      "related": [
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-electric-vehicle-revolution-003",
+      "title": "BYD and the economics of coordinated manufacturing",
+      "markdown": "courses/chinas-electric-vehicle-revolution/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-electric-vehicle-revolution-003-1",
+        "source-chinas-electric-vehicle-revolution-003-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-electric-vehicle-revolution",
+      "related": [
+        {
+          "courseId": "course-manufacturing-yield",
+          "lessonId": "lesson-manufacturing-yield-001"
+        },
+        {
+          "courseId": "course-study-reading-a-company-from-its-accounts",
+          "lessonId": "lesson-study-reading-a-company-from-its-accounts-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-electric-vehicle-revolution-004",
+      "title": "Chargers, trade and the limits of exporting an ecosystem",
+      "markdown": "courses/chinas-electric-vehicle-revolution/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-electric-vehicle-revolution-004-1",
+        "source-chinas-electric-vehicle-revolution-004-2",
+        "source-chinas-electric-vehicle-revolution-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-electric-vehicle-revolution",
+      "related": [
+        {
+          "courseId": "course-tariffs",
+          "lessonId": "lesson-tariffs-001"
+        },
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-battery-storage",
+    "course-economies-of-scale",
+    "course-materials-science",
+    "course-manufacturing-yield",
+    "course-study-reading-a-company-from-its-accounts",
+    "course-tariffs",
+    "course-supply-chain-resilience",
+    "course-inside-chinas-manufacturing-machine",
+    "course-chinas-critical-materials-empire",
+    "course-chinas-energy-and-power-systems",
+    "course-chinas-quest-for-technological-self-sufficiency"
+  ],
+  "assets": [
+    "shared-assets/china-ind-ev-01-drives.png",
+    "shared-assets/china-ind-ev-01-sales.png",
+    "shared-assets/china-ind-ev-02-chem.png",
+    "shared-assets/china-ind-ev-02-pack.png",
+    "shared-assets/china-ind-ev-03-output.png",
+    "shared-assets/china-ind-ev-03-chain.png",
+    "shared-assets/china-ind-ev-04-electricity.png",
+    "shared-assets/china-ind-ev-04-charge.png"
+  ],
+  "sources": "courses/chinas-electric-vehicle-revolution/sources.json",
+  "quizzes": "courses/chinas-electric-vehicle-revolution/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

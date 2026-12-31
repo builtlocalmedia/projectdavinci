@@ -6143,5 +6143,765 @@
     "path": "shared-assets/id-wealth-korea-employment.png",
     "bytes": 74336,
     "sha256": "106100c30d0ee8dadf7b3e613cab22126105caff2e431fc8ac03b575c7d8f5eb"
+  },
+  {
+    "path": "shared-assets/china-econ-d1-aging.png",
+    "bytes": 77893,
+    "sha256": "3279ea63f3cf3d4b7c8ae255bbda9157282c5e67ddf0ad541d73c2540ec648c6"
+  },
+  {
+    "path": "shared-assets/china-econ-d1-cohort.png",
+    "bytes": 61573,
+    "sha256": "9de3fe762c219ec009f623d0be3756d2ed0829718ec17a0508333fcd496b4392"
+  },
+  {
+    "path": "shared-assets/china-econ-d2-migration.png",
+    "bytes": 61704,
+    "sha256": "0a5cbbeca417c4c7aeafbabdff76df8344f6b8d17331b5a7a92f198afd98cc83"
+  },
+  {
+    "path": "shared-assets/china-econ-d2-services.png",
+    "bytes": 67102,
+    "sha256": "2c77ad6bfd737c1eb9096ca323ab25767eb0b6ef226e1c1ca489b049d7e9afa0"
+  },
+  {
+    "path": "shared-assets/china-econ-d3-pension.png",
+    "bytes": 79754,
+    "sha256": "555d51799d61fab67b806d59a7da17502b2db73dde4b4c02b6a10a93bc9a8fca"
+  },
+  {
+    "path": "shared-assets/china-econ-d3-retirement.png",
+    "bytes": 90197,
+    "sha256": "950de5563614825c5f88926ed5f59b97b375bfae8cfe873f6ef5f9d5b2373ba8"
+  },
+  {
+    "path": "shared-assets/china-econ-d4-productivity.png",
+    "bytes": 74333,
+    "sha256": "cc661dd644ef93e6a73c714e689654434740ed53fee606269c9a89c614cdc39b"
+  },
+  {
+    "path": "shared-assets/china-econ-d4-variants.png",
+    "bytes": 106819,
+    "sha256": "9638d89fd5bb4be922923887c5afa8e78368a25635d24600b0b01bd43e87c29e"
+  },
+  {
+    "path": "shared-assets/china-econ-f1-balance.png",
+    "bytes": 72658,
+    "sha256": "748f84ac0316d3c22d0d62f789338b421b0a4a0c9dbb86ce795809a49f5054f7"
+  },
+  {
+    "path": "shared-assets/china-econ-f1-banks.png",
+    "bytes": 82750,
+    "sha256": "ee912fad6d32c1edb0ef52305d1c2cf51272576d61ba80420f5247fa357448d4"
+  },
+  {
+    "path": "shared-assets/china-econ-f2-interest.png",
+    "bytes": 62618,
+    "sha256": "724b3c8c3785d934f981ea5b3d70bdacd2d92c299c2428f99cf12cea27cf115a"
+  },
+  {
+    "path": "shared-assets/china-econ-f2-transmission.png",
+    "bytes": 97544,
+    "sha256": "2204e4666ff81fa619f8ee850cb7c041734f0e31903f0c8ffac4629a045bb0bf"
+  },
+  {
+    "path": "shared-assets/china-econ-f3-maturity.png",
+    "bytes": 69848,
+    "sha256": "9f5813adea8cb949ffac4bba12c41a5702cb7190a1b8d37f88de66b384aa0352"
+  },
+  {
+    "path": "shared-assets/china-econ-f3-routes.png",
+    "bytes": 105977,
+    "sha256": "3ff6452f1df69b3a39a67cc7ef5298b91922654922cdbfe64368d364057728d3"
+  },
+  {
+    "path": "shared-assets/china-econ-f4-fx.png",
+    "bytes": 86094,
+    "sha256": "1cb65ebacbbebaa291801112979700289f78afd22b9b1b7ed22b7383c0b206df"
+  },
+  {
+    "path": "shared-assets/china-econ-f4-sdr.png",
+    "bytes": 78268,
+    "sha256": "d0fd97381f4340fedd91ba4943d525f16e839766545ef233d20e83fc3d6e0437"
+  },
+  {
+    "path": "shared-assets/china-econ-m1-cluster.png",
+    "bytes": 97127,
+    "sha256": "28eeca41f1e080dcb1eff939e8a32fdbd8b92b0440465c44cc6f7b53912ff008"
+  },
+  {
+    "path": "shared-assets/china-econ-m1-scale.png",
+    "bytes": 67777,
+    "sha256": "25380974907ef2ab54bea8c682779765e3e571ce62c0474d7a0f0db6a1da0bdd"
+  },
+  {
+    "path": "shared-assets/china-econ-m2-robots.png",
+    "bytes": 59394,
+    "sha256": "d398e8ab1a93d882fd64ec5d8bb36e83ddf01098643d662fc1504725028f78e1"
+  },
+  {
+    "path": "shared-assets/china-econ-m2-yield.png",
+    "bytes": 71643,
+    "sha256": "b40ad53158bd85e380ac4a63b1d9654e2d6a267817aedc6966be741ccf3cba0e"
+  },
+  {
+    "path": "shared-assets/china-econ-m3-delivered.png",
+    "bytes": 75825,
+    "sha256": "74c3dd25cc201bb5198e30a8c16658c772b36f70032b0d6d1b74f0c498b9d142"
+  },
+  {
+    "path": "shared-assets/china-econ-m3-logistics.png",
+    "bytes": 84994,
+    "sha256": "109ad0d00b2a5b22950458a92ade520952e5699512ed7c880396776601652b92"
+  },
+  {
+    "path": "shared-assets/china-econ-m4-value.png",
+    "bytes": 78039,
+    "sha256": "8c67c23eb9023f83601ad9e6f228cf41c058c27e853c31678fdc0e1926b050cd"
+  },
+  {
+    "path": "shared-assets/china-econ-m4-vietnam.png",
+    "bytes": 65055,
+    "sha256": "3a120df653d6eed4e5240b0d9c64dade44071fd236659426196ace5c3f65e11d"
+  },
+  {
+    "path": "shared-assets/china-econ-p1-budget.png",
+    "bytes": 74808,
+    "sha256": "fc830cad5e56291c13a5959733058493696b0ed317debe3805d5bb4999ad1b9c"
+  },
+  {
+    "path": "shared-assets/china-econ-p1-cycle.png",
+    "bytes": 92875,
+    "sha256": "d255ec2c3c5760904dd740a5e6ca382d8dd6c35fcf70c0a29fdde87583a09a86"
+  },
+  {
+    "path": "shared-assets/china-econ-p2-countrygarden.png",
+    "bytes": 81370,
+    "sha256": "5267b716fea8a0952b831325a1a2f17ab07c8827fac2184a0850b9643d32bd6e"
+  },
+  {
+    "path": "shared-assets/china-econ-p2-feedback.png",
+    "bytes": 91112,
+    "sha256": "de5433e30d193e1e44fdf9b0b69d2b01c921289aa0b91c5afc01a711bdadb084"
+  },
+  {
+    "path": "shared-assets/china-econ-p3-bridge.png",
+    "bytes": 77999,
+    "sha256": "b6cec1b5ca8f909fe5a707d7406aa1fcaecc5220269bf5ca3f66513d1307738e"
+  },
+  {
+    "path": "shared-assets/china-econ-p3-land.png",
+    "bytes": 61436,
+    "sha256": "23c9c996b7d1c9c231df07f78a0ec7fedc53d24fcb63d13f7cd7de6046b463b7"
+  },
+  {
+    "path": "shared-assets/china-econ-p4-activity.png",
+    "bytes": 85908,
+    "sha256": "3bea511b3c436fc20a266c43c0d36ab5eacd84b6e5c18161b6a48338914e4c15"
+  },
+  {
+    "path": "shared-assets/china-econ-p4-stock.png",
+    "bytes": 73022,
+    "sha256": "0766e78bb2aea997556f755ccc64e3de7cc4021d0b8e15e16078bdbe7ff6f8b6"
+  },
+  {
+    "path": "shared-assets/china-econ-t1-adoption.png",
+    "bytes": 70177,
+    "sha256": "797b25c47c0bbebfe74eb09c63774e0da4c0cd3aae3a5d2f70c4cb00b4fcb9a4"
+  },
+  {
+    "path": "shared-assets/china-econ-t1-incentive.png",
+    "bytes": 88811,
+    "sha256": "64f2dd3744f11a2e246fc1d04dec01c2bdbd63d41a0ddfabd41545e0e3f085a0"
+  },
+  {
+    "path": "shared-assets/china-econ-t2-tves.png",
+    "bytes": 54556,
+    "sha256": "505c8f35ea409a254fbbd7eb9fb9a2ca946490cfe91dd44b32c361c94cfee392"
+  },
+  {
+    "path": "shared-assets/china-econ-t2-zones.png",
+    "bytes": 106052,
+    "sha256": "2bc85183e7e29ec50bd0d0ce064346bd1a09c14eb47127dee9d2c67b2efa64ed"
+  },
+  {
+    "path": "shared-assets/china-econ-t3-membership.png",
+    "bytes": 91228,
+    "sha256": "284ecef85bbbc07be65cd01040840601022bb308a935a866f9539d04f3006307"
+  },
+  {
+    "path": "shared-assets/china-econ-t3-value.png",
+    "bytes": 68472,
+    "sha256": "817cfcca270443d758aff9e3a730cf86f10181910ed04543c6e052f615df0c1a"
+  },
+  {
+    "path": "shared-assets/china-econ-t4-productivity.png",
+    "bytes": 76623,
+    "sha256": "ec8e3fd3db1fad823d27f264f0a91e3f86dfdada68384666e509c5f18c379a36"
+  },
+  {
+    "path": "shared-assets/china-econ-t4-shift.png",
+    "bytes": 56737,
+    "sha256": "390ece5e0627d72a600460aaba56468d808c456228d9d111f7ff1d4b811cfce5"
+  },
+  {
+    "path": "shared-assets/china-gov-africa-finance.png",
+    "bytes": 62920,
+    "sha256": "9e52b390158b6d20dcbc276ab9a2b93a3838d60114986f44dac67758e2087531"
+  },
+  {
+    "path": "shared-assets/china-gov-africa-sectors.png",
+    "bytes": 67720,
+    "sha256": "54602781a5808411db8bd991042cfb6d926fdc85ad2044d9078d1fda547419f2"
+  },
+  {
+    "path": "shared-assets/china-gov-asean-trade.png",
+    "bytes": 64951,
+    "sha256": "ae738e016c56ecb7885786ed594e6803f18a7b0becc501a5a850f8415335c7a1"
+  },
+  {
+    "path": "shared-assets/china-gov-audit.png",
+    "bytes": 57708,
+    "sha256": "d125d89757dafcfd9877564900176ece3fa995648b74d730a5a0ef2bc1a327a7"
+  },
+  {
+    "path": "shared-assets/china-gov-bri-chain.png",
+    "bytes": 69847,
+    "sha256": "49d9e81b58a3889e79345031f313dc1e46ff6ceb3ff15ccce20d49aaf2fa8750"
+  },
+  {
+    "path": "shared-assets/china-gov-bri-trade.png",
+    "bytes": 65936,
+    "sha256": "1580b2bf550718829ece0b9167be4e60fd54e57754946b185c9ef4beb23cc7be"
+  },
+  {
+    "path": "shared-assets/china-gov-budget.png",
+    "bytes": 63826,
+    "sha256": "afe9acc5e1c020e30888aeb988e05ae24799803c5f397579f3b009f77c2455c6"
+  },
+  {
+    "path": "shared-assets/china-gov-credit.png",
+    "bytes": 62103,
+    "sha256": "20ff7a0a3ffdb63831ebc1964f63de3c7c20bf60b0fa157ad1209dfcc416f610"
+  },
+  {
+    "path": "shared-assets/china-gov-debt-service.png",
+    "bytes": 65180,
+    "sha256": "c554becacc52e2ecc55028c8ec998bb04ece71c3aaf013eb83bf6a4a93bb9538"
+  },
+  {
+    "path": "shared-assets/china-gov-diversification.png",
+    "bytes": 63967,
+    "sha256": "b61afd205fb72777696e5593e3ca2ac384c5a141953e7c46776ae512f84471ac"
+  },
+  {
+    "path": "shared-assets/china-gov-energy-margin.png",
+    "bytes": 67451,
+    "sha256": "130af89b48e6863afe26b3ae9b39833a58b57f9962db7925cb1ebc03ecac5a34"
+  },
+  {
+    "path": "shared-assets/china-gov-india-inputs.png",
+    "bytes": 76024,
+    "sha256": "88dbef51d7db25d4ea75f59e2aefd46a239e291259ee47621d2f877063fcebfb"
+  },
+  {
+    "path": "shared-assets/china-gov-india-trade.png",
+    "bytes": 61896,
+    "sha256": "6525eeb3a75699c98fcea1f18290f22fe1a91fa3a16a647ecaa9d064c2767318"
+  },
+  {
+    "path": "shared-assets/china-gov-japan-trade.png",
+    "bytes": 59920,
+    "sha256": "66cf7b1c4bf2940b82e0ca0797cd433c8402e533057bcaada56f2acb7151b294"
+  },
+  {
+    "path": "shared-assets/china-gov-korea-trade.png",
+    "bytes": 67978,
+    "sha256": "0873c5ce77745f62817a023b3dd848fc48c019db8a67549ac56ad7d4685e0652"
+  },
+  {
+    "path": "shared-assets/china-gov-latam-products.png",
+    "bytes": 71074,
+    "sha256": "a96c4c2d2d800318f9576438c3aa1d2b817edd3879a2a6833e24cf21b34ac63b"
+  },
+  {
+    "path": "shared-assets/china-gov-local-exposure.png",
+    "bytes": 72590,
+    "sha256": "38b44ff512ed5db82515066a808cc0948b7db062ecc96f51a3b2bf6580a6276b"
+  },
+  {
+    "path": "shared-assets/china-gov-mandate.png",
+    "bytes": 62637,
+    "sha256": "3223645e16a7cb5f9479d46df00757f4698139c6a93b0d87b569c5c533efe9c2"
+  },
+  {
+    "path": "shared-assets/china-gov-npc.png",
+    "bytes": 57256,
+    "sha256": "e1a413ff006bc836230a5d59e45a048323c3d4647aabb923220c90d283f87d5a"
+  },
+  {
+    "path": "shared-assets/china-gov-ownership-chain.png",
+    "bytes": 71516,
+    "sha256": "2c15824b03bffb98b3a6445ad3add0927889fe270989745de068a6749a4faea0"
+  },
+  {
+    "path": "shared-assets/china-gov-ownership.png",
+    "bytes": 64002,
+    "sha256": "01d197657421174ce13e4b0fdc277ed9c3e8af81ba01fd4c510bd083341fb5e7"
+  },
+  {
+    "path": "shared-assets/china-gov-plan.png",
+    "bytes": 71235,
+    "sha256": "26a54afb0ea32cb7b3a5c87bfaef56f801b9694914742ad116af601e656e4be4"
+  },
+  {
+    "path": "shared-assets/china-gov-policy-tools.png",
+    "bytes": 74804,
+    "sha256": "c2dc41b3f5cf1a1986b76bdc27ddf20bfc362f9433779268546e372f9e779414"
+  },
+  {
+    "path": "shared-assets/china-gov-rcep.png",
+    "bytes": 72495,
+    "sha256": "89cb38f9ce2fbeff6068fd201abf37768896cbd8beb3067331eb2d8e9d37260a"
+  },
+  {
+    "path": "shared-assets/china-gov-rd.png",
+    "bytes": 68564,
+    "sha256": "27644fd954a65bab04d459d69ca4aa4a91919e1faf61a71fbb2dc6786844090d"
+  },
+  {
+    "path": "shared-assets/china-gov-restructure.png",
+    "bytes": 69185,
+    "sha256": "aef34331e66cda234b65caf87d22d093850edd6b15d0bcf8dcf556fdd88d64b7"
+  },
+  {
+    "path": "shared-assets/china-gov-russian-oil.png",
+    "bytes": 59953,
+    "sha256": "0216b5f14380d94ef3042a91b02375d8f2e4049fe5f63b32785f518b99b10031"
+  },
+  {
+    "path": "shared-assets/china-gov-shock.png",
+    "bytes": 71642,
+    "sha256": "62091f0ee498fd60672cde66969643f1866143e8de522ec5a53a88a7525de5e6"
+  },
+  {
+    "path": "shared-assets/china-gov-smelter.png",
+    "bytes": 68786,
+    "sha256": "5904f1f05e47d62b1a3ff5d5eefb1a83d1cac0ccfaf34b599db8e7a2674d84f6"
+  },
+  {
+    "path": "shared-assets/china-gov-soy.png",
+    "bytes": 56536,
+    "sha256": "85065b06649ccc6acb2f80ad411bb31abce628fe874f035e1cada4b2ad678171"
+  },
+  {
+    "path": "shared-assets/china-gov-state-investment.png",
+    "bytes": 59270,
+    "sha256": "e479e648348af508e827eba7238962247da2b430cfe3b0f86497ed86afa1a3b9"
+  },
+  {
+    "path": "shared-assets/china-gov-structure.png",
+    "bytes": 93736,
+    "sha256": "7d7c78082b2c44697e2343efd6004f4b580b6960462f4e3bcc08429705bda88e"
+  },
+  {
+    "path": "shared-assets/china-gov-subsidy-channels.png",
+    "bytes": 69320,
+    "sha256": "18a14b01fc07f7966580679ad25b2a3e0e8682b559f28f2ef9ba3dd6fa27f9b4"
+  },
+  {
+    "path": "shared-assets/china-gov-supervision.png",
+    "bytes": 74423,
+    "sha256": "c6665134339a9db571cc0fd8326521c66d88c5e292b4b34b274810c1c06648c8"
+  },
+  {
+    "path": "shared-assets/china-gov-tariff.png",
+    "bytes": 76534,
+    "sha256": "2e3ba7d8ba69a0621e9c3a089898f8d05c3bf885fd11a43a618acc8a033a019f"
+  },
+  {
+    "path": "shared-assets/china-gov-transfer.png",
+    "bytes": 57142,
+    "sha256": "1da536774b1db5b6c1d5cbe0113aa826e8365a0b8ee9b5ce2969751348ac362c"
+  },
+  {
+    "path": "shared-assets/china-gov-unicom.png",
+    "bytes": 65596,
+    "sha256": "12bb1045992a26a03f3e8b08d50ebb9f4f8daf31f9b827adae9a0e53fc53fd0b"
+  },
+  {
+    "path": "shared-assets/china-gov-us-goods.png",
+    "bytes": 79771,
+    "sha256": "ebd223dbfff0954739ba0f899e65f0b4629156cbe81fc6ca24825d24687f6531"
+  },
+  {
+    "path": "shared-assets/china-gov-usitc.png",
+    "bytes": 70758,
+    "sha256": "865ec3752a217036dc4d6018e2f6b224773f3e3ea72d22061e36a86165a6ff12"
+  },
+  {
+    "path": "shared-assets/china-gov-value-added.png",
+    "bytes": 69712,
+    "sha256": "e530ee0f53d284392bd2ee37078c22a52f9fa24218237846ee18d9ac2de91763"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-01-end.png",
+    "bytes": 63245,
+    "sha256": "60f598898baaa95f2aa1232b3f8b8846de423f379ae8366abbd7d9db3c24e820"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-01-mix.png",
+    "bytes": 56872,
+    "sha256": "8028a5db93ce802ca4653ca125ce4a6d0b87c05c7a9328bdc73778968f58f644"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-02-cap.png",
+    "bytes": 56976,
+    "sha256": "be03364f5279b8da7df16f57de09b20e3d601ad6b35deeba140bd9b6dd13b2ce"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-02-gwh.png",
+    "bytes": 45060,
+    "sha256": "44598c74e3325901b54e22c35c1c72c3da0877ef30f94c2b8c87793d2e0dfaa6"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-03-market.png",
+    "bytes": 77843,
+    "sha256": "3f2fa796b4927bb1766c3d8d5c659b5d8489d7eea74fe513697a90294577bcfd"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-03-value.png",
+    "bytes": 50502,
+    "sha256": "e1c9d3993c5835d81e92d40f7217a11dc55611bad2fda4efc006154e078246c8"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-04-oil.png",
+    "bytes": 44079,
+    "sha256": "8f79464969440b9c60aeba2d5fb4e7436dbc43523b7558bc521a02b4bc8b2dcc"
+  },
+  {
+    "path": "shared-assets/china-ind-energy-04-switch.png",
+    "bytes": 57908,
+    "sha256": "5d6902f88dce0794782386b5efeeb9f64d2525291dc02587eff267297eeeb9ea"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-01-drives.png",
+    "bytes": 58446,
+    "sha256": "a0cba2088e4768ced19cea8d6548984cecf63d66a6adf0add277dd157ab9ae31"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-01-sales.png",
+    "bytes": 56480,
+    "sha256": "affbd3cf69205a4b46db50fe56dcea22865de31dee4d4208d931b531e5fdbcf8"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-02-chem.png",
+    "bytes": 58038,
+    "sha256": "98678e6607ecb04c13b97bb84b273c12f9d42279fb30994985865618a09e3ed5"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-02-pack.png",
+    "bytes": 50908,
+    "sha256": "c5e1f13f8b37a509a500a04528a9936b8dd3b523b8d29b1540ba7f8ebd9c50c1"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-03-chain.png",
+    "bytes": 84894,
+    "sha256": "8a3cd0ed9c2deb233a230012b4f55b5086e1351683ba52261a269c12fae5c483"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-03-output.png",
+    "bytes": 50502,
+    "sha256": "38cbad1d986021b2485e30b2c5346a68be8d6c445709c4499cc27e2005951c73"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-04-charge.png",
+    "bytes": 45385,
+    "sha256": "28773582e9f38be1a79bca9453f2272101928e16608843286ee0da79f998e3d5"
+  },
+  {
+    "path": "shared-assets/china-ind-ev-04-electricity.png",
+    "bytes": 52584,
+    "sha256": "4d774b06b7f0e16910f8f8c229c5ec6af75fc9e80d833a3e09e4326a99e2d50a"
+  },
+  {
+    "path": "shared-assets/china-ind-food-01-output.png",
+    "bytes": 50720,
+    "sha256": "4fd44f9050592cfdc92639d4376219aa046ebe83ac7fa5a32bec4cfb999884d3"
+  },
+  {
+    "path": "shared-assets/china-ind-food-01-yield.png",
+    "bytes": 58114,
+    "sha256": "8e57391f328e000d57a2ddc796a188eac35f64187c345ce710d3906baca8f23a"
+  },
+  {
+    "path": "shared-assets/china-ind-food-02-crush.png",
+    "bytes": 65134,
+    "sha256": "1049d3604cb2f4c6288fec047ec7f73f7e8b0d5235f7b48eef73e339cf692703"
+  },
+  {
+    "path": "shared-assets/china-ind-food-02-imports.png",
+    "bytes": 51530,
+    "sha256": "af5362490fed7bb14ed63b9f3f8b00b5a7d753aa13599863ef13975aaa627772"
+  },
+  {
+    "path": "shared-assets/china-ind-food-03-balance.png",
+    "bytes": 61057,
+    "sha256": "c68691ee32f829f986451772737fae079320ee7a3e19917549f13d4f0c32b664"
+  },
+  {
+    "path": "shared-assets/china-ind-food-03-water.png",
+    "bytes": 60245,
+    "sha256": "8b13e820e60cc40f1383e85f32bb63d5c404e44f8cdcf45f2ecd76247a81f39f"
+  },
+  {
+    "path": "shared-assets/china-ind-food-04-balance.png",
+    "bytes": 61664,
+    "sha256": "a2afe80b2cd8d55e609e08f64847a3330e8f731e79cf5a474cbcc5d19e49d83c"
+  },
+  {
+    "path": "shared-assets/china-ind-food-04-dimensions.png",
+    "bytes": 64128,
+    "sha256": "aa831f6ea3681a76d8544f0f9c0798e3c90605067e3a55b5c864a14621904188"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-01-build.png",
+    "bytes": 76233,
+    "sha256": "bbabc65cca245d65cea517b44a35d9da0f87c51368acec5833b787f2140f8848"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-01-load.png",
+    "bytes": 55343,
+    "sha256": "a08bae73cb2a931cfcde8e948b3c7ebfe63570cb647bc7cea65d04f99e038474"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-02-chain.png",
+    "bytes": 77332,
+    "sha256": "73f9da89f9c9342c60c420509115956305c19adb5feaf2e4839c3bc0e6a42596"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-02-mass.png",
+    "bytes": 45078,
+    "sha256": "7f6ebf1e5012c2befd96653986562a4da83388b578af1af5855f7202f2b23bae"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-03-land.png",
+    "bytes": 54601,
+    "sha256": "d93ae8275fc489b30cdc08b56831ffe454b4ef784302cff77462dfa8200b4b3a"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-03-networks.png",
+    "bytes": 63379,
+    "sha256": "ed1d70db328a74d3cfce2a55f60cc79c927ebda2f1fb8dfc01ff2f5f712a190f"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-04-cost.png",
+    "bytes": 50816,
+    "sha256": "6a0af000c7c8df98bebc550a991a224c1683ae887686edc5df69b0c76a37f56c"
+  },
+  {
+    "path": "shared-assets/china-ind-infra-04-return.png",
+    "bytes": 44309,
+    "sha256": "5c830528cb38cd39a5c18906d4ab65efc18f4f3f69b93b9148aec436eaf47d75"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-01-chain.png",
+    "bytes": 79071,
+    "sha256": "4264877d5ec7d8fdac0f00ed4f74b418854bfc038f896e632631aaec9e338b97"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-01-refine.png",
+    "bytes": 49208,
+    "sha256": "6a2279983b56f88dc8a22f425bf568e240315562d86460fff9ab62672be28781"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-02-graphite.png",
+    "bytes": 49620,
+    "sha256": "432a6bb8f4f8e9b6c599f5e39d6b94d108bde5ced1c2a76ad955b0713dc313a7"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-02-recovery.png",
+    "bytes": 50883,
+    "sha256": "8964bb95b853511a96341ea063843c3e62cb6dd003a82883e578421ca759049d"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-03-magnets.png",
+    "bytes": 79887,
+    "sha256": "4df411db52397c3f8512c532ec7a84ef53169d5a63c0e6007db6b77b0a420c15"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-03-shares.png",
+    "bytes": 50802,
+    "sha256": "9b2b157da004be48b31a14556137a200aad5bdefc9dc71b778f682c53562f9b3"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-04-procure.png",
+    "bytes": 57547,
+    "sha256": "9f72c6f5d12f6c9eacfee080a8c565be1f9d1046e9972030991862c35316fb8b"
+  },
+  {
+    "path": "shared-assets/china-ind-mat-04-recycle.png",
+    "bytes": 55110,
+    "sha256": "5722aeccf35f480273bc06ecb8e3437ce533755ce03a66bab5790b27bfb8ec3e"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-01-patents.png",
+    "bytes": 54952,
+    "sha256": "ac9eeb61a5446487d59370c004a24a9deeacbc47062a479a79b279e23616fd36"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-01-rd.png",
+    "bytes": 52791,
+    "sha256": "0bc9962425c1a60b35645e5a48661d39b8002f18a71c786f15255d4367de5671"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-02-chain.png",
+    "bytes": 81767,
+    "sha256": "ec90fef8d1f9de1a215c077463d567eed4106c166f45900662f294b2f83d25fe"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-02-yield.png",
+    "bytes": 52254,
+    "sha256": "6e0f68979ca7ad7827b444f4d79c118ac8f7d96cc5f3f6e1e4ee32a83db022fe"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-03-robots.png",
+    "bytes": 50427,
+    "sha256": "b48aa022844c9a0ff170da623045a6bc222a23f32ca977d474ab4dbdf43e444f"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-03-thread.png",
+    "bytes": 83545,
+    "sha256": "7b59ce0eefe3e7e3c36f1f8e722dfaf45697da8341c1a6562a700e28aab4020f"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-04-maturity.png",
+    "bytes": 79690,
+    "sha256": "43c7ce11d02878114f590dd80feb5d5ab52b03108d29d935fe31beb2ad4333cf"
+  },
+  {
+    "path": "shared-assets/china-ind-tech-04-scale.png",
+    "bytes": 48706,
+    "sha256": "1dc8d67d65b27125842d80e59e377d6f1b23c5d5affc5fc22e9b62dc8c65f3fb"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-gdp-model.png",
+    "bytes": 75245,
+    "sha256": "a3513e573ca22f2fc3fab6449544cc5d10e7b214062a77e5aa2f0ba00b79de4a"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-gdp-share.png",
+    "bytes": 57782,
+    "sha256": "1f9c379ff45bb09e013bd892f1f57eb17f3ef3891600bcf30af9ffbb450a7155"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-income.png",
+    "bytes": 72814,
+    "sha256": "fd5341c1f96860504a748645ab48f8d544d733adaefbcca9ea76bf218307b49b"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-jd.png",
+    "bytes": 62991,
+    "sha256": "1b0b6af75f437d24d20fc1b5093b129331fe737de5c7263adcbca774837465b4"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-marginal.png",
+    "bytes": 69674,
+    "sha256": "614030c45fd505f70b61576df4befe9b49abf521db34a8b1015b24d0251785fd"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-online.png",
+    "bytes": 65884,
+    "sha256": "3fd304190663a8ed4ce4fee74742446db7a57f469ff05d7ac5fa500814b57e5c"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-payments.png",
+    "bytes": 67666,
+    "sha256": "e42064ff7149da755ec75b4b96ea0baaebd13d66f696fc993394481b261ef556"
+  },
+  {
+    "path": "shared-assets/china-soc-consumer-policy.png",
+    "bytes": 84060,
+    "sha256": "83fc2d97177f767ccefbf012a0ce5b0e771873e2f94364d769fcfd598d616ec1"
+  },
+  {
+    "path": "shared-assets/china-soc-history-mao-reporting.png",
+    "bytes": 67925,
+    "sha256": "b2cbf118489c9c747102743ac2ec4240183caf326c1b01da3206273e13f07892"
+  },
+  {
+    "path": "shared-assets/china-soc-history-mao-timeline.png",
+    "bytes": 76396,
+    "sha256": "35c69f95d5dc30172c261903a2ad9fc9d02c00300db2dbd50ba7d8c3db51e626"
+  },
+  {
+    "path": "shared-assets/china-soc-history-qing-mechanism.png",
+    "bytes": 84306,
+    "sha256": "4e9792ee54fc2a467895533d5e18c07cbfba2aa946de3ee8c7a34ede69d9f093"
+  },
+  {
+    "path": "shared-assets/china-soc-history-qing-timeline.png",
+    "bytes": 75338,
+    "sha256": "0a3c403b7f43d5c2bb810a93b6928a2f1371ffbd97d58737c69cb8cc1fd57771"
+  },
+  {
+    "path": "shared-assets/china-soc-history-reform-mechanism.png",
+    "bytes": 86551,
+    "sha256": "c53d43f5ec42640cec8e878b9cea89cebf066809e85d4d6b7f131b0705fb072e"
+  },
+  {
+    "path": "shared-assets/china-soc-history-reform-timeline.png",
+    "bytes": 89731,
+    "sha256": "f3aad3371aaccbc0f5de582a8172e5b02c541df45060259ff9182f32dd67b2a0"
+  },
+  {
+    "path": "shared-assets/china-soc-history-republic-fees.png",
+    "bytes": 56042,
+    "sha256": "ff2c209c6e92f75b91cb5adad383635fee94bc34052faa9d6c22a412d47662b5"
+  },
+  {
+    "path": "shared-assets/china-soc-history-republic-timeline.png",
+    "bytes": 87733,
+    "sha256": "26889f0b93a40a5af05725172b53638089568928044332823f48a161ddace4a8"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-crude-margin.png",
+    "bytes": 67742,
+    "sha256": "fb3419505521a0cdb91748422b65d0e9bc14f26499c3979e5574dbff7268b832"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-crude.png",
+    "bytes": 65093,
+    "sha256": "086d283b6382759efb68dd337e6470178936b89372cd81c3cdb87ec8a3487bdb"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-port-chain.png",
+    "bytes": 87806,
+    "sha256": "65478f9a6e74cfa84537fdf115051dc52a90596962e172db133ee8d6b408031f"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-port-throughput.png",
+    "bytes": 58073,
+    "sha256": "b818fe2b57c7d410b31414456924754aa6347d5e3012adb97774ecd676d07d39"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-terminal-model.png",
+    "bytes": 58508,
+    "sha256": "41d8bf87d7ed4527acb69bcd1bd2df9f3e7363e554686f431cee25f026948b3e"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-terminal-revenue.png",
+    "bytes": 71776,
+    "sha256": "3e90fe5dff9f09475cf1ae3941d2a13a28b9924f5ccee1f4f47005d92107e81f"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-yard-chain.png",
+    "bytes": 87108,
+    "sha256": "dda37bb52744b263a7a7fd7e0e8253bcd43f653e2c833cdffb4067d1e2a113a7"
+  },
+  {
+    "path": "shared-assets/china-soc-maritime-yard-shares.png",
+    "bytes": 65743,
+    "sha256": "3464845a934949d7d108645001f7a68cd557537d4be0bf2bb8cbefe77c18c25e"
   }
 ]

@@ -1,0 +1,186 @@
+{
+  "id": "course-chinas-quest-for-technological-self-sufficiency",
+  "title": "China’s Quest for Technological Self-Sufficiency",
+  "description": "Examine technological capability, semiconductor ecosystems, automation and research policy.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-quest-for-technological-self-sufficiency"
+  ],
+  "cover": "shared-assets/china-ind-tech-01-rd.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4076,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-quest-for-technological-self-sufficiency-001",
+      "title": "What does technological self-sufficiency actually mean?",
+      "lessonIds": [
+        "lesson-chinas-quest-for-technological-self-sufficiency-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-quest-for-technological-self-sufficiency-002",
+      "title": "The semiconductor industry is a network of different capabilities",
+      "lessonIds": [
+        "lesson-chinas-quest-for-technological-self-sufficiency-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-quest-for-technological-self-sufficiency-003",
+      "title": "Robotics, industrial software and the repeatable factory",
+      "lessonIds": [
+        "lesson-chinas-quest-for-technological-self-sufficiency-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-quest-for-technological-self-sufficiency-004",
+      "title": "Industrial policy, aviation and the economics of technological maturity",
+      "lessonIds": [
+        "lesson-chinas-quest-for-technological-self-sufficiency-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-quest-for-technological-self-sufficiency-001",
+      "title": "What does technological self-sufficiency actually mean?",
+      "markdown": "courses/chinas-quest-for-technological-self-sufficiency/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-quest-for-technological-self-sufficiency-001-1",
+        "source-chinas-quest-for-technological-self-sufficiency-001-2",
+        "source-chinas-quest-for-technological-self-sufficiency-001-3",
+        "source-chinas-quest-for-technological-self-sufficiency-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-quest-for-technological-self-sufficiency",
+      "related": [
+        {
+          "courseId": "course-history-of-knowledge-and-technology",
+          "lessonId": "lesson-history-of-knowledge-and-technology-001"
+        },
+        {
+          "courseId": "course-productivity-and-growth",
+          "lessonId": "lesson-productivity-and-growth-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-quest-for-technological-self-sufficiency-002",
+      "title": "The semiconductor industry is a network of different capabilities",
+      "markdown": "courses/chinas-quest-for-technological-self-sufficiency/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-quest-for-technological-self-sufficiency-002-1",
+        "source-chinas-quest-for-technological-self-sufficiency-002-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-quest-for-technological-self-sufficiency",
+      "related": [
+        {
+          "courseId": "course-china-semiconductor-industry",
+          "lessonId": "lesson-china-semiconductor-industry-001"
+        },
+        {
+          "courseId": "course-chipmaking-equipment",
+          "lessonId": "lesson-chipmaking-equipment-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-quest-for-technological-self-sufficiency-003",
+      "title": "Robotics, industrial software and the repeatable factory",
+      "markdown": "courses/chinas-quest-for-technological-self-sufficiency/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-quest-for-technological-self-sufficiency-003-1",
+        "source-chinas-quest-for-technological-self-sufficiency-003-2",
+        "source-chinas-quest-for-technological-self-sufficiency-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-quest-for-technological-self-sufficiency",
+      "related": [
+        {
+          "courseId": "course-manufacturing-yield",
+          "lessonId": "lesson-manufacturing-yield-001"
+        },
+        {
+          "courseId": "course-automation-and-labor-shortages",
+          "lessonId": "lesson-automation-and-labor-shortages-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-quest-for-technological-self-sufficiency-004",
+      "title": "Industrial policy, aviation and the economics of technological maturity",
+      "markdown": "courses/chinas-quest-for-technological-self-sufficiency/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-quest-for-technological-self-sufficiency-004-1",
+        "source-chinas-quest-for-technological-self-sufficiency-004-2",
+        "source-chinas-quest-for-technological-self-sufficiency-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-quest-for-technological-self-sufficiency",
+      "related": [
+        {
+          "courseId": "course-the-economics-of-strategic-technologies",
+          "lessonId": "lesson-the-economics-of-strategic-technologies-001"
+        },
+        {
+          "courseId": "course-chip-export-controls",
+          "lessonId": "lesson-chip-export-controls-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-history-of-knowledge-and-technology",
+    "course-productivity-and-growth",
+    "course-china-semiconductor-industry",
+    "course-chipmaking-equipment",
+    "course-manufacturing-yield",
+    "course-automation-and-labor-shortages",
+    "course-the-economics-of-strategic-technologies",
+    "course-chip-export-controls",
+    "course-inside-chinas-manufacturing-machine",
+    "course-chinas-electric-vehicle-revolution",
+    "course-state-capitalism-the-chinese-model",
+    "course-the-us-china-economic-relationship"
+  ],
+  "assets": [
+    "shared-assets/china-ind-tech-01-rd.png",
+    "shared-assets/china-ind-tech-01-patents.png",
+    "shared-assets/china-ind-tech-02-chain.png",
+    "shared-assets/china-ind-tech-02-yield.png",
+    "shared-assets/china-ind-tech-03-robots.png",
+    "shared-assets/china-ind-tech-03-thread.png",
+    "shared-assets/china-ind-tech-04-maturity.png",
+    "shared-assets/china-ind-tech-04-scale.png"
+  ],
+  "sources": "courses/chinas-quest-for-technological-self-sufficiency/sources.json",
+  "quizzes": "courses/chinas-quest-for-technological-self-sufficiency/quizzes.json",
+  "guideId": "discipline-china-studies"
+}

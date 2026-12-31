@@ -1,0 +1,183 @@
+{
+  "id": "course-chinas-critical-materials-empire",
+  "title": "China’s Critical Materials Empire",
+  "description": "Follow mineral extraction through processing, industrial demand and recycling.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-china-studies"
+  ],
+  "subjectIds": [
+    "subject-chinas-critical-materials-empire"
+  ],
+  "cover": "shared-assets/china-ind-mat-01-chain.png",
+  "chapterCount": 4,
+  "lessonCount": 4,
+  "estimatedMinutes": 21,
+  "wordCount": 4041,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Read China as interconnected systems",
+    "method": "Start with the historical institution or physical process. Follow labor, materials, credit, authority and trade into observable outcomes. Separate official statistics, independent research, company disclosures, causal estimates and illustrative calculations.",
+    "example": "A rise in manufactured exports may involve imported components, domestic labor and capital, supplier networks and foreign demand; gross export value is not domestic value added."
+  },
+  "chapters": [
+    {
+      "id": "chapter-chinas-critical-materials-empire-001",
+      "title": "Why ownership of a mine is not the same as control of a material",
+      "lessonIds": [
+        "lesson-chinas-critical-materials-empire-001"
+      ]
+    },
+    {
+      "id": "chapter-chinas-critical-materials-empire-002",
+      "title": "Lithium and graphite: producing the specification rather than the element",
+      "lessonIds": [
+        "lesson-chinas-critical-materials-empire-002"
+      ]
+    },
+    {
+      "id": "chapter-chinas-critical-materials-empire-003",
+      "title": "Rare-earth magnets and the importance of separation",
+      "lessonIds": [
+        "lesson-chinas-critical-materials-empire-003"
+      ]
+    },
+    {
+      "id": "chapter-chinas-critical-materials-empire-004",
+      "title": "How material procurement, ownership and recycling fit together",
+      "lessonIds": [
+        "lesson-chinas-critical-materials-empire-004"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-chinas-critical-materials-empire-001",
+      "title": "Why ownership of a mine is not the same as control of a material",
+      "markdown": "courses/chinas-critical-materials-empire/lessons/001.md",
+      "sourceIds": [
+        "source-chinas-critical-materials-empire-001-1",
+        "source-chinas-critical-materials-empire-001-2",
+        "source-chinas-critical-materials-empire-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-critical-materials-empire",
+      "related": [
+        {
+          "courseId": "course-rare-earths",
+          "lessonId": "lesson-rare-earths-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-critical-materials-empire-002",
+      "title": "Lithium and graphite: producing the specification rather than the element",
+      "markdown": "courses/chinas-critical-materials-empire/lessons/002.md",
+      "sourceIds": [
+        "source-chinas-critical-materials-empire-002-1",
+        "source-chinas-critical-materials-empire-002-2",
+        "source-chinas-critical-materials-empire-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-critical-materials-empire",
+      "related": [
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        },
+        {
+          "courseId": "course-study-the-physical-commodity-desk",
+          "lessonId": "lesson-study-the-physical-commodity-desk-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-critical-materials-empire-003",
+      "title": "Rare-earth magnets and the importance of separation",
+      "markdown": "courses/chinas-critical-materials-empire/lessons/003.md",
+      "sourceIds": [
+        "source-chinas-critical-materials-empire-003-1",
+        "source-chinas-critical-materials-empire-003-2",
+        "source-chinas-critical-materials-empire-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-critical-materials-empire",
+      "related": [
+        {
+          "courseId": "course-rare-earths",
+          "lessonId": "lesson-rare-earths-001"
+        },
+        {
+          "courseId": "course-study-the-industrial-foundations-of-civilization",
+          "lessonId": "lesson-study-the-industrial-foundations-of-civilization-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-chinas-critical-materials-empire-004",
+      "title": "How material procurement, ownership and recycling fit together",
+      "markdown": "courses/chinas-critical-materials-empire/lessons/004.md",
+      "sourceIds": [
+        "source-chinas-critical-materials-empire-004-1",
+        "source-chinas-critical-materials-empire-004-2",
+        "source-chinas-critical-materials-empire-004-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-chinas-critical-materials-empire",
+      "related": [
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        },
+        {
+          "courseId": "course-study-the-physical-commodity-desk",
+          "lessonId": "lesson-study-the-physical-commodity-desk-001"
+        }
+      ],
+      "sourceCategory": "China studies",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-rare-earths",
+    "course-materials-science",
+    "course-battery-storage",
+    "course-study-the-physical-commodity-desk",
+    "course-study-the-industrial-foundations-of-civilization",
+    "course-supply-chain-resilience",
+    "course-chinas-electric-vehicle-revolution",
+    "course-chinas-energy-and-power-systems",
+    "course-chinas-quest-for-technological-self-sufficiency"
+  ],
+  "assets": [
+    "shared-assets/china-ind-mat-01-chain.png",
+    "shared-assets/china-ind-mat-01-refine.png",
+    "shared-assets/china-ind-mat-02-recovery.png",
+    "shared-assets/china-ind-mat-02-graphite.png",
+    "shared-assets/china-ind-mat-03-magnets.png",
+    "shared-assets/china-ind-mat-03-shares.png",
+    "shared-assets/china-ind-mat-04-procure.png",
+    "shared-assets/china-ind-mat-04-recycle.png"
+  ],
+  "sources": "courses/chinas-critical-materials-empire/sources.json",
+  "quizzes": "courses/chinas-critical-materials-empire/quizzes.json",
+  "guideId": "discipline-china-studies"
+}
