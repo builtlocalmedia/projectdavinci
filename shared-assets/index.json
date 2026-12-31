@@ -6903,5 +6903,805 @@
     "path": "shared-assets/china-soc-maritime-yard-shares.png",
     "bytes": 65743,
     "sha256": "3464845a934949d7d108645001f7a68cd557537d4be0bf2bb8cbefe77c18c25e"
+  },
+  {
+    "path": "shared-assets/auto-control-advanced-01-ratio.png",
+    "bytes": 47936,
+    "sha256": "820a59b8042062145b86dcece75c3bbc6d01f94ee13cb4887b31e1171ee2f27a"
+  },
+  {
+    "path": "shared-assets/auto-control-advanced-01-types.png",
+    "bytes": 80415,
+    "sha256": "8381c66af37c971bba26e6e2b5b60a7c2bd920a21931bb889362f7e112437824"
+  },
+  {
+    "path": "shared-assets/auto-control-advanced-02-cost.png",
+    "bytes": 81735,
+    "sha256": "2ac56debafde6ec66eb70d127d3723eff21bcc9289871f64fe6b06a4e00b47bf"
+  },
+  {
+    "path": "shared-assets/auto-control-advanced-02-twincharge.png",
+    "bytes": 71246,
+    "sha256": "5e1ba207641b6081f93e8a6f16484423736d5bb0a77a12ace2957c6c6cfc47f0"
+  },
+  {
+    "path": "shared-assets/auto-control-boost-01-actuators.png",
+    "bytes": 74808,
+    "sha256": "8e4330cae80f8623ccacd0566718c5a4041b6d704b35109145981dc85fb0f31c"
+  },
+  {
+    "path": "shared-assets/auto-control-boost-01-energy.png",
+    "bytes": 71588,
+    "sha256": "34e4408fc7d48ea68c0658233b716bf945293a8b7433d5a5b25c004880e44004"
+  },
+  {
+    "path": "shared-assets/auto-control-boost-02-envelope.png",
+    "bytes": 80524,
+    "sha256": "ea5f3b6d2af5830b84997e122ec3b2d877b8ae0c2b6dcd97c74d4a43d522fd6f"
+  },
+  {
+    "path": "shared-assets/auto-control-boost-02-response.png",
+    "bytes": 90418,
+    "sha256": "b68eb14d5d69cfc1ddb535a94d981abbe3bdd6e70104290bb0496f5a335bfaa8"
+  },
+  {
+    "path": "shared-assets/auto-control-dyno-01-curves.png",
+    "bytes": 88309,
+    "sha256": "fb1279242fde28d3a67a4efeaee1d727a1b2f8da7c58fb114704d43165063764"
+  },
+  {
+    "path": "shared-assets/auto-control-dyno-01-method.png",
+    "bytes": 73883,
+    "sha256": "d62a8de82d5312e126efc1deddeaba31039a5688ec49defe32ab91b9654c25df"
+  },
+  {
+    "path": "shared-assets/auto-control-dyno-02-boundaries.png",
+    "bytes": 57340,
+    "sha256": "49f8a92ad180c33ba897fb0008fc2aeea38c93ffb8ac407049e1a4b042095bec"
+  },
+  {
+    "path": "shared-assets/auto-control-dyno-02-repeat.png",
+    "bytes": 76190,
+    "sha256": "3d91956f891054644757791f6ca9f49a46fb4ea662e86f02029d792ec0447f48"
+  },
+  {
+    "path": "shared-assets/auto-control-ecu-01-flow.png",
+    "bytes": 66689,
+    "sha256": "8d73d8cdf430e7d93ae8d16ed9bfe12a4463dd24dc8d04b1a4bdd1750cafd3a0"
+  },
+  {
+    "path": "shared-assets/auto-control-ecu-01-priority.png",
+    "bytes": 81425,
+    "sha256": "cecb339d51bd15fac18888a1b5564a786a04c7802d333e33474dec0a907e1ff5"
+  },
+  {
+    "path": "shared-assets/auto-control-ecu-02-structure.png",
+    "bytes": 67841,
+    "sha256": "166d0bfb27b9272deb67edbd8449b147028b573119f3b1be4dbdc79941bc0994"
+  },
+  {
+    "path": "shared-assets/auto-control-ecu-02-time.png",
+    "bytes": 104388,
+    "sha256": "845e29709441690a8593e297b3a438b2b211b51ed1829d246508defab89a3467"
+  },
+  {
+    "path": "shared-assets/auto-control-fuel-01-lambda.png",
+    "bytes": 74295,
+    "sha256": "ba8795b954f41b17d4b4cfe7a9ac547ea9822aeb47065f83117e1baae3126db1"
+  },
+  {
+    "path": "shared-assets/auto-control-fuel-01-stoich.png",
+    "bytes": 58783,
+    "sha256": "aa6b06b41757165965858b43ab161447b9ce8809eb9a0939e0a9249ec9d23de9"
+  },
+  {
+    "path": "shared-assets/auto-control-fuel-02-loop.png",
+    "bytes": 67975,
+    "sha256": "7456c8bd285e66f347409bbfa37a707490add63cd54164ff61a08a7f06483177"
+  },
+  {
+    "path": "shared-assets/auto-control-fuel-02-trim.png",
+    "bytes": 88580,
+    "sha256": "0c9917b60e9554135cc602ce071c07905e0fd318efbbabc16dad11a9dddff080"
+  },
+  {
+    "path": "shared-assets/auto-control-ignition-01-states.png",
+    "bytes": 72037,
+    "sha256": "d55c2b90c7de413714fbcb46eb45e35b01b22c957652d286f6c16244c427fc76"
+  },
+  {
+    "path": "shared-assets/auto-control-ignition-01-torque.png",
+    "bytes": 86528,
+    "sha256": "78e436d7530b0026036e3f0507623a570f725edba124aec5ff0b2ade605fe13e"
+  },
+  {
+    "path": "shared-assets/auto-control-ignition-02-phenomena.png",
+    "bytes": 75583,
+    "sha256": "f0ae1c80ca619993222ed91bbe06c6d311a62c6f218ba757934d9e2133b74e28"
+  },
+  {
+    "path": "shared-assets/auto-control-ignition-02-signals.png",
+    "bytes": 102118,
+    "sha256": "fd0e46b08c40fdf82e4137edaec3cf3dc9db2f2a6eef95dc737f6a71377b815b"
+  },
+  {
+    "path": "shared-assets/auto-control-intercool-01-density.png",
+    "bytes": 56369,
+    "sha256": "89d8131bb434aa4a02ab5bbb5f5288c46b98fef9eab3ac0d94379e0ec4215999"
+  },
+  {
+    "path": "shared-assets/auto-control-intercool-01-temp.png",
+    "bytes": 60603,
+    "sha256": "571b6ab6a3ce86b7be68a67eae7fe300678b3929e24fee4da542910bee2096d4"
+  },
+  {
+    "path": "shared-assets/auto-control-intercool-02-layout.png",
+    "bytes": 76713,
+    "sha256": "e69572cf8ee0b63e2f493c15115860a6463fb99a6c093597bfc4672d982b1a12"
+  },
+  {
+    "path": "shared-assets/auto-control-intercool-02-soak.png",
+    "bytes": 88667,
+    "sha256": "74f62f14816f7b77faf581791d9007ee4c56fd23bad0995737dfe71b6a42d229"
+  },
+  {
+    "path": "shared-assets/auto-control-logs-01-alias.png",
+    "bytes": 147753,
+    "sha256": "c080defc74b2538b0d25cb73f996d40ad02dd9895753a5b5546121463a4e88f8"
+  },
+  {
+    "path": "shared-assets/auto-control-logs-01-metadata.png",
+    "bytes": 75877,
+    "sha256": "b147a6d6b532da8948b814a1008b6cc2c0db26e64b6d8e87d31d86dcda7e52c7"
+  },
+  {
+    "path": "shared-assets/auto-control-logs-02-causal.png",
+    "bytes": 84474,
+    "sha256": "3e558500f72014d443bf171f2d0d9748668d273b833ac2a940fbd435b3a0b1ef"
+  },
+  {
+    "path": "shared-assets/auto-control-logs-02-lag.png",
+    "bytes": 88398,
+    "sha256": "858251fa8e2eafcfe2a0ab6dcfdf3c67ca98332bb37e6106e16eadd9ab3d4e78"
+  },
+  {
+    "path": "shared-assets/auto-control-nitrous-01-chemistry.png",
+    "bytes": 77671,
+    "sha256": "43dc9e58bbfe0b41bf93fbcd607b5a153bc0d89ab47d6970deec1f59decfcb0f"
+  },
+  {
+    "path": "shared-assets/auto-control-nitrous-01-fraction.png",
+    "bytes": 52813,
+    "sha256": "e7320c2927ad3157aa89440211d34f2149bad19ff6db1032bb53affa95b52df4"
+  },
+  {
+    "path": "shared-assets/auto-control-nitrous-02-chain.png",
+    "bytes": 69514,
+    "sha256": "f3663d947f2b8abd32bc9abce55f7417dcba552e4c80ca464dc95f3636eb467d"
+  },
+  {
+    "path": "shared-assets/auto-control-nitrous-02-system.png",
+    "bytes": 77003,
+    "sha256": "3a275337c5cd51d519a61cce7de654aafcd6c85c947d969571651059f047d3d5"
+  },
+  {
+    "path": "shared-assets/auto-control-sensors-01-density.png",
+    "bytes": 50393,
+    "sha256": "be3a7627e5366b933cd9b6ca396879f2888fffd951c1bc382d9eb1f86503c26a"
+  },
+  {
+    "path": "shared-assets/auto-control-sensors-01-instruments.png",
+    "bytes": 79067,
+    "sha256": "d38d9a0d249ecafded546be8a7edceeb3df957d2e18ff863969cb83a70549355"
+  },
+  {
+    "path": "shared-assets/auto-control-sensors-02-diagnostics.png",
+    "bytes": 76475,
+    "sha256": "50da40c8e0ec5ae9fe3aad8f1b00ace30002afe9b92b2918f6c807f938b0bc36"
+  },
+  {
+    "path": "shared-assets/auto-control-sensors-02-signal.png",
+    "bytes": 69476,
+    "sha256": "5ac3eaa4ca0a922c9f8dc43da3ea84098312d86ddc9c05beea57984331214e0c"
+  },
+  {
+    "path": "shared-assets/auto-dyn-acc-01-accel.png",
+    "bytes": 49810,
+    "sha256": "8b4830398913904baea9b70fd604f9a155d02655d4a5c5e244b9f0d93b2f1064"
+  },
+  {
+    "path": "shared-assets/auto-dyn-acc-01-limit.png",
+    "bytes": 70988,
+    "sha256": "ed27cf43d261227920c084489f38ff74eedd027fec388f47d64f9e83a7205ef7"
+  },
+  {
+    "path": "shared-assets/auto-dyn-acc-02-energy.png",
+    "bytes": 48686,
+    "sha256": "1b2fe8e5c8475bec966841e7a9fb331c74e6fddd0e4ebaf53d8d800a37032d2b"
+  },
+  {
+    "path": "shared-assets/auto-dyn-acc-02-roadload.png",
+    "bytes": 72173,
+    "sha256": "21ecf3e03e215326ab45ba997cb55c3ef92f6017d51ce959d8b242d04b0ac1c4"
+  },
+  {
+    "path": "shared-assets/auto-dyn-aero-01-power.png",
+    "bytes": 44917,
+    "sha256": "b3a8331a3001b7a6b12ec9cd43dbe6b195999b00a98a8ab2d6120f8626ea0928"
+  },
+  {
+    "path": "shared-assets/auto-dyn-aero-01-square.png",
+    "bytes": 81445,
+    "sha256": "cbb662f2ab65cdd5076ebc1383cfb705c24334582c69c32ad2459ef777afc8c8"
+  },
+  {
+    "path": "shared-assets/auto-dyn-aero-02-devices.png",
+    "bytes": 66304,
+    "sha256": "5dd7012afab78ff3e000668996479c2243b43ff37470d8afe78971058fb58540"
+  },
+  {
+    "path": "shared-assets/auto-dyn-aero-02-porsche.png",
+    "bytes": 52568,
+    "sha256": "5f54e32eb8950b00ffffa6b6ac57b9ea7cc50acb3552da08a98602b07ec67546"
+  },
+  {
+    "path": "shared-assets/auto-dyn-brake-01-energy.png",
+    "bytes": 43342,
+    "sha256": "1c9c9233588f1804f452e45322d710e56b05d24fd508e54f2baac08ea09b9f10"
+  },
+  {
+    "path": "shared-assets/auto-dyn-brake-01-path.png",
+    "bytes": 72101,
+    "sha256": "e9d0a68d3350a8e5e4f31715d576b296730bfb7b204a8f79f4bcf7bee93602e3"
+  },
+  {
+    "path": "shared-assets/auto-dyn-brake-02-fade.png",
+    "bytes": 63628,
+    "sha256": "d17c744b00d3145aeb9d4231cd092c6c65d5961d057b68dd2fc242d3f20ab40d"
+  },
+  {
+    "path": "shared-assets/auto-dyn-brake-02-temp.png",
+    "bytes": 48395,
+    "sha256": "45d71161009912e319f2b8c5f7f9206e959717c4c7078a8d619e47954861b5a0"
+  },
+  {
+    "path": "shared-assets/auto-dyn-diff-01-architecture.png",
+    "bytes": 44505,
+    "sha256": "4aba94afb07b24ecba19d8632a92ccf2f525a4c9907db75118ae8950a91d2f75"
+  },
+  {
+    "path": "shared-assets/auto-dyn-diff-01-torque.png",
+    "bytes": 56184,
+    "sha256": "79dcf71f5264b24dc7d9f258ea0c19fbaee9f00f717ff618867a21a431fa6413"
+  },
+  {
+    "path": "shared-assets/auto-dyn-diff-02-control.png",
+    "bytes": 65824,
+    "sha256": "f651d9f3cf36e4b5be5f3c89b109f9a96be526a20283c0f2f23b7d55e34a8eb1"
+  },
+  {
+    "path": "shared-assets/auto-dyn-diff-02-drive.png",
+    "bytes": 51110,
+    "sha256": "db6f1cc4940c2c22469ee639f89d2e62f1595f84eac672653d7ce7faa57ea1f5"
+  },
+  {
+    "path": "shared-assets/auto-dyn-ecu-01-loop.png",
+    "bytes": 68753,
+    "sha256": "b095268b1556af2b3bd1d3b96f714bc41aebd30d13a18880c909c2719761a2a1"
+  },
+  {
+    "path": "shared-assets/auto-dyn-ecu-01-time.png",
+    "bytes": 48002,
+    "sha256": "b3ab369fba48ef8d06073069913111ad1ee39deabefaf9762a49cce77c0f8245"
+  },
+  {
+    "path": "shared-assets/auto-dyn-ecu-02-architecture.png",
+    "bytes": 59897,
+    "sha256": "66762e0a0ef8aad4490d2f1af159dd8a2a6b7d15cb992afaa5e7fc77c9e57127"
+  },
+  {
+    "path": "shared-assets/auto-dyn-ecu-02-validation.png",
+    "bytes": 65976,
+    "sha256": "69ea01109730ef6dfa7941acd2cc0e120ab822d42a6d90e103c9e121b34e0dc0"
+  },
+  {
+    "path": "shared-assets/auto-dyn-fail-01-combustion.png",
+    "bytes": 56609,
+    "sha256": "fccea6b3cfb6bec8585c6fc5a42c6215cbe8805f47920e82c70a82f7eab5c251"
+  },
+  {
+    "path": "shared-assets/auto-dyn-fail-01-load.png",
+    "bytes": 46418,
+    "sha256": "63d94f9f9d4052ab77827ee7002f5471360552920768b07209e5a4fd6fa25004"
+  },
+  {
+    "path": "shared-assets/auto-dyn-fail-02-evidence.png",
+    "bytes": 57795,
+    "sha256": "32a79f807a301f0800bad6b0456f58ae6e778aef557384d1ed33db304f145e17"
+  },
+  {
+    "path": "shared-assets/auto-dyn-fail-02-oil.png",
+    "bytes": 69608,
+    "sha256": "e43043599fed1290ff23e7fe0343d54217ced14a48c073bae60f94bba12c9c89"
+  },
+  {
+    "path": "shared-assets/auto-dyn-gear-01-force.png",
+    "bytes": 56387,
+    "sha256": "82070a97212e8ee4a49859d82ea92636ff21e50893d717e3bf17d6849484d771"
+  },
+  {
+    "path": "shared-assets/auto-dyn-gear-01-path.png",
+    "bytes": 62222,
+    "sha256": "06f1eac3d83111a5a98100d722e92c11fa6d17b75c220a755e06474bc5fe4b24"
+  },
+  {
+    "path": "shared-assets/auto-dyn-gear-02-speed.png",
+    "bytes": 47712,
+    "sha256": "0b0f746e06c75e21dc36aa084c2fde6476e952ed5133d57495ad564ebd14a316"
+  },
+  {
+    "path": "shared-assets/auto-dyn-gear-02-types.png",
+    "bytes": 62834,
+    "sha256": "544e96d85a6cf608b5036a7ddb2cad46eceb082547dc574012d05febf5281162"
+  },
+  {
+    "path": "shared-assets/auto-dyn-load-01-frontrear.png",
+    "bytes": 59365,
+    "sha256": "8ed02575566aefb58dc5aba4ca91a1adff03416874d615dd287ed7aa901be34d"
+  },
+  {
+    "path": "shared-assets/auto-dyn-load-01-lever.png",
+    "bytes": 52452,
+    "sha256": "a9775b98d47fd44727b8a59e724c0128b58f5d32159b29bf2d003fde3cd51181"
+  },
+  {
+    "path": "shared-assets/auto-dyn-load-02-grip.png",
+    "bytes": 48716,
+    "sha256": "4d0bfd262542eeaaff3fd9c67f33e81b9dfe3ca33feb68eba1d76ac75029edbc"
+  },
+  {
+    "path": "shared-assets/auto-dyn-load-02-transfer.png",
+    "bytes": 47934,
+    "sha256": "6306e51484ffee52b9e41e0ae08f462bd9d2e2857af300ff3093f4cb42ade49c"
+  },
+  {
+    "path": "shared-assets/auto-dyn-susp-01-angles.png",
+    "bytes": 73882,
+    "sha256": "dbd8361908735d2252f5a00d2df5c023c1d92a733e2d993a36b7a0850a9bd9b0"
+  },
+  {
+    "path": "shared-assets/auto-dyn-susp-01-links.png",
+    "bytes": 69690,
+    "sha256": "d272d2b37a1d91909169330c7d1647b998c521a5564df5e7d04e60520ef8a763"
+  },
+  {
+    "path": "shared-assets/auto-dyn-susp-02-osc.png",
+    "bytes": 106813,
+    "sha256": "d2220ff6a74bb6c2c36c73f17379d4d05b06f69ad29bb3925f310bef8e059756"
+  },
+  {
+    "path": "shared-assets/auto-dyn-susp-02-rate.png",
+    "bytes": 42855,
+    "sha256": "dacc6a1f1c36be8bbd33537f0eade134925aecb824e924327f3d824d6b7d4b35"
+  },
+  {
+    "path": "shared-assets/auto-dyn-tire-01-envelope.png",
+    "bytes": 65759,
+    "sha256": "7fdfd2e3a0fffb9b15dd4720f349b3c8cedd64e85f2fd486976e76cf6b16157b"
+  },
+  {
+    "path": "shared-assets/auto-dyn-tire-01-slip.png",
+    "bytes": 77432,
+    "sha256": "f01545ad9e7f1ae14a59d0f7d934f345425a645e94d25d902a28c4c95bcf5b57"
+  },
+  {
+    "path": "shared-assets/auto-dyn-tire-02-construction.png",
+    "bytes": 57304,
+    "sha256": "ab4fe0cffcf579f3799a03921970d6e61a62de92dedd007d2ef123316ada35bc"
+  },
+  {
+    "path": "shared-assets/auto-dyn-tire-02-load.png",
+    "bytes": 43432,
+    "sha256": "739f549c5c2ee70f558325088f71de9fc7dcbbcea1dc5eec61c727ae1db29965"
+  },
+  {
+    "path": "shared-assets/auto-found-bearing.png",
+    "bytes": 81699,
+    "sha256": "c4793f4401379f9cb0f30e1685905232e0497d260b9efc5faad10cfbf47e8eba"
+  },
+  {
+    "path": "shared-assets/auto-found-blowers.png",
+    "bytes": 75332,
+    "sha256": "2c1e35e71c8f75d44289e51418790bd47cbe75aeda64d48d3f1ceb937f978525"
+  },
+  {
+    "path": "shared-assets/auto-found-bmep.png",
+    "bytes": 48262,
+    "sha256": "32525feba66487e4aecf0e8d28740ee81bbae314cef7d8343eaf1693c891b9a0"
+  },
+  {
+    "path": "shared-assets/auto-found-boxer.png",
+    "bytes": 56146,
+    "sha256": "869d6808c06634be4ba91caf1f7003659faaa8808fed6072e9954bc56e96b4ef"
+  },
+  {
+    "path": "shared-assets/auto-found-cam.png",
+    "bytes": 65568,
+    "sha256": "4789a3670175e634742769604e9c95c6459c3fc4ef00ffa9a948bae32bc44add"
+  },
+  {
+    "path": "shared-assets/auto-found-centrifugal.png",
+    "bytes": 111374,
+    "sha256": "779dc67cbdf17fe6aeea19c1cfab6b8bf2c5ad64cb3f4adba5a4ecf19b88306c"
+  },
+  {
+    "path": "shared-assets/auto-found-clearance.png",
+    "bytes": 63680,
+    "sha256": "7371f4da4ac81b2e747e8a8753baeb91ef3a869926f2f64213dacfecfa21268a"
+  },
+  {
+    "path": "shared-assets/auto-found-compressheat.png",
+    "bytes": 57662,
+    "sha256": "52afc4f689b5ffbc14dced6af2abe4b40c9bad60ad9892e9deaef9249fffb31a"
+  },
+  {
+    "path": "shared-assets/auto-found-compression.png",
+    "bytes": 57096,
+    "sha256": "483df3aa077cf05e04559282491bac2ce9a46e2733ca5b1ea6caa13a77963956"
+  },
+  {
+    "path": "shared-assets/auto-found-coolant.png",
+    "bytes": 62247,
+    "sha256": "f7fb6a5d25c39f12846a6031e4fc0036547855752316b37f49f7cccb19fde5a9"
+  },
+  {
+    "path": "shared-assets/auto-found-crank.png",
+    "bytes": 64993,
+    "sha256": "1e53bbd5e22d9d725810dbeba92ebed03bc4df5a7850b91dafac48ad41f05661"
+  },
+  {
+    "path": "shared-assets/auto-found-crankplanes.png",
+    "bytes": 82365,
+    "sha256": "3602fca642dcd2d07f61f2c40cd022d27a4451578dad7b5fc54d5f3a991d345f"
+  },
+  {
+    "path": "shared-assets/auto-found-cycle.png",
+    "bytes": 64552,
+    "sha256": "0f9b79d8e47e31850aa9d29b05f5ce2f70484579b226dfb788d58c4b82d39c78"
+  },
+  {
+    "path": "shared-assets/auto-found-density.png",
+    "bytes": 53048,
+    "sha256": "615f9df19aa18a75a7ec0eedf42f4538b8b3dd63be8e8533b8998c88604b9687"
+  },
+  {
+    "path": "shared-assets/auto-found-exchange.png",
+    "bytes": 66409,
+    "sha256": "019cbd737975d77f7863742bb0aab23e5c34b24248890b1ac8f22dfaf6bf510d"
+  },
+  {
+    "path": "shared-assets/auto-found-fuelenergy.png",
+    "bytes": 67544,
+    "sha256": "d5309d97158e9beb6ff1ff90356f4084cb48dde2771d15eff77f527e6d930ece"
+  },
+  {
+    "path": "shared-assets/auto-found-gear.png",
+    "bytes": 52475,
+    "sha256": "69ee8dcadc97988cbfa6c09c1b7ebe1dc74908bccaf134e68f8c56c3b12c4070"
+  },
+  {
+    "path": "shared-assets/auto-found-geometry.png",
+    "bytes": 51332,
+    "sha256": "afe7536558bf9cb2dc878d3b291c4f68956a5fcb8d61bdcd359ea0a4a0e01735"
+  },
+  {
+    "path": "shared-assets/auto-found-inertia.png",
+    "bytes": 54561,
+    "sha256": "30c2db2c637e2f845c436b05ecac6c1f9e0d229b4a82d4785d5babd67f12d596"
+  },
+  {
+    "path": "shared-assets/auto-found-knock.png",
+    "bytes": 79463,
+    "sha256": "eda4d53245299320d0ad5f3484aff2ac038e9db169ec8141597b59cb405d3a2f"
+  },
+  {
+    "path": "shared-assets/auto-found-layouts.png",
+    "bytes": 104693,
+    "sha256": "44b509a1a2e1538ced7dca040b7c12d8648d8b4aa52139dcafb4d0236f51dbcd"
+  },
+  {
+    "path": "shared-assets/auto-found-lever.png",
+    "bytes": 43032,
+    "sha256": "23f850600160a5cc657369bd095e9228e85b501151f6391c1fe2be8480ae6fc6"
+  },
+  {
+    "path": "shared-assets/auto-found-lift.png",
+    "bytes": 92426,
+    "sha256": "600150bcec6cd036d15de8ef24474de8d29915d98fc6c5f9aff969b6c619fc13"
+  },
+  {
+    "path": "shared-assets/auto-found-loadpath.png",
+    "bytes": 71316,
+    "sha256": "83dd11444c76d07fb73a6cf6420f109a59e8b17db9dab7ed1840f67b63e6fbd8"
+  },
+  {
+    "path": "shared-assets/auto-found-map.png",
+    "bytes": 140859,
+    "sha256": "5401842811d0411b1430ac2e169cf822ba4ca548e4603d2390634f147228030f"
+  },
+  {
+    "path": "shared-assets/auto-found-octane.png",
+    "bytes": 61390,
+    "sha256": "73189e00f83c1590a8420cf40708c0da2eb9c6e4d76a43f79e5b75a0b96403b5"
+  },
+  {
+    "path": "shared-assets/auto-found-oilloop.png",
+    "bytes": 62107,
+    "sha256": "943b139524afd6a264f99a52d20032a65864e955595e93c1b4ce66f78cc62dbd"
+  },
+  {
+    "path": "shared-assets/auto-found-overlap.png",
+    "bytes": 94282,
+    "sha256": "bb15842ac950fb3fba539ed4d6e2716abdb5ba133387dd024a03d5797ba32303"
+  },
+  {
+    "path": "shared-assets/auto-found-phasing.png",
+    "bytes": 91403,
+    "sha256": "1b4c7b20ab44b75091d39e77dcc56eff8121097b86157a41fd69a92cd5f5c93b"
+  },
+  {
+    "path": "shared-assets/auto-found-powercurve.png",
+    "bytes": 88679,
+    "sha256": "675b9d71a5538fc2aded6a4360b494eb01670723802641327dc2426859a154b9"
+  },
+  {
+    "path": "shared-assets/auto-found-pressure.png",
+    "bytes": 55636,
+    "sha256": "4302935f850aac8cc3b7df48380cb37eeae4960c035b4d1c48885ecf5d23985d"
+  },
+  {
+    "path": "shared-assets/auto-found-pv.png",
+    "bytes": 90471,
+    "sha256": "33045305fb461e307e2e4fb5a46c54c2dd3c0beda1674b932d419df24d329c0d"
+  },
+  {
+    "path": "shared-assets/auto-found-stoich.png",
+    "bytes": 63845,
+    "sha256": "eb2ff7f47c7e71479f6bee5dfce924912db6294a52a3b11288c6851f8bbce8a9"
+  },
+  {
+    "path": "shared-assets/auto-found-superenergy.png",
+    "bytes": 72427,
+    "sha256": "4448bb61ff0135a72945383b76ded18e061ada1d4d3af2b732266745d2c5ccf3"
+  },
+  {
+    "path": "shared-assets/auto-found-supernet.png",
+    "bytes": 62680,
+    "sha256": "7bdab07499eb187b707535dbfea624555b7c83e4652ef363b41c47e8cab7a11c"
+  },
+  {
+    "path": "shared-assets/auto-found-thermalexp.png",
+    "bytes": 58619,
+    "sha256": "4f883adbbef3ad66f83c8f8da3ee6f9af895a4b18d1d2e77201c7d05ae7a4912"
+  },
+  {
+    "path": "shared-assets/auto-found-thermalpaths.png",
+    "bytes": 71304,
+    "sha256": "8ad33a1d7c2e01417c4502d264acf9c952d3d459a02689b17f2374308f6d764f"
+  },
+  {
+    "path": "shared-assets/auto-found-turbo.png",
+    "bytes": 65504,
+    "sha256": "252aa1523737e03b263a5fd56a6dc53a221e595a9b093664362b640bac13ec09"
+  },
+  {
+    "path": "shared-assets/auto-found-volumetric.png",
+    "bytes": 61045,
+    "sha256": "c586394cd69ba12799fff864a8831e23b7b1976d809446a112cb27a0da077ca1"
+  },
+  {
+    "path": "shared-assets/auto-found-waves.png",
+    "bytes": 52926,
+    "sha256": "b975cf23bb71b5468d0f1ff6bad062ddc9985f9563500ccd8cd1a7df9d3a7074"
+  },
+  {
+    "path": "shared-assets/auto-legend-2jz-density.png",
+    "bytes": 55150,
+    "sha256": "ec07c52ea5cba862e47f0898afeb66e8873a0ebe5439185ee06bb0e6494bcbb8"
+  },
+  {
+    "path": "shared-assets/auto-legend-2jz-power.png",
+    "bytes": 57875,
+    "sha256": "e61eec54c703b6ded5d0c342fdd3fd06ecf6950f732cbf2745ce460dbd7c891c"
+  },
+  {
+    "path": "shared-assets/auto-legend-2jz-sequential.png",
+    "bytes": 66999,
+    "sha256": "41428a3488d7ce14c91602f04838551cdb66e062c22005e807f690077a5d0daf"
+  },
+  {
+    "path": "shared-assets/auto-legend-2jz-six.png",
+    "bytes": 49699,
+    "sha256": "91c862a5c25e94870ca02ffc38502f080be71da15d719388da20f94dc24ad264"
+  },
+  {
+    "path": "shared-assets/auto-legend-bmw-architecture.png",
+    "bytes": 80733,
+    "sha256": "ce3221cb6cc49adf2418d216a3b61d2c2b98e3f3f6fc94ec008794a93dcc1ef8"
+  },
+  {
+    "path": "shared-assets/auto-legend-bmw-plateau.png",
+    "bytes": 59079,
+    "sha256": "6f2f5d6a83714fc09d3624a5c0312a9a633e07e38d535e379b32115b15d67758"
+  },
+  {
+    "path": "shared-assets/auto-legend-bmw-power.png",
+    "bytes": 58300,
+    "sha256": "f25a70c1c12242635f7ab9a598a3bb970d48fa8fee90a6e0e786c944960a03f2"
+  },
+  {
+    "path": "shared-assets/auto-legend-bmw-volume.png",
+    "bytes": 44995,
+    "sha256": "e23737fbca74ddc462bcbd554185bd57a3695f0f3b6e6c7d6c94f7df8e6e1e95"
+  },
+  {
+    "path": "shared-assets/auto-legend-circuit-brakes.png",
+    "bytes": 55470,
+    "sha256": "ac4571dc667462abd59372215127245e2fba36b14944ba7986dd622fed49744c"
+  },
+  {
+    "path": "shared-assets/auto-legend-circuit-circle.png",
+    "bytes": 73148,
+    "sha256": "007973d3a6035cf15bac323a051a2c4a0f8877d70ec4028cefa6e125995a4e23"
+  },
+  {
+    "path": "shared-assets/auto-legend-circuit-radius.png",
+    "bytes": 44593,
+    "sha256": "a24f7f5951c49c0bd86df3e85fdaab0cb3e0cc49aec4f92e94e7f79bc39a1327"
+  },
+  {
+    "path": "shared-assets/auto-legend-circuit-stint.png",
+    "bytes": 61734,
+    "sha256": "8126aff00073d410552e0039ced4c8d592b49138048317d6dbb40a84df6b44da"
+  },
+  {
+    "path": "shared-assets/auto-legend-drag-clock.png",
+    "bytes": 54081,
+    "sha256": "f932337f09a5ae004b7c12c6caa57c74088b54c7dc0548a172fd8478005e9a78"
+  },
+  {
+    "path": "shared-assets/auto-legend-drag-force.png",
+    "bytes": 88661,
+    "sha256": "4010cd9bf003d0d974ff003813c53ab48ad2d6791bd99d5ab5de7e3741ace859"
+  },
+  {
+    "path": "shared-assets/auto-legend-drag-kinetic.png",
+    "bytes": 45443,
+    "sha256": "9a53a5ae773de3f50732030fb74e1c84d267af346e662232fa7be1b521533cc6"
+  },
+  {
+    "path": "shared-assets/auto-legend-drag-mass.png",
+    "bytes": 45466,
+    "sha256": "69db2a6353dc38b159918caee11323297c2164cda1248c3167423befbdf3726e"
+  },
+  {
+    "path": "shared-assets/auto-legend-ford-cams.png",
+    "bytes": 68134,
+    "sha256": "a78ffa16315c5535fd99334aafb728a9d0a2241f628c603be8d1fcb7b3b6104b"
+  },
+  {
+    "path": "shared-assets/auto-legend-ford-flow.png",
+    "bytes": 50921,
+    "sha256": "9aefa9ff86a739bba21c7728916054936319c2ced7bd78af127a2d326be0db17"
+  },
+  {
+    "path": "shared-assets/auto-legend-ford-history.png",
+    "bytes": 48717,
+    "sha256": "f811d711dbaa126316b4589f94bdacb101eb9c9565b1755fa2beb43adfbc26f4"
+  },
+  {
+    "path": "shared-assets/auto-legend-ford-injection.png",
+    "bytes": 73551,
+    "sha256": "ff8171e71c557a4fa3f5f1b7f8b9328708b9eb7bd4c16f2bdba75748a91a8663"
+  },
+  {
+    "path": "shared-assets/auto-legend-hell-heat.png",
+    "bytes": 55105,
+    "sha256": "ae5f3880ef6f3f89e99693787b92f863c66b7cb6011483cd68f81d6d541f4cbd"
+  },
+  {
+    "path": "shared-assets/auto-legend-hell-net.png",
+    "bytes": 60529,
+    "sha256": "6f25f0debc7d8cded78939d390886af39e5043cbc7b1d97d695dcfe2c8e99d8e"
+  },
+  {
+    "path": "shared-assets/auto-legend-hell-power-path.png",
+    "bytes": 81695,
+    "sha256": "fc28d2ec466d6cd962eb559bc62d8ecf159d2effdb0c8a0338b04187d54eac54"
+  },
+  {
+    "path": "shared-assets/auto-legend-hell-thermal.png",
+    "bytes": 77439,
+    "sha256": "633449799c1e66ea20107e9723d5557f329ecc54adab68501e77c6d7155ded45"
+  },
+  {
+    "path": "shared-assets/auto-legend-honda-events.png",
+    "bytes": 55281,
+    "sha256": "dfc574897c285db0fcc8adb7234f0fa1c4a6e653551012a641f3697d9920b3f9"
+  },
+  {
+    "path": "shared-assets/auto-legend-honda-k-output.png",
+    "bytes": 46546,
+    "sha256": "7a499e841abea0dc2919655725dd7904f2b8785d78d5884e1f31f87a1e63ab02"
+  },
+  {
+    "path": "shared-assets/auto-legend-honda-phase.png",
+    "bytes": 100393,
+    "sha256": "fdd15b791ce62b9a6e3cf8523ebee3109f502c21095e5319d33b20ec4ec58777"
+  },
+  {
+    "path": "shared-assets/auto-legend-honda-vtec.png",
+    "bytes": 99965,
+    "sha256": "dfec7744ff8ac828a8b13738d47ea5830d114ea95c517c4587ebf7745ab9f2fa"
+  },
+  {
+    "path": "shared-assets/auto-legend-ls-power.png",
+    "bytes": 52002,
+    "sha256": "c9daf5fc1f6a176db8efe8ae74815b669725ec82ed7a1176049af423dfc4d9ab"
+  },
+  {
+    "path": "shared-assets/auto-legend-ls-valvetrain.png",
+    "bytes": 77647,
+    "sha256": "5d8d11cadd52efe0aeca41defc2b2ecec039e392d05290e569c6e6eac8815a39"
+  },
+  {
+    "path": "shared-assets/auto-legend-lt-injection.png",
+    "bytes": 64755,
+    "sha256": "0768a496724d4ee48bc6f425d2156660224893eaa1c5961cf862756081983b6f"
+  },
+  {
+    "path": "shared-assets/auto-legend-lt-torque.png",
+    "bytes": 47277,
+    "sha256": "964d6b8816fc0df08f7584d0b99d2b87dbbc51a3c78801173d8f4963187fb356"
+  },
+  {
+    "path": "shared-assets/auto-legend-mazda-events.png",
+    "bytes": 58493,
+    "sha256": "fa7e41f08e2a88589f4184f2c1ef81f0dc6f6c1ad4c4f1f9344453cac9bbcf71"
+  },
+  {
+    "path": "shared-assets/auto-legend-mazda-sequential.png",
+    "bytes": 68058,
+    "sha256": "ccb750b23dd2d814875e5d4052bcd669d1ca9e1961707275a0f410edec8717ac"
+  },
+  {
+    "path": "shared-assets/auto-legend-mazda-shape.png",
+    "bytes": 66869,
+    "sha256": "04c46a7eb832dda8337594b13ff136876ae239c95abcc8f0c589255347191eda"
+  },
+  {
+    "path": "shared-assets/auto-legend-mazda-specific.png",
+    "bytes": 56105,
+    "sha256": "1869eea31ae47894b0a72994f1e67b1d38983316f2b6d0587393c8feac20c6d0"
+  },
+  {
+    "path": "shared-assets/auto-legend-rb-drivetrain.png",
+    "bytes": 79600,
+    "sha256": "b85b708e54e02f268d10fce4884317e650c943d53ca8e36bfc18c869b57906e8"
+  },
+  {
+    "path": "shared-assets/auto-legend-rb-history.png",
+    "bytes": 69140,
+    "sha256": "547a8714eeededb75e8ebe0b6c8b546feb3a6bc9f25677b4b1a922865c18fcc8"
+  },
+  {
+    "path": "shared-assets/auto-legend-rb-points.png",
+    "bytes": 54234,
+    "sha256": "91c8d27a04b5bed48ecb7fed42498f0b89ec07731d1e6b152c89e30e429c60fb"
+  },
+  {
+    "path": "shared-assets/auto-legend-rb-specific.png",
+    "bytes": 56115,
+    "sha256": "a10f3a47ac0551f9b49211dfdf9bc5909434b669cae64d1b5cf39e382d1372c9"
   }
 ]

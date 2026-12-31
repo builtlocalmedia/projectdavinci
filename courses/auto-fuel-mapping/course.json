@@ -1,0 +1,120 @@
+{
+  "id": "course-auto-fuel-mapping",
+  "title": "Fuel Mapping",
+  "description": "Air-fuel accounting, lambda, closed-loop feedback and calibration interpretation.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-fuel-mapping"
+  ],
+  "cover": "shared-assets/auto-control-fuel-01-stoich.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 2000,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-fuel-mapping-001",
+      "title": "Air-fuel ratio, lambda and the chemistry underlying fuel maps",
+      "lessonIds": [
+        "lesson-auto-fuel-mapping-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-fuel-mapping-002",
+      "title": "Feedforward fuel models, feedback and fuel trims",
+      "lessonIds": [
+        "lesson-auto-fuel-mapping-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-fuel-mapping-001",
+      "title": "Air-fuel ratio, lambda and the chemistry underlying fuel maps",
+      "markdown": "courses/auto-fuel-mapping/lessons/001.md",
+      "sourceIds": [
+        "source-auto-fuel-mapping-001-1",
+        "source-auto-fuel-mapping-001-2",
+        "source-auto-fuel-mapping-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-fuel-mapping",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-oil-refining",
+          "lessonId": "lesson-oil-refining-001"
+        },
+        {
+          "courseId": "course-auto-science-of-automotive-fuel",
+          "lessonId": "lesson-auto-science-of-automotive-fuel-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-fuel-mapping-002",
+      "title": "Feedforward fuel models, feedback and fuel trims",
+      "markdown": "courses/auto-fuel-mapping/lessons/002.md",
+      "sourceIds": [
+        "source-auto-fuel-mapping-002-1",
+        "source-auto-fuel-mapping-002-2",
+        "source-auto-fuel-mapping-002-3",
+        "source-auto-fuel-mapping-002-4",
+        "source-auto-fuel-mapping-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-fuel-mapping",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-science-of-automotive-fuel",
+          "lessonId": "lesson-auto-science-of-automotive-fuel-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-oil-refining",
+    "course-auto-science-of-automotive-fuel",
+    "course-robotics-and-automation"
+  ],
+  "assets": [
+    "shared-assets/auto-control-fuel-01-stoich.png",
+    "shared-assets/auto-control-fuel-01-lambda.png",
+    "shared-assets/auto-control-fuel-02-loop.png",
+    "shared-assets/auto-control-fuel-02-trim.png"
+  ],
+  "sources": "courses/auto-fuel-mapping/sources.json",
+  "quizzes": "courses/auto-fuel-mapping/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

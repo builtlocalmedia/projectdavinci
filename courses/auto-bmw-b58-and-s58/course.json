@@ -1,0 +1,120 @@
+{
+  "id": "course-auto-bmw-b58-and-s58",
+  "title": "BMW B58 and S58",
+  "description": "Modern inline-six platforms, charge cooling and application-specific performance design.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-bmw-b58-and-s58"
+  ],
+  "cover": "shared-assets/auto-legend-bmw-architecture.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1827,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-bmw-b58-and-s58-001",
+      "title": "The B58: efficient packaging of a modern turbocharged straight-six",
+      "lessonIds": [
+        "lesson-auto-bmw-b58-and-s58-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-bmw-b58-and-s58-002",
+      "title": "The S58: different output goals require a complete redesign effort",
+      "lessonIds": [
+        "lesson-auto-bmw-b58-and-s58-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-bmw-b58-and-s58-001",
+      "title": "The B58: efficient packaging of a modern turbocharged straight-six",
+      "markdown": "courses/auto-bmw-b58-and-s58/lessons/001.md",
+      "sourceIds": [
+        "source-auto-bmw-b58-and-s58-001-1",
+        "source-auto-bmw-b58-and-s58-001-2",
+        "source-auto-bmw-b58-and-s58-001-3",
+        "source-auto-bmw-b58-and-s58-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-bmw-b58-and-s58",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-auto-intercooling-and-charge-air-management",
+          "lessonId": "lesson-auto-intercooling-and-charge-air-management-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-bmw-b58-and-s58-002",
+      "title": "The S58: different output goals require a complete redesign effort",
+      "markdown": "courses/auto-bmw-b58-and-s58/lessons/002.md",
+      "sourceIds": [
+        "source-auto-bmw-b58-and-s58-002-1",
+        "source-auto-bmw-b58-and-s58-002-2",
+        "source-auto-bmw-b58-and-s58-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-bmw-b58-and-s58",
+      "related": [
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-auto-intercooling-and-charge-air-management",
+          "lessonId": "lesson-auto-intercooling-and-charge-air-management-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-materials-science",
+    "course-auto-intercooling-and-charge-air-management",
+    "course-structural-engineering",
+    "course-robotics-and-automation"
+  ],
+  "assets": [
+    "shared-assets/auto-legend-bmw-architecture.png",
+    "shared-assets/auto-legend-bmw-volume.png",
+    "shared-assets/auto-legend-bmw-power.png",
+    "shared-assets/auto-legend-bmw-plateau.png"
+  ],
+  "sources": "courses/auto-bmw-b58-and-s58/sources.json",
+  "quizzes": "courses/auto-bmw-b58-and-s58/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

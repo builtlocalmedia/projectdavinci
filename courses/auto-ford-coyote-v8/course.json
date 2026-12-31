@@ -1,0 +1,117 @@
+{
+  "id": "course-auto-ford-coyote-v8",
+  "title": "Ford Coyote V8",
+  "description": "Overhead-cam architecture, phased valve control and generation-specific fuel systems.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-ford-coyote-v8"
+  ],
+  "cover": "shared-assets/auto-legend-ford-cams.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 9,
+  "wordCount": 1747,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-ford-coyote-v8-001",
+      "title": "Ford’s Coyote and the overhead-cam approach to a five-litre V8",
+      "lessonIds": [
+        "lesson-auto-ford-coyote-v8-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-ford-coyote-v8-002",
+      "title": "The Coyote evolves from 2011 to 2018",
+      "lessonIds": [
+        "lesson-auto-ford-coyote-v8-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-ford-coyote-v8-001",
+      "title": "Ford’s Coyote and the overhead-cam approach to a five-litre V8",
+      "markdown": "courses/auto-ford-coyote-v8/lessons/001.md",
+      "sourceIds": [
+        "source-auto-ford-coyote-v8-001-1",
+        "source-auto-ford-coyote-v8-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-ford-coyote-v8",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-gm-ls-and-lt-engines",
+          "lessonId": "lesson-auto-gm-ls-and-lt-engines-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-ford-coyote-v8-002",
+      "title": "The Coyote evolves from 2011 to 2018",
+      "markdown": "courses/auto-ford-coyote-v8/lessons/002.md",
+      "sourceIds": [
+        "source-auto-ford-coyote-v8-002-1",
+        "source-auto-ford-coyote-v8-002-2",
+        "source-auto-ford-coyote-v8-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-ford-coyote-v8",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-auto-gm-ls-and-lt-engines",
+          "lessonId": "lesson-auto-gm-ls-and-lt-engines-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-thermodynamics",
+    "course-auto-gm-ls-and-lt-engines",
+    "course-robotics-and-automation"
+  ],
+  "assets": [
+    "shared-assets/auto-legend-ford-cams.png",
+    "shared-assets/auto-legend-ford-flow.png",
+    "shared-assets/auto-legend-ford-history.png",
+    "shared-assets/auto-legend-ford-injection.png"
+  ],
+  "sources": "courses/auto-ford-coyote-v8/sources.json",
+  "quizzes": "courses/auto-ford-coyote-v8/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

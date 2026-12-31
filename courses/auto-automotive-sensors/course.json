@@ -1,0 +1,123 @@
+{
+  "id": "course-auto-automotive-sensors",
+  "title": "Automotive Sensors",
+  "description": "Pressure, flow, temperature, oxygen and rotational measurements.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-automotive-sensors"
+  ],
+  "cover": "shared-assets/auto-control-sensors-01-instruments.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1979,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-automotive-sensors-001",
+      "title": "How an engine senses airflow, pressure, temperature and position",
+      "lessonIds": [
+        "lesson-auto-automotive-sensors-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-automotive-sensors-002",
+      "title": "Exhaust sensing, knock detection and uncertainty in engine measurements",
+      "lessonIds": [
+        "lesson-auto-automotive-sensors-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-automotive-sensors-001",
+      "title": "How an engine senses airflow, pressure, temperature and position",
+      "markdown": "courses/auto-automotive-sensors/lessons/001.md",
+      "sourceIds": [
+        "source-auto-automotive-sensors-001-1",
+        "source-auto-automotive-sensors-001-2",
+        "source-auto-automotive-sensors-001-3",
+        "source-auto-automotive-sensors-001-4",
+        "source-auto-automotive-sensors-001-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-automotive-sensors",
+      "related": [
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-auto-automotive-datalogging",
+          "lessonId": "lesson-auto-automotive-datalogging-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-automotive-sensors-002",
+      "title": "Exhaust sensing, knock detection and uncertainty in engine measurements",
+      "markdown": "courses/auto-automotive-sensors/lessons/002.md",
+      "sourceIds": [
+        "source-auto-automotive-sensors-002-1",
+        "source-auto-automotive-sensors-002-2",
+        "source-auto-automotive-sensors-002-3",
+        "source-auto-automotive-sensors-002-4",
+        "source-auto-automotive-sensors-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-automotive-sensors",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-auto-automotive-datalogging",
+          "lessonId": "lesson-auto-automotive-datalogging-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electricity-basics",
+    "course-electromagnetism",
+    "course-auto-automotive-datalogging",
+    "course-robotics-and-automation",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/auto-control-sensors-01-instruments.png",
+    "shared-assets/auto-control-sensors-01-density.png",
+    "shared-assets/auto-control-sensors-02-signal.png",
+    "shared-assets/auto-control-sensors-02-diagnostics.png"
+  ],
+  "sources": "courses/auto-automotive-sensors/sources.json",
+  "quizzes": "courses/auto-automotive-sensors/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

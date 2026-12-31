@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-physics-of-vehicle-acceleration",
+  "title": "The Physics of Vehicle Acceleration",
+  "description": "Net force, mass, energy, wheel power, traction and resistance.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-physics-of-vehicle-acceleration"
+  ],
+  "cover": "shared-assets/auto-dyn-acc-01-accel.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1973,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-physics-of-vehicle-acceleration-001",
+      "title": "Why horsepower alone does not determine acceleration",
+      "lessonIds": [
+        "lesson-auto-physics-of-vehicle-acceleration-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-physics-of-vehicle-acceleration-002",
+      "title": "Energy, resistance, and why speed becomes expensive",
+      "lessonIds": [
+        "lesson-auto-physics-of-vehicle-acceleration-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-physics-of-vehicle-acceleration-001",
+      "title": "Why horsepower alone does not determine acceleration",
+      "markdown": "courses/auto-physics-of-vehicle-acceleration/lessons/001.md",
+      "sourceIds": [
+        "source-auto-physics-of-vehicle-acceleration-001-1",
+        "source-auto-physics-of-vehicle-acceleration-001-2",
+        "source-auto-physics-of-vehicle-acceleration-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-physics-of-vehicle-acceleration",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-auto-drag-racing-engineering",
+          "lessonId": "lesson-auto-drag-racing-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-physics-of-vehicle-acceleration-002",
+      "title": "Energy, resistance, and why speed becomes expensive",
+      "markdown": "courses/auto-physics-of-vehicle-acceleration/lessons/002.md",
+      "sourceIds": [
+        "source-auto-physics-of-vehicle-acceleration-002-1",
+        "source-auto-physics-of-vehicle-acceleration-002-2",
+        "source-auto-physics-of-vehicle-acceleration-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-physics-of-vehicle-acceleration",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-auto-drag-racing-engineering",
+          "lessonId": "lesson-auto-drag-racing-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-aerodynamics",
+    "course-auto-drag-racing-engineering",
+    "course-thermodynamics"
+  ],
+  "assets": [
+    "shared-assets/auto-dyn-acc-01-accel.png",
+    "shared-assets/auto-dyn-acc-01-limit.png",
+    "shared-assets/auto-dyn-acc-02-energy.png",
+    "shared-assets/auto-dyn-acc-02-roadload.png"
+  ],
+  "sources": "courses/auto-physics-of-vehicle-acceleration/sources.json",
+  "quizzes": "courses/auto-physics-of-vehicle-acceleration/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

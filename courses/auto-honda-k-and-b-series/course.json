@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-honda-k-and-b-series",
+  "title": "Honda K-Series and B-Series",
+  "description": "VTEC, high-speed airflow and evolution into the K-series.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-honda-k-and-b-series"
+  ],
+  "cover": "shared-assets/auto-legend-honda-events.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 9,
+  "wordCount": 1736,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-honda-k-and-b-series-001",
+      "title": "The B-series and the problem of breathing at high speed",
+      "lessonIds": [
+        "lesson-auto-honda-k-and-b-series-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-honda-k-and-b-series-002",
+      "title": "What the K-series changed about Honda engine design",
+      "lessonIds": [
+        "lesson-auto-honda-k-and-b-series-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-honda-k-and-b-series-001",
+      "title": "The B-series and the problem of breathing at high speed",
+      "markdown": "courses/auto-honda-k-and-b-series/lessons/001.md",
+      "sourceIds": [
+        "source-auto-honda-k-and-b-series-001-1",
+        "source-auto-honda-k-and-b-series-001-2",
+        "source-auto-honda-k-and-b-series-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-honda-k-and-b-series",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-camshafts-and-valvetrain-engineering",
+          "lessonId": "lesson-auto-camshafts-and-valvetrain-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-honda-k-and-b-series-002",
+      "title": "What the K-series changed about Honda engine design",
+      "markdown": "courses/auto-honda-k-and-b-series/lessons/002.md",
+      "sourceIds": [
+        "source-auto-honda-k-and-b-series-002-1",
+        "source-auto-honda-k-and-b-series-002-2",
+        "source-auto-honda-k-and-b-series-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-honda-k-and-b-series",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-camshafts-and-valvetrain-engineering",
+          "lessonId": "lesson-auto-camshafts-and-valvetrain-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-thermodynamics",
+    "course-auto-camshafts-and-valvetrain-engineering",
+    "course-robotics-and-automation"
+  ],
+  "assets": [
+    "shared-assets/auto-legend-honda-events.png",
+    "shared-assets/auto-legend-honda-vtec.png",
+    "shared-assets/auto-legend-honda-k-output.png",
+    "shared-assets/auto-legend-honda-phase.png"
+  ],
+  "sources": "courses/auto-honda-k-and-b-series/sources.json",
+  "quizzes": "courses/auto-honda-k-and-b-series/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

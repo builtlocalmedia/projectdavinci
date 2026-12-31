@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-horsepower-and-torque",
+  "title": "Horsepower and Torque",
+  "description": "Torque, rotational speed, output curves and delivered work.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-horsepower-and-torque"
+  ],
+  "cover": "shared-assets/auto-found-lever.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1968,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-horsepower-and-torque-001",
+      "title": "How rotational work becomes horsepower",
+      "lessonIds": [
+        "lesson-auto-horsepower-and-torque-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-horsepower-and-torque-002",
+      "title": "Comparing engine output and what gears actually multiply",
+      "lessonIds": [
+        "lesson-auto-horsepower-and-torque-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-horsepower-and-torque-001",
+      "title": "How rotational work becomes horsepower",
+      "markdown": "courses/auto-horsepower-and-torque/lessons/001.md",
+      "sourceIds": [
+        "source-auto-horsepower-and-torque-001-1",
+        "source-auto-horsepower-and-torque-001-2",
+        "source-auto-horsepower-and-torque-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-horsepower-and-torque",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-physics-of-vehicle-acceleration",
+          "lessonId": "lesson-auto-physics-of-vehicle-acceleration-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-horsepower-and-torque-002",
+      "title": "Comparing engine output and what gears actually multiply",
+      "markdown": "courses/auto-horsepower-and-torque/lessons/002.md",
+      "sourceIds": [
+        "source-auto-horsepower-and-torque-002-1",
+        "source-auto-horsepower-and-torque-002-2",
+        "source-auto-horsepower-and-torque-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-horsepower-and-torque",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-auto-physics-of-vehicle-acceleration",
+          "lessonId": "lesson-auto-physics-of-vehicle-acceleration-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-thermodynamics",
+    "course-auto-physics-of-vehicle-acceleration",
+    "course-structural-engineering"
+  ],
+  "assets": [
+    "shared-assets/auto-found-lever.png",
+    "shared-assets/auto-found-powercurve.png",
+    "shared-assets/auto-found-bmep.png",
+    "shared-assets/auto-found-gear.png"
+  ],
+  "sources": "courses/auto-horsepower-and-torque/sources.json",
+  "quizzes": "courses/auto-horsepower-and-torque/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

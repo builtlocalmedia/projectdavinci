@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-suspension-geometry-and-vehicle-handling",
+  "title": "Suspension Geometry and Vehicle Handling",
+  "description": "Wheel geometry, compliance, ride, damping and cornering.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-suspension-geometry-and-vehicle-handling"
+  ],
+  "cover": "shared-assets/auto-dyn-susp-01-links.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1939,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-suspension-geometry-and-vehicle-handling-001",
+      "title": "Guide the wheel, not just the body",
+      "lessonIds": [
+        "lesson-auto-suspension-geometry-and-vehicle-handling-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-suspension-geometry-and-vehicle-handling-002",
+      "title": "Springs, dampers, ride and directional response",
+      "lessonIds": [
+        "lesson-auto-suspension-geometry-and-vehicle-handling-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-suspension-geometry-and-vehicle-handling-001",
+      "title": "Guide the wheel, not just the body",
+      "markdown": "courses/auto-suspension-geometry-and-vehicle-handling/lessons/001.md",
+      "sourceIds": [
+        "source-auto-suspension-geometry-and-vehicle-handling-001-1",
+        "source-auto-suspension-geometry-and-vehicle-handling-001-2",
+        "source-auto-suspension-geometry-and-vehicle-handling-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-suspension-geometry-and-vehicle-handling",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-auto-weight-distribution-and-weight-transfer",
+          "lessonId": "lesson-auto-weight-distribution-and-weight-transfer-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-suspension-geometry-and-vehicle-handling-002",
+      "title": "Springs, dampers, ride and directional response",
+      "markdown": "courses/auto-suspension-geometry-and-vehicle-handling/lessons/002.md",
+      "sourceIds": [
+        "source-auto-suspension-geometry-and-vehicle-handling-002-1",
+        "source-auto-suspension-geometry-and-vehicle-handling-002-2",
+        "source-auto-suspension-geometry-and-vehicle-handling-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-suspension-geometry-and-vehicle-handling",
+      "related": [
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-auto-weight-distribution-and-weight-transfer",
+          "lessonId": "lesson-auto-weight-distribution-and-weight-transfer-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-structural-engineering",
+    "course-auto-weight-distribution-and-weight-transfer",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/auto-dyn-susp-01-links.png",
+    "shared-assets/auto-dyn-susp-01-angles.png",
+    "shared-assets/auto-dyn-susp-02-rate.png",
+    "shared-assets/auto-dyn-susp-02-osc.png"
+  ],
+  "sources": "courses/auto-suspension-geometry-and-vehicle-handling/sources.json",
+  "quizzes": "courses/auto-suspension-geometry-and-vehicle-handling/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

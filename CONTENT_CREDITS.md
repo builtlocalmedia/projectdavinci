@@ -94,3 +94,7 @@ The 60 shared `id-*.png` figures are original PDV teaching artwork. Historical o
 ## Edition 1.18.0 — China Studies
 
 The 152 new `china-econ-*`, `china-ind-*`, `china-gov-*` and `china-soc-*` PNGs are original PDV teaching artwork. Dated historical observations are attributed in the figures, reader Resources and evidence notes; hypothetical examples and simplified diagrams are labeled. The [edition review](CHINA_STUDIES_EDITION.md) links the renderers and source evidence. Existing artwork is preserved.
+
+## Edition 1.19.0 — Automotive Engineering & Performance
+
+The 160 new auto-prefixed PNG teaching figures are original PDV artwork. Manufacturer specifications are identified by model, date and market; conceptual models and fictional calculations are labeled. See [edition review](AUTOMOTIVE_EDITION.md) for source evidence and renderers. No third-party photographs or manufacturer artwork are incorporated.

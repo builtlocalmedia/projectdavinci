@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-transmission-engineering-and-gear-ratios",
+  "title": "Transmission Engineering and Gear Ratios",
+  "description": "Gear reduction, torque, efficiency and transmission architectures.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-transmission-engineering-and-gear-ratios"
+  ],
+  "cover": "shared-assets/auto-dyn-gear-01-path.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1984,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-transmission-engineering-and-gear-ratios-001",
+      "title": "Why a transmission trades speed for force",
+      "lessonIds": [
+        "lesson-auto-transmission-engineering-and-gear-ratios-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-transmission-engineering-and-gear-ratios-002",
+      "title": "Manual, automatic, and dual-clutch transmissions",
+      "lessonIds": [
+        "lesson-auto-transmission-engineering-and-gear-ratios-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-transmission-engineering-and-gear-ratios-001",
+      "title": "Why a transmission trades speed for force",
+      "markdown": "courses/auto-transmission-engineering-and-gear-ratios/lessons/001.md",
+      "sourceIds": [
+        "source-auto-transmission-engineering-and-gear-ratios-001-1",
+        "source-auto-transmission-engineering-and-gear-ratios-001-2",
+        "source-auto-transmission-engineering-and-gear-ratios-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-transmission-engineering-and-gear-ratios",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-differentials-and-drivetrain-systems",
+          "lessonId": "lesson-auto-differentials-and-drivetrain-systems-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-transmission-engineering-and-gear-ratios-002",
+      "title": "Manual, automatic, and dual-clutch transmissions",
+      "markdown": "courses/auto-transmission-engineering-and-gear-ratios/lessons/002.md",
+      "sourceIds": [
+        "source-auto-transmission-engineering-and-gear-ratios-002-1",
+        "source-auto-transmission-engineering-and-gear-ratios-002-2",
+        "source-auto-transmission-engineering-and-gear-ratios-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-transmission-engineering-and-gear-ratios",
+      "related": [
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-auto-differentials-and-drivetrain-systems",
+          "lessonId": "lesson-auto-differentials-and-drivetrain-systems-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-thermodynamics",
+    "course-auto-differentials-and-drivetrain-systems",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/auto-dyn-gear-01-path.png",
+    "shared-assets/auto-dyn-gear-01-force.png",
+    "shared-assets/auto-dyn-gear-02-speed.png",
+    "shared-assets/auto-dyn-gear-02-types.png"
+  ],
+  "sources": "courses/auto-transmission-engineering-and-gear-ratios/sources.json",
+  "quizzes": "courses/auto-transmission-engineering-and-gear-ratios/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

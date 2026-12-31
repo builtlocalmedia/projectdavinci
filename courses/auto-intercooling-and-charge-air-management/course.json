@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-intercooling-and-charge-air-management",
+  "title": "Intercooling and Charge Air Management",
+  "description": "Heat exchange, charge density, pressure losses and transient heat soak.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-intercooling-and-charge-air-management"
+  ],
+  "cover": "shared-assets/auto-control-intercool-01-temp.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2093,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-intercooling-and-charge-air-management-001",
+      "title": "Why compressing intake air creates a thermal problem",
+      "lessonIds": [
+        "lesson-auto-intercooling-and-charge-air-management-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-intercooling-and-charge-air-management-002",
+      "title": "Heat exchangers, pressure drop and repeated engine loading",
+      "lessonIds": [
+        "lesson-auto-intercooling-and-charge-air-management-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-intercooling-and-charge-air-management-001",
+      "title": "Why compressing intake air creates a thermal problem",
+      "markdown": "courses/auto-intercooling-and-charge-air-management/lessons/001.md",
+      "sourceIds": [
+        "source-auto-intercooling-and-charge-air-management-001-1",
+        "source-auto-intercooling-and-charge-air-management-001-2",
+        "source-auto-intercooling-and-charge-air-management-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-intercooling-and-charge-air-management",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-auto-bmw-b58-and-s58",
+          "lessonId": "lesson-auto-bmw-b58-and-s58-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-intercooling-and-charge-air-management-002",
+      "title": "Heat exchangers, pressure drop and repeated engine loading",
+      "markdown": "courses/auto-intercooling-and-charge-air-management/lessons/002.md",
+      "sourceIds": [
+        "source-auto-intercooling-and-charge-air-management-002-1",
+        "source-auto-intercooling-and-charge-air-management-002-2",
+        "source-auto-intercooling-and-charge-air-management-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-intercooling-and-charge-air-management",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-auto-bmw-b58-and-s58",
+          "lessonId": "lesson-auto-bmw-b58-and-s58-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-aerodynamics",
+    "course-auto-bmw-b58-and-s58",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/auto-control-intercool-01-temp.png",
+    "shared-assets/auto-control-intercool-01-density.png",
+    "shared-assets/auto-control-intercool-02-layout.png",
+    "shared-assets/auto-control-intercool-02-soak.png"
+  ],
+  "sources": "courses/auto-intercooling-and-charge-air-management/sources.json",
+  "quizzes": "courses/auto-intercooling-and-charge-air-management/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

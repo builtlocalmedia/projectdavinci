@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.18.0",
-  "lastUpdated": "2026-12-31T04:37:00.187+00:00",
+  "catalogVersion": "1.19.0",
+  "lastUpdated": "2026-12-31T05:35:34.105+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -12251,6 +12251,1046 @@
       "fileIndex": "courses/the-history-of-modern-china/files.json",
       "downloadBytes": 671757,
       "sha256": "c0c0a289eb0ffe80b986b8c1b320edb039288a50bab3319e35ed3bd7a634930e"
+    },
+    {
+      "id": "course-auto-how-a-combustion-engine-works",
+      "title": "How a Combustion Engine Works",
+      "description": "Four-stroke cycles, pressure work, efficiency and combustion.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-how-a-combustion-engine-works"
+      ],
+      "cover": "shared-assets/auto-found-cycle.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2041,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-how-a-combustion-engine-works/course.json",
+      "fileIndex": "courses/auto-how-a-combustion-engine-works/files.json",
+      "downloadBytes": 299454,
+      "sha256": "49fa707e1bcb1ee44fb4023c3ea57c31d6e0fa6ca636e6ab59cd0227c9320e10"
+    },
+    {
+      "id": "course-auto-horsepower-and-torque",
+      "title": "Horsepower and Torque",
+      "description": "Torque, rotational speed, output curves and delivered work.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-horsepower-and-torque"
+      ],
+      "cover": "shared-assets/auto-found-lever.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1968,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-horsepower-and-torque/course.json",
+      "fileIndex": "courses/auto-horsepower-and-torque/files.json",
+      "downloadBytes": 252775,
+      "sha256": "54167a5756e44790038a54ec288b31f8d7344d6376db59a5f0cadf5abbe5ce93"
+    },
+    {
+      "id": "course-auto-engine-architecture",
+      "title": "Engine Architecture",
+      "description": "Cylinder geometry, balancing, mechanical layouts and packaging.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-engine-architecture"
+      ],
+      "cover": "shared-assets/auto-found-geometry.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2031,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-engine-architecture/course.json",
+      "fileIndex": "courses/auto-engine-architecture/files.json",
+      "downloadBytes": 317958,
+      "sha256": "f4c0d74dd9a6e8055e9a9be8dba4743c076941bc6312f86afe9f9911fbe135ee"
+    },
+    {
+      "id": "course-auto-engine-airflow",
+      "title": "Engine Airflow",
+      "description": "Gas density, volumetric efficiency and dynamic intake and exhaust behavior.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-engine-airflow"
+      ],
+      "cover": "shared-assets/auto-found-density.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1938,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-engine-airflow/course.json",
+      "fileIndex": "courses/auto-engine-airflow/files.json",
+      "downloadBytes": 253889,
+      "sha256": "96f792084f28f6bdf0fd3eaeee907fca39b0ab6c0d382c43e9f42aadbc8b805d"
+    },
+    {
+      "id": "course-auto-camshafts-and-valvetrain-engineering",
+      "title": "Camshafts and Valvetrain Engineering",
+      "description": "Valve lift, duration, phase, airflow and dynamic forces.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-camshafts-and-valvetrain-engineering"
+      ],
+      "cover": "shared-assets/auto-found-cam.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1957,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-camshafts-and-valvetrain-engineering/course.json",
+      "fileIndex": "courses/auto-camshafts-and-valvetrain-engineering/files.json",
+      "downloadBytes": 365415,
+      "sha256": "c6eca7248ca9899bf926253932500ade5d0d02588c1bd5d47ff1f483450d04f3"
+    },
+    {
+      "id": "course-auto-science-of-automotive-fuel",
+      "title": "The Science of Automotive Fuel",
+      "description": "Fuel chemistry, octane, evaporation, stoichiometry and energy.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-science-of-automotive-fuel"
+      ],
+      "cover": "shared-assets/auto-found-knock.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1957,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-science-of-automotive-fuel/course.json",
+      "fileIndex": "courses/auto-science-of-automotive-fuel/files.json",
+      "downloadBytes": 294269,
+      "sha256": "7e9f3474b12a2dfbfd3f8e9b8695fe378e591c513d8dfb1273a6d5dcb3c0ae5f"
+    },
+    {
+      "id": "course-auto-engine-cooling-and-lubrication",
+      "title": "Engine Cooling and Lubrication",
+      "description": "Heat transfer, cooling systems, lubrication and bearing behavior.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-engine-cooling-and-lubrication"
+      ],
+      "cover": "shared-assets/auto-found-thermalpaths.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1965,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-engine-cooling-and-lubrication/course.json",
+      "fileIndex": "courses/auto-engine-cooling-and-lubrication/files.json",
+      "downloadBytes": 300478,
+      "sha256": "687dfd29c2c1430840ab65da41adda91fc9734eb193d3112a5e34f698492552c"
+    },
+    {
+      "id": "course-auto-building-a-high-performance-engine",
+      "title": "Building a High-Performance Engine",
+      "description": "Mechanical load paths, strength, fatigue and dimensional stability.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-building-a-high-performance-engine"
+      ],
+      "cover": "shared-assets/auto-found-loadpath.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1995,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-building-a-high-performance-engine/course.json",
+      "fileIndex": "courses/auto-building-a-high-performance-engine/files.json",
+      "downloadBytes": 272491,
+      "sha256": "6da716662b05a958794db00bf7e2041091d0fa608fa8794678b7cd6bc9f1a5d4"
+    },
+    {
+      "id": "course-auto-science-of-turbocharging",
+      "title": "The Science of Turbocharging",
+      "description": "Turbine energy, compression, compressor maps and flow constraints.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-science-of-turbocharging"
+      ],
+      "cover": "shared-assets/auto-found-turbo.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2002,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-science-of-turbocharging/course.json",
+      "fileIndex": "courses/auto-science-of-turbocharging/files.json",
+      "downloadBytes": 342254,
+      "sha256": "c655c071da3a291bc6154bcab0071bb478c61ca6a4bfa2c0baea5df2251c6ae0"
+    },
+    {
+      "id": "course-auto-supercharger-engineering",
+      "title": "Supercharger Engineering",
+      "description": "Mechanical compressor architectures, drive work and thermal consequences.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-supercharger-engineering"
+      ],
+      "cover": "shared-assets/auto-found-blowers.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1964,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-supercharger-engineering/course.json",
+      "fileIndex": "courses/auto-supercharger-engineering/files.json",
+      "downloadBytes": 345166,
+      "sha256": "164949b274eed2f0b1c517019cf882c878ff803f862b32bf9f972ee938579e33"
+    },
+    {
+      "id": "course-auto-science-of-nitrous-oxide",
+      "title": "The Science of Nitrous Oxide",
+      "description": "Oxidizer chemistry, combustion, cooling and hazardous-system constraints.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-science-of-nitrous-oxide"
+      ],
+      "cover": "shared-assets/auto-control-nitrous-01-chemistry.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2153,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-science-of-nitrous-oxide/course.json",
+      "fileIndex": "courses/auto-science-of-nitrous-oxide/files.json",
+      "downloadBytes": 299710,
+      "sha256": "113a903843928eeafcbb8913d8ad35287b702303102733a1b2899e2e3e821cc3"
+    },
+    {
+      "id": "course-auto-intercooling-and-charge-air-management",
+      "title": "Intercooling and Charge Air Management",
+      "description": "Heat exchange, charge density, pressure losses and transient heat soak.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-intercooling-and-charge-air-management"
+      ],
+      "cover": "shared-assets/auto-control-intercool-01-temp.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2093,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-intercooling-and-charge-air-management/course.json",
+      "fileIndex": "courses/auto-intercooling-and-charge-air-management/files.json",
+      "downloadBytes": 305195,
+      "sha256": "8048e617a334838a8580c8fb7b641b3f66be442aca7f52d295b86166e012f7f2"
+    },
+    {
+      "id": "course-auto-advanced-forced-induction",
+      "title": "Advanced Forced Induction",
+      "description": "Parallel, sequential and compound architectures and their limitations.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-advanced-forced-induction"
+      ],
+      "cover": "shared-assets/auto-control-advanced-01-types.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1921,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-advanced-forced-induction/course.json",
+      "fileIndex": "courses/auto-advanced-forced-induction/files.json",
+      "downloadBytes": 303262,
+      "sha256": "90e8ed67236dd7e0c874a02215fa257b2d93d20ac56901aeab2e8e7944b15ea6"
+    },
+    {
+      "id": "course-auto-understanding-the-ecu",
+      "title": "Understanding the ECU",
+      "description": "Real-time control, sensors, actuators and protective feedback.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-understanding-the-ecu"
+      ],
+      "cover": "shared-assets/auto-control-ecu-01-flow.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2034,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-understanding-the-ecu/course.json",
+      "fileIndex": "courses/auto-understanding-the-ecu/files.json",
+      "downloadBytes": 343743,
+      "sha256": "fe396a392ea48070ba8a146c858491464a121f12db9eddf9d4a8751b08f5d479"
+    },
+    {
+      "id": "course-auto-fuel-mapping",
+      "title": "Fuel Mapping",
+      "description": "Air-fuel accounting, lambda, closed-loop feedback and calibration interpretation.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-fuel-mapping"
+      ],
+      "cover": "shared-assets/auto-control-fuel-01-stoich.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 2000,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-fuel-mapping/course.json",
+      "fileIndex": "courses/auto-fuel-mapping/files.json",
+      "downloadBytes": 311956,
+      "sha256": "e22814421d7634d36db0c6d61edf514bbd7462fade905b011798a648227735a8"
+    },
+    {
+      "id": "course-auto-ignition-timing",
+      "title": "Ignition Timing",
+      "description": "Combustion timing, crank angle, cylinder pressure, knock and control limits.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-ignition-timing"
+      ],
+      "cover": "shared-assets/auto-control-ignition-01-states.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1964,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-ignition-timing/course.json",
+      "fileIndex": "courses/auto-ignition-timing/files.json",
+      "downloadBytes": 358515,
+      "sha256": "12fce8ea858d82400cadb3a81e2298e061a90cb052c42c0c2bec339f9cff2c22"
+    },
+    {
+      "id": "course-auto-boost-control-and-management",
+      "title": "Boost Control and Management",
+      "description": "Pressure regulation, actuator feedback, response and operating limits.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-boost-control-and-management"
+      ],
+      "cover": "shared-assets/auto-control-boost-01-actuators.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2064,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-boost-control-and-management/course.json",
+      "fileIndex": "courses/auto-boost-control-and-management/files.json",
+      "downloadBytes": 342159,
+      "sha256": "48f1c32c18f268ed8f483b53acbf4d9569da543e72db0c90ef268111baaf8bcb"
+    },
+    {
+      "id": "course-auto-automotive-sensors",
+      "title": "Automotive Sensors",
+      "description": "Pressure, flow, temperature, oxygen and rotational measurements.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-automotive-sensors"
+      ],
+      "cover": "shared-assets/auto-control-sensors-01-instruments.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1979,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-automotive-sensors/course.json",
+      "fileIndex": "courses/auto-automotive-sensors/files.json",
+      "downloadBytes": 299069,
+      "sha256": "66a02c73b0ec52577da8cc0d6721b670f4f890b7571bbd44cbaaa7b2a68d323a"
+    },
+    {
+      "id": "course-auto-reading-a-dyno-graph",
+      "title": "Reading a Dyno Graph",
+      "description": "Power measurements, torque curves, measurement boundaries and repeatability.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-reading-a-dyno-graph"
+      ],
+      "cover": "shared-assets/auto-control-dyno-01-curves.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1947,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-reading-a-dyno-graph/course.json",
+      "fileIndex": "courses/auto-reading-a-dyno-graph/files.json",
+      "downloadBytes": 318474,
+      "sha256": "ae642d70d4b3452cf618dd31f4c624ef1b417eded3e40dc6f4c120604ba59f4c"
+    },
+    {
+      "id": "course-auto-automotive-datalogging",
+      "title": "Automotive Datalogging",
+      "description": "Telemetry, sample rates, causal interpretation and fault evidence.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-automotive-datalogging"
+      ],
+      "cover": "shared-assets/auto-control-logs-01-metadata.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2061,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-automotive-datalogging/course.json",
+      "fileIndex": "courses/auto-automotive-datalogging/files.json",
+      "downloadBytes": 420184,
+      "sha256": "24b712b9c9d2284ba309e498a757a513abc42e162deaa32ab8674c6e383c42eb"
+    },
+    {
+      "id": "course-auto-standalone-engine-management",
+      "title": "Standalone Engine Management",
+      "description": "Controller architecture, compatibility, failure management and validation.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-standalone-engine-management"
+      ],
+      "cover": "shared-assets/auto-dyn-ecu-01-time.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 11,
+      "wordCount": 2025,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-standalone-engine-management/course.json",
+      "fileIndex": "courses/auto-standalone-engine-management/files.json",
+      "downloadBytes": 264394,
+      "sha256": "4c63a1d1be2fd66159ec6fb296c9ff857165275d3234262e6631def721b923f6"
+    },
+    {
+      "id": "course-auto-science-of-engine-failure",
+      "title": "The Science of Engine Failure",
+      "description": "Abnormal combustion, fatigue, heat and oiling failure mechanisms.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-science-of-engine-failure"
+      ],
+      "cover": "shared-assets/auto-dyn-fail-01-combustion.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1948,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-science-of-engine-failure/course.json",
+      "fileIndex": "courses/auto-science-of-engine-failure/files.json",
+      "downloadBytes": 250909,
+      "sha256": "0fd9020cb0585647adf8d645591ad38b7466e87242f73a0a01591ee45665a495"
+    },
+    {
+      "id": "course-auto-transmission-engineering-and-gear-ratios",
+      "title": "Transmission Engineering and Gear Ratios",
+      "description": "Gear reduction, torque, efficiency and transmission architectures.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-transmission-engineering-and-gear-ratios"
+      ],
+      "cover": "shared-assets/auto-dyn-gear-01-path.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1984,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-transmission-engineering-and-gear-ratios/course.json",
+      "fileIndex": "courses/auto-transmission-engineering-and-gear-ratios/files.json",
+      "downloadBytes": 250907,
+      "sha256": "3ff1ace13684c388e0f11f95dc0bed7f299fc211b2decc9a3bd69a53de5cb804"
+    },
+    {
+      "id": "course-auto-differentials-and-drivetrain-systems",
+      "title": "Differentials and Drivetrain Systems",
+      "description": "Wheel-speed differences, drive torque distribution and traction.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-differentials-and-drivetrain-systems"
+      ],
+      "cover": "shared-assets/auto-dyn-diff-01-architecture.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1958,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-differentials-and-drivetrain-systems/course.json",
+      "fileIndex": "courses/auto-differentials-and-drivetrain-systems/files.json",
+      "downloadBytes": 238481,
+      "sha256": "2e509d8f2014a9668428c720294a1673504aa6f9a9f22eefb04385ba61ad0edf"
+    },
+    {
+      "id": "course-auto-physics-of-vehicle-acceleration",
+      "title": "The Physics of Vehicle Acceleration",
+      "description": "Net force, mass, energy, wheel power, traction and resistance.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-physics-of-vehicle-acceleration"
+      ],
+      "cover": "shared-assets/auto-dyn-acc-01-accel.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1973,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-physics-of-vehicle-acceleration/course.json",
+      "fileIndex": "courses/auto-physics-of-vehicle-acceleration/files.json",
+      "downloadBytes": 262094,
+      "sha256": "05de5b5d83d0285313baa0ad64482486bdfe4cbf1915b5fd7ef4d5be01be3402"
+    },
+    {
+      "id": "course-auto-tire-engineering-and-traction",
+      "title": "Tire Engineering and Traction",
+      "description": "Contact forces, rubber deformation, temperature and combined grip.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-tire-engineering-and-traction"
+      ],
+      "cover": "shared-assets/auto-dyn-tire-01-slip.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1908,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-tire-engineering-and-traction/course.json",
+      "fileIndex": "courses/auto-tire-engineering-and-traction/files.json",
+      "downloadBytes": 264465,
+      "sha256": "179bda65037cddf3b833ee3abede374250415818f11cedfef535dcd7ec680c56"
+    },
+    {
+      "id": "course-auto-suspension-geometry-and-vehicle-handling",
+      "title": "Suspension Geometry and Vehicle Handling",
+      "description": "Wheel geometry, compliance, ride, damping and cornering.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-suspension-geometry-and-vehicle-handling"
+      ],
+      "cover": "shared-assets/auto-dyn-susp-01-links.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1939,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-suspension-geometry-and-vehicle-handling/course.json",
+      "fileIndex": "courses/auto-suspension-geometry-and-vehicle-handling/files.json",
+      "downloadBytes": 314594,
+      "sha256": "bee9d1d360180deba6eb0e75f4134c8a22c41edb7d78c0fd40e57da60e231494"
+    },
+    {
+      "id": "course-auto-automotive-aerodynamics-and-downforce",
+      "title": "Automotive Aerodynamics and Downforce",
+      "description": "Pressure, drag, aerodynamic load and design trade-offs.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-automotive-aerodynamics-and-downforce"
+      ],
+      "cover": "shared-assets/auto-dyn-aero-01-square.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1865,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-automotive-aerodynamics-and-downforce/course.json",
+      "fileIndex": "courses/auto-automotive-aerodynamics-and-downforce/files.json",
+      "downloadBytes": 265759,
+      "sha256": "d0e515f1b2d1bf220ae55b0d254ba405234bc54f8f9422d7701acd932141192b"
+    },
+    {
+      "id": "course-auto-braking-systems-and-thermal-management",
+      "title": "Braking Systems and Thermal Management",
+      "description": "Energy dissipation, brake forces, fade and repeated thermal duty.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-braking-systems-and-thermal-management"
+      ],
+      "cover": "shared-assets/auto-dyn-brake-01-path.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1886,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-braking-systems-and-thermal-management/course.json",
+      "fileIndex": "courses/auto-braking-systems-and-thermal-management/files.json",
+      "downloadBytes": 248887,
+      "sha256": "176795b5a79d3a4c50bf4dfd048499833d83c4f87de8532b7764e55bb5dc54d2"
+    },
+    {
+      "id": "course-auto-weight-distribution-and-weight-transfer",
+      "title": "Weight Distribution and Weight Transfer",
+      "description": "Static loading, load transfer, center of gravity and dynamic balance.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-weight-distribution-and-weight-transfer"
+      ],
+      "cover": "shared-assets/auto-dyn-load-01-lever.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1930,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-weight-distribution-and-weight-transfer/course.json",
+      "fileIndex": "courses/auto-weight-distribution-and-weight-transfer/files.json",
+      "downloadBytes": 229631,
+      "sha256": "7fe1f376a636a02d87c02663439fcee759c02d556e1a10824445faed1714d15d"
+    },
+    {
+      "id": "course-auto-drag-racing-engineering",
+      "title": "Drag Racing Engineering",
+      "description": "Sanctioned competition timing, wheel force, power and energy limits.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-drag-racing-engineering"
+      ],
+      "cover": "shared-assets/auto-legend-drag-clock.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1763,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-drag-racing-engineering/course.json",
+      "fileIndex": "courses/auto-drag-racing-engineering/files.json",
+      "downloadBytes": 252864,
+      "sha256": "4012008ef41e69203a3ad4eb1ccc7e905adeb5e73e1e838e33e1645300a5bbf1"
+    },
+    {
+      "id": "course-auto-circuit-racing-engineering",
+      "title": "Circuit Racing Engineering",
+      "description": "Cornering force, aero loads, sustainable pace and endurance energy accounting.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-circuit-racing-engineering"
+      ],
+      "cover": "shared-assets/auto-legend-circuit-radius.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1800,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-circuit-racing-engineering/course.json",
+      "fileIndex": "courses/auto-circuit-racing-engineering/files.json",
+      "downloadBytes": 255010,
+      "sha256": "4b4ab9bb0177371a4f1d20939565978850e5b6832d3707dd4c93a31ab6c3ce6f"
+    },
+    {
+      "id": "course-auto-toyota-2jz-gte",
+      "title": "Toyota 2JZ-GTE",
+      "description": "The A80 Supra's straight-six, factory variants and sequential induction.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-toyota-2jz-gte"
+      ],
+      "cover": "shared-assets/auto-legend-2jz-six.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1787,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-toyota-2jz-gte/course.json",
+      "fileIndex": "courses/auto-toyota-2jz-gte/files.json",
+      "downloadBytes": 249806,
+      "sha256": "f2feaab08307456d201228abb2909459132b369214856ecf51983e9608a1963b"
+    },
+    {
+      "id": "course-auto-nissan-rb26dett",
+      "title": "Nissan RB26DETT",
+      "description": "The Skyline GT-R powertrain, torque distribution and documented competition variants.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-nissan-rb26dett"
+      ],
+      "cover": "shared-assets/auto-legend-rb-points.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1718,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-nissan-rb26dett/course.json",
+      "fileIndex": "courses/auto-nissan-rb26dett/files.json",
+      "downloadBytes": 278198,
+      "sha256": "9daa0cfa9b0894dadf7d5b141b96fb83e180b634d105b5a60bfd335b4041ae76"
+    },
+    {
+      "id": "course-auto-gm-ls-and-lt-engines",
+      "title": "GM LS and LT Engines",
+      "description": "Small-block architecture, platform evolution and direct injection.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-gm-ls-and-lt-engines"
+      ],
+      "cover": "shared-assets/auto-legend-ls-valvetrain.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1717,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-gm-ls-and-lt-engines/course.json",
+      "fileIndex": "courses/auto-gm-ls-and-lt-engines/files.json",
+      "downloadBytes": 261453,
+      "sha256": "d529130415e3ebe589f852fad3c3f57c93e3c2ad114dd65f7cc7ed8db5fb32a5"
+    },
+    {
+      "id": "course-auto-honda-k-and-b-series",
+      "title": "Honda K-Series and B-Series",
+      "description": "VTEC, high-speed airflow and evolution into the K-series.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-honda-k-and-b-series"
+      ],
+      "cover": "shared-assets/auto-legend-honda-events.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1736,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-honda-k-and-b-series/course.json",
+      "fileIndex": "courses/auto-honda-k-and-b-series/files.json",
+      "downloadBytes": 321398,
+      "sha256": "33bdd526992afff364da26459a37572e58f7c4f491dddd651552026b764ca985"
+    },
+    {
+      "id": "course-auto-mazda-rotary-engines",
+      "title": "Mazda Rotary Engines",
+      "description": "Wankel chamber cycles, nominal displacement, seals and RX-7 induction.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-mazda-rotary-engines"
+      ],
+      "cover": "shared-assets/auto-legend-mazda-shape.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1700,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-mazda-rotary-engines/course.json",
+      "fileIndex": "courses/auto-mazda-rotary-engines/files.json",
+      "downloadBytes": 268367,
+      "sha256": "de99771418e0f5dac6a7689f00824fdac4a0dad816fce26b59e7fdc54cb972e2"
+    },
+    {
+      "id": "course-auto-hemi-and-hellcat",
+      "title": "The HEMI and Hellcat",
+      "description": "Factory supercharged V8 development, load paths and heat rejection.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-hemi-and-hellcat"
+      ],
+      "cover": "shared-assets/auto-legend-hell-power-path.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1697,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-hemi-and-hellcat/course.json",
+      "fileIndex": "courses/auto-hemi-and-hellcat/files.json",
+      "downloadBytes": 294048,
+      "sha256": "19f8859ea0ce9e41498dcc70a364f3693823f88be6019feb91d6137b4f81bda5"
+    },
+    {
+      "id": "course-auto-ford-coyote-v8",
+      "title": "Ford Coyote V8",
+      "description": "Overhead-cam architecture, phased valve control and generation-specific fuel systems.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-ford-coyote-v8"
+      ],
+      "cover": "shared-assets/auto-legend-ford-cams.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 9,
+      "wordCount": 1747,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-ford-coyote-v8/course.json",
+      "fileIndex": "courses/auto-ford-coyote-v8/files.json",
+      "downloadBytes": 260271,
+      "sha256": "2550d7413a5c06e761f8c95258dfcf6b35b10f03bfd51ad77edcd36e4d3a7be5"
+    },
+    {
+      "id": "course-auto-bmw-b58-and-s58",
+      "title": "BMW B58 and S58",
+      "description": "Modern inline-six platforms, charge cooling and application-specific performance design.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-automotive-engineering-and-performance"
+      ],
+      "subjectIds": [
+        "subject-auto-bmw-b58-and-s58"
+      ],
+      "cover": "shared-assets/auto-legend-bmw-architecture.png",
+      "chapterCount": 2,
+      "lessonCount": 2,
+      "estimatedMinutes": 10,
+      "wordCount": 1827,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/auto-bmw-b58-and-s58/course.json",
+      "fileIndex": "courses/auto-bmw-b58-and-s58/files.json",
+      "downloadBytes": 263900,
+      "sha256": "6841a38c4ac7fbf3e6019b0f8a5d324c115e31fcb634260b1cb33aeda5f3d782"
     }
   ]
 }

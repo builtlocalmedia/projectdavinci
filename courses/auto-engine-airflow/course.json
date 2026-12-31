@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-engine-airflow",
+  "title": "Engine Airflow",
+  "description": "Gas density, volumetric efficiency and dynamic intake and exhaust behavior.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-engine-airflow"
+  ],
+  "cover": "shared-assets/auto-found-density.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1938,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-engine-airflow-001",
+      "title": "Why engine breathing begins with mass, not boost or displacement",
+      "lessonIds": [
+        "lesson-auto-engine-airflow-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-engine-airflow-002",
+      "title": "Why intake and exhaust tuning depend on pressure waves",
+      "lessonIds": [
+        "lesson-auto-engine-airflow-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-engine-airflow-001",
+      "title": "Why engine breathing begins with mass, not boost or displacement",
+      "markdown": "courses/auto-engine-airflow/lessons/001.md",
+      "sourceIds": [
+        "source-auto-engine-airflow-001-1",
+        "source-auto-engine-airflow-001-2",
+        "source-auto-engine-airflow-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-engine-airflow",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-auto-camshafts-and-valvetrain-engineering",
+          "lessonId": "lesson-auto-camshafts-and-valvetrain-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-engine-airflow-002",
+      "title": "Why intake and exhaust tuning depend on pressure waves",
+      "markdown": "courses/auto-engine-airflow/lessons/002.md",
+      "sourceIds": [
+        "source-auto-engine-airflow-002-1",
+        "source-auto-engine-airflow-002-2",
+        "source-auto-engine-airflow-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-engine-airflow",
+      "related": [
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-auto-camshafts-and-valvetrain-engineering",
+          "lessonId": "lesson-auto-camshafts-and-valvetrain-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-aerodynamics",
+    "course-auto-camshafts-and-valvetrain-engineering",
+    "course-jet-engines"
+  ],
+  "assets": [
+    "shared-assets/auto-found-density.png",
+    "shared-assets/auto-found-volumetric.png",
+    "shared-assets/auto-found-waves.png",
+    "shared-assets/auto-found-exchange.png"
+  ],
+  "sources": "courses/auto-engine-airflow/sources.json",
+  "quizzes": "courses/auto-engine-airflow/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

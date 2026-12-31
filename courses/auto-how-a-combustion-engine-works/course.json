@@ -1,0 +1,120 @@
+{
+  "id": "course-auto-how-a-combustion-engine-works",
+  "title": "How a Combustion Engine Works",
+  "description": "Four-stroke cycles, pressure work, efficiency and combustion.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-how-a-combustion-engine-works"
+  ],
+  "cover": "shared-assets/auto-found-cycle.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2041,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-how-a-combustion-engine-works-001",
+      "title": "The four-stroke engine: turning hot gas into rotation",
+      "lessonIds": [
+        "lesson-auto-how-a-combustion-engine-works-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-how-a-combustion-engine-works-002",
+      "title": "Pressure-volume work, compression and the limits of efficiency",
+      "lessonIds": [
+        "lesson-auto-how-a-combustion-engine-works-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-how-a-combustion-engine-works-001",
+      "title": "The four-stroke engine: turning hot gas into rotation",
+      "markdown": "courses/auto-how-a-combustion-engine-works/lessons/001.md",
+      "sourceIds": [
+        "source-auto-how-a-combustion-engine-works-001-1",
+        "source-auto-how-a-combustion-engine-works-001-2",
+        "source-auto-how-a-combustion-engine-works-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-how-a-combustion-engine-works",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-auto-horsepower-and-torque",
+          "lessonId": "lesson-auto-horsepower-and-torque-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-how-a-combustion-engine-works-002",
+      "title": "Pressure-volume work, compression and the limits of efficiency",
+      "markdown": "courses/auto-how-a-combustion-engine-works/lessons/002.md",
+      "sourceIds": [
+        "source-auto-how-a-combustion-engine-works-002-1",
+        "source-auto-how-a-combustion-engine-works-002-2",
+        "source-auto-how-a-combustion-engine-works-002-3",
+        "source-auto-how-a-combustion-engine-works-002-4",
+        "source-auto-how-a-combustion-engine-works-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-how-a-combustion-engine-works",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-auto-horsepower-and-torque",
+          "lessonId": "lesson-auto-horsepower-and-torque-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-classical-mechanics",
+    "course-auto-horsepower-and-torque",
+    "course-jet-engines"
+  ],
+  "assets": [
+    "shared-assets/auto-found-cycle.png",
+    "shared-assets/auto-found-crank.png",
+    "shared-assets/auto-found-pv.png",
+    "shared-assets/auto-found-compression.png"
+  ],
+  "sources": "courses/auto-how-a-combustion-engine-works/sources.json",
+  "quizzes": "courses/auto-how-a-combustion-engine-works/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

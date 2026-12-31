@@ -1,0 +1,119 @@
+{
+  "id": "course-auto-science-of-nitrous-oxide",
+  "title": "The Science of Nitrous Oxide",
+  "description": "Oxidizer chemistry, combustion, cooling and hazardous-system constraints.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-science-of-nitrous-oxide"
+  ],
+  "cover": "shared-assets/auto-control-nitrous-01-chemistry.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2153,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-science-of-nitrous-oxide-001",
+      "title": "Why nitrous oxide changes what an engine can burn",
+      "lessonIds": [
+        "lesson-auto-science-of-nitrous-oxide-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-science-of-nitrous-oxide-002",
+      "title": "Nitrous system categories and the limits of added oxygen",
+      "lessonIds": [
+        "lesson-auto-science-of-nitrous-oxide-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-science-of-nitrous-oxide-001",
+      "title": "Why nitrous oxide changes what an engine can burn",
+      "markdown": "courses/auto-science-of-nitrous-oxide/lessons/001.md",
+      "sourceIds": [
+        "source-auto-science-of-nitrous-oxide-001-1",
+        "source-auto-science-of-nitrous-oxide-001-2",
+        "source-auto-science-of-nitrous-oxide-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-science-of-nitrous-oxide",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-oil-refining",
+          "lessonId": "lesson-oil-refining-001"
+        },
+        {
+          "courseId": "course-auto-science-of-engine-failure",
+          "lessonId": "lesson-auto-science-of-engine-failure-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-science-of-nitrous-oxide-002",
+      "title": "Nitrous system categories and the limits of added oxygen",
+      "markdown": "courses/auto-science-of-nitrous-oxide/lessons/002.md",
+      "sourceIds": [
+        "source-auto-science-of-nitrous-oxide-002-1",
+        "source-auto-science-of-nitrous-oxide-002-2",
+        "source-auto-science-of-nitrous-oxide-002-3",
+        "source-auto-science-of-nitrous-oxide-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-science-of-nitrous-oxide",
+      "related": [
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-science-of-engine-failure",
+          "lessonId": "lesson-auto-science-of-engine-failure-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-oil-refining",
+    "course-auto-science-of-engine-failure",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/auto-control-nitrous-01-chemistry.png",
+    "shared-assets/auto-control-nitrous-01-fraction.png",
+    "shared-assets/auto-control-nitrous-02-system.png",
+    "shared-assets/auto-control-nitrous-02-chain.png"
+  ],
+  "sources": "courses/auto-science-of-nitrous-oxide/sources.json",
+  "quizzes": "courses/auto-science-of-nitrous-oxide/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

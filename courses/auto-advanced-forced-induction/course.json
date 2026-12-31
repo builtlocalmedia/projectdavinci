@@ -1,0 +1,119 @@
+{
+  "id": "course-auto-advanced-forced-induction",
+  "title": "Advanced Forced Induction",
+  "description": "Parallel, sequential and compound architectures and their limitations.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-advanced-forced-induction"
+  ],
+  "cover": "shared-assets/auto-control-advanced-01-types.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1921,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-advanced-forced-induction-001",
+      "title": "Parallel, sequential and two-stage compression architectures",
+      "lessonIds": [
+        "lesson-auto-advanced-forced-induction-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-advanced-forced-induction-002",
+      "title": "Twincharging and the engineering trade-offs of multiple compressors",
+      "lessonIds": [
+        "lesson-auto-advanced-forced-induction-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-advanced-forced-induction-001",
+      "title": "Parallel, sequential and two-stage compression architectures",
+      "markdown": "courses/auto-advanced-forced-induction/lessons/001.md",
+      "sourceIds": [
+        "source-auto-advanced-forced-induction-001-1",
+        "source-auto-advanced-forced-induction-001-2",
+        "source-auto-advanced-forced-induction-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-advanced-forced-induction",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-auto-toyota-2jz-gte",
+          "lessonId": "lesson-auto-toyota-2jz-gte-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-advanced-forced-induction-002",
+      "title": "Twincharging and the engineering trade-offs of multiple compressors",
+      "markdown": "courses/auto-advanced-forced-induction/lessons/002.md",
+      "sourceIds": [
+        "source-auto-advanced-forced-induction-002-1",
+        "source-auto-advanced-forced-induction-002-2",
+        "source-auto-advanced-forced-induction-002-3",
+        "source-auto-advanced-forced-induction-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-advanced-forced-induction",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-toyota-2jz-gte",
+          "lessonId": "lesson-auto-toyota-2jz-gte-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-jet-engines",
+    "course-auto-toyota-2jz-gte",
+    "course-classical-mechanics"
+  ],
+  "assets": [
+    "shared-assets/auto-control-advanced-01-types.png",
+    "shared-assets/auto-control-advanced-01-ratio.png",
+    "shared-assets/auto-control-advanced-02-twincharge.png",
+    "shared-assets/auto-control-advanced-02-cost.png"
+  ],
+  "sources": "courses/auto-advanced-forced-induction/sources.json",
+  "quizzes": "courses/auto-advanced-forced-induction/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

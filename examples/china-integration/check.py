@@ -43,11 +43,11 @@ for c in new:
   assert not re.search(r'^## (Quiz|Knowledge check|Test yourself|Exercises)',s,re.M|re.I)
  assert set(m['assets'])==localfig
 assert seen==set(byid) and len(allfigs)==152
-assert allfigs=={a['path'] for a in assets[b['assetCount']:]}
+assert allfigs=={a['path'] for a in assets[b['assetCount']:b['assetCount']+152]}
 assert allfigs<={a['path'] for a in assets}
 
 for i,(a,z) in enumerate([(0,5),(5,11),(11,19)],1):
  assert [s['courseId'] for s in next(p for p in paths['paths'] if p['id']==f'path-china-studies-tier-{i}')['steps']]==[c['id'] for c in new[a:z]]
-assert len(cat['courses'])==471 and len(assets)==1381
-assert len(tax['disciplines'])==28 and len(tax['subjects'])==468 and len(paths['paths'])==37
+assert len(cat['courses'])>=471 and len(assets)>=1381
+assert len(tax['disciplines'])>=28 and len(tax['subjects'])>=468 and len(paths['paths'])>=37
 print(f'PASS 1.18 additive review: {len(old)} original packages, {len(priorids)} original lesson IDs, {len(new)} new packages, {len(ledger)} chapters, {len(allfigs)} figures, {links} cross-disciplinary links; preserved taxonomy/path/asset prefixes.')

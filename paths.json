@@ -965,6 +965,161 @@
           "courseId": "course-the-history-of-modern-china"
         }
       ]
+    },
+    {
+      "id": "path-automotive-tier-1",
+      "title": "Automotive: Engine Fundamentals",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-auto-how-a-combustion-engine-works"
+        },
+        {
+          "courseId": "course-auto-horsepower-and-torque"
+        },
+        {
+          "courseId": "course-auto-engine-architecture"
+        },
+        {
+          "courseId": "course-auto-engine-airflow"
+        },
+        {
+          "courseId": "course-auto-camshafts-and-valvetrain-engineering"
+        },
+        {
+          "courseId": "course-auto-science-of-automotive-fuel"
+        },
+        {
+          "courseId": "course-auto-engine-cooling-and-lubrication"
+        },
+        {
+          "courseId": "course-auto-building-a-high-performance-engine"
+        }
+      ]
+    },
+    {
+      "id": "path-automotive-tier-2",
+      "title": "Automotive: Forced Induction and Power Adders",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-auto-science-of-turbocharging"
+        },
+        {
+          "courseId": "course-auto-supercharger-engineering"
+        },
+        {
+          "courseId": "course-auto-science-of-nitrous-oxide"
+        },
+        {
+          "courseId": "course-auto-intercooling-and-charge-air-management"
+        },
+        {
+          "courseId": "course-auto-advanced-forced-induction"
+        }
+      ]
+    },
+    {
+      "id": "path-automotive-tier-3",
+      "title": "Automotive: Engine Tuning and Management",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-auto-understanding-the-ecu"
+        },
+        {
+          "courseId": "course-auto-fuel-mapping"
+        },
+        {
+          "courseId": "course-auto-ignition-timing"
+        },
+        {
+          "courseId": "course-auto-boost-control-and-management"
+        },
+        {
+          "courseId": "course-auto-automotive-sensors"
+        },
+        {
+          "courseId": "course-auto-reading-a-dyno-graph"
+        },
+        {
+          "courseId": "course-auto-automotive-datalogging"
+        },
+        {
+          "courseId": "course-auto-standalone-engine-management"
+        },
+        {
+          "courseId": "course-auto-science-of-engine-failure"
+        }
+      ]
+    },
+    {
+      "id": "path-automotive-tier-4",
+      "title": "Automotive: Vehicle Performance Engineering",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-auto-transmission-engineering-and-gear-ratios"
+        },
+        {
+          "courseId": "course-auto-differentials-and-drivetrain-systems"
+        },
+        {
+          "courseId": "course-auto-physics-of-vehicle-acceleration"
+        },
+        {
+          "courseId": "course-auto-tire-engineering-and-traction"
+        },
+        {
+          "courseId": "course-auto-suspension-geometry-and-vehicle-handling"
+        },
+        {
+          "courseId": "course-auto-automotive-aerodynamics-and-downforce"
+        },
+        {
+          "courseId": "course-auto-braking-systems-and-thermal-management"
+        },
+        {
+          "courseId": "course-auto-weight-distribution-and-weight-transfer"
+        },
+        {
+          "courseId": "course-auto-drag-racing-engineering"
+        },
+        {
+          "courseId": "course-auto-circuit-racing-engineering"
+        }
+      ]
+    },
+    {
+      "id": "path-automotive-tier-5",
+      "title": "Automotive: Legendary Performance Engines",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-auto-toyota-2jz-gte"
+        },
+        {
+          "courseId": "course-auto-nissan-rb26dett"
+        },
+        {
+          "courseId": "course-auto-gm-ls-and-lt-engines"
+        },
+        {
+          "courseId": "course-auto-honda-k-and-b-series"
+        },
+        {
+          "courseId": "course-auto-mazda-rotary-engines"
+        },
+        {
+          "courseId": "course-auto-hemi-and-hellcat"
+        },
+        {
+          "courseId": "course-auto-ford-coyote-v8"
+        },
+        {
+          "courseId": "course-auto-bmw-b58-and-s58"
+        }
+      ]
     }
   ]
 }

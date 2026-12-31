@@ -1,0 +1,119 @@
+{
+  "id": "course-auto-nissan-rb26dett",
+  "title": "Nissan RB26DETT",
+  "description": "The Skyline GT-R powertrain, torque distribution and documented competition variants.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-nissan-rb26dett"
+  ],
+  "cover": "shared-assets/auto-legend-rb-points.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 9,
+  "wordCount": 1718,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-nissan-rb26dett-001",
+      "title": "The R32 GT-R and the engineering of an integrated powertrain",
+      "lessonIds": [
+        "lesson-auto-nissan-rb26dett-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-nissan-rb26dett-002",
+      "title": "When the same engine family serves different missions",
+      "lessonIds": [
+        "lesson-auto-nissan-rb26dett-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-nissan-rb26dett-001",
+      "title": "The R32 GT-R and the engineering of an integrated powertrain",
+      "markdown": "courses/auto-nissan-rb26dett/lessons/001.md",
+      "sourceIds": [
+        "source-auto-nissan-rb26dett-001-1",
+        "source-auto-nissan-rb26dett-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-nissan-rb26dett",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-auto-differentials-and-drivetrain-systems",
+          "lessonId": "lesson-auto-differentials-and-drivetrain-systems-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-nissan-rb26dett-002",
+      "title": "When the same engine family serves different missions",
+      "markdown": "courses/auto-nissan-rb26dett/lessons/002.md",
+      "sourceIds": [
+        "source-auto-nissan-rb26dett-002-1",
+        "source-auto-nissan-rb26dett-002-2",
+        "source-auto-nissan-rb26dett-002-3",
+        "source-auto-nissan-rb26dett-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-nissan-rb26dett",
+      "related": [
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-auto-differentials-and-drivetrain-systems",
+          "lessonId": "lesson-auto-differentials-and-drivetrain-systems-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-robotics-and-automation",
+    "course-auto-differentials-and-drivetrain-systems",
+    "course-materials-science",
+    "course-structural-engineering"
+  ],
+  "assets": [
+    "shared-assets/auto-legend-rb-points.png",
+    "shared-assets/auto-legend-rb-drivetrain.png",
+    "shared-assets/auto-legend-rb-specific.png",
+    "shared-assets/auto-legend-rb-history.png"
+  ],
+  "sources": "courses/auto-nissan-rb26dett/sources.json",
+  "quizzes": "courses/auto-nissan-rb26dett/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "course-auto-differentials-and-drivetrain-systems",
+  "title": "Differentials and Drivetrain Systems",
+  "description": "Wheel-speed differences, drive torque distribution and traction.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-differentials-and-drivetrain-systems"
+  ],
+  "cover": "shared-assets/auto-dyn-diff-01-architecture.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1958,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-differentials-and-drivetrain-systems-001",
+      "title": "Two wheels that need different speeds",
+      "lessonIds": [
+        "lesson-auto-differentials-and-drivetrain-systems-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-differentials-and-drivetrain-systems-002",
+      "title": "Power paths to four contact patches",
+      "lessonIds": [
+        "lesson-auto-differentials-and-drivetrain-systems-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-differentials-and-drivetrain-systems-001",
+      "title": "Two wheels that need different speeds",
+      "markdown": "courses/auto-differentials-and-drivetrain-systems/lessons/001.md",
+      "sourceIds": [
+        "source-auto-differentials-and-drivetrain-systems-001-1",
+        "source-auto-differentials-and-drivetrain-systems-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-differentials-and-drivetrain-systems",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-auto-nissan-rb26dett",
+          "lessonId": "lesson-auto-nissan-rb26dett-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-differentials-and-drivetrain-systems-002",
+      "title": "Power paths to four contact patches",
+      "markdown": "courses/auto-differentials-and-drivetrain-systems/lessons/002.md",
+      "sourceIds": [
+        "source-auto-differentials-and-drivetrain-systems-002-1",
+        "source-auto-differentials-and-drivetrain-systems-002-2",
+        "source-auto-differentials-and-drivetrain-systems-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-differentials-and-drivetrain-systems",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-auto-nissan-rb26dett",
+          "lessonId": "lesson-auto-nissan-rb26dett-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-structural-engineering",
+    "course-auto-nissan-rb26dett",
+    "course-robotics-and-automation"
+  ],
+  "assets": [
+    "shared-assets/auto-dyn-diff-01-architecture.png",
+    "shared-assets/auto-dyn-diff-01-torque.png",
+    "shared-assets/auto-dyn-diff-02-drive.png",
+    "shared-assets/auto-dyn-diff-02-control.png"
+  ],
+  "sources": "courses/auto-differentials-and-drivetrain-systems/sources.json",
+  "quizzes": "courses/auto-differentials-and-drivetrain-systems/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

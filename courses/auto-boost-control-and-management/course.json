@@ -1,0 +1,123 @@
+{
+  "id": "course-auto-boost-control-and-management",
+  "title": "Boost Control and Management",
+  "description": "Pressure regulation, actuator feedback, response and operating limits.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-boost-control-and-management"
+  ],
+  "cover": "shared-assets/auto-control-boost-01-actuators.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2064,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-boost-control-and-management-001",
+      "title": "Boost pressure, wastegates and the turbocharger energy balance",
+      "lessonIds": [
+        "lesson-auto-boost-control-and-management-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-boost-control-and-management-002",
+      "title": "Open-loop commands, feedback and supervisory boost limits",
+      "lessonIds": [
+        "lesson-auto-boost-control-and-management-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-boost-control-and-management-001",
+      "title": "Boost pressure, wastegates and the turbocharger energy balance",
+      "markdown": "courses/auto-boost-control-and-management/lessons/001.md",
+      "sourceIds": [
+        "source-auto-boost-control-and-management-001-1",
+        "source-auto-boost-control-and-management-001-2",
+        "source-auto-boost-control-and-management-001-3",
+        "source-auto-boost-control-and-management-001-4",
+        "source-auto-boost-control-and-management-001-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-boost-control-and-management",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-science-of-turbocharging",
+          "lessonId": "lesson-auto-science-of-turbocharging-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-boost-control-and-management-002",
+      "title": "Open-loop commands, feedback and supervisory boost limits",
+      "markdown": "courses/auto-boost-control-and-management/lessons/002.md",
+      "sourceIds": [
+        "source-auto-boost-control-and-management-002-1",
+        "source-auto-boost-control-and-management-002-2",
+        "source-auto-boost-control-and-management-002-3",
+        "source-auto-boost-control-and-management-002-4",
+        "source-auto-boost-control-and-management-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-boost-control-and-management",
+      "related": [
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-auto-science-of-turbocharging",
+          "lessonId": "lesson-auto-science-of-turbocharging-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-automation",
+    "course-thermodynamics",
+    "course-auto-science-of-turbocharging",
+    "course-aerodynamics",
+    "course-jet-engines"
+  ],
+  "assets": [
+    "shared-assets/auto-control-boost-01-actuators.png",
+    "shared-assets/auto-control-boost-01-energy.png",
+    "shared-assets/auto-control-boost-02-response.png",
+    "shared-assets/auto-control-boost-02-envelope.png"
+  ],
+  "sources": "courses/auto-boost-control-and-management/sources.json",
+  "quizzes": "courses/auto-boost-control-and-management/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

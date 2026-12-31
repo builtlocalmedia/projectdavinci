@@ -1,0 +1,120 @@
+{
+  "id": "course-auto-toyota-2jz-gte",
+  "title": "Toyota 2JZ-GTE",
+  "description": "The A80 Supra's straight-six, factory variants and sequential induction.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-toyota-2jz-gte"
+  ],
+  "cover": "shared-assets/auto-legend-2jz-six.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 9,
+  "wordCount": 1787,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-toyota-2jz-gte-001",
+      "title": "The A80 Supra and the architecture of its straight-six",
+      "lessonIds": [
+        "lesson-auto-toyota-2jz-gte-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-toyota-2jz-gte-002",
+      "title": "Sequential boost, pressure and the limits of reputation",
+      "lessonIds": [
+        "lesson-auto-toyota-2jz-gte-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-toyota-2jz-gte-001",
+      "title": "The A80 Supra and the architecture of its straight-six",
+      "markdown": "courses/auto-toyota-2jz-gte/lessons/001.md",
+      "sourceIds": [
+        "source-auto-toyota-2jz-gte-001-1",
+        "source-auto-toyota-2jz-gte-001-2",
+        "source-auto-toyota-2jz-gte-001-3",
+        "source-auto-toyota-2jz-gte-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-toyota-2jz-gte",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-auto-advanced-forced-induction",
+          "lessonId": "lesson-auto-advanced-forced-induction-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-toyota-2jz-gte-002",
+      "title": "Sequential boost, pressure and the limits of reputation",
+      "markdown": "courses/auto-toyota-2jz-gte/lessons/002.md",
+      "sourceIds": [
+        "source-auto-toyota-2jz-gte-002-1",
+        "source-auto-toyota-2jz-gte-002-2",
+        "source-auto-toyota-2jz-gte-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-toyota-2jz-gte",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-auto-advanced-forced-induction",
+          "lessonId": "lesson-auto-advanced-forced-induction-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-materials-science",
+    "course-auto-advanced-forced-induction",
+    "course-thermodynamics",
+    "course-aerodynamics"
+  ],
+  "assets": [
+    "shared-assets/auto-legend-2jz-six.png",
+    "shared-assets/auto-legend-2jz-power.png",
+    "shared-assets/auto-legend-2jz-sequential.png",
+    "shared-assets/auto-legend-2jz-density.png"
+  ],
+  "sources": "courses/auto-toyota-2jz-gte/sources.json",
+  "quizzes": "courses/auto-toyota-2jz-gte/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

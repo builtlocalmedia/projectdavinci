@@ -1,0 +1,121 @@
+{
+  "id": "course-auto-understanding-the-ecu",
+  "title": "Understanding the ECU",
+  "description": "Real-time control, sensors, actuators and protective feedback.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-understanding-the-ecu"
+  ],
+  "cover": "shared-assets/auto-control-ecu-01-flow.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2034,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-understanding-the-ecu-001",
+      "title": "The engine control unit as a real-time physical controller",
+      "lessonIds": [
+        "lesson-auto-understanding-the-ecu-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-understanding-the-ecu-002",
+      "title": "Maps, models, timing and diagnostics inside the ECU",
+      "lessonIds": [
+        "lesson-auto-understanding-the-ecu-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-understanding-the-ecu-001",
+      "title": "The engine control unit as a real-time physical controller",
+      "markdown": "courses/auto-understanding-the-ecu/lessons/001.md",
+      "sourceIds": [
+        "source-auto-understanding-the-ecu-001-1",
+        "source-auto-understanding-the-ecu-001-2",
+        "source-auto-understanding-the-ecu-001-3",
+        "source-auto-understanding-the-ecu-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-understanding-the-ecu",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-auto-automotive-sensors",
+          "lessonId": "lesson-auto-automotive-sensors-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-understanding-the-ecu-002",
+      "title": "Maps, models, timing and diagnostics inside the ECU",
+      "markdown": "courses/auto-understanding-the-ecu/lessons/002.md",
+      "sourceIds": [
+        "source-auto-understanding-the-ecu-002-1",
+        "source-auto-understanding-the-ecu-002-2",
+        "source-auto-understanding-the-ecu-002-3",
+        "source-auto-understanding-the-ecu-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-understanding-the-ecu",
+      "related": [
+        {
+          "courseId": "course-robotics-and-physical-ai",
+          "lessonId": "lesson-robotics-and-physical-ai-001"
+        },
+        {
+          "courseId": "course-semiconductor-physics",
+          "lessonId": "lesson-semiconductor-physics-001"
+        },
+        {
+          "courseId": "course-auto-automotive-sensors",
+          "lessonId": "lesson-auto-automotive-sensors-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-automation",
+    "course-electricity-basics",
+    "course-auto-automotive-sensors",
+    "course-robotics-and-physical-ai",
+    "course-semiconductor-physics"
+  ],
+  "assets": [
+    "shared-assets/auto-control-ecu-01-flow.png",
+    "shared-assets/auto-control-ecu-01-priority.png",
+    "shared-assets/auto-control-ecu-02-structure.png",
+    "shared-assets/auto-control-ecu-02-time.png"
+  ],
+  "sources": "courses/auto-understanding-the-ecu/sources.json",
+  "quizzes": "courses/auto-understanding-the-ecu/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

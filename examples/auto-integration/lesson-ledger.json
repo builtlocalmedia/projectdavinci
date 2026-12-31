@@ -1,0 +1,962 @@
+[
+  {
+    "lessonId": "lesson-auto-how-a-combustion-engine-works-001",
+    "title": "The four-stroke engine: turning hot gas into rotation",
+    "body": "courses/auto-how-a-combustion-engine-works/lessons/001.md",
+    "sha256": "f50a7c441c141c70e248230e0c7da3e52c004c37db1761ce75d82c64a2677d1c",
+    "wordCount": 993,
+    "figures": [
+      "shared-assets/auto-found-cycle.png",
+      "shared-assets/auto-found-crank.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-how-a-combustion-engine-works-002",
+    "title": "Pressure-volume work, compression and the limits of efficiency",
+    "body": "courses/auto-how-a-combustion-engine-works/lessons/002.md",
+    "sha256": "27cfb636c137632bfba7781fca3e101906db90d023c6971e596f4458b3b8d604",
+    "wordCount": 1048,
+    "figures": [
+      "shared-assets/auto-found-pv.png",
+      "shared-assets/auto-found-compression.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-horsepower-and-torque-001",
+    "title": "How rotational work becomes horsepower",
+    "body": "courses/auto-horsepower-and-torque/lessons/001.md",
+    "sha256": "23fa9591523d22ab9af04ffa6f5dc9879caa8aa573580ed45a4dfc58a49ba073",
+    "wordCount": 994,
+    "figures": [
+      "shared-assets/auto-found-lever.png",
+      "shared-assets/auto-found-powercurve.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-horsepower-and-torque-002",
+    "title": "Comparing engine output and what gears actually multiply",
+    "body": "courses/auto-horsepower-and-torque/lessons/002.md",
+    "sha256": "f2f8b55a5d49289d61d125f8724d10fb4ca91ff36e18bfd5d7a28a80e9683f4b",
+    "wordCount": 974,
+    "figures": [
+      "shared-assets/auto-found-bmep.png",
+      "shared-assets/auto-found-gear.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-engine-architecture-001",
+    "title": "Why engines put their cylinders in different arrangements",
+    "body": "courses/auto-engine-architecture/lessons/001.md",
+    "sha256": "c08e837bd3da1ff08798b82edbc4dfb8e715897a5a1530d3d28b4dbaa1e0c986",
+    "wordCount": 1001,
+    "figures": [
+      "shared-assets/auto-found-geometry.png",
+      "shared-assets/auto-found-layouts.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-engine-architecture-002",
+    "title": "Boxer, rotary and crankshaft dynamics: solving vibration and packaging",
+    "body": "courses/auto-engine-architecture/lessons/002.md",
+    "sha256": "5fa1a690666a1d512183ab714ebe85c5db686bd5d36a27d2c9699c6e8820bde8",
+    "wordCount": 1030,
+    "figures": [
+      "shared-assets/auto-found-boxer.png",
+      "shared-assets/auto-found-crankplanes.png"
+    ],
+    "sourceCount": 6
+  },
+  {
+    "lessonId": "lesson-auto-engine-airflow-001",
+    "title": "Why engine breathing begins with mass, not boost or displacement",
+    "body": "courses/auto-engine-airflow/lessons/001.md",
+    "sha256": "7d51a9b89ff05eb0208708c610d9c054882f5d4ac155f279da9870f767071d3f",
+    "wordCount": 967,
+    "figures": [
+      "shared-assets/auto-found-density.png",
+      "shared-assets/auto-found-volumetric.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-engine-airflow-002",
+    "title": "Why intake and exhaust tuning depend on pressure waves",
+    "body": "courses/auto-engine-airflow/lessons/002.md",
+    "sha256": "c2e24e542ad348b7e4524f287ae47002c80f3d22278241a1a2e7d770ac88fd2b",
+    "wordCount": 971,
+    "figures": [
+      "shared-assets/auto-found-waves.png",
+      "shared-assets/auto-found-exchange.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-camshafts-and-valvetrain-engineering-001",
+    "title": "The motion a camshaft prescribes to the valves",
+    "body": "courses/auto-camshafts-and-valvetrain-engineering/lessons/001.md",
+    "sha256": "20d102f5b66f3fcc69055b7f9964c8b7ff30b6e47343ca19326d87e75e8c8e95",
+    "wordCount": 981,
+    "figures": [
+      "shared-assets/auto-found-cam.png",
+      "shared-assets/auto-found-lift.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-camshafts-and-valvetrain-engineering-002",
+    "title": "Valve timing, overlap and the idea behind VTEC",
+    "body": "courses/auto-camshafts-and-valvetrain-engineering/lessons/002.md",
+    "sha256": "327e48bb2e17a63fad1c67ba903c9494818e14d6dbb1290b9698a536f6fa7208",
+    "wordCount": 976,
+    "figures": [
+      "shared-assets/auto-found-overlap.png",
+      "shared-assets/auto-found-phasing.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-science-of-automotive-fuel-001",
+    "title": "Octane, knock and combustion: what the number on the pump means",
+    "body": "courses/auto-science-of-automotive-fuel/lessons/001.md",
+    "sha256": "f2c1c493bc8f6f535bacd3070d6643f4098d7bbfb730698155739b12ff68ebee",
+    "wordCount": 976,
+    "figures": [
+      "shared-assets/auto-found-knock.png",
+      "shared-assets/auto-found-octane.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-science-of-automotive-fuel-002",
+    "title": "Gasoline, ethanol and methanol through the lens of chemistry",
+    "body": "courses/auto-science-of-automotive-fuel/lessons/002.md",
+    "sha256": "96b4941b2adf2c67bbf3d3f8d32c948bab2487a5495c1445d0bde6dc91209f51",
+    "wordCount": 981,
+    "figures": [
+      "shared-assets/auto-found-stoich.png",
+      "shared-assets/auto-found-fuelenergy.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-engine-cooling-and-lubrication-001",
+    "title": "Cooling a heat engine without making it too cold",
+    "body": "courses/auto-engine-cooling-and-lubrication/lessons/001.md",
+    "sha256": "75d0013ad05873899273edb06a42c4a753cf4156b32db69516e3c367d9f48b6e",
+    "wordCount": 976,
+    "figures": [
+      "shared-assets/auto-found-thermalpaths.png",
+      "shared-assets/auto-found-coolant.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-engine-cooling-and-lubrication-002",
+    "title": "Oil films, bearings and why pressure is not the whole story",
+    "body": "courses/auto-engine-cooling-and-lubrication/lessons/002.md",
+    "sha256": "45c8fd7611dcc7cfd79371922e3cd74ba6024c362d208c6a8af99f80f5561d8e",
+    "wordCount": 989,
+    "figures": [
+      "shared-assets/auto-found-bearing.png",
+      "shared-assets/auto-found-oilloop.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-building-a-high-performance-engine-001",
+    "title": "The mechanical loads behind a forged performance engine",
+    "body": "courses/auto-building-a-high-performance-engine/lessons/001.md",
+    "sha256": "f100d1f0651d0ac69d0aca6c2ccc8795e7878dbe74657e18bda3dcf6dc4357f2",
+    "wordCount": 978,
+    "figures": [
+      "shared-assets/auto-found-loadpath.png",
+      "shared-assets/auto-found-inertia.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-building-a-high-performance-engine-002",
+    "title": "Compression, clearances and validation: why the engine is an assembly",
+    "body": "courses/auto-building-a-high-performance-engine/lessons/002.md",
+    "sha256": "877d7c4962a24cbd144cbc34feeaba36cece976c81eb2baa0a708ccffb67432b",
+    "wordCount": 1017,
+    "figures": [
+      "shared-assets/auto-found-clearance.png",
+      "shared-assets/auto-found-thermalexp.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-science-of-turbocharging-001",
+    "title": "Where a turbocharger finds energy to compress the intake air",
+    "body": "courses/auto-science-of-turbocharging/lessons/001.md",
+    "sha256": "0345383a753c263af9b2b4fe686e7fa8824df4b3a444231e38f43fb34eec59a9",
+    "wordCount": 1008,
+    "figures": [
+      "shared-assets/auto-found-turbo.png",
+      "shared-assets/auto-found-pressure.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-science-of-turbocharging-002",
+    "title": "Understanding a compressor map without treating it as a horsepower promise",
+    "body": "courses/auto-science-of-turbocharging/lessons/002.md",
+    "sha256": "bd4fa9021d111da822fd6a548b71e7224301c5e7f641fc74e9dee27a6c014322",
+    "wordCount": 994,
+    "figures": [
+      "shared-assets/auto-found-map.png",
+      "shared-assets/auto-found-compressheat.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-supercharger-engineering-001",
+    "title": "Roots, twin-screw and centrifugal compressors: three different ways to move air",
+    "body": "courses/auto-supercharger-engineering/lessons/001.md",
+    "sha256": "1bd9a1de760b73c9f89c18514d2798c0d0e901c94dcde50896fc03a268e81a7c",
+    "wordCount": 969,
+    "figures": [
+      "shared-assets/auto-found-blowers.png",
+      "shared-assets/auto-found-centrifugal.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-supercharger-engineering-002",
+    "title": "The mechanical cost of boost and how to read net output",
+    "body": "courses/auto-supercharger-engineering/lessons/002.md",
+    "sha256": "ec7ad7c8cf1459588619ea8dea91bcbfca2048feae414fd9eef465bdc0e06974",
+    "wordCount": 995,
+    "figures": [
+      "shared-assets/auto-found-superenergy.png",
+      "shared-assets/auto-found-supernet.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-science-of-nitrous-oxide-001",
+    "title": "Why nitrous oxide changes what an engine can burn",
+    "body": "courses/auto-science-of-nitrous-oxide/lessons/001.md",
+    "sha256": "65aa8abf49a224fed8f69c3676cdb0c3e66c89d47f06a64e331348a84eae1029",
+    "wordCount": 1071,
+    "figures": [
+      "shared-assets/auto-control-nitrous-01-chemistry.png",
+      "shared-assets/auto-control-nitrous-01-fraction.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-science-of-nitrous-oxide-002",
+    "title": "Nitrous system categories and the limits of added oxygen",
+    "body": "courses/auto-science-of-nitrous-oxide/lessons/002.md",
+    "sha256": "2b4bdbbe57c65f0110d7ad3035b78026f20c0c3ce80970f88e213a2206e5f8df",
+    "wordCount": 1082,
+    "figures": [
+      "shared-assets/auto-control-nitrous-02-system.png",
+      "shared-assets/auto-control-nitrous-02-chain.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-intercooling-and-charge-air-management-001",
+    "title": "Why compressing intake air creates a thermal problem",
+    "body": "courses/auto-intercooling-and-charge-air-management/lessons/001.md",
+    "sha256": "283ce8557b306d8713a0ef851fff716556b5eb7a74b0f1f873c37a687e6a9033",
+    "wordCount": 998,
+    "figures": [
+      "shared-assets/auto-control-intercool-01-temp.png",
+      "shared-assets/auto-control-intercool-01-density.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-intercooling-and-charge-air-management-002",
+    "title": "Heat exchangers, pressure drop and repeated engine loading",
+    "body": "courses/auto-intercooling-and-charge-air-management/lessons/002.md",
+    "sha256": "71d63d9e45e3e387b2c0e6caf6176df549446b8746d584bc54bf468e53459580",
+    "wordCount": 1095,
+    "figures": [
+      "shared-assets/auto-control-intercool-02-layout.png",
+      "shared-assets/auto-control-intercool-02-soak.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-advanced-forced-induction-001",
+    "title": "Parallel, sequential and two-stage compression architectures",
+    "body": "courses/auto-advanced-forced-induction/lessons/001.md",
+    "sha256": "f94d28e941c189bf2342349d1d53be87338d093ceab67422518356a0fb767f23",
+    "wordCount": 969,
+    "figures": [
+      "shared-assets/auto-control-advanced-01-types.png",
+      "shared-assets/auto-control-advanced-01-ratio.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-advanced-forced-induction-002",
+    "title": "Twincharging and the engineering trade-offs of multiple compressors",
+    "body": "courses/auto-advanced-forced-induction/lessons/002.md",
+    "sha256": "a5d74064f8a00de7c0f98865f7cbcfb132e0752d11d51e3d39b2108a85ab1598",
+    "wordCount": 952,
+    "figures": [
+      "shared-assets/auto-control-advanced-02-twincharge.png",
+      "shared-assets/auto-control-advanced-02-cost.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-understanding-the-ecu-001",
+    "title": "The engine control unit as a real-time physical controller",
+    "body": "courses/auto-understanding-the-ecu/lessons/001.md",
+    "sha256": "6bda8485939282ef6009148d75667b5feadcb44b8cafe830413f238c781da983",
+    "wordCount": 1019,
+    "figures": [
+      "shared-assets/auto-control-ecu-01-flow.png",
+      "shared-assets/auto-control-ecu-01-priority.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-understanding-the-ecu-002",
+    "title": "Maps, models, timing and diagnostics inside the ECU",
+    "body": "courses/auto-understanding-the-ecu/lessons/002.md",
+    "sha256": "44ca1d5273300f2dc75901bb9b5a852c86e7150207d7c09bbe6f4ce54bb742f6",
+    "wordCount": 1015,
+    "figures": [
+      "shared-assets/auto-control-ecu-02-structure.png",
+      "shared-assets/auto-control-ecu-02-time.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-fuel-mapping-001",
+    "title": "Air-fuel ratio, lambda and the chemistry underlying fuel maps",
+    "body": "courses/auto-fuel-mapping/lessons/001.md",
+    "sha256": "c6c4b38de24475ac989710135e9ec8e735cf284887e2cf6c676212b1e387a00e",
+    "wordCount": 954,
+    "figures": [
+      "shared-assets/auto-control-fuel-01-stoich.png",
+      "shared-assets/auto-control-fuel-01-lambda.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-fuel-mapping-002",
+    "title": "Feedforward fuel models, feedback and fuel trims",
+    "body": "courses/auto-fuel-mapping/lessons/002.md",
+    "sha256": "d26dc2357aea8842f000e985d2a0dd4a56c3e05bdb8a466616ac2072a550d94a",
+    "wordCount": 1046,
+    "figures": [
+      "shared-assets/auto-control-fuel-02-loop.png",
+      "shared-assets/auto-control-fuel-02-trim.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-ignition-timing-001",
+    "title": "Combustion phasing and why ignition timing changes torque",
+    "body": "courses/auto-ignition-timing/lessons/001.md",
+    "sha256": "aa9a1a397ec7f25ed4afb3c3563a97e6a75146f6ac97ca0b69810b8c25df00b0",
+    "wordCount": 963,
+    "figures": [
+      "shared-assets/auto-control-ignition-01-states.png",
+      "shared-assets/auto-control-ignition-01-torque.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-ignition-timing-002",
+    "title": "Knock, pre-ignition and the limits of electronic protection",
+    "body": "courses/auto-ignition-timing/lessons/002.md",
+    "sha256": "00367394c2fdacc9fb0ab89ec810083b225ba17d1939bc6dd5b361baeeb0341e",
+    "wordCount": 1001,
+    "figures": [
+      "shared-assets/auto-control-ignition-02-phenomena.png",
+      "shared-assets/auto-control-ignition-02-signals.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-boost-control-and-management-001",
+    "title": "Boost pressure, wastegates and the turbocharger energy balance",
+    "body": "courses/auto-boost-control-and-management/lessons/001.md",
+    "sha256": "92b244f000270c7fabd2b8b727521a4387d79ad16df9556f86a7e9cf97cb3ebc",
+    "wordCount": 1019,
+    "figures": [
+      "shared-assets/auto-control-boost-01-actuators.png",
+      "shared-assets/auto-control-boost-01-energy.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-boost-control-and-management-002",
+    "title": "Open-loop commands, feedback and supervisory boost limits",
+    "body": "courses/auto-boost-control-and-management/lessons/002.md",
+    "sha256": "01ba6105418392d4ef8d06f15e8093e868706417c34a40e61d0f2e118ade0c58",
+    "wordCount": 1045,
+    "figures": [
+      "shared-assets/auto-control-boost-02-response.png",
+      "shared-assets/auto-control-boost-02-envelope.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-automotive-sensors-001",
+    "title": "How an engine senses airflow, pressure, temperature and position",
+    "body": "courses/auto-automotive-sensors/lessons/001.md",
+    "sha256": "27370f54fbca36f3002a19d77aa8c0f62a9ab1fa567dd93f204c4ebc3ed92221",
+    "wordCount": 985,
+    "figures": [
+      "shared-assets/auto-control-sensors-01-instruments.png",
+      "shared-assets/auto-control-sensors-01-density.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-automotive-sensors-002",
+    "title": "Exhaust sensing, knock detection and uncertainty in engine measurements",
+    "body": "courses/auto-automotive-sensors/lessons/002.md",
+    "sha256": "75a74960159bbebea0b47d3a95aaccb1b42a0a833aec78b06c5606da7db77175",
+    "wordCount": 994,
+    "figures": [
+      "shared-assets/auto-control-sensors-02-signal.png",
+      "shared-assets/auto-control-sensors-02-diagnostics.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-reading-a-dyno-graph-001",
+    "title": "What a dynamometer measures and how torque becomes power",
+    "body": "courses/auto-reading-a-dyno-graph/lessons/001.md",
+    "sha256": "519871817476e8f6a67bb78db0812ada85f724511f168d3838b04acfeadcacac",
+    "wordCount": 950,
+    "figures": [
+      "shared-assets/auto-control-dyno-01-curves.png",
+      "shared-assets/auto-control-dyno-01-method.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-reading-a-dyno-graph-002",
+    "title": "Wheel power, engine ratings and honest performance comparisons",
+    "body": "courses/auto-reading-a-dyno-graph/lessons/002.md",
+    "sha256": "d728e5df8cc6a1964b3b2a34bb1fad7b1fa901023229fbc5181e8112d4886451",
+    "wordCount": 997,
+    "figures": [
+      "shared-assets/auto-control-dyno-02-boundaries.png",
+      "shared-assets/auto-control-dyno-02-repeat.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-automotive-datalogging-001",
+    "title": "Sampling, channels and the information limits of telemetry",
+    "body": "courses/auto-automotive-datalogging/lessons/001.md",
+    "sha256": "d8ce21ead0caa4ed16134e18bf2e334d6e82231688ce279ae51737a7c15affa1",
+    "wordCount": 990,
+    "figures": [
+      "shared-assets/auto-control-logs-01-metadata.png",
+      "shared-assets/auto-control-logs-01-alias.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-automotive-datalogging-002",
+    "title": "Interpreting engine logs without mistaking correlation for causation",
+    "body": "courses/auto-automotive-datalogging/lessons/002.md",
+    "sha256": "a062e6054c1f5b14c2b330724002ffb3642eeffe8b8ddef5e1c067f32664ae18",
+    "wordCount": 1071,
+    "figures": [
+      "shared-assets/auto-control-logs-02-lag.png",
+      "shared-assets/auto-control-logs-02-causal.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-auto-standalone-engine-management-001",
+    "title": "A computer that must keep up with combustion",
+    "body": "courses/auto-standalone-engine-management/lessons/001.md",
+    "sha256": "b35fec26ad2a68064da918ce29b22b802d9b60cef1e80403a3d5f1eb9bacbb33",
+    "wordCount": 1013,
+    "figures": [
+      "shared-assets/auto-dyn-ecu-01-time.png",
+      "shared-assets/auto-dyn-ecu-01-loop.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-standalone-engine-management-002",
+    "title": "The difficult part is integration and verification",
+    "body": "courses/auto-standalone-engine-management/lessons/002.md",
+    "sha256": "8803fee2c769424da60ed008c2f7b0c39cd240e85d774e6b2e3f17c2bc167100",
+    "wordCount": 1012,
+    "figures": [
+      "shared-assets/auto-dyn-ecu-02-architecture.png",
+      "shared-assets/auto-dyn-ecu-02-validation.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-science-of-engine-failure-001",
+    "title": "How force, heat and time break an engine",
+    "body": "courses/auto-science-of-engine-failure/lessons/001.md",
+    "sha256": "0253aed9ab1dff598f4c7b58828b2f87824be54f97effc91f946cfb2394fa0d7",
+    "wordCount": 961,
+    "figures": [
+      "shared-assets/auto-dyn-fail-01-combustion.png",
+      "shared-assets/auto-dyn-fail-01-load.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-science-of-engine-failure-002",
+    "title": "Read the evidence, not merely the broken part",
+    "body": "courses/auto-science-of-engine-failure/lessons/002.md",
+    "sha256": "4abe0965bba9e79cbbfba7826c9fa1ebe4766ab6cbc6d88ccebb0400a13c3cc7",
+    "wordCount": 987,
+    "figures": [
+      "shared-assets/auto-dyn-fail-02-oil.png",
+      "shared-assets/auto-dyn-fail-02-evidence.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-transmission-engineering-and-gear-ratios-001",
+    "title": "Why a transmission trades speed for force",
+    "body": "courses/auto-transmission-engineering-and-gear-ratios/lessons/001.md",
+    "sha256": "fe8d210590df1145184e045478fbee944a72e720668e2d60033f224d70516df3",
+    "wordCount": 982,
+    "figures": [
+      "shared-assets/auto-dyn-gear-01-path.png",
+      "shared-assets/auto-dyn-gear-01-force.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-transmission-engineering-and-gear-ratios-002",
+    "title": "Manual, automatic, and dual-clutch transmissions",
+    "body": "courses/auto-transmission-engineering-and-gear-ratios/lessons/002.md",
+    "sha256": "5f18797135401c1312cfe538511a3270ca67730a81f0695d08e550326998c2a2",
+    "wordCount": 1002,
+    "figures": [
+      "shared-assets/auto-dyn-gear-02-speed.png",
+      "shared-assets/auto-dyn-gear-02-types.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-differentials-and-drivetrain-systems-001",
+    "title": "Two wheels that need different speeds",
+    "body": "courses/auto-differentials-and-drivetrain-systems/lessons/001.md",
+    "sha256": "a4b2515bf12b39aac9f937c7597eb200e3c540c6b7faa61be4b9e60ec84945be",
+    "wordCount": 972,
+    "figures": [
+      "shared-assets/auto-dyn-diff-01-architecture.png",
+      "shared-assets/auto-dyn-diff-01-torque.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-differentials-and-drivetrain-systems-002",
+    "title": "Power paths to four contact patches",
+    "body": "courses/auto-differentials-and-drivetrain-systems/lessons/002.md",
+    "sha256": "ec66eed9dac47d40ce99edaa85d09e00f5a6acd54bc2a5e5fefeb2ecc5f9ed00",
+    "wordCount": 986,
+    "figures": [
+      "shared-assets/auto-dyn-diff-02-drive.png",
+      "shared-assets/auto-dyn-diff-02-control.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-physics-of-vehicle-acceleration-001",
+    "title": "Why horsepower alone does not determine acceleration",
+    "body": "courses/auto-physics-of-vehicle-acceleration/lessons/001.md",
+    "sha256": "3dfcdcadf2242cc9674be67958fbb889467b8de1652d21ddd0f0beb2ce525db4",
+    "wordCount": 989,
+    "figures": [
+      "shared-assets/auto-dyn-acc-01-accel.png",
+      "shared-assets/auto-dyn-acc-01-limit.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-physics-of-vehicle-acceleration-002",
+    "title": "Energy, resistance, and why speed becomes expensive",
+    "body": "courses/auto-physics-of-vehicle-acceleration/lessons/002.md",
+    "sha256": "513d45d618d664f38dad620643db3ed905e7ac30574b5e1afb860cbd2428230c",
+    "wordCount": 984,
+    "figures": [
+      "shared-assets/auto-dyn-acc-02-energy.png",
+      "shared-assets/auto-dyn-acc-02-roadload.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-tire-engineering-and-traction-001",
+    "title": "The contact patch is the final actuator",
+    "body": "courses/auto-tire-engineering-and-traction/lessons/001.md",
+    "sha256": "e5427cf68d6ed1c17fffeb3e6c42f00c9f9c4663453ca2978810f8122ae20795",
+    "wordCount": 943,
+    "figures": [
+      "shared-assets/auto-dyn-tire-01-slip.png",
+      "shared-assets/auto-dyn-tire-01-envelope.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-tire-engineering-and-traction-002",
+    "title": "Why more load and wider tires do not guarantee more grip",
+    "body": "courses/auto-tire-engineering-and-traction/lessons/002.md",
+    "sha256": "398eeed9af1e230dbe8103d723ded44c6b18d7db5685b68fa1b3a9976783e0d4",
+    "wordCount": 965,
+    "figures": [
+      "shared-assets/auto-dyn-tire-02-construction.png",
+      "shared-assets/auto-dyn-tire-02-load.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-suspension-geometry-and-vehicle-handling-001",
+    "title": "Guide the wheel, not just the body",
+    "body": "courses/auto-suspension-geometry-and-vehicle-handling/lessons/001.md",
+    "sha256": "b95489bb82ee6a57834a16e90975412053361c02995463da93b604784d26baf3",
+    "wordCount": 1006,
+    "figures": [
+      "shared-assets/auto-dyn-susp-01-links.png",
+      "shared-assets/auto-dyn-susp-01-angles.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-suspension-geometry-and-vehicle-handling-002",
+    "title": "Springs, dampers, ride and directional response",
+    "body": "courses/auto-suspension-geometry-and-vehicle-handling/lessons/002.md",
+    "sha256": "e68a13e5088e9e67a7d1863e8ad6c2571376f2b0de67c3caebc5b39adf91e622",
+    "wordCount": 933,
+    "figures": [
+      "shared-assets/auto-dyn-susp-02-rate.png",
+      "shared-assets/auto-dyn-susp-02-osc.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-automotive-aerodynamics-and-downforce-001",
+    "title": "The air becomes a major load",
+    "body": "courses/auto-automotive-aerodynamics-and-downforce/lessons/001.md",
+    "sha256": "ae532a0ea3e3f3ac2728154d68438be87f8fe9fecfb3ca8421c02d079852fa61",
+    "wordCount": 933,
+    "figures": [
+      "shared-assets/auto-dyn-aero-01-square.png",
+      "shared-assets/auto-dyn-aero-01-power.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-automotive-aerodynamics-and-downforce-002",
+    "title": "When body shape is part of the suspension",
+    "body": "courses/auto-automotive-aerodynamics-and-downforce/lessons/002.md",
+    "sha256": "38049a0490fc4343f726bbffcb528cd81e48062767d5db12c397c2668245ff8b",
+    "wordCount": 932,
+    "figures": [
+      "shared-assets/auto-dyn-aero-02-devices.png",
+      "shared-assets/auto-dyn-aero-02-porsche.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-braking-systems-and-thermal-management-001",
+    "title": "Stopping is an energy conversion problem",
+    "body": "courses/auto-braking-systems-and-thermal-management/lessons/001.md",
+    "sha256": "5e19aee825352f6e65531a74ffad3117f68944ebde6a956cef7a1eec51b0f403",
+    "wordCount": 921,
+    "figures": [
+      "shared-assets/auto-dyn-brake-01-path.png",
+      "shared-assets/auto-dyn-brake-01-energy.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-braking-systems-and-thermal-management-002",
+    "title": "Heat, fade and repeatability",
+    "body": "courses/auto-braking-systems-and-thermal-management/lessons/002.md",
+    "sha256": "fe6138e8b42117cd580fcd2a5c79ac84eade4dcf4ccc295481cfd0fbff9131ac",
+    "wordCount": 965,
+    "figures": [
+      "shared-assets/auto-dyn-brake-02-temp.png",
+      "shared-assets/auto-dyn-brake-02-fade.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-weight-distribution-and-weight-transfer-001",
+    "title": "The car's weight stays, but its axle loads change",
+    "body": "courses/auto-weight-distribution-and-weight-transfer/lessons/001.md",
+    "sha256": "ad30ef62e95edda31f409dae12d6462554500a13226d65740a5632286021834d",
+    "wordCount": 939,
+    "figures": [
+      "shared-assets/auto-dyn-load-01-lever.png",
+      "shared-assets/auto-dyn-load-01-frontrear.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-weight-distribution-and-weight-transfer-002",
+    "title": "Lateral load transfer and the four-tire balance",
+    "body": "courses/auto-weight-distribution-and-weight-transfer/lessons/002.md",
+    "sha256": "a6b82f0dc33dd7ca36ab9c0f63b84b8cf315ba35cde887085dc4518804837887",
+    "wordCount": 991,
+    "figures": [
+      "shared-assets/auto-dyn-load-02-transfer.png",
+      "shared-assets/auto-dyn-load-02-grip.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-drag-racing-engineering-001",
+    "title": "Why the quicker car does not always win",
+    "body": "courses/auto-drag-racing-engineering/lessons/001.md",
+    "sha256": "2ad57eb46732bf56be6975ece583de66e2bf6f1738627a93e23c5e879a578661",
+    "wordCount": 887,
+    "figures": [
+      "shared-assets/auto-legend-drag-clock.png",
+      "shared-assets/auto-legend-drag-mass.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-drag-racing-engineering-002",
+    "title": "The transition from traction limited to power limited motion",
+    "body": "courses/auto-drag-racing-engineering/lessons/002.md",
+    "sha256": "a7a069bf9746a031f70c6a60accfd108100c325686e053077b55a0d07399ef21",
+    "wordCount": 876,
+    "figures": [
+      "shared-assets/auto-legend-drag-force.png",
+      "shared-assets/auto-legend-drag-kinetic.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-circuit-racing-engineering-001",
+    "title": "Why circuit racing is more than a power contest",
+    "body": "courses/auto-circuit-racing-engineering/lessons/001.md",
+    "sha256": "ae116b31c635e62695969362a59abff172cf29097de9c22d5dedfcde59f9ca65",
+    "wordCount": 894,
+    "figures": [
+      "shared-assets/auto-legend-circuit-radius.png",
+      "shared-assets/auto-legend-circuit-circle.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-circuit-racing-engineering-002",
+    "title": "Endurance engineering: the fastest sustainable performance",
+    "body": "courses/auto-circuit-racing-engineering/lessons/002.md",
+    "sha256": "f1bf0b4ca0d9dcd31246768202bada5bc01b3dbfdf6a282269738b8104050918",
+    "wordCount": 906,
+    "figures": [
+      "shared-assets/auto-legend-circuit-brakes.png",
+      "shared-assets/auto-legend-circuit-stint.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-toyota-2jz-gte-001",
+    "title": "The A80 Supra and the architecture of its straight-six",
+    "body": "courses/auto-toyota-2jz-gte/lessons/001.md",
+    "sha256": "38b6c8a244ef206224d6c5e722ef315b5490ea263af8fb5971ddf58b294fef52",
+    "wordCount": 895,
+    "figures": [
+      "shared-assets/auto-legend-2jz-six.png",
+      "shared-assets/auto-legend-2jz-power.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-toyota-2jz-gte-002",
+    "title": "Sequential boost, pressure and the limits of reputation",
+    "body": "courses/auto-toyota-2jz-gte/lessons/002.md",
+    "sha256": "d1e6b88bb8a635a2c5c247272ed7c230061e422f08a394efc78913b43cd4c303",
+    "wordCount": 892,
+    "figures": [
+      "shared-assets/auto-legend-2jz-sequential.png",
+      "shared-assets/auto-legend-2jz-density.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-nissan-rb26dett-001",
+    "title": "The R32 GT-R and the engineering of an integrated powertrain",
+    "body": "courses/auto-nissan-rb26dett/lessons/001.md",
+    "sha256": "8cacaf5cb80d177d7ef7537bc64b20ac0386b2c580cc4546a41173bcee09bdf4",
+    "wordCount": 841,
+    "figures": [
+      "shared-assets/auto-legend-rb-points.png",
+      "shared-assets/auto-legend-rb-drivetrain.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-nissan-rb26dett-002",
+    "title": "When the same engine family serves different missions",
+    "body": "courses/auto-nissan-rb26dett/lessons/002.md",
+    "sha256": "887e70374c63547d54bbd4e87ccf1d0d0ba18658ed9f4272c5b65b1a38114e04",
+    "wordCount": 877,
+    "figures": [
+      "shared-assets/auto-legend-rb-specific.png",
+      "shared-assets/auto-legend-rb-history.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-gm-ls-and-lt-engines-001",
+    "title": "How the small-block V8 became a compact performance platform",
+    "body": "courses/auto-gm-ls-and-lt-engines/lessons/001.md",
+    "sha256": "84e21eba56e3bce7d20f4cb1396ceffaf388ea814affdc0262ebd3a9fbc506d5",
+    "wordCount": 857,
+    "figures": [
+      "shared-assets/auto-legend-ls-valvetrain.png",
+      "shared-assets/auto-legend-ls-power.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-gm-ls-and-lt-engines-002",
+    "title": "The Generation V LT: combining a familiar architecture with new combustion systems",
+    "body": "courses/auto-gm-ls-and-lt-engines/lessons/002.md",
+    "sha256": "ceae6a5c2b4192e19c00ab90bcc502afa79ee3473f5016d684db92ff373c83b1",
+    "wordCount": 860,
+    "figures": [
+      "shared-assets/auto-legend-lt-injection.png",
+      "shared-assets/auto-legend-lt-torque.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-honda-k-and-b-series-001",
+    "title": "The B-series and the problem of breathing at high speed",
+    "body": "courses/auto-honda-k-and-b-series/lessons/001.md",
+    "sha256": "a0deef2008466cb6abdad67dbfea2a9513e44748c2b0bac2b4dd20c9a2e8af5e",
+    "wordCount": 871,
+    "figures": [
+      "shared-assets/auto-legend-honda-events.png",
+      "shared-assets/auto-legend-honda-vtec.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-honda-k-and-b-series-002",
+    "title": "What the K-series changed about Honda engine design",
+    "body": "courses/auto-honda-k-and-b-series/lessons/002.md",
+    "sha256": "54888b7fd7df402bb5fd488637688fa6e032333fcd9e7f6d2bad9948f66ef6b4",
+    "wordCount": 865,
+    "figures": [
+      "shared-assets/auto-legend-honda-k-output.png",
+      "shared-assets/auto-legend-honda-phase.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-mazda-rotary-engines-001",
+    "title": "The Wankel engine: power without reciprocating pistons",
+    "body": "courses/auto-mazda-rotary-engines/lessons/001.md",
+    "sha256": "8114e2cdbf4f7de41a8c7381a18a2f2608c53d9bd86e1ff7b722e7e7dbe56d63",
+    "wordCount": 849,
+    "figures": [
+      "shared-assets/auto-legend-mazda-shape.png",
+      "shared-assets/auto-legend-mazda-events.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-mazda-rotary-engines-002",
+    "title": "The RX-7, sequential turbos and the limits of small displacement",
+    "body": "courses/auto-mazda-rotary-engines/lessons/002.md",
+    "sha256": "3cc226171bc799c378d5195e242e2625ae171e32840adf2f4e472267972055a7",
+    "wordCount": 851,
+    "figures": [
+      "shared-assets/auto-legend-mazda-sequential.png",
+      "shared-assets/auto-legend-mazda-specific.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-hemi-and-hellcat-001",
+    "title": "The factory engineering behind a 707-horsepower muscle car",
+    "body": "courses/auto-hemi-and-hellcat/lessons/001.md",
+    "sha256": "637b04ea7a1992f60894d8f4532e1dc6b57c2cdf3c8e62b5fac6ffeb3a21f3c0",
+    "wordCount": 846,
+    "figures": [
+      "shared-assets/auto-legend-hell-power-path.png",
+      "shared-assets/auto-legend-hell-net.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-hemi-and-hellcat-002",
+    "title": "Heat rejection, durability and the complete Hellcat powertrain",
+    "body": "courses/auto-hemi-and-hellcat/lessons/002.md",
+    "sha256": "0a6d42d5e2996ee2e571d5974ea62be8c5801fd9a52b4a289e99d22528fc00eb",
+    "wordCount": 851,
+    "figures": [
+      "shared-assets/auto-legend-hell-thermal.png",
+      "shared-assets/auto-legend-hell-heat.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-ford-coyote-v8-001",
+    "title": "Ford’s Coyote and the overhead-cam approach to a five-litre V8",
+    "body": "courses/auto-ford-coyote-v8/lessons/001.md",
+    "sha256": "125f86ab2cad63666d160a53761a1909fa013d4c137a559a7772758bb2e7c00b",
+    "wordCount": 869,
+    "figures": [
+      "shared-assets/auto-legend-ford-cams.png",
+      "shared-assets/auto-legend-ford-flow.png"
+    ],
+    "sourceCount": 2
+  },
+  {
+    "lessonId": "lesson-auto-ford-coyote-v8-002",
+    "title": "The Coyote evolves from 2011 to 2018",
+    "body": "courses/auto-ford-coyote-v8/lessons/002.md",
+    "sha256": "4c08978c4661cfacdc5ba3a2850e243e2978f9d9f9ab18aa132418c15214f6ee",
+    "wordCount": 878,
+    "figures": [
+      "shared-assets/auto-legend-ford-history.png",
+      "shared-assets/auto-legend-ford-injection.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-auto-bmw-b58-and-s58-001",
+    "title": "The B58: efficient packaging of a modern turbocharged straight-six",
+    "body": "courses/auto-bmw-b58-and-s58/lessons/001.md",
+    "sha256": "d91990c650f14d6d490cbff1dbb17df05ce879486a1c96295f062deef06f7b4e",
+    "wordCount": 944,
+    "figures": [
+      "shared-assets/auto-legend-bmw-architecture.png",
+      "shared-assets/auto-legend-bmw-volume.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-auto-bmw-b58-and-s58-002",
+    "title": "The S58: different output goals require a complete redesign effort",
+    "body": "courses/auto-bmw-b58-and-s58/lessons/002.md",
+    "sha256": "fb36479d98b780b787a22e6e8e0be74acd6be67135307bd5100be130919ed8ac",
+    "wordCount": 883,
+    "figures": [
+      "shared-assets/auto-legend-bmw-power.png",
+      "shared-assets/auto-legend-bmw-plateau.png"
+    ],
+    "sourceCount": 3
+  }
+]

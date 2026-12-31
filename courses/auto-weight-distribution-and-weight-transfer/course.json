@@ -1,0 +1,119 @@
+{
+  "id": "course-auto-weight-distribution-and-weight-transfer",
+  "title": "Weight Distribution and Weight Transfer",
+  "description": "Static loading, load transfer, center of gravity and dynamic balance.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-weight-distribution-and-weight-transfer"
+  ],
+  "cover": "shared-assets/auto-dyn-load-01-lever.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1930,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-weight-distribution-and-weight-transfer-001",
+      "title": "The car's weight stays, but its axle loads change",
+      "lessonIds": [
+        "lesson-auto-weight-distribution-and-weight-transfer-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-weight-distribution-and-weight-transfer-002",
+      "title": "Lateral load transfer and the four-tire balance",
+      "lessonIds": [
+        "lesson-auto-weight-distribution-and-weight-transfer-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-weight-distribution-and-weight-transfer-001",
+      "title": "The car's weight stays, but its axle loads change",
+      "markdown": "courses/auto-weight-distribution-and-weight-transfer/lessons/001.md",
+      "sourceIds": [
+        "source-auto-weight-distribution-and-weight-transfer-001-1",
+        "source-auto-weight-distribution-and-weight-transfer-001-2",
+        "source-auto-weight-distribution-and-weight-transfer-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-weight-distribution-and-weight-transfer",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-auto-suspension-geometry-and-vehicle-handling",
+          "lessonId": "lesson-auto-suspension-geometry-and-vehicle-handling-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-weight-distribution-and-weight-transfer-002",
+      "title": "Lateral load transfer and the four-tire balance",
+      "markdown": "courses/auto-weight-distribution-and-weight-transfer/lessons/002.md",
+      "sourceIds": [
+        "source-auto-weight-distribution-and-weight-transfer-002-1",
+        "source-auto-weight-distribution-and-weight-transfer-002-2",
+        "source-auto-weight-distribution-and-weight-transfer-002-3",
+        "source-auto-weight-distribution-and-weight-transfer-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-weight-distribution-and-weight-transfer",
+      "related": [
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-auto-suspension-geometry-and-vehicle-handling",
+          "lessonId": "lesson-auto-suspension-geometry-and-vehicle-handling-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-classical-mechanics",
+    "course-structural-engineering",
+    "course-auto-suspension-geometry-and-vehicle-handling",
+    "course-aerodynamics"
+  ],
+  "assets": [
+    "shared-assets/auto-dyn-load-01-lever.png",
+    "shared-assets/auto-dyn-load-01-frontrear.png",
+    "shared-assets/auto-dyn-load-02-transfer.png",
+    "shared-assets/auto-dyn-load-02-grip.png"
+  ],
+  "sources": "courses/auto-weight-distribution-and-weight-transfer/sources.json",
+  "quizzes": "courses/auto-weight-distribution-and-weight-transfer/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

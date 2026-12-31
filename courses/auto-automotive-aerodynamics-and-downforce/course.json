@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-automotive-aerodynamics-and-downforce",
+  "title": "Automotive Aerodynamics and Downforce",
+  "description": "Pressure, drag, aerodynamic load and design trade-offs.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-automotive-aerodynamics-and-downforce"
+  ],
+  "cover": "shared-assets/auto-dyn-aero-01-square.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1865,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-automotive-aerodynamics-and-downforce-001",
+      "title": "The air becomes a major load",
+      "lessonIds": [
+        "lesson-auto-automotive-aerodynamics-and-downforce-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-automotive-aerodynamics-and-downforce-002",
+      "title": "When body shape is part of the suspension",
+      "lessonIds": [
+        "lesson-auto-automotive-aerodynamics-and-downforce-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-automotive-aerodynamics-and-downforce-001",
+      "title": "The air becomes a major load",
+      "markdown": "courses/auto-automotive-aerodynamics-and-downforce/lessons/001.md",
+      "sourceIds": [
+        "source-auto-automotive-aerodynamics-and-downforce-001-1",
+        "source-auto-automotive-aerodynamics-and-downforce-001-2",
+        "source-auto-automotive-aerodynamics-and-downforce-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-automotive-aerodynamics-and-downforce",
+      "related": [
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-auto-circuit-racing-engineering",
+          "lessonId": "lesson-auto-circuit-racing-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-automotive-aerodynamics-and-downforce-002",
+      "title": "When body shape is part of the suspension",
+      "markdown": "courses/auto-automotive-aerodynamics-and-downforce/lessons/002.md",
+      "sourceIds": [
+        "source-auto-automotive-aerodynamics-and-downforce-002-1",
+        "source-auto-automotive-aerodynamics-and-downforce-002-2",
+        "source-auto-automotive-aerodynamics-and-downforce-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-automotive-aerodynamics-and-downforce",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-auto-circuit-racing-engineering",
+          "lessonId": "lesson-auto-circuit-racing-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-aerodynamics",
+    "course-classical-mechanics",
+    "course-auto-circuit-racing-engineering",
+    "course-thermodynamics"
+  ],
+  "assets": [
+    "shared-assets/auto-dyn-aero-01-square.png",
+    "shared-assets/auto-dyn-aero-01-power.png",
+    "shared-assets/auto-dyn-aero-02-devices.png",
+    "shared-assets/auto-dyn-aero-02-porsche.png"
+  ],
+  "sources": "courses/auto-automotive-aerodynamics-and-downforce/sources.json",
+  "quizzes": "courses/auto-automotive-aerodynamics-and-downforce/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

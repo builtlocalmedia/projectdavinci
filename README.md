@@ -56,3 +56,4 @@ python examples/power-desk/settle.py
 - [Edition 1.17 interdisciplinary casebooks](INTERDISCIPLINARY_EDITION.md) — six new courses spanning wealth, civilizational decline, infrastructure, financial crises, corporate earnings and strategic technology.
 
 - [Edition 1.18 China Studies](CHINA_STUDIES_EDITION.md) — 19 interdisciplinary casebooks in three optional sequences.
+- [Edition 1.19 Automotive Engineering & Performance](AUTOMOTIVE_EDITION.md) — 40 courses in five optional sequences.

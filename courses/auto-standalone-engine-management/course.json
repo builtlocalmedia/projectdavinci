@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-standalone-engine-management",
+  "title": "Standalone Engine Management",
+  "description": "Controller architecture, compatibility, failure management and validation.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-standalone-engine-management"
+  ],
+  "cover": "shared-assets/auto-dyn-ecu-01-time.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2025,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-standalone-engine-management-001",
+      "title": "A computer that must keep up with combustion",
+      "lessonIds": [
+        "lesson-auto-standalone-engine-management-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-standalone-engine-management-002",
+      "title": "The difficult part is integration and verification",
+      "lessonIds": [
+        "lesson-auto-standalone-engine-management-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-standalone-engine-management-001",
+      "title": "A computer that must keep up with combustion",
+      "markdown": "courses/auto-standalone-engine-management/lessons/001.md",
+      "sourceIds": [
+        "source-auto-standalone-engine-management-001-1",
+        "source-auto-standalone-engine-management-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-standalone-engine-management",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-auto-understanding-the-ecu",
+          "lessonId": "lesson-auto-understanding-the-ecu-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-standalone-engine-management-002",
+      "title": "The difficult part is integration and verification",
+      "markdown": "courses/auto-standalone-engine-management/lessons/002.md",
+      "sourceIds": [
+        "source-auto-standalone-engine-management-002-1",
+        "source-auto-standalone-engine-management-002-2",
+        "source-auto-standalone-engine-management-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-standalone-engine-management",
+      "related": [
+        {
+          "courseId": "course-robotics-and-physical-ai",
+          "lessonId": "lesson-robotics-and-physical-ai-001"
+        },
+        {
+          "courseId": "course-complex-systems",
+          "lessonId": "lesson-complex-systems-001"
+        },
+        {
+          "courseId": "course-auto-understanding-the-ecu",
+          "lessonId": "lesson-auto-understanding-the-ecu-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-automation",
+    "course-electricity-basics",
+    "course-auto-understanding-the-ecu",
+    "course-robotics-and-physical-ai",
+    "course-complex-systems"
+  ],
+  "assets": [
+    "shared-assets/auto-dyn-ecu-01-time.png",
+    "shared-assets/auto-dyn-ecu-01-loop.png",
+    "shared-assets/auto-dyn-ecu-02-architecture.png",
+    "shared-assets/auto-dyn-ecu-02-validation.png"
+  ],
+  "sources": "courses/auto-standalone-engine-management/sources.json",
+  "quizzes": "courses/auto-standalone-engine-management/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

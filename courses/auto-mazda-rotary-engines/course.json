@@ -1,0 +1,117 @@
+{
+  "id": "course-auto-mazda-rotary-engines",
+  "title": "Mazda Rotary Engines",
+  "description": "Wankel chamber cycles, nominal displacement, seals and RX-7 induction.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-mazda-rotary-engines"
+  ],
+  "cover": "shared-assets/auto-legend-mazda-shape.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 9,
+  "wordCount": 1700,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-mazda-rotary-engines-001",
+      "title": "The Wankel engine: power without reciprocating pistons",
+      "lessonIds": [
+        "lesson-auto-mazda-rotary-engines-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-mazda-rotary-engines-002",
+      "title": "The RX-7, sequential turbos and the limits of small displacement",
+      "lessonIds": [
+        "lesson-auto-mazda-rotary-engines-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-mazda-rotary-engines-001",
+      "title": "The Wankel engine: power without reciprocating pistons",
+      "markdown": "courses/auto-mazda-rotary-engines/lessons/001.md",
+      "sourceIds": [
+        "source-auto-mazda-rotary-engines-001-1",
+        "source-auto-mazda-rotary-engines-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-mazda-rotary-engines",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-auto-engine-architecture",
+          "lessonId": "lesson-auto-engine-architecture-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-mazda-rotary-engines-002",
+      "title": "The RX-7, sequential turbos and the limits of small displacement",
+      "markdown": "courses/auto-mazda-rotary-engines/lessons/002.md",
+      "sourceIds": [
+        "source-auto-mazda-rotary-engines-002-1",
+        "source-auto-mazda-rotary-engines-002-2",
+        "source-auto-mazda-rotary-engines-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-mazda-rotary-engines",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-auto-engine-architecture",
+          "lessonId": "lesson-auto-engine-architecture-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-materials-science",
+    "course-auto-engine-architecture",
+    "course-aerodynamics"
+  ],
+  "assets": [
+    "shared-assets/auto-legend-mazda-shape.png",
+    "shared-assets/auto-legend-mazda-events.png",
+    "shared-assets/auto-legend-mazda-sequential.png",
+    "shared-assets/auto-legend-mazda-specific.png"
+  ],
+  "sources": "courses/auto-mazda-rotary-engines/sources.json",
+  "quizzes": "courses/auto-mazda-rotary-engines/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

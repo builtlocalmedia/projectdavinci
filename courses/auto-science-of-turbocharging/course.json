@@ -1,0 +1,120 @@
+{
+  "id": "course-auto-science-of-turbocharging",
+  "title": "The Science of Turbocharging",
+  "description": "Turbine energy, compression, compressor maps and flow constraints.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-science-of-turbocharging"
+  ],
+  "cover": "shared-assets/auto-found-turbo.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2002,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-science-of-turbocharging-001",
+      "title": "Where a turbocharger finds energy to compress the intake air",
+      "lessonIds": [
+        "lesson-auto-science-of-turbocharging-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-science-of-turbocharging-002",
+      "title": "Understanding a compressor map without treating it as a horsepower promise",
+      "lessonIds": [
+        "lesson-auto-science-of-turbocharging-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-science-of-turbocharging-001",
+      "title": "Where a turbocharger finds energy to compress the intake air",
+      "markdown": "courses/auto-science-of-turbocharging/lessons/001.md",
+      "sourceIds": [
+        "source-auto-science-of-turbocharging-001-1",
+        "source-auto-science-of-turbocharging-001-2",
+        "source-auto-science-of-turbocharging-001-3",
+        "source-auto-science-of-turbocharging-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-science-of-turbocharging",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-auto-boost-control-and-management",
+          "lessonId": "lesson-auto-boost-control-and-management-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-science-of-turbocharging-002",
+      "title": "Understanding a compressor map without treating it as a horsepower promise",
+      "markdown": "courses/auto-science-of-turbocharging/lessons/002.md",
+      "sourceIds": [
+        "source-auto-science-of-turbocharging-002-1",
+        "source-auto-science-of-turbocharging-002-2",
+        "source-auto-science-of-turbocharging-002-3",
+        "source-auto-science-of-turbocharging-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-science-of-turbocharging",
+      "related": [
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-boost-control-and-management",
+          "lessonId": "lesson-auto-boost-control-and-management-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-jet-engines",
+    "course-auto-boost-control-and-management",
+    "course-aerodynamics"
+  ],
+  "assets": [
+    "shared-assets/auto-found-turbo.png",
+    "shared-assets/auto-found-pressure.png",
+    "shared-assets/auto-found-map.png",
+    "shared-assets/auto-found-compressheat.png"
+  ],
+  "sources": "courses/auto-science-of-turbocharging/sources.json",
+  "quizzes": "courses/auto-science-of-turbocharging/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

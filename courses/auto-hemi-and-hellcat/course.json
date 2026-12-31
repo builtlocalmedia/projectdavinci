@@ -1,0 +1,118 @@
+{
+  "id": "course-auto-hemi-and-hellcat",
+  "title": "The HEMI and Hellcat",
+  "description": "Factory supercharged V8 development, load paths and heat rejection.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-hemi-and-hellcat"
+  ],
+  "cover": "shared-assets/auto-legend-hell-power-path.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 9,
+  "wordCount": 1697,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-hemi-and-hellcat-001",
+      "title": "The factory engineering behind a 707-horsepower muscle car",
+      "lessonIds": [
+        "lesson-auto-hemi-and-hellcat-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-hemi-and-hellcat-002",
+      "title": "Heat rejection, durability and the complete Hellcat powertrain",
+      "lessonIds": [
+        "lesson-auto-hemi-and-hellcat-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-hemi-and-hellcat-001",
+      "title": "The factory engineering behind a 707-horsepower muscle car",
+      "markdown": "courses/auto-hemi-and-hellcat/lessons/001.md",
+      "sourceIds": [
+        "source-auto-hemi-and-hellcat-001-1",
+        "source-auto-hemi-and-hellcat-001-2",
+        "source-auto-hemi-and-hellcat-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-hemi-and-hellcat",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-auto-supercharger-engineering",
+          "lessonId": "lesson-auto-supercharger-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-hemi-and-hellcat-002",
+      "title": "Heat rejection, durability and the complete Hellcat powertrain",
+      "markdown": "courses/auto-hemi-and-hellcat/lessons/002.md",
+      "sourceIds": [
+        "source-auto-hemi-and-hellcat-002-1",
+        "source-auto-hemi-and-hellcat-002-2",
+        "source-auto-hemi-and-hellcat-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-hemi-and-hellcat",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-auto-supercharger-engineering",
+          "lessonId": "lesson-auto-supercharger-engineering-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-structural-engineering",
+    "course-auto-supercharger-engineering",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/auto-legend-hell-power-path.png",
+    "shared-assets/auto-legend-hell-net.png",
+    "shared-assets/auto-legend-hell-thermal.png",
+    "shared-assets/auto-legend-hell-heat.png"
+  ],
+  "sources": "courses/auto-hemi-and-hellcat/sources.json",
+  "quizzes": "courses/auto-hemi-and-hellcat/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}

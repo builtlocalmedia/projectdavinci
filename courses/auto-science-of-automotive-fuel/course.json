@@ -1,0 +1,120 @@
+{
+  "id": "course-auto-science-of-automotive-fuel",
+  "title": "The Science of Automotive Fuel",
+  "description": "Fuel chemistry, octane, evaporation, stoichiometry and energy.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-automotive-engineering-and-performance"
+  ],
+  "subjectIds": [
+    "subject-auto-science-of-automotive-fuel"
+  ],
+  "cover": "shared-assets/auto-found-knock.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1957,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Follow the energy, forces and control signals",
+    "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
+    "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
+  },
+  "chapters": [
+    {
+      "id": "chapter-auto-science-of-automotive-fuel-001",
+      "title": "Octane, knock and combustion: what the number on the pump means",
+      "lessonIds": [
+        "lesson-auto-science-of-automotive-fuel-001"
+      ]
+    },
+    {
+      "id": "chapter-auto-science-of-automotive-fuel-002",
+      "title": "Gasoline, ethanol and methanol through the lens of chemistry",
+      "lessonIds": [
+        "lesson-auto-science-of-automotive-fuel-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-auto-science-of-automotive-fuel-001",
+      "title": "Octane, knock and combustion: what the number on the pump means",
+      "markdown": "courses/auto-science-of-automotive-fuel/lessons/001.md",
+      "sourceIds": [
+        "source-auto-science-of-automotive-fuel-001-1",
+        "source-auto-science-of-automotive-fuel-001-2",
+        "source-auto-science-of-automotive-fuel-001-3",
+        "source-auto-science-of-automotive-fuel-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-science-of-automotive-fuel",
+      "related": [
+        {
+          "courseId": "course-oil-refining",
+          "lessonId": "lesson-oil-refining-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-fuel-mapping",
+          "lessonId": "lesson-auto-fuel-mapping-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-auto-science-of-automotive-fuel-002",
+      "title": "Gasoline, ethanol and methanol through the lens of chemistry",
+      "markdown": "courses/auto-science-of-automotive-fuel/lessons/002.md",
+      "sourceIds": [
+        "source-auto-science-of-automotive-fuel-002-1",
+        "source-auto-science-of-automotive-fuel-002-2",
+        "source-auto-science-of-automotive-fuel-002-3",
+        "source-auto-science-of-automotive-fuel-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-auto-science-of-automotive-fuel",
+      "related": [
+        {
+          "courseId": "course-oil-markets",
+          "lessonId": "lesson-oil-markets-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-auto-fuel-mapping",
+          "lessonId": "lesson-auto-fuel-mapping-001"
+        }
+      ],
+      "sourceCategory": "Automotive engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-oil-refining",
+    "course-thermodynamics",
+    "course-auto-fuel-mapping",
+    "course-oil-markets"
+  ],
+  "assets": [
+    "shared-assets/auto-found-knock.png",
+    "shared-assets/auto-found-octane.png",
+    "shared-assets/auto-found-stoich.png",
+    "shared-assets/auto-found-fuelenergy.png"
+  ],
+  "sources": "courses/auto-science-of-automotive-fuel/sources.json",
+  "quizzes": "courses/auto-science-of-automotive-fuel/quizzes.json",
+  "guideId": "discipline-automotive-engineering-and-performance"
+}
