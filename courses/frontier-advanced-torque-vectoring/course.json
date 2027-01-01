@@ -1,0 +1,122 @@
+{
+  "id": "course-frontier-advanced-torque-vectoring",
+  "title": "Advanced Torque Vectoring",
+  "description": "Yaw moment, tire-force budget and electronically coordinated drive forces.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-advanced-torque-vectoring"
+  ],
+  "cover": "shared-assets/frontier-vehicle-vector-yaw.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2039,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-advanced-torque-vectoring-001",
+      "title": "Steering the vehicle with differences in wheel force",
+      "lessonIds": [
+        "lesson-frontier-advanced-torque-vectoring-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-advanced-torque-vectoring-002",
+      "title": "From individual motor control to coordinated vehicle behavior",
+      "lessonIds": [
+        "lesson-frontier-advanced-torque-vectoring-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-advanced-torque-vectoring-001",
+      "title": "Steering the vehicle with differences in wheel force",
+      "markdown": "courses/frontier-advanced-torque-vectoring/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-advanced-torque-vectoring-001-1",
+        "source-frontier-advanced-torque-vectoring-001-2",
+        "source-frontier-advanced-torque-vectoring-001-3",
+        "source-frontier-advanced-torque-vectoring-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-advanced-torque-vectoring",
+      "related": [
+        {
+          "courseId": "course-auto-differentials-and-drivetrain-systems",
+          "lessonId": "lesson-auto-differentials-and-drivetrain-systems-001"
+        },
+        {
+          "courseId": "course-auto-tire-engineering-and-traction",
+          "lessonId": "lesson-auto-tire-engineering-and-traction-001"
+        },
+        {
+          "courseId": "course-frontier-independently-controlled-electric-wheel-motors",
+          "lessonId": "lesson-frontier-independently-controlled-electric-wheel-motors-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-advanced-torque-vectoring-002",
+      "title": "From individual motor control to coordinated vehicle behavior",
+      "markdown": "courses/frontier-advanced-torque-vectoring/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-advanced-torque-vectoring-002-1",
+        "source-frontier-advanced-torque-vectoring-002-2",
+        "source-frontier-advanced-torque-vectoring-002-3",
+        "source-frontier-advanced-torque-vectoring-002-4",
+        "source-frontier-advanced-torque-vectoring-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-advanced-torque-vectoring",
+      "related": [
+        {
+          "courseId": "course-auto-suspension-geometry-and-vehicle-handling",
+          "lessonId": "lesson-auto-suspension-geometry-and-vehicle-handling-001"
+        },
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-frontier-independently-controlled-electric-wheel-motors",
+          "lessonId": "lesson-frontier-independently-controlled-electric-wheel-motors-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-auto-differentials-and-drivetrain-systems",
+    "course-auto-tire-engineering-and-traction",
+    "course-frontier-independently-controlled-electric-wheel-motors",
+    "course-auto-suspension-geometry-and-vehicle-handling",
+    "course-robotics-and-automation"
+  ],
+  "assets": [
+    "shared-assets/frontier-vehicle-vector-yaw.png",
+    "shared-assets/frontier-vehicle-vector-circle.png",
+    "shared-assets/frontier-vehicle-vector-feedback.png",
+    "shared-assets/frontier-vehicle-vector-bound.png"
+  ],
+  "sources": "courses/frontier-advanced-torque-vectoring/sources.json",
+  "quizzes": "courses/frontier-advanced-torque-vectoring/quizzes.json",
+  "guideId": "discipline-frontier"
+}

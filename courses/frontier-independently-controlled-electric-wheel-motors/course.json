@@ -1,0 +1,120 @@
+{
+  "id": "course-frontier-independently-controlled-electric-wheel-motors",
+  "title": "Independently Controlled Electric Wheel Motors",
+  "description": "Electric drive architectures, gearing, unsprung mass and integration.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-independently-controlled-electric-wheel-motors"
+  ],
+  "cover": "shared-assets/frontier-vehicle-wheel-layouts.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1983,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-independently-controlled-electric-wheel-motors-001",
+      "title": "Moving the motor out to the wheel",
+      "lessonIds": [
+        "lesson-frontier-independently-controlled-electric-wheel-motors-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-independently-controlled-electric-wheel-motors-002",
+      "title": "The wheel hub as an engineering system",
+      "lessonIds": [
+        "lesson-frontier-independently-controlled-electric-wheel-motors-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-independently-controlled-electric-wheel-motors-001",
+      "title": "Moving the motor out to the wheel",
+      "markdown": "courses/frontier-independently-controlled-electric-wheel-motors/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-independently-controlled-electric-wheel-motors-001-1",
+        "source-frontier-independently-controlled-electric-wheel-motors-001-2",
+        "source-frontier-independently-controlled-electric-wheel-motors-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-independently-controlled-electric-wheel-motors",
+      "related": [
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-auto-transmission-engineering-and-gear-ratios",
+          "lessonId": "lesson-auto-transmission-engineering-and-gear-ratios-001"
+        },
+        {
+          "courseId": "course-frontier-advanced-torque-vectoring",
+          "lessonId": "lesson-frontier-advanced-torque-vectoring-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-independently-controlled-electric-wheel-motors-002",
+      "title": "The wheel hub as an engineering system",
+      "markdown": "courses/frontier-independently-controlled-electric-wheel-motors/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-independently-controlled-electric-wheel-motors-002-1",
+        "source-frontier-independently-controlled-electric-wheel-motors-002-2",
+        "source-frontier-independently-controlled-electric-wheel-motors-002-3",
+        "source-frontier-independently-controlled-electric-wheel-motors-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-independently-controlled-electric-wheel-motors",
+      "related": [
+        {
+          "courseId": "course-chinas-electric-vehicle-revolution",
+          "lessonId": "lesson-chinas-electric-vehicle-revolution-001"
+        },
+        {
+          "courseId": "course-auto-differentials-and-drivetrain-systems",
+          "lessonId": "lesson-auto-differentials-and-drivetrain-systems-001"
+        },
+        {
+          "courseId": "course-frontier-advanced-torque-vectoring",
+          "lessonId": "lesson-frontier-advanced-torque-vectoring-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electromagnetism",
+    "course-auto-transmission-engineering-and-gear-ratios",
+    "course-frontier-advanced-torque-vectoring",
+    "course-chinas-electric-vehicle-revolution",
+    "course-auto-differentials-and-drivetrain-systems"
+  ],
+  "assets": [
+    "shared-assets/frontier-vehicle-wheel-layouts.png",
+    "shared-assets/frontier-vehicle-wheel-gearing.png",
+    "shared-assets/frontier-vehicle-wheel-frequency.png",
+    "shared-assets/frontier-vehicle-wheel-boundary.png"
+  ],
+  "sources": "courses/frontier-independently-controlled-electric-wheel-motors/sources.json",
+  "quizzes": "courses/frontier-independently-controlled-electric-wheel-motors/quizzes.json",
+  "guideId": "discipline-frontier"
+}

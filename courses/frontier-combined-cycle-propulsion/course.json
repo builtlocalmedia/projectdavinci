@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-combined-cycle-propulsion",
+  "title": "Combined-Cycle Propulsion",
+  "description": "Propulsion-mode integration, thermal constraints and evidence boundaries.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-combined-cycle-propulsion"
+  ],
+  "cover": "shared-assets/frontier-adv-combined-modes.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 12,
+  "wordCount": 2269,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-combined-cycle-propulsion-001",
+      "title": "Why one engine is rarely best for an entire space-access mission",
+      "lessonIds": [
+        "lesson-frontier-combined-cycle-propulsion-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-combined-cycle-propulsion-002",
+      "title": "SABRE: when heat transfer becomes a route to a new propulsion architecture",
+      "lessonIds": [
+        "lesson-frontier-combined-cycle-propulsion-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-combined-cycle-propulsion-001",
+      "title": "Why one engine is rarely best for an entire space-access mission",
+      "markdown": "courses/frontier-combined-cycle-propulsion/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-combined-cycle-propulsion-001-1",
+        "source-frontier-combined-cycle-propulsion-001-2",
+        "source-frontier-combined-cycle-propulsion-001-3",
+        "source-frontier-combined-cycle-propulsion-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-combined-cycle-propulsion",
+      "related": [
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-frontier-scramjet-and-hypersonic-propulsion",
+          "lessonId": "lesson-frontier-scramjet-and-hypersonic-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-combined-cycle-propulsion-002",
+      "title": "SABRE: when heat transfer becomes a route to a new propulsion architecture",
+      "markdown": "courses/frontier-combined-cycle-propulsion/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-combined-cycle-propulsion-002-1",
+        "source-frontier-combined-cycle-propulsion-002-2",
+        "source-frontier-combined-cycle-propulsion-002-3",
+        "source-frontier-combined-cycle-propulsion-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-combined-cycle-propulsion",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-frontier-scramjet-and-hypersonic-propulsion",
+          "lessonId": "lesson-frontier-scramjet-and-hypersonic-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-jet-engines",
+    "course-rocket-propulsion",
+    "course-frontier-scramjet-and-hypersonic-propulsion",
+    "course-thermodynamics",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/frontier-adv-combined-modes.png",
+    "shared-assets/frontier-adv-combined-mass.png",
+    "shared-assets/frontier-adv-combined-heat.png",
+    "shared-assets/frontier-adv-combined-evidence.png"
+  ],
+  "sources": "courses/frontier-combined-cycle-propulsion/sources.json",
+  "quizzes": "courses/frontier-combined-cycle-propulsion/quizzes.json",
+  "guideId": "discipline-frontier"
+}

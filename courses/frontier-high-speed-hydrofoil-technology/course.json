@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-high-speed-hydrofoil-technology",
+  "title": "High-Speed Hydrofoil Technology",
+  "description": "Submerged lift, cavitation, control and electric ferry applications.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-high-speed-hydrofoil-technology"
+  ],
+  "cover": "shared-assets/frontier-mobility-hydrofoil-phases.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2003,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-high-speed-hydrofoil-technology-001",
+      "title": "Lifting a boat out of the water",
+      "lessonIds": [
+        "lesson-frontier-high-speed-hydrofoil-technology-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-high-speed-hydrofoil-technology-002",
+      "title": "Why an electric hydrofoil is a system innovation",
+      "lessonIds": [
+        "lesson-frontier-high-speed-hydrofoil-technology-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-high-speed-hydrofoil-technology-001",
+      "title": "Lifting a boat out of the water",
+      "markdown": "courses/frontier-high-speed-hydrofoil-technology/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-high-speed-hydrofoil-technology-001-1",
+        "source-frontier-high-speed-hydrofoil-technology-001-2",
+        "source-frontier-high-speed-hydrofoil-technology-001-3",
+        "source-frontier-high-speed-hydrofoil-technology-001-4",
+        "source-frontier-high-speed-hydrofoil-technology-001-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-high-speed-hydrofoil-technology",
+      "related": [
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-frontier-ground-effect-aircraft",
+          "lessonId": "lesson-frontier-ground-effect-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-high-speed-hydrofoil-technology-002",
+      "title": "Why an electric hydrofoil is a system innovation",
+      "markdown": "courses/frontier-high-speed-hydrofoil-technology/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-high-speed-hydrofoil-technology-002-1",
+        "source-frontier-high-speed-hydrofoil-technology-002-2",
+        "source-frontier-high-speed-hydrofoil-technology-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-high-speed-hydrofoil-technology",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        },
+        {
+          "courseId": "course-frontier-ground-effect-aircraft",
+          "lessonId": "lesson-frontier-ground-effect-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-aerodynamics",
+    "course-classical-mechanics",
+    "course-frontier-ground-effect-aircraft",
+    "course-robotics-and-automation",
+    "course-battery-storage"
+  ],
+  "assets": [
+    "shared-assets/frontier-mobility-hydrofoil-phases.png",
+    "shared-assets/frontier-mobility-hydrofoil-density.png",
+    "shared-assets/frontier-mobility-hydrofoil-control.png",
+    "shared-assets/frontier-mobility-hydrofoil-occupancy.png"
+  ],
+  "sources": "courses/frontier-high-speed-hydrofoil-technology/sources.json",
+  "quizzes": "courses/frontier-high-speed-hydrofoil-technology/quizzes.json",
+  "guideId": "discipline-frontier"
+}

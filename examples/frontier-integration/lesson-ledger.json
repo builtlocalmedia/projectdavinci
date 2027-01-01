@@ -1,0 +1,530 @@
+[
+  {
+    "lessonId": "lesson-frontier-cold-gas-thruster-technology-001",
+    "title": "Producing thrust without combustion",
+    "body": "courses/frontier-cold-gas-thruster-technology/lessons/001.md",
+    "sha256": "7ed6a628940fc478c6d4b426326be12b8a78b67cb49995894d2ea089b724f24c",
+    "wordCount": 1077,
+    "figures": [
+      "shared-assets/frontier-prop-cold-path.png",
+      "shared-assets/frontier-prop-cold-impulse.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-cold-gas-thruster-technology-002",
+    "title": "From spacecraft attitude control to the thruster-assisted car",
+    "body": "courses/frontier-cold-gas-thruster-technology/lessons/002.md",
+    "sha256": "dd508dbecd831766c50f10a742c85c0edef3d1418f8b1043723a6bb1dbe72dca",
+    "wordCount": 1116,
+    "figures": [
+      "shared-assets/frontier-prop-cold-motion.png",
+      "shared-assets/frontier-prop-cold-contact.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-frontier-rotating-detonation-engines-001",
+    "title": "When combustion becomes a traveling pressure wave",
+    "body": "courses/frontier-rotating-detonation-engines/lessons/001.md",
+    "sha256": "c96d997c8261f79acef0ef96d6ea50ae4d4e2178415e385888c2577066d98851",
+    "wordCount": 1051,
+    "figures": [
+      "shared-assets/frontier-prop-rd-wave.png",
+      "shared-assets/frontier-prop-rd-ring.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-rotating-detonation-engines-002",
+    "title": "How rotating detonation engines move from research to a flight system",
+    "body": "courses/frontier-rotating-detonation-engines/lessons/002.md",
+    "sha256": "badc48afc9c7391409ae854197c95de5a01544033a094ca18e928e03b33cfe17",
+    "wordCount": 1117,
+    "figures": [
+      "shared-assets/frontier-prop-rd-tests.png",
+      "shared-assets/frontier-prop-rd-fraction.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-aerospike-rocket-engines-001",
+    "title": "Why rocket nozzles must adapt to a changing atmosphere",
+    "body": "courses/frontier-aerospike-rocket-engines/lessons/001.md",
+    "sha256": "67e27cc89705a4c4eeec262b4fe082669529567a4e14c5c2045a35c99641aa10",
+    "wordCount": 1052,
+    "figures": [
+      "shared-assets/frontier-prop-spike-mismatch.png",
+      "shared-assets/frontier-prop-spike-plumes.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-aerospike-rocket-engines-002",
+    "title": "The X-33 aerospike and the limits of technology demonstrations",
+    "body": "courses/frontier-aerospike-rocket-engines/lessons/002.md",
+    "sha256": "41dae6011af8e945f6c92afc2d024bb5b58d2299d5f3c75af517cd2cb3afbf62",
+    "wordCount": 1125,
+    "figures": [
+      "shared-assets/frontier-prop-spike-history.png",
+      "shared-assets/frontier-prop-spike-specs.png"
+    ],
+    "sourceCount": 6
+  },
+  {
+    "lessonId": "lesson-frontier-ion-and-plasma-propulsion-001",
+    "title": "How electric propulsion turns fields into momentum",
+    "body": "courses/frontier-ion-and-plasma-propulsion/lessons/001.md",
+    "sha256": "0137a797aed7c6c92d6d3a71eba1b0c2e25828bdffde6392fee061e593e2fdf8",
+    "wordCount": 1055,
+    "figures": [
+      "shared-assets/frontier-prop-ion-paths.png",
+      "shared-assets/frontier-prop-ion-power.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-ion-and-plasma-propulsion-002",
+    "title": "Dawn, Psyche and the value of tiny forces over long missions",
+    "body": "courses/frontier-ion-and-plasma-propulsion/lessons/002.md",
+    "sha256": "e7496112be07aa71ff90441f231b1b42da718bb76b9bf799faf8caa829cf31d7",
+    "wordCount": 1139,
+    "figures": [
+      "shared-assets/frontier-prop-ion-dawn.png",
+      "shared-assets/frontier-prop-ion-compare.png"
+    ],
+    "sourceCount": 6
+  },
+  {
+    "lessonId": "lesson-frontier-nuclear-thermal-propulsion-001",
+    "title": "Turning reactor heat directly into rocket thrust",
+    "body": "courses/frontier-nuclear-thermal-propulsion/lessons/001.md",
+    "sha256": "faafd31806b089e2f39c4ce860c36f5f0477ca54a0e635b3d7b16f05d75e1777",
+    "wordCount": 1131,
+    "figures": [
+      "shared-assets/frontier-prop-ntp-paths.png",
+      "shared-assets/frontier-prop-ntp-fraction.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-nuclear-thermal-propulsion-002",
+    "title": "Rover, NERVA and the gap between ground testing and spaceflight",
+    "body": "courses/frontier-nuclear-thermal-propulsion/lessons/002.md",
+    "sha256": "9cbcc3cf770cf222d567d4074f2dfef9c599d794cb744d6ff1452bd5482dbb05",
+    "wordCount": 1170,
+    "figures": [
+      "shared-assets/frontier-prop-ntp-history.png",
+      "shared-assets/frontier-prop-ntp-readiness.png"
+    ],
+    "sourceCount": 7
+  },
+  {
+    "lessonId": "lesson-frontier-scramjet-and-hypersonic-propulsion-001",
+    "title": "Why compressing air can become the problem",
+    "body": "courses/frontier-scramjet-and-hypersonic-propulsion/lessons/001.md",
+    "sha256": "e8661bffbffc8ced3a955d962ac5fc974be1a887a27ac43efc5e4d4fee8b2d11",
+    "wordCount": 1164,
+    "figures": [
+      "shared-assets/frontier-adv-scramjet-mach.png",
+      "shared-assets/frontier-adv-scramjet-cycles.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-scramjet-and-hypersonic-propulsion-002",
+    "title": "What ten seconds of hypersonic propulsion established",
+    "body": "courses/frontier-scramjet-and-hypersonic-propulsion/lessons/002.md",
+    "sha256": "b9f69794642986decab41a58584c2ce6662f9e0094ed7c346f2b67547878a297",
+    "wordCount": 1182,
+    "figures": [
+      "shared-assets/frontier-adv-scramjet-flight.png",
+      "shared-assets/frontier-adv-scramjet-evidence.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-electromagnetic-launch-systems-001",
+    "title": "What changes when the ground supplies propulsion energy?",
+    "body": "courses/frontier-electromagnetic-launch-systems/lessons/001.md",
+    "sha256": "902935462e57127187fc21807177363e0ec7988e8cbae0900a0cfc61dfa965fc",
+    "wordCount": 1051,
+    "figures": [
+      "shared-assets/frontier-adv-em-energy.png",
+      "shared-assets/frontier-adv-em-energy-square.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-electromagnetic-launch-systems-002",
+    "title": "Why available electrical energy is not sufficient for launch assistance",
+    "body": "courses/frontier-electromagnetic-launch-systems/lessons/002.md",
+    "sha256": "b16624488f1bc99a1ba5c7d1e58f46e7058c15c7609ab05acf581a8d0c2c4f74",
+    "wordCount": 1165,
+    "figures": [
+      "shared-assets/frontier-adv-em-power.png",
+      "shared-assets/frontier-adv-em-readiness.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-solar-sail-propulsion-001",
+    "title": "Sailing on light: force without a propellant exhaust",
+    "body": "courses/frontier-solar-sail-propulsion/lessons/001.md",
+    "sha256": "0179dcfae83f22241d03f54d62eda8ad8e822e088bc9f751b76718beae17429b",
+    "wordCount": 1064,
+    "figures": [
+      "shared-assets/frontier-adv-sail-pressure.png",
+      "shared-assets/frontier-adv-sail-distance.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-solar-sail-propulsion-002",
+    "title": "Can a solar sail steer, survive and accomplish a mission?",
+    "body": "courses/frontier-solar-sail-propulsion/lessons/002.md",
+    "sha256": "1c4be249ce72d3103a0996b37572c5e0c94edee9b0b2e9dc8bad56e9a5415860",
+    "wordCount": 1078,
+    "figures": [
+      "shared-assets/frontier-adv-sail-mass.png",
+      "shared-assets/frontier-adv-sail-history.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-frontier-combined-cycle-propulsion-001",
+    "title": "Why one engine is rarely best for an entire space-access mission",
+    "body": "courses/frontier-combined-cycle-propulsion/lessons/001.md",
+    "sha256": "56c616e0679db351b7ccc858502a61b993caca8ec6d4b6f4ac1abc4ad79724ba",
+    "wordCount": 1139,
+    "figures": [
+      "shared-assets/frontier-adv-combined-modes.png",
+      "shared-assets/frontier-adv-combined-mass.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-combined-cycle-propulsion-002",
+    "title": "SABRE: when heat transfer becomes a route to a new propulsion architecture",
+    "body": "courses/frontier-combined-cycle-propulsion/lessons/002.md",
+    "sha256": "6bb48a0c0abc8b237e8f2520ab3242c5072f29f30731bbd47cbf60cf6e5f6c40",
+    "wordCount": 1130,
+    "figures": [
+      "shared-assets/frontier-adv-combined-heat.png",
+      "shared-assets/frontier-adv-combined-evidence.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-fusion-propulsion-001",
+    "title": "Why a fusion reactor is not automatically a rocket engine",
+    "body": "courses/frontier-fusion-propulsion/lessons/001.md",
+    "sha256": "eb2b59d55d0fd51a6397d6f4e73820bde6609a42b94fbd66986373dc170ae176",
+    "wordCount": 1143,
+    "figures": [
+      "shared-assets/frontier-adv-fusion-split.png",
+      "shared-assets/frontier-adv-fusion-paths.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-fusion-propulsion-002",
+    "title": "What would count as a genuine fusion-propelled spacecraft?",
+    "body": "courses/frontier-fusion-propulsion/lessons/002.md",
+    "sha256": "a92723f3ce3359885c4a03eb4432d4618cb2b7a91c712fe39d7cf2a7ff108b71",
+    "wordCount": 1117,
+    "figures": [
+      "shared-assets/frontier-adv-fusion-gain.png",
+      "shared-assets/frontier-adv-fusion-budget.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-fan-powered-downforce-001",
+    "title": "Downforce without forward motion",
+    "body": "courses/frontier-fan-powered-downforce/lessons/001.md",
+    "sha256": "daa28c4e7e4460da8590b216e1b7dafcede154c478c2aad34ad0cf88b2a91600",
+    "wordCount": 988,
+    "figures": [
+      "shared-assets/frontier-vehicle-fan-pressure.png",
+      "shared-assets/frontier-vehicle-fan-speed.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-fan-powered-downforce-002",
+    "title": "The fan car returns: energy, leakage and evidence",
+    "body": "courses/frontier-fan-powered-downforce/lessons/002.md",
+    "sha256": "73986493f7bc354c929ebea6dee9aa921f390b24d8e257bc20b6ca96ca1fda6e",
+    "wordCount": 1066,
+    "figures": [
+      "shared-assets/frontier-vehicle-fan-history.png",
+      "shared-assets/frontier-vehicle-fan-power.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-electromagnetic-active-suspension-001",
+    "title": "The suspension that can push back",
+    "body": "courses/frontier-electromagnetic-active-suspension/lessons/001.md",
+    "sha256": "52a7e947ef2f2b05e9409ae5f0c2ac69da8479ce699343cb5b371c869c61d769",
+    "wordCount": 1009,
+    "figures": [
+      "shared-assets/frontier-vehicle-susp-quarter.png",
+      "shared-assets/frontier-vehicle-susp-feedback.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-electromagnetic-active-suspension-002",
+    "title": "Active ride: power, regeneration and the route to production",
+    "body": "courses/frontier-electromagnetic-active-suspension/lessons/002.md",
+    "sha256": "424159083aa1b3f7a2c7dcb9c2878795ae5add245dd98c5801a365311d1b6325",
+    "wordCount": 1056,
+    "figures": [
+      "shared-assets/frontier-vehicle-susp-quadrants.png",
+      "shared-assets/frontier-vehicle-susp-energy.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-independently-controlled-electric-wheel-motors-001",
+    "title": "Moving the motor out to the wheel",
+    "body": "courses/frontier-independently-controlled-electric-wheel-motors/lessons/001.md",
+    "sha256": "e2e1a67f5527e6c4d4a745fa59df2b45b9df89d710ad8c11d9a58dde6cf9cee5",
+    "wordCount": 998,
+    "figures": [
+      "shared-assets/frontier-vehicle-wheel-layouts.png",
+      "shared-assets/frontier-vehicle-wheel-gearing.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-independently-controlled-electric-wheel-motors-002",
+    "title": "The wheel hub as an engineering system",
+    "body": "courses/frontier-independently-controlled-electric-wheel-motors/lessons/002.md",
+    "sha256": "29ff55cab2a6d9ccb68e8a9bb38268f394c99592541be01a51330134c22257bf",
+    "wordCount": 985,
+    "figures": [
+      "shared-assets/frontier-vehicle-wheel-frequency.png",
+      "shared-assets/frontier-vehicle-wheel-boundary.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-advanced-torque-vectoring-001",
+    "title": "Steering the vehicle with differences in wheel force",
+    "body": "courses/frontier-advanced-torque-vectoring/lessons/001.md",
+    "sha256": "6e66e4e1c82ecb1afe202e16dc31fb2b1b9df1412902f7009fe33fdca7288b83",
+    "wordCount": 1013,
+    "figures": [
+      "shared-assets/frontier-vehicle-vector-yaw.png",
+      "shared-assets/frontier-vehicle-vector-circle.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-advanced-torque-vectoring-002",
+    "title": "From individual motor control to coordinated vehicle behavior",
+    "body": "courses/frontier-advanced-torque-vectoring/lessons/002.md",
+    "sha256": "8681904dd63613baaa69d9bbc81ea857a45dadaa2585a0e457a7396f0b437124",
+    "wordCount": 1026,
+    "figures": [
+      "shared-assets/frontier-vehicle-vector-feedback.png",
+      "shared-assets/frontier-vehicle-vector-bound.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-frontier-magnetic-levitation-transportation-001",
+    "title": "How a train rides a magnetic field",
+    "body": "courses/frontier-magnetic-levitation-transportation/lessons/001.md",
+    "sha256": "fd398be4d59b4873b1040ca28d9653fa07b47c6d845fa14b4657f19ab506756b",
+    "wordCount": 951,
+    "figures": [
+      "shared-assets/frontier-vehicle-maglev-ems.png",
+      "shared-assets/frontier-vehicle-maglev-eds.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-magnetic-levitation-transportation-002",
+    "title": "From a levitation record to a transportation network",
+    "body": "courses/frontier-magnetic-levitation-transportation/lessons/002.md",
+    "sha256": "e1002b98ebeef7ccbd23b763568d5c48344863cf55a9ecb58ef52c6a8e51698e",
+    "wordCount": 997,
+    "figures": [
+      "shared-assets/frontier-vehicle-maglev-drag.png",
+      "shared-assets/frontier-vehicle-maglev-speeds.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001",
+    "title": "The electric aircraft that changes how it flies",
+    "body": "courses/frontier-electric-vertical-takeoff-and-landing-aircraft/lessons/001.md",
+    "sha256": "8f41fd6ce7ad864b27d2f8a46071af2ce5afbaa667960d3da65e3ba0968a6452",
+    "wordCount": 1017,
+    "figures": [
+      "shared-assets/frontier-vehicle-evtol-disk.png",
+      "shared-assets/frontier-vehicle-evtol-architectures.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-002",
+    "title": "The difference between an electric flight and an air transport service",
+    "body": "courses/frontier-electric-vertical-takeoff-and-landing-aircraft/lessons/002.md",
+    "sha256": "0e067d6391b7e17b7010601c1cd9caf764404f846e36001a558c8628243b7937",
+    "wordCount": 1128,
+    "figures": [
+      "shared-assets/frontier-vehicle-evtol-ledger.png",
+      "shared-assets/frontier-vehicle-evtol-evidence.png"
+    ],
+    "sourceCount": 8
+  },
+  {
+    "lessonId": "lesson-frontier-autonomous-flying-vehicles-001",
+    "title": "When the aircraft becomes a decision-making system",
+    "body": "courses/frontier-autonomous-flying-vehicles/lessons/001.md",
+    "sha256": "f61daeec0c7e211fc1ed868e630d80267b591145e9cbda90305331cd1c5af43d",
+    "wordCount": 1071,
+    "figures": [
+      "shared-assets/frontier-mobility-autonomy-loop.png",
+      "shared-assets/frontier-mobility-autonomy-latency.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-autonomous-flying-vehicles-002",
+    "title": "Why an autonomous fleet is harder than a successful flight",
+    "body": "courses/frontier-autonomous-flying-vehicles/lessons/002.md",
+    "sha256": "42f1dbb2e7d648d0b50e32f5dc4b90a093b7082223eb46490be65419a425c1a5",
+    "wordCount": 1034,
+    "figures": [
+      "shared-assets/frontier-mobility-autonomy-commoncause.png",
+      "shared-assets/frontier-mobility-autonomy-network.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-vacuum-tube-transportation-systems-001",
+    "title": "Removing air moves the engineering problem into the infrastructure",
+    "body": "courses/frontier-vacuum-tube-transportation-systems/lessons/001.md",
+    "sha256": "bf28c0237d0d636e1ef16699450b77e59f2b0f06667d09a8f4bf1b8f51b03e48",
+    "wordCount": 1040,
+    "figures": [
+      "shared-assets/frontier-mobility-vacuum-density.png",
+      "shared-assets/frontier-mobility-vacuum-blockage.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-frontier-vacuum-tube-transportation-systems-002",
+    "title": "Can a low-pressure corridor become a useful transport service?",
+    "body": "courses/frontier-vacuum-tube-transportation-systems/lessons/002.md",
+    "sha256": "72b7e72a3092a35a3ed1b092eaf2154a1e077a4ecc21516c50ce7d8eb082fee3",
+    "wordCount": 1024,
+    "figures": [
+      "shared-assets/frontier-mobility-vacuum-capacity.png",
+      "shared-assets/frontier-mobility-vacuum-utilization.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-high-speed-hydrofoil-technology-001",
+    "title": "Lifting a boat out of the water",
+    "body": "courses/frontier-high-speed-hydrofoil-technology/lessons/001.md",
+    "sha256": "33f2ae15bc1785172c71955b07bdc0d0239ef6340f36c840f20d7325e7d50dc5",
+    "wordCount": 1012,
+    "figures": [
+      "shared-assets/frontier-mobility-hydrofoil-phases.png",
+      "shared-assets/frontier-mobility-hydrofoil-density.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-frontier-high-speed-hydrofoil-technology-002",
+    "title": "Why an electric hydrofoil is a system innovation",
+    "body": "courses/frontier-high-speed-hydrofoil-technology/lessons/002.md",
+    "sha256": "05d4fc191647add936c8fdf5b0e1ad1afe596f1327a96efce50bcb77f38eba35",
+    "wordCount": 991,
+    "figures": [
+      "shared-assets/frontier-mobility-hydrofoil-control.png",
+      "shared-assets/frontier-mobility-hydrofoil-occupancy.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-ground-effect-aircraft-001",
+    "title": "Flying near a surface changes the wing's energy balance",
+    "body": "courses/frontier-ground-effect-aircraft/lessons/001.md",
+    "sha256": "3d76b10292f4b5b1a25d8791fbebffdf61840d4ec85af27b616d7d4e26aff32a",
+    "wordCount": 914,
+    "figures": [
+      "shared-assets/frontier-mobility-ground-flow.png",
+      "shared-assets/frontier-mobility-ground-ratio.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-ground-effect-aircraft-002",
+    "title": "The unusual boundary between ships and aircraft",
+    "body": "courses/frontier-ground-effect-aircraft/lessons/002.md",
+    "sha256": "557229f19790655b4326e350b4ae9e59a79187f0aa2e9f88e7d0f9413b50044e",
+    "wordCount": 982,
+    "figures": [
+      "shared-assets/frontier-mobility-ground-regimes.png",
+      "shared-assets/frontier-mobility-ground-energy.png"
+    ],
+    "sourceCount": 3
+  },
+  {
+    "lessonId": "lesson-frontier-hydrogen-powered-aviation-001",
+    "title": "Hydrogen is light, but an aircraft must carry more than fuel",
+    "body": "courses/frontier-hydrogen-powered-aviation/lessons/001.md",
+    "sha256": "8b2df4d2ddb9403c44830b67fbd04491792108388062c0fbc1c666a5dba7d047",
+    "wordCount": 1030,
+    "figures": [
+      "shared-assets/frontier-mobility-hydrogen-density.png",
+      "shared-assets/frontier-mobility-hydrogen-paths.png"
+    ],
+    "sourceCount": 5
+  },
+  {
+    "lessonId": "lesson-frontier-hydrogen-powered-aviation-002",
+    "title": "From fuel-cell demonstrations to a working hydrogen airline",
+    "body": "courses/frontier-hydrogen-powered-aviation/lessons/002.md",
+    "sha256": "6aeb8409cc68de544103c49fb9b0d95637461f8500efaa4d620f24b89cdf2aee",
+    "wordCount": 1007,
+    "figures": [
+      "shared-assets/frontier-mobility-hydrogen-energy.png",
+      "shared-assets/frontier-mobility-hydrogen-readiness.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-solid-state-battery-vehicles-001",
+    "title": "Replacing the liquid inside a battery changes its mechanics",
+    "body": "courses/frontier-solid-state-battery-vehicles/lessons/001.md",
+    "sha256": "a4e5b795a75a52906ed6dc038e916cfb8e96f4976ef9e723f438ee3a9d248849",
+    "wordCount": 922,
+    "figures": [
+      "shared-assets/frontier-mobility-battery-paths.png",
+      "shared-assets/frontier-mobility-battery-contact.png"
+    ],
+    "sourceCount": 4
+  },
+  {
+    "lessonId": "lesson-frontier-solid-state-battery-vehicles-002",
+    "title": "Why a breakthrough battery cell is not yet a breakthrough car",
+    "body": "courses/frontier-solid-state-battery-vehicles/lessons/002.md",
+    "sha256": "db0e529eb622e3f55efd9828c47c4fb7c9b4594d8b3af2d166006024b85870d7",
+    "wordCount": 1033,
+    "figures": [
+      "shared-assets/frontier-mobility-battery-pack.png",
+      "shared-assets/frontier-mobility-battery-yield.png"
+    ],
+    "sourceCount": 4
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "id": "course-frontier-electromagnetic-active-suspension",
+  "title": "Electromagnetic Active Suspension",
+  "description": "Active body control, sensing, actuator architecture and power limits.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-electromagnetic-active-suspension"
+  ],
+  "cover": "shared-assets/frontier-vehicle-susp-quarter.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2065,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-electromagnetic-active-suspension-001",
+      "title": "The suspension that can push back",
+      "lessonIds": [
+        "lesson-frontier-electromagnetic-active-suspension-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-electromagnetic-active-suspension-002",
+      "title": "Active ride: power, regeneration and the route to production",
+      "lessonIds": [
+        "lesson-frontier-electromagnetic-active-suspension-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-electromagnetic-active-suspension-001",
+      "title": "The suspension that can push back",
+      "markdown": "courses/frontier-electromagnetic-active-suspension/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-electromagnetic-active-suspension-001-1",
+        "source-frontier-electromagnetic-active-suspension-001-2",
+        "source-frontier-electromagnetic-active-suspension-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-electromagnetic-active-suspension",
+      "related": [
+        {
+          "courseId": "course-auto-suspension-geometry-and-vehicle-handling",
+          "lessonId": "lesson-auto-suspension-geometry-and-vehicle-handling-001"
+        },
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-frontier-advanced-torque-vectoring",
+          "lessonId": "lesson-frontier-advanced-torque-vectoring-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-electromagnetic-active-suspension-002",
+      "title": "Active ride: power, regeneration and the route to production",
+      "markdown": "courses/frontier-electromagnetic-active-suspension/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-electromagnetic-active-suspension-002-1",
+        "source-frontier-electromagnetic-active-suspension-002-2",
+        "source-frontier-electromagnetic-active-suspension-002-3",
+        "source-frontier-electromagnetic-active-suspension-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-electromagnetic-active-suspension",
+      "related": [
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-frontier-advanced-torque-vectoring",
+          "lessonId": "lesson-frontier-advanced-torque-vectoring-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-auto-suspension-geometry-and-vehicle-handling",
+    "course-electromagnetism",
+    "course-frontier-advanced-torque-vectoring",
+    "course-robotics-and-automation",
+    "course-electricity-basics"
+  ],
+  "assets": [
+    "shared-assets/frontier-vehicle-susp-quarter.png",
+    "shared-assets/frontier-vehicle-susp-feedback.png",
+    "shared-assets/frontier-vehicle-susp-quadrants.png",
+    "shared-assets/frontier-vehicle-susp-energy.png"
+  ],
+  "sources": "courses/frontier-electromagnetic-active-suspension/sources.json",
+  "quizzes": "courses/frontier-electromagnetic-active-suspension/quizzes.json",
+  "guideId": "discipline-frontier"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "course-frontier-solar-sail-propulsion",
+  "title": "Solar Sail Propulsion",
+  "description": "Radiation pressure, orbital evolution and actual sail missions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-solar-sail-propulsion"
+  ],
+  "cover": "shared-assets/frontier-adv-sail-pressure.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2142,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-solar-sail-propulsion-001",
+      "title": "Sailing on light: force without a propellant exhaust",
+      "lessonIds": [
+        "lesson-frontier-solar-sail-propulsion-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-solar-sail-propulsion-002",
+      "title": "Can a solar sail steer, survive and accomplish a mission?",
+      "lessonIds": [
+        "lesson-frontier-solar-sail-propulsion-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-solar-sail-propulsion-001",
+      "title": "Sailing on light: force without a propellant exhaust",
+      "markdown": "courses/frontier-solar-sail-propulsion/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-solar-sail-propulsion-001-1",
+        "source-frontier-solar-sail-propulsion-001-2",
+        "source-frontier-solar-sail-propulsion-001-3",
+        "source-frontier-solar-sail-propulsion-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-solar-sail-propulsion",
+      "related": [
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-frontier-ion-and-plasma-propulsion",
+          "lessonId": "lesson-frontier-ion-and-plasma-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-solar-sail-propulsion-002",
+      "title": "Can a solar sail steer, survive and accomplish a mission?",
+      "markdown": "courses/frontier-solar-sail-propulsion/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-solar-sail-propulsion-002-1",
+        "source-frontier-solar-sail-propulsion-002-2",
+        "source-frontier-solar-sail-propulsion-002-3",
+        "source-frontier-solar-sail-propulsion-002-4",
+        "source-frontier-solar-sail-propulsion-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-solar-sail-propulsion",
+      "related": [
+        {
+          "courseId": "course-orbital-mechanics",
+          "lessonId": "lesson-orbital-mechanics-001"
+        },
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-frontier-ion-and-plasma-propulsion",
+          "lessonId": "lesson-frontier-ion-and-plasma-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electromagnetism",
+    "course-classical-mechanics",
+    "course-frontier-ion-and-plasma-propulsion",
+    "course-orbital-mechanics",
+    "course-rocket-propulsion"
+  ],
+  "assets": [
+    "shared-assets/frontier-adv-sail-pressure.png",
+    "shared-assets/frontier-adv-sail-distance.png",
+    "shared-assets/frontier-adv-sail-mass.png",
+    "shared-assets/frontier-adv-sail-history.png"
+  ],
+  "sources": "courses/frontier-solar-sail-propulsion/sources.json",
+  "quizzes": "courses/frontier-solar-sail-propulsion/quizzes.json",
+  "guideId": "discipline-frontier"
+}

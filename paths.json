@@ -1120,6 +1120,86 @@
           "courseId": "course-auto-bmw-b58-and-s58"
         }
       ]
+    },
+    {
+      "id": "path-frontier-tier-1",
+      "title": "Frontier Engineering: Revolutionary Propulsion",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-frontier-cold-gas-thruster-technology"
+        },
+        {
+          "courseId": "course-frontier-rotating-detonation-engines"
+        },
+        {
+          "courseId": "course-frontier-aerospike-rocket-engines"
+        },
+        {
+          "courseId": "course-frontier-ion-and-plasma-propulsion"
+        },
+        {
+          "courseId": "course-frontier-nuclear-thermal-propulsion"
+        },
+        {
+          "courseId": "course-frontier-scramjet-and-hypersonic-propulsion"
+        },
+        {
+          "courseId": "course-frontier-electromagnetic-launch-systems"
+        },
+        {
+          "courseId": "course-frontier-solar-sail-propulsion"
+        },
+        {
+          "courseId": "course-frontier-combined-cycle-propulsion"
+        },
+        {
+          "courseId": "course-frontier-fusion-propulsion"
+        }
+      ]
+    },
+    {
+      "id": "path-frontier-tier-2",
+      "title": "Frontier Engineering: Next-Generation Transportation",
+      "description": "Suggested sequence; each course can also be read independently.",
+      "steps": [
+        {
+          "courseId": "course-frontier-fan-powered-downforce"
+        },
+        {
+          "courseId": "course-frontier-electromagnetic-active-suspension"
+        },
+        {
+          "courseId": "course-frontier-independently-controlled-electric-wheel-motors"
+        },
+        {
+          "courseId": "course-frontier-advanced-torque-vectoring"
+        },
+        {
+          "courseId": "course-frontier-magnetic-levitation-transportation"
+        },
+        {
+          "courseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft"
+        },
+        {
+          "courseId": "course-frontier-autonomous-flying-vehicles"
+        },
+        {
+          "courseId": "course-frontier-vacuum-tube-transportation-systems"
+        },
+        {
+          "courseId": "course-frontier-high-speed-hydrofoil-technology"
+        },
+        {
+          "courseId": "course-frontier-ground-effect-aircraft"
+        },
+        {
+          "courseId": "course-frontier-hydrogen-powered-aviation"
+        },
+        {
+          "courseId": "course-frontier-solid-state-battery-vehicles"
+        }
+      ]
     }
   ]
 }

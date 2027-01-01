@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-solid-state-battery-vehicles",
+  "title": "Solid-State Battery Vehicles",
+  "description": "Ion conduction, mechanical interfaces, pack integration and manufacturing yield.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-solid-state-battery-vehicles"
+  ],
+  "cover": "shared-assets/frontier-mobility-battery-paths.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1955,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-solid-state-battery-vehicles-001",
+      "title": "Replacing the liquid inside a battery changes its mechanics",
+      "lessonIds": [
+        "lesson-frontier-solid-state-battery-vehicles-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-solid-state-battery-vehicles-002",
+      "title": "Why a breakthrough battery cell is not yet a breakthrough car",
+      "lessonIds": [
+        "lesson-frontier-solid-state-battery-vehicles-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-solid-state-battery-vehicles-001",
+      "title": "Replacing the liquid inside a battery changes its mechanics",
+      "markdown": "courses/frontier-solid-state-battery-vehicles/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-solid-state-battery-vehicles-001-1",
+        "source-frontier-solid-state-battery-vehicles-001-2",
+        "source-frontier-solid-state-battery-vehicles-001-3",
+        "source-frontier-solid-state-battery-vehicles-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-solid-state-battery-vehicles",
+      "related": [
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+          "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-solid-state-battery-vehicles-002",
+      "title": "Why a breakthrough battery cell is not yet a breakthrough car",
+      "markdown": "courses/frontier-solid-state-battery-vehicles/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-solid-state-battery-vehicles-002-1",
+        "source-frontier-solid-state-battery-vehicles-002-2",
+        "source-frontier-solid-state-battery-vehicles-002-3",
+        "source-frontier-solid-state-battery-vehicles-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-solid-state-battery-vehicles",
+      "related": [
+        {
+          "courseId": "course-chinas-electric-vehicle-revolution",
+          "lessonId": "lesson-chinas-electric-vehicle-revolution-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+          "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-battery-storage",
+    "course-materials-science",
+    "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+    "course-chinas-electric-vehicle-revolution",
+    "course-electricity-basics"
+  ],
+  "assets": [
+    "shared-assets/frontier-mobility-battery-paths.png",
+    "shared-assets/frontier-mobility-battery-contact.png",
+    "shared-assets/frontier-mobility-battery-pack.png",
+    "shared-assets/frontier-mobility-battery-yield.png"
+  ],
+  "sources": "courses/frontier-solid-state-battery-vehicles/sources.json",
+  "quizzes": "courses/frontier-solid-state-battery-vehicles/quizzes.json",
+  "guideId": "discipline-frontier"
+}

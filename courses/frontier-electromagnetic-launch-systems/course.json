@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-electromagnetic-launch-systems",
+  "title": "Electromagnetic Launch Systems",
+  "description": "Electric traction, energy and civil space-launch concept limits.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-electromagnetic-launch-systems"
+  ],
+  "cover": "shared-assets/frontier-adv-em-energy.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 12,
+  "wordCount": 2216,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-electromagnetic-launch-systems-001",
+      "title": "What changes when the ground supplies propulsion energy?",
+      "lessonIds": [
+        "lesson-frontier-electromagnetic-launch-systems-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-electromagnetic-launch-systems-002",
+      "title": "Why available electrical energy is not sufficient for launch assistance",
+      "lessonIds": [
+        "lesson-frontier-electromagnetic-launch-systems-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-electromagnetic-launch-systems-001",
+      "title": "What changes when the ground supplies propulsion energy?",
+      "markdown": "courses/frontier-electromagnetic-launch-systems/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-electromagnetic-launch-systems-001-1",
+        "source-frontier-electromagnetic-launch-systems-001-2",
+        "source-frontier-electromagnetic-launch-systems-001-3",
+        "source-frontier-electromagnetic-launch-systems-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-electromagnetic-launch-systems",
+      "related": [
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-frontier-magnetic-levitation-transportation",
+          "lessonId": "lesson-frontier-magnetic-levitation-transportation-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-electromagnetic-launch-systems-002",
+      "title": "Why available electrical energy is not sufficient for launch assistance",
+      "markdown": "courses/frontier-electromagnetic-launch-systems/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-electromagnetic-launch-systems-002-1",
+        "source-frontier-electromagnetic-launch-systems-002-2",
+        "source-frontier-electromagnetic-launch-systems-002-3",
+        "source-frontier-electromagnetic-launch-systems-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-electromagnetic-launch-systems",
+      "related": [
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-frontier-magnetic-levitation-transportation",
+          "lessonId": "lesson-frontier-magnetic-levitation-transportation-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electromagnetism",
+    "course-electricity-basics",
+    "course-frontier-magnetic-levitation-transportation",
+    "course-rocket-propulsion",
+    "course-structural-engineering"
+  ],
+  "assets": [
+    "shared-assets/frontier-adv-em-energy.png",
+    "shared-assets/frontier-adv-em-energy-square.png",
+    "shared-assets/frontier-adv-em-power.png",
+    "shared-assets/frontier-adv-em-readiness.png"
+  ],
+  "sources": "courses/frontier-electromagnetic-launch-systems/sources.json",
+  "quizzes": "courses/frontier-electromagnetic-launch-systems/quizzes.json",
+  "guideId": "discipline-frontier"
+}

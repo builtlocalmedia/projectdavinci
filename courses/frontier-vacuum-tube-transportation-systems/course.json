@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-vacuum-tube-transportation-systems",
+  "title": "Vacuum-Tube Transportation: Systems Engineering",
+  "description": "Beyond the legacy Hyperloop introduction: fluid constraints, capacity, utilization and interoperability.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-vacuum-tube-transportation-systems"
+  ],
+  "cover": "shared-assets/frontier-mobility-vacuum-density.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2064,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-vacuum-tube-transportation-systems-001",
+      "title": "Removing air moves the engineering problem into the infrastructure",
+      "lessonIds": [
+        "lesson-frontier-vacuum-tube-transportation-systems-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-vacuum-tube-transportation-systems-002",
+      "title": "Can a low-pressure corridor become a useful transport service?",
+      "lessonIds": [
+        "lesson-frontier-vacuum-tube-transportation-systems-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-vacuum-tube-transportation-systems-001",
+      "title": "Removing air moves the engineering problem into the infrastructure",
+      "markdown": "courses/frontier-vacuum-tube-transportation-systems/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-vacuum-tube-transportation-systems-001-1",
+        "source-frontier-vacuum-tube-transportation-systems-001-2",
+        "source-frontier-vacuum-tube-transportation-systems-001-3",
+        "source-frontier-vacuum-tube-transportation-systems-001-4",
+        "source-frontier-vacuum-tube-transportation-systems-001-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-vacuum-tube-transportation-systems",
+      "related": [
+        {
+          "courseId": "course-study-vacuum-tube-transportation",
+          "lessonId": "lesson-study-vacuum-tube-transportation-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-frontier-magnetic-levitation-transportation",
+          "lessonId": "lesson-frontier-magnetic-levitation-transportation-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-vacuum-tube-transportation-systems-002",
+      "title": "Can a low-pressure corridor become a useful transport service?",
+      "markdown": "courses/frontier-vacuum-tube-transportation-systems/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-vacuum-tube-transportation-systems-002-1",
+        "source-frontier-vacuum-tube-transportation-systems-002-2",
+        "source-frontier-vacuum-tube-transportation-systems-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-vacuum-tube-transportation-systems",
+      "related": [
+        {
+          "courseId": "course-study-hyperloop",
+          "lessonId": "lesson-study-hyperloop-001"
+        },
+        {
+          "courseId": "course-complex-systems",
+          "lessonId": "lesson-complex-systems-001"
+        },
+        {
+          "courseId": "course-frontier-magnetic-levitation-transportation",
+          "lessonId": "lesson-frontier-magnetic-levitation-transportation-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-study-vacuum-tube-transportation",
+    "course-aerodynamics",
+    "course-frontier-magnetic-levitation-transportation",
+    "course-study-hyperloop",
+    "course-complex-systems"
+  ],
+  "assets": [
+    "shared-assets/frontier-mobility-vacuum-density.png",
+    "shared-assets/frontier-mobility-vacuum-blockage.png",
+    "shared-assets/frontier-mobility-vacuum-capacity.png",
+    "shared-assets/frontier-mobility-vacuum-utilization.png"
+  ],
+  "sources": "courses/frontier-vacuum-tube-transportation-systems/sources.json",
+  "quizzes": "courses/frontier-vacuum-tube-transportation-systems/quizzes.json",
+  "guideId": "discipline-frontier"
+}

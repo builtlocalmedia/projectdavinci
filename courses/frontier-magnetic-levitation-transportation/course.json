@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-magnetic-levitation-transportation",
+  "title": "Magnetic Levitation Transportation",
+  "description": "Levitation, guidance, linear propulsion and infrastructure economics.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-magnetic-levitation-transportation"
+  ],
+  "cover": "shared-assets/frontier-vehicle-maglev-ems.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1948,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-magnetic-levitation-transportation-001",
+      "title": "How a train rides a magnetic field",
+      "lessonIds": [
+        "lesson-frontier-magnetic-levitation-transportation-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-magnetic-levitation-transportation-002",
+      "title": "From a levitation record to a transportation network",
+      "lessonIds": [
+        "lesson-frontier-magnetic-levitation-transportation-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-magnetic-levitation-transportation-001",
+      "title": "How a train rides a magnetic field",
+      "markdown": "courses/frontier-magnetic-levitation-transportation/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-magnetic-levitation-transportation-001-1",
+        "source-frontier-magnetic-levitation-transportation-001-2",
+        "source-frontier-magnetic-levitation-transportation-001-3",
+        "source-frontier-magnetic-levitation-transportation-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-magnetic-levitation-transportation",
+      "related": [
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-study-hyperloop",
+          "lessonId": "lesson-study-hyperloop-001"
+        },
+        {
+          "courseId": "course-frontier-vacuum-tube-transportation-systems",
+          "lessonId": "lesson-frontier-vacuum-tube-transportation-systems-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-magnetic-levitation-transportation-002",
+      "title": "From a levitation record to a transportation network",
+      "markdown": "courses/frontier-magnetic-levitation-transportation/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-magnetic-levitation-transportation-002-1",
+        "source-frontier-magnetic-levitation-transportation-002-2",
+        "source-frontier-magnetic-levitation-transportation-002-3",
+        "source-frontier-magnetic-levitation-transportation-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-magnetic-levitation-transportation",
+      "related": [
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-frontier-vacuum-tube-transportation-systems",
+          "lessonId": "lesson-frontier-vacuum-tube-transportation-systems-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electromagnetism",
+    "course-study-hyperloop",
+    "course-frontier-vacuum-tube-transportation-systems",
+    "course-electricity-basics",
+    "course-structural-engineering"
+  ],
+  "assets": [
+    "shared-assets/frontier-vehicle-maglev-ems.png",
+    "shared-assets/frontier-vehicle-maglev-eds.png",
+    "shared-assets/frontier-vehicle-maglev-drag.png",
+    "shared-assets/frontier-vehicle-maglev-speeds.png"
+  ],
+  "sources": "courses/frontier-magnetic-levitation-transportation/sources.json",
+  "quizzes": "courses/frontier-magnetic-levitation-transportation/quizzes.json",
+  "guideId": "discipline-frontier"
+}

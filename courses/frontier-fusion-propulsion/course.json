@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-fusion-propulsion",
+  "title": "Fusion Propulsion",
+  "description": "Fusion energy partition, research milestones and unresolved propulsion systems.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-fusion-propulsion"
+  ],
+  "cover": "shared-assets/frontier-adv-fusion-split.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 12,
+  "wordCount": 2260,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-fusion-propulsion-001",
+      "title": "Why a fusion reactor is not automatically a rocket engine",
+      "lessonIds": [
+        "lesson-frontier-fusion-propulsion-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-fusion-propulsion-002",
+      "title": "What would count as a genuine fusion-propelled spacecraft?",
+      "lessonIds": [
+        "lesson-frontier-fusion-propulsion-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-fusion-propulsion-001",
+      "title": "Why a fusion reactor is not automatically a rocket engine",
+      "markdown": "courses/frontier-fusion-propulsion/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-fusion-propulsion-001-1",
+        "source-frontier-fusion-propulsion-001-2",
+        "source-frontier-fusion-propulsion-001-3",
+        "source-frontier-fusion-propulsion-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-fusion-propulsion",
+      "related": [
+        {
+          "courseId": "course-nuclear-fission-and-fusion",
+          "lessonId": "lesson-nuclear-fission-and-fusion-001"
+        },
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-frontier-nuclear-thermal-propulsion",
+          "lessonId": "lesson-frontier-nuclear-thermal-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-fusion-propulsion-002",
+      "title": "What would count as a genuine fusion-propelled spacecraft?",
+      "markdown": "courses/frontier-fusion-propulsion/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-fusion-propulsion-002-1",
+        "source-frontier-fusion-propulsion-002-2",
+        "source-frontier-fusion-propulsion-002-3",
+        "source-frontier-fusion-propulsion-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-fusion-propulsion",
+      "related": [
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-frontier-nuclear-thermal-propulsion",
+          "lessonId": "lesson-frontier-nuclear-thermal-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nuclear-fission-and-fusion",
+    "course-electromagnetism",
+    "course-frontier-nuclear-thermal-propulsion",
+    "course-rocket-propulsion",
+    "course-thermodynamics"
+  ],
+  "assets": [
+    "shared-assets/frontier-adv-fusion-split.png",
+    "shared-assets/frontier-adv-fusion-paths.png",
+    "shared-assets/frontier-adv-fusion-gain.png",
+    "shared-assets/frontier-adv-fusion-budget.png"
+  ],
+  "sources": "courses/frontier-fusion-propulsion/sources.json",
+  "quizzes": "courses/frontier-fusion-propulsion/quizzes.json",
+  "guideId": "discipline-frontier"
+}

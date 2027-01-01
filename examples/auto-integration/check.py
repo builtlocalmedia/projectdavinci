@@ -49,6 +49,6 @@ assert allfigs<={a['path'] for a in assets}
 
 for i,(a,z) in enumerate([(0,8),(8,13),(13,22),(22,32),(32,40)],1):
  assert [s['courseId'] for s in next(p for p in paths['paths'] if p['id']==f'path-automotive-tier-{i}')['steps']]==[c['id'] for c in new[a:z]]
-assert len(cat['courses'])==511 and len(assets)==1541
-assert len(tax['disciplines'])==29 and len(tax['subjects'])==508 and len(paths['paths'])==42
+assert len(cat['courses'])>=511 and len(assets)>=1541
+assert len(tax['disciplines'])>=29 and len(tax['subjects'])>=508 and len(paths['paths'])>=42
 print(f'PASS 1.19 additive review: {len(old)} original packages, {len(priorids)} original lesson IDs, {len(new)} new packages, {len(ledger)} chapters, {len(allfigs)} figures, {links} cross-disciplinary links; preserved taxonomy/path/asset prefixes.')

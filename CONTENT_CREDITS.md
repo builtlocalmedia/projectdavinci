@@ -98,3 +98,7 @@ The 152 new `china-econ-*`, `china-ind-*`, `china-gov-*` and `china-soc-*` PNGs 
 ## Edition 1.19.0 — Automotive Engineering & Performance
 
 The 160 new auto-prefixed PNG teaching figures are original PDV artwork. Manufacturer specifications are identified by model, date and market; conceptual models and fictional calculations are labeled. See [edition review](AUTOMOTIVE_EDITION.md) for source evidence and renderers. No third-party photographs or manufacturer artwork are incorporated.
+
+## Edition 1.20.0 — Frontier Engineering
+
+The 88 frontier-prefixed PNGs are original PDV teaching artwork. Conceptual diagrams and illustrative models are distinguished from actual demonstration data; dated source details and research limitations are documented in the [edition review](FRONTIER_ENGINEERING_EDITION.md). No external photo or manufacturer artwork incorporated. Existing assets preserved.

@@ -1,0 +1,120 @@
+{
+  "id": "course-frontier-ground-effect-aircraft",
+  "title": "Ground-Effect Aircraft",
+  "description": "Induced drag, surface proximity, transition energy and maritime operations.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-ground-effect-aircraft"
+  ],
+  "cover": "shared-assets/frontier-mobility-ground-flow.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 10,
+  "wordCount": 1896,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-ground-effect-aircraft-001",
+      "title": "Flying near a surface changes the wing's energy balance",
+      "lessonIds": [
+        "lesson-frontier-ground-effect-aircraft-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-ground-effect-aircraft-002",
+      "title": "The unusual boundary between ships and aircraft",
+      "lessonIds": [
+        "lesson-frontier-ground-effect-aircraft-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-ground-effect-aircraft-001",
+      "title": "Flying near a surface changes the wing's energy balance",
+      "markdown": "courses/frontier-ground-effect-aircraft/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-ground-effect-aircraft-001-1",
+        "source-frontier-ground-effect-aircraft-001-2",
+        "source-frontier-ground-effect-aircraft-001-3",
+        "source-frontier-ground-effect-aircraft-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-ground-effect-aircraft",
+      "related": [
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-frontier-high-speed-hydrofoil-technology",
+          "lessonId": "lesson-frontier-high-speed-hydrofoil-technology-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-ground-effect-aircraft-002",
+      "title": "The unusual boundary between ships and aircraft",
+      "markdown": "courses/frontier-ground-effect-aircraft/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-ground-effect-aircraft-002-1",
+        "source-frontier-ground-effect-aircraft-002-2",
+        "source-frontier-ground-effect-aircraft-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-ground-effect-aircraft",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-frontier-high-speed-hydrofoil-technology",
+          "lessonId": "lesson-frontier-high-speed-hydrofoil-technology-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-aerodynamics",
+    "course-classical-mechanics",
+    "course-frontier-high-speed-hydrofoil-technology",
+    "course-thermodynamics",
+    "course-structural-engineering"
+  ],
+  "assets": [
+    "shared-assets/frontier-mobility-ground-flow.png",
+    "shared-assets/frontier-mobility-ground-ratio.png",
+    "shared-assets/frontier-mobility-ground-regimes.png",
+    "shared-assets/frontier-mobility-ground-energy.png"
+  ],
+  "sources": "courses/frontier-ground-effect-aircraft/sources.json",
+  "quizzes": "courses/frontier-ground-effect-aircraft/quizzes.json",
+  "guideId": "discipline-frontier"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "course-frontier-nuclear-thermal-propulsion",
+  "title": "Nuclear Thermal Propulsion",
+  "description": "Reactor heat, specific impulse, historical ground tests and development constraints.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-nuclear-thermal-propulsion"
+  ],
+  "cover": "shared-assets/frontier-prop-ntp-paths.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 12,
+  "wordCount": 2301,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-nuclear-thermal-propulsion-001",
+      "title": "Turning reactor heat directly into rocket thrust",
+      "lessonIds": [
+        "lesson-frontier-nuclear-thermal-propulsion-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-nuclear-thermal-propulsion-002",
+      "title": "Rover, NERVA and the gap between ground testing and spaceflight",
+      "lessonIds": [
+        "lesson-frontier-nuclear-thermal-propulsion-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-nuclear-thermal-propulsion-001",
+      "title": "Turning reactor heat directly into rocket thrust",
+      "markdown": "courses/frontier-nuclear-thermal-propulsion/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-nuclear-thermal-propulsion-001-1",
+        "source-frontier-nuclear-thermal-propulsion-001-2",
+        "source-frontier-nuclear-thermal-propulsion-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-nuclear-thermal-propulsion",
+      "related": [
+        {
+          "courseId": "course-nuclear-fission-and-fusion",
+          "lessonId": "lesson-nuclear-fission-and-fusion-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-frontier-fusion-propulsion",
+          "lessonId": "lesson-frontier-fusion-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-nuclear-thermal-propulsion-002",
+      "title": "Rover, NERVA and the gap between ground testing and spaceflight",
+      "markdown": "courses/frontier-nuclear-thermal-propulsion/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-nuclear-thermal-propulsion-002-1",
+        "source-frontier-nuclear-thermal-propulsion-002-2",
+        "source-frontier-nuclear-thermal-propulsion-002-3",
+        "source-frontier-nuclear-thermal-propulsion-002-4",
+        "source-frontier-nuclear-thermal-propulsion-002-5",
+        "source-frontier-nuclear-thermal-propulsion-002-6",
+        "source-frontier-nuclear-thermal-propulsion-002-7"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-nuclear-thermal-propulsion",
+      "related": [
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-frontier-fusion-propulsion",
+          "lessonId": "lesson-frontier-fusion-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-nuclear-fission-and-fusion",
+    "course-thermodynamics",
+    "course-frontier-fusion-propulsion",
+    "course-rocket-propulsion",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/frontier-prop-ntp-paths.png",
+    "shared-assets/frontier-prop-ntp-fraction.png",
+    "shared-assets/frontier-prop-ntp-history.png",
+    "shared-assets/frontier-prop-ntp-readiness.png"
+  ],
+  "sources": "courses/frontier-nuclear-thermal-propulsion/sources.json",
+  "quizzes": "courses/frontier-nuclear-thermal-propulsion/quizzes.json",
+  "guideId": "discipline-frontier"
+}

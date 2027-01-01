@@ -1,0 +1,122 @@
+{
+  "id": "course-frontier-ion-and-plasma-propulsion",
+  "title": "Ion and Plasma Propulsion",
+  "description": "Electrical acceleration, energy accounting and long-duration spacecraft missions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-ion-and-plasma-propulsion"
+  ],
+  "cover": "shared-assets/frontier-prop-ion-paths.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2194,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-ion-and-plasma-propulsion-001",
+      "title": "How electric propulsion turns fields into momentum",
+      "lessonIds": [
+        "lesson-frontier-ion-and-plasma-propulsion-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-ion-and-plasma-propulsion-002",
+      "title": "Dawn, Psyche and the value of tiny forces over long missions",
+      "lessonIds": [
+        "lesson-frontier-ion-and-plasma-propulsion-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-ion-and-plasma-propulsion-001",
+      "title": "How electric propulsion turns fields into momentum",
+      "markdown": "courses/frontier-ion-and-plasma-propulsion/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-ion-and-plasma-propulsion-001-1",
+        "source-frontier-ion-and-plasma-propulsion-001-2",
+        "source-frontier-ion-and-plasma-propulsion-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-ion-and-plasma-propulsion",
+      "related": [
+        {
+          "courseId": "course-electromagnetism",
+          "lessonId": "lesson-electromagnetism-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-frontier-solar-sail-propulsion",
+          "lessonId": "lesson-frontier-solar-sail-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-ion-and-plasma-propulsion-002",
+      "title": "Dawn, Psyche and the value of tiny forces over long missions",
+      "markdown": "courses/frontier-ion-and-plasma-propulsion/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-ion-and-plasma-propulsion-002-1",
+        "source-frontier-ion-and-plasma-propulsion-002-2",
+        "source-frontier-ion-and-plasma-propulsion-002-3",
+        "source-frontier-ion-and-plasma-propulsion-002-4",
+        "source-frontier-ion-and-plasma-propulsion-002-5",
+        "source-frontier-ion-and-plasma-propulsion-002-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-ion-and-plasma-propulsion",
+      "related": [
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-orbital-mechanics",
+          "lessonId": "lesson-orbital-mechanics-001"
+        },
+        {
+          "courseId": "course-frontier-solar-sail-propulsion",
+          "lessonId": "lesson-frontier-solar-sail-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-electromagnetism",
+    "course-electricity-basics",
+    "course-frontier-solar-sail-propulsion",
+    "course-rocket-propulsion",
+    "course-orbital-mechanics"
+  ],
+  "assets": [
+    "shared-assets/frontier-prop-ion-paths.png",
+    "shared-assets/frontier-prop-ion-power.png",
+    "shared-assets/frontier-prop-ion-dawn.png",
+    "shared-assets/frontier-prop-ion-compare.png"
+  ],
+  "sources": "courses/frontier-ion-and-plasma-propulsion/sources.json",
+  "quizzes": "courses/frontier-ion-and-plasma-propulsion/quizzes.json",
+  "guideId": "discipline-frontier"
+}

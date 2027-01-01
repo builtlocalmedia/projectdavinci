@@ -1,0 +1,122 @@
+{
+  "id": "course-frontier-hydrogen-powered-aviation",
+  "title": "Hydrogen-Powered Aviation",
+  "description": "Fuel-energy density, propulsion architectures, thermal constraints and supply chains.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-hydrogen-powered-aviation"
+  ],
+  "cover": "shared-assets/frontier-mobility-hydrogen-density.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2037,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-hydrogen-powered-aviation-001",
+      "title": "Hydrogen is light, but an aircraft must carry more than fuel",
+      "lessonIds": [
+        "lesson-frontier-hydrogen-powered-aviation-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-hydrogen-powered-aviation-002",
+      "title": "From fuel-cell demonstrations to a working hydrogen airline",
+      "lessonIds": [
+        "lesson-frontier-hydrogen-powered-aviation-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-hydrogen-powered-aviation-001",
+      "title": "Hydrogen is light, but an aircraft must carry more than fuel",
+      "markdown": "courses/frontier-hydrogen-powered-aviation/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-hydrogen-powered-aviation-001-1",
+        "source-frontier-hydrogen-powered-aviation-001-2",
+        "source-frontier-hydrogen-powered-aviation-001-3",
+        "source-frontier-hydrogen-powered-aviation-001-4",
+        "source-frontier-hydrogen-powered-aviation-001-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-hydrogen-powered-aviation",
+      "related": [
+        {
+          "courseId": "course-hydrogen-economics",
+          "lessonId": "lesson-hydrogen-economics-001"
+        },
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+          "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-hydrogen-powered-aviation-002",
+      "title": "From fuel-cell demonstrations to a working hydrogen airline",
+      "markdown": "courses/frontier-hydrogen-powered-aviation/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-hydrogen-powered-aviation-002-1",
+        "source-frontier-hydrogen-powered-aviation-002-2",
+        "source-frontier-hydrogen-powered-aviation-002-3",
+        "source-frontier-hydrogen-powered-aviation-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-hydrogen-powered-aviation",
+      "related": [
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+          "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-hydrogen-economics",
+    "course-thermodynamics",
+    "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+    "course-jet-engines",
+    "course-electricity-basics"
+  ],
+  "assets": [
+    "shared-assets/frontier-mobility-hydrogen-density.png",
+    "shared-assets/frontier-mobility-hydrogen-paths.png",
+    "shared-assets/frontier-mobility-hydrogen-energy.png",
+    "shared-assets/frontier-mobility-hydrogen-readiness.png"
+  ],
+  "sources": "courses/frontier-hydrogen-powered-aviation/sources.json",
+  "quizzes": "courses/frontier-hydrogen-powered-aviation/quizzes.json",
+  "guideId": "discipline-frontier"
+}

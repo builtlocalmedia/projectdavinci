@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-cold-gas-thruster-technology",
+  "title": "Cold-Gas Thruster Technology",
+  "description": "Momentum exchange, control authority, spacecraft heritage and the Roadster demonstration.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-cold-gas-thruster-technology"
+  ],
+  "cover": "shared-assets/frontier-prop-cold-path.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2193,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-cold-gas-thruster-technology-001",
+      "title": "Producing thrust without combustion",
+      "lessonIds": [
+        "lesson-frontier-cold-gas-thruster-technology-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-cold-gas-thruster-technology-002",
+      "title": "From spacecraft attitude control to the thruster-assisted car",
+      "lessonIds": [
+        "lesson-frontier-cold-gas-thruster-technology-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-cold-gas-thruster-technology-001",
+      "title": "Producing thrust without combustion",
+      "markdown": "courses/frontier-cold-gas-thruster-technology/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-cold-gas-thruster-technology-001-1",
+        "source-frontier-cold-gas-thruster-technology-001-2",
+        "source-frontier-cold-gas-thruster-technology-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-cold-gas-thruster-technology",
+      "related": [
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-classical-mechanics",
+          "lessonId": "lesson-classical-mechanics-001"
+        },
+        {
+          "courseId": "course-frontier-fan-powered-downforce",
+          "lessonId": "lesson-frontier-fan-powered-downforce-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-cold-gas-thruster-technology-002",
+      "title": "From spacecraft attitude control to the thruster-assisted car",
+      "markdown": "courses/frontier-cold-gas-thruster-technology/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-cold-gas-thruster-technology-002-1",
+        "source-frontier-cold-gas-thruster-technology-002-2",
+        "source-frontier-cold-gas-thruster-technology-002-3",
+        "source-frontier-cold-gas-thruster-technology-002-4",
+        "source-frontier-cold-gas-thruster-technology-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-cold-gas-thruster-technology",
+      "related": [
+        {
+          "courseId": "course-auto-automotive-aerodynamics-and-downforce",
+          "lessonId": "lesson-auto-automotive-aerodynamics-and-downforce-001"
+        },
+        {
+          "courseId": "course-auto-tire-engineering-and-traction",
+          "lessonId": "lesson-auto-tire-engineering-and-traction-001"
+        },
+        {
+          "courseId": "course-frontier-fan-powered-downforce",
+          "lessonId": "lesson-frontier-fan-powered-downforce-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-rocket-propulsion",
+    "course-classical-mechanics",
+    "course-frontier-fan-powered-downforce",
+    "course-auto-automotive-aerodynamics-and-downforce",
+    "course-auto-tire-engineering-and-traction"
+  ],
+  "assets": [
+    "shared-assets/frontier-prop-cold-path.png",
+    "shared-assets/frontier-prop-cold-impulse.png",
+    "shared-assets/frontier-prop-cold-motion.png",
+    "shared-assets/frontier-prop-cold-contact.png"
+  ],
+  "sources": "courses/frontier-cold-gas-thruster-technology/sources.json",
+  "quizzes": "courses/frontier-cold-gas-thruster-technology/quizzes.json",
+  "guideId": "discipline-frontier"
+}

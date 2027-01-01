@@ -1,0 +1,124 @@
+{
+  "id": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+  "title": "Electric Vertical Takeoff and Landing Aircraft",
+  "description": "Powered lift, transition, batteries and aviation readiness.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-electric-vertical-takeoff-and-landing-aircraft"
+  ],
+  "cover": "shared-assets/frontier-vehicle-evtol-disk.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2145,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-electric-vertical-takeoff-and-landing-aircraft-001",
+      "title": "The electric aircraft that changes how it flies",
+      "lessonIds": [
+        "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-electric-vertical-takeoff-and-landing-aircraft-002",
+      "title": "The difference between an electric flight and an air transport service",
+      "lessonIds": [
+        "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001",
+      "title": "The electric aircraft that changes how it flies",
+      "markdown": "courses/frontier-electric-vertical-takeoff-and-landing-aircraft/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-001-1",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-001-2",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+      "related": [
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-frontier-hydrogen-powered-aviation",
+          "lessonId": "lesson-frontier-hydrogen-powered-aviation-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-002",
+      "title": "The difference between an electric flight and an air transport service",
+      "markdown": "courses/frontier-electric-vertical-takeoff-and-landing-aircraft/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-1",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-2",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-3",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-4",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-5",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-6",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-7",
+        "source-frontier-electric-vertical-takeoff-and-landing-aircraft-002-8"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+      "related": [
+        {
+          "courseId": "course-battery-storage",
+          "lessonId": "lesson-battery-storage-001"
+        },
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-frontier-hydrogen-powered-aviation",
+          "lessonId": "lesson-frontier-hydrogen-powered-aviation-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-aerodynamics",
+    "course-electricity-basics",
+    "course-frontier-hydrogen-powered-aviation",
+    "course-battery-storage",
+    "course-robotics-and-automation"
+  ],
+  "assets": [
+    "shared-assets/frontier-vehicle-evtol-disk.png",
+    "shared-assets/frontier-vehicle-evtol-architectures.png",
+    "shared-assets/frontier-vehicle-evtol-ledger.png",
+    "shared-assets/frontier-vehicle-evtol-evidence.png"
+  ],
+  "sources": "courses/frontier-electric-vertical-takeoff-and-landing-aircraft/sources.json",
+  "quizzes": "courses/frontier-electric-vertical-takeoff-and-landing-aircraft/quizzes.json",
+  "guideId": "discipline-frontier"
+}

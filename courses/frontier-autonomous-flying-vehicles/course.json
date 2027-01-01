@@ -1,0 +1,119 @@
+{
+  "id": "course-frontier-autonomous-flying-vehicles",
+  "title": "Autonomous Flying Vehicles",
+  "description": "Decision authority, aircraft perception, assurance and fleet integration.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-autonomous-flying-vehicles"
+  ],
+  "cover": "shared-assets/frontier-mobility-autonomy-loop.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2105,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-autonomous-flying-vehicles-001",
+      "title": "When the aircraft becomes a decision-making system",
+      "lessonIds": [
+        "lesson-frontier-autonomous-flying-vehicles-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-autonomous-flying-vehicles-002",
+      "title": "Why an autonomous fleet is harder than a successful flight",
+      "lessonIds": [
+        "lesson-frontier-autonomous-flying-vehicles-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-autonomous-flying-vehicles-001",
+      "title": "When the aircraft becomes a decision-making system",
+      "markdown": "courses/frontier-autonomous-flying-vehicles/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-autonomous-flying-vehicles-001-1",
+        "source-frontier-autonomous-flying-vehicles-001-2",
+        "source-frontier-autonomous-flying-vehicles-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-autonomous-flying-vehicles",
+      "related": [
+        {
+          "courseId": "course-robotics-and-physical-ai",
+          "lessonId": "lesson-robotics-and-physical-ai-001"
+        },
+        {
+          "courseId": "course-robotics-and-automation",
+          "lessonId": "lesson-robotics-and-automation-001"
+        },
+        {
+          "courseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+          "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-autonomous-flying-vehicles-002",
+      "title": "Why an autonomous fleet is harder than a successful flight",
+      "markdown": "courses/frontier-autonomous-flying-vehicles/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-autonomous-flying-vehicles-002-1",
+        "source-frontier-autonomous-flying-vehicles-002-2",
+        "source-frontier-autonomous-flying-vehicles-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-autonomous-flying-vehicles",
+      "related": [
+        {
+          "courseId": "course-complex-systems",
+          "lessonId": "lesson-complex-systems-001"
+        },
+        {
+          "courseId": "course-electricity-basics",
+          "lessonId": "lesson-electricity-basics-001"
+        },
+        {
+          "courseId": "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+          "lessonId": "lesson-frontier-electric-vertical-takeoff-and-landing-aircraft-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-robotics-and-physical-ai",
+    "course-robotics-and-automation",
+    "course-frontier-electric-vertical-takeoff-and-landing-aircraft",
+    "course-complex-systems",
+    "course-electricity-basics"
+  ],
+  "assets": [
+    "shared-assets/frontier-mobility-autonomy-loop.png",
+    "shared-assets/frontier-mobility-autonomy-latency.png",
+    "shared-assets/frontier-mobility-autonomy-commoncause.png",
+    "shared-assets/frontier-mobility-autonomy-network.png"
+  ],
+  "sources": "courses/frontier-autonomous-flying-vehicles/sources.json",
+  "quizzes": "courses/frontier-autonomous-flying-vehicles/quizzes.json",
+  "guideId": "discipline-frontier"
+}

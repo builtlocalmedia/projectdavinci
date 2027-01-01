@@ -1,0 +1,121 @@
+{
+  "id": "course-frontier-rotating-detonation-engines",
+  "title": "Rotating Detonation Engines",
+  "description": "Pressure-gain combustion, rotating waves and evidence from ground tests.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-rotating-detonation-engines"
+  ],
+  "cover": "shared-assets/frontier-prop-rd-wave.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2168,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-rotating-detonation-engines-001",
+      "title": "When combustion becomes a traveling pressure wave",
+      "lessonIds": [
+        "lesson-frontier-rotating-detonation-engines-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-rotating-detonation-engines-002",
+      "title": "How rotating detonation engines move from research to a flight system",
+      "lessonIds": [
+        "lesson-frontier-rotating-detonation-engines-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-rotating-detonation-engines-001",
+      "title": "When combustion becomes a traveling pressure wave",
+      "markdown": "courses/frontier-rotating-detonation-engines/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-rotating-detonation-engines-001-1",
+        "source-frontier-rotating-detonation-engines-001-2",
+        "source-frontier-rotating-detonation-engines-001-3",
+        "source-frontier-rotating-detonation-engines-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-rotating-detonation-engines",
+      "related": [
+        {
+          "courseId": "course-thermodynamics",
+          "lessonId": "lesson-thermodynamics-001"
+        },
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-frontier-combined-cycle-propulsion",
+          "lessonId": "lesson-frontier-combined-cycle-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-rotating-detonation-engines-002",
+      "title": "How rotating detonation engines move from research to a flight system",
+      "markdown": "courses/frontier-rotating-detonation-engines/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-rotating-detonation-engines-002-1",
+        "source-frontier-rotating-detonation-engines-002-2",
+        "source-frontier-rotating-detonation-engines-002-3",
+        "source-frontier-rotating-detonation-engines-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-rotating-detonation-engines",
+      "related": [
+        {
+          "courseId": "course-jet-engines",
+          "lessonId": "lesson-jet-engines-001"
+        },
+        {
+          "courseId": "course-materials-science",
+          "lessonId": "lesson-materials-science-001"
+        },
+        {
+          "courseId": "course-frontier-combined-cycle-propulsion",
+          "lessonId": "lesson-frontier-combined-cycle-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-thermodynamics",
+    "course-rocket-propulsion",
+    "course-frontier-combined-cycle-propulsion",
+    "course-jet-engines",
+    "course-materials-science"
+  ],
+  "assets": [
+    "shared-assets/frontier-prop-rd-wave.png",
+    "shared-assets/frontier-prop-rd-ring.png",
+    "shared-assets/frontier-prop-rd-tests.png",
+    "shared-assets/frontier-prop-rd-fraction.png"
+  ],
+  "sources": "courses/frontier-rotating-detonation-engines/sources.json",
+  "quizzes": "courses/frontier-rotating-detonation-engines/quizzes.json",
+  "guideId": "discipline-frontier"
+}

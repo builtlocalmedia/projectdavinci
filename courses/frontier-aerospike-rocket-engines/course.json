@@ -1,0 +1,122 @@
+{
+  "id": "course-frontier-aerospike-rocket-engines",
+  "title": "Aerospike Rocket Engines",
+  "description": "Altitude compensation, nozzle expansion and experimental spacecraft programs.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-frontier"
+  ],
+  "subjectIds": [
+    "subject-frontier-aerospike-rocket-engines"
+  ],
+  "cover": "shared-assets/frontier-prop-spike-mismatch.png",
+  "chapterCount": 2,
+  "lessonCount": 2,
+  "estimatedMinutes": 11,
+  "wordCount": 2177,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Test a proposal at scale",
+    "method": "Separate a demonstrated component from a complete service. Estimate a physical limit, identify a bottleneck and test the economics at realistic utilization.",
+    "example": "A capsule speed record tells us little about how many passengers can use the terminal each hour."
+  },
+  "chapters": [
+    {
+      "id": "chapter-frontier-aerospike-rocket-engines-001",
+      "title": "Why rocket nozzles must adapt to a changing atmosphere",
+      "lessonIds": [
+        "lesson-frontier-aerospike-rocket-engines-001"
+      ]
+    },
+    {
+      "id": "chapter-frontier-aerospike-rocket-engines-002",
+      "title": "The X-33 aerospike and the limits of technology demonstrations",
+      "lessonIds": [
+        "lesson-frontier-aerospike-rocket-engines-002"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-frontier-aerospike-rocket-engines-001",
+      "title": "Why rocket nozzles must adapt to a changing atmosphere",
+      "markdown": "courses/frontier-aerospike-rocket-engines/lessons/001.md",
+      "sourceIds": [
+        "source-frontier-aerospike-rocket-engines-001-1",
+        "source-frontier-aerospike-rocket-engines-001-2",
+        "source-frontier-aerospike-rocket-engines-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-aerospike-rocket-engines",
+      "related": [
+        {
+          "courseId": "course-rocket-propulsion",
+          "lessonId": "lesson-rocket-propulsion-001"
+        },
+        {
+          "courseId": "course-aerodynamics",
+          "lessonId": "lesson-aerodynamics-001"
+        },
+        {
+          "courseId": "course-frontier-combined-cycle-propulsion",
+          "lessonId": "lesson-frontier-combined-cycle-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-frontier-aerospike-rocket-engines-002",
+      "title": "The X-33 aerospike and the limits of technology demonstrations",
+      "markdown": "courses/frontier-aerospike-rocket-engines/lessons/002.md",
+      "sourceIds": [
+        "source-frontier-aerospike-rocket-engines-002-1",
+        "source-frontier-aerospike-rocket-engines-002-2",
+        "source-frontier-aerospike-rocket-engines-002-3",
+        "source-frontier-aerospike-rocket-engines-002-4",
+        "source-frontier-aerospike-rocket-engines-002-5",
+        "source-frontier-aerospike-rocket-engines-002-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-frontier-aerospike-rocket-engines",
+      "related": [
+        {
+          "courseId": "course-reusable-rockets",
+          "lessonId": "lesson-reusable-rockets-001"
+        },
+        {
+          "courseId": "course-structural-engineering",
+          "lessonId": "lesson-structural-engineering-001"
+        },
+        {
+          "courseId": "course-frontier-combined-cycle-propulsion",
+          "lessonId": "lesson-frontier-combined-cycle-propulsion-001"
+        }
+      ],
+      "sourceCategory": "Frontier engineering",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-rocket-propulsion",
+    "course-aerodynamics",
+    "course-frontier-combined-cycle-propulsion",
+    "course-reusable-rockets",
+    "course-structural-engineering"
+  ],
+  "assets": [
+    "shared-assets/frontier-prop-spike-mismatch.png",
+    "shared-assets/frontier-prop-spike-plumes.png",
+    "shared-assets/frontier-prop-spike-history.png",
+    "shared-assets/frontier-prop-spike-specs.png"
+  ],
+  "sources": "courses/frontier-aerospike-rocket-engines/sources.json",
+  "quizzes": "courses/frontier-aerospike-rocket-engines/quizzes.json",
+  "guideId": "discipline-frontier"
+}
