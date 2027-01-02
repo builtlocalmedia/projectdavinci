@@ -260,6 +260,15 @@
         "method": "Separate physical mechanisms, design choices and verified production specifications from illustrative calculations. Follow charge mass, fuel energy, heat, torque, tire forces and feedback through the integrated vehicle.",
         "example": "More crankshaft output does not necessarily improve measured acceleration: tire capacity, wheel power, mass, resistance and transmission behavior jointly determine movement."
       }
+    },
+    {
+      "id": "discipline-geopolitical-intelligence",
+      "title": "Geopolitical Intelligence",
+      "guide": {
+        "title": "Explain the mechanism, then test the judgment",
+        "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+        "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+      }
     }
   ],
   "subjects": [
@@ -2912,6 +2921,66 @@
       "id": "subject-frontier-solid-state-battery-vehicles",
       "disciplineId": "discipline-frontier",
       "title": "Solid-State Battery Vehicles"
+    },
+    {
+      "id": "subject-geo-intel-international-system",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "The International System & Sovereignty"
+    },
+    {
+      "id": "subject-geo-intel-ir-theory",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "International Relations Theory"
+    },
+    {
+      "id": "subject-geo-intel-national-power",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "National Power, Interests & Grand Strategy"
+    },
+    {
+      "id": "subject-geo-intel-foreign-policy",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "Foreign Policy Decision-Making"
+    },
+    {
+      "id": "subject-geo-intel-diplomacy",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "Diplomacy, Bargaining & Negotiation"
+    },
+    {
+      "id": "subject-geo-intel-international-law",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "International Law, Institutions & Global Governance"
+    },
+    {
+      "id": "subject-geo-intel-alliances",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "Alliances, Deterrence & Escalation"
+    },
+    {
+      "id": "subject-geo-intel-war-peace",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "War, Peace & Conflict Resolution"
+    },
+    {
+      "id": "subject-geo-intel-political-economy",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "International Political Economy & Statecraft"
+    },
+    {
+      "id": "subject-geo-intel-identity",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "Identity, Culture, Religion & Nationalism"
+    },
+    {
+      "id": "subject-geo-intel-world-orders",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "Geopolitical Competition & World Orders"
+    },
+    {
+      "id": "subject-geo-intel-analyst-casebook",
+      "disciplineId": "discipline-geopolitical-intelligence",
+      "title": "International Relations for the Analyst: Casebook"
     }
   ]
 }

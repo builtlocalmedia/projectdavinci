@@ -1,0 +1,166 @@
+{
+  "id": "course-geo-intel-diplomacy",
+  "title": "Diplomacy, Bargaining & Negotiation",
+  "description": "Negotiation, credible signals, institutional commitments and mediation.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-diplomacy"
+  ],
+  "cover": "shared-assets/geo-intel-diplomacy-001-range.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 22,
+  "wordCount": 4251,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-diplomacy-001",
+      "title": "Why states bargain: negotiation, alternatives and commitment",
+      "lessonIds": [
+        "lesson-geo-intel-diplomacy-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-diplomacy-002",
+      "title": "Signals, credibility and diplomatic communication",
+      "lessonIds": [
+        "lesson-geo-intel-diplomacy-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-diplomacy-003",
+      "title": "Mediation and the architecture of durable settlements",
+      "lessonIds": [
+        "lesson-geo-intel-diplomacy-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-diplomacy-001",
+      "title": "Why states bargain: negotiation, alternatives and commitment",
+      "markdown": "courses/geo-intel-diplomacy/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-diplomacy-001-1",
+        "source-geo-intel-diplomacy-001-2",
+        "source-geo-intel-diplomacy-001-3",
+        "source-geo-intel-diplomacy-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-diplomacy",
+      "related": [
+        {
+          "courseId": "course-military-strategy",
+          "lessonId": "lesson-military-strategy-004"
+        },
+        {
+          "courseId": "course-human-decision-making-and-behavioral-economics",
+          "lessonId": "lesson-human-decision-making-and-behavioral-economics-002"
+        },
+        {
+          "courseId": "course-geo-intel-war-peace",
+          "lessonId": "lesson-geo-intel-war-peace-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-diplomacy-002",
+      "title": "Signals, credibility and diplomatic communication",
+      "markdown": "courses/geo-intel-diplomacy/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-diplomacy-002-1",
+        "source-geo-intel-diplomacy-002-2",
+        "source-geo-intel-diplomacy-002-3",
+        "source-geo-intel-diplomacy-002-4",
+        "source-geo-intel-diplomacy-002-5",
+        "source-geo-intel-diplomacy-002-6",
+        "source-geo-intel-diplomacy-002-7"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-diplomacy",
+      "related": [
+        {
+          "courseId": "course-security-dilemma",
+          "lessonId": "lesson-security-dilemma-001"
+        },
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-001"
+        },
+        {
+          "courseId": "course-geo-intel-war-peace",
+          "lessonId": "lesson-geo-intel-war-peace-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-diplomacy-003",
+      "title": "Mediation and the architecture of durable settlements",
+      "markdown": "courses/geo-intel-diplomacy/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-diplomacy-003-1",
+        "source-geo-intel-diplomacy-003-2",
+        "source-geo-intel-diplomacy-003-3",
+        "source-geo-intel-diplomacy-003-4",
+        "source-geo-intel-diplomacy-003-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-diplomacy",
+      "related": [
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-001"
+        },
+        {
+          "courseId": "course-nato-collective-defense",
+          "lessonId": "lesson-nato-collective-defense-001"
+        },
+        {
+          "courseId": "course-geo-intel-war-peace",
+          "lessonId": "lesson-geo-intel-war-peace-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-military-strategy",
+    "course-human-decision-making-and-behavioral-economics",
+    "course-geo-intel-war-peace",
+    "course-security-dilemma",
+    "course-study-intelligence-analysis-for-consultants",
+    "course-world-war-i",
+    "course-nato-collective-defense"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-diplomacy-001-range.png",
+    "shared-assets/geo-intel-diplomacy-001-obstacles.png",
+    "shared-assets/geo-intel-diplomacy-002-signals.png",
+    "shared-assets/geo-intel-diplomacy-002-normalization.png",
+    "shared-assets/geo-intel-diplomacy-003-agreement.png",
+    "shared-assets/geo-intel-diplomacy-003-belfast.png"
+  ],
+  "sources": "courses/geo-intel-diplomacy/sources.json",
+  "quizzes": "courses/geo-intel-diplomacy/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

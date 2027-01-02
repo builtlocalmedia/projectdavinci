@@ -1,0 +1,161 @@
+{
+  "id": "course-geo-intel-identity",
+  "title": "Identity, Culture, Religion & Nationalism",
+  "description": "Identity formation, religious and political institutions and nationalism without deterministic stereotypes.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-identity"
+  ],
+  "cover": "shared-assets/geo-intel-identity-membership.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 20,
+  "wordCount": 3900,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-identity-001",
+      "title": "Nations, nationalism and the political meaning of belonging",
+      "lessonIds": [
+        "lesson-geo-intel-identity-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-identity-002",
+      "title": "Culture, language and the problem of inference",
+      "lessonIds": [
+        "lesson-geo-intel-identity-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-identity-003",
+      "title": "Religion, political institutions and international relations",
+      "lessonIds": [
+        "lesson-geo-intel-identity-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-identity-001",
+      "title": "Nations, nationalism and the political meaning of belonging",
+      "markdown": "courses/geo-intel-identity/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-identity-001-1",
+        "source-geo-intel-identity-001-2",
+        "source-geo-intel-identity-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-identity",
+      "related": [
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-003"
+        },
+        {
+          "courseId": "course-atlas-taiwan",
+          "lessonId": "lesson-atlas-taiwan-003"
+        },
+        {
+          "courseId": "course-geo-intel-foreign-policy",
+          "lessonId": "lesson-geo-intel-foreign-policy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-identity-002",
+      "title": "Culture, language and the problem of inference",
+      "markdown": "courses/geo-intel-identity/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-identity-002-1",
+        "source-geo-intel-identity-002-2",
+        "source-geo-intel-identity-002-3",
+        "source-geo-intel-identity-002-4",
+        "source-geo-intel-identity-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-identity",
+      "related": [
+        {
+          "courseId": "course-christianity-history",
+          "lessonId": "lesson-christianity-history-001"
+        },
+        {
+          "courseId": "course-judaism-history",
+          "lessonId": "lesson-judaism-history-001"
+        },
+        {
+          "courseId": "course-geo-intel-foreign-policy",
+          "lessonId": "lesson-geo-intel-foreign-policy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-identity-003",
+      "title": "Religion, political institutions and international relations",
+      "markdown": "courses/geo-intel-identity/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-identity-003-1",
+        "source-geo-intel-identity-003-2",
+        "source-geo-intel-identity-003-3",
+        "source-geo-intel-identity-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-identity",
+      "related": [
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-003"
+        },
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-002"
+        },
+        {
+          "courseId": "course-geo-intel-foreign-policy",
+          "lessonId": "lesson-geo-intel-foreign-policy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-world-war-i",
+    "course-atlas-taiwan",
+    "course-geo-intel-foreign-policy",
+    "course-christianity-history",
+    "course-judaism-history",
+    "course-study-intelligence-analysis-for-consultants"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-identity-membership.png",
+    "shared-assets/geo-intel-identity-quebec.png",
+    "shared-assets/geo-intel-identity-language.png",
+    "shared-assets/geo-intel-identity-average.png",
+    "shared-assets/geo-intel-identity-pew.png",
+    "shared-assets/geo-intel-identity-mozambique.png"
+  ],
+  "sources": "courses/geo-intel-identity/sources.json",
+  "quizzes": "courses/geo-intel-identity/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

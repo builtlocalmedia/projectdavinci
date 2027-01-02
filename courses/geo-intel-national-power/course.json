@@ -1,0 +1,162 @@
+{
+  "id": "course-geo-intel-national-power",
+  "title": "National Power, Interests & Grand Strategy",
+  "description": "Measuring power, comparing strategic priorities and explaining how resources become influence.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-national-power"
+  ],
+  "cover": "shared-assets/geo-intel-national-power-001-a.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 17,
+  "wordCount": 3320,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-national-power-001",
+      "title": "Measuring national power without mistaking resources for influence",
+      "lessonIds": [
+        "lesson-geo-intel-national-power-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-national-power-002",
+      "title": "Interests, priorities and the architecture of grand strategy",
+      "lessonIds": [
+        "lesson-geo-intel-national-power-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-national-power-003",
+      "title": "Geography, institutions and the conversion of power",
+      "lessonIds": [
+        "lesson-geo-intel-national-power-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-national-power-001",
+      "title": "Measuring national power without mistaking resources for influence",
+      "markdown": "courses/geo-intel-national-power/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-national-power-001-1",
+        "source-geo-intel-national-power-001-2",
+        "source-geo-intel-national-power-001-3",
+        "source-geo-intel-national-power-001-4",
+        "source-geo-intel-national-power-001-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-national-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-001"
+        },
+        {
+          "courseId": "course-demographics-and-military-power",
+          "lessonId": "lesson-demographics-and-military-power-001"
+        },
+        {
+          "courseId": "course-geo-intel-foreign-policy",
+          "lessonId": "lesson-geo-intel-foreign-policy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-national-power-002",
+      "title": "Interests, priorities and the architecture of grand strategy",
+      "markdown": "courses/geo-intel-national-power/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-national-power-002-1",
+        "source-geo-intel-national-power-002-2",
+        "source-geo-intel-national-power-002-3",
+        "source-geo-intel-national-power-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-national-power",
+      "related": [
+        {
+          "courseId": "course-military-strategy",
+          "lessonId": "lesson-military-strategy-001"
+        },
+        {
+          "courseId": "course-how-china-is-governed",
+          "lessonId": "lesson-how-china-is-governed-003"
+        },
+        {
+          "courseId": "course-geo-intel-foreign-policy",
+          "lessonId": "lesson-geo-intel-foreign-policy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-national-power-003",
+      "title": "Geography, institutions and the conversion of power",
+      "markdown": "courses/geo-intel-national-power/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-national-power-003-1",
+        "source-geo-intel-national-power-003-2",
+        "source-geo-intel-national-power-003-3",
+        "source-geo-intel-national-power-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-national-power",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-006"
+        },
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        },
+        {
+          "courseId": "course-geo-intel-foreign-policy",
+          "lessonId": "lesson-geo-intel-foreign-policy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power",
+    "course-demographics-and-military-power",
+    "course-geo-intel-foreign-policy",
+    "course-military-strategy",
+    "course-how-china-is-governed",
+    "course-supply-chain-resilience"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-national-power-001-a.png",
+    "shared-assets/geo-intel-national-power-001-b.png",
+    "shared-assets/geo-intel-national-power-002-a.png",
+    "shared-assets/geo-intel-national-power-002-b.png",
+    "shared-assets/geo-intel-national-power-003-a.png",
+    "shared-assets/geo-intel-national-power-003-b.png"
+  ],
+  "sources": "courses/geo-intel-national-power/sources.json",
+  "quizzes": "courses/geo-intel-national-power/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

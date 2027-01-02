@@ -102,3 +102,7 @@ The 160 new auto-prefixed PNG teaching figures are original PDV artwork. Manufac
 ## Edition 1.20.0 — Frontier Engineering
 
 The 88 frontier-prefixed PNGs are original PDV teaching artwork. Conceptual diagrams and illustrative models are distinguished from actual demonstration data; dated source details and research limitations are documented in the [edition review](FRONTIER_ENGINEERING_EDITION.md). No external photo or manufacturer artwork incorporated. Existing assets preserved.
+
+## Edition 1.21.0 — Geopolitical Intelligence
+
+The 72 new `geo-intel-*.png` figures are original PDV teaching artwork. Historical figures and institutional facts are dated and attributed; conceptual scenarios and calculations are identified as illustrative. Reproducible renderers and review evidence are linked from the [Geopolitical Intelligence roadmap](GEOPOLITICAL_INTELLIGENCE_ROADMAP.md). Existing artwork is preserved.

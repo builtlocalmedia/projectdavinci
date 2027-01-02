@@ -1,0 +1,160 @@
+{
+  "id": "course-geo-intel-political-economy",
+  "title": "International Political Economy & Statecraft",
+  "description": "Interdependence, distributional politics, economic restrictions and adaptation.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-political-economy"
+  ],
+  "cover": "shared-assets/geo-intel-political-economy-asymmetry.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 20,
+  "wordCount": 3923,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-political-economy-001",
+      "title": "Economic interdependence and the politics of exposure",
+      "lessonIds": [
+        "lesson-geo-intel-political-economy-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-political-economy-002",
+      "title": "Economic statecraft: from instrument to political outcome",
+      "lessonIds": [
+        "lesson-geo-intel-political-economy-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-political-economy-003",
+      "title": "Geoeconomic fragmentation and second-order effects",
+      "lessonIds": [
+        "lesson-geo-intel-political-economy-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-political-economy-001",
+      "title": "Economic interdependence and the politics of exposure",
+      "markdown": "courses/geo-intel-political-economy/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-political-economy-001-1",
+        "source-geo-intel-political-economy-001-2",
+        "source-geo-intel-political-economy-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-political-economy",
+      "related": [
+        {
+          "courseId": "course-the-us-china-economic-relationship",
+          "lessonId": "lesson-the-us-china-economic-relationship-001"
+        },
+        {
+          "courseId": "course-trade-deficits",
+          "lessonId": "lesson-trade-deficits-003"
+        },
+        {
+          "courseId": "course-geo-intel-national-power",
+          "lessonId": "lesson-geo-intel-national-power-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-political-economy-002",
+      "title": "Economic statecraft: from instrument to political outcome",
+      "markdown": "courses/geo-intel-political-economy/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-political-economy-002-1",
+        "source-geo-intel-political-economy-002-2",
+        "source-geo-intel-political-economy-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-political-economy",
+      "related": [
+        {
+          "courseId": "course-economic-sanctions",
+          "lessonId": "lesson-economic-sanctions-001"
+        },
+        {
+          "courseId": "course-economic-warfare",
+          "lessonId": "lesson-economic-warfare-001"
+        },
+        {
+          "courseId": "course-geo-intel-national-power",
+          "lessonId": "lesson-geo-intel-national-power-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-political-economy-003",
+      "title": "Geoeconomic fragmentation and second-order effects",
+      "markdown": "courses/geo-intel-political-economy/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-political-economy-003-1",
+        "source-geo-intel-political-economy-003-2",
+        "source-geo-intel-political-economy-003-3",
+        "source-geo-intel-political-economy-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-political-economy",
+      "related": [
+        {
+          "courseId": "course-from-geopolitical-event-to-corporate-earnings",
+          "lessonId": "lesson-from-geopolitical-event-to-corporate-earnings-004"
+        },
+        {
+          "courseId": "course-supply-chain-resilience",
+          "lessonId": "lesson-supply-chain-resilience-001"
+        },
+        {
+          "courseId": "course-geo-intel-national-power",
+          "lessonId": "lesson-geo-intel-national-power-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-the-us-china-economic-relationship",
+    "course-trade-deficits",
+    "course-geo-intel-national-power",
+    "course-economic-sanctions",
+    "course-economic-warfare",
+    "course-from-geopolitical-event-to-corporate-earnings",
+    "course-supply-chain-resilience"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-political-economy-asymmetry.png",
+    "shared-assets/geo-intel-political-economy-gas.png",
+    "shared-assets/geo-intel-political-economy-tools.png",
+    "shared-assets/geo-intel-political-economy-evidence.png",
+    "shared-assets/geo-intel-political-economy-value.png",
+    "shared-assets/geo-intel-political-economy-fragmentation.png"
+  ],
+  "sources": "courses/geo-intel-political-economy/sources.json",
+  "quizzes": "courses/geo-intel-political-economy/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

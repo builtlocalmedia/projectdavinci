@@ -1,0 +1,168 @@
+{
+  "id": "course-geo-intel-alliances",
+  "title": "Alliances, Deterrence & Escalation",
+  "description": "Commitment credibility, reassurance, deterrence and systemic escalation risks.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-alliances"
+  ],
+  "cover": "shared-assets/geo-intel-alliances-001-articles.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 21,
+  "wordCount": 4083,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-alliances-001",
+      "title": "Reading alliance commitments: treaty, practice and credibility",
+      "lessonIds": [
+        "lesson-geo-intel-alliances-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-alliances-002",
+      "title": "Deterrence, reassurance and the uncertainty of resolve",
+      "lessonIds": [
+        "lesson-geo-intel-alliances-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-alliances-003",
+      "title": "Escalation, restraint and the alliance security dilemma",
+      "lessonIds": [
+        "lesson-geo-intel-alliances-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-alliances-001",
+      "title": "Reading alliance commitments: treaty, practice and credibility",
+      "markdown": "courses/geo-intel-alliances/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-alliances-001-1",
+        "source-geo-intel-alliances-001-2",
+        "source-geo-intel-alliances-001-3",
+        "source-geo-intel-alliances-001-4",
+        "source-geo-intel-alliances-001-5",
+        "source-geo-intel-alliances-001-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-alliances",
+      "related": [
+        {
+          "courseId": "course-military-alliances",
+          "lessonId": "lesson-military-alliances-001"
+        },
+        {
+          "courseId": "course-nato-collective-defense",
+          "lessonId": "lesson-nato-collective-defense-001"
+        },
+        {
+          "courseId": "course-geo-intel-war-peace",
+          "lessonId": "lesson-geo-intel-war-peace-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-alliances-002",
+      "title": "Deterrence, reassurance and the uncertainty of resolve",
+      "markdown": "courses/geo-intel-alliances/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-alliances-002-1",
+        "source-geo-intel-alliances-002-2",
+        "source-geo-intel-alliances-002-3",
+        "source-geo-intel-alliances-002-4",
+        "source-geo-intel-alliances-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-alliances",
+      "related": [
+        {
+          "courseId": "course-nuclear-deterrence",
+          "lessonId": "lesson-nuclear-deterrence-001"
+        },
+        {
+          "courseId": "course-security-dilemma",
+          "lessonId": "lesson-security-dilemma-001"
+        },
+        {
+          "courseId": "course-geo-intel-war-peace",
+          "lessonId": "lesson-geo-intel-war-peace-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-alliances-003",
+      "title": "Escalation, restraint and the alliance security dilemma",
+      "markdown": "courses/geo-intel-alliances/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-alliances-003-1",
+        "source-geo-intel-alliances-003-2",
+        "source-geo-intel-alliances-003-3",
+        "source-geo-intel-alliances-003-4",
+        "source-geo-intel-alliances-003-5",
+        "source-geo-intel-alliances-003-6",
+        "source-geo-intel-alliances-003-7",
+        "source-geo-intel-alliances-003-8"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-alliances",
+      "related": [
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-002"
+        },
+        {
+          "courseId": "course-security-dilemma",
+          "lessonId": "lesson-security-dilemma-004"
+        },
+        {
+          "courseId": "course-geo-intel-war-peace",
+          "lessonId": "lesson-geo-intel-war-peace-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-military-alliances",
+    "course-nato-collective-defense",
+    "course-geo-intel-war-peace",
+    "course-nuclear-deterrence",
+    "course-security-dilemma",
+    "course-world-war-i"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-alliances-001-articles.png",
+    "shared-assets/geo-intel-alliances-001-compare.png",
+    "shared-assets/geo-intel-alliances-002-mechanisms.png",
+    "shared-assets/geo-intel-alliances-002-confidence.png",
+    "shared-assets/geo-intel-alliances-003-spiral.png",
+    "shared-assets/geo-intel-alliances-003-helsinki.png"
+  ],
+  "sources": "courses/geo-intel-alliances/sources.json",
+  "quizzes": "courses/geo-intel-alliances/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

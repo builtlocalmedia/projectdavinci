@@ -1,0 +1,165 @@
+{
+  "id": "course-geo-intel-international-system",
+  "title": "The International System & Sovereignty",
+  "description": "States, sovereignty, recognition, non-state actors and historical evolution of the international system.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-international-system"
+  ],
+  "cover": "shared-assets/geo-intel-international-system-statehood.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 20,
+  "wordCount": 3986,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-international-system-001",
+      "title": "States, nations, governments and sovereignty",
+      "lessonIds": [
+        "lesson-geo-intel-international-system-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-international-system-002",
+      "title": "How the modern international system took shape",
+      "lessonIds": [
+        "lesson-geo-intel-international-system-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-international-system-003",
+      "title": "The actors beyond the state",
+      "lessonIds": [
+        "lesson-geo-intel-international-system-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-international-system-001",
+      "title": "States, nations, governments and sovereignty",
+      "markdown": "courses/geo-intel-international-system/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-international-system-001-1",
+        "source-geo-intel-international-system-001-2",
+        "source-geo-intel-international-system-001-3",
+        "source-geo-intel-international-system-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-international-system",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-001"
+        },
+        {
+          "courseId": "course-world-war-ii",
+          "lessonId": "lesson-world-war-ii-004"
+        },
+        {
+          "courseId": "course-geo-intel-ir-theory",
+          "lessonId": "lesson-geo-intel-ir-theory-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-international-system-002",
+      "title": "How the modern international system took shape",
+      "markdown": "courses/geo-intel-international-system/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-international-system-002-1",
+        "source-geo-intel-international-system-002-2",
+        "source-geo-intel-international-system-002-3",
+        "source-geo-intel-international-system-002-4",
+        "source-geo-intel-international-system-002-5",
+        "source-geo-intel-international-system-002-6",
+        "source-geo-intel-international-system-002-7"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-international-system",
+      "related": [
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-003"
+        },
+        {
+          "courseId": "course-atlas-taiwan",
+          "lessonId": "lesson-atlas-taiwan-002"
+        },
+        {
+          "courseId": "course-geo-intel-ir-theory",
+          "lessonId": "lesson-geo-intel-ir-theory-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-international-system-003",
+      "title": "The actors beyond the state",
+      "markdown": "courses/geo-intel-international-system/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-international-system-003-1",
+        "source-geo-intel-international-system-003-2",
+        "source-geo-intel-international-system-003-3",
+        "source-geo-intel-international-system-003-4",
+        "source-geo-intel-international-system-003-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-international-system",
+      "related": [
+        {
+          "courseId": "course-world-war-ii",
+          "lessonId": "lesson-world-war-ii-004"
+        },
+        {
+          "courseId": "course-how-china-is-governed",
+          "lessonId": "lesson-how-china-is-governed-001"
+        },
+        {
+          "courseId": "course-geo-intel-ir-theory",
+          "lessonId": "lesson-geo-intel-ir-theory-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power",
+    "course-world-war-ii",
+    "course-geo-intel-ir-theory",
+    "course-world-war-i",
+    "course-atlas-taiwan",
+    "course-how-china-is-governed"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-international-system-statehood.png",
+    "shared-assets/geo-intel-international-system-recognition.png",
+    "shared-assets/geo-intel-international-system-order.png",
+    "shared-assets/geo-intel-international-system-membership.png",
+    "shared-assets/geo-intel-international-system-actors.png",
+    "shared-assets/geo-intel-international-system-causal.png"
+  ],
+  "sources": "courses/geo-intel-international-system/sources.json",
+  "quizzes": "courses/geo-intel-international-system/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

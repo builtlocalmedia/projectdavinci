@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "1.20.0",
-  "lastUpdated": "2027-01-01T06:04:20.359+00:00",
+  "catalogVersion": "1.21.0",
+  "lastUpdated": "2027-01-02T05:23:20.612+00:00",
   "disciplines": "disciplines.json",
   "paths": "paths.json",
   "assets": "shared-assets/index.json",
@@ -13863,6 +13863,318 @@
       "fileIndex": "courses/frontier-solid-state-battery-vehicles/files.json",
       "downloadBytes": 263336,
       "sha256": "d6823985285b39f52a375e4a2d3da8838f3507fe11484ade7e0602d4dce9b0c8"
+    },
+    {
+      "id": "course-geo-intel-international-system",
+      "title": "The International System & Sovereignty",
+      "description": "States, sovereignty, recognition, non-state actors and historical evolution of the international system.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-international-system"
+      ],
+      "cover": "shared-assets/geo-intel-international-system-statehood.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 20,
+      "wordCount": 3986,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-international-system/course.json",
+      "fileIndex": "courses/geo-intel-international-system/files.json",
+      "downloadBytes": 371622,
+      "sha256": "607d057bbf4f46fc4ac1e390e65e4c2d7b64ca05f161f42e100d0bda15bd7f75"
+    },
+    {
+      "id": "course-geo-intel-ir-theory",
+      "title": "International Relations Theory",
+      "description": "Realism, liberalism, constructivism and the comparative evaluation of causal explanations.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-ir-theory"
+      ],
+      "cover": "shared-assets/geo-intel-ir-theory-realism.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 21,
+      "wordCount": 4079,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-ir-theory/course.json",
+      "fileIndex": "courses/geo-intel-ir-theory/files.json",
+      "downloadBytes": 369069,
+      "sha256": "8d3d12d4013ff85c3dfd58ea7116df6f00f512ac43f2bee8f94b453c6e4f6eb1"
+    },
+    {
+      "id": "course-geo-intel-national-power",
+      "title": "National Power, Interests & Grand Strategy",
+      "description": "Measuring power, comparing strategic priorities and explaining how resources become influence.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-national-power"
+      ],
+      "cover": "shared-assets/geo-intel-national-power-001-a.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 17,
+      "wordCount": 3320,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-national-power/course.json",
+      "fileIndex": "courses/geo-intel-national-power/files.json",
+      "downloadBytes": 253840,
+      "sha256": "25cd1fbbc47f549e7ff8ba718b7e6a4138706f7b5b541024390368f5f5d9b44d"
+    },
+    {
+      "id": "course-geo-intel-foreign-policy",
+      "title": "Foreign Policy Decision-Making",
+      "description": "Institutions, bureaucratic politics, leaders, beliefs and evidence behind foreign-policy choices.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-foreign-policy"
+      ],
+      "cover": "shared-assets/geo-intel-foreign-policy-001-chain.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 22,
+      "wordCount": 4284,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-foreign-policy/course.json",
+      "fileIndex": "courses/geo-intel-foreign-policy/files.json",
+      "downloadBytes": 438448,
+      "sha256": "bd35a274f4fae33ef3fedb51f28e72d11175ea17c9f81155afe011e600f8dd98"
+    },
+    {
+      "id": "course-geo-intel-diplomacy",
+      "title": "Diplomacy, Bargaining & Negotiation",
+      "description": "Negotiation, credible signals, institutional commitments and mediation.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-diplomacy"
+      ],
+      "cover": "shared-assets/geo-intel-diplomacy-001-range.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 22,
+      "wordCount": 4251,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-diplomacy/course.json",
+      "fileIndex": "courses/geo-intel-diplomacy/files.json",
+      "downloadBytes": 409959,
+      "sha256": "23dc3fef88b8b1b6cd4c5079f976ea45fa3350d7c14daec38d5f0e2c0c05edf0"
+    },
+    {
+      "id": "course-geo-intel-international-law",
+      "title": "International Law, Institutions & Global Governance",
+      "description": "Rules, treaty obligations, dispute settlement and enforcement through international institutions.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-international-law"
+      ],
+      "cover": "shared-assets/geo-intel-international-law-sources.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 22,
+      "wordCount": 4241,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-international-law/course.json",
+      "fileIndex": "courses/geo-intel-international-law/files.json",
+      "downloadBytes": 383082,
+      "sha256": "8fd5c585abf889f52ccdcca1e320f074523bd15e0d59dc2bb4b578048759ad9e"
+    },
+    {
+      "id": "course-geo-intel-alliances",
+      "title": "Alliances, Deterrence & Escalation",
+      "description": "Commitment credibility, reassurance, deterrence and systemic escalation risks.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-alliances"
+      ],
+      "cover": "shared-assets/geo-intel-alliances-001-articles.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 21,
+      "wordCount": 4083,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-alliances/course.json",
+      "fileIndex": "courses/geo-intel-alliances/files.json",
+      "downloadBytes": 456259,
+      "sha256": "b802c904efbf340bb548e80455041cc46fa46f041f704f6fbb4c3c4c451001b7"
+    },
+    {
+      "id": "course-geo-intel-war-peace",
+      "title": "War, Peace & Conflict Resolution",
+      "description": "Competing explanations for conflict, bargaining and the institutions of peace.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-war-peace"
+      ],
+      "cover": "shared-assets/geo-intel-war-peace-bargain.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 20,
+      "wordCount": 3987,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-war-peace/course.json",
+      "fileIndex": "courses/geo-intel-war-peace/files.json",
+      "downloadBytes": 354538,
+      "sha256": "8d14ec97655e3c31b2eed36eac30f298e32763d57f5bafda0064c70c4bb90f52"
+    },
+    {
+      "id": "course-geo-intel-political-economy",
+      "title": "International Political Economy & Statecraft",
+      "description": "Interdependence, distributional politics, economic restrictions and adaptation.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-political-economy"
+      ],
+      "cover": "shared-assets/geo-intel-political-economy-asymmetry.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 20,
+      "wordCount": 3923,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-political-economy/course.json",
+      "fileIndex": "courses/geo-intel-political-economy/files.json",
+      "downloadBytes": 339168,
+      "sha256": "eb0b8c8f1fb396d77baa2a950c3822aac5f74ef4b155a92d0e7b67b7c99c7541"
+    },
+    {
+      "id": "course-geo-intel-identity",
+      "title": "Identity, Culture, Religion & Nationalism",
+      "description": "Identity formation, religious and political institutions and nationalism without deterministic stereotypes.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-identity"
+      ],
+      "cover": "shared-assets/geo-intel-identity-membership.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 20,
+      "wordCount": 3900,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-identity/course.json",
+      "fileIndex": "courses/geo-intel-identity/files.json",
+      "downloadBytes": 369006,
+      "sha256": "a32d9eac9e9d3a3d18390337ac58d0e27231a9b3816d0a078179b450abca66cf"
+    },
+    {
+      "id": "course-geo-intel-world-orders",
+      "title": "Geopolitical Competition & World Orders",
+      "description": "Polarity, institutional order, regional agency and competing explanations of great-power rivalry.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-world-orders"
+      ],
+      "cover": "shared-assets/geo-intel-world-orders-001-a.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 16,
+      "wordCount": 3040,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-world-orders/course.json",
+      "fileIndex": "courses/geo-intel-world-orders/files.json",
+      "downloadBytes": 265311,
+      "sha256": "70ea2a21921aaabae98bc8fa0adbed82aa9148787094df3474ac545fca43a76e"
+    },
+    {
+      "id": "course-geo-intel-analyst-casebook",
+      "title": "International Relations for the Analyst: Casebook",
+      "description": "Source evaluation, competing explanations and a worked decision-focused geopolitical risk brief.",
+      "kind": "course",
+      "version": "1.0.0",
+      "disciplineIds": [
+        "discipline-geopolitical-intelligence"
+      ],
+      "subjectIds": [
+        "subject-geo-intel-analyst-casebook"
+      ],
+      "cover": "shared-assets/geo-intel-analyst-casebook-001-a.png",
+      "chapterCount": 3,
+      "lessonCount": 3,
+      "estimatedMinutes": 16,
+      "wordCount": 3165,
+      "difficulty": null,
+      "publicationStatus": "published",
+      "completeness": "introductory",
+      "originalRoute": null,
+      "manifest": "courses/geo-intel-analyst-casebook/course.json",
+      "fileIndex": "courses/geo-intel-analyst-casebook/files.json",
+      "downloadBytes": 272366,
+      "sha256": "7cd7976452c040bb020a0d7ff3bb3564284c578393ecaf076edc7f7a171b929d"
     }
   ]
 }

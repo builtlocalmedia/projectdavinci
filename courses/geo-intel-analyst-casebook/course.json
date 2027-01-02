@@ -1,0 +1,158 @@
+{
+  "id": "course-geo-intel-analyst-casebook",
+  "title": "International Relations for the Analyst: Casebook",
+  "description": "Source evaluation, competing explanations and a worked decision-focused geopolitical risk brief.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-analyst-casebook"
+  ],
+  "cover": "shared-assets/geo-intel-analyst-casebook-001-a.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 16,
+  "wordCount": 3165,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-analyst-casebook-001",
+      "title": "From information to defensible geopolitical judgment",
+      "lessonIds": [
+        "lesson-geo-intel-analyst-casebook-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-analyst-casebook-002",
+      "title": "Competing explanations and a worked historical assessment",
+      "lessonIds": [
+        "lesson-geo-intel-analyst-casebook-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-analyst-casebook-003",
+      "title": "Writing a geopolitical risk brief: the Panama Canal drought",
+      "lessonIds": [
+        "lesson-geo-intel-analyst-casebook-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-analyst-casebook-001",
+      "title": "From information to defensible geopolitical judgment",
+      "markdown": "courses/geo-intel-analyst-casebook/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-analyst-casebook-001-1",
+        "source-geo-intel-analyst-casebook-001-2"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-analyst-casebook",
+      "related": [
+        {
+          "courseId": "course-intelligence-agencies",
+          "lessonId": "lesson-intelligence-agencies-002"
+        },
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-001"
+        },
+        {
+          "courseId": "course-geo-intel-world-orders",
+          "lessonId": "lesson-geo-intel-world-orders-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-analyst-casebook-002",
+      "title": "Competing explanations and a worked historical assessment",
+      "markdown": "courses/geo-intel-analyst-casebook/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-analyst-casebook-002-1",
+        "source-geo-intel-analyst-casebook-002-2",
+        "source-geo-intel-analyst-casebook-002-3",
+        "source-geo-intel-analyst-casebook-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-analyst-casebook",
+      "related": [
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-002"
+        },
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-006"
+        },
+        {
+          "courseId": "course-geo-intel-world-orders",
+          "lessonId": "lesson-geo-intel-world-orders-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-analyst-casebook-003",
+      "title": "Writing a geopolitical risk brief: the Panama Canal drought",
+      "markdown": "courses/geo-intel-analyst-casebook/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-analyst-casebook-003-1",
+        "source-geo-intel-analyst-casebook-003-2",
+        "source-geo-intel-analyst-casebook-003-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-analyst-casebook",
+      "related": [
+        {
+          "courseId": "course-strategic-foresight-and-forecasting",
+          "lessonId": "lesson-strategic-foresight-and-forecasting-007"
+        },
+        {
+          "courseId": "course-from-geopolitical-event-to-corporate-earnings",
+          "lessonId": "lesson-from-geopolitical-event-to-corporate-earnings-001"
+        },
+        {
+          "courseId": "course-geo-intel-world-orders",
+          "lessonId": "lesson-geo-intel-world-orders-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-intelligence-agencies",
+    "course-study-intelligence-analysis-for-consultants",
+    "course-geo-intel-world-orders",
+    "course-geography-of-power",
+    "course-strategic-foresight-and-forecasting",
+    "course-from-geopolitical-event-to-corporate-earnings"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-analyst-casebook-001-a.png",
+    "shared-assets/geo-intel-analyst-casebook-001-b.png",
+    "shared-assets/geo-intel-analyst-casebook-002-a.png",
+    "shared-assets/geo-intel-analyst-casebook-002-b.png",
+    "shared-assets/geo-intel-analyst-casebook-003-a.png",
+    "shared-assets/geo-intel-analyst-casebook-003-b.png"
+  ],
+  "sources": "courses/geo-intel-analyst-casebook/sources.json",
+  "quizzes": "courses/geo-intel-analyst-casebook/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

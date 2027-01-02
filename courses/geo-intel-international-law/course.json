@@ -1,0 +1,163 @@
+{
+  "id": "course-geo-intel-international-law",
+  "title": "International Law, Institutions & Global Governance",
+  "description": "Rules, treaty obligations, dispute settlement and enforcement through international institutions.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-international-law"
+  ],
+  "cover": "shared-assets/geo-intel-international-law-sources.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 22,
+  "wordCount": 4241,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-international-law-001",
+      "title": "International law: from agreement to obligation",
+      "lessonIds": [
+        "lesson-geo-intel-international-law-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-international-law-002",
+      "title": "The United Nations Charter: authority, collective security and the veto",
+      "lessonIds": [
+        "lesson-geo-intel-international-law-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-international-law-003",
+      "title": "International courts, compliance and the limits of enforcement",
+      "lessonIds": [
+        "lesson-geo-intel-international-law-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-international-law-001",
+      "title": "International law: from agreement to obligation",
+      "markdown": "courses/geo-intel-international-law/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-international-law-001-1",
+        "source-geo-intel-international-law-001-2",
+        "source-geo-intel-international-law-001-3",
+        "source-geo-intel-international-law-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-international-law",
+      "related": [
+        {
+          "courseId": "course-world-war-ii",
+          "lessonId": "lesson-world-war-ii-004"
+        },
+        {
+          "courseId": "course-europe",
+          "lessonId": "lesson-europe-001"
+        },
+        {
+          "courseId": "course-geo-intel-international-system",
+          "lessonId": "lesson-geo-intel-international-system-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-international-law-002",
+      "title": "The United Nations Charter: authority, collective security and the veto",
+      "markdown": "courses/geo-intel-international-law/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-international-law-002-1",
+        "source-geo-intel-international-law-002-2",
+        "source-geo-intel-international-law-002-3",
+        "source-geo-intel-international-law-002-4",
+        "source-geo-intel-international-law-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-international-law",
+      "related": [
+        {
+          "courseId": "course-economic-sanctions",
+          "lessonId": "lesson-economic-sanctions-001"
+        },
+        {
+          "courseId": "course-internet-governance",
+          "lessonId": "lesson-internet-governance-001"
+        },
+        {
+          "courseId": "course-geo-intel-international-system",
+          "lessonId": "lesson-geo-intel-international-system-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-international-law-003",
+      "title": "International courts, compliance and the limits of enforcement",
+      "markdown": "courses/geo-intel-international-law/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-international-law-003-1",
+        "source-geo-intel-international-law-003-2",
+        "source-geo-intel-international-law-003-3",
+        "source-geo-intel-international-law-003-4",
+        "source-geo-intel-international-law-003-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-international-law",
+      "related": [
+        {
+          "courseId": "course-world-war-ii",
+          "lessonId": "lesson-world-war-ii-001"
+        },
+        {
+          "courseId": "course-atlas-taiwan",
+          "lessonId": "lesson-atlas-taiwan-006"
+        },
+        {
+          "courseId": "course-geo-intel-international-system",
+          "lessonId": "lesson-geo-intel-international-system-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-world-war-ii",
+    "course-europe",
+    "course-geo-intel-international-system",
+    "course-economic-sanctions",
+    "course-internet-governance",
+    "course-atlas-taiwan"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-international-law-sources.png",
+    "shared-assets/geo-intel-international-law-treaty.png",
+    "shared-assets/geo-intel-international-law-council.png",
+    "shared-assets/geo-intel-international-law-charter.png",
+    "shared-assets/geo-intel-international-law-courts.png",
+    "shared-assets/geo-intel-international-law-delimitation.png"
+  ],
+  "sources": "courses/geo-intel-international-law/sources.json",
+  "quizzes": "courses/geo-intel-international-law/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

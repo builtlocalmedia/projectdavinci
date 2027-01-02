@@ -1200,6 +1200,49 @@
           "courseId": "course-frontier-solid-state-battery-vehicles"
         }
       ]
+    },
+    {
+      "id": "path-geointel-international-relations",
+      "title": "Geopolitical Intelligence: International Relations",
+      "description": "Suggested sequence from IR foundations through diplomacy, security, political economy and applied public-source analyst practice; every course can be read independently.",
+      "steps": [
+        {
+          "courseId": "course-geo-intel-international-system"
+        },
+        {
+          "courseId": "course-geo-intel-ir-theory"
+        },
+        {
+          "courseId": "course-geo-intel-national-power"
+        },
+        {
+          "courseId": "course-geo-intel-foreign-policy"
+        },
+        {
+          "courseId": "course-geo-intel-diplomacy"
+        },
+        {
+          "courseId": "course-geo-intel-international-law"
+        },
+        {
+          "courseId": "course-geo-intel-alliances"
+        },
+        {
+          "courseId": "course-geo-intel-war-peace"
+        },
+        {
+          "courseId": "course-geo-intel-political-economy"
+        },
+        {
+          "courseId": "course-geo-intel-identity"
+        },
+        {
+          "courseId": "course-geo-intel-world-orders"
+        },
+        {
+          "courseId": "course-geo-intel-analyst-casebook"
+        }
+      ]
     }
   ]
 }

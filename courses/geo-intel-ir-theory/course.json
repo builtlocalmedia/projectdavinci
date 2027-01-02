@@ -1,0 +1,165 @@
+{
+  "id": "course-geo-intel-ir-theory",
+  "title": "International Relations Theory",
+  "description": "Realism, liberalism, constructivism and the comparative evaluation of causal explanations.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-ir-theory"
+  ],
+  "cover": "shared-assets/geo-intel-ir-theory-realism.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 21,
+  "wordCount": 4079,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-ir-theory-001",
+      "title": "Realism: why states worry about relative power",
+      "lessonIds": [
+        "lesson-geo-intel-ir-theory-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-ir-theory-002",
+      "title": "Liberalism and institutions: when cooperation serves self-interest",
+      "lessonIds": [
+        "lesson-geo-intel-ir-theory-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-ir-theory-003",
+      "title": "Constructivism and the discipline of competing explanations",
+      "lessonIds": [
+        "lesson-geo-intel-ir-theory-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-ir-theory-001",
+      "title": "Realism: why states worry about relative power",
+      "markdown": "courses/geo-intel-ir-theory/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-ir-theory-001-1",
+        "source-geo-intel-ir-theory-001-2",
+        "source-geo-intel-ir-theory-001-3",
+        "source-geo-intel-ir-theory-001-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-ir-theory",
+      "related": [
+        {
+          "courseId": "course-geography-of-power",
+          "lessonId": "lesson-geography-of-power-007"
+        },
+        {
+          "courseId": "course-security-dilemma",
+          "lessonId": "lesson-security-dilemma-001"
+        },
+        {
+          "courseId": "course-geo-intel-national-power",
+          "lessonId": "lesson-geo-intel-national-power-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-ir-theory-002",
+      "title": "Liberalism and institutions: when cooperation serves self-interest",
+      "markdown": "courses/geo-intel-ir-theory/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-ir-theory-002-1",
+        "source-geo-intel-ir-theory-002-2",
+        "source-geo-intel-ir-theory-002-3",
+        "source-geo-intel-ir-theory-002-4",
+        "source-geo-intel-ir-theory-002-5"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-ir-theory",
+      "related": [
+        {
+          "courseId": "course-military-alliances",
+          "lessonId": "lesson-military-alliances-001"
+        },
+        {
+          "courseId": "course-the-us-china-economic-relationship",
+          "lessonId": "lesson-the-us-china-economic-relationship-001"
+        },
+        {
+          "courseId": "course-geo-intel-national-power",
+          "lessonId": "lesson-geo-intel-national-power-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-ir-theory-003",
+      "title": "Constructivism and the discipline of competing explanations",
+      "markdown": "courses/geo-intel-ir-theory/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-ir-theory-003-1",
+        "source-geo-intel-ir-theory-003-2",
+        "source-geo-intel-ir-theory-003-3",
+        "source-geo-intel-ir-theory-003-4",
+        "source-geo-intel-ir-theory-003-5",
+        "source-geo-intel-ir-theory-003-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-ir-theory",
+      "related": [
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-003"
+        },
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-002"
+        },
+        {
+          "courseId": "course-geo-intel-national-power",
+          "lessonId": "lesson-geo-intel-national-power-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-geography-of-power",
+    "course-security-dilemma",
+    "course-geo-intel-national-power",
+    "course-military-alliances",
+    "course-the-us-china-economic-relationship",
+    "course-world-war-i",
+    "course-study-intelligence-analysis-for-consultants"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-ir-theory-realism.png",
+    "shared-assets/geo-intel-ir-theory-security.png",
+    "shared-assets/geo-intel-ir-theory-preferences.png",
+    "shared-assets/geo-intel-ir-theory-payoffs.png",
+    "shared-assets/geo-intel-ir-theory-identity.png",
+    "shared-assets/geo-intel-ir-theory-europe.png"
+  ],
+  "sources": "courses/geo-intel-ir-theory/sources.json",
+  "quizzes": "courses/geo-intel-ir-theory/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

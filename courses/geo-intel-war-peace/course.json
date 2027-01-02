@@ -1,0 +1,159 @@
+{
+  "id": "course-geo-intel-war-peace",
+  "title": "War, Peace & Conflict Resolution",
+  "description": "Competing explanations for conflict, bargaining and the institutions of peace.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-war-peace"
+  ],
+  "cover": "shared-assets/geo-intel-war-peace-bargain.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 20,
+  "wordCount": 3987,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-war-peace-001",
+      "title": "Why costly wars begin",
+      "lessonIds": [
+        "lesson-geo-intel-war-peace-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-war-peace-002",
+      "title": "Civil conflict and international involvement",
+      "lessonIds": [
+        "lesson-geo-intel-war-peace-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-war-peace-003",
+      "title": "From ceasefire to durable political settlement",
+      "lessonIds": [
+        "lesson-geo-intel-war-peace-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-war-peace-001",
+      "title": "Why costly wars begin",
+      "markdown": "courses/geo-intel-war-peace/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-war-peace-001-1",
+        "source-geo-intel-war-peace-001-2",
+        "source-geo-intel-war-peace-001-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-war-peace",
+      "related": [
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-001"
+        },
+        {
+          "courseId": "course-security-dilemma",
+          "lessonId": "lesson-security-dilemma-001"
+        },
+        {
+          "courseId": "course-geo-intel-diplomacy",
+          "lessonId": "lesson-geo-intel-diplomacy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-war-peace-002",
+      "title": "Civil conflict and international involvement",
+      "markdown": "courses/geo-intel-war-peace/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-war-peace-002-1",
+        "source-geo-intel-war-peace-002-2",
+        "source-geo-intel-war-peace-002-3"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-war-peace",
+      "related": [
+        {
+          "courseId": "course-military-strategy",
+          "lessonId": "lesson-military-strategy-004"
+        },
+        {
+          "courseId": "course-world-war-i",
+          "lessonId": "lesson-world-war-i-002"
+        },
+        {
+          "courseId": "course-geo-intel-diplomacy",
+          "lessonId": "lesson-geo-intel-diplomacy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-war-peace-003",
+      "title": "From ceasefire to durable political settlement",
+      "markdown": "courses/geo-intel-war-peace/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-war-peace-003-1",
+        "source-geo-intel-war-peace-003-2",
+        "source-geo-intel-war-peace-003-3",
+        "source-geo-intel-war-peace-003-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-war-peace",
+      "related": [
+        {
+          "courseId": "course-world-war-ii",
+          "lessonId": "lesson-world-war-ii-004"
+        },
+        {
+          "courseId": "course-military-alliances",
+          "lessonId": "lesson-military-alliances-001"
+        },
+        {
+          "courseId": "course-geo-intel-diplomacy",
+          "lessonId": "lesson-geo-intel-diplomacy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-world-war-i",
+    "course-security-dilemma",
+    "course-geo-intel-diplomacy",
+    "course-military-strategy",
+    "course-world-war-ii",
+    "course-military-alliances"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-war-peace-bargain.png",
+    "shared-assets/geo-intel-war-peace-obstacles.png",
+    "shared-assets/geo-intel-war-peace-types.png",
+    "shared-assets/geo-intel-war-peace-cycle.png",
+    "shared-assets/geo-intel-war-peace-implementation.png",
+    "shared-assets/geo-intel-war-peace-belfast.png"
+  ],
+  "sources": "courses/geo-intel-war-peace/sources.json",
+  "quizzes": "courses/geo-intel-war-peace/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}

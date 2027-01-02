@@ -1,0 +1,164 @@
+{
+  "id": "course-geo-intel-foreign-policy",
+  "title": "Foreign Policy Decision-Making",
+  "description": "Institutions, bureaucratic politics, leaders, beliefs and evidence behind foreign-policy choices.",
+  "kind": "course",
+  "version": "1.0.0",
+  "disciplineIds": [
+    "discipline-geopolitical-intelligence"
+  ],
+  "subjectIds": [
+    "subject-geo-intel-foreign-policy"
+  ],
+  "cover": "shared-assets/geo-intel-foreign-policy-001-chain.png",
+  "chapterCount": 3,
+  "lessonCount": 3,
+  "estimatedMinutes": 22,
+  "wordCount": 4284,
+  "difficulty": null,
+  "publicationStatus": "published",
+  "completeness": "introductory",
+  "originalRoute": null,
+  "disciplineGuide": {
+    "title": "Explain the mechanism, then test the judgment",
+    "method": "Specify actors, interests, institutions, evidence and time horizon. Compare alternative explanations, separate likelihood from evidential confidence, and trace implications for a defined decision.",
+    "example": "A trade restriction is not identical to a supply interruption; contract coverage, substitution, implementation and partner decisions determine the actual exposure."
+  },
+  "chapters": [
+    {
+      "id": "chapter-geo-intel-foreign-policy-001",
+      "title": "Who decides? Institutions and domestic constraints",
+      "lessonIds": [
+        "lesson-geo-intel-foreign-policy-001"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-foreign-policy-002",
+      "title": "How bureaucracies shape foreign policy",
+      "lessonIds": [
+        "lesson-geo-intel-foreign-policy-002"
+      ]
+    },
+    {
+      "id": "chapter-geo-intel-foreign-policy-003",
+      "title": "Leaders, beliefs and decisions under uncertainty",
+      "lessonIds": [
+        "lesson-geo-intel-foreign-policy-003"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-geo-intel-foreign-policy-001",
+      "title": "Who decides? Institutions and domestic constraints",
+      "markdown": "courses/geo-intel-foreign-policy/lessons/001.md",
+      "sourceIds": [
+        "source-geo-intel-foreign-policy-001-1",
+        "source-geo-intel-foreign-policy-001-2",
+        "source-geo-intel-foreign-policy-001-3",
+        "source-geo-intel-foreign-policy-001-4",
+        "source-geo-intel-foreign-policy-001-5",
+        "source-geo-intel-foreign-policy-001-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-foreign-policy",
+      "related": [
+        {
+          "courseId": "course-how-china-is-governed",
+          "lessonId": "lesson-how-china-is-governed-001"
+        },
+        {
+          "courseId": "course-how-china-is-governed",
+          "lessonId": "lesson-how-china-is-governed-004"
+        },
+        {
+          "courseId": "course-geo-intel-diplomacy",
+          "lessonId": "lesson-geo-intel-diplomacy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-foreign-policy-002",
+      "title": "How bureaucracies shape foreign policy",
+      "markdown": "courses/geo-intel-foreign-policy/lessons/002.md",
+      "sourceIds": [
+        "source-geo-intel-foreign-policy-002-1",
+        "source-geo-intel-foreign-policy-002-2",
+        "source-geo-intel-foreign-policy-002-3",
+        "source-geo-intel-foreign-policy-002-4"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-foreign-policy",
+      "related": [
+        {
+          "courseId": "course-military-strategy",
+          "lessonId": "lesson-military-strategy-001"
+        },
+        {
+          "courseId": "course-how-china-is-governed",
+          "lessonId": "lesson-how-china-is-governed-003"
+        },
+        {
+          "courseId": "course-geo-intel-diplomacy",
+          "lessonId": "lesson-geo-intel-diplomacy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    },
+    {
+      "id": "lesson-geo-intel-foreign-policy-003",
+      "title": "Leaders, beliefs and decisions under uncertainty",
+      "markdown": "courses/geo-intel-foreign-policy/lessons/003.md",
+      "sourceIds": [
+        "source-geo-intel-foreign-policy-003-1",
+        "source-geo-intel-foreign-policy-003-2",
+        "source-geo-intel-foreign-policy-003-3",
+        "source-geo-intel-foreign-policy-003-4",
+        "source-geo-intel-foreign-policy-003-5",
+        "source-geo-intel-foreign-policy-003-6"
+      ],
+      "thumbnail": null,
+      "originalCourseId": "course-geo-intel-foreign-policy",
+      "related": [
+        {
+          "courseId": "course-human-decision-making-and-behavioral-economics",
+          "lessonId": "lesson-human-decision-making-and-behavioral-economics-004"
+        },
+        {
+          "courseId": "course-study-intelligence-analysis-for-consultants",
+          "lessonId": "lesson-study-intelligence-analysis-for-consultants-003"
+        },
+        {
+          "courseId": "course-geo-intel-diplomacy",
+          "lessonId": "lesson-geo-intel-diplomacy-001"
+        }
+      ],
+      "sourceCategory": "Geopolitical intelligence",
+      "role": "chapter",
+      "interactive": null
+    }
+  ],
+  "relatedCourseIds": [
+    "course-how-china-is-governed",
+    "course-geo-intel-diplomacy",
+    "course-military-strategy",
+    "course-human-decision-making-and-behavioral-economics",
+    "course-study-intelligence-analysis-for-consultants"
+  ],
+  "assets": [
+    "shared-assets/geo-intel-foreign-policy-001-chain.png",
+    "shared-assets/geo-intel-foreign-policy-001-versailles.png",
+    "shared-assets/geo-intel-foreign-policy-002-lenses.png",
+    "shared-assets/geo-intel-foreign-policy-002-implementation.png",
+    "shared-assets/geo-intel-foreign-policy-003-priors.png",
+    "shared-assets/geo-intel-foreign-policy-003-evidence.png"
+  ],
+  "sources": "courses/geo-intel-foreign-policy/sources.json",
+  "quizzes": "courses/geo-intel-foreign-policy/quizzes.json",
+  "guideId": "discipline-geopolitical-intelligence"
+}
